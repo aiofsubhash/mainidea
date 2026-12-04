@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f1e7; --sheet:#fffdf8; --ink:#22201c; --ink-2:#5b554b; --ink-3:#8c8478;
+  --rule:#e3dacb; --accent:#b4532a; --accent-soft:#f3e2d6; --ctx:#4f6b5a; --ctx-soft:#e3ece5;
+  --l-ctx:#5d8a6c; --l-1:#c0582c; --l-2:#2f6f9f; --l-3:#7a4f9a; --l-4:#2f8a83; --l-5:#b5476b; --l-j:#b38a1e; --l-root:#22201c;
+  --shadow:0 1px 2px rgba(60,40,10,.06),0 8px 28px rgba(60,40,10,.07);
+  --serif:"Newsreader",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#191714; --sheet:#221f1b; --ink:#ede6da; --ink-2:#b7ad9e; --ink-3:#857c6f;
+    --rule:#36312a; --accent:#e08a5f; --accent-soft:#3a2a20; --ctx:#93b8a0; --ctx-soft:#223029;
+    --l-ctx:#8fc0a0; --l-1:#e8875a; --l-2:#6aa7d6; --l-3:#b391d1; --l-4:#66c2b9; --l-5:#e07e9c; --l-j:#d9b04a; --l-root:#ede6da;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#191714; --sheet:#221f1b; --ink:#ede6da; --ink-2:#b7ad9e; --ink-3:#857c6f;
+  --rule:#36312a; --accent:#e08a5f; --accent-soft:#3a2a20; --ctx:#93b8a0; --ctx-soft:#223029;
+  --l-ctx:#8fc0a0; --l-1:#e8875a; --l-2:#6aa7d6; --l-3:#b391d1; --l-4:#66c2b9; --l-5:#e07e9c; --l-j:#d9b04a; --l-root:#ede6da;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.28);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+
+/* header */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand b{font-family:var(--serif);font-weight:500;font-size:19px;white-space:nowrap}
+.brand span{font-size:12px;color:var(--ink-3)}
+.depthbar{display:flex;gap:3px;align-items:center}
+.depthbar button{border:0;background:none;padding:8px 0;width:24px}
+.depthbar i{display:block;height:4px;border-radius:2px;background:var(--rule);transition:background .15s}
+.depthbar .on i{background:var(--ink-2)}
+.depthbar .here i{background:var(--accent)}
+.depthbar .on:hover i{background:var(--ink)}
+.depthbar .future{cursor:default}
+
+/* breadcrumb */
+.crumbs{display:flex;flex-wrap:wrap;gap:2px;align-items:center;min-height:30px;padding-top:4px;font-size:13px}
+.crumb{border:0;background:none;padding:3px 8px;border-radius:6px;color:var(--ink-3);max-width:220px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumb:hover{background:var(--sheet);color:var(--ink)}
+.crumb.here{color:var(--ink-2)}
+.crumbs .sep{color:var(--ink-3);font-size:11px;opacity:.6}
+
+/* the sheet */
+#stage{padding:0 0 90px}
+.sheet{position:relative;background:var(--sheet);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);padding:44px 48px 34px;margin-top:8px}
+.menu-btn{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:9px;border:0;background:none;color:var(--ink-3);font-size:22px;line-height:1;display:grid;place-items:center}
+.menu-btn:hover,.menu-btn[aria-expanded="true"]{background:var(--paper);color:var(--ink)}
+.menu{position:absolute;top:52px;right:12px;background:var(--sheet);border:1px solid var(--rule);border-radius:12px;box-shadow:var(--shadow);padding:6px;min-width:190px;display:none;z-index:6}
+.menu.on{display:block}
+.menu button{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;border:0;background:none;padding:9px 11px;border-radius:8px;text-align:left;font-size:14px}
+.menu button:hover{background:var(--paper)}
+.menu kbd{font-family:var(--sans);color:var(--ink-3);font-size:12px}
+
+/* idea view */
+.idea h1{font-family:var(--serif);font-weight:500;font-size:clamp(32px,5.6vw,50px);line-height:1.07;letter-spacing:-.01em;margin:0 36px 16px 0;text-wrap:balance}
+.idea .line{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.6vw,23px);line-height:1.38;color:var(--ink-2);margin:0;max-width:42ch;text-wrap:pretty}
+.tags{display:flex;gap:6px;margin-top:18px;flex-wrap:wrap}
+.tag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--paper);color:var(--ink-3)}
+.tag.join{background:var(--accent-soft);color:var(--accent)}
+.tag.ctx{background:var(--ctx-soft);color:var(--ctx)}
+.under{display:flex;justify-content:flex-start;align-items:flex-start;gap:4px;min-height:58px;padding-left:20px;flex-wrap:wrap}
+.optbtn{border:0;border-radius:0;background:color-mix(in srgb,var(--ink) 5%,var(--paper));color:var(--ink-2);padding:11px 26px 12px;font-size:14px;font-weight:500;line-height:1.2;display:inline-flex;align-items:center;gap:8px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,14px 100%);transition:background .12s}
+.optbtn:hover{background:color-mix(in srgb,var(--ink) 12%,var(--paper));color:var(--ink)}
+.under.on .optbtn{background:color-mix(in srgb,var(--ink) 22%,var(--paper));color:var(--ink)}
+.keys{display:inline-flex;gap:3px}
+.keys kbd{font-family:var(--sans);font-size:11px;line-height:1;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-bottom-width:2px;border-radius:3px;padding:2px 4px;background:var(--sheet);color:var(--ink-2)}
+.tabs{display:none;gap:4px;flex-wrap:wrap}
+.under.on{flex-wrap:nowrap}
+@media (max-width:820px){.under.on{flex-wrap:wrap}}
+.under.on .tabs{display:flex;animation:drop .2s cubic-bezier(.2,.8,.2,1)}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.tab{border:0;border-radius:0;background:color-mix(in srgb,var(--ink) 9%,var(--paper));color:var(--ink);padding:11px 26px 12px;font-size:14px;font-weight:500;line-height:1.2;white-space:nowrap;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,14px 100%);transition:background .12s}
+.tab:hover{background:color-mix(in srgb,var(--ink) 17%,var(--paper))}
+.tab.sel{background:var(--ink);color:var(--paper)}
+.arc{display:grid;justify-content:center;gap:22px 14px;margin-top:22px;padding-bottom:40px;width:min(1100px,calc(100vw - 32px));margin-left:calc(50% - min(1100px,calc(100vw - 32px)) / 2)}
+.card{--y:0px;--r:0deg;position:relative;height:150px;text-align:left;border:1px solid var(--rule);background:var(--sheet);border-radius:14px;box-shadow:var(--shadow);padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px;overflow:hidden;transform:translateY(var(--y)) rotate(var(--r));transition:transform .18s,border-color .15s;animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.card:hover{transform:translateY(calc(var(--y) - 6px)) rotate(var(--r));border-color:var(--ink-3)}
+@keyframes rise{from{opacity:0;transform:translateY(calc(var(--y) - 34px)) scale(.92)}to{opacity:1;transform:translateY(var(--y)) rotate(var(--r))}}
+.card .no{font-size:11px;font-weight:600;color:var(--ink-3)}
+.card .ct{font-family:var(--serif);font-size:18.5px;line-height:1.22;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card.join{background:color-mix(in srgb,var(--accent-soft) 60%,var(--sheet));border-color:color-mix(in srgb,var(--accent) 38%,var(--rule))}
+.card .stripe{position:absolute;left:0;right:0;top:0;height:3px;background:var(--b)}
+.card .tag{align-self:flex-start;margin-top:auto}
+.card.seen .no::after{content:", opened";font-weight:400}
+.panel{margin-top:22px;padding-top:18px;border-top:1px solid var(--rule)}
+.panel .pl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ink-3);margin-bottom:8px;display:flex;justify-content:space-between}
+.panel .pl button{border:0;background:none;color:var(--ink-3);font-size:12px;text-transform:none;letter-spacing:0;font-weight:400;padding:0}
+.panel .pl button:hover{color:var(--ink)}
+.body p{margin:0 0 12px;max-width:64ch;text-wrap:pretty}
+.body ul{margin:0 0 12px;padding-left:20px;max-width:64ch}
+.body li{margin:0 0 4px}
+.body strong{font-weight:600}
+blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--accent);background:var(--paper);border-radius:0 10px 10px 0;font-family:var(--serif);font-size:18px;line-height:1.45}
+blockquote cite{display:block;margin-top:6px;font-family:var(--sans);font-style:normal;font-size:12px;color:var(--ink-3)}
+.example{font-size:15px;color:var(--ink-2);max-width:64ch}
+.panel .go{margin-top:6px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:14px}
+.panel .go:hover{border-color:var(--ink-3)}
+
+/* hover card */
+#hc{position:fixed;z-index:80;width:300px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;box-shadow:0 14px 44px rgba(30,20,5,.18);padding:14px 16px 13px;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s;overflow:hidden}
+#hc.on{opacity:1;transform:none}
+#hc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--b,var(--accent))}
+#hc .ht{font-family:var(--serif);font-size:19px;line-height:1.2;font-weight:500;margin:8px 0 6px}
+#hc .hl{font-family:var(--serif);font-style:italic;color:var(--ink-2);font-size:15.5px;line-height:1.38}
+#hc .hm{margin-top:11px;font-size:12px;color:var(--ink-3);display:flex;gap:12px}
+
+/* metro map */
+.mapov{position:fixed;inset:0;z-index:50;background:var(--paper);display:none;flex-direction:column}
+.mapov.on{display:flex;animation:fade .2s ease}
+.maphead{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.maphead h3{font-family:var(--serif);font-weight:500;font-size:20px;margin:0}
+.lines{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);flex:1}
+.lines span{display:flex;align-items:center;gap:6px}
+.lines i{display:block;width:18px;height:4px;border-radius:2px}
+.close{border:1px solid var(--rule);background:var(--sheet);border-radius:8px;padding:5px 12px;font-size:13px}
+.mapscroll{flex:1;overflow:auto}
+.mapscroll svg{display:block}
+.mapscroll text{font-family:var(--sans);font-size:12.5px;fill:var(--ink-2);paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+.st{cursor:pointer}
+.st:hover text{fill:var(--ink)}
+.st.seen text{fill:var(--ink)}
+.st.here text{font-weight:600;fill:var(--ink)}
+.st .ring{fill:none;stroke:var(--accent);stroke-width:2;opacity:.6;animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{from{transform:scale(1);opacity:.7}to{transform:scale(2.2);opacity:0}}
+
+.askbtn{position:fixed;left:16px;bottom:16px;z-index:45;border:0;border-radius:3px;background:var(--ink);color:var(--paper);padding:10px 18px;font-size:14px;font-weight:500;box-shadow:var(--shadow)}
+.askbtn:hover{opacity:.9}
+.askp{position:fixed;left:16px;bottom:64px;z-index:46;width:min(420px,calc(100vw - 32px));height:min(72vh,600px);background:var(--sheet);border:1px solid var(--rule);border-radius:14px;box-shadow:0 14px 44px rgba(30,20,5,.18);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .15s,transform .15s}
+.askp.on{opacity:1;transform:none;pointer-events:auto}
+.askp header{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--rule)}
+.askp header div{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.askp header b{font-family:var(--serif);font-weight:500;font-size:17px}
+.askp header span{font-size:12px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.askx{border:0;background:none;font-size:22px;color:var(--ink-3);width:32px;height:32px;border-radius:8px}
+.askx:hover{background:var(--paper);color:var(--ink)}
+.msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.msgs .empty{color:var(--ink-3);font-size:14px}
+.msg.user{align-self:flex-end;max-width:85%;background:var(--paper);border:1px solid var(--rule);border-radius:12px 12px 2px 12px;padding:8px 12px}
+.msg.ai p{margin:0 0 10px}.msg.ai p:last-child{margin:0}.msg.ai ul{margin:0 0 10px;padding-left:20px}
+.msg.err{color:var(--accent);font-size:14px}
+.msg.ai.wait::after{content:"…";color:var(--ink-3)}
+#askForm{display:flex;gap:8px;padding:10px;border-top:1px solid var(--rule)}
+#askIn{flex:1;resize:none;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);padding:8px 10px;font:inherit;font-size:15px}
+#askSend{border:0;border-radius:3px;background:var(--ink);color:var(--paper);padding:0 16px;font-size:14px}
+#askSend[disabled]{opacity:.4}
+.toast{position:fixed;left:50%;top:72px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;z-index:90;pointer-events:none}
+.toast.on{opacity:1}
+
+/* motion */
+@keyframes zin{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes zout{from{opacity:0;transform:scale(1.2)}to{opacity:1;transform:none}}
+@keyframes shrink{from{transform:scale(2.05);opacity:.4}to{transform:none;opacity:1}}
+@keyframes grow{from{transform:scale(.5);opacity:.3}to{transform:none;opacity:1}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes sl{from{opacity:0;transform:translateX(var(--dx,30px))}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.a-in{animation:zin .42s cubic-bezier(.2,.8,.2,1)}
+.a-out{animation:zout .36s cubic-bezier(.2,.8,.2,1)}
+.a-side{animation:sl .3s cubic-bezier(.2,.8,.2,1)}
+.a-fade{animation:fade .3s ease}
+.a-shrink{animation:shrink .45s cubic-bezier(.2,.8,.2,1)}
+.a-grow{animation:grow .4s cubic-bezier(.2,.8,.2,1);transform-origin:0 0}
+.panel{animation:fade .25s ease}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.01ms!important}}
+
+@media (max-width:560px){
+  .sheet{padding:34px 20px 24px;border-radius:14px}
+  .depthbar button{width:16px}
+  .arc{gap:12px;margin-top:18px}
+  .card{height:auto;min-height:112px;padding:14px 14px 12px}
+  .card .ct{font-size:17px}
+  .card .tag{white-space:nowrap;font-size:10px;padding-left:8px;padding-right:8px}
+  .maphead{padding:10px 16px;gap:8px 12px}
+  .maphead h3{flex:1}
+  .lines{order:3;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding-bottom:2px}
+  .lines::-webkit-scrollbar{display:none}
+  .lines span{flex:none}
+  .askbtn{left:16px;bottom:calc(16px + env(safe-area-inset-bottom))}
+}
+@media (hover:none){
+  .close .esc{display:none}
+  button,.card,.tab{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  .card:hover{transform:translateY(var(--y)) rotate(var(--r));border-color:var(--rule)}
+}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <div class="brand"><b id="bookTitle"></b><span id="bookAuthor"></span></div>
+  <nav class="depthbar" id="depthbar" aria-label="Depth"></nav>
+</div></div>
+
+<div class="wrap">
+  <nav class="crumbs" id="crumbs" aria-label="Where you are"></nav>
+  <main id="stage"></main>
+</div>
+
+<div class="mapov" id="mapov" role="dialog" aria-label="Map">
+  <div class="maphead">
+    <h3>Map</h3>
+    <div class="lines" id="lines"></div>
+    <button class="close" id="closeMap">Close <span class="esc" style="color:var(--ink-3)">esc</span></button>
+  </div>
+  <div class="mapscroll" id="mapscroll"></div>
+</div>
+
+<button class="askbtn" id="askBtn" data-act="ask">Ask AI</button>
+<section class="askp" id="askp" aria-label="Ask AI">
+  <header><div><b>Ask AI</b><span>at <i id="askWhere"></i></span></div><button class="askx" data-act="askclose" aria-label="Close">×</button></header>
+  <div class="msgs" id="msgs"></div>
+  <form id="askForm"><textarea id="askIn" rows="2" placeholder="What doesn't click?"></textarea><button type="submit" id="askSend">Send</button></form>
+</section>
+<div id="hc"></div>
+<div class="toast" id="toast"></div>
+
+<script src="../.ask-key.js"></script>
+<script>
+/* The map, injected by build.py: { slug, title, author, kind, source: {label, url}, sources: [{label, url, author}], tree }.
+   Old zoom-book book.json files have the same shape. */
+const BOOK = {"slug": "human-scale-development", "title": "Human Scale Development", "author": "Manfred Max-Neef", "source": {"label": "Development Dialogue 1989:1, Dag Hammarskjöld Foundation. Page numbers are that issue's. Tables 1, 3, 4, 5 are images in the PDF and are paraphrased.", "url": "https://www.daghammarskjold.se/wp-content/uploads/1989/05/89_1.pdf"}, "tree": {"t": "Development is about people, not objects", "l": "Judge a society by how well its people can live, not by how much stuff it makes.", "b": "This is the one sentence the whole book hangs from. The authors call it the basic postulate.\n\nAccept it and a question falls out: how do you tell whether one way of developing is better than another? GNP measures objects. They want a measure of people. Their answer: the best development is the one that most improves people's quality of life. And quality of life depends on how well people can meet their fundamental human needs.\n\nSo now you need to know what those needs are, and who decides. The rest of the book works that out, and works out how to build a society around the answer.", "q": "Development is about people and not about objects. This is the basic postulate of Human Scale Development.", "p": 19, "c": [{"t": "Why they wrote it: a continent that had stopped dreaming", "l": "Two big economic recipes had failed, and people were too stuck to try anything new.", "k": "context", "b": "Written in 1985–86 by a team led by Manfred Max-Neef in Chile, in the middle of Latin America's debt crisis. Economists, sociologists, psychiatrists, philosophers and others, working across disciplines on purpose.\n\nThe crisis wasn't only economic. It was political, social and cultural all at once, adding up to more than the sum of its parts. And the deepest part, they say, was a *crisis of Utopia*: people had lost the ability to imagine anything different. They had become \"drowsy managers\" of a crisis they felt they couldn't solve.", "q": "its most serious manifestation seems to lie in the fact that we are losing, if we have not lost already, our capacity to dream.", "p": 8, "c": [{"t": "The pendulum", "l": "For forty years policy swung between two schools, and neither worked.", "b": "**Developmentalism** (the 1950s–60s, led by the UN's Economic Commission for Latin America) was full of ideas. It built institutions, industry and planning agencies. It failed because it couldn't control money imbalances, it concentrated resources, and it only looked at the economy.\n\n**Neo-liberal monetarism** came next. In Latin America it was applied as a rigid recipe, usually by dictatorships, and the social damage was held down by repression. It left \"a tremendous void\", whatever the growth figures said.\n\nThe swing: expansion, then money imbalances, then austerity, then high social costs, then expansion again.", "q": "If developmentalism was a generator of thought, monetarism has been a concocter of prescriptions", "p": 10}, {"t": "What both got wrong", "l": "Both treated growth as the point and concentration as the engine.", "b": "For the neo-liberals growth was an end in itself, and concentrating wealth in a few hands was natural. For the developmentalists growth would bring development; they saw its limits but didn't control it. Both thought like machines.\n\nThe proof it missed people: incomes more than doubled in twenty-five years, and exports multiplied. Over the same years poverty grew, more than a third of working people were unemployed or underemployed, and the foreign debt became unpayable. The economy grew. People didn't get better off.", "q": "Both have been affected by mechanistic tendencies and have generated economies based on concentration.", "p": 11}, {"t": "Models that blame reality", "l": "Planners design the fix before they find the problem, then blame reality when it fails.", "b": "A short, angry passage. Leaders quote dead heroes but ignore the people who actually grow the corn. Technocrats defend their models with the models themselves. Programmes try to \"raise awareness\" in people who already know exactly why they suffer. We confuse law with justice, rules with efficiency, charity with generosity, and \"participation\" with favours handed down from the top.", "q": "We seek the justification of the models in the models themselves, so that when the solutions fail, it is not due to a failure of the model, but due to snares set up by reality.", "p": 16}, {"t": "So: aim at needs, build self-reliance", "l": "The two failures point straight at the two pillars.", "k": "join", "b": "The logic is simple. If the old schools couldn't meet people's needs, aim directly at needs. If growth can't come from exports or foreign money, it has to come from greater self-reliance.\n\nAnd they offer it as an option, not a solution: \"In this document, we share our revitalized capacity to dream.\"", "q": "If the two schools of economic thought which have prevailed in the Latin American setting have not been able to satisfy the legitimate needs of the Latin American masses, a new perspective is called for which aims at an adequate satisfaction of human needs.", "p": 12}]}, {"t": "Meet fundamental human needs", "l": "Needs are few and the same everywhere. What changes is how we meet them.", "b": "The first pillar, and the part of the book most people know.\n\nThe key move is a distinction most writing on needs skips: a **need** is not the same as a **satisfier**. Food isn't a need. It's a satisfier of the need for subsistence. Education isn't a need; it's a satisfier of understanding.\n\nOnce you split them, the usual beliefs fall apart: that needs are infinite, always changing, different in every culture and every era. Those things are true of satisfiers. They aren't true of needs.\n\nThen the book adds a third layer underneath: **economic goods**, the objects. So: needs, satisfiers, goods.", "q": "A prevalent shortcoming in the existing literature and discussions about human needs is that the fundamental difference between needs and satisfiers of those needs is either not made explicit or is overlooked altogether.", "p": 19, "e": "Hunger is the need (subsistence). A home-cooked meal, a canteen and a food parcel are three satisfiers. The pan, the stove and the rice are goods.", "c": [{"t": "Needs: few, finite, the same everywhere", "l": "Nine needs, felt by every human in every era.", "b": "Two bold claims, the book's second and third postulates:\n\n- Fundamental human needs are **finite, few and classifiable**.\n- They are **the same in all cultures and all historical periods**.\n\nA monk and a big spender have the same needs. They choose very different satisfiers.", "q": "Fundamental human needs (such as those contained in the system proposed) are the same in all cultures and in all historical periods. What changes, both over time and through cultures, is the way or the means by which the needs are satisfied.", "p": 20, "c": [{"t": "A need is a lack and a pull", "l": "Every need is something missing and also something that moves you.", "b": "Usually \"need\" means lack: something missing that you feel sharply. The book says that's only half of it.\n\nA need also engages, motivates and mobilizes people. So it's a *potential* too, and it can become a resource. The need to participate is a potential for participation. The need for affection is a potential for affection.", "q": "The very essence of human beings is expressed palpably through needs in their twofold character: as deprivation and as potential.", "p": 26, "e": "Loneliness is a lack. It's also what gets you to text someone. One need, two faces.", "c": [{"t": "Poverties, not poverty", "l": "Any need that goes unmet is its own kind of poverty.", "b": "Normally \"poor\" means below an income line. That's purely about money.\n\nThe book says we should talk about *poverties*, plural:\n- of **subsistence**: not enough income, food, shelter\n- of **protection**: bad health systems, violence, the arms race\n- of **affection**: authoritarianism, oppression, exploiting nature\n- of **understanding**: poor education\n- of **participation**: shutting out women, children, minorities\n- of **identity**: alien values imposed on local cultures, forced migration, exile\n\nSo you can be rich and still poor in affection, or comfortable and poor in participation.", "q": "any fundamental human need that is not adequately satisfied, reveals a human poverty.", "p": 21}, {"t": "Every poverty breeds a pathology", "l": "Unmet needs make people sick, and now whole societies.", "b": "\"But poverties are not only poverties,\" they write. Each one generates a sickness, and they call this \"the crux of our discourse\".\n\nWe have treatments for individuals and small groups. We have almost nothing for the collective sicknesses now spreading.", "q": "Any fundamental human need not adequately satisfied generates a pathology.", "p": 24, "c": [{"t": "Unemployment rewires a whole life", "l": "Losing work doesn't only hit income. It knocks over every need.", "b": "Long-term unemployment goes in four phases: shock, optimism, pessimism, fatalism. It ends in apathy and the lowest self-esteem.\n\nAnd it spreads through the system of needs. Money trouble makes you feel unprotected. Family strain and guilt damage affection. Not taking part leads to isolation. Falling self-esteem becomes a crisis of identity.\n\nScale that up to a third of a workforce and it's a *collective* pathology of frustration. No economic fix alone can cure it.", "p": 22}, {"t": "Fear is political", "l": "Debt, hyperinflation and political lies spread sickness through whole populations.", "b": "The other collective pathologies the book names:\n- **Debt:** the banks stay sound \"at the expense of the health and well-being of Third World peoples\".\n- **Hyperinflation:** a currency nobody trusts wears away people's faith in their country and their future. It feeds on itself.\n- **Fear**, from four sources: euphemisms (words that no longer match facts, so people stop understanding and go cynical or numb), violence, isolation and exile, and life plans crushed by political intolerance.", "q": "Words no longer fit with facts.", "p": 24}, {"t": "Don't heal a person and send them back into a sick world", "l": "If the sickness is collective, the treatment has to be too.", "k": "join", "b": "This is how the two halves combine. Unmet needs make individuals sick, and the causes are economic and political. So treating individuals alone is pointless.\n\nThat's why the book insists on working across disciplines. Bad health often comes from bad politics and bad economics. If an economist's policy affects the whole of society, they can't say they only care about the economy. That would dodge responsibility for the results.\n\n\"There is no longer any beautiful specific problem.\"", "q": "There is no sense in healing an individual who is then expected to go back and live in a sick environment.", "p": 25}]}, {"t": "So: live needs, don't tick them off", "l": "Needs never get finished. You keep living them.", "k": "join", "b": "Put lack and pull together and a need is always in motion, never done. \"Satisfied\" sounds like a box ticked once.\n\nSo the book prefers *realizing*, *experiencing* or *actualizing* needs, over time and in different places. Seeing people this way also stops you reducing anyone to a bundle of things they lack.", "q": "it may be better to speak of realizing, experiencing or actualizing needs, through time and space.", "p": 26, "e": "You don't complete affection on Sunday and coast through the week."}]}, {"t": "A system, not a ladder", "l": "No need outranks another, and they all run at once.", "b": "This is the big break from Maslow's pyramid. There's no fixed order where you finish one level before the next starts to matter. The only exception is staying alive.\n\nInstead the needs behave like a system: they happen at the same time, they complement each other, and they trade off.", "q": "With the sole exception of the need of subsistence, that is, to remain alive, no hierarchies exist within the system. On the contrary, simultaneities, complementarities and trade-offs are characteristics of the process of needs satisfaction.", "p": 19, "c": [{"t": "No fixed order", "l": "One act can meet several needs at once.", "b": "There's no one-to-one link between needs and satisfiers. One satisfier can meet several needs, and one need may take several satisfiers. Even those links shift with time, place and circumstance.\n\nThe book's example: a mother breastfeeding meets her baby's needs for subsistence, protection, affection and identity all at once. Feed the baby \"in a more mechanical fashion\" and you only reach some of them.", "q": "There is no one-to-one correspondence between needs and satisfiers.", "p": 20}, {"t": "Except below a threshold", "l": "Starve any need badly enough and it blocks out everything else.", "b": "The book admits a limit. Below a certain point, called the pre-systemic threshold, the lack is so severe that the urge to meet that one need overpowers everything.\n\nSubsistence is the obvious case: a starving person has one drive. But it isn't only subsistence. Total lack of affection, or the loss of identity, can push people to destroy themselves.", "q": "A pre-systemic threshold must be recognized, below which the feeling of a certain deprivation may be so severe, that the urge to satisfy the given need may paralyse and overshadow any other impulse or alternative.", "p": 44}, {"t": "Ladder or system: the choice sets the whole style", "l": "How you picture needs decides what kind of development you get.", "k": "join", "b": "This is where \"no hierarchy\" stops being theory. Which picture a government holds decides its whole strategy.", "q": "Whether to follow the assumptions of linearity or the systemic assumptions is such an important choice that it will determine the resulting style of development.", "p": 44, "c": [{"t": "If you think ladder", "l": "Fix subsistence first, and the poor stay poor.", "b": "- Priorities follow the poverty of subsistence.\n- The tools are welfare programmes.\n- Needs are seen only as lacks.\n- The satisfiers on offer are singular ones that meet one need each.\n- Accumulation goes ahead whatever happens to people.\n\nThe paradox: people become more dependent on satisfiers delivered from outside, so the poor stay poor. It's a vicious circle (the book uses Myrdal's term, circular cumulative causation).", "p": 44}, {"t": "If you think system", "l": "Grow satisfiers that meet many needs, from within.", "b": "The strategy favours **synergic** satisfiers (meeting several needs at once) that are **endogenous** (generated by people themselves). Needs count as lacks *and* potentials. That's what breaks the vicious circle of poverty.", "p": 44}, {"t": "Efficiency, rethought", "l": "Squeezing out productivity is less efficient than it looks.", "b": "Usual efficiency means maximum productivity and profit, the newest technology, the fastest growth, catching up with rich countries' lifestyles.\n\nThe book's point: chasing productivity over-stresses subsistence and sacrifices the other needs, until it threatens subsistence itself. And copying rich countries makes little sense. There's no evidence their people live their needs in an integrated way, and abundance hasn't cured alienation.\n\nEconomic growth isn't excluded. It just stops being the measure.", "p": 45}, {"t": "Needs are the engine, not the finish line", "l": "Meet needs from day one, and meeting them drives the development.", "k": "join", "b": "This is how the three combine. Usually development is a destination: suffer now, arrive later. Here the aims become part of the process itself. Needs are realized from the start and all the way through, and that is what powers the development.\n\nIt only works if the strategy keeps generating synergic satisfiers.", "q": "fundamental human needs can and must be realized from the outset and throughout the entire process of development. In this manner the realization of needs becomes, instead of a goal, the motor of development itself.", "p": 45, "e": "The chapter's last line: development that combines synergy with efficiency \"may not be enough to fully attain that which is desired, but it is surely sufficient to prevent people from perceiving that which is not desired as unavoidable.\""}]}]}, {"t": "The matrix: 9 needs × 4 ways", "l": "Cross nine needs with four verbs and you get 36 boxes that hold every way a need can be met.", "b": "Needs can be sorted many ways. The book uses two at once and crosses them in a grid:\n- nine **axiological** needs (about values): subsistence, protection, affection, understanding, participation, idleness, creation, identity, freedom\n- four **existential** categories (about existing): being, having, doing, interacting\n\nEach of the 36 cells holds satisfiers. In the 1989 edition this is Table 1, page 33.", "q": "This matrix is neither normative nor conclusive. It merely gives an example of possible types of satisfiers.", "p": 32, "c": [{"t": "Nine needs", "l": "Subsistence, protection, affection, understanding, participation, idleness, creation, identity, freedom.", "b": "The rows of the matrix. Open any one to see its row, the four ways of living that need.\n\nTranscendence is missing on purpose. They don't think it's universal *yet*.", "c": [{"t": "Subsistence", "l": "Staying alive and well.", "b": "- **Being:** physical health, mental health, balance, a sense of humour, adaptability.\n- **Having:** food, shelter, work.\n- **Doing:** feed, procreate, rest, work.\n- **Interacting:** a living environment, a social setting.\n\nMental health sits here, not somewhere softer. Subsistence is the one need the book allows to come first, and only when it's badly unmet."}, {"t": "Protection", "l": "Being safe, and cared for when things go wrong.", "b": "- **Being:** care, adaptability, autonomy, balance, solidarity.\n- **Having:** insurance, savings, social security, health systems, rights, family, work.\n- **Doing:** cooperate, prevent, plan, take care of, cure, help.\n- **Interacting:** living space, social environment, a home.\n\nWatch this one. Most of the book's destroyers (arms race, censorship, authoritarianism) are sold as protection. Fear makes people accept satisfiers that wreck their other needs."}, {"t": "Affection", "l": "Loving and being loved.", "b": "- **Being:** self-esteem, solidarity, respect, tolerance, generosity, receptiveness, passion, a sense of humour.\n- **Having:** friendships, family, partnerships, relationships with nature.\n- **Doing:** make love, caress, express emotions, share, take care of, cultivate, appreciate.\n- **Interacting:** privacy, intimacy, home, spaces of togetherness."}, {"t": "Understanding", "l": "Making sense of things.", "b": "- **Being:** critical conscience, receptiveness, curiosity, astonishment, discipline, intuition, rationality.\n- **Having:** literature, teachers, method, educational and communication policies.\n- **Doing:** investigate, study, experiment, educate, analyse, meditate.\n- **Interacting:** settings of formative interaction: schools, universities, groups, communities, family.\n\nThe book uses this row as its example of goods: the *doing* of understanding (studying, experimenting) gives rise to books, lab tools, computers. The goods power the doing."}, {"t": "Participation", "l": "Taking part, having a say.", "b": "- **Being:** adaptability, receptiveness, solidarity, willingness, determination, dedication, respect, passion.\n- **Having:** rights, responsibilities, duties, privileges, work.\n- **Doing:** join, cooperate, propose, share, dissent, obey, interact, agree, express opinions.\n- **Interacting:** settings of participation: parties, associations, churches, communities, neighbourhoods, family.\n\nNote that *dissent* and *obey* are both here. Participation isn't just agreeing."}, {"t": "Idleness", "l": "Rest, play, letting the mind wander. Not laziness.", "b": "- **Being:** curiosity, receptiveness, imagination, recklessness, a sense of humour, tranquility, sensuality.\n- **Having:** games, spectacles, clubs, parties, peace of mind.\n- **Doing:** daydream, brood, dream, recall old times, give way to fantasies, remember, relax, have fun, play.\n- **Interacting:** privacy, intimacy, spaces of closeness, free time, surroundings, landscapes.\n\nThe 1989 English text says *Idleness*; later editions say *Leisure*. The authors chose the stronger word on purpose.", "q": "idleness and creation seem to be inseparable if the former is understood as 'the state of mind and spirit that is inviting to the muses'. … In any case, idleness is not laziness.", "p": 20}, {"t": "Creation", "l": "Making things that didn't exist before.", "b": "- **Being:** passion, determination, intuition, imagination, boldness, rationality, autonomy, inventiveness, curiosity.\n- **Having:** abilities, skills, method, work.\n- **Doing:** work, invent, build, design, compose, interpret.\n- **Interacting:** productive and feedback settings: workshops, cultural groups, audiences, spaces for expression, free time."}, {"t": "Identity", "l": "Knowing who you are and where you belong.", "b": "- **Being:** a sense of belonging, consistency, differentiation, self-esteem, assertiveness.\n- **Having:** symbols, language, religion, habits, customs, reference groups, sexuality, values, norms, historical memory, work.\n- **Doing:** commit oneself, integrate oneself, confront, decide, get to know oneself, recognise oneself, actualise oneself, grow.\n- **Interacting:** social rhythms, everyday settings, settings one belongs to, stages of maturing.\n\nThe book thinks identity showed up later in human evolution than the first seven."}, {"t": "Freedom", "l": "Choosing for yourself.", "b": "- **Being:** autonomy, self-esteem, determination, passion, assertiveness, open-mindedness, boldness, rebelliousness, tolerance.\n- **Having:** equal rights.\n- **Doing:** dissent, choose, be different, run risks, develop awareness, commit oneself, disobey.\n- **Interacting:** freedom in time and space.\n\nThe youngest need, the book guesses: it appeared \"at a much later date\" than identity."}, {"t": "Needs have an age", "l": "They change only as fast as evolution does.", "k": "join", "b": "What makes the nine one set: they all move on evolution's clock, not history's.\n\nThe book's guess: subsistence, protection, affection, understanding, participation, idleness and creation have been with us since *homo habilis*. Identity came later. Freedom came much later. Transcendence may become universal in the future.\n\nSo needs aren't frozen. They're \"entwined with the evolution of the species\", which means they change very slowly. Next to the speed of history and fashion, that's close enough to constant.", "q": "It seems legitimate, then, to assume that fundamental human needs change with the pace of human evolution. That is to say, at a very slow rate.", "p": 29}]}, {"t": "Four verbs", "l": "Being, having, doing, interacting: what I am, what I have, what I do, where I am.", "b": "The columns. In Spanish they're four verbs: *ser, tener, hacer, estar*. Spanish has two verbs for \"to be\": *ser* is what you are, *estar* is where and how you are.\n\n- **Being:** qualities of a person or group, written as nouns (curiosity, solidarity).\n- **Having:** institutions, norms, mechanisms, tools \"not in a material sense\", laws.\n- **Doing:** actions, alone or together, written as verbs (study, share).\n- **Interacting:** places and times, the settings (a library, free time).", "q": "It stands for the Spanish ESTAR or the German BEFINDEN, in the sense of time and space. Since there is no corresponding word in English, INTERACTING was chosen 'a faut de mieux'.", "p": 33, "e": "Understanding on an evening: curious about how bridges stand up (being), a good book on structures (having), sketching a truss (doing), a quiet evening with nothing booked (interacting)."}, {"t": "Five tests for a good list", "l": "Why these needs and not others? They set themselves rules.", "b": "Any list of needs looks arbitrary, so they made theirs pass five tests:\n- **Understandable:** you recognise each need as your own.\n- **Broad but specific:** few, simply named, yet covering every fundamental felt need.\n- **Operational:** any satisfier you can think of meets at least one of them.\n- **Critical:** it shows needs with no good satisfier, and satisfiers that block needs.\n- **Propositional:** it pushes you toward better satisfiers, ones that meet several needs.\n\nAnd they call it provisional, open to change as new evidence comes in.", "p": 31}, {"t": "The matrix is a mirror, not a rulebook", "l": "It's meant to be filled in by a group, about itself.", "k": "join", "b": "Here the rows and columns turn into a tool. The examples in the cells are only examples. The real use is a group sitting down and filling the grid for their own community, first with what's hurting them, later with what they want.\n\nThe book's 1989 English edition added a whole chapter on how to run it, because by then it had been used with many groups.", "q": "this matrix of satisfiers, if completed by individuals or groups from diverse cultures and in different historical moments, might vary considerably.", "p": 32, "c": [{"t": "First, fill it with what's destroying you", "l": "A two-day workshop that maps a community's destroyers.", "b": "- 50 people in five groups of 10 (\"an optimal size\").\n- Each group gets 36 sticky pads, one per cell.\n- Two hours per column, Being first. Everything entered has to come out of group discussion.\n- Overnight, volunteers merge the five matrices into one big chart.\n- Next morning the chart is cut with scissors into nine strips, one per need. Each group picks the heaviest destroyer in each cell, by consensus.\n- In plenary, repeats are merged and the list is pruned. What's left are the deepest problems.", "p": 40}, {"t": "Bogotá: fear under the violence", "l": "The workshop found a different disease from the obvious one.", "b": "In 1987, 50 senior academics in Colombia ran the exercise. Their final list: aggressiveness, indifference, obedience, censorship, acceptance, apathy, dependence, alienation, inner neutrality, uprooting, ideological manipulation, repressive institutions.\n\nDescribe Colombia and you'd say: violence. Explain it and you'd list the armed groups. But this list points under the violence, at **fear**. Whether fear causes the violence or comes from it is hard to say. Treat only the violence and you may be treating the wrong disease, and the patient gets worse.", "q": "what appears to be probable, is that the 'disease' the patient is suffering from is fear.", "p": 42}, {"t": "Then fill it with your utopia", "l": "A month later, map what you want, and build bridges.", "b": "Same process, opposite question: the matrix of the community's Utopia, at least a month after the first.\n\nThe two lists let people design \"bridges\" from where they are to where they want to be. Each bridge is a new satisfier, and the group checks it: does it come from us or from outside? Does it meet one need, several, or wreck some?", "p": 43}, {"t": "Describe, explain, understand", "l": "The method isn't only a way to see. Doing it together is itself a synergic satisfier.", "k": "join", "b": "Why the steps belong together: describing and explaining are what experts do from outside. Understanding takes a step further, and people only get there by doing the analysis about themselves.\n\nSo the exercise does two jobs. It finds a local strategy, and it's an educational, creative, participatory experience in itself. Understanding, participation, creation and identity all get met while you fill in the grid.", "q": "We know how to describe, and we have learned how to explain. However, what we often overlook is the fact that describing and explaining do not amount to understanding.", "p": 40}]}]}, {"t": "Put together: a small, fixed, living system", "l": "A handful of needs, always running, always both lack and pull, that you can map.", "k": "join", "b": "How the three ideas combine into the claim that needs are universal. Lack-and-pull says what a need *is*. System says how needs *behave*. Matrix gives you a way to *see* them.\n\nTogether they make policy possible. If needs were infinite and always shifting, there'd be nothing to build on. With a fixed few, you can ask of any person or society: which of the nine are starved, and by what?\n\nThey're honest that this can't be proven absolutely; there isn't enough evidence. Their argument is simpler: people everywhere want to meet their needs.", "q": "there is nothing that prevents us from speaking of their socio-universal character because people everywhere want to satisfy their needs.", "p": 29}]}, {"t": "Satisfiers: how needs get met", "l": "Not things. Ways of being, having, doing and interacting. This is the layer culture changes.", "b": "A satisfier is anything that helps a need get lived. It isn't the goods you can buy. It can be a form of organization, a political structure, a social practice, a value, a norm, a space, a habit, an attitude.\n\nFood can satisfy protection; so can a family structure. A political order can satisfy participation. The same satisfier can serve different needs in different cultures and eras.", "q": "Satisfiers may include, among other things, forms of organization, political structures, social practices, subjective conditions, values and norms, spaces, contexts, modes, types of behaviour and attitudes", "p": 27, "c": [{"t": "Culture is a choice of satisfiers", "l": "Cultures don't differ in their needs. They differ in how they meet them.", "b": "Every economic, social and political system meets the same needs differently, by generating (or not generating) different satisfiers.\n\nOne of the things that *defines* a culture is its choice of satisfiers. Cultural change is, among other things, dropping old satisfiers and taking up new ones.", "q": "What is culturally determined are not the fundamental human needs, but the satisfiers for those needs.", "p": 21}, {"t": "The subjective is universal", "l": "How you live your needs is subjective. That doesn't make it arbitrary.", "b": "How we experience our needs, and so the quality of our lives, is in the end subjective. Positivist science hears \"subjective\" and thinks \"particular, can't be studied\".\n\nThe book disagrees. Everyone has needs, so subjectivity is *social*. You can study it and make judgements about it.\n\nEconomics dodges this by talking about **preferences** instead of needs. Preferences are personal, so they're no threat to the market. Needs are universal, and they make the machine-like approach useless.", "q": "the notion of preferences is used to avoid the issue of needs.", "p": 28}, {"t": "Five kinds of satisfier", "l": "Some meet many needs, some meet one, some fake it, some wreck others.", "b": "To judge satisfiers you need to sort them. The book offers five types, from worst to best. They're the most practical tool in the book.", "p": 33, "c": [{"t": "Destroyers", "l": "Sold as meeting a need. They kill it, and others with it.", "b": "Also called violators. They're paradoxical: used to meet one need, they wipe out the chance of meeting it, and damage other needs too.\n\nThey cluster around **protection**, because an unmet need for protection feels like fear, and fear makes people accept terrible things. And they are always **imposed**.\n\nFrom Table 2, each supposedly for protection:\n- arms race\n- exile\n- national security doctrine\n- censorship\n- bureaucracy\n- authoritarianism", "q": "The special attribute of these violators is that they are invariably imposed on people.", "p": 34}, {"t": "Pseudo-satisfiers", "l": "Give a false feeling of meeting a need.", "b": "Less aggressive than destroyers, but over time they can cancel out the very need they claim to meet. Their hallmark: they're **induced**, by propaganda, advertising and other persuasion.\n\nExamples from the book's Table 3 (paraphrased; the table is an image in the PDF): mechanistic medicine, \"a pill for every ill\" (protection); status symbols (identity); indoctrination (understanding); fashions and fads (identity); aggregate economic indicators (understanding); charity (subsistence); formal democracy (participation).", "q": "Their main attribute is that they are generally induced through propaganda, advertising or other means of persuasion.", "p": 34, "e": "Likes standing in for being seen. A feed standing in for keeping up with friends."}, {"t": "Inhibiting satisfiers", "l": "Over-meet one need and squeeze out others.", "b": "They usually *over*-satisfy one need, which makes others hard to meet. Most come from deep-rooted **customs, habits and rituals**.\n\nExamples from Table 4 (paraphrased): paternalism (meets protection, inhibits understanding, participation, freedom, identity); an overprotective family; the authoritarian classroom; commercial television (leisure); obsessive economic competitiveness (freedom).", "q": "Inhibiting satisfiers are those that generally over-satisfy a given need, therefore, seriously curtailing the possibility of satisfying other needs.", "p": 34, "e": "Autoplay: plenty of idleness, and it eats your sleep, your evening plans and your sense of choosing."}, {"t": "Singular satisfiers", "l": "Meet one need. Neutral to the rest.", "b": "They do one job and leave the other needs alone. They're typical of aid, welfare and development programmes, and they're **institutionalized**: they come from the state, business, or NGOs.\n\nExamples from Table 5 (paraphrased): food programmes (subsistence); insurance (protection); professional armies (protection); voting (participation); spectator sports (leisure); nationality (identity); guided tours (leisure); gifts (affection).", "q": "They are characteristic of plans and programmes of assistance, cooperation and development.", "p": 36}, {"t": "Synergic satisfiers", "l": "Meet one need and feed others at the same time.", "b": "The goal. They meet a given need and at the same time stimulate others. Their shared trait: they're **anti-authoritarian**, a reversal of values like competition and coercion.\n\nFrom Table 6:\n- breastfeeding: subsistence, plus protection, affection, identity\n- self-managed production: subsistence, plus understanding, participation, creation, identity, freedom\n- popular education: understanding, plus protection, participation, creation, identity, freedom\n- democratic community organizations, direct democracy: participation\n- barefoot medicine, barefoot banking, democratic trade unions, preventive medicine: protection\n- educational games, cultural television: leisure, plus understanding\n- self-managed house-building: subsistence\n- meditation: understanding, plus leisure, creation, identity", "q": "They share the attribute of being anti-authoritarian in the sense that they constitute a reversal of predominant values such as competition and coerciveness.", "p": 36, "e": "A walk with a friend meets affection, idleness, subsistence (moving your body) and maybe understanding, all in one hour."}, {"t": "Imposed from above, or grown from below", "l": "The first four come from outside people. Synergic ones come from people themselves.", "k": "join", "b": "What links the five is where they come from. Destroyers are *imposed*, pseudo-satisfiers *induced*, inhibitors *ritualized*, singular ones *institutionalized*. All four are **exogenous**: made at the top and handed down to everyone.\n\nSynergic satisfiers are **endogenous**. They come out of acts of will by the community itself, which is what makes them anti-authoritarian, even when the state helped start them.\n\nSo a big aim of the book is to change the state's job: from making satisfiers for people to stimulating processes that rise from the bottom up.", "q": "endogenous satisfiers derive from liberating processes which are the outcome of acts of volition generated by the community at the grass roots level.", "p": 36}]}, {"t": "So the real work is choosing satisfiers", "l": "Needs don't move. Satisfiers do. That's where change can happen.", "k": "join", "b": "Put the three together. Satisfiers are what culture changes. Living them is subjective, but subjective in ways everyone shares. And they range from synergic to destructive.\n\nSo development is a question of *which satisfiers a society grows, and who grows them*. Not \"how much do people have?\" but \"what forms of being, having, doing and interacting does this place make possible, and do they come from the people themselves?\"\n\nThis is also the move At Ease makes in Needs mode: same need, better satisfier.", "q": "In every system they are satisfied (or not satisfied) through the generation (or non-generation) of different types of satisfiers.", "p": 20}]}, {"t": "Goods: the objects", "l": "Books, tools, gadgets. They make a satisfier work better or worse.", "b": "The bottom layer. Economic goods are objects and artifacts. They don't meet needs directly. They change how well a satisfier works, raising or lowering how easy it is to live a need.\n\nThe book's example is the cell for *doing* understanding: investigating, studying, experimenting, meditating. Those satisfiers call for goods: books, lab instruments, tools, computers. The goods power the doing.", "q": "economic goods are objects or artifacts which affect the efficiency of a satisfier, thus altering the threshold of actualization of a need, either in a positive or negative sense.", "p": 32, "c": [{"t": "Goods and satisfiers make each other", "l": "Goods change how well satisfiers work. Satisfiers decide which goods get made.", "b": "It runs both ways. Goods affect how well satisfiers work, and satisfiers decide which goods get created. Caught in that loop, the two become part of what defines a culture, and the culture sets the style of development.\n\nIn industrial capitalism it's tilted: how goods are produced and distributed has come to shape which satisfiers dominate.", "q": "Through this reciprocal causation, they become both part and definition of a culture which, in turn, delimits the style of development.", "p": 32}, {"t": "When goods become the goal", "l": "Life ends up serving the gadgets.", "b": "A satisfier is how a need gets expressed. Goods are the means that power it. The trouble starts when producing and consuming goods becomes an end in itself.\n\nThen \"meeting a need\" stops building potential. You get an alienated society in a productivity race with no point, where quality of life is buried under the obsession with producing more.", "q": "Life, then, is placed at the service of artifacts, rather than artifacts at the service of life.", "p": 27, "e": "A phone is a good. It can power calling a friend (affection) or looking something up (understanding). When using the phone becomes the point, you're serving the artifact."}, {"t": "A human economy: goods → satisfiers → needs", "l": "Build an economy where goods power satisfiers that meet needs.", "k": "join", "b": "Combine the loop with the warning and you get the book's challenge to economics: understand the back-and-forth between needs, satisfiers and goods well enough to organize an economy where goods power satisfiers that fully meet needs.\n\nThat means relating needs not only to goods and services, but to social practices, forms of organization, political models and values.", "q": "to conceive forms of economic organization in which goods empower satisfiers to meet fully and consistently fundamental human needs.", "p": 27}]}, {"t": "Three layers, three speeds", "l": "Needs move with evolution, satisfiers with history, goods with fashion. The mismatch is the trouble.", "k": "join", "b": "How the three layers fit together: each one changes at its own pace.\n\n- **Needs** change at the pace of evolution. They follow a single track.\n- **Satisfiers** change in two ways: with the rhythm of history, and from culture to culture.\n- **Goods** change in three ways: with fashion, from culture to culture, and between social classes within a culture.\n\nThese rhythms have drifted apart, and humans now live out of sync. The speed of production and the endless new objects have become ends in themselves, and they no longer meet any need. People depend more on the system and feel more cut off from it.\n\nOnly on the margins, among people the crisis pushed aside, do satisfiers and goods start serving needs again. That's where Part Three goes looking.", "q": "fundamental human needs are essential attributes related to human evolution: satisfiers are forms of being, having, doing, and interacting, related to structures; and economic goods are objects related to particular historical moments.", "p": 30}]}, {"t": "Grow self-reliance", "l": "Do for yourselves what you can, together, and trade as equals for the rest.", "b": "The second pillar. Development based on needs can't be delivered from above, because the best satisfiers come from people themselves. So people, communities, regions and nations need more capacity to run their own lives.\n\nSelf-reliance means renewal from your own efforts, abilities and resources. Strategically: what can be produced or worked out locally, should be. The same goes for regions and nations.", "q": "Strategically, it means that what can be produced (or worked out) at local levels is what should be produced (or worked out) at local levels.", "p": 54, "c": [{"t": "Dependencies stack up", "l": "Every kind of dependence props up every other.", "b": "Poor countries depend on rich ones economically, financially, technologically, culturally and politically. Those don't sit side by side. Each kind draws its power from the others.", "q": "The various forms of dependence reinforce one another.", "p": 47, "c": [{"t": "Five domains feed each other", "l": "Copying rich countries' consumption deepens debt and erodes identity.", "b": "Rich countries export lifestyles along with products, and local elites profit from selling them. The result is more debt and a weaker cultural identity.\n\nThe book's numbers for luxury imports, 1978–81, per person: Chile $513, Mexico $200, Brazil $79, India $5. India's foreign debt was much lower, \"and it is no mere coincidence\".\n\nBreaking with imitative consumption frees you from cultural dependence *and* puts resources to better use.", "p": 47}, {"t": "The same pattern at every scale", "l": "Rich over poor countries, capital over regions, regions over towns.", "b": "Dependence also nests across spaces: international, national, regional, local. Concentrated economic and political power repeats the pattern at every level. Poor countries bend to rich ones, and inside poor countries the regions bend to the centre.\n\nCaught in this, the book says, it would be more accurate to call them \"anti-development\" countries than developing ones.", "p": 48}, {"t": "Flip the question", "l": "Don't ask what space the world order leaves you. Ask what you need, then what help fits.", "k": "join", "b": "If dependencies lock together across domains and scales, you can't escape by squeezing into the gaps the global system leaves open.\n\nStart from your own self-reliant strategy, then look for outside support that serves it. Don't maximize exports for the rich centre and then wonder how to use the money. Start by regulating exports and cutting imports, in a way that fits more home-grown development.", "q": "it is a question of defining a self-reliant development strategy and, from this perspective, look for possible support from the New International Economic Order", "p": 48}]}, {"t": "Interdependence among equals", "l": "Not cutting yourself off. Leaning on each other sideways instead of upwards.", "b": "Self-reliance is easy to mishear as isolation or self-sufficiency. The book rules that out at once.", "q": "We understand self-reliance in terms of a horizontal interdependence and, in no way, as an isolationist tendency on the part of nations, regions, local communities or cultures.", "p": 49, "c": [{"t": "Sideways, not cut off", "l": "Trade stays. Solidarity replaces blind competition.", "b": "Some goods and services can't be made locally, so trade and exchange will always be needed. That makes self-reliance collective by nature: interdependence among equal partners, where solidarity wins over blind competition.\n\nInterdependence without authoritarian relationships, they say, can combine economic growth, social justice, personal development and freedom.", "p": 54}, {"t": "Degrees, not a destination", "l": "Total self-reliance is a fantasy. More of it is the goal.", "b": "Absolute self-reliance is utopian. What's possible and worth wanting is *increasing degrees* of it.\n\nAnd self-reliance is made through connections, through how a group relates to other actors and organizations. So it's a process defined by a web of relationships, not a wall.", "q": "We must acknowledge, however, that absolute self-reliance is Utopian. What is both desirable and possible is the achievement of increasing degrees of self-reliance.", "p": 64}, {"t": "It changes how people see themselves", "l": "Dependence teaches you you're worth less. Self-reliance unlearns it.", "b": "Centre-and-periphery relations often wear down people's sense of their own worth. Self-reliance changes how people see their own potential and abilities.\n\nAt the personal level it builds identity, creativity, self-confidence and freedom. At the social level it protects subsistence from recessions, guards against outside shocks, strengthens cultural identity and widens collective freedom. And communities understand technology better when they manage it themselves.", "p": 54}, {"t": "Self-reliance is itself synergic", "l": "It meets the whole system of needs at once.", "k": "join", "b": "Put the three together and self-reliance turns out to be the same kind of thing as the best satisfiers. Sideways links, growing step by step, rebuilding self-worth: it meets subsistence, protection, participation, creation, identity and freedom together.\n\nThat's why the two pillars depend on each other. Synergic satisfiers come from below, and coming from below is what self-reliance means.", "q": "Self-reliant development permits a more complete and harmonious satisfaction of the system of fundamental human needs.", "p": 55}]}, {"t": "The invisible world", "l": "The huge, uncounted life of informal work, survival trades and neighbourhood groups.", "b": "Where unemployment is high, so many people work outside wages that it makes no sense to call them a leftover. Street trades, family workshops, cooperatives, soup kitchens, squatter associations, youth and women's groups.\n\nThis world is both the crisis at its most extreme and a possible way out of it. The book is careful: it doesn't romanticize the poor or call them \"redeemers of contemporary history\". It just insists this is where development thinking never looks.", "q": "all the 'sub-history' of everyday life where productive practices are linked closely to collective survival strategies, cultural identities and popular memory.", "p": 56, "c": [{"t": "Solidarity versus competition", "l": "Inside, solidarity is how people survive. Outside, competition presses in.", "b": "In this world an ethic of solidarity has grown from the inside, and it's a survival resource where competition rules. So there's a running fight: solidarity from within against competition from outside.\n\nTwo possible endings. The groups get worn down, dissolved, or absorbed into the competitive system. Or they get stronger, more self-reliant, and pass their solidarity on to the rest of society. The second needs decentralized decisions, access to resources, and popular participation. And it needs the groups to link up in horizontal networks so they stop being fragmented.", "p": 57}, {"t": "The statistics can't see it", "l": "Information systems only count what they can measure.", "b": "National statistics barely capture the informal sector and miss the rest of the invisible world entirely. The theory behind them doesn't even ask the right questions.\n\nSo the book calls for new concepts. Work has to mean more than employment. Work can be done in solidarity, mobilize social energy, build infrastructure and autonomy. And knowledge should be produced *with* people: participatory research, community self-diagnosis, and \"idea banks\" that collect grassroots initiatives across Latin America.", "q": "such systems seem only to grant importance to that which can be measured.", "p": 58}, {"t": "Getting by, or going somewhere", "l": "Some groups just resist the crisis. Some reach for autonomy.", "b": "Micro-organizations are unstable: they start and die fast, are often low-income, and can end up serving the big economy. Many exist only because there's no other work.\n\nBut some are deliberate alternatives to wage work, or defences against a hostile political climate. There, work is a creative act and not only a survival strategy.\n\nThe book's line: separate the mechanisms that only *resist* the crisis from the ones that *seek autonomy*. The second kind can last and inspire new strategies.", "p": 64}, {"t": "Embryos of another development", "l": "Small, fragile, and the seed of the whole thing.", "k": "join", "b": "The three combine into a hope. Solidarity inside, unseen by the statistics, and in some cases reaching for autonomy: those groups are where Human Scale Development already exists in miniature.\n\nWhen popular groups try to manage themselves, they show the will to control their own conditions of life. That's what makes them embryos.\n\nBut whether embryos grow depends on their link to the whole of society, which is the problem of articulation in Pillar 3.", "q": "It is in this sense that these micro-organizations are the embryos of Human Scale Development.", "p": 64}]}, {"t": "Resources that grow when you use them", "l": "Some resources run out when you spend them. Others only run out when you don't.", "b": "To build self-reliance you need resources. The book argues economics has a far too narrow idea of what counts as one.", "p": 66, "c": [{"t": "Work makes resources", "l": "Work isn't just an input like a machine.", "b": "Standard economics treats work as a factor of production: an input, bought like anything else, formally no different from a machine. \"Human capital\" theory turns workers into a kind of capitalist.\n\nThe book: work fosters creativity, mobilizes social energy, keeps community identity alive, spreads solidarity, and puts popular know-how to use. That side of it can't be measured in the usual units, and in poor communities it makes up for a lack of capital.", "q": "Understood as a force which mobilizes social potentialities, work, more than just a resource, is a generator of resources.", "p": 67}, {"t": "Non-conventional resources", "l": "Awareness, know-how, creativity, solidarity, skills, commitment.", "b": "Beyond labour and capital, groups draw on:\n- social awareness\n- organizational know-how and managerial ability\n- popular creativity\n- solidarity and mutual aid\n- expertise and training from supporting agencies\n- dedication and commitment, from inside and outside\n\nPlus social networks, collective memory, cultural identity and world views.\n\nTwo things set them apart. Conventional resources get **used up** when used; these get **lost only when not used**. And conventional resources are **scarce**; these are **plentiful**.", "q": "power which is relinquished is power that is lost, money that is given is money we no longer have, whereas solidarity which is shared with others is solidarity that grows, knowledge that is transmitted is knowledge that expands itself.", "p": 68}, {"t": "Money that stays home", "l": "Local banks, barefoot banking, and loans that create savings.", "b": "The normal banking system doesn't serve local development. The book sketches what local finance should do:\n- back community initiatives built on solidarity and equal relationships\n- make money **circulate locally** as many times as possible, to multiply its effect\n- let savers decide what their money is used for\n- be run cooperatively by people from the community\n- be protected against a run by a central bank\n\n**Barefoot banking:** trained people who live in the community spot opportunities and fund them, fitting support to the project instead of the project to the bank.\n\n**Grameen Bank:** loans *generated* savings, the reverse of the usual order.", "p": 70}, {"t": "Money without will collapses", "l": "Non-conventional resources are what make the conventional ones work.", "k": "join", "b": "How the three fit together. Work makes resources, solidarity grows when used, local money circulates. And under all of it, the human resources decide whether the financial ones do anything.\n\nMany well-funded projects \"vanish into thin air\" because they never moved the people they were meant to help. The real engine of change is people activating their sensitivity, imagination, will and intelligence. So a policy of non-conventional resources is much more than an economic policy.", "q": "any conventional resource which is not supported in the community by a 'will to be' and a 'will to do' … will end up collapsing.", "p": 69}]}, {"t": "It multiplies upward, it binds downward", "l": "Dependence flows from the top down. Self-reliance spreads from the bottom up.", "k": "join", "b": "How the four combine. Dependencies stack from the top down. Self-reliance is sideways. The invisible world is the bottom. Non-conventional resources are what the bottom has plenty of.\n\nSo self-reliance has its strongest multiplying effect when it flows upward: local self-reliance stimulates regional, which stimulates national.\n\nTwo warnings. Don't rebuild top-down relations in the name of local self-reliance. And small isn't enough on its own; that would be mechanical thinking again. If local and global don't complement each other, the big swallows the small. Which is Pillar 3.", "q": "Relationships of dependence flow from the top downwards … Relationships of self-reliance, on the contrary, have greater synergic and multiplying effects when they flow from the bottom upwards", "p": 51, "e": "The book's one-line programme: \"What is needed is global planning for greater local autonomy.\" (p. 52)"}]}, {"t": "Articulate the parts", "l": "Connect things so they balance each other, instead of one swallowing the other.", "b": "The third pillar, and the hardest word in the book. To articulate is to join things into balanced interdependence, the way a joint connects two bones and lets both move.\n\nThe book names five pairs to articulate:\n- people with nature and technology\n- the global with the local\n- the personal with the social\n- planning with autonomy\n- civil society with the state\n\nThe key word is *balanced*. Two things being connected isn't enough.", "q": "By 'articulation' we mean the construction of coherent and consistent relations of balanced interdependence among given elements.", "p": 13, "c": [{"t": "Personal ↔ social", "l": "A healthy society of healthy people. Neither comes first.", "b": "Political models either lose the person in \"the masses\" or sacrifice the masses to the individual. Some delay social development in the name of consumer choice, forgetting that shrinking a person to a consumer also stunts them as a person.\n\nThe two are inseparable, and neither follows automatically from the other. Where they meet best is in human-scale spaces (family, group, community) where the social doesn't cancel the individual and the individual can strengthen the social.", "q": "A healthy society should, advocate above all the development of every person and of the whole person.", "p": 50}, {"t": "People ↔ nature and technology", "l": "GNP counts destruction as growth.", "b": "GNP treats any market transaction as good, productive or destructive. Stripping natural resources makes GNP grow. So does a sick population buying more medicine.\n\nModern-looking technology can deceive. North American farming looks very efficient in money terms and is very inefficient in energy. In Mexico, 19,000 kcal of energy went into putting 2,200 kcal of food on the table, and moving food around used almost as much energy as growing it.\n\nSo Human Scale Development has to be ecological: it needs indicators that can tell good from bad, and technologies that conserve resources for future generations.", "q": "The fact that such situations are considered to be positive is, undoubtedly, a conceptual aberration.", "p": 50}, {"t": "State ↔ civil society", "l": "The state should open space for people, not fill it for them.", "b": "Denying the state a role in planning and resources isn't realistic. Handing everything people build to a \"macrocephalic\" (big-headed) state would kill self-reliance. The articulation has to sit between those two.", "p": 52, "c": [{"t": "From provider to opener of spaces", "l": "Find the seeds, strengthen them, help them multiply.", "b": "Development here isn't one class's or one party's project run by the state. It's many individual and collective projects strengthening each other.\n\nThe state's job: identify embryonic initiatives, reinforce them, help them multiply. Open space for different social actors to take part. And guard against projects that crush diversity.", "q": "The role of the State and of public policies is to identify these embryonic initiatives, reinforce them and help them to multiply.", "p": 53}, {"t": "Planning for autonomy", "l": "Planners and grassroots need each other.", "b": "Spontaneous local groups can't make a real impact without planners and politicians backing them. Planners can't make development happen without local groups.\n\nSo the challenge is to reconcile outside promotion with inside initiative: mobilize existing groups and help them turn *survival strategies* into *life options*, joined up as political and social projects across the country.", "q": "What is needed is global planning for greater local autonomy.", "p": 52}, {"t": "The cooptation trap", "l": "Big institutions absorb small groups and hollow them out.", "b": "The permanent threat to grassroots groups: the state, parties and other power-driven institutions absorb them. They identify the group, manipulate it politically, and it loses its identity and ends up working against its own goals, losing control of its resources and its future.\n\nAuthoritarian states hand out resources with strings attached. Representative democracies do it more gently, through their own reform agendas. Democracy is still far better ground for many identities to coexist.", "p": 64}, {"t": "Articulation without cooptation", "l": "How do you grow a movement without it turning into a bureaucracy? Unsolved.", "k": "join", "b": "The three combine into the book's honest open problem. The state should open space, planning should serve autonomy, yet every link to power risks cooptation.\n\nSize matters. Small organizations can keep horizontal, solidary relationships but can't push global alternatives. Big ones can push, but get bureaucratic.\n\nIf this isn't solved, Human Scale Development stays a way of helping people in small pockets while the bigger order goes on excluding most people. The authors say only theory and practice working together can solve it.", "q": "how to build up the movement but avoid bureaucratization or, to put it another way, how to achieve articulation without cooptation. This challenge is unresolved", "p": 78}]}, {"t": "Micro ↔ macro", "l": "How do individual lives and whole-economy states connect? Economics has never solved it.", "b": "The book gives this its own chapter, and calls it unresolved in both economic theory and development policy.", "p": 74, "c": [{"t": "Four hundred years of swinging", "l": "Economics keeps flipping between seeing parts and seeing wholes.", "b": "Mercantilism looked at the whole (macro). The physiocrats, classical and neo-classical schools looked at the parts (micro). Keynes went back to macro and gave us aggregate indicators like GNP. Today's schools still live in Keynes's house.\n\nDevelopment copied whichever was in fashion, so it became \"macro-development\" measured by aggregates.", "q": "the problem lies not in the fact that we have not found an answer, but that we have been unable to pose the question properly.", "p": 74}, {"t": "Adding up doesn't give you the whole", "l": "What each person wants can add up to what nobody wants.", "b": "One camp (the neo-Austrians) says only individuals are real, so economics should be micro only. The other shows that individual choices can add up to a result nobody wanted, so the whole is real too.\n\nThe book takes from both. Behaviour happens at the individual level. Macro *states* are real, but there's no macro *behaviour*. The two shape each other in non-linear ways, so you can't predict one mechanically from the other. That means taking instability, chance, uncertainty, choice and thresholds seriously.", "p": 75}, {"t": "A relation isn't an articulation", "l": "Being connected isn't the same as being well connected.", "b": "Micro and macro are always related. But a relation isn't automatically an articulation.\n\nArticulation would mean global processes and self-reliant local processes complementing each other *without the big absorbing the small*, plus local spaces supporting each other sideways, so identity, political autonomy and economic self-reliance strengthen each other.\n\nThe authors admit this is \"what ought to be\". They conclude it isn't possible inside the economic systems that dominated their countries.", "q": "Every articulation among elements is a relation, but not every relation is an articulation.", "p": 76}, {"t": "From homo economicus to homo synergicus", "l": "Replace maximizing alone with optimizing together.", "k": "join", "b": "The three combine into what articulation would actually take. Economics can't see it, adding up doesn't produce it, and being connected doesn't guarantee it. So it goes beyond any mechanical cause-and-effect. It takes a deep change in how people behave and relate.\n\nIn practice: the person-object becomes a person-subject. In theory: the competitive logic of *maximizing* gives way to the solidary logic of *optimizing*.", "q": "that the competitive rationale of maximizing be replaced by the solidary rationale of optimizing. In other words, that the 'homo economicus' be replaced by the 'homo synergicus'.", "p": 76}]}, {"t": "Articulation picks the direction, not the other way round", "l": "Don't steer a broken system. Connect it, and it will find its own way.", "k": "join", "b": "What the four pairs share, and the book's boldest hypothesis. Planners usually pick a direction and push the system toward it. The authors say: in a disconnected society, every direction imposed from outside makes it *harder* to connect.\n\nSo the priority is to bring the parts together into a coherent whole. Only a connected system can be healthy. Only a healthy one can be self-reliant and meet people's needs.\n\nTwo more pieces. A connected society isn't produced mechanically; it's *built*, by people acting as protagonists in spaces where they really count. And a system's ability to adapt is inversely proportional to its rigidity: frozen hierarchies, deep inequality, authoritarianism, dead bureaucracy.", "q": "it is not the imposed direction which will achieve articulation, but, on the contrary, it will be articulation that determines the most desirable direction.", "p": 77}]}, {"t": "People as protagonists, at human scale", "l": "What holds the three pillars up: people running their own lives, in spaces small enough to matter.", "k": "join", "b": "How needs, self-reliance and articulation combine. The book says it outright: the three pillars stand on one foundation. People have to be the protagonists, the main actors, of their own future.\n\nThat's also what each pillar needs. Synergic satisfiers come from people's own acts of will. Self-reliance means relying on yourselves. Articulation is built by protagonists, not by decree.", "q": "Human needs, self-reliance, and organic articulations are the pillars which support Human Scale Development. However, these pillars must be sustained on a solid foundation which is the creation of those conditions where people are the protagonists in their future.", "p": 13, "c": [{"t": "From object to subject", "l": "People stop being things development is done to.", "b": "In the usual model, people are the *objects* of development: they receive programmes, aid and awareness campaigns. Here they become *subjects*, the ones doing it.\n\nThat rules out a whole way of working. Development aimed at needs can't be built from the top down or imposed by law or decree. It can only come from the actions, hopes and critical, creative awareness of the protagonists themselves.", "q": "Development geared to the satisfaction of fundamental human needs cannot, by definition, be structured from the top downwards. It cannot be imposed either by law or by decree.", "p": 39}, {"t": "Scale is the hinge", "l": "You can't take part in a system too big to feel you're in.", "b": "This is where the book's name comes from. Turning objects into subjects is, among other things, a question of *size*. In giant, hierarchical systems where decisions flow down, real participation is impossible.\n\nHuman scale means spaces (family, group, community, neighbourhood) where a person has a real presence and isn't reduced to a statistic.", "q": "There is no possibility for the active participation of people in gigantic systems which are hierarchically organized and where decisions flow from the top down to the bottom.", "p": 13}, {"t": "Unity isn't uniformity", "l": "Let many styles of life and development grow side by side.", "b": "Latin American politics kept trying to unite countries with one \"single project\" that ignored how different people actually were, and backed it with paternalism and authoritarianism.\n\nThe book wants the opposite. Respect and encourage diversity instead of controlling it: different regional styles of development inside one country, many cultural matrixes, a \"democracy of day-to-day living\". Rebuild the *molecular* fabric of society (micro-organizations, local spaces, human-scale relationships), and a democratic political order becomes possible on top of it.", "q": "We should not blind ourselves, however, to the fact that unity does not mean uniformity.", "p": 39}, {"t": "Not a model: an option you live", "l": "There's no final answer here. It only exists if people take it up.", "k": "join", "b": "The deepest floor. Subjects, at human scale, in all their diversity: that can't be packaged as a blueprint and handed out, or it would turn people back into objects.\n\nSo the authors refuse to call it a model. It's an open option. It only means something to the extent that people understand it, take it in, and practise it, and the practice itself keeps moving.\n\nWhich brings the map back to you. The book's last page:\n\n\"Only a development style that aims to satisfy human needs can take up the postponed challenge to stimulate the growth of all men and women, and of their entire personalities.\"", "q": "the proposal we have developed is not a model. It is an open option which is justified only to the extent that we understand it, internalize it and implement it through a praxis that is in itself a process in constant motion.", "p": 16}]}]}};
+const TREE = BOOK.tree;
+/* Several sources: list their labels. A page number "p" may be a number or text like "Book A, 12". */
+const SOURCES = (BOOK.sources || []).map(s => s.author ? s.label + ", " + s.author : s.label).join("; ");
+const cite = p => p == null || p === "" ? "the source" : /^\d+([-\u2013]\d+)?$/.test(String(p)) ? "p. " + p : String(p);
+
+/* ------------------------------------------------------------------
+   Index the tree. The backstory isn't one of the source's ideas, so it
+   hangs off the top idea as "where it came from", not as a child.
+------------------------------------------------------------------- */
+(function pull(n) {
+  n.c = n.c || [];
+  const cx = n.c.find(c => c.k === "context");
+  if (cx) { n.c = n.c.filter(c => c !== cx); n.backstory = cx; pull(cx); }
+  n.c.forEach(pull);
+})(TREE);
+
+const byId = new Map();
+function index(node, parent, depth, i) {
+  const slug = node.t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 48);
+  let id = slug, n = 2; while (byId.has(id)) id = slug + "-" + n++;
+  Object.assign(node, { id, parent, depth, i, c: node.c || [] });
+  byId.set(id, node);
+  node.c.forEach((ch, j) => index(ch, node, depth + 1, j));
+  if (node.backstory) index(node.backstory, node, depth + 1, -1);
+}
+index(TREE, null, 0, 0);
+const ALL = [...byId.values()];
+const height = n => n.c.length ? 1 + Math.max(...n.c.map(height)) : 0;
+const pathOf = n => { const p = []; for (let x = n; x; x = x.parent) p.unshift(x); return p; };
+const countBelow = n => n.c.reduce((a, ch) => a + 1 + countBelow(ch), 0);
+function branch(n) {
+  if (n === TREE) return "var(--l-root)";
+  const path = pathOf(n), b = path[1];
+  if (path.some(x => x.k === "context")) return "var(--l-ctx)";
+  if (b.k === "join") return "var(--l-j)";
+  return `var(--l-${TREE.c.indexOf(b) % 5 + 1})`;
+}
+
+/* opened ideas, per viewer, best effort */
+const KEY = "concept-branch-" + BOOK.slug;
+let seen = {};
+try { seen = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+const markSeen = id => { seen[id] = 1; try { localStorage.setItem(KEY, JSON.stringify(seen)); } catch (e) {} };
+
+/* ------------------------------------------------------------------
+   Text helpers
+------------------------------------------------------------------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+function md(text) {
+  return text.trim().split(/\n\s*\n/).map(block => {
+    const lines = block.split("\n");
+    if (lines.every(l => l.startsWith("- "))) return "<ul>" + lines.map(l => "<li>" + inline(l.slice(2)) + "</li>").join("") + "</ul>";
+    return "<p>" + inline(block.replace(/\n/g, " ")) + "</p>";
+  }).join("");
+}
+
+/* ------------------------------------------------------------------
+   State + render
+------------------------------------------------------------------- */
+let current = TREE, sel = null, optsOn = false, pendingAnim = null;
+const PANELS = [
+  ["elaborate", "Elaborate", n => n.b],
+  ["book", "From the source", n => n.q || n.p],
+  ["example", "Example", n => n.e],
+  ["origin", "Where it came from", n => n.backstory],
+];
+const TOUCH = matchMedia("(hover: none)").matches;
+
+function render() {
+  const n = current;
+  markSeen(n.id);
+  hideHover();
+
+  /* depth bar: one dash per level down this branch; past levels are clickable */
+  const path = pathOf(n), total = n.depth + height(n) + 1;
+  $("#depthbar").innerHTML = Array.from({ length: total }, (_, i) => {
+    const x = path[i];
+    if (!x) return `<button class="future" tabindex="-1" aria-hidden="true"><i></i></button>`;
+    return `<button class="on ${x === n ? "here" : ""}" data-go="${x.id}" data-hover="${x.id}" aria-label="${esc(x.t)}"><i></i></button>`;
+  }).join("");
+
+  /* breadcrumb, only once you've zoomed */
+  $("#crumbs").innerHTML = n.depth ? path.map((x, i) =>
+    `${i ? '<span class="sep">›</span>' : ""}<button class="crumb ${x === n ? "here" : ""}" data-go="${x.id}" data-hover="${x.id}">${esc(x.t)}</button>`).join("") : "";
+
+  const menu = `<button class="menu-btn" data-act="menu" aria-label="More" aria-expanded="false">⋮</button>
+    <div class="menu" id="menu"><button data-act="dive">Dive to bedrock <kbd>d</kbd></button><button data-act="map">Map <kbd>m</kbd></button></div>`;
+  const tags = [n.k === "join" ? '<span class="tag join">+1, how they combine</span>' : "",
+                n.k === "context" ? '<span class="tag ctx">where it came from</span>' : "",
+                !n.c.length ? '<span class="tag">bedrock</span>' : ""].join("");
+  const tabs = PANELS.filter(([, , has]) => has(n)).map(([key, label]) =>
+      `<button class="tab ${sel === key ? "sel" : ""}" data-sel="${key}">${label}</button>`).join("")
+    + (n.c.length ? `<button class="tab ${sel === "zoom" ? "sel" : ""}" data-sel="zoom">Zoom in</button>` : "");
+
+  const card = (c, k) => `<button class="card ${c.k === "join" ? "join" : ""} ${seen[c.id] ? "seen" : ""}" data-go="${c.id}" data-hover="${c.id}" style="--b:${branch(c)}">
+      <span class="stripe"></span>
+      <span class="no">${c.i + 1}</span>
+      <span class="ct">${esc(c.t)}</span>
+      ${c.k === "join" ? '<span class="tag join">how they combine</span>' : ""}
+    </button>`;
+
+  $("#stage").innerHTML = `
+    <article class="sheet idea" id="idea">${menu}
+      <h1>${esc(n.t)}</h1>
+      <p class="line">${esc(n.l)}</p>
+      ${tags.trim() ? `<div class="tags">${tags}</div>` : ""}
+      ${sel && sel !== "zoom" ? panelHtml(sel, n) : ""}
+    </article>
+    <div class="under ${optsOn ? "on" : ""}">
+      <button class="optbtn" data-act="opts" title="${TOUCH ? "Or press and hold the card" : "Or double-tap Shift"}">Options${TOUCH ? "" : ' <span class="keys"><kbd>⇧</kbd><kbd>⇧</kbd></span>'}</button>
+      <div class="tabs">${tabs}</div>
+    </div>
+    ${sel === "zoom" && n.c.length ? `<div class="arc" id="arc">${n.c.map(card).join("")}</div>` : ""}`;
+  layoutArc();
+
+  const stage = $("#stage");
+  stage.classList.remove("a-in", "a-out", "a-side", "a-fade");
+  if (pendingAnim) {
+    void stage.offsetWidth;
+    stage.style.transformOrigin = pendingAnim.origin || "50% 0";
+    if (pendingAnim.dx) stage.style.setProperty("--dx", pendingAnim.dx);
+    stage.classList.add(pendingAnim.cls);
+    pendingAnim = null;
+  }
+  document.title = (n.depth ? n.t + ", " : "") + BOOK.title;
+  const aw = $("#askWhere"); if (aw) aw.textContent = n.t;
+  if ($("#mapov").classList.contains("on")) drawMap();
+}
+
+/* the parts sit on a smile: equal cards, the middle ones dipping lower */
+function layoutArc() {
+  const arc = $("#arc"); if (!arc) return;
+  const cards = [...arc.children], W = arc.clientWidth;
+  if (W < 560) {            /* phone: two even columns, the +1 spans both when it would sit alone */
+    arc.style.gridTemplateColumns = "1fr 1fr";
+    cards.forEach((el, k) => {
+      el.style.setProperty("--y", "0px"); el.style.setProperty("--r", "0deg");
+      el.style.animationDelay = (40 + k * 45) + "ms";
+      el.style.gridColumn = (k === cards.length - 1 && cards.length % 2) ? "1 / -1" : "";
+    });
+    return;
+  }
+  const G = 14, CW = Math.min(196, W);
+  const maxCols = Math.max(1, Math.floor((W + G) / (CW + G)));
+  const rows = Math.ceil(cards.length / maxCols), cols = Math.ceil(cards.length / rows);
+  arc.style.gridTemplateColumns = `repeat(${cols}, ${CW}px)`;
+  cards.forEach((el, k) => {
+    const row = Math.floor(k / cols), inRow = Math.min(cols, cards.length - row * cols), j = k - row * cols;
+    const t = inRow > 1 ? (j - (inRow - 1) / 2) / ((inRow - 1) / 2) : 0;
+    el.style.setProperty("--y", ((1 - t * t) * 26).toFixed(1) + "px");
+    el.style.setProperty("--r", (-t * 2.5).toFixed(2) + "deg");
+    el.style.animationDelay = (40 + k * 55) + "ms";
+    if (row === rows - 1 && inRow < cols) el.style.gridColumn = "";
+  });
+}
+window.addEventListener("resize", layoutArc);
+
+function panelHtml(key, n) {
+  if (key === "elaborate") return `<div class="panel"><div class="body">${md(n.b)}</div></div>`;
+  if (key === "book") return `<div class="panel">${n.q ? `<blockquote>“${esc(n.q)}”<cite>${cite(n.p)}</cite></blockquote>` : `<div class="example">See ${cite(n.p)}.</div>`}</div>`;
+  if (key === "example") return `<div class="panel"><div class="example">${inline(n.e)}</div></div>`;
+  if (key === "origin") { const c = n.backstory; return `<div class="panel">
+      <div class="body"><p><strong>${esc(c.t)}.</strong> ${esc(c.l)}</p></div>
+      <button class="go" data-go="${c.id}">Go into it →</button></div>`; }
+  return "";
+}
+
+/* ------------------------------------------------------------------
+   Navigation
+------------------------------------------------------------------- */
+function go(target, how = {}) {
+  if (!target || target === current) return;
+  const from = current;
+  if (how.cls) pendingAnim = how;
+  else if (pathOf(target).includes(from)) pendingAnim = { cls: "a-in" };
+  else if (pathOf(from).includes(target)) pendingAnim = { cls: "a-out" };
+  else if (target.parent && target.parent === from.parent) pendingAnim = { cls: "a-side", dx: target.i > from.i ? "36px" : "-36px" };
+  else pendingAnim = { cls: "a-fade" };
+  current = target; sel = null;
+  const hash = target === TREE ? location.pathname + location.search : "#" + target.id;
+  if (location.hash !== "#" + target.id) history.pushState(null, "", hash);
+  render();
+  window.scrollTo({ top: 0 });
+}
+function select(key) {
+  sel = sel === key ? null : key;
+  if (sel) optsOn = true;
+  render();
+  if (sel === "zoom") { const arc = $("#arc"); if (arc) setTimeout(() => arc.scrollIntoView({ behavior: "smooth", block: "nearest" }), 60); }
+}
+function setOpts(on) { optsOn = on; const u = $(".under"); if (u) u.classList.toggle("on", on); }
+function originFor(el) {
+  const r = el.getBoundingClientRect(), st = $("#stage").getBoundingClientRect();
+  return `${r.left + r.width / 2 - st.left}px ${r.top + r.height / 2 - st.top}px`;
+}
+
+document.addEventListener("click", e => {
+  const menuOpen = $("#menu") && $("#menu").classList.contains("on");
+  const g = e.target.closest("[data-go]");
+  if (g) {
+    stopDive();
+    const t = byId.get(g.dataset.go);
+    if (g.closest(".mapov")) closeMap();
+    go(t, g.classList.contains("card") ? { cls: "a-in", origin: originFor(g) } : {});
+    return;
+  }
+  const sb = e.target.closest("[data-sel]");
+  if (sb) { select(sb.dataset.sel); return; }
+  const a = e.target.closest("[data-act]");
+  const act = a && a.dataset.act;
+  if (act === "menu") { const m = $("#menu"); m.classList.toggle("on"); a.setAttribute("aria-expanded", m.classList.contains("on")); return; }
+  if (menuOpen) $("#menu").classList.remove("on");
+  if (act === "opts") setOpts(!optsOn);
+  if (act === "ask") $("#askp").classList.contains("on") ? closeAsk() : openAsk();
+  if (act === "askclose") closeAsk();
+  if (act === "dive") dive();
+  if (act === "map") openMap();
+});
+
+window.addEventListener("popstate", () => {
+  const t = byId.get(decodeURIComponent(location.hash.slice(1))) || TREE;
+  if (t !== current) { pendingAnim = pathOf(current).includes(t) ? { cls: "a-out" } : { cls: "a-in" }; current = t; sel = null; render(); }
+});
+
+/* touch: press and hold the card to toggle the options */
+let pressT = null;
+document.addEventListener("pointerdown", e => {
+  if (!e.target.closest("#idea") || e.target.closest("button") || e.pointerType === "mouse") return;
+  pressT = setTimeout(() => { setOpts(!optsOn); if (navigator.vibrate) navigator.vibrate(8); }, 450);
+});
+["pointerup", "pointercancel", "pointermove"].forEach(t => document.addEventListener(t, () => clearTimeout(pressT)));
+
+/* double-tap shift toggles the options; esc hides them */
+let lastShift = 0;
+document.addEventListener("keydown", e => {
+  if (e.target.closest && e.target.closest("textarea,input")) { if (e.key === "Escape") closeAsk(); return; }
+  if (e.key === "Shift") {
+    if (e.repeat) return;
+    const now = performance.now();
+    if (now - lastShift < 380) { setOpts(!optsOn); lastShift = 0; } else lastShift = now;
+    return;
+  }
+  lastShift = 0;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key;
+  if ($("#mapov").classList.contains("on")) { if (k === "Escape" || k === "m") closeMap(); return; }
+  if (/^[1-9]$/.test(k) && sel === "zoom") { const ch = current.c[+k - 1]; if (ch) { const el = document.querySelector(`.card[data-go="${ch.id}"]`); go(ch, el ? { cls: "a-in", origin: originFor(el) } : {}); } }
+  else if ((k === "Enter" || k === "ArrowDown") && current.c.length && sel !== "zoom") { e.preventDefault(); select("zoom"); }
+  else if (k === "Escape" || k === "ArrowUp" || k === "Backspace") {
+    e.preventDefault();
+    if ($("#askp").classList.contains("on")) closeAsk();
+    else if ($("#menu") && $("#menu").classList.contains("on")) $("#menu").classList.remove("on");
+    else if (diving) stopDive();
+    else if (k === "Escape" && optsOn) setOpts(false);
+    else if (sel) { sel = null; render(); }
+    else if (current.parent) go(current.parent);
+  }
+  else if (k === "Home") { stopDive(); go(TREE); }
+  else if (k === "ArrowLeft" && current.i > 0) go(current.parent.c[current.i - 1]);
+  else if (k === "ArrowRight" && current.parent && current.i >= 0 && current.i < current.parent.c.length - 1) go(current.parent.c[current.i + 1]);
+  else if (k === "d") diving ? stopDive() : dive();
+  else if (k === "m") openMap();
+  else if (k === "e" && current.b) select("elaborate");
+});
+
+/* ------------------------------------------------------------------
+   Dive: keep zooming into the +1 until there's nothing below
+------------------------------------------------------------------- */
+let diving = null;
+function dive() {
+  if (!current.c.length) { toast("Already at bedrock"); return; }
+  toast("Diving. Press esc to stop.");
+  const step = () => {
+    const next = current.c.find(c => c.k === "join") || current.c[current.c.length - 1];
+    go(next, { cls: "a-in" });
+    diving = next.c.length ? setTimeout(step, 1500) : null;
+    if (!diving) toast("Bedrock. That's as far down as this line goes.");
+  };
+  diving = setTimeout(step, 200);
+}
+function stopDive() { if (diving) { clearTimeout(diving); diving = null; } }
+
+/* ------------------------------------------------------------------
+   Hover cards: hovering any idea shows the idea itself, not a tooltip
+------------------------------------------------------------------- */
+const hc = $("#hc");
+let hoverEl = null;
+function showHover(el) {
+  const n = byId.get(el.dataset.hover); if (!n) return;
+  hoverEl = el;
+  const kind = n.k === "join" ? "+1, how they combine" : n.k === "context" ? "where it came from" : n.depth === 0 ? "the root idea" : "";
+  hc.style.setProperty("--b", branch(n));
+  hc.innerHTML = `${kind ? `<span class="tag ${n.k === "join" ? "join" : n.k === "context" ? "ctx" : ""}">${kind}</span>` : ""}
+    <div class="ht">${esc(n.t)}</div><div class="hl">${esc(n.l)}</div>
+    <div class="hm"><span>${n.c.length ? `made of ${n.c.length}` : "bedrock"}</span>${seen[n.id] ? "<span>opened</span>" : ""}</div>`;
+  const r = el.getBoundingClientRect(), W = 300, H = hc.offsetHeight || 150;
+  let x = Math.min(Math.max(12, r.left + r.width / 2 - W / 2), innerWidth - W - 12);
+  let y = r.bottom + 10; if (y + H > innerHeight - 10) y = r.top - H - 10;
+  hc.style.left = x + "px"; hc.style.top = Math.max(10, y) + "px";
+  hc.classList.add("on");
+}
+function hideHover() { hoverEl = null; hc.classList.remove("on"); }
+document.addEventListener("mouseover", e => {
+  if (TOUCH) return;        /* a tap fires mouseover; on touch screens tapping just opens the idea */
+  const el = e.target.closest && e.target.closest("[data-hover]");
+  if (el && el !== hoverEl) { if (el.matches(".card") && document.querySelector(".choose")) { showHover(el); } else showHover(el); }
+  else if (!el && hoverEl) hideHover();
+});
+document.addEventListener("scroll", hideHover, true);
+
+/* ------------------------------------------------------------------
+   Metro map: every idea is a station, each pillar is a line
+------------------------------------------------------------------- */
+function drawMap() {
+  const COL = 220, ROW = 30, PX = 40, PY = 34, R = 9;
+  const kids = n => n.backstory ? [n.backstory, ...n.c] : n.c;
+  const pos = new Map(); let row = 0;
+  (function place(n) {
+    const ks = kids(n);
+    if (!ks.length) { pos.set(n, { x: PX + n.depth * COL, y: PY + row++ * ROW }); return; }
+    ks.forEach(place);
+    const ys = ks.map(c => pos.get(c).y);
+    pos.set(n, { x: PX + n.depth * COL, y: (ys[0] + ys[ys.length - 1]) / 2 });
+  })(TREE);
+  const maxD = Math.max(...ALL.map(n => n.depth));
+  const W = PX * 2 + maxD * COL + 260, H = PY * 2 + row * ROW;
+  const onPath = new Set(pathOf(current));
+
+  let edges = "", stations = "";
+  (function walk(n) {
+    const p = pos.get(n);
+    kids(n).forEach(c => {
+      const q = pos.get(c), tx = p.x + 34, dir = Math.sign(q.y - p.y);
+      const d = dir === 0 ? `M${p.x} ${p.y}H${q.x}`
+        : `M${p.x} ${p.y}H${tx - R}Q${tx} ${p.y} ${tx} ${p.y + dir * R}V${q.y - dir * R}Q${tx} ${q.y} ${tx + R} ${q.y}H${q.x}`;
+      const hot = onPath.has(c);
+      edges += `<path d="${d}" fill="none" stroke="${branch(c)}" stroke-width="${hot ? 6 : 4}" stroke-linecap="round" stroke-linejoin="round" ${c.k === "context" ? 'stroke-dasharray="2 8"' : ""} opacity="${hot ? 1 : .8}"/>`;
+      walk(c);
+    });
+  })(TREE);
+  ALL.forEach(n => {
+    const p = pos.get(n), here = n === current, col = branch(n);
+    const label = n.t.length > 34 ? n.t.slice(0, 33) + "…" : n.t;
+    const mark = n.k === "join"
+      ? `<rect x="${p.x - 8}" y="${p.y - 8}" width="16" height="16" rx="5" fill="var(--sheet)" stroke="var(--ink)" stroke-width="2.5"/><circle cx="${p.x}" cy="${p.y}" r="2.6" fill="${col}"/>`
+      : `<circle cx="${p.x}" cy="${p.y}" r="${n.depth === 0 ? 9 : 6.5}" fill="${seen[n.id] ? col : "var(--sheet)"}" stroke="${col}" stroke-width="3"/>`;
+    stations += `<g class="st ${here ? "here" : ""} ${seen[n.id] ? "seen" : ""}" data-go="${n.id}" data-hover="${n.id}">
+      ${here ? `<circle class="ring" cx="${p.x}" cy="${p.y}" r="9"/>` : ""}
+      <rect x="${p.x - 12}" y="${p.y - 14}" width="${COL - 10}" height="28" fill="transparent"/>
+      ${mark}<text x="${p.x + 14}" y="${p.y - 9}">${esc(label)}</text></g>`;
+  });
+  $("#mapscroll").innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${edges}${stations}</svg>`;
+  $("#lines").innerHTML = TREE.c.map(c => [branch(c), (c.k === "join" ? "+1, " : "") + c.t])
+    .concat(ALL.some(n => n.k === "context") ? [["var(--l-ctx)", "Where it came from"]] : [])
+    .map(([c, t]) => `<span><i style="background:${c}"></i>${esc(t)}</span>`).join("") + `<span><svg width="14" height="14"><rect x="1.5" y="1.5" width="11" height="11" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>how they combine</span>`;
+  const cp = pos.get(current), sc = $("#mapscroll");
+  sc.scrollLeft = Math.max(0, cp.x - sc.clientWidth / 3);
+  sc.scrollTop = Math.max(0, cp.y - sc.clientHeight / 2);
+}
+function openMap() { $("#mapov").classList.add("on"); drawMap(); }
+function closeMap() { $("#mapov").classList.remove("on"); hideHover(); }
+$("#closeMap").onclick = closeMap;
+
+let toastT;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 2400); }
+
+/* ------------------------------------------------------------------
+   Ask AI: Claude, with the whole tree as context and your place in it
+------------------------------------------------------------------- */
+const ASK_MODEL = "claude-opus-5-5";
+let askHistory = [], askBusy = false;
+function outline() {
+  const out = [];
+  (function walk(n, d) {
+    const pad = "  ".repeat(d);
+    const kind = n.k === "join" ? "[+1: how its siblings combine] " : n.k === "context" ? "[where it came from] " : "";
+    out.push(`${pad}- ${kind}${n.t}: ${n.l}`);
+    if (n.b) out.push(pad + "  Explanation: " + n.b.replace(/\s*\n\s*/g, " "));
+    if (n.q) out.push(pad + `  Quote (${cite(n.p)}): "${n.q}"`);
+    if (n.e) out.push(pad + "  Example: " + n.e);
+    if (n.backstory) walk(n.backstory, d + 1);
+    n.c.forEach(c => walk(c, d + 1));
+  })(TREE, 0);
+  return out.join("\n");
+}
+const ASK_SYSTEM = `You are a patient tutor helping one person learn the ideas in "${BOOK.title}"${BOOK.author ? " by " + BOOK.author : ""}${SOURCES ? " (sources: " + SOURCES + ")" : ""}.
+
+They explore it as a zoomable tree of ideas. Every idea is made of a few sub-ideas plus one "+1" idea: how those sub-ideas combine. They read one idea at a time, top-down.
+
+How to answer:
+- Plain, everyday words and short sentences. If you must use a term from the source, explain it in the same breath.
+- Short by default: a few sentences, under about 150 words, unless they ask for more.
+- Stay grounded in the source and the tree below. If something isn't in the source, say so plainly.
+- Use a concrete everyday example when it helps.
+- When useful, name the idea in the tree they could zoom into next, using its exact title.
+
+The whole tree:
+${outline()}`;
+
+function where() { return pathOf(current).map(x => x.t).join(" › "); }
+function openAsk() {
+  if (!window.ASK_KEY) return;
+  $("#askWhere").textContent = current.t;
+  if (!askHistory.length && !$("#msgs").children.length)
+    $("#msgs").innerHTML = `<div class="empty">${window.ASK_KEY ? "Ask anything about this idea or the whole map. It knows the full map and where you are in it." : "No API key found. Rebuild with <code>--key-from path/to/local.properties</code> to turn this on."}</div>`;
+  $("#askp").classList.add("on");
+  setTimeout(() => $("#askIn").focus(), 30);
+}
+function closeAsk() { $("#askp").classList.remove("on"); $("#askIn").blur(); }
+function addMsg(cls, html) {
+  const empty = $("#msgs .empty"); if (empty) empty.remove();
+  const el = document.createElement("div"); el.className = "msg " + cls; el.innerHTML = html;
+  $("#msgs").appendChild(el); $("#msgs").scrollTop = 1e9; return el;
+}
+async function ask(question) {
+  if (askBusy || !question.trim()) return;
+  if (!window.ASK_KEY) { addMsg("err", "No API key found. Rebuild with --key-from path/to/local.properties."); return; }
+  askBusy = true; $("#askSend").disabled = true;
+  addMsg("user", esc(question));
+  const out = addMsg("ai wait", "");
+  const userTurn = { role: "user", content: `[I'm at: ${where()}]\n\n${question}` };
+  let text = "", stop = null;
+  try {
+    const res = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        "x-api-key": window.ASK_KEY,
+        "anthropic-version": "2026-10-21",
+        "anthropic-beta": "server-side-fallback-2026-07-01",
+        "anthropic-dangerous-direct-browser-access": "true",
+      },
+      body: JSON.stringify({
+        model: ASK_MODEL, max_tokens: 16000, stream: true,
+        output_config: { effort: "low" },
+        fallbacks: "default",
+        system: [{ type: "text", text: ASK_SYSTEM, cache_control: { type: "ephemeral" } }],
+        messages: [...askHistory, userTurn],
+      }),
+    });
+    if (!res.ok) {
+      let msg = res.status + " " + res.statusText;
+      try { const j = await res.json(); if (j.error && j.error.message) msg = j.error.message; } catch (e) {}
+      throw new Error(msg);
+    }
+    const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "";
+    for (;;) {
+      const { value, done } = await reader.read(); if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let i;
+      while ((i = buf.indexOf("\n\n")) >= 0) {
+        const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+        const data = chunk.split("\n").filter(l => l.startsWith("data:")).map(l => l.slice(5).trim()).join("");
+        if (!data) continue;
+        let ev; try { ev = JSON.parse(data); } catch (e) { continue; }
+        if (ev.type === "content_block_delta" && ev.delta.type === "text_delta") {
+          text += ev.delta.text; out.classList.remove("wait"); out.innerHTML = md(text); $("#msgs").scrollTop = 1e9;
+        } else if (ev.type === "message_delta" && ev.delta && ev.delta.stop_reason) stop = ev.delta.stop_reason;
+        else if (ev.type === "error") throw new Error((ev.error && ev.error.message) || "The stream broke off.");
+      }
+    }
+    if (!text && stop === "refusal") { out.className = "msg err"; out.textContent = "Claude declined to answer that one. Try putting it another way."; }
+    else if (text) { askHistory.push(userTurn, { role: "assistant", content: text }); }
+    else { out.className = "msg err"; out.textContent = "No answer came back."; }
+  } catch (err) {
+    out.className = "msg err"; out.textContent = "Couldn't reach Claude: " + err.message;
+  } finally { askBusy = false; $("#askSend").disabled = false; }
+}
+$("#askForm").addEventListener("submit", e => { e.preventDefault(); const q = $("#askIn").value; $("#askIn").value = ""; ask(q); });
+$("#askIn").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#askForm").requestSubmit(); } });
+
+/* start */
+$("#bookTitle").textContent = BOOK.title;
+if (!window.ASK_KEY) $("#askBtn").hidden = true;   /* no key, no button (e.g. a hosted copy) */
+$("#bookAuthor").textContent = BOOK.author || SOURCES || "";
+current = byId.get(decodeURIComponent(location.hash.slice(1))) || TREE;
+pendingAnim = { cls: "a-fade" };
+render();
+</script>
+</body>
+</html>
