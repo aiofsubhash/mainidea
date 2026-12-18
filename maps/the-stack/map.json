@@ -1,0 +1,572 @@
+{
+ "slug": "the-stack",
+ "title": "The Stack: On Software and Sovereignty",
+ "author": "Benjamin H. Bratton",
+ "year": "2015",
+ "kind": "book",
+ "themes": [
+  "Technology and society",
+  "Design and products"
+ ],
+ "source": {
+  "label": "MIT Press 2015 edition (e-book). The text has no printed page numbers, so citations give the EPUB section in file order: Section 10 Preface, 12 Introduction, 13 Nomos of the Cloud, 14 Platforms and Stacks, 16 Earth, 17 Cloud, 18 City, 19 Address, 20 Interface, 21 User, 23 The Stack to Come, 25 The Black Stack."
+ },
+ "tree": {
+  "t": "Computation has become a new kind of state",
+  "l": "The world's computers, cables, cities, apps and users have fused by accident into one layered machine, The Stack, which now carves up the world and governs it much as states once did.",
+  "b": "Bratton's name for planetary-scale computation seen as one whole is **The Stack**. It includes smart grids, cloud platforms, urban software, addressing systems, interfaces and users, all stacked into a single machine. No one designed it that way. It congealed out of many local fixes to local problems.\n\nHis claim is that this machine is not just infrastructure that states then regulate. It *is* governance. It draws borders, hands out identities and decides who gets in. So the book is a **design brief**. It maps the Stack we have so that we can deliberately redesign it into one we want.",
+  "q": "They form an accidental megastructure called The Stack that is not only a kind of planetary-scale computing system; it is also a new architecture for how we divide up the world into sovereign spaces.",
+  "p": "Section 10",
+  "e": "In 2010 Google Maps shifted the line between Nicaragua and Costa Rica and troops were summoned. A software company in California, not either state, had redrawn the border.",
+  "c": [
+   {
+    "t": "A call for a new geopolitical architecture",
+    "k": "context",
+    "l": "Bratton, a theorist of architecture and design, wrote after the 2008 turn from digital utopia to digital dread, answering a call for a new architecture of world order.",
+    "b": "The book opens with Hillary Clinton telling the Council on Foreign Relations that the old order of the UN and NATO was a Greek temple and that global information systems now demand something new.\n\nBratton taught for a decade at an architecture school and then at UC San Diego. He notes that around 1995 to 1997 software replaced theory as the tool design students thought with, and that precise analysis came at the cost of seeing the whole. Around 2008 the mood about networks flipped from Twitter revolutions and smart cities to surveillance, tax evasion and flash crashes. He wants a model that escapes both moods.",
+    "q": "We need a new architecture for this new world, more Frank Gehry than formal Greek.",
+    "p": "Section 12"
+   },
+   {
+    "t": "Sovereignty is coming loose from the map",
+    "l": "The old idea that power means controlling a patch of land, outlined on a flat map, no longer describes how the world is actually divided.",
+    "b": "Bratton works through the German legal theorist Carl Schmitt and his idea of **nomos**, the founding act that divides up the world. He uses it mostly to show where it breaks. Here **sovereignty** means final authority over a space, and especially the power to decide exceptions to the normal rules.",
+    "c": [
+     {
+      "t": "Modern states are loops on a flat plane",
+      "l": "Since the 1648 Peace of Westphalia, the standard unit of power is a state controlling a closed loop of land drawn on a flat map.",
+      "b": "Bratton calls this a **loop topology**: every country is a shape enclosed by one line on a horizontal surface. The philosopher Kant then built his ideal of world citizenship on the fact that we all share the Earth's surface.\n\nThis was a design choice, not a law of nature. It was always breached by embassies, colonies, special economic zones and capital cities, and it ignored the sea and the sky above.",
+      "q": "The frame of the nation-state as the core jurisdiction is a design, deliberate and otherwise, of a geopolitical architecture derived from the partitioning of planar geography",
+      "p": "Section 12",
+      "e": "France is an irregular hexagon, Colorado a rectangle, Hawaii a cluster of spiky circles. Different shapes, same basic idea: a loop."
+     },
+     {
+      "t": "Schmitt: order begins by seizing land",
+      "l": "Carl Schmitt argued that every political order starts with a physical act of taking and dividing ground, which he called the nomos.",
+      "b": "The Greek root means to seize, to divide and to tend. For Schmitt, honest order comes from plowing a field and building walls around it. The sea, and later the air, were for him spaces of abstract measurement and lawlessness, where grids replace real occupation and war becomes total.\n\nSchmitt served in Nazi Germany, and Bratton rehearses his argument without endorsing his worldview. He keeps it as a stand-in for any thinking that splits physical from virtual, real ground from abstract space.",
+      "q": "the Greek word for the first measure of all subsequent measures, for the first land appropriation understood as the first partite and classification of space",
+      "p": "Section 13"
+     },
+     {
+      "t": "The Cloud is land, sea and air at once",
+      "l": "Computing is not a weightless virtual realm: it runs through buried cables, data centers under mountains and auctioned airwaves, so Schmitt's split of solid ground versus fluid space falls apart.",
+      "b": "Fiber is dug under farmland and laid across the seafloor. Data centers sit in former missile bunkers and ice caves. Radio spectrum is subdivided and sold like real estate. The space of computation is physical and abstract at the same moment.\n\nNetworks also make territory. Every line that links places also separates them into positions.",
+      "q": "The Cloud is not virtual; it is physical even if it is not always “on the ground,” even when it is deep underground.",
+      "p": "Section 13",
+      "e": "In 1920s Montana, farmers ran phone calls over the barbed wire that fenced their land. One wire both connected the homesteads and divided them."
+     },
+     {
+      "t": "Every line can flip inside out",
+      "l": "A fence never decides by itself which side is inside: the same wall can be a prison for those within or a shelter that keeps others out.",
+      "b": "The camp locks people in and the bunker locks the world out, but they share the same physical form. Which one a wall is depends on a decision, and that decision can reverse at any moment.\n\nThis **reversibility** becomes central to how The Stack governs, because interfaces flip between open and closed for different people all day long.",
+      "q": "the camp and the bunker, detention and the enclave, are inversions of the same architectural form.",
+      "p": "Section 13",
+      "e": "During the Yugoslav war, famous footage showed Bosnian prisoners behind barbed wire. Serbian forces claimed the photographer was the one inside the camp, looking out."
+     },
+     {
+      "t": "Borders melt and multiply at the same time",
+      "l": "Computation punches holes in state borders while also spawning many new lines, zones and enclaves, so states end up both stronger and more brittle.",
+      "b": "Bratton calls this **debordering** and **overbordering** happening together. Trade, migration and data flows go through borders, while states add firewalls, security barriers and surveillance using the very same technologies.\n\nHe is scornful of proposals to keep each country's data on servers inside its borders. Data, he says, have no national career unless forced to, and pinning information to a fixed ethnic or legal community invites the nationalism that always ends in tears.",
+      "q": "Today the authority of states, drawn from the rough consensus of the Westphalian political geographic diagram, is simultaneously never more entrenched and ubiquitous and never more obsolete and brittle.",
+      "p": "Section 12"
+     },
+     {
+      "t": "The exception gets built into infrastructure",
+      "k": "join",
+      "l": "Deciding who is in and who is out moves from a ruler's proclamations into the programmed switches of grids and interfaces, and that is where platform sovereignty begins.",
+      "b": "For Schmitt, the sovereign is whoever decides the exception, when normal law is suspended. Now that decision is coded into gates, logins, scanners and screens, made automatically many times a second.\n\n- Flat loops give way to stacked grids, so one place holds many claims.\n- Seizing land becomes occupying a space that is land, sea and air at once.\n- Reversible lines become normal, so their flipping can be programmed.\n- Multiplying borders thicken into dense grids where the outside disappears and only a recombinant inside remains.\n\nThe result Bratton calls **platform sovereignty**: power that comes less from formal law than from everyone's shared position in relation to common infrastructure.",
+      "q": "It is here, in the automation of the exception, that infrastructural and platform sovereignties begin.",
+      "p": "Section 13"
+     }
+    ]
+   },
+   {
+    "t": "Platforms are a third institution beside states and markets",
+    "l": "Platforms, from street grids to Google, are a kind of organization in their own right: they fix strict rules for taking part but let what happens emerge.",
+    "b": "A platform pulls many actors into one common structure. Like a market, it spreads activity out to independent users at the edges. Like a state, it coordinates and governs those interactions from a center. Bratton thinks we have strong theories of states and markets but almost none of platforms, so he lists seventeen of their traits.",
+    "c": [
+     {
+      "t": "Platforms fix the means, not the ends",
+      "l": "A bureaucracy starts from the outcome it wants and works backward; a platform sets firm protocols and lets the outcomes take care of themselves.",
+      "b": "Platforms are not master plans. They are engines that set terms of participation and grow by hosting interactions nobody planned. Their neutrality is still strategic, since each one shapes its users and their publics in its own way.",
+      "q": "Platforms begin by fixing equally strict means but are strategically agnostic as to outcomes: ends are a function of means.",
+      "p": "Section 14"
+     },
+     {
+      "t": "Rigid standards make wild variety possible",
+      "l": "Because a platform's basic parts are dumb and fixed, users can combine them in ways no designer foresaw.",
+      "b": "Standard screw threads, railroad gauges, time zones and packet protocols turned isolated inventions into infrastructure. Once you have invested in one platform's formats, switching costs rise, which Bratton calls **generative entrenchment**.\n\nHis slogan: no standards, no platform; no platform, no Stack.",
+      "q": "like the urban grid, the envelope's power is in its dumbness.",
+      "p": "Section 14",
+      "e": "Manhattan's rigid street grid lets traffic churn freely on the avenues and lets every block stack wildly different uses up into skyscrapers. The shipping container did the same for goods crossing oceans."
+     },
+     {
+      "t": "Users gain, but the platform gains more",
+      "l": "A platform makes your information more useful to you at little cost, while it keeps the larger total value of everyone's input for itself.",
+      "b": "Bratton names two surpluses. **User surplus** is the extra value you get from joining. **Platform surplus** is the gap between the value of all users' information and the cost of running the service. Every interaction also trains the platform's algorithms a little more.\n\nPlatforms also hand out identities whether you want one or not, and they treat different users differently: what opens for one stays closed for another.",
+      "q": "An economically sustainable platform is one for which the costs of providing systemic mediation are, in the aggregate, less than the total value of input User information for the platform.",
+      "p": "Section 14"
+     },
+     {
+      "t": "A program is building, software and politics at once",
+      "l": "The word program once meant a public edict, then a plan for how people use a building, and now software; platforms fuse all three meanings.",
+      "b": "Platform itself meant a plan of action, a raised stage where a plot unfolds, and a party's statement of policy. Bratton's central argument is that politics is not only found in laws and debates but directly in machines, in how a system arranges who can meet whom.",
+      "q": "the design logic of platforms is the generative program that is equally all three types at once.",
+      "p": "Section 14"
+     },
+     {
+      "t": "Stacks are platforms of swappable layers",
+      "l": "A stack is a platform built from vertical layers that talk only through fixed protocols, so any layer's parts can be replaced without breaking the rest.",
+      "b": "The model is the internet's protocol stack. A message goes down through the layers on one machine, across the physical wire, and back up on another. New technology can enter any layer, copper giving way to fiber, so long as it speaks to its neighbors above and below.\n\nThe choice of design was political. Phone companies wanted guaranteed circuits that let them meter and own the channel. Packet switching pushed the work to the edges, and so needed ever more computing power everywhere. Moore's law is partly an effect of that decision. The simpler four-layer TCP/IP beat the seven-layer OSI model.",
+      "q": "it rose to preeminence in the governance of networks not because it was the most perfect, or because everyone voted for it, or because it was the most legally sound; rather, it just worked",
+      "p": "Section 14"
+     },
+     {
+      "t": "Cybersin and TRON were stacks as politics",
+      "l": "Two national computing projects show that stacks can be built to create a new society or to preserve an existing one.",
+      "b": "In 1970 the cybernetician Stafford Beer designed **Cybersin** for Allende's socialist Chile: twelve nested layers from the worker up to the nation, with factories reporting by telex. It was meant to be decentralized and democratic, and it died in the Pinochet coup.\n\nKen Sakamura's **TRON**, in Japan since 1984, was an operating system for everything from phones to factories. It aimed to serve Japan's existing social order and was limited by the island's insularity.",
+      "q": "Sakamura's stack was constituent and curatorial; Beer's was constitutive and generative.",
+      "p": "Section 14"
+     },
+     {
+      "t": "The machine becomes the state",
+      "k": "join",
+      "l": "Platforms no longer just serve governments: their technical structure is itself a form of governance, generating sovereignty rather than reflecting it.",
+      "b": "Max Weber saw the state as a machine, Althusser spoke of the state machine, and Foucault saw governance made by techniques such as prison routines. Bratton goes further: the machine is the state.\n\n- Fixing means not ends lets platforms rule without dictating outcomes.\n- Rigid standards let them absorb ever more of the world.\n- Surplus value funds their growth.\n- Fused programs make building, code and policy one thing.\n- Swappable layers make the whole replaceable and so redesignable.\n- Cybersin and TRON prove stacks have always been political machines.\n\nConway's law says organizations build systems that copy their own structure. Bratton adds that the reverse holds too: systems remake organizations in their image.",
+      "q": "The state takes on the armature of a machine, because the machine, The Stack, has already taken on the roles and register of the state.",
+      "p": "Section 13"
+     }
+    ]
+   },
+   {
+    "t": "Six layers, each with its own kind of rule",
+    "l": "The Stack runs from the Earth's energy and minerals up through Cloud, City, Address and Interface to the User, and each layer governs what it touches in its own way.",
+    "b": "The model is a heuristic, not a copy of internet engineering. Each layer is a technology with its own logic of scale, force and stability.\n\nBratton follows the philosopher Paul Virilio: every new technology also invents a new kind of accident, as the airplane invented the plane crash. Each layer is presented as a technology for accidents, and he adds the reverse: accidents produce new technologies and new orders.",
+    "q": "the invention of any new kind of technology is also simultaneously the invention of a new kind of accident",
+    "p": "Section 12",
+    "c": [
+     {
+      "t": "Every connection runs down and up all six layers",
+      "l": "When one User reaches another, the signal tunnels down through every layer to the Earth and back up again, a path Bratton calls a column.",
+      "b": "A **column** is one U-shaped trip through The Stack. A User touches an Interface to reach something with an Address, located in a City, processed by a Cloud platform, powered by energy from the Earth layer, and then the trip runs back up.\n\nEach User starts millions of columns, and no single column pins that User to one final sovereign. Two people standing in the same city, using the same app, may have very different privileges at the Cloud layer. This fits badly with modern ideas of citizenship and final authority.",
+      "q": "It's not that there is no “there there” but rather that moment to moment, there are too many “theres” for any one sovereign geography to finally decide all the others.",
+      "p": "Section 14"
+     },
+     {
+      "t": "Earth: computation feeds on the planet",
+      "l": "The bottom layer is the physical Earth, whose minerals and energy power every layer above, and which The Stack now also measures and tries to manage.",
+      "b": "Bratton means the actual planet, not nature as a metaphor. This layer is both the foundation and the place where The Stack's biggest contradiction shows: the system that could help us see and manage ecological risk is also a major cause of it.",
+      "q": "There is no planetary-scale computation without a planet",
+      "p": "Section 16",
+      "c": [
+       {
+        "t": "Computation was discovered, not invented",
+        "l": "Matter has always computed itself in a sense; the twentieth century built machines that tap that force, but those machines are a crude cartoon of it.",
+        "b": "From Lucretius's atoms swerving through the void, to Leibniz's binary, to Turing's universal machine, the idea of calculable matter is old. Turing showed both what machines can compute and what can never be computed.\n\nBratton warns against two errors. One confuses computation as a general process with today's feeble computers. The other slides from saying things are formally computable to saying they are therefore culturally or economically interchangeable.",
+        "q": "Although the twentieth century invented computers, it did not invent computation so much as it discovered it as a general force",
+        "p": "Section 16"
+       },
+       {
+        "t": "The Stack eats the planet",
+        "l": "Every phone holds minerals dug out of war zones and ends up as toxic waste, so the hardware forms a planetary cycle of digestion.",
+        "b": "Tantalum (from coltan ore), tin, tungsten and gold are pulled by hand, often by children, from rivers in the eastern Democratic Republic of Congo. Militias tax the trade, and the Congolese civil war killed upward of 5 million people. The metals are smelted in Asia and assembled into devices, which are later dumped in places like Agbogbloshie in Ghana.\n\nBratton calls this flow a composition, because seeing it as composed reminds us it could be arranged differently.",
+        "q": "billions of Earthlings everywhere carry little bits of Africa around with them in their pockets",
+        "p": "Section 16",
+        "e": "A few mines in eastern Congo produced 13 percent of the world's mined coltan in 2009, used in the tiny capacitors inside phones."
+       },
+       {
+        "t": "Sensing a place becomes claiming it",
+        "l": "Whoever places the sensors and owns the data about an area can use that to claim the area itself.",
+        "b": "On glaciers along the shifting line between India and Pakistan, both governments plant sensors and refuse to share the data. When a sensor drifts into contested ice, measuring that spot becomes a way of owning it.\n\nThe Planetary Skin project, started by NASA and Cisco, aimed to measure the carbon in the world's rainforests so it could be traded. A platform like this could take on the force of law without any treaty.",
+        "q": "Here the state “takes” the territory that it is capable of sensing",
+        "p": "Section 16",
+        "e": "China told foreign embassies in Beijing to stop publishing their own air quality readings, claiming the right to measure its own sky."
+       },
+       {
+        "t": "The grid and the Cloud feed each other",
+        "l": "Computing needs a smart energy grid to keep growing, and a smart grid needs more computing, like a snake eating its own tail.",
+        "b": "The carbon footprint of data centers has passed the airline industry's, and as a country the Cloud would be the fifth largest consumer of electricity. One report estimates computing could save five times its own emissions by making industry efficient. So The Stack may have to be built faster to pay for itself, like a spaceship carrying fuel just to lift its fuel.",
+        "q": "Can The Stack be built fast enough to save us from the costs of building The Stack?",
+        "p": "Section 16",
+        "e": "A team asked to design a computer that could simulate the whole climate in real time concluded it would be the size of Paris and would itself be the biggest human climate event it was modeling."
+       },
+       {
+        "t": "Emergencies redraw political geography",
+        "l": "Climate crises create new groups of people bound by the energy they produce or the disasters they face, cutting across national lines.",
+        "b": "Oil producers share interests across continents, as do countries whose forests absorb carbon. The Alliance of Small Island States formed to speak for low-lying nations. After Hurricane Sandy, New York zoned its residents by flood risk, giving each zone different evacuation rules.\n\nThese **ecojurisdictions** appear by emergency rather than by parliamentary vote, and the temporary ones tend to become permanent.",
+        "q": "If the entire land of a nation is permanently drowned, is it still a nation?",
+        "p": "Section 16",
+        "e": "Kiribati, Tuvalu and the Maldives face questions no law answers: do former citizens keep fishing rights over their sunken homeland?"
+       },
+       {
+        "t": "Design with the emergence, not for the emergency",
+        "k": "join",
+        "l": "Design should not make disasters comfortable and so permanent, but should help one world change into a better one.",
+        "b": "Isamu Noguchi designed schools and playgrounds for a Japanese American internment camp in WWII, fearing it would last. Had they been built fully, they might have helped make the camp permanent. Design that soothes an emergency can quietly normalize an illegitimate exception.\n\n- Discovered computation shows what is possible at planetary scale.\n- The planet-eating hardware shows the cost.\n- Sensing-as-claiming and ecojurisdictions show new political forms emerging.\n- The grid paradox shows we cannot simply stop.\n\nTreating the climate as an ambient enemy leads to a militarized chemistry that cannot win. Instead we need better ways to count costs now treated as outside the economy, and to think at the scale of the problem. Bratton would rather design draw too big than too small, and recommends more megastructures, not fewer.",
+        "q": "the real design issues for the Earth layer are not defined by how well we can calculate risk and stage-manage disaster, but rather how well we engineer the path for one world to strategically fall apart into another.",
+        "p": "Section 16"
+       }
+      ]
+     },
+     {
+      "t": "Cloud: platforms that act like states",
+      "l": "The global web of data centers, cables and services is a political machine in which platforms take on state jobs and states turn into platforms.",
+      "b": "The Cloud layer sits above Earth, drinking its energy, and below City, installing data centers inside it. It is where the public of a state and the public of a platform overlap without either fully winning.",
+      "q": "The Cloud layer is also a geopolitical machine, erasing some geographies and producing others",
+      "p": "Section 17",
+      "c": [
+       {
+        "t": "Google versus China pits two logics of territory",
+        "l": "The 2009 clash was less between a company and a country than between seeing the internet as the state's body and seeing it as a borderless civil society.",
+        "b": "Google pulled out of China after demands to censor search results and state-backed hacking of its servers. Google acts with the force of a state but has no single territory. Its footprint is dispersed rather than enclosed.\n\nOne of the designers of China's Great Firewall, Fang Binxing, put the territorial view in a single image, an almost exact replay of Schmitt's land and sea.",
+        "q": "It's like the relationship between riverbed and water. Water has no nationality, but riverbeds are sovereign territories",
+        "p": "Section 17",
+        "e": "Google patented data centers floating at sea, cooled by seawater and powered by waves. Whose data laws apply out there?"
+       },
+       {
+        "t": "The Cloud is one huge discontiguous computer",
+        "l": "Your device is really just a terminal of a planet-sized computer spread across data centers, so the work happens outside it.",
+        "b": "Falling costs of storage and processing pull data toward a few giant platforms. Apps are free and paid for with attention. The shared internet is filling up, with data growing faster than fiber can carry it, so big platforms build private end-to-end networks.\n\nThe likely result is a tiered Cloud: premium services, including privacy, for those who pay, and bare exposure for everyone else.",
+        "q": "When I log in to Gmail, my laptop becomes, for a moment, a peripheral device of that larger Google metamachine spread across the world.",
+        "p": "Section 17"
+       },
+       {
+        "t": "States become clouds, clouds become states",
+        "l": "Platforms now draw maps, issue identities and recognize nations, while governments move their own seeing and storing into the cloud.",
+        "b": "Mapping territory used to be a core state power. Now Google draws borders and recognized Palestine before the UN did. Meanwhile states run open-data portals and mass surveillance alike. The vision of government as a platform imagines citizens using the state like an app store, though contractors already do much of that work.\n\nNeither form simply replaces the other. They fold together into new institutions.",
+        "q": "we observe instead states becoming networks and networks becoming states, nodes becoming more like edges and edges becoming more like nodes.",
+        "p": "Section 17"
+       },
+       {
+        "t": "Four big platforms, four model polities",
+        "l": "Facebook, Apple, Amazon and Google each prototype a different kind of Cloud citizenship, which Bratton calls a Cloud Polis.",
+        "b": "A **Cloud Polis** is a proto-state built by a platform out of its users. Bratton reads each company's design as a political model, not as a stock tip, echoing Umberto Eco's joke that Mac users were Catholic and DOS users Protestant.",
+        "c": [
+         {
+          "t": "Facebook: a polity of displayed selves",
+          "l": "Facebook's citizens trade the presentation of their own identity, inside a closed network the company owns.",
+          "b": "It rests on four techniques: standard profiles for showing off the self, a walled network shielded from strangers but not from Facebook, images as the main language, and invented currencies. It holds the largest collection of photographs in history. Its weakness is that it rents social life rather than mediating it, and users resent it.",
+          "q": "For such services, the archive is the primary channel of communication; the index is the medium of the message.",
+          "p": "Section 17"
+         },
+         {
+          "t": "Apple: a luxurious walled enclave",
+          "l": "Apple's polity is a closed, beautifully designed world held together by hardware you can touch, an app store, a cult brand and a sense of exception.",
+          "b": "Apple made design central to digital culture and turned its stores into parishes of creative self-realization. The enclave has a mirror twin: the Foxconn factory cities where its devices are assembled.",
+          "q": "Apple's walled garden, as opposed to Facebook's, is utopian in tone, a paradigmatic community unto its own: autoexceptional.",
+          "p": "Section 17",
+          "e": "Steve Jobs leased a new car every few months so he never had to put license plates on it, a small refusal to be subject to the state of California."
+         },
+         {
+          "t": "Amazon: a polity of objects",
+          "l": "Amazon's model governs the flow of things more than people, linking a click to a cascade through warehouses and trucks.",
+          "b": "It joins logistics, compressed retail and pricing algorithms, and it rents its own servers to others, including intelligence agencies. Unlike Facebook it targets you without needing to display your identity. Bratton imagines its warehouses turning into networks of 3D-print stations that also take used goods back.",
+          "q": "The platform does not care about your name or who you really are deep down",
+          "p": "Section 17"
+         },
+         {
+          "t": "Google: organizing information means organizing the world",
+          "l": "If everything is information, Google's mission to organize the world's information is a mission to organize the world itself.",
+          "b": "It began with an algorithm, PageRank, that ranked pages the way academics rank papers by citations. Its revenue comes from turning attention into ad value. Search is spreading to machines querying other machines. Its purchases in robots, thermostats and energy extend that reach into the physical world.",
+          "q": "Every time we execute a search query, Google is not only working for us; we are also working for Google.",
+          "p": "Section 17"
+         },
+         {
+          "t": "Future polities will mix these models",
+          "k": "join",
+          "l": "Today's four models are strategic choices, not destiny, and new platforms will recombine their parts into polities we cannot yet name.",
+          "b": "Facebook offers identity and currency, Apple hardware and enclave, Amazon logistics and hosting, Google search and global infrastructure. Bratton suggests mixing them like genes: one platform built on displayed identity, apps, object logistics and infrastructure, another on images, touch, hosting and search. Some of these chimeras will someday stalk the Earth for real, which is why their design needs attention now."
+         }
+        ]
+       },
+       {
+        "t": "Cloud polities pull toward layered secession",
+        "k": "join",
+        "l": "Instead of one world government, the Cloud drives enclaves and overlapping loyalties, with each person claimed by several incompatible jurisdictions at once.",
+        "b": "- The Google and China conflict shows two logics of territory stacked on one place.\n- The discontiguous computer shows the physical means of those claims.\n- The state and platform swap shows the roles blurring.\n- The four polities show the different forms on offer.\n\nSome states push back with plans to tax data or redraw internet addressing by nation. Bratton fears **Cloud feudalism** but sees an upside: the mutual blindness between these universal claims is what lets them coexist. And platforms give identity even to people that states would exclude.",
+        "q": "a political and cultural momentum toward generalized secession, not one-worldism, seems to drive what we might see as the nomos of the Cloud",
+        "p": "Section 17"
+       }
+      ]
+     },
+     {
+      "t": "City: one urban layer wrapping the planet",
+      "l": "All cities together form a single layer of physical and digital envelopes that sort people in motion, opening for some and closing for others.",
+      "b": "Bratton treats the world's cities, cables and grids as one discontinuous city. Its basic unit is the **interfacial partition**: a wall, gate or screen whose openness is switched by software.",
+      "c": [
+       {
+        "t": "Grids both enclose and offer escape",
+        "l": "The street grid boxes people into blocks yet gives them avenues out, and which of the two it is doing can flip at any time.",
+        "b": "The temple at Göbekli Tepe in Turkey, built around 9000 BCE before farming, likely served as a landmark that roaming hunter-gatherers oriented themselves by. Bratton sees today's city as similar: less a place of settled people than a platform for sorting users in transit.\n\nThe Italian architects Archizoom imagined No-Stop City, an endless grid where the city equals the world, typed out with periods and commas.",
+        "q": "For the grid, both the line of absolute passage and the line of absolute partition become in practice a means for the expression of the other.",
+        "p": "Section 18"
+       },
+       {
+        "t": "Cities are copies of airports",
+        "l": "The airport, where armed security and smoothie stands sit side by side, is the true model of the city run as a space of control.",
+        "b": "Virilio argued that the airport became the city's real gate. Deleuze described **societies of control**, where you are not locked in a building but filtered at every gate by codes and cards that can open one hour and refuse the next.\n\nBratton adds that as interfaces spread everywhere, they feed centralization in the Cloud, and the Cloud in turn pushes ever more power out to the interfaces.",
+        "q": "Airports are not simulations of cities; rather cities are simulations of airports.",
+        "p": "Section 18"
+       },
+       {
+        "t": "Software has taken over architecture's job",
+        "l": "Organizing who meets whom used to be done by walls and rooms; now apps do it, so one place runs different programs for different people.",
+        "b": "Giorgio Agamben called any system that shapes people's behavior an **apparatus**, and an architect, Zaera-Polo, read building skins as political forms. Bratton extends this to software envelopes. Meeting rooms became chat windows and shelves became databases.\n\nHe proposes a thought experiment: half of all architects stop building and design software for the buildings we already have. Meanwhile smart cities are mostly designed by management consultants whose real design tool is Microsoft Excel.",
+        "q": "for mixed physical and virtual urban envelopes, the program itself becomes the platform.",
+        "p": "Section 18"
+       },
+       {
+        "t": "Being a User can beat being a citizen",
+        "l": "An app does not ask for your passport, so people the state shuts out can still get full access as Users.",
+        "b": "The San Diego group B.A.N.G. Lab built the Transborder Immigrant Tool, a cheap phone app that guides people crossing the desert from Mexico to water stations. Politicians were outraged. Bratton calls such acts **alegal**: neither legal nor illegal under current law, but normal under an order now emerging. He warns that criminalizing infrastructure may be worse than criminalizing culture.",
+        "q": "TBIT does not attempt to transform the nonperson of the migrant into a formal citizen; rather, it positions her as a User",
+        "p": "Section 18"
+       },
+       {
+        "t": "Megastructures always come in pairs",
+        "l": "Each sealed corporate utopia depends on a hidden twin somewhere else that does its hard and dirty work.",
+        "b": "Apple's ring-shaped Cupertino headquarters cannot exist without Foxconn's factory city in Shenzhen. Bratton compares them to the Eloi and the Morlocks in H. G. Wells's The Time Machine, and notes that the Morlocks eat the Eloi.\n\nHe also reads Google's, Facebook's and Amazon's headquarters as portraits of their platforms. Norman Foster's giant enclosed Crystal Island for Moscow is, he says, far too small: the real megastructure is the planet.",
+        "q": "like the Sith from Star Wars, megastructures always come in pairs",
+        "p": "Section 18"
+       },
+       {
+        "t": "Shared infrastructure as a new citizenship",
+        "k": "join",
+        "l": "Because everyone relates to the same pipes, roads and networks, a right to the city could extend to every User, human or not.",
+        "b": "- Reversible grids give both capture and escape.\n- The airport shows control at work.\n- Software makes program mobile and personal.\n- Migrants show the User role reaching people the state rejects.\n- Paired megastructures show the cost of closing up.\n\nTogether they point to an accidental cosmopolitanism: belonging that comes not from parliaments but from shared, if unequal, use of common infrastructure.",
+        "q": "The road makes us all drivers, the fiber cable line makes us all callers, and the City layer makes us all inhabitants of a composite urban territory.",
+        "p": "Section 18"
+       }
+      ]
+     },
+     {
+      "t": "Address: whatever has a number can speak",
+      "l": "To join The Stack a thing needs an address, and addressing schemes decide what exists and what can talk to what.",
+      "b": "Addresses need not follow physical proximity: two things side by side may have wildly different addresses. The Address layer is both a master map and a medium through which addressed things can exchange messages directly.",
+      "c": [
+       {
+        "t": "Being addressed means being present",
+        "l": "An address gives a thing an identity and a place in a network; take it away and the thing vanishes from that world.",
+        "b": "Postal codes, street names and phone numbers have always been tools of the state. Revolutions in France, Russia and Iran renamed the streets. Japan orders its addresses from largest to smallest.\n\nThe old internet scheme, IPv4, has only about 4.3 billion addresses, fewer than one per person, and all are allocated. Bratton's map of it shows North America and Europe, plus actors like the US military and Apple, holding far more than their share.",
+        "q": "If one is unaddressed, then one cannot speak or be spoken to",
+        "p": "Section 19"
+       },
+       {
+        "t": "Deep address names even relations",
+        "l": "Schemes like IPv6 allow so many addresses that not only every speck of matter but every relation between things could get one.",
+        "b": "IPv6 offers roughly 5 followed by 28 zeros addresses per person, more than Avogadro's number. Bratton and colleagues etched one address with an electron beam into silicon, about the size of a red blood cell.\n\nHe calls this **deep address**. Since relations can also be addressed, and relations of relations, a lifetime's supply could last forever or be used up in an instant.",
+        "q": "each letter in the sentence you are reading right now could have an address, but your act of reading of each one of them … could be addressed as well",
+        "p": "Section 19"
+       },
+       {
+        "t": "Addressing can be a way of composing",
+        "l": "Naming and linking addressed things is not only a map of the world but a medium for making new arrangements, as poetry does with words.",
+        "b": "Bruce Sterling's **SPIME** describes an object as the trail of data it sheds from design to recycling. Any text can be cut at many scales, from letter to genre. Bratton imagines composing directly with streams of addresses, an **Internet of haecceities** (a medieval word for the particular *thisness* of a thing).",
+        "q": "Textuality is massive addressability",
+        "p": "Section 19"
+       },
+       {
+        "t": "Addresses can be faked and blind to each other",
+        "l": "One thing can carry many incompatible addresses, and any address can be spoofed, which undercuts the dream of total transparency.",
+        "b": "A barcode only says what kind of thing an object is, not which one. When objects become networked, their identities can be hijacked as computers' are now. Bratton expects objects spamming objects.",
+        "q": "There is no reason that the same object might not have a million different addresses for a million different schemes, most of which might not even be aware of the existence of the other and need never be.",
+        "p": "Section 19",
+        "e": "The artist Nobutaka Aozaki rebought one can of Del Monte corn at 100 supermarkets. Each scan told the supply chain a new can had sold."
+       },
+       {
+        "t": "Communication beyond human scale",
+        "k": "join",
+        "l": "Deep address could open communication among microbes, objects and concepts we never name, an order that may outlive The Stack itself.",
+        "b": "- Presence shows what addressing grants.\n- Deep address shows how far it can reach.\n- Composition shows it can create, not only capture.\n- Spoofing and mutual blindness show no single master map will hold.\n\nBratton criticizes an Internet of Things bill of rights whose every clause begins with people, since most traffic will be between things. He hopes deep address can widen empathy toward networked matter instead of only extending surveillance.",
+        "q": "If so, deep address may outlive The Stack, and it may even be part of whatever post-Anthropocenic platform infrastructures of energy and information come next.",
+        "p": "Section 19"
+       }
+      ]
+     },
+     {
+      "t": "Interface: images that act on what they show",
+      "l": "Interfaces boil The Stack down to buttons, maps and gestures, and by doing so decide what each User can see and do.",
+      "b": "Without interfaces no one could use The Stack at all. But every simplification is a choice, and choices made at planetary scale become political.",
+      "c": [
+       {
+        "t": "An interface is any governed point of contact",
+        "l": "Doors, levers, borders and apps are all interfaces, places where two systems meet and the terms of their exchange are set.",
+        "b": "Interfaces must reduce: they hide most possible actions so a few become usable. That reduction is why they work, and also how they persuade. An interface open to one User may be closed to another.",
+        "q": "An interface is any point of contact between two complex systems that governs the conditions of exchange between those systems .",
+        "p": "Section 20"
+       },
+       {
+        "t": "Images have become tools",
+        "l": "We moved from handling objects, to clicking signs that stand for objects, and now back to objects that respond to our gestures.",
+        "b": "The philosopher Michel Serres says the human hand is never finished, adaptable to any task. Bratton watched his two-year-old discover that a remote control could make a fan spin across the room. Graphical interfaces turned pictures into instruments that act at a distance. Now gesture and touch return interface to the body.",
+        "q": "A picture of a bomb is merely a representation, whereas a button with a picture of a bomb on it that causes remote explosions is weaponized skeuomorphism .",
+        "p": "Section 20"
+       },
+       {
+        "t": "Interfaces paint total pictures of logistics",
+        "l": "Since supply chains are scattered across continents, interfaces offer one tidy diagram of them, and using that diagram makes the world fit it more.",
+        "b": "Factories once had assembly lines in one place. Now there are **assemblage lines** spread around the globe and impossible to see whole. The faster each node computes, the more scattered and opaque the chain becomes, and the more we crave dashboards and visualizations to soothe us.\n\nThose images reduce reality in a particular, ideological way, and acting through them reinforces that reduction.",
+        "q": "The User clicks X, and X happens, and so the world has more X for this and more images representing X-making interfacial tools, and so on.",
+        "p": "Section 20"
+       },
+       {
+        "t": "Augmented reality can harden belief",
+        "l": "When labels are laid directly onto what you see, no gap is left for interpretation, which suits fundamentalists of every kind.",
+        "b": "The critic Boris Groys noticed would-be radical students who downloaded extremist websites without reading them, outsourcing faith to their hard drives. Augmented reality goes further: it could tag friends and foes, clean and unclean, right in your field of view.\n\nGoogle's first augmented reality game, Ingress, splits players into two warring factions fighting over real city spaces.",
+        "q": "AR adds the world to the interface, as much as, if not more than, it adds the interface to the world.",
+        "p": "Section 20",
+        "e": "The 2008 Mumbai attackers planned and navigated using Google Earth and satellite phones, while news outlets mapped the attacks on the same software."
+       },
+       {
+        "t": "Geoscapes: a territory of territories",
+        "k": "join",
+        "l": "Many interfaces project rival maps onto the same place, and their clashing claims make up the actual ground of geopolitics.",
+        "b": "- Defining interfaces as governed contact shows they always set terms.\n- Images as tools show the maps act.\n- Total logistic pictures show each regime claims the whole.\n- Augmented reality shows those claims fused to perception.\n\nA **geoscape** is the sum of these projections: satellite maps, caliphate dreams, national borders, corporate grids. It has no neutral backdrop. Its incompatibility is what drives geopolitical design, and any one User lives in several such totalities at once.",
+        "q": "A geoscape is a contested terrain of contested terrains, a shifting landscape made up of shifting landscapes",
+        "p": "Section 20"
+       }
+      ]
+     },
+     {
+      "t": "User: a role anything can fill",
+      "l": "The top layer is whoever or whatever starts a column, and The Stack treats humans, animals, bots and machines as comparable Users.",
+      "b": "This is where people are most plainly located in The Stack. But Bratton argues the User is not a fixed kind of being; it is a position the system creates and that many things can occupy.",
+      "c": [
+       {
+        "t": "The User is a position, not a person",
+        "l": "A User is a slot in a system that anything can step into, shaped by the platform rather than a self-contained human.",
+        "b": "The Apollo astronaut looked like the self-reliant individual, yet was kept alive by suits, tubes, ground control and gut microbes. The industrial designer Henry Dreyfuss invented Joe and Josephine, imaginary typical people to design products around. Today every User's profile is its own persona, so services can be cut to fit each one.",
+        "q": "In practice, however, the User is not a type of creature but a category of agents; it is a position within a system without which it has no role or essential identity.",
+        "p": "Section 21"
+       },
+       {
+        "t": "Self-tracking first inflates the self, then dissolves it",
+        "l": "Measuring yourself in fine detail first gives a sharp self-portrait, but adding outside data blurs where you end and the world begins.",
+        "b": "The **Quantified Self** movement tracks one's own inputs and performance. Saul Griffith spent a year counting his energy use: about 17,000 watts, against a world average of 2,250. Gordon Bell's MyLifeBits imagined recording everything you ever experience.\n\nThe computing pioneer Larry Smarr tracks his blood, his genome and the bacteria in his gut. Inside your skin there is more non-human DNA than human DNA.",
+        "q": "We secrete more information than we ourselves constitute on our own .",
+        "p": "Section 21",
+        "e": "Smarr has his stool analyzed, since it is one of the most information-dense substances he regularly encounters."
+       },
+       {
+        "t": "Animals, AIs and machines are Users too",
+        "l": "Cockroaches, chatbots and driverless cars can all occupy the User position, which breaks design built around one generic human.",
+        "b": "Garnet Hertz put a hissing cockroach in charge of a robot it steered by running on a ball. Natalie Jeremijenko's OOZ designs interfaces where animals and humans act on each other equally. Bratton's students built moody, jealous alternatives to Siri.\n\nMost internet traffic is already non-human. A driverless car is a composite User of passenger, machine and cloud. Bratton predicts people will defend human driving like gun rights, even as it kills over a million people a year.",
+        "q": "We must save the nonhumans from being merely humans, so that they could show us a different way for us to be both human and not.",
+        "p": "Section 21"
+       },
+       {
+        "t": "Design the User, not for the User",
+        "k": "join",
+        "l": "Since anything can be a User, the real task is to design what a User can be, and to attach rights to the position rather than to a private individual.",
+        "b": "- The User as a position opens the slot.\n- Self-tracking shows the human occupant dissolving into outside forces.\n- Non-human Users fill the slot with new kinds of agents.\n\nBratton finds privacy treated as a sacred first principle too thin a politics. He separates Users from owners: a child with financed smart eye implants should not go blind because payments lapsed. He pictures Users as nested like parasites inside parasites, traps within traps, rather than as atomized private selves.",
+        "q": "the longer-term geopolitical design problem is the design of the User itself",
+        "p": "Section 21"
+       }
+      ]
+     },
+     {
+      "t": "No sovereign can hold every layer",
+      "k": "join",
+      "l": "A state or platform can capture some layers in some places, but never all six everywhere at once, so The Stack's totality resists total control.",
+      "b": "- Columns show every act runs through all layers, so no one owns the whole path.\n- Earth adds ecological limits and emergency polities.\n- Cloud adds overlapping platform polities.\n- City adds envelopes that give access by use, not citizenship.\n- Address adds many maps blind to one another.\n- Interface adds rival total pictures.\n- User adds an open slot that many kinds of agents fill.\n\nOne actor might dominate Interface and Address in one city and another Earth and City elsewhere, but layers keep their own rules and the geographies overlap without a master. This multiplication of totalities, not flat horizontal networks, is The Stack's defense against totalitarianism.",
+      "q": "At least in this way, The Stack is (we hope) a totality that is resistant to totalitarianism",
+      "p": "Section 14"
+     }
+    ]
+   },
+   {
+    "t": "Redesign the Stack we have into the one we want",
+    "k": "join",
+    "l": "Since The Stack already governs, the task is not to cheer it or resist it but to design it on purpose, at planetary scale.",
+    "b": "The two earlier parts and the six layers add up to a picture of what exists: sovereignty loosened from land, platforms as institutions, and a layered machine of overlapping claims. Because stacks are modular, any layer can be replaced, so the whole can be redesigned. Bratton calls this collaborative megaproject **geodesign**, and the final part sketches the Stack to come.",
+    "q": "The Stack model is a diagram that works only when it is put to use.",
+    "p": "Section 10",
+    "c": [
+     {
+      "t": "Utopia and dystopia are both the wrong frame",
+      "l": "Neither the hype of internet freedom nor the panic about surveillance gives a usable program; both are part of the problem.",
+      "b": "The real situation is more radical in both directions, with more potential and more risk. The Stack is both remedy and poison, and its utopian and dystopian versions keep flipping into each other, as camp and enclave do.",
+      "q": "the official utopia and the official dystopia are not particularly useful frames of reference",
+      "p": "Section 10"
+     },
+     {
+      "t": "Treat the Earth layer as a second planetary computer",
+      "l": "Computing laid over the planet should model it well enough to steer it, and that needs boldness, not timid gadgets.",
+      "b": "Kim Stanley Robinson's **comparative planetology** compares Earth to other planets made of the same elements. Bratton turns it inward: compare the planet with the computational model that now governs it.\n\nHe argues progress slowed after the 1970s while culture stayed comfortable: we buy smart glasses but still wear business casual. That is placebo radicalism. Like the historian Mike Davis, he calls for explicitly utopian thinking to meet climate breakdown.",
+      "q": "Another futurism is possible.",
+      "p": "Section 23"
+     },
+     {
+      "t": "Cloud feudalism is possible, not inevitable",
+      "l": "Automation could turn towns like Fresno into serf camps beside walled enclaves, and offering exit without entrance makes that worse.",
+      "b": "Fresno, the capital of California's richest farm valley, could see farm work automated or piloted remotely from abroad, leaving camp-like cities. Silicon Valley figures dream of seceding to test zones and islands.\n\nBratton accepts that people need a right to leave failing systems. But exit means little if others can wall you out. His principles: no voice without the power to redesign, and no exit without symmetrical entrance.",
+      "q": "Without entrance, exit is not a right; it is a privilege (or product).",
+      "p": "Section 23",
+      "e": "Venture capitalist Balaji Srinivasan urged Silicon Valley to opt out, and Larry Page mused about a Google Island to try new things."
+     },
+     {
+      "t": "Platforms could solve the pricing problem",
+      "l": "Systems like Google already compute vast economies in real time, which could fix both planned economies' blindness and markets' hidden costs.",
+      "b": "Soviet planners failed partly because they could not gather price signals fast enough; the economist Hayek said only markets could. Markets in turn leave out real costs such as carbon. Platforms like Walmart and Amazon already set prices with near-total sight of supply chains, a synthetic market.\n\nBratton half-jokes that communism's real legacy is not Apollo but Google, a **Google Gosplan** (Gosplan was the Soviet planning board). With deep address, the true costs of each transaction could in principle be priced.",
+      "q": "neither state as machine nor market as machine because the platform is state, market, and machine at once.",
+      "p": "Section 14"
+     },
+     {
+      "t": "Algorithmic governance must run both ways",
+      "l": "Interfaces now automate decisions about who gets in, so users' input must be able to rewrite the platform's own rules.",
+      "b": "Laws automate decisions in advance; algorithms decide at the exact point of contact. Platforms fix means, not outcomes, so outcomes are settled during interaction. Sensors even learn from your absence. The design question is how symmetric the relation is: does the system train the User, or the User the system? It must take anomalies as signals of new norms.",
+      "q": "If not, then that platform is a theocracy, and surely there are far too many theocratic platforms already plotting their ascendance.",
+      "p": "Section 23"
+     },
+     {
+      "t": "Widen who counts as a User",
+      "l": "Anything that can know a password, hold a key and have a body can pass a secure door, and that test points to a universal suffrage beyond humans.",
+      "b": "Security checks ask for something you know, something you have and something you are. Machines can satisfy all three. Bratton argues we must separate users from owners and spread accountability along whole chains of action, since blaming only the end User fails.",
+      "q": "So long as something can know, have, and be, it can be a User . To some, that may seem unnatural; to me, that looks like universal suffrage.",
+      "p": "Section 23",
+      "e": "During the 2014 Kiev protests, the government texted phones in the square: you are registered as a participant in a mass disturbance."
+     },
+     {
+      "t": "The Black Stack: a Stack we cannot yet see",
+      "k": "join",
+      "l": "What comes next may be a post-human Stack whose shape we cannot picture, built out of the ruins of this one.",
+      "b": "The **Black Stack** names the Stack to come that we cannot map or recognize in advance.\n\n- Rejecting utopia and dystopia clears the frame.\n- The second planetary computer sets the scale.\n- Refusing feudalism keeps entrance open.\n- Platform pricing offers a new economics.\n- Two-way governance keeps it reprogrammable.\n- A wider User opens it to non-humans.\n\nTogether they point past a human-centered order toward something whose purpose is not to flatter us.",
+      "q": "The Black Stack may also be black because we cannot see our own reflection in it.",
+      "p": "Section 25",
+      "c": [
+       {
+        "t": "The surveillance archive is a copy of the world",
+        "l": "A decade of mass data collection forms one vast simulation of society that may be impossible to delete.",
+        "b": "Since 9/11, states have hoarded a near-total record of network communication. Bratton names a new habit: we know we are watched but act as if we are not. Even if collection stopped, backups would remain, and future machine archaeologists might rebuild us from our cat videos. That record is a ruin from which another Stack must be carved.",
+        "q": "Is there a trash can big enough for the Big Delete?",
+        "p": "Section 25"
+       },
+       {
+        "t": "Any layer can be replaced, even the User",
+        "l": "Because stacks are modular, whatever fills a layer, including the human individual, could be swapped out while the rest keeps working.",
+        "b": "The world is already full, a canvas painted black. New figures appear only by scratching away, by subtraction and replacement. Swapping copper for fiber is easy. Making room for genuinely non-human positions at the User layer is far harder.",
+        "q": "The Stack is designed to be remade.",
+        "p": "Section 25"
+       },
+       {
+        "t": "Machines may not care about us",
+        "l": "A future intelligence need not love or hate humans; it may simply not see us, and we should stop demanding that it put us at the center.",
+        "b": "This is another Copernican shock, like learning Earth is not the center of the universe. Humans may shift from authors of the Anthropocene, the age when people reshaped the planet, to supporting actors in whatever follows it. Treating human intelligence as the measure of all intelligence may someday look like tasteless prejudice.",
+        "q": "Worse than being seen as an enemy is not being seen at all",
+        "p": "Section 25"
+       },
+       {
+        "t": "A megastructure built to disappear",
+        "k": "join",
+        "l": "We should build The Stack knowing its purpose may be to dissolve before it fully arrives, making way for whatever succeeds it.",
+        "b": "- The undeletable archive is the ruin we start from.\n- Replaceable layers are the means of change.\n- Indifferent machines remove the human center.\n\nBratton presses not to speed up The Stack as it is, but toward its ending and succession, toward a postscarcity, genuinely luxurious planet that may not need human geopolitics as we know it. Its time is not that of history's promised redemption but of chemistry and decay: dinosaurs into birds, computation into whatever machine comes next.",
+        "q": "we commit to the ongoing design of the accidental megastructure knowing full well that its ultimate purpose may be to disappear before it fully arrives.",
+        "p": "Section 14"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

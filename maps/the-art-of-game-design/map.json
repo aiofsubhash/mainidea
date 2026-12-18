@@ -1,0 +1,728 @@
+{
+ "slug": "the-art-of-game-design",
+ "title": "The Art of Game Design: A Book of Lenses",
+ "author": "Jesse Schell",
+ "year": "2008",
+ "kind": "book",
+ "themes": [
+  "Design and products",
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "CRC Press second edition (2015), EPUB text. The file has no printed page numbers, so citations give the chapter (or the 'Hello' introduction)."
+ },
+ "tree": {
+  "t": "Designers craft experiences through imperfect lenses",
+  "l": "A game is only a tool for producing an experience in someone's head, and since no single theory explains how to do that, the designer looks at the game from as many angles as possible.",
+  "b": "Schell's core claim is that the designer's real product is an experience that exists only in the player's mind. You can only touch the game itself (rules, boards, code), so the work is like building a ship in a bottle.\n\nThere is no unified theory of what makes games good. Instead he offers 113 **lenses**: small sets of questions, each one a different way of looking at a design. None of them is complete, but together they let you judge a design from many sides and then decide for yourself.",
+  "q": "Good game design happens when you view your game from as many perspectives as possible.",
+  "p": "Hello",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A juggler, engineer, Disney Imagineer and professor wrote down the rules of thumb he had gathered, because game design still has no periodic table.",
+    "k": "context",
+    "b": "Schell worked as a circus juggler, comedian, magician's apprentice, and software engineer at IBM. He designed theme park rides and online games for Disney, founded his own studio, and taught game design at Carnegie Mellon.\n\nHe compares the field to alchemy before Mendeleev: a patchwork of half-right rules that still gets results. The book builds a map one element at a time, starting with the designer and adding the experience, the player, the game, the team and the client. It focuses on simple classic games, because their principles are principles of human psychology and outlast any genre.",
+    "q": "Game designers await their Mendeleev.",
+    "p": "Hello"
+   },
+   {
+    "t": "The experience is the real product",
+    "l": "What players feel while playing is the point, and the game is just the machine that makes that feeling happen.",
+    "c": [
+     {
+      "t": "The game is not the experience",
+      "l": "The game enables the experience, but the two are different things, and designers are judged by the experience.",
+      "b": "Schell uses the old question about a tree falling in a forest. Designers care about the sound someone hears, not about how the tree falls. The game and the player are real. The experience is imaginary, yet it is the reason anyone plays.\n\nBecause experiences can't be built directly, the designer makes an artifact and hopes the right experience rises out of it.",
+      "q": "The game is not the experience. The game enables the experience, but it is not the experience.",
+      "p": "Ch. 2",
+      "c": [
+       {
+        "t": "Interactivity widens the gap",
+        "l": "Players control pacing and choices, so designers can't be as sure of the result as a novelist, but in return they get feelings no other medium offers.",
+        "b": "A book or film maps fairly directly onto what the reader feels. Games hand much of the sequence to the player and even add random events. That makes the gap between artifact and experience obvious, and hard to predict. Designers accept this because some feelings only arise when you choose for yourself.",
+        "q": "There are certain feelings: feelings of choice, feelings of freedom, feelings of responsibility, feelings of accomplishment, feelings of friendship, and many others, which only game-based experiences seem to offer.",
+        "p": "Ch. 2"
+       },
+       {
+        "t": "Capture the essence, not the reality",
+        "l": "Don't copy a real experience whole. Find the few things that made it special and deliver those, by any means that works.",
+        "b": "Remembering a snowball fight, some details are essential (school canceled, the perfect packing snow, laughing) and some are not (corduroy pants). To convey 'it was so cold', a game could use shivering animations, a whistling wind, or a rule that gloves make worse snowballs. None of those has to match what really happened.\n\nChris Klug's James Bond role-playing game gave players a small budget of Hero Points to bend dice rolls, which brought back the spectacular risks of the films.",
+        "q": "What you need to do is to capture the essence of those experiences for your game.",
+        "p": "Ch. 2",
+        "e": "Wii Sports baseball dropped nine innings and stolen bases and put all its effort into making the bat swing feel right."
+       },
+       {
+        "t": "Know the target feeling before building",
+        "l": "Once you can name the experience you want and its essential parts, you know which parts of the game are safe to change and which are not.",
+        "k": "join",
+        "b": "Interactivity means the result is uncertain. Naming the essence gives you a target to aim that uncertainty at. Designers who skip this only stumble onto good experiences by luck.",
+        "q": "Without that goal, you are just wandering in the dark.",
+        "p": "Ch. 2"
+       }
+      ]
+     },
+     {
+      "t": "Trust introspection, then check others",
+      "l": "Your own feelings are a reliable guide to experience, as long as you remember that other players may feel differently.",
+      "b": "Psychology split between behaviorists (measure behavior) and phenomenologists (examine experience from the inside), and science chose behavior. Designers can use both, and can also borrow the cultural anthropologist's habit of living among the people they study.\n\nIntrospection has two perils. The first, mistaking a feeling for a fact about the world, hardly matters to designers, because how things feel is exactly what they care about. Aristotle's physics failed, but his writing on drama and ethics still holds. The second peril is real: what is true for you may not be true for your audience. The cure is to watch others and imagine yourself in their place.\n\nTo observe a feeling without spoiling it: analyze the memory afterward, play through twice, take quick mental glances, or practice watching yourself silently. Above all, be able to say exactly what you liked and why.",
+      "q": "when dealing with the human heart and mind and trying to understand experience and what things feel like, introspection is an incredibly powerful and trustworthy tool.",
+      "p": "Ch. 2",
+      "e": "Schell's college friend could only ever say the cafeteria pizza was 'just bad', which gave nothing to improve."
+     },
+     {
+      "t": "Venues outlast platforms",
+      "l": "Devices come and go, but the places we play, like the living room or a quiet corner, barely change, and each one suits a different kind of game.",
+      "b": "Schell's venues:\n\n- **Private:** the hearth (the TV that replaced the fireplace, good for shared and watchable games), the workbench (solitary, intense computer play), the reading nook (relaxed, lean-back play).\n- **Public:** the theater, the arena, the museum. The rule is to give people something they can't get at home.\n- **In between:** the gaming table, the playground, and 'anywhere' (phone games played in tiny bites).",
+      "q": "while games and technologies change constantly, venues change very little.",
+      "p": "Ch. 3",
+      "e": "The game industry dismissed the iPad, but it became a hit because it fit the reading nook: calm, simple games played in bed or on the couch."
+     },
+     {
+      "t": "A game is playful problem solving",
+      "l": "Every game hands you a problem to solve, and what makes it a game is the free, playful attitude you bring to it.",
+      "c": [
+       {
+        "t": "Fun is pleasure with surprises",
+        "l": "Lying in the sun is pleasant but not fun; fun needs some sparkle of the unexpected.",
+        "b": "Our brains are wired for surprise. In one study, random sprays of sugar water felt more pleasurable than sprays on a fixed pattern, even though the amount of sugar was the same.",
+        "q": "Fun is pleasure with surprises.",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Play is manipulation that indulges curiosity",
+        "l": "Play means freely poking at something to answer your own question, so whether an activity is work or play depends on your attitude, not the activity.",
+        "b": "Play is driven by questions like 'What happens when I turn this knob?' or 'Can we beat this team?'. The more obligated you feel to do something, the more it feels like work. As Santayana put it, work and play become like servitude and freedom.",
+        "q": "Play is manipulation that indulges curiosity.",
+        "p": "Ch. 4",
+        "e": "Factory worker Rico turned a 43-second assembly task into a personal race and brought it down to 28 seconds, saying it beat watching TV."
+       },
+       {
+        "t": "Games create their own value",
+        "l": "Things inside a game, like Monopoly money, matter only inside it, and how much they matter is a measure of how compelling the game is.",
+        "b": "Greg Costikyan calls this **endogenous** meaning: value created inside the system. Roulette needs real money because it generates little value on its own. Some online games are so compelling that their imaginary items sell for real money.",
+        "q": "A game's success hinges on the players' willingness to pretend it is important.",
+        "p": "Ch. 4",
+        "e": "Players ignored the yarn balls in Bubsy because they did nothing, but hoarded the rings in Sonic 2, which protected them and earned extra lives."
+       },
+       {
+        "t": "A problem-solving activity with a playful attitude",
+        "l": "Ten qualities pulled from other definitions turn out to be the steps of solving a problem, plus the free choice to play.",
+        "k": "join",
+        "b": "When we solve a problem we set a goal, frame the rules, build a simplified model of reality in our heads, engage, and finally win or lose. That inner model is Huizinga's **magic circle**. Surprise makes the problem fun, curiosity makes it play, and internal value makes it matter.\n\nEven the card game War fits. Children treat it as the problem 'Can I control fate?' and stop playing once they learn they can't.",
+        "q": "A game is a problem-solving activity, approached with a playful attitude.",
+        "p": "Ch. 4"
+       }
+      ]
+     },
+     {
+      "t": "Shape a playful problem for a felt essence",
+      "l": "Since you can only touch the game, you build a playful problem space, suited to its venue, that reliably produces the experience you have felt and named.",
+      "k": "join",
+      "b": "- The artifact/experience split tells you what you are really making.\n- Introspection lets you name the essence you want.\n- The venue tells you where and how it will be felt.\n- The definition of a game tells you the raw material: a problem, entered freely, with its own internal value."
+     }
+    ]
+   },
+   {
+    "t": "The experience happens in the player's mind",
+    "l": "Game experiences exist only inside human brains, so designers must understand who the players are and how their minds work.",
+    "c": [
+     {
+      "t": "Know players better than they know themselves",
+      "l": "Players often can't say what they'll enjoy, so the designer has to project into their minds and learn their tastes deeply.",
+      "b": "Walt Disney walked the half-built Disneyland crouching down to see it at a child's eye height. You can recall your own past self, or study an unfamiliar audience the way an anthropologist would.\n\nUseful groupings:\n\n- **Age:** nine brackets, from toddlers to empty nesters, each with different play patterns.\n- **Gender (as broad generalizations):** males lean toward mastery, competition, destruction, spatial puzzles and trial and error. Females lean toward emotion, real-world connection, nurturing, verbal puzzles and learning by example.\n- **Psychographics:** what kind of pleasure someone seeks. Marc LeBlanc lists sensation, fantasy, narrative, challenge, fellowship, discovery, expression and submission. Richard Bartle sorts players into achievers, explorers, socializers and killers. Many more pleasures, like anticipation, thrill or wonder, fall outside any list.",
+      "q": "You must know what your audience will and will not like, and you must know it even better than they do.",
+      "p": "Ch. 9",
+      "e": "In Disney's pirate game, mothers ended up at the ship's wheel, steering so the whole family had fun, so the team made steering easy for non-gamers."
+     },
+     {
+      "t": "Four mental powers make play possible",
+      "l": "Modeling, focus, empathy and imagination are the brain abilities games depend on.",
+      "c": [
+       {
+        "t": "Minds run on simplified models",
+        "l": "We never deal with reality directly, only with simplified models of it, and games are models already simplified for us.",
+        "b": "Colors are an artifact of the retina, and cartoon outlines match how the brain separates objects. That is why Charlie Brown, with his huge head and drawn lines, still reads as a boy. Games strip away complexity the same way, which makes them relaxing and also good practice for the real world.",
+        "q": "games, with their simple rules, are like Charlie Brown, they are predigested models that we can easily absorb and manipulate.",
+        "p": "Ch. 10",
+        "e": "The gasp at the end of a magic trick is the sound of an audience's mental models breaking."
+       },
+       {
+        "t": "Flow sits between boredom and frustration",
+        "l": "Players lose themselves when goals are clear, feedback is immediate, nothing distracts, and the challenge keeps pace with their rising skill.",
+        "b": "Mihaly Csikszentmihalyi's **flow** is sustained, energized, enjoyable focus. As skill grows, challenge must grow with it, or the player slides into boredom or anxiety. The best path isn't a straight climb but a rhythm of tension and release: a hard stretch, a reward that makes things easier, then rising challenge again.",
+        "q": "Flow activities must manage to stay in the narrow margin of challenge that lies between boredom and frustration",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Empathy and imagination put players inside",
+        "l": "We automatically feel what others feel and fill in missing details, so a game only has to supply part of the picture.",
+        "b": "Actors making eye contact catch each other's emotions without trying. In games you go further and lend a character your whole decision-making.\n\nHear 'the mailman stole my car' and you instantly imagine his looks, the street and the car's color, none of which you were told. Imagination serves both storytelling and problem solving.",
+        "q": "in games, you don't just project your feelings into a character, you project your entire decision-making capacity into that character",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Games are models made to be inhabited",
+        "l": "A game is a ready-made model the player can focus on, feel through and fill in, which is why it can feel as real as reality.",
+        "k": "join",
+        "b": "Modeling makes the game easy to grasp, focus keeps the player there, empathy carries them into characters, and imagination completes what you left out. Designers can also turn these powers on themselves to predict players.",
+        "q": "if you can understand and control how that illusion is formed in your player's mind, you will create experiences that feel as real, or more real, than reality itself.",
+        "p": "Ch. 10"
+       }
+      ]
+     },
+     {
+      "t": "Motivation makes trivial things matter",
+      "l": "Games make unimportant things, like a ball through a hoop, feel urgent by tapping real human needs and drives.",
+      "b": "- **Needs:** Maslow's hierarchy explains why multiplayer games, which meet social needs, hold people. Self-determination theory names three mental needs, competence, autonomy and relatedness, and games meet all three.\n- **Intrinsic vs. extrinsic:** in one study, children paid to draw made more but worse pictures, and stopped drawing when the pay stopped. Bolting points onto an activity can drain its natural appeal.\n- **Wanna vs. hafta:** seeking pleasure and avoiding pain are separate brain systems. A button that instantly does your taxes is great; a button that instantly wins Angry Birds is the worst game ever. Free-to-play games that drift into obligations get 'divorced'.\n- **Novelty** draws players in, but needs a solid game underneath.\n- **Judgment:** people don't hate being judged, only being judged unfairly.",
+      "q": "the goal of all entertainment experiences is to take something unimportant … and make it seem very important indeed.",
+      "p": "Ch. 11"
+     },
+     {
+      "t": "Interest curves chart the experience",
+      "l": "Plotting a player's interest over time shows whether the experience has a hook, rising peaks with rests, and a grand finale.",
+      "b": "A good curve: some interest coming in, a strong hook, rising peaks with small dips, a climax, and the guest leaving wanting more. Curves can be **fractal**: the whole game, each level and each challenge can share the same shape.\n\nInterest has three sources: **inherent interest** (risk and dramatic change beat cheese sandwiches), **poetry of presentation** (beauty), and **projection** (how much the player imagines themselves inside). Tetris has little of the first two but huge projection. Disney's CEO always asked for 'the top ten moments' of a proposed ride.",
+      "q": "It requires a real change in perspective to rise above the show and look at it as a whole from the audience's point of view.",
+      "p": "Ch. 16",
+      "e": "Teenage Schell's juggling show got twice the response the next day just by moving its strongest routine to the end and opening with a bang."
+     },
+     {
+      "t": "Feed needs and hold focus over time",
+      "l": "Good design meets real needs, keeps focus in the flow channel, and arranges moments into a rising curve, all tuned to who the player actually is.",
+      "k": "join",
+      "b": "- Knowing the player tells you which pleasures and needs to serve.\n- The mental powers tell you how they will take in and fill out the game.\n- Motivation tells you why they will care.\n- The interest curve tells you whether that care holds from start to finish."
+     }
+    ]
+   },
+   {
+    "t": "The game is built from interlocking elements",
+    "l": "A game is made of mechanics, story, aesthetics and technology, and each has its own craft that must serve the experience.",
+    "c": [
+     {
+      "t": "Four equal elements serve one theme",
+      "l": "Mechanics, story, aesthetics and technology each shape the others, and a clear theme tells you which choices belong.",
+      "c": [
+       {
+        "t": "Mechanics, story, aesthetics, technology",
+        "l": "Every game has rules, a sequence of events, a look and feel, and the materials that make it possible, and none outranks the others.",
+        "b": "Mechanics are what make a game a game, since books and films have the other three. Aesthetics are most visible to players, technology least. Designers tend to think mechanics matter most, artists think aesthetics, engineers technology, writers story, but all four are the designer's job.",
+        "q": "none of the elements are more important than the others",
+        "p": "Ch. 5",
+        "e": "Space Invaders began with human soldiers; switching to aliens let the camera look up at a descending army, and colored plastic strips on the screen added color the hardware lacked."
+       },
+       {
+        "t": "A theme decides what stays",
+        "l": "Pick what the game is about, then reinforce it in every possible way and cut anything that doesn't.",
+        "b": "Disney's team searched for the theme of their Pirates of the Caribbean VR game until the ride's song made it obvious: not pirates, but the fantasy of being a pirate. Then every detail served it: a ship's wheel, real metal cannons, speakers placed so blasts hit you in the stomach, and no mid-game deaths, since in the fantasy you either live or sink dramatically.",
+        "q": "If it reinforces the theme, it stays, but if it doesn't, it goes.",
+        "p": "Ch. 6",
+        "e": "Even the air-conditioning vents were placed at the front of the ship so players felt a sea breeze."
+       },
+       {
+        "t": "Resonant themes touch hidden truths",
+        "l": "The strongest themes tap a fantasy or a deep personal truth that players feel even if they can't name it.",
+        "b": "Some themes are **experience based** (being a pirate). Others are **truth based**: Titanic's 'love is stronger than death', Risk: Legacy's 'war changes a world' (you permanently mark the board), Hercules' 'the virtuous defeat death', and Toontown's 'work wants to destroy play, but play must survive'. You find resonance by feeling it, not by logic.",
+        "q": "Resonant themes elevate your work from craft to art.",
+        "p": "Ch. 6"
+       },
+       {
+        "t": "A theme the whole team can serve",
+        "l": "When all four elements aim at one resonant theme, anyone working on the game can make choices that strengthen it.",
+        "k": "join",
+        "b": "The tetrad shows what the game is made of, and the theme gives all four parts a shared target. Resonance makes that target worth caring about.",
+        "e": "The team never managed to theme the 3D glasses, but the ride attendants did it themselves: 'Before ye board, ye must wear the Eyes of Bluebeard.'"
+       }
+      ]
+     },
+     {
+      "t": "Mechanics are the skeleton",
+      "l": "Strip away art and story and what remains is space, time, objects, actions, rules, skill and chance.",
+      "c": [
+       {
+        "t": "Space, objects and secrets",
+        "l": "Model the game as an abstract space and clock holding objects whose states change, then decide who knows which states.",
+        "b": "Spaces are discrete or continuous, have dimensions and boundaries, and can nest (a town icon opening onto its own map). Time can be turns or continuous, limited by clocks or races. Objects are the nouns, attributes the adjectives; state diagrams keep them tidy.\n\nChanging who knows what changes the game completely: draw poker hides all cards, stud poker shows some. Schell's grandmother refused to play computer poker because 'it knows all my cards'.",
+        "e": "A Monopoly board is really a single loop of 40 points, not a grid.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Few verbs, many strategies",
+        "l": "The best games give a handful of basic actions that combine into many strategic ones, which is what people call emergent gameplay.",
+        "b": "To grow emergence: add good verbs, let verbs act on many objects (a gun that also shoots locks and tires), let goals be reached several ways, give players many pieces, and make every move change the constraints, as each checkers move reshapes the board.\n\nGames that feel derivative reuse old verbs; innovative ones add new ones, like rolling a sticky ball in Katamari Damacy.",
+        "q": "It is an elegant game indeed that allows a player a small number of basic actions but a large number of strategic actions.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "The goal is the most important rule",
+        "l": "Rules define everything else, but the object of the game matters most and must be clear, achievable and rewarding.",
+        "b": "David Parlett separates operational rules (what you do), foundational rules (the math underneath), behavioral rules (sportsmanship), written rules, tournament laws, official rules and house rules. Computers can enforce rules, allowing far more complexity, but players must still be able to understand how the game works. A game is its rules.",
+        "q": "the goal of chess is actually quite simple: Capture your opponent's king.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Chance is surprise, but math misleads",
+        "l": "Randomness supplies surprise, yet both designers' and players' intuitions about odds are often wrong.",
+        "b": "In 1654 the Chevalier de Méré thought two dice bets had the same odds; one won 51.8% of the time and the other only 49.1%. His questions led Pascal and Fermat to invent probability.\n\nDesigners need a few rules: enumerate outcomes, add for 'or' only when events exclude each other, multiply for 'and', compute the chance of something not happening, and remember that summed dice cluster in the middle. **Expected value** weighs each outcome by its chance, but count only value the player can use: a big lightning bolt is wasted on an enemy with 15 hit points.\n\nPeople also avoid regret: most take a sure $2400 over a 66% shot at $2400 plus a 33% shot at $2500. Skill and chance tangle too, since estimating odds is a skill and players feel they can control luck.",
+        "q": "Chance is an essential part of a fun game because chance means uncertainty, and uncertainty means surprises.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Puzzles make players stop and think",
+        "l": "A puzzle is a little game whose aim is to find the one winning strategy, which is why it is rarely fun twice.",
+        "b": "Puzzles aren't dead, they moved into the world: Zelda's switches and lava rivers fit the setting, where The 7th Guest dropped unrelated brainteasers into a house.\n\nGood puzzles have a clear goal, an obvious first move, visible progress, a sense that they can be solved, gradually rising difficulty, parallel paths to rest on, a pyramid leading to one final challenge, and hints. Even seeing the answer gives the 'Aha'. All-or-nothing perceptual leaps should be rare.",
+        "q": "A Puzzle Is a Game with a Dominant Strategy",
+        "p": "Ch. 14"
+       },
+       {
+        "t": "Gameplay is decisions on information",
+        "l": "All the mechanics combine into choices players make based on what they know, under some uncertainty.",
+        "k": "join",
+        "b": "Space, objects and secrets set what can be known. Verbs set what can be done. The goal says why. Chance and puzzles supply the uncertainty and thinking that make each decision interesting.",
+        "q": "Gameplaying is decision making. Decisions are made based on information.",
+        "p": "Ch. 12"
+       }
+      ]
+     },
+     {
+      "t": "Balance until it feels right",
+      "l": "Balancing means adjusting the elements until they deliver the intended experience, and it is the most artful part of design.",
+      "b": "Like a recipe, some amounts follow math and others follow taste. Schell lists twelve kinds of balance; the main ones are below.",
+      "q": "balancing a game is nothing more than adjusting the elements of the game until they deliver the experience you want.",
+      "p": "Ch. 13",
+      "c": [
+       {
+        "t": "Fair, with or without symmetry",
+        "l": "Players must feel they have a fair chance, whether everyone gets the same resources or different ones carefully matched.",
+        "b": "Symmetric games are clean measures of skill. Asymmetric games can simulate history, offer more to explore, or level unequal opponents (four ghosts chase Pac-Man because one would be too easy to outwit). Rock, paper, scissors loops keep any one option from ruling.",
+        "q": "The model informs the balance, and the balancing informs the model.",
+        "p": "Ch. 13",
+        "e": "In a biplane game where one plane kept losing, playtests showed firepower was worth double, and raising that plane's firepower evened things out."
+       },
+       {
+        "t": "Challenge stays in the flow channel",
+        "l": "Difficulty should rise with success while letting skilled players move fast and weaker ones still progress.",
+        "b": "Tools include harder levels, letting experts finish easy parts quickly, letter grades or stars as layers of challenge, difficulty settings, and testing with both novices and experts. Mario Kart gives the best power-ups to players far behind, so everyone stays engaged."
+       },
+       {
+        "t": "Meaningful choices, no dominant strategy",
+        "l": "Choices must change outcomes, and no option should be always best.",
+        "b": "Fifty cars that drive the same offer no choice. One clearly best gun offers none either. Michael Mateas notes players feel free when the number of choices matches the number of things they want.\n\n**Triangularity** is the most useful choice: play safe for a small reward or risk more for a big one. Space Invaders' rare red saucer is worth far more points but hard and dangerous to shoot.",
+        "q": "Once a dominant strategy is discovered, the game is no longer fun, because the puzzle of the game has been solved",
+        "p": "Ch. 13"
+       },
+       {
+        "t": "Reward generously, punish fairly",
+        "l": "Rewards tell players they did well, punishment gives risk meaning, and both must be understood and preventable.",
+        "b": "Rewards include praise, points, longer play, new areas, spectacle, self-expression, powers, resources, status and completion. Variable rewards stay exciting longer than fixed ones. Punishments raise the value of what can be lost, but random, unpreventable punishment feels unfair.",
+        "q": "reward is always a better tool for reinforcement than punishment.",
+        "p": "Ch. 13",
+        "e": "Diablo turned an annoying hunger penalty into food that gives a temporary boost, and players liked it far more."
+       },
+       {
+        "t": "Elegance, with a little character",
+        "l": "Prefer simple rules that breed rich situations, give each element several jobs, but keep the odd quirks that make a game lovable.",
+        "b": "**Innate complexity** comes from rules full of 'unless' and 'except'. **Emergent complexity** comes from simple rules, like Go's. Pac-Man's dots do five jobs at once. Yet Monopoly's random tokens and Mario being a plumber give **character**.\n\nLeave to imagination whatever you can't render well: subtitles beat robotic synthesized voices.",
+        "q": "if a line in a script doesn't serve at least two purposes, it should be cut.",
+        "p": "Ch. 13"
+       },
+       {
+        "t": "Tune by bold changes and feel",
+        "l": "Balance is found by playing and adjusting, changing values boldly and asking whether the game simply feels right.",
+        "k": "join",
+        "b": "Each type of balance pulls on the others, so the final test is overall feel. Practical methods: double or halve a value rather than nudging it (a habit from Sid Meier), train your instinct by guessing exact numbers, write down your model of how things relate, and build easy ways to change values, even after launch. Letting players set the balance usually fails, since they tune for easy wins.",
+        "q": "Does my game feel right? Why or why not?",
+        "p": "Ch. 13"
+       }
+      ]
+     },
+     {
+      "t": "Interface should feel like control",
+      "l": "The interface is the thin membrane between player and world, and its job is to make players feel in control.",
+      "b": "Between player and world sit physical input and output, a virtual layer (menus, scores, camera), and the mappings that link them. Key ideas:\n\n- **Feedback:** respond within a tenth of a second, or the interface feels broken.\n- **Juiciness:** small actions yield flowing, rewarding second-order motion.\n- **Primality:** touch feels natural because animals touched long before humans used tools.\n- **Channels and dimensions:** rank information and map it to screen areas, sounds, colors and sizes.\n- **Modes:** use few, keep them from overlapping, make each look different.\n\nThe ideal interface disappears; as Edward Tufte put it, it would be better if there were less of it.",
+      "q": "The goal of an interface is to make players feel in control of their experience.",
+      "p": "Ch. 15",
+      "e": "The Swiffer turns sweeping into play partly by showing you the dirt you collected."
+     },
+     {
+      "t": "Story and play merge through indirect control",
+      "l": "Stories and games pull against each other over freedom, and designers resolve this by giving players the feeling of freedom while quietly guiding them.",
+      "c": [
+       {
+        "t": "Pearls on a string, or a story machine",
+        "l": "Almost all story games either alternate fixed scenes with free play, or generate stories from systems with no script at all.",
+        "b": "The **string of pearls** links cut scenes (the string) and playable levels (the pearls); critics scoff, players love it. A **story machine**, like The Sims, Minecraft or baseball, produces events worth retelling. The more a designer prescripts, the fewer stories a game generates.\n\nInteractive stories are not fundamentally different from told ones, since good listeners also make constant decisions in their heads.",
+        "q": "A good game is a machine that generates stories when people play it.",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "Branching stories hit five walls",
+        "l": "The dream of fully branching interactive stories runs into problems that may never be solved.",
+        "b": "- Good stories have **unity**: the beginning is built for one ending.\n- Branching causes a **combinatorial explosion**: ten choices of three need 88,573 outcomes.\n- **Multiple endings** make players wonder if theirs is the real one, and dread replaying.\n- Games have **few verbs**: run and shoot, not talk and persuade.\n- **Time travel** (reloading) makes tragedy impossible.\n\nUseful tips remain: give characters goals and obstacles, make the world real to yourself, offer simplicity and transcendence, check against the hero's journey, bend the story to serve gameplay, and keep the world consistent.",
+        "q": "Freedom and destiny are polar opposites.",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "Give the feeling of freedom",
+        "l": "Players don't need true freedom, only the feeling of it, which frees the designer to shape a strong interest curve.",
+        "k": "join",
+        "b": "The two working methods and the five walls show that real freedom fights good structure. Since all that's real is what you feel, indirect control lets designers keep structure hidden behind a felt freedom.",
+        "q": "we only have to give the player the feeling of freedom.",
+        "p": "Ch. 18",
+        "c": [
+         {
+          "t": "Constraints and goals narrow choices",
+          "l": "Offering a few good options, or a goal that points one way, guides players without them feeling pushed.",
+          "b": "An empty room with two doors guarantees a door will be opened. A goal of 'find the bananas' tells you which one.",
+          "e": "In a candy shop, listing 'our most popular six flavors' sold far more candy than reciting all sixty or saying 'name any flavor'.",
+          "p": "Ch. 18"
+         },
+         {
+          "t": "The eye leads the feet",
+          "l": "Players go where their eyes are drawn, so layout and visual landmarks steer them.",
+          "b": "Walt Disney called the castle that pulls guests into Disneyland a visual 'weenie', after the hot dog trainers wave to steer dogs on film sets. Interfaces steer too: a plastic guitar means nobody asks to stage dive.",
+          "e": "In Aladdin's Magic Carpet, flyers scattered around the throne room until a single painted red line led over 90% of them to the Sultan; afterward they asked, 'What red line?'",
+          "p": "Ch. 18"
+         },
+         {
+          "t": "Characters and music steer quietly",
+          "l": "Players act to help or please characters they care about, and music changes how fast and how carefully they move.",
+          "b": "In Ico, spirits that grab the princess make players leap into action. Restaurants play fast music at lunch to speed up eating and slow music in empty hours to make diners linger.",
+          "p": "Ch. 18"
+         },
+         {
+          "t": "Characters collude with the designer",
+          "l": "Game characters can chase their own goals and, at the same time, secretly work to make the player's experience better.",
+          "b": "In Façade, the AI hosts Grace and Trip pursue their own aims while also tracking a target tension curve for the evening.",
+          "q": "the game characters are colluding with the designer to make an experience that will be optimal for the players.",
+          "p": "Ch. 18",
+          "e": "In the pirate game, enemy ships attacked and then fled, so players chasing them arrived at an interesting island just as the ships sank."
+         },
+         {
+          "t": "Players feel they did it themselves",
+          "l": "When indirect control works, players experience a well-shaped story as their own free achievement.",
+          "k": "join",
+          "b": "Constraints and goals narrow the options, visuals, characters and music steer within them, and collusion makes the world itself a guide. Together they deliver structure without the feeling of being led.",
+          "q": "When the best leader's work is done the people say 'We did it ourselves!'",
+          "p": "Ch. 18"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Worlds players want to enter",
+      "l": "Stories and games happen in worlds, and those worlds need characters, spaces and a look that make them feel real.",
+      "c": [
+       {
+        "t": "Transmedia worlds outlive their gateways",
+        "l": "Successful worlds exist apart from any one book, film or game, and each product is a doorway into them.",
+        "b": "Children didn't reenact Star Wars with their toys; they made up new stories in its world. Pokemon's handheld game, faithful TV show and card game reinforced each other; the show's vivid images let players imagine color into crude Game Boy graphics (the 'binocular effect'). Strong worlds start in one medium, usually come from one creative individual, allow many stories, and make sense through any gateway.",
+        "q": "more and more often, the real product that is created is not a story, or a toy, or a game, but a world.",
+        "p": "Ch. 19"
+       },
+       {
+        "t": "Characters players can become or believe",
+        "l": "Good avatars are either idealized or blank enough to step into, and other characters need clear traits, relationships and status.",
+        "b": "Avatars work as an **ideal form** (a hero you wish you were) or a **blank slate** (Scott McCloud: less detail, more projection). For other characters, list the jobs they must do, give each a few traits that show in every line, map relationships with a character web or the friendly/dominant **interpersonal circumplex**, and use **status**, the constant silent negotiation of who's in charge. Let them change and sometimes surprise. Avoid the uncanny valley, where near-human faces feel creepy.",
+        "q": "people don't play games to be themselves, they play games to be the people they wish they could be.",
+        "p": "Ch. 20"
+       },
+       {
+        "t": "Architecture shapes experience",
+        "l": "Game spaces, like buildings, exist to control what people experience inside them.",
+        "b": "Organize space as a line, grid, web, scattered points or divided regions, always with landmarks. Christopher Alexander describes a 'quality without a name' found in things that feel alive and whole, and lists fifteen properties of living structures. Above all, remove **inner contradictions**.\n\nVirtual spaces can be impossible on a map, since nobody stores 3D space that way. Mind real-world scale, and enlarge rooms and spread furniture to counter the cramped feel of a third-person camera.",
+        "q": "The primary purpose of architecture is to control a person's experience.",
+        "p": "Ch. 21"
+       },
+       {
+        "t": "Aesthetics make every sight a reward",
+        "l": "Good art and sound draw players in, make the world feel solid, and help them forgive flaws.",
+        "b": "Learn to really see. Bring artists in early, since one sketch can redirect a design. Detail where it counts: Tolkien named 'distant mountains' he never described. In one study, better audio made players rate identical graphics higher. Choose music at the very start. Let artists set the destination and engineers soup up the bus.",
+        "q": "If your game is full of beautiful artwork, then every new thing that the player gets to see is a reward in itself.",
+        "p": "Ch. 22"
+       },
+       {
+        "t": "A world that fulfills a wish",
+        "l": "Players only do the work of imagining a world if it is somewhere they deeply wish they could go.",
+        "k": "join",
+        "b": "Transmedia reach gives the world many doors, characters people it with someone to be or meet, spaces shape how it feels to move through, and aesthetics make it worth looking at. All of it serves a wish.",
+        "q": "Players will not do it unless it is a world that they truly would like to visit, a world that fulfills some deep and important wish.",
+        "p": "Ch. 19"
+       }
+      ]
+     },
+     {
+      "t": "See skin and skeleton at once",
+      "l": "The designer must feel the experience while seeing which elements cause it, what Schell calls holographic design.",
+      "k": "join",
+      "b": "Focusing only on the skin (how it feels) leaves you unable to fix it. Focusing only on the skeleton (how it works) gives games that are beautiful in theory and awful in practice.\n\nThe tetrad and theme set the frame. Mechanics, balance, interface, story and world are the skeleton's parts. Holographic design keeps all of them in view alongside the player's feelings.",
+      "q": "You must see skin and skeleton at once.",
+      "p": "Ch. 5"
+     }
+    ]
+   },
+   {
+    "t": "The game improves through loops",
+    "l": "Real designers think of an idea, try it, and keep changing and testing it, and the craft is doing those steps well.",
+    "c": [
+     {
+      "t": "Ideas come from everywhere, including below",
+      "l": "Look outside games for inspiration, state the real problem, and treat your subconscious as a creative partner.",
+      "b": "An old juggler told teenage Schell his tricks looked unique because he took them from ballet, geese and a paper punch machine. Copy the moves, not the inspiration.\n\nState the problem with its goal and constraints before brainstorming; it widens the space, gives a measure, and aligns the team. The subconscious can't talk, is impulsive, emotional, playful and irrational, but has produced dreams nightly since before you were born. Pay attention to it, record ideas, keep its appetites calm, sleep, and don't nag.\n\nBrainstorm in volume: write everything, sketch, number lists, destroy assumptions, mix tetrad categories, and think alone before meeting in small groups.",
+      "q": "don't look to other jugglers for inspiration, look everywhere else",
+      "p": "Ch. 7",
+      "e": "Kekulé dreamed of a snake biting its own tail and woke knowing benzene was a ring."
+     },
+     {
+      "t": "The Rule of the Loop",
+      "l": "Test and improve as many times as possible, because every loop makes the game better.",
+      "c": [
+       {
+        "t": "Commit fast, reverse fast",
+        "l": "Pick an idea quickly to see its real flaws, and drop it without sentiment when it fails.",
+        "b": "Committing changes how you see an idea, like knowing what you want when a coin lands.",
+        "q": "Ideas are not like fine china, ideas are like paper cups",
+        "p": "Ch. 8"
+       },
+       {
+        "t": "Eight filters every design must pass",
+        "l": "A design is done only when it passes all eight tests at once, and fixing one can break another.",
+        "b": "- Does it feel right?\n- Will the audience like it?\n- Is it well designed?\n- Is it novel enough?\n- Will it sell?\n- Can it be built?\n- Does it meet social goals?\n- Do playtesters enjoy it?\n\nThe last, playtesting, is arguably the most important and often reshapes the others.",
+        "p": "Ch. 8"
+       },
+       {
+        "t": "Prototype to kill the biggest risks",
+        "l": "List what could sink the project, then build quick, rough prototypes that answer each risk early.",
+        "b": "The waterfall model pretended no loops were needed. Barry Boehm's spiral and later agile methods (backlogs, sprints, daily scrums) loop on purpose. For an imagined parachuting cat game, risks like 'the core mechanic isn't fun' or 'the engine can't draw the city' each get a cheap throwaway test.\n\nPrototypes should answer a question, ignore polish, be thrown away, face the biggest risk first, run in parallel, and can be paper, like a Halo map on graph paper paced by a metronome.",
+        "q": "Every prototype should be designed to answer a question and sometimes more than one.",
+        "p": "Ch. 8"
+       },
+       {
+        "t": "Build the toy first",
+        "l": "Make sure the thing is fun to play with before deciding what game to play with it.",
+        "b": "A ball is a toy; baseball is a game built on it. A toy that's fun on its own supports a game that's fun on two levels.",
+        "q": "start thinking about whether it is fun to play with",
+        "p": "Ch. 8",
+        "e": "Grand Theft Auto began as a fun living city; the team then added Pac-Man's rules, with pedestrians as dots and police as ghosts."
+       },
+       {
+        "t": "Passion is the secret fuel",
+        "l": "At each loop, check whether you are still excited about the game, and treat lost passion as a warning.",
+        "q": "Passion is the way your subconscious tells you that it is excited about your game.",
+        "p": "Ch. 8"
+       },
+       {
+        "t": "Loop fast and make each loop count",
+        "l": "Since no estimate is possible at the start, the work is to get in as many useful loops as possible within the budget.",
+        "k": "join",
+        "b": "Fast commitment starts loops, filters judge them, risk-driven prototypes make each one count, the toy test checks the core, and passion keeps it going. Schell's 50% rules: build so the game ships even with half the budget, and have all core gameplay playable at the halfway mark.",
+        "q": "The more times you test and improve your design, the better your game will be.",
+        "p": "Ch. 8"
+       }
+      ]
+     },
+     {
+      "t": "Playtesting tells the truth",
+      "l": "Watching real people play exposes the problems you've been avoiding, so plan every test around clear questions.",
+      "b": "Schell admits he dreads playtesting because it invites people to say your work is bad, which is exactly why it is needed. Decide **why** (specific questions), **who** (developers, friends, experts, fresh 'tissue testers'), **where**, **what** (what you know to look for, and surprises), and **how**. Watch faces more than screens, tune your intro speech into the tutorial, keep surveys short, interview privately, and set your ego aside.",
+      "q": "I hate playtesting.",
+      "p": "Ch. 27"
+     },
+     {
+      "t": "Documents serve memory and communication",
+      "l": "There is no magic design document template; write what your team needs to remember and to share.",
+      "b": "Design documents are theories, out of date the moment they're written. Typical ones include an overview, detailed design, technical design, art bible, budget, schedule, story bible and script. Start with a bullet list, record questions and the answers you settle on, and let the document grow around your game.",
+      "q": "Game documents have exactly two purposes: memory and communication.",
+      "p": "Ch. 26"
+     },
+     {
+      "t": "A design is grown, not written",
+      "l": "Ideas aimed at a clear problem go through fast, risk-focused loops and honest playtests until the game passes every filter.",
+      "k": "join",
+      "b": "Inspiration and problem statements supply seeds, the Rule of the Loop turns them into prototypes, playtesting judges them against real players, and documents hold the decisions so the team doesn't repeat itself."
+     }
+    ]
+   },
+   {
+    "t": "Games live among people",
+    "l": "Beyond the single player stand other players, the team, the client and the market, and each must be listened to.",
+    "c": [
+     {
+      "t": "Players together form communities",
+      "l": "Most play has always been social, and well-designed communities keep games alive for years.",
+      "c": [
+       {
+        "t": "Why we play with others",
+        "l": "We play together to compete, cooperate, meet up, and learn who our friends and we ourselves really are.",
+        "b": "Solo videogames were a temporary abnormality. Watching others play matters too, so design for spectators.",
+        "q": "You can learn more about a man in an hour of play than a year of conversation.",
+        "p": "Ch. 23"
+       },
+       {
+        "t": "Communities need conflict and need each other",
+        "l": "Communities form around a shared conflict and grow when players must depend on each other.",
+        "b": "Support making friends (break the ice, become friends, stay friends), shape gathering places, create shared property, let players express themselves, use obligations and regular events. Toontown let players heal only others, not themselves, which forced them to talk and help.",
+        "q": "conflict is at the heart of all communities",
+        "p": "Ch. 24"
+       },
+       {
+        "t": "Serve newbies, players and elders",
+        "l": "A community game is really three games: learning, playing, and an elder game for veterans.",
+        "b": "Elders stay for harder challenges, governance, creation tools, guild management or the chance to teach.",
+        "e": "Schell's neighborhood Easter egg hunt has toddlers find eggs in plain sight, middle kids hunt hidden ones, and older kids proudly hide them.",
+        "p": "Ch. 24"
+       },
+       {
+        "t": "Design griefing out",
+        "l": "Some players enjoy tormenting others, so avoid systems that make that easy instead of policing it after.",
+        "b": "Risky systems: open player-versus-player combat, stealing, unfair trades, obscenity filters (show the griefer their message unfiltered so the game isn't fun), blocking paths, and loopholes.",
+        "p": "Ch. 24"
+       },
+       {
+        "t": "Community keeps players for years",
+        "l": "Shared social play meets deep needs, spreads games by word of mouth, and keeps people playing long after the mechanics would.",
+        "k": "join",
+        "b": "Amy Jo Kim defines community as people with a shared interest, purpose or goal who get to know each other over time. The reasons we play together, interdependence, levels and safety all feed that bond.",
+        "e": "Schell's friend's family loved a nearly skill-free card game because it kept everyone at the table talking.",
+        "p": "Ch. 24"
+       }
+      ]
+     },
+     {
+      "t": "Love is the secret of teamwork",
+      "l": "Teams make great games when everyone truly loves the game, or at least the audience it is for.",
+      "b": "Love goes missing when someone loves no games, loves a different game, or loves a different vision of this one. Fix it by finding something to love (the pirate game's animators turned to exploding ships), loving the audience like giving a gift, or even pretending until it becomes real.\n\nDesign with the whole team. Communication rests on objectivity, clarity, writing things down, comfort, respect, trust, honesty, privacy and unity ('disagree and commit').",
+      "q": "The secret to successful teamwork is love.",
+      "p": "Ch. 25"
+     },
+     {
+      "t": "Clients have three layers of desire",
+      "l": "Clients say one thing, think another and want something deeper, and bad suggestions usually hide a real problem.",
+      "b": "A client asked for 'more chrome' on racing cars because the cars felt slow; speeding them up and lowering the camera fixed it. Help clients who don't know what they want discover it. Read their words, mind and heart.\n\nWhen Florence's mayor said David's nose was too big, Michelangelo dropped marble dust while pretending to chisel, and the mayor felt like a creative partner.",
+      "q": "Most bad suggestions can be resolved by the magic words 'What problem are you trying to solve?'",
+      "p": "Ch. 29"
+     },
+     {
+      "t": "A pitch is a negotiation of power",
+      "l": "Pitching means getting what you want by showing others how your game gets them what they want, right now.",
+      "b": "Cool ideas rank low; ideas useful to the listener now rank high. Get introduced through contacts, show you're serious with a prototype, be organized and passionate, state platform, audience and genre first, show rather than tell, design the pitch like an experience, know the schedule, costs and risks, be confident and flexible, rehearse, let them own it, and follow up.\n\nCrowdfunding is really a preorder system: ask for little, keep it short, show the game.",
+      "q": "Power is simply the ability to get what you want.",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "Understand how the money flows",
+      "l": "Designers who understand business models can argue for their designs in terms the money people trust.",
+      "b": "Follow the money: in retail, little of a $50 price reaches the developer; direct download keeps about 70% but shifts marketing costs; free to play depends on lifetime value exceeding the cost of acquiring players. Learn terms like churn, DAU, ARPU and whales.\n\nKnow how your audience feels about paying: Dungeons & Dragons Online sells adventures, so a magic axe found inside one feels earned. Seek **barriers** (tech, hardware, expertise, relationships) that keep crowded 'red oceans' away.",
+      "q": "every business decision is really just a bet on the nature of human psychology.",
+      "p": "Ch. 31"
+     },
+     {
+      "t": "Bring every stakeholder's desires into one game",
+      "l": "Players, team, client and market each want something, and the designer's job is to listen to all of them and find a game that satisfies them together.",
+      "k": "join",
+      "b": "Other players and communities extend the experience, team love makes it possible to build, clients and pitches fund it, and profit keeps the industry alive. The same listening used on players applies to each."
+     }
+    ]
+   },
+   {
+    "t": "A listening designer who changes people",
+    "l": "Everything rests on a designer who listens deeply, loves the work, and takes responsibility for how games change those who play them.",
+    "k": "join",
+    "b": "- The experience branch needs a designer who can listen to themselves.\n- The player branch needs one who listens to minds.\n- The elements need one who listens to the game.\n- The loop needs one who listens to playtests.\n- The people branch needs one who listens to team and client.\n\nAnd because experiences change people, all that listening carries a duty.",
+    "c": [
+     {
+      "t": "Listening is the master skill",
+      "l": "The key skill is deep listening to five things: team, audience, game, client and self.",
+      "b": "Not just hearing words. When Fred says 'Uh, fine, I guess' while avoiding your eyes, deep listening hears that he is not fine and wants to know if you care. Brian Moriarty noted the old word 'list' for listening, like a leaning ship: you accept being knocked off balance.",
+      "q": "The most important skill for a game designer is listening.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Love of the work is the major gift",
+      "l": "Natural talent is the minor gift; loving to design games is the major one, because it makes you keep practicing until skill follows.",
+      "b": "To start, say the magic words 'I am a game designer', since people become what they pretend to be. Designers need nearly every skill, from animation to psychology, and must be confident and fearless. Expect to fail far more than you succeed; jugglers say if you aren't dropping, you aren't learning.",
+      "q": "The major gift is love of the work.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Games transform their players",
+      "l": "Because games create experiences and experiences change people, games can help or harm.",
+      "q": "Games create experiences, and experiences change people.",
+      "p": "Ch. 32",
+      "c": [
+       {
+        "t": "Games tend emotions and bonds",
+        "l": "People play to vent, cheer up, gain perspective, build confidence, relax, connect with others and exercise.",
+        "p": "Ch. 32"
+       },
+       {
+        "t": "Play teaches systems words can't",
+        "l": "Games are best at teaching how complex systems behave, because you learn by doing and by pushing them until they break.",
+        "b": "School is already a game, just poorly designed. Games give visible progress, make the abstract concrete, engage the whole brain and offer many small goals. Simulations let learners fail safely and see why.",
+        "q": "The only way to understand a complex system of relationships is to play with it",
+        "p": "Ch. 32",
+        "e": "In Peacemaker, Israelis and Palestinians playing the other side discovered peace was harder than they had assumed."
+       },
+       {
+        "t": "Violence and addiction deserve real care",
+        "l": "Most players separate fantasy from reality, but designers shouldn't assume harm is impossible or someone else's problem.",
+        "b": "Mothers in one study objected not to kicking but to blood. Players usually focus on problem solving, not the violent surface. Some players do play self-destructively, as students once did with bridge. Designers must help games fit a balanced life.",
+        "q": "On a sunny day, play outside.",
+        "p": "Ch. 32"
+       },
+       {
+        "t": "Define the change you want to make",
+        "l": "A transformational game starts by stating exactly how the player should change and why the game will cause it.",
+        "k": "join",
+        "b": "Knowing games can tend emotions, teach systems and also harm leads to deliberate design: define the transformation, find subject experts, support instructors rather than replace them, aim narrow, choose how rigorously to measure the change, pick the right venue, and face the market.",
+        "p": "Ch. 32"
+       }
+      ]
+     },
+     {
+      "t": "Responsibility can't be handed off",
+      "l": "Companies and lawyers won't carry the ethics of your game; only you can, so make your games help people.",
+      "b": "Designers work in obscurity, so nobody asks them to answer for their work. The biggest real danger is strangers using anonymity to reach children; a one-in-a-million risk happens five times among five million players. You may need a quiet hidden agenda: games that are popular and also make players better. Schell offers an invisible ring for your pinky, like the iron ring engineers wear.",
+      "q": "there is only one person who can take responsibility for what you create, and that is you.",
+      "p": "Ch. 33"
+     },
+     {
+      "t": "Life is short, so ask the Raven",
+      "l": "Time runs out, so only work on games worth your time.",
+      "b": "Like Poe's raven croaking 'nevermore', time mocks delay. Do your important work now.",
+      "q": "Is making this game worth my time?",
+      "p": "Ch. 34"
+     },
+     {
+      "t": "Find your secret purpose",
+      "l": "The deepest listening is to yourself, to discover the hidden reason you design games at all.",
+      "k": "join",
+      "b": "Listening, love, transformation, responsibility and the shortness of life all point inward: you need to know your own personal theme, the way a game needs its theme.",
+      "c": [
+       {
+        "t": "Listen to yourself most of all",
+        "l": "Your subconscious knows why game design matters to you, even if you don't yet.",
+        "b": "Maybe you saw something that could change a life, or want to share something wonderful, or prevent something terrible from happening again. No one needs to know it but you.",
+        "p": "Ch. 34"
+       },
+       {
+        "t": "Purpose unites conscious and hidden motives",
+        "l": "Once you know your purpose, what you think you want and what you deeply want line up, and your work gains intensity.",
+        "q": "your conscious and subconscious motivations will be united, and your work will gain a passion, a focus, and an intensity that cannot possibly be greater.",
+        "p": "Ch. 34"
+       },
+       {
+        "t": "Why am I doing this?",
+        "l": "The final lens is a single question to keep asking, so every game you make serves your true purpose.",
+        "k": "join",
+        "b": "Listening to yourself uncovers the purpose; knowing it aligns your motives. Asking this question again and again keeps both alive.",
+        "q": "Why am I doing this?",
+        "p": "Ch. 34"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

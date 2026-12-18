@@ -1,0 +1,775 @@
+{
+ "slug": "i-am-a-strange-loop",
+ "title": "I Am a Strange Loop",
+ "author": "Douglas R. Hofstadter",
+ "year": "2007",
+ "kind": "book",
+ "themes": [
+  "Mind and consciousness",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Basic Books 2007 ebook edition. The text shows no printed page numbers, so citations give the chapter (or Preface, Epilogue)."
+ },
+ "tree": {
+  "t": "I am a strange loop",
+  "l": "Your sense of being an \"I\" is a self-referring pattern among the symbols in your brain, not a thing or a spirit, and it lives partly in other people's brains too.",
+  "b": "Hofstadter uses \"I\", \"self\", \"soul\", \"consciousness\" and \"a light on inside\" as names for one phenomenon. His claim is that it comes from a special kind of pattern: a **strange loop**, a feedback loop that climbs through levels of meaning and lands back where it started.\n\nHe builds the case in steps. Souls come in degrees. High-level patterns really cause things. Kurt Gödel found a genuine strange loop inside mathematics. A brain that perceives itself builds the same kind of loop. And because we model the people we love, selves spill across many brains.",
+  "q": "in a nonembryonic, non-infantile human brain, there is a special type of abstract structure or pattern… that gives rise to what feels like a self.",
+  "p": "Ch. 7",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A little sister who never learned to speak, a teenage hunch that consciousness is a mirage, and a first book whose central message went unheard.",
+    "k": "context",
+    "b": "When Hofstadter was twelve, his three-year-old sister Molly turned out unable to understand or use language. Worry about doctors opening her head led him to books on the brain, and to the dizzying fact that an \"I\" has a physical basis. Around the same time he discovered Gödel and computer programming.\n\nAt sixteen or seventeen he decided consciousness was a mirage that perceives itself. His 1979 book *Gödel, Escher, Bach* tried to link Gödel's self-reference to the self, but readers loved it for other reasons. An invitation in 2003 from two philosophers to restate the core idea grew into this book. His wife Carol's sudden death in 1993 runs through it.",
+    "q": "It sometimes feels as if I had shouted a deeply cherished message out into an empty chasm and nobody heard me.",
+    "p": "Preface"
+   },
+   {
+    "t": "Souls come in sizes",
+    "l": "Having a soul is not yes-or-no but a matter of degree, and we all quietly act on that scale.",
+    "b": "Hofstadter means \"soul\" with no religious sense: an inner light, an interiority. He jokingly measures it in **hunekers**, after a music critic who warned \"small-souled men\" away from a hard Chopin étude.",
+    "c": [
+     {
+      "t": "We already rank souls in practice",
+      "l": "What we eat, swat, protect or mourn shows a hidden ranking of which lives count more.",
+      "b": "Nobody worries about which tomato they ate. Many people swat mosquitoes but carry moths outside. Societies accept killing in war and capital punishment, and people say someone with late Alzheimer's is \"all gone\". Hofstadter's own line moved over his life: after reading Roald Dahl's story \"Pig\" he gave up meat, slid back, settled on not eating mammals, and while writing this very chapter became fully vegetarian.",
+      "e": "Most people feel worse beheading a chicken than swatting a fly, without ever spelling out why."
+     },
+     {
+      "t": "A soul grows slowly and can fade",
+      "l": "A fertilized egg has almost no soul; one builds up over years of development and can shrink again with brain decay.",
+      "b": "Hofstadter draws a \"souledness\" cone rising from zero at conception toward an adult level. He adds that the scale may not top out at the same value for everyone, though he flags that as dangerous moral ground. A young child's potential and its evolved cuteness still protect it strongly.",
+      "q": "a human soul… comes slowly into being over the course of years of development.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "The material doesn't decide it",
+      "l": "We easily imagine a metal robot with an inner light, so what matters must be pattern, not the stuff it is made of.",
+      "b": "Movie robots like C-3PO and R2-D2 feel like someone is home. A platoon of identical marching robots feels empty, and nobody grieves when they are blown up. The difference is not flesh versus metal.",
+      "q": "we are easily able to imagine a thinking, feeling entity made of cold, rigid, unfleshlike stuff.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "A special kind of pattern sets the size",
+      "l": "If soul size varies with something that grows inside a being, the task is to find out what that pattern is.",
+      "k": "join",
+      "b": "The ranking we already practice, the slow growth of a soul, and its independence from material all point the same way. Something organizational inside a creature determines how much \"light\" it has. The rest of the book hunts for it.",
+      "q": "The central aim of this book is to try to pinpoint the nature of that “special kind of subtle pattern”",
+      "p": "Ch. 1"
+     }
+    ]
+   },
+   {
+    "t": "High-level patterns really cause things",
+    "l": "A brain has to be understood at the level of ideas, and ideas truly push its molecules around without breaking any law of physics.",
+    "b": "This is the groundwork for everything later. Physics runs every event, yet the right explanation of an event often lives many levels higher.",
+    "c": [
+     {
+      "t": "Study the pump, not the cells",
+      "l": "A heart is a pump and a brain is a thinking machine; the cell level is the wrong place to look for thoughts.",
+      "b": "Hofstadter wants \"brain structures\" to include concepts like \"dog\", memories, frames, memes and \"I\", just as genes and atoms were studied as abstractions before anyone could see them.",
+      "q": "the microscopic level may well be, or rather, almost certainly is, the wrong level in the brain on which to look",
+      "p": "Ch. 2",
+      "c": [
+       {
+        "t": "Searle's beer can misses the level",
+        "l": "Mocking a machine of beer cans where one can pops up saying \"I am thirsty\" attacks a straw man; thirst would be a huge pattern across billions of cans.",
+        "b": "The philosopher John Searle ridicules thinking machines built from toilet paper or beer cans. Hofstadter says the trick is to put the experience in one tiny part, like the long-discredited idea of a single \"grandmother cell\" that recognizes your grandmother.",
+        "q": "No serious modeler of mental processes would ever propose the idea of one lonely beer can (or neuron) for each sensation or concept",
+        "p": "Ch. 2"
+       },
+       {
+        "t": "Thinkodynamics summarizes statistical mentalics",
+        "l": "Just as temperature summarizes trillions of molecules, psychology summarizes neurons, and the summary is what makes the world understandable.",
+        "b": "**Thinkodynamics** is Hofstadter's word for the large-scale level psychologists study: choices, errors, remindings. **Statistical mentalics** is the averaged behavior of neurons and synapses. The first can be explained by the second but can also bypass it. We are stuck at our size and must talk about wars and smiles, not particles.",
+        "q": "Drastic simplification is what allows us to reduce situations to their bare bones, to discover abstract essences, to put our fingers on what matters",
+        "p": "Ch. 2"
+       },
+       {
+        "t": "Mental properties live in vast patterns",
+        "l": "Like a mineral's color, a thought belongs to an arrangement of many parts, not to any single one.",
+        "k": "join",
+        "b": "The heart analogy says look at architecture; the beer-can critique shows what goes wrong otherwise; thermodynamics shows the higher description is legitimate. Together: brains must be studied as many-level systems.",
+        "q": "mental properties of the brain reside not on the level of a single tiny constituent but on the level of vast abstract patterns involving those constituents.",
+        "p": "Ch. 2"
+       }
+      ]
+     },
+     {
+      "t": "641's primeness topples dominoes",
+      "l": "In a domino computer testing whether 641 is prime, the real reason a certain domino never falls is \"641 is prime\".",
+      "b": "\"Because its neighbor didn't fall\" is true but useless. \"Because 641 is prime\" names an abstraction, not a physical force, yet it is the best explanation. The same goes for a neuron that never fires while Hofstadter listens to music: the reason is his taste, not its inputs.",
+      "q": "In a word, 641 is the prime mover.",
+      "p": "Ch. 3",
+      "e": "Honking at the car ahead in a huge traffic jam is silly; the cause is a ballgame letting out or a blizzard, not that car."
+     },
+     {
+      "t": "The bottom level is responsible but irrelevant",
+      "l": "Molecules make everything happen, yet their exact details make no difference to what happens at the level we care about.",
+      "b": "If the record needle had dropped a millisecond later, every air molecule's history would differ, but the music reaching young Douglas would be the same. A million coin flips give about half heads whatever the coin's shape or the planet.",
+      "q": "although what happens on the lower level is responsible for what happens on the higher level, it is nonetheless irrelevant to the higher level.",
+      "p": "Ch. 3"
+     },
+     {
+      "t": "The careenium has two true views",
+      "l": "Picture a table of tiny bouncing marbles that clump into big balls tracking the outside world: read it as collisions or as symbols thinking.",
+      "b": "The **careenium** is Hofstadter's toy brain. Tiny \"simms\" (small interacting magnetic marbles) bash around; big clusters, \"simmballs\", get nudged by outside events and so come to encode them, like symbols.",
+      "c": [
+       {
+        "t": "Pure reductionism is merciless",
+        "l": "Refuse all big concepts and you are left with countless particles and no boundaries anywhere.",
+        "b": "Particles ignore the lines we draw around things. A comet heading for Jupiter caused news stories, missed planes and fender-benders on Earth months in advance. Fully reduced, every system becomes the whole universe over all time, and nothing is understandable.",
+        "q": "Reductionism is merciless.",
+        "p": "Ch. 3"
+       },
+       {
+        "t": "Zoomed out, ideas shove ideas",
+        "l": "Speed time up and step back, and the big clumps interact by meaning while the marbles become a gray blur.",
+        "b": "From this view one symbol reminds the system of another, and patterns form analogies. The simms still supply the energy, but their details matter no more than air molecules matter to a windmill.",
+        "q": "we can visually eavesdrop on the logic of a thinking mind taking place in the patterned dance of the simmballs.",
+        "p": "Ch. 3"
+       },
+       {
+        "t": "Who shoves whom depends on level",
+        "l": "Both views are consistent with physics; at the symbol level, meanings really do push symbols around.",
+        "k": "join",
+        "b": "The reductionist view is complete but useless; the zoomed-out view throws information away but reveals thought. Choosing a level decides what counts as a cause.",
+        "q": "If this all seems topsy-turvy, it certainly is, but it is nonetheless completely consistent with the fundamental causality of the laws of physics.",
+        "p": "Ch. 3"
+       }
+      ]
+     },
+     {
+      "t": "Ideas push molecules around",
+      "l": "The most efficient and truest way to describe a thinking brain is that its microscopic stuff is pushed by ideas and desires.",
+      "k": "join",
+      "b": "Brain architecture, the domino chainium, the irrelevance of microdetails and the careenium all lead here. The neurologist Roger Sperry put it as asking \"who pushes whom around\" in the skull, and answered: ideas, near the top. Biologists do the same when they credit a golden retriever's gentleness to what its genes mean, not their chemistry.",
+      "q": "the most efficient way to think about brains that have symbols… is to think that the microstuff inside them is pushed around by ideas and desires, rather than the reverse.",
+      "p": "Ch. 12"
+     }
+    ]
+   },
+   {
+    "t": "Gödel found a genuine strange loop",
+    "l": "Inside a system built to forbid self-reference, Gödel showed that numbers could make statements about the system itself.",
+    "b": "This is the book's model for the self. Hofstadter explains it with very little notation.",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Bertrand Russell, burned by a paradox in set theory, built *Principia Mathematica* to banish every loop of self-reference.",
+      "k": "context",
+      "b": "Russell found that \"the set of all sets that don't contain themselves\" contradicts itself (like a barber who shaves all who don't shave themselves). With Alfred North Whitehead he designed a strict hierarchy so no sentence could refer to itself. Hofstadter, who loved loops since childhood, found this a timid retreat. He also notes that some people are allergic to self-reference, like the TV salesman who feared pointing a camera at its own screen would break it.",
+      "q": "Categorically banishing all loops of reference struck me as such a paranoid maneuver",
+      "p": "Ch. 4"
+     },
+     {
+      "t": "What makes a loop strange",
+      "l": "A strange loop climbs level after level and somehow lands back exactly where it began.",
+      "b": "Each step feels like moving up a hierarchy, from drawn to drawer, from statement to statement-about-statements, yet the cycle closes.",
+      "q": "In short, a strange loop is a paradoxical level-crossing feedback loop.",
+      "p": "Ch. 8",
+      "c": [
+       {
+        "t": "Escher's hands are only a picture",
+        "l": "Two hands drawing each other look like a perfect strange loop, but the whole thing is just a drawing, so the paradox is fake.",
+        "b": "In M. C. Escher's *Drawing Hands* each hand is \"above\" the other, which we enjoy being fooled by. Video and audio feedback also feel loopy but involve no real hierarchy, so they are not strange either."
+       },
+       {
+        "t": "Berry's paradox drowns in vagueness",
+        "l": "\"The smallest number that takes thirty syllables to describe\" is described in fewer than thirty, but English is too vague for this to be a real loop.",
+        "b": "Librarian G. G. Berry's 1904 paradox rests on the notion of an English description of a number, which falls apart: what counts as a language, a syllable, a mathematical concept? Greg Chaitin later made a precise version with computer programs.",
+        "q": "the notion of an “English-language definition of an integer” turns out to be a hopeless morass",
+        "p": "Ch. 8"
+       },
+       {
+        "t": "A real one needs precise rules",
+        "l": "A genuine strange loop has to live in a world with exact rules, which is why Gödel's case inside formal math matters.",
+        "k": "join",
+        "b": "Pictures fake the paradox and everyday language blurs it. Only a precise system can contain a loop that is both paradoxical-feeling and real.",
+        "q": "Fortunately, there do exist strange loops that are not illusions.",
+        "p": "Ch. 8"
+       }
+      ]
+     },
+     {
+      "t": "In math, every pattern has a reason",
+      "l": "Mathematicians believe that every true statement has a proof and every proof gives a truth.",
+      "b": "Hofstadter calls this the **Mathematician's Credo**. Nothing in math happens by accident; an endless pattern always has one underlying cause, even if it takes centuries to find (as with the proof that 8 and 144 are the only powers in the Fibonacci sequence).",
+      "q": "X is true because there is a proof of X; X is true and so there is a proof of X.",
+      "p": "Ch. 9",
+      "c": [
+       {
+        "t": "Euclid shows primes never run out",
+        "l": "Multiply all the primes together and add one, and no prime on your list divides the result, so the list cannot be complete.",
+        "b": "No amount of computer searching could guarantee primes go on forever; only reasoning can. Hofstadter compares following this proof to tasting chocolate."
+       },
+       {
+        "t": "Primes split by sums of squares",
+        "l": "Primes one more than a multiple of 4 are sums of two squares, and those three more never are, a hidden link found by pattern-hunting.",
+        "b": "Listing primes and looking at gaps reveals multiples of 4 everywhere. The guess is provable, and the two classes balance out exactly in the long run.",
+        "q": "This is a glimpse of pure magic, the kind of magic that mathematicians live for.",
+        "p": "Ch. 9"
+       },
+       {
+        "t": "Principia tried to mechanize the Credo",
+        "l": "Russell and Whitehead hoped their symbol rules would prove all and only the true statements about numbers.",
+        "k": "join",
+        "b": "Proofs guarantee truths and patterns guarantee proofs; Euclid and the square pattern show the faith at work. *Principia Mathematica* (PM) set this on rules that shuffle symbols without regard to meaning. Never proving a falsehood is **consistency**; proving every truth is **completeness**. Everyone, Gödel included, admired the system.",
+        "q": "These two systems are so extensive that all methods of proof used in mathematics today have been formalized in them",
+        "p": "Ch. 10"
+       }
+      ]
+     },
+     {
+      "t": "Numbers can mirror formulas",
+      "l": "Gödel gave every string of symbols a code number, so the rules for shuffling symbols became ordinary arithmetic on huge numbers.",
+      "b": "Each symbol gets a small number; a string's code multiplies successive primes raised to those numbers. The formula \"0=0\" becomes 72900. Gödel saw that theorems grow from axioms the way Fibonacci numbers grow from seeds, so both can be defined by rules of arithmetic.",
+      "q": "What to Russell and Whitehead looked like elaborate symbol-shunting looked like a lot of straightforward number-crunching to Kurt Gödel",
+      "p": "Ch. 10",
+      "c": [
+       {
+        "t": "Prim numbers mirror theorems",
+        "l": "Some numbers are codes of provable formulas; a machine that could spot them would answer every question in math.",
+        "b": "Hofstadter calls these **prim numbers** (a nod to *Principia*) and the rest \"saucy\". Being prim is a property of numbers like being prime, only far harder to check, because shorter theorems can appear late. An imagined machine that tells them apart, \"Göru\", would be an oracle.",
+        "q": "having a Göru would give us a royal key to all of mathematical knowledge.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Gödel's formula says it is unprovable",
+        "l": "Gödel built a formula claiming a certain huge number is not prim, and that number is the formula's own code.",
+        "b": "A formula cannot literally contain its own enormous code number. Instead it contains a short recipe for computing it, the way an elephant's DNA fits in a matchbox. The philosopher W. V. O. Quine's linguistic trick shows how.",
+        "e": "\"preceded by itself in quote marks yields a full sentence\" preceded by itself in quote marks yields a full sentence. This sentence talks about itself without ever saying \"this\".",
+        "q": "The elephant’s DNA has been used to get a description of the entire elephant into the matchbox.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "The word \"I\" sneaks in",
+        "l": "The natural translation of Gödel's formula is \"I am not provable\", and that pronoun hints at the link to a self.",
+        "k": "join",
+        "b": "Coding makes theorems into numbers, prim numbers mirror provability, and the recipe trick lets one formula point at its own code. The result is a statement about numbers that is also a statement about itself.",
+        "q": "this informal, almost sloppy-seeming use of the singular first-person pronoun affords us our first glimpse of the profound connection between Gödel’s austere mathematical strange loop and the very human notion of a conscious self.",
+        "p": "Ch. 10"
+       }
+      ]
+     },
+     {
+      "t": "All meaning comes through mapping",
+      "l": "A statement means something whenever a clear analogy links it to something, so one statement can mean two things at once.",
+      "b": "\"This cookie is delicious\" is about every cookie on the plate. Telling Andy to take off his muddy boots tells his friend too. In the film *La Femme du boulanger*, a baker scolding his runaway cat is heard as scolding his runaway wife. A three-year-old watching sees only the first meaning. Russell, like that child, saw only the arithmetic in his own formulas.",
+      "q": "all meaning is mapping-mediated, which is to say, all meaning comes from analogies.",
+      "p": "Ch. 11",
+      "c": [
+       {
+        "t": "Self-reference needs no \"this\" or \"not\"",
+        "l": "The twist comes from an unexpected match between what is talked about and what is doing the talking, not from special words.",
+        "b": "Russell banned words like \"this\" and \"I\" and thought he was safe. Gödel's formula contains none of them. A self-affirming formula (\"I am provable\") is just as strange a loop as a self-denying one.",
+        "q": "negation plays no essential role in strange loopiness.",
+        "p": "Ch. 11"
+       },
+       {
+        "t": "Whole numbers can mirror anything",
+        "l": "Numbers are a medium rich enough to copy any pattern, including the doing of math itself.",
+        "b": "Like a TV camera that can point at anything, including its own screen, arithmetic can model any system. Self-reference in PM is no miracle, just a consequence of that richness.",
+        "q": "no one before Gödel had realized that one of the domains that mathematics can model is the doing of mathematics itself.",
+        "p": "Ch. 11"
+       },
+       {
+        "t": "Hidden meanings are as real as surface ones",
+        "l": "A meaning carried by a subtler mapping is no less valid than the obvious one, even if its author never saw it.",
+        "k": "join",
+        "b": "No magic word is needed and numbers can mirror anything, so Gödel's second level of meaning is simply there. Hofstadter retells it as a fable about a playwright, Y. Ted Enrustle, whose number-only play turns out to comment on itself.",
+        "q": "In a certain sad sense, the good Lord never learned to read his own holy books.",
+        "p": "Ch. 11"
+       }
+      ]
+     },
+     {
+      "t": "Meaning can reach downward",
+      "l": "From the hidden meaning of Gödel's formula alone you can conclude it is true and unprovable, without climbing up from the axioms.",
+      "k": "join",
+      "b": "A strange loop in a precise system, plus the faith that patterns have reasons, plus coding, plus meaning by mapping, give a new kind of reasoning: from a statement's meaning down to its fate.",
+      "c": [
+       {
+        "t": "True because unprovable",
+        "l": "If Gödel's formula were provable it would be false, which a consistent system can't allow, so it is unprovable, which is just what it says.",
+        "b": "Call the formula KG. Assuming PM never proves a falsehood, KG is both true and unprovable, and each fact follows from the other. That breaks the Mathematician's Credo.",
+        "q": "KG is unprovable not only although it is true, but worse yet, because it is true.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Incompleteness comes from strength",
+        "l": "Any system rich enough to handle numbers can talk about itself, so adding axioms never plugs the hole.",
+        "b": "Add KG as a new axiom and Gödel's recipe makes a fresh unprovable formula. The flaw is not carelessness; it is the price of expressive power.",
+        "q": "As in judo, your opponent’s power is the source of their vulnerability.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Truth outruns every machine",
+        "l": "No machine can reliably sort prim from non-prim numbers, and truth itself can't even be defined inside the system.",
+        "b": "The logician Alfred Tarski showed the boundary between true and false formulas has no description in number theory. Hofstadter finds this a beautiful kind of perversity.",
+        "q": "Our collective quest for mathematical truth is shown to be a quest for something indescribably subtle and therefore, in a sense, sacred.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Brains, too, see only the top level",
+        "l": "As Gödel read a giant formula by its short high-level meaning, brains naturally read themselves in terms of hopes and memories, never neurons.",
+        "k": "join",
+        "b": "Truth flowing from meaning, incompleteness from strength, and truth beyond machines show high-level meaning governing low-level facts. In PM the high reading took genius to see. For a brain the high reading is the only one it knows: \"I remember Grandma taking me to a movie\", never a list of synapses.",
+        "q": "There is thus a curious upside-downness to our normal human way of perceiving the world",
+        "p": "Ch. 12"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "The \"I\" is a self-symbol locked in by a loop",
+    "l": "A brain that perceives itself builds a symbol for \"me\" that grows over a lifetime, stabilizes, and comes to feel like the realest thing there is.",
+    "b": "This branch transfers the Gödel insight to brains, through feedback, symbols and perception.",
+    "c": [
+     {
+      "t": "Loops lock in patterns",
+      "l": "Feedback loops, even simple ones, produce stable and surprising patterns that seem to have goals and lives of their own.",
+      "c": [
+       {
+        "t": "Feedback invites talk of goals",
+        "l": "When a system steers itself toward some state, we naturally say it \"wants\" that state, and the hidden the feedback, the harder that is to resist.",
+        "b": "A toilet's float valve \"tries\" to fill the tank. Talking in goals is just efficient shorthand for mechanics, but with subtle feedback it becomes indispensable.",
+        "e": "At San Francisco's Exploratorium, a red dot of light darts away from visitors' hands and seems to tease them, though it is only simple circuitry."
+       },
+       {
+        "t": "Video feedback creates new realities",
+        "l": "A camera aimed at its own screen produces corridors, spiral galaxies and pulsing patterns that need brand-new names.",
+        "b": "Hofstadter spent hours exploring this twice, thirty years apart. Blocking the lens briefly started a self-sustaining throb, a visible memory of his hand's motion. Like the Mandelbrot set, a very simple loop yields unforeseen complexity.",
+        "q": "When loops are involved, circular justifications are the name of the game.",
+        "p": "Ch. 5"
+       },
+       {
+        "t": "A loop can hold a stable whorl",
+        "l": "From the barest hint, a loop quickly develops a pattern that keeps itself alive, which Hofstadter calls \"locking-in\".",
+        "k": "join",
+        "b": "Goal-talk shows loops seem purposeful; video feedback shows they create robust emergent shapes. Put together, a loop can sustain an entity that looks self-driven. This is the main metaphor for the self.",
+        "q": "It will not go away because it is forever refreshing itself, feeding on itself, giving rebirth to itself.",
+        "p": "Ch. 5"
+       }
+      ]
+     },
+     {
+      "t": "Perception means triggering symbols",
+      "l": "A brain doesn't just receive signals; it funnels a flood of them into a few activated concepts, which a TV camera never does.",
+      "b": "A **symbol** here means a brain structure that becomes active when you think of something, say the Eiffel Tower. Perception runs signals inward while expectations run outward, until a few symbols lock in.",
+      "q": "the missing ingredient in a video system, no matter how high its visual fidelity, is a repertoire of symbols that can be selectively triggered.",
+      "p": "Ch. 6",
+      "e": "Smells in an airport corridor may trigger \"sweet\", \"gooey\", \"Cinnabon nearby\", or \"sly advertising gimmick\".",
+      "c": [
+       {
+        "t": "Mosquitoes run on reflexes",
+        "l": "A mosquito probably has no symbols at all, so its inner life is closer to a thermostat's than to ours.",
+        "b": "It needs nothing like \"chair\" or \"dog\" to find blood. Hofstadter notes that people who claim a mosquito might be as conscious as they are still swat one without a thought.",
+        "q": "I think you have to judge people’s opinions not by their words, but by their deeds.",
+        "p": "Ch. 6"
+       },
+       {
+        "t": "Dogs have a rudimentary self",
+        "l": "A dog knows \"my tail\" and \"my dish\", a small model of itself in its world.",
+        "b": "A dog has many categories (UPS truck, the vet, leash) and some sense of others' moods, but little memory of specific past events and no imagined futures.",
+        "q": "a dog has some kind of rudimentary self-model, some kind of sense of itself.",
+        "p": "Ch. 6"
+       },
+       {
+        "t": "Human concepts nest without limit",
+        "l": "People can combine concepts into bigger concepts endlessly, and store a vast library of remembered episodes.",
+        "b": "\"Mother\" and \"father\" give \"parent\", then \"grandparent\", \"family\", \"soap opera\". Hofstadter compares this to an endless video corridor versus a truncated one. **Episodic memory**, our store of specific events, gives the self enormous depth.",
+        "q": "their category systems became arbitrarily extensible.",
+        "p": "Ch. 6",
+        "e": "\"Grocery store checkout stand\" quietly contains dozens of concepts: tabloids, bar codes, coupons, receipts, the bagger."
+       },
+       {
+        "t": "Perception flips back onto the perceiver",
+        "l": "Any being that perceives its world will also perceive itself, since it is always part of its own surroundings.",
+        "k": "join",
+        "b": "Mosquitoes have no symbols to turn inward; dogs turn a few; humans turn an unlimited repertoire on themselves, producing a self-model of great depth and tangle.",
+        "q": "the one thing that is always in its environment is… itself.",
+        "p": "Ch. 6"
+       }
+      ]
+     },
+     {
+      "t": "The self grows from tosses and bounces",
+      "l": "We act, see how the world and other people react, and fold the result into our self-symbol, round and round for a lifetime.",
+      "b": "Labels like \"cute\", \"shy\" or \"funny\" stick. Missed shots tell us our skill; flopped puns change our humor. The psychoanalyst Karen Horney's \"idealized image\" shows the self-symbol is partly distorted. It also reaches forward (an \"episodic projectory\" of hopes and fears) and sideways (an \"episodic subjunctory\" of what-ifs).",
+      "q": "I am building up my sense of who I am in others’ eyes.",
+      "p": "Ch. 13",
+      "e": "At six, Douglas stood up in class and announced \"I can smile just like Hopalong Cassidy!\", then saw how it landed."
+     },
+     {
+      "t": "The marble that isn't there",
+      "l": "A box of envelopes feels like it holds a solid marble; the \"I\" is a similar collective illusion that feels perfectly solid.",
+      "b": "The hard spot comes from a hundred triple layers of paper and glue at the envelope flaps lining up. Hofstadter named the box **Epi**, for epiphenomenon. Likewise, when we ask why we did something, the chain of reasons ends at \"because I wanted to\", and the \"I\" seems to be where the buck stops.",
+      "q": "an epiphenomenon could be said to be a large-scale illusion created by the collusion of many small and indisputably non-illusory events.",
+      "p": "Ch. 7"
+     },
+     {
+      "t": "Two ingredients make the loop strange",
+      "l": "The self-loop is strange because we can think in rich symbols but cannot see the neurons beneath them.",
+      "c": [
+       {
+        "t": "An ability: rich symbols",
+        "l": "As whole numbers let PM describe itself, an unlimited stock of symbols lets a brain represent itself.",
+        "b": "Thinking is shorthand for owning a large repertoire of triggerable symbols. A video system has none, so it never thinks about anything, including itself.",
+        "q": "our extensible repertoires of symbols give our brains the power to represent phenomena of unlimited complexity and thus to twist back and to engulf themselves via a strange loop.",
+        "p": "Ch. 14"
+       },
+       {
+        "t": "An inability: blindness to the substrate",
+        "l": "We cannot perceive our own neural churning, just as imagined aliens might read only high-level messages in PM formulas.",
+        "b": "Hofstadter's fable features the Klüdgerot, who read giant PM strings only as \"I am edible\" or \"I am inedible\" and cannot imagine they are about numbers. Many neuroscientists, buried in low-level detail, even turn into dualists.",
+        "q": "neither species can see or even imagine the lower levels of a reality that is nonetheless central to its existence.",
+        "p": "Ch. 14"
+       },
+       {
+        "t": "We hallucinate a split between matter and mind",
+        "l": "Together, rich symbols and blindness to neurons make us posit an \"I\" that pushes the world, a reversed causality we then lock in.",
+        "k": "join",
+        "b": "We see video galaxies as mere pixels because we know the pixels. For ourselves we know no pixels, so the swirling \"I\" seems a real cause. Hofstadter says this is not a harmful trap but what makes us human.",
+        "q": "This, our innate blindness to the world of the tiny, forces us to hallucinate a profound schism between the goal-lacking material world of balls and sticks and sounds and lights",
+        "p": "Ch. 14"
+       }
+      ]
+     },
+     {
+      "t": "The \"I\" is the brain's richest symbol, locked in",
+      "l": "The self-symbol, spread across the whole brain, settles into a stable form like a feedback screech finding its pitch, and seems to drive everything.",
+      "k": "join",
+      "b": "Locking loops, symbols turned on oneself, the toss-and-bounce growth, the felt solidity of Epi, and the two ingredients combine. Parents and friends reinforce it by treating \"you\" as real, so within a few years no \"I\"-less view could compete.",
+      "q": "as the years pass, the “I” converges and stabilizes itself just as inevitably as the screech of an audio feedback loop inevitably zeroes in and stabilizes itself",
+      "p": "Ch. 13",
+      "c": [
+       {
+        "t": "A video loop has no \"I\"",
+        "l": "TV feedback only passes pixels around without perceiving them, so it is a feedback loop, not a strange one.",
+        "q": "The TV loop is not a strange loop, it is just a feedback loop.",
+        "p": "Ch. 13"
+       },
+       {
+        "t": "A self-driving car isn't strange enough",
+        "l": "Stanley, the robot that crossed the Nevada desert, has feedback but no memories, hopes or what-ifs about its own life.",
+        "b": "An Intel executive said \"Stanley thinks\". Hofstadter calls that hype: its achievement resembles an ant following a scent trail. It would need to wonder whether a rival car would cut it off, and later feel relief.",
+        "q": "Stanley’s feedback loop is not strange enough, not anywhere close.",
+        "p": "Ch. 13"
+       },
+       {
+        "t": "Selfhood needs a leap into symbols",
+        "l": "What makes a loop a self is perception inside it: the jump from raw input to categories, judging and replaying.",
+        "k": "join",
+        "b": "Both the video loop and the robot car loop without lifting signals into meaning. The human loop is perceived through categorizing, comparing and counterfactual thinking, so it becomes strange.",
+        "q": "It is the upward leap from raw stimuli to symbols that imbues the loop with “strangeness”.",
+        "p": "Ch. 13"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Selves spill into other brains",
+    "l": "Because we model the people we know, each brain houses coarse copies of other selves, and each self lives in many brains at once.",
+    "b": "This drops the dogma Hofstadter calls the **caged-bird metaphor**: one brain, one soul.",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Hofstadter's wife Carol died suddenly in 1993, when their children were five and two, and he could not stop grieving for what she had lost.",
+      "k": "context",
+      "b": "Friends told him there was no one left to feel sorry for. Looking deep into a photo of her, he felt he was behind her eyes, because their hopes for the children were one shared hope. He worked through it in an email exchange with his friend Daniel Dennett, excerpted in Chapter 16. He stresses he had written these ideas down years before her death.",
+      "q": "I found myself saying, as tears flowed, “That’s me! That’s me!”",
+      "p": "Ch. 16"
+     },
+     {
+      "t": "Many loops in one head",
+      "l": "We install a stripped-down copy of our own self-loop at the heart of our symbol for each person, and it grows rich for those closest to us.",
+      "q": "we manufacture an enormously stripped-down version of our own strange loop of selfhood and install it at the core of our symbols for other people",
+      "p": "Ch. 15",
+      "c": [
+       {
+        "t": "An empty loop is no one",
+        "l": "A feedback loop with no input produces nothing; identity comes from the content that gets cycled through it.",
+        "b": "A camera filling its view with a blank screen just shows white. Two empty loops are indistinguishable, so a bare loop of selfhood is a generic shell. Babies start with almost no categories and so almost no self.",
+        "q": "An audio loop on its own does not a screech make.",
+        "p": "Ch. 15"
+       },
+       {
+        "t": "One loop is privileged",
+        "l": "My senses feed my brain directly and other brains only slowly through language, which is why I remain mostly me.",
+        "b": "Picture two camera-and-screen systems near each other: each shows the other's loop, smaller and grainier. Each camera still feeds only its own screen directly.",
+        "q": "That, to put it bluntly, is why I remain primarily myself, and why you remain primarily yourself.",
+        "p": "Ch. 15"
+       },
+       {
+        "t": "The difference is degree, not kind",
+        "l": "Seeing through another's words or moving their body with yours is a slower version of controlling your own.",
+        "k": "join",
+        "b": "Loops need content, and one loop gets the fastest feed, but the gap between \"my\" body and \"yours\" is a matter of bandwidth. Names and pronouns hide this.",
+        "q": "There is a difference in degree, that’s clear, but it’s not clear that it’s a difference in kind.",
+        "p": "Ch. 15"
+       }
+      ]
+     },
+     {
+      "t": "Twinwirld: one soul in two bodies",
+      "l": "Imagine a world where nearly everyone is born as twins who live as one person with two halves; it makes \"one body, one soul\" look optional.",
+      "b": "In Twinwirld a \"pairson\" says \"Twe\" for itself and is graded, loved and married as a unit. Real cases come close: the Chaplin twins in England spoke as one. Our own two brain hemispheres are already a tightly linked pair that says one \"I\".",
+      "q": "The real point of the Twinwirld fantasy was to cast some doubt on a dogma, usually unquestioned in our world, which could be phrased as a slogan: “One body, one soul.”",
+      "p": "Ch. 15"
+     },
+     {
+      "t": "A marriage becomes one higher-level soul",
+      "l": "Shared hopes for their children made Doug and Carol one pattern running in two brains.",
+      "b": "A gene is a pattern that exists in many cells; a novel exists in many languages. Likewise the same hopes can live in two heads. A Bach wedding aria addresses the couple as a singular \"thou\".",
+      "q": "We two were Twe.",
+      "p": "Ch. 15"
+     },
+     {
+      "t": "We are universal beings",
+      "l": "Like a computer past a certain threshold that can imitate any machine, a human brain can model any other being, which no dog can.",
+      "b": "Alan Turing showed a machine able to read a description of itself can emulate any other. Gödel had shown arithmetic has that power. Humans crossed a similar line in symbols: Ollie the dog could never grasp that his family watched him by webcam from 2,000 miles away. This universality underlies empathy.",
+      "q": "We human beings, too, are universal machines of a different sort: our neural hardware can copy arbitrary patterns",
+      "p": "Ch. 17",
+      "c": [
+       {
+        "t": "We are collages of other people",
+        "l": "We grow like little planets by absorbing others' habits, phrases, tunes and ideas until they become our core.",
+        "b": "Hofstadter finds his sister's expressions on his own face and his favorite composers in his own piano pieces. Fictional people like Holden Caulfield shaped him as much as real ones.",
+        "q": "We are all curious collages, weird little planetoids that grow by accreting other people’s habits and ideas",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "Chemistry decides how well another fits",
+        "l": "Some souls slip into ours easily and others won't go in at all, and musical taste shows it best.",
+        "b": "A friend's beloved Bartók violin concerto left him cold after two dozen hearings, while Prokofiev's first violin concerto sets him on fire. Matching likes and dislikes in music signal souls that can live in each other.",
+        "q": "There just is no chemistry between Bartók and me.",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "A loved one can think with your brain",
+        "l": "When your symbol for someone you love wakes up, their way of seeing takes over for a while and your brain reacts as they would.",
+        "k": "join",
+        "b": "Universality lets us host others, collage-building fills us with them, and chemistry decides how deeply. The result: a beloved's memories, in coarse copies, can be triggered in you. Hofstadter asks: what is the difference between real memories and borrowed ones? Very little.",
+        "q": "It is clear from what you say that Carol will be thinking with your brain for quite some time to come.",
+        "p": "Ch. 17"
+       }
+      ]
+     },
+     {
+      "t": "You can be in two places at once",
+      "l": "Telepresence, novels and even a hammerhead shark show a self isn't pinned to a single spot.",
+      "b": "Talking a friend through a typesetting fix by phone, Hofstadter felt he was at the Stanford terminal, not in Indiana. Reading Jane Austen puts you in a carriage. When his sister described eating their favorite falafel, he shared her pleasure.",
+      "q": "We are simultaneously here and there all the time, even in our everyday lives.",
+      "p": "Ch. 18"
+     },
+     {
+      "t": "Copies show identity is blurry",
+      "l": "In teleporter thought experiments that make copies, the question \"which one is me?\" has no sharp answer.",
+      "b": "The philosopher Derek Parfit imagines a Teletransporter that destroys you on Earth and rebuilds you on Mars, then a version that leaves the original. He rejects the **Cartesian Ego**, an indivisible unit of self, in favor of degrees of psychological continuity. Slowly swapping Parfit's traits for Napoleon's leaves no instant when one becomes the other. Hofstadter's own answer: both copies are him, and \"I\" is a convention like the name of a train that splits and rejoins.",
+      "q": "In extreme circumstances such as Episode II, the question “Which one of them am I?” has no valid answer.",
+      "p": "Ch. 21"
+     },
+     {
+      "t": "A soul outlives its body as a fading corona",
+      "l": "After death, low-resolution copies of a person glow on in the brains of those who loved them, for a generation or two.",
+      "k": "join",
+      "b": "Many loops per head, souls spread across bodies, universality, living in many places and blurry identity all mean death is not as sharp as the caged-bird view says. Funerals gather the people who carry the departed and rekindle that flame together. A friend's father with Alzheimer's fades in his own brain but survives in others'.",
+      "q": "When someone dies, they leave a glowing corona behind them, an afterglow in the souls of those who were close to them.",
+      "p": "Ch. 17",
+      "c": [
+       {
+        "t": "Records are soul-shards",
+        "l": "Photos, scores, notebooks and videos hold small fragments of a person that come alive again in other brains.",
+        "b": "When his grieving mother called his father's photo meaningless, Hofstadter pointed to Chopin's scores: flat marks that let millions feel what Chopin felt. He filled notebooks with Carol's sayings for the same reason.",
+        "q": "The marks on those sheets of paper are no less than soul-shards",
+        "p": "Ch. 1"
+       },
+       {
+        "t": "The copy is coarse-grained",
+        "l": "Our inner portrait of another person is a mosaic with much bigger tiles than their own, so most of them is truly lost.",
+        "b": "The deepest, most self-pointing parts of a person are hardest to carry into another brain. Still, a patterned soul can be \"translated\" with an accent, like a novel into English.",
+        "q": "Death’s sting cannot be denied. And yet death’s sting is not quite as absolute or as total as it might seem.",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "Love is how deeply someone is rooted in you",
+        "l": "The more deeply another person's symbol is rooted in us, the more we love them and the more of them survives.",
+        "k": "join",
+        "b": "Shards carry fragments and the mosaic is coarse; what decides how much survives is depth of rooting. So \"love\" and \"I\" cannot be separated.",
+        "q": "the more deeply rooted the symbol for someone inside you, the greater the love, the brighter the light that remains behind.",
+        "p": "Ch. 18"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "No extra ingredient is needed",
+    "l": "Consciousness is just the dance of symbols in a brain; extras like a special feeling-stuff, zombies, swapped colors and free will are confusions.",
+    "b": "Hofstadter faces the main rival views in the philosophy of mind, partly through a long dialogue between \"Strange Loop #641\" (his view) and \"Strange Loop #642\" (a skeptic).",
+    "c": [
+     {
+      "t": "Consciousness is thinking",
+      "l": "To be conscious is to have symbols waking each other up in the brain, with no special spot where it all gets watched.",
+      "b": "Symbols sit dormant like library books until events pull them out. Brains also perceive their own symbol patterns and compress them, but that perceiving is just more symbol activity.",
+      "q": "Consciousness is the dance of symbols inside the cranium.",
+      "p": "Ch. 19",
+      "e": "A promising student visits, seems thrilled, then politely declines; old memories bubble up and the whole saga boils down to one word: \"jilted\"."
+     },
+     {
+      "t": "Meaning comes from pattern, not parts",
+      "l": "No single note carries music's emotion, so no primordial \"raw sensation\" needs to underlie experience either.",
+      "b": "The skeptic wants **qualia**, basic felt sensations like seeing purple, as the building blocks. Hofstadter replies that even purple feels \"velvety\" because of memories. The philosopher Daniel Dennett's line sums it up: \"It ain't the meat, it's the motion.\"",
+      "q": "What matters, therefore, is the pattern of organization, not the nature of the constituents.",
+      "p": "Ch. 20"
+     },
+     {
+      "t": "Zombies make no sense",
+      "l": "A physically identical copy of you that feels nothing is incoherent, because consciousness is not an optional add-on to a brain.",
+      "b": "David Chalmers, Hofstadter's former student, imagines Universe Z, identical to ours but with no feelings, where a zombie Dave gives the same lectures. Hofstadter calls the extra ingredient **élan mental** and rejects it: consciousness comes automatically with a rich enough repertoire of categories, as Gödel's loop comes automatically with rich enough arithmetic.",
+      "q": "But consciousness is not a power moonroof (you can quote me on that).",
+      "p": "Ch. 22",
+      "c": [
+       {
+        "t": "Liphosophy shows the absurdity",
+        "l": "Imagine believers who say leaf piles carry an invisible essence of Leafpilishness; that is how dualism looks from outside.",
+        "b": "Questions multiply: which leaves count, who hands out the essence, what if two dollops land on one pile? The same riddles hit a capitalized \"Consciousness\".",
+        "q": "Liphosophy is a motley belief pile!",
+        "p": "Ch. 22"
+       },
+       {
+        "t": "Feeling words come in shades",
+        "l": "There is no clean cut between verbs that imply feeling, like \"suffer\", and ones that don't, like \"bounce\", so a zombie that \"believes\" is already confused.",
+        "b": "Chalmers' zombie supposedly sincerely believes it enjoys ice cream. But sincere belief is a kind of feeling.",
+        "q": "the apparent distinction between phenomena that do involve feelings and phenomena that do not is anything but black and white.",
+        "p": "Ch. 22"
+       },
+       {
+        "t": "\"Who\" versus \"which\" is a real question",
+        "l": "Deciding whether a being is a \"who\" or a \"which\" is a question of life and death, not mere wordplay.",
+        "k": "join",
+        "b": "With no magic essence and only shades of feeling, the line between mosquito, turkey, dog, fetus and future thinking machine is something we must judge, not discover.",
+        "q": "Semantics is not always just pedantic quibbling.",
+        "p": "Ch. 22"
+       }
+      ]
+     },
+     {
+      "t": "The inverted spectrum is a fairy tale",
+      "l": "The idea that your red might secretly be my blue only works by cutting experience off from physics, and it collapses when stretched.",
+      "b": "Apply it to all of France, or to piano notes (very low notes shake your body, high ones don't), or to politics, or to baseball versus wrapping presents, and it sounds plainly silly. It also assumes we are sealed islands, like the Cartesian Ego.",
+      "q": "The inverted-spectrum fairy tale is a feeble mixture of bravado and timidity.",
+      "p": "Ch. 23"
+     },
+     {
+      "t": "Our will is real but not free",
+      "l": "Desires genuinely cause our actions, but they are votes inside the brain, steered through a maze set by the world.",
+      "b": "Wanting another helping of noodles loses to wanting to stay slim when the second side has more votes. Hofstadter sees no room for, or sense in, \"free\" will; here he openly differs from Dennett.",
+      "q": "Our will, quite the opposite of being free, is steady and stable, like an inner gyroscope",
+      "p": "Ch. 23"
+     },
+     {
+      "t": "Perception twisting back is enough",
+      "l": "Everything that seems magical about the self comes from perception bringing symbols into matter and then turning on itself.",
+      "k": "join",
+      "b": "Thinking, pattern-based meaning, the failure of zombies, swapped colors and free will leave no gap for a special essence. Even DNA copying itself uses the same trick as Gödel's formula, as John von Neumann's self-reproducing machine showed: a blueprint plus a code.",
+      "q": "The sole root of all these strange phenomena is perception, bringing symbols and meanings into physical systems.",
+      "p": "Ch. 20"
+     }
+    ]
+   },
+   {
+    "t": "A precious, shared hallucination",
+    "l": "The \"I\" is an illusion we cannot do without, made larger by the other souls we carry, and seeing ourselves this way is worth what it costs.",
+    "k": "join",
+    "b": "Graded souls, real high-level causes, Gödel's model loop, the locked-in self-symbol, selves spread across brains, and no extra ingredient add up to this: the \"I\" is a pattern that perceives itself, real at its own level, unreal at the bottom, and not confined to one skull. Hofstadter calls it a hallucination hallucinated by a hallucination.",
+    "q": "Ultimately, the “I” is a hallucination, and yet, paradoxically, it is the most precious thing we own.",
+    "p": "Ch. 21",
+    "c": [
+     {
+      "t": "The \"I\" myth can't be dropped",
+      "l": "Like saying the sun sets while knowing the earth turns, we keep the \"I\" for daily life even after seeing the deeper story.",
+      "b": "Zen and Taoism try to dissolve the self, but we cannot stop perceiving trees, dogs or ourselves and still survive. We are macroscopic and must simplify.",
+      "q": "Like it or not, we humans are stuck for good with this myth.",
+      "p": "Ch. 20"
+     },
+     {
+      "t": "Great souls contain many souls",
+      "l": "People who take in others' suffering don't have smaller selves; they have bigger ones.",
+      "b": "\"Magnanimity\" first meant \"having a great soul\", and \"Mahatma\" means the same. At the low end Hofstadter places violent psychopaths who cannot take in others' inner lives; at the high end, people like Gandhi and Albert Schweitzer.",
+      "q": "those who strike us as self-less are in fact very soul-full",
+      "p": "Ch. 24",
+      "c": [
+       {
+        "t": "Conscience marks consciousness",
+        "l": "In French and other Romance languages one word means both conscience and consciousness, a hint that caring for others is what consciousness is.",
+        "b": "Mosquitoes have neither. Lions care for their own young but not their prey. Dogs may die for their owners.",
+        "q": "the partial internalization of other creatures’ interiority (conscience) is what most clearly marks off creatures who have large souls (much consciousness)",
+        "p": "Ch. 24"
+       },
+       {
+        "t": "Schweitzer's reverence for life",
+        "l": "As a boy, Schweitzer threw down his slingshot when church bells rang, and spent his life helping anything that breathes.",
+        "b": "He rescued worms and insects, founded a hospital in Gabon, and played Bach on the organ humbly, mistakes and all. Hofstadter, listening to those recordings, found himself rescuing a grasshopper and an ant (but not a mosquito).",
+        "q": "Dear God, protect and bless everything that breathes, keep it from all evil, and let it softly sleep.",
+        "p": "Ch. 24"
+       },
+       {
+        "t": "Having friends is the threshold",
+        "l": "Something becomes conscious when it can have some notion of a friend, someone it cares about who cares back.",
+        "k": "join",
+        "b": "Conscience and reverence for life show that the self grows by taking in others. So consciousness starts not from raw sensations but from a high abstraction: friendship. A mosquito may sense blood but is not conscious of it.",
+        "q": "In short, only when generosity is born is an ego born.",
+        "p": "Ch. 24"
+       }
+      ]
+     },
+     {
+      "t": "The quandary remains",
+      "l": "Either the soul lives outside physics, which is magic, or it is a physical pattern, which leaves the question \"why is this pattern me?\" feeling open.",
+      "b": "Chalmers named that question **the Hard Problem**. Hofstadter admits the pull of dualist imagery: at Carol's memorial he chose a Prokofiev passage that seemed to show a soul rising.",
+      "q": "even if, in the end, it was not into the sky that her soul was flying, but merely into this guy",
+      "p": "Epilogue"
+     },
+     {
+      "t": "We are self-writing poems",
+      "l": "We are unpredictable, metaphorical patterns, more like rainbows than rocks.",
+      "k": "join",
+      "b": "Keeping the myth, enlarging the self through others, and facing the quandary honestly lead to a final picture of what it is to be human.",
+      "q": "we human beings, more like rainbows and mirages than like raindrops or boulders, are unpredictable self-writing poems",
+      "p": "Epilogue",
+      "c": [
+       {
+        "t": "Luckily, we can't feel our own complexity",
+        "l": "Our bodies churn with numbers beyond grasp, and being blind to that lets us live among useful everyday categories.",
+        "b": "We carry about six billion trillion hemoglobin molecules, with 400 trillion made and destroyed each second. A leg \"asleep\" with pins and needles is a rare glimpse of that seething.",
+        "q": "We live in a state of blessed ignorance, but it is also a state of marvelous enlightenment",
+        "p": "Epilogue"
+       },
+       {
+        "t": "Perception is the only magic",
+        "l": "When perception reaches high abstraction and loops back, a \"which\" turns into a \"who\".",
+        "b": "Nothing supernatural is added. Self-perceiving, self-inventing patterns are enough.",
+        "q": "You and I are mirages who perceive themselves, and the sole magical machinery behind the scenes is perception",
+        "p": "Epilogue"
+       },
+       {
+        "t": "The loss is worth the gain",
+        "l": "We give up the childlike belief that the solid \"I\" is the realest thing, and gain a deeper view of being human, as Gödel deepened our view of math.",
+        "k": "join",
+        "b": "Blessed ignorance explains why the marble feels real; perception explains how it arises. Letting go of eternal wisps is less comforting, but it shows how tenuous and how strange we are at our cores.",
+        "q": "And to my mind, the loss is worth the gain.",
+        "p": "Epilogue"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
