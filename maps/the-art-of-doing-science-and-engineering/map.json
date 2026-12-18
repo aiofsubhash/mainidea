@@ -1,0 +1,672 @@
+{
+ "slug": "the-art-of-doing-science-and-engineering",
+ "title": "The Art of Doing Science and Engineering: Learning to Learn",
+ "author": "Richard W. Hamming",
+ "year": "1996",
+ "kind": "book",
+ "themes": [
+  "Science and thinking",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Stripe Press 2020 edition (EPUB). The text has no printed page numbers, so citations give the chapter (or Preface)."
+ },
+ "tree": {
+  "t": "Greatness is a style you can learn",
+  "l": "What separates great scientists and engineers from average ones is a learnable way of thinking, not luck, genius or technical knowledge.",
+  "b": "Hamming says plainly that the book has no real technical content. Computers, coding theory, digital filters and simulation are only there as illustrations. The real subject is *style*, the habits of mind behind great work.\n\nStyle, like painting, cannot be fully put into words. So he comes at it from many sides, mostly through stories from his own career, and hopes readers will absorb it and build a version of their own.",
+  "q": "Style of thinking is the center of the course.",
+  "p": "Ch. 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "k": "context",
+    "l": "The book grew out of a graduate course Hamming taught at the Naval Postgraduate School, after thirty years in the mathematics department at Bell Labs.",
+    "b": "Hamming computed bomb designs at Los Alamos during the war. From 1946 he spent thirty years at Bell Telephone Laboratories, where he shared an office with Claude Shannon and worked for years as John Tukey's computing arm. He invented error-correcting codes there.\n\nLater he taught a non-technical course to carefully selected military officers, aiming to prepare them for their careers around the year 2020. Students called it \"Hamming on Hamming\" because it leans so heavily on his own successes and failures. The subtitle, *Learning to Learn*, names his main answer to rapid change.",
+    "q": "I am, as it were, only a coach. I cannot run the mile for you; at best I can discuss styles and criticize yours.",
+    "p": "Ch. 1"
+   },
+   {
+    "t": "Prepare for a future that outruns school",
+    "l": "Your field will change faster than your training, so you must look ahead and keep learning instead of relying on what you were taught.",
+    "b": "Most teachers avoid talking about the future of their field because nobody can know it. Hamming thinks that is no excuse. A student's greatest work will come decades after graduation, in a world built on ideas that do not exist yet.",
+    "q": "Teachers should prepare the student for the student’s future, not for the teacher’s past.",
+    "p": "Preface",
+    "c": [
+     {
+      "t": "Knowledge doubles every 17 years",
+      "l": "Since Newton's time, technical knowledge has roughly doubled every 17 years, so each generation faces several times more than the last.",
+      "b": "Libraries must double their holdings every 17 years just to keep their relative standing. Bell Labs staff doubled at about that rate too, despite hiring freezes. It is also said that about 90% of all the scientists who ever lived are alive today.\n\nIn practical terms, knowledge will have quadrupled 34 years after you leave school, around the peak of your career.",
+      "e": "If you have a child at 27, that child will face roughly three times as much knowledge in college as you did."
+     },
+     {
+      "t": "Half of what you learn goes stale",
+      "l": "About half of the technical knowledge you learn in school will be obsolete within about 15 years.",
+      "b": "On top of all the new material, old material keeps dying. Fields either head in new directions or replace what you learned with something better. That is why so many good engineers get left behind in the long run.",
+      "e": "Hamming taught himself vacuum tubes because Bell Labs depended on them, then soon found himself computing for the transistor, which made that knowledge obsolete."
+     },
+     {
+      "t": "Education is what and why, training is how",
+      "l": "Training teaches you how to do things, education teaches you what to do, when, and why, and you need both.",
+      "b": "Hamming calls his course *meta-education*: a course about education itself. It comes after technical training rather than before, because it can only build on knowledge and experience you already have.",
+      "q": "Education is what, when, and why to do things. Training is how to do it.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Science and engineering are merging",
+      "l": "Science explores what nobody knows yet while engineering builds on what is known, but the two are growing together.",
+      "b": "Every engineering job involves some creativity to cover the unknown parts. Almost all science rests on engineering tools. Big scientific projects now face serious engineering problems, and progress is too fast for the two to stay apart.\n\nHamming adds that *applied science* is a distinct third field, sitting between the other two.",
+      "q": "In science, if you know what you are doing, you should not be doing it. In engineering, if you do not know what you are doing, you should not be doing it.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Human limits, not physics, shape the future",
+      "l": "Laws, habits, institutions and egos usually decide what actually happens, more than technical possibility does.",
+      "b": "When planning your future, Hamming asks you to separate three questions:\n\n- **What is possible?** This is science.\n- **What is likely to happen?** This is engineering, with all its human factors.\n- **What is desirable?** This is ethics.\n\nWhere the likely future differs from the desirable one, you may see how to steer things toward the better outcome.",
+      "q": "It is probable the future will be more limited by the slow evolution of the human animal and the corresponding human laws, social institutions, and organizations than it will be by the rapid evolution of technology.",
+      "p": "Ch. 1",
+      "e": "Machine diagnosis could beat the average doctor, but when a machine errs, who do you sue? Legal problems, not engineering, keep a human doctor in the loop."
+     },
+     {
+      "t": "Growth follows S-curves",
+      "l": "Most fields grow slowly, then fast, then flatten against natural limits, until a new idea starts a fresh curve.",
+      "b": "Single-processor computers were nearing limits set by the size of molecules, the speed of light and the need to remove heat. The turn toward parallel machines was the sign of that saturation.\n\nA saying holds that short-term predictions are too optimistic and long-term ones too pessimistic, because compound growth is hard to grasp. Artificial intelligence is the striking exception, where the leaders' long-term promises kept failing.",
+      "q": "Often a new innovation will set the growth of a field onto a new S curve which takes off from around the saturation level of the old one",
+      "p": "Ch. 2",
+      "e": "Hamming doubled his computing load every 15 to 18 months for years. His boss kept saying it could not last, and Hamming kept doing it, riding the straight part of the curve."
+     },
+     {
+      "t": "Teach yourself each new field",
+      "k": "join",
+      "l": "Most of the science you will need will be created after you leave school, so the skill that lasts is mastering new fields on your own.",
+      "b": "Doubling knowledge and fast obsolescence mean no school can give you enough. Merging science and engineering mean you need both. Knowing the human limits and the S-curves tells you which way things are likely to go, so you know what to learn next.\n\nHamming lived this. As the only person at Bell Labs who seemed to grasp computing, he had to learn numerical analysis, much of physics and some of the social and biological sciences, while still delivering his share of work. When fiber optics appeared, he did not become an expert. He reasoned about bandwidth, cheap sand versus scarce copper, crowded city cable ducts and the hard problem of splicing, then watched to see how it played out.",
+      "q": "you will simply have to actively master on your own the many new emerging fields as they arise, without having the luxury of being passively taught.",
+      "p": "Ch. 1"
+     }
+    ]
+   },
+   {
+    "t": "Get down to the fundamentals",
+    "l": "If you understand the basics deeply, the fancy parts follow easily and you can do things nobody taught you.",
+    "b": "Hamming's answer to the flood of knowledge is to concentrate on fundamentals. He keeps going back to rederive basic results himself, so that he has a firm feel for what is really going on.",
+    "q": "One answer is you must concentrate on fundamentals, at least what you think at the time are fundamentals, and also develop the ability to learn new fields of knowledge when they arise",
+    "p": "Ch. 1",
+    "c": [
+     {
+      "t": "Fundamentals last and generate the rest",
+      "l": "You can recognize a fundamental because it has lasted a long time and the rest of the field can be derived from it.",
+      "q": "One test is they have lasted a long time. Another test is from the fundamentals all the rest of the field can be derived by using the standard methods in the field.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Check claims on the back of an envelope",
+      "l": "Great scientists constantly run quick rough calculations to test whether a claim even makes sense.",
+      "b": "A quick model shows you whether a claim is true or false. It also reveals the factors you were tempted to ignore, fixes the result in your memory and keeps your modeling skills sharp.\n\nHamming recommends doing this whenever you hear a numerical claim, especially in the press. Often no definite statement has been made at all, or the model contradicts what was said. At the Bell Labs physics lunch table he sometimes cleared up a misconception while it was still forming.",
+      "q": "Very often you find what is being said is nonsense",
+      "p": "Ch. 1",
+      "e": "Do 'knowledge doubles every 17 years' and '90% of scientists who ever lived are alive now' fit together? A short exponential model says yes, if a scientist's life lasts about 55 years."
+     },
+     {
+      "t": "Ask why the standard tool is used",
+      "l": "Knowing the real reasons behind a standard method shows you where it applies and where it does not.",
+      "b": "Engineers could not tell Hamming why digital filters use Fourier series, when any complete set of functions would do. So he worked out three reasons himself:\n\n- signals have no natural starting time, and sines are what stay unchanged under shifts in time\n- the systems are linear, and sines are what pass through linear systems unchanged except for scale\n- equally spaced samples rebuild a sine cleanly, with high frequencies folding into low ones (aliasing)\n\nHe also saw that the famous *transfer function* is just the set of eigenvalues, the scaling factors for those sines. No engineer he asked had ever connected the two ideas.",
+      "q": "Get down to the basics every time!",
+      "p": "Ch. 14"
+     },
+     {
+      "t": "Remember why something was impossible",
+      "l": "When you decide something cannot be done, remember the exact reason, because circumstances change.",
+      "b": "John Tukey suggested the idea of the fast Fourier transform to Hamming twice. The first time, Hamming's card-programmed machine could not handle it. Later he had a better computer but remembered only that it was 'one of Tukey's few bad ideas', not why. A book he had already published showed he knew everything needed to do it, and he missed it.",
+      "q": "When you decide something is not possible, don’t say at a later date it is still impossible without first reviewing all the details of why you originally were right in saying it couldn’t be done.",
+      "p": "Ch. 16"
+     },
+     {
+      "t": "Fundamentals pay off in odd places",
+      "l": "A firm grasp of one basic idea, like sampling, lets you solve problems in areas you know little about.",
+      "b": "Three stories use only the sampling theorem:\n\n- Picking a step size for 28 differential equations: he reasoned that 7 to 10 samples per cycle of the highest frequency would do, then asked the designers what that frequency was.\n- Hearing that a contractor needed tiny time steps for a missile simulation, he said 70 to 100 samples should be enough. They had a number misplaced by a factor of 128.\n- A lab was shifting a high-frequency signal down before sampling it. Sampling cleverly would do the shift by itself. They removed a rack of equipment and everything ran better.",
+      "q": "It is another example of why you need to know the fundamentals very well; the fancy parts then follow easily and you can do things that they never told you about.",
+      "p": "Ch. 14"
+     },
+     {
+      "t": "Your intuition fails in many dimensions",
+      "l": "Complex designs live in a space with one dimension per design parameter, and that space behaves nothing like our three-dimensional world.",
+      "q": "Yes, we build three-dimensional objects, but their design is in a high-dimensional space, one dimension for each design parameter.",
+      "p": "Ch. 9",
+      "c": [
+       {
+        "t": "Almost all the volume is near the surface",
+        "l": "In high dimensions nearly all of a sphere's volume sits in a thin shell at its edge, so the best design is usually on the boundary.",
+        "b": "Calculus courses train you to find optima inside a region, where the slope is zero. In many dimensions there is almost nothing inside. The optimum design usually pushes one or more parameters to their limit, which puts it on the surface of what is feasible.",
+        "q": "generally speaking, the best design is pushing one or more of the parameters to their extreme",
+        "p": "Ch. 9"
+       },
+       {
+        "t": "Nearly every direction is nearly perpendicular",
+        "l": "In many dimensions, two random directions are almost always nearly at right angles to each other.",
+        "b": "The diagonal of a high-dimensional cube is almost perpendicular to every axis. Besides the n axes you know, there are vastly more other directions that are each almost perpendicular to them. Linear algebra in theory and in practice are quite different things.",
+        "q": "n dimensions is indeed vast!",
+        "p": "Ch. 9"
+       },
+       {
+        "t": "A sphere can poke out of its box",
+        "l": "Pack unit spheres in the corners of a cube and put a sphere in the middle touching them all, and by ten dimensions that middle sphere sticks out of the cube.",
+        "b": "In two dimensions, four circles in a 4 by 4 square leave a small circle in the middle. As the dimensions grow, the middle sphere's radius grows too, and in ten dimensions it is larger than half the cube's side. It is round, it touches all 1,024 corner spheres from the inside, and it still reaches outside.",
+        "q": "and in ten dimensions the inner sphere reaches outside the surrounding cube!",
+        "p": "Ch. 9"
+       },
+       {
+        "t": "Rebuild intuition before you design",
+        "k": "join",
+        "l": "Since design happens in high dimensions, you must retrain your intuition until these strange facts feel inevitable.",
+        "b": "Volume at the surface tells you where to look for good designs. The many nearly perpendicular directions show how much room there is. The sphere outside the box warns you that pictures drawn in two dimensions mislead. Put together: compute, check, and think until you see why the results *must* be true.\n\nHamming also notes that distance itself can be measured in different ways. The ordinary straight-line distance suits physical problems. Counting differences, as in strings of bits, or taking the single largest difference often suits judgments and comparisons better."
+       }
+      ]
+     },
+     {
+      "t": "Fundamentals let one idea serve many fields",
+      "k": "join",
+      "l": "Deeply understood basics are what let you carry an idea from one field into another, which is where much of the value lies.",
+      "b": "Knowing what is truly basic, checking claims quickly, knowing why tools work and why things were once impossible, and having a sound feel for design space all add up to the same power. You can recognize the same idea in a new disguise.\n\nHamming calls this *transfer of training*, and he found it rare. His students could integrate 1/x in his class but not in the dean's class across the hall. Applying mathematics, he argues, is largely spotting an analogy between a mathematical structure and a piece of reality, as when he saw that errors in bits add with the rule 1 + 1 = 0.",
+      "q": "Transfer of training was a large part of my contribution to Bell Telephone Laboratories",
+      "p": "Ch. 22"
+     }
+    ]
+   },
+   {
+    "t": "What you see depends on how you look",
+    "l": "Definitions, instruments, models and data quietly shape your results, so you must ask how much comes from reality and how much from the method.",
+    "b": "A recurring image in the book is Eddington's fishermen, who studied their catch and concluded that the sea has a minimum size of fish. The size came from their net, not from the sea.",
+    "c": [
+     {
+      "t": "Definitions decide what you find",
+      "l": "Every formal definition distorts the idea it replaces, and in the long run the definition, not the idea, decides your conclusions.",
+      "b": "Shannon measured information as *surprise*. That works for machines, but it does not match what people mean by information. A stream of random numbers is full of 'information' until you learn the formula that produced it, at which point it holds none.\n\nAlways ask how well a definition matches the original concept, and whether it was framed to get the desired result.",
+      "q": "It has long been recognized the initial definitions determine what you find, much more than most people care to believe.",
+      "p": "Ch. 13",
+      "e": "IQ tests are calibrated so scores come out normally distributed, and then intelligence is announced to be normally distributed."
+     },
+     {
+      "t": "The tool can create the effect",
+      "l": "Assumptions built into a method, like linearity, can produce results that look like facts about nature.",
+      "b": "Any linear theory using Fourier transforms must contain an uncertainty principle, so quantum mechanics' famous principle may partly reflect its assumed linearity. It is like wearing blue-tinted glasses and finding everything bluish.\n\nLikewise, a Fourier analysis showing stock prices are white noise only proves that *linear* predictors will fail. Nonlinear ones are untouched. And a body of data never pins down a unique theory, as the two different-looking early versions of quantum mechanics showed.",
+      "q": "More than most people want to believe, what we see depends on how we approach the problem!",
+      "p": "Ch. 17"
+     },
+     {
+      "t": "Data is worse than advertised",
+      "l": "Measurements in science, and even more in economics and social surveys, are usually far less accurate than claimed.",
+      "q": "It has been my experience, as well as the experience of many others who have looked, that data is generally much less accurate than it is advertised to be.",
+      "p": "Ch. 27",
+      "c": [
+       {
+        "t": "Hamming's rule on error bars",
+        "l": "New measurements of physical constants fall outside the old stated error bars far more often than they should.",
+        "b": "Comparing two compilations of fundamental physical constants, Hamming found the new values were on average more than five times further off than the old claimed errors allowed. Measurements of Hubble's constant showed the same pattern. Economic data is worse: two countries' official figures for the same gold shipments can differ by a factor of two.",
+        "q": "90% of the time, the next independent measurement will fall outside the previous 90% confidence limits!",
+        "p": "Ch. 27"
+       },
+       {
+        "t": "Experiments are tuned for low spread",
+        "l": "Experimenters adjust their equipment until runs agree, then report that agreement as their accuracy.",
+        "b": "Equipment never works at first. You fiddle until it gives consistent runs, which means you tune for low variance, not for correctness. The statistician then computes a tight error estimate from that tuned data, and the claimed reliability is far too high.",
+        "q": "In simple words, you adjust for low variance; what else can you do?",
+        "p": "Ch. 27"
+       },
+       {
+        "t": "Small careful samples beat big sloppy ones",
+        "l": "A small sample gathered with great care is cheaper and more accurate than a huge survey done poorly.",
+        "b": "Humans cannot count or repeat things reliably, and nobody can gather a vast amount of data accurately. Phone companies, and later airlines, learned to split shared revenue using small, carefully chosen samples. Questionnaires add their own distortions: wording, order and who is watching all change the answers.",
+        "q": "small samples carefully taken are better than large samples poorly done",
+        "p": "Ch. 27"
+       },
+       {
+        "t": "Combining data can invent effects",
+        "l": "Lumping groups together can create a pattern that exists in none of the groups.",
+        "b": "Averages only mean something for groups that are alike. The average family has a fractional child, and no family does.",
+        "q": "the combining of data can create effects not there in detail.",
+        "p": "Ch. 19",
+        "e": "Berkeley admitted far more men than women to graduate school, yet no single department was biased. Women mostly applied to departments with few openings."
+       },
+       {
+        "t": "Inspect data before you process it",
+        "k": "join",
+        "l": "Because data is rarely as good as claimed, check it for consistency and outliers before you analyze anything.",
+        "b": "Error bars are too tight, experiments are tuned for agreement, big surveys are sloppy and merged groups mislead. So the only safe habit is to look hard at the data first.\n\nHamming learned this on an inventory study for Western Electric. He was assured the records were consistent, believed it, and late in the project found impossible withdrawals from empty stock. He had to clean the data and rerun everything.",
+        "q": "No matter how sacred the data and urgent the answer, I have learned to pretest it for consistency and outliers at a minimum.",
+        "p": "Ch. 27"
+       }
+      ]
+     },
+     {
+      "t": "Why should anyone believe the simulation?",
+      "l": "Before trusting any simulation, you must be able to say why it is relevant to reality, not how big the computer or budget was.",
+      "b": "Asked about reliability, simulation people tend to cite manpower, machine size and the importance of the problem, none of which answers the question. A spaceflight expert once reported 99.44% reliability. Pressed, he admitted it was the reliability of the simulation, not of the flight, and that his director did not know the difference.",
+      "q": "Why should anyone believe the simulation is relevant?",
+      "p": "Ch. 19",
+      "c": [
+       {
+        "t": "Simulation answers 'what if'",
+        "l": "Simulations are cheaper, faster, often more accurate than lab work, and can do experiments no lab can.",
+        "b": "Hamming predicted in the 1950s that nine of ten experiments would move onto computers, and they did. The atomic bomb had no small-scale test, so computing was the only way.\n\nHe also warns of a risk. Galileo's revolution was to look at nature rather than books, and simulation is a return to looking in books. Occasionally you must still look at nature as it is.",
+        "q": "A simulation is the answer to the question",
+        "p": "Ch. 18"
+       },
+       {
+        "t": "Only a field expert knows what's missing",
+        "l": "Someone who deeply understands the real problem must be involved in the detailed programming.",
+        "b": "Two people can both understand the mathematical symbols perfectly and still interpret them differently. Hamming applied a limit to a value at the end of a computation. His friend, reading the code with him, said it should be 'fin limiting' applied at every step. No flight test would likely have caught the lost maneuverability.\n\nTo work with experts you must also learn their jargon, while noticing how jargon shuts outsiders out and blocks thinking.",
+        "q": "Only an expert in the field of application can know if what you have failed to include is vital to the accuracy of the simulation, or if it can safely be ignored.",
+        "p": "Ch. 18"
+       },
+       {
+        "t": "Stability decides what you can simulate",
+        "l": "If small changes barely affect the outcome, simulation is easy; if small changes can flip the outcome, it may be practically impossible.",
+        "b": "The bomb was stable: small differences along the way did not change the result much. Weather is not, at least from day to day. Look at stability before you promise anything.\n\nSometimes instability itself is the clue. For a transistor equation whose solution shot off to infinity if he guessed slightly wrong, Hamming used each blow-up to tell him which way to correct, walking the crest of a sand dune piece by piece.",
+        "q": "Be prudent in what you promise you can do via simulations!",
+        "p": "Ch. 18"
+       },
+       {
+        "t": "Garbage in need not mean garbage out",
+        "l": "Where feedback corrects errors, rough inputs can still give accurate answers; where errors are exposed, they must be exact.",
+        "b": "Two Nike test missiles broke up in flight and the starting conditions were unknown. Hamming guessed them, knowing the guidance system would pull any trajectory back on course. The hand computation revealed a forgotten energy transfer between pitch and yaw.\n\nThe bomb's crude pressure-density data still gave accurate results, because each shell moved up and down the curve and the local errors averaged out. H.S. Black's feedback amplifier works the same way: only one resistor needs to be precise. Good design protects you from needing many accurate parts.",
+        "q": "if there is feedback in the problem for the numbers used, then they need not necessarily be accurately known.",
+        "p": "Ch. 20"
+       },
+       {
+        "t": "Start simple to gain insight",
+        "l": "Begin with a simple simulation that includes the main effects, learn from it, then add detail.",
+        "b": "Each Nike trajectory took half an hour on the analog machine, so Hamming had time to watch and think. He came to 'feel' the missile, saw that a vertical launch beat a slant launch, and ended with wings about a third of the original size. He doubts hundreds of fast computer runs would have taught him as much.",
+        "q": "Volume output seems to me to be a poor substitute for acquiring an intimate feeling for the situation being simulated.",
+        "p": "Ch. 18"
+       },
+       {
+        "t": "Many simulations are Rorschach tests",
+        "k": "join",
+        "l": "When modelers adjust assumptions until the output looks right, a simulation shows what they wanted to see, not reality.",
+        "b": "Each sibling names a way a simulation earns trust: a real 'what if' question, a field expert inside the code, stable dynamics, feedback that forgives rough inputs, and insight built up from simple models. Without them, a simulation is like an inkblot, and you read your own wishes into it.\n\nDoctors discovered they could not stay honest even when they tried, so medicine adopted double-blind trials. Educational experiments suffer the Hawthorne effect, where any change that shows care makes results improve. You will be on the receiving end of many simulations, and you remain responsible for the decisions.",
+        "q": "Now I suggest to you quite seriously that many simulations are nothing more than Rorschach tests.",
+        "p": "Ch. 20"
+       }
+      ]
+     },
+     {
+      "t": "You get what you measure",
+      "l": "The way you choose to measure people and work changes how they behave, often against the goals you really care about.",
+      "b": "People quickly optimize for whatever is scored.\n\n- If everyone starts rated at 95%, there is little to gain and much to lose, so cautious people rise and risk-takers vanish.\n- Counting lines of code rewards bloated software.\n- Quarterly profits produce short-term companies.\n- Scheduled inspections measure preparation for inspections, not readiness.\n\nHard, precise measures also crowd out soft but relevant ones: exams easily test training and neglect education.",
+      "q": "the way you choose to measure things controls to a large extent what happens.",
+      "p": "Ch. 29",
+      "e": "Grades are a communication channel. Using only A and B sends little information; using the whole range sends the most."
+     },
+     {
+      "t": "Randomness is a legitimate answer",
+      "l": "Sometimes the right conclusion is that there is no pattern at all, only noise.",
+      "b": "A Bell Labs psychologist built a box of switches that lit a red or green light, and had scientists in turn write theories of how to get green. The lights were wired to a random source. No one ever said there was no message. None of them was a statistician or information theorist, the people trained to ask whether what they see is really there.",
+      "q": "you are seldom taught to replace a nice theory with nothing but randomness!",
+      "p": "Ch. 20"
+     },
+     {
+      "t": "Doubt your own beliefs, scientifically",
+      "k": "join",
+      "l": "Since definitions, tools, data, models, metrics and wishful thinking all bend what you see, you must deliberately doubt what you believe.",
+      "b": "Definitions steer results, methods manufacture effects, data is overconfident, simulations reflect their makers, metrics reshape behavior, and people invent patterns in noise. The common thread is that the observer is always part of the observation.\n\nHamming's practical questions: Why do I believe this? What would I accept as evidence I am wrong? He also warns against paralysis. Doubt everything and you do nothing. When to doubt and when to accept is itself a matter of style.",
+      "q": "Too often we see what we want to see, and therefore you need to consciously adopt a scientific attitude of doubting your own beliefs.",
+      "p": "Ch. 17"
+     }
+    ]
+   },
+   {
+    "t": "Machines change the job itself",
+    "l": "Computers do not just speed up old work; used well, they turn it into a different and equivalent job.",
+    "b": "The book centers on computers because Hamming expected them to dominate his students' technical lives. Machines beat humans on cost, speed, accuracy, reliability, rapid control, freedom from boredom, bandwidth, ease of retraining, hostile environments and personnel problems. The question is how to use those advantages wisely.",
+    "q": "When you successfully use a computer you usually do an equivalent job, not the same old one.",
+    "p": "Ch. 5",
+    "c": [
+     {
+      "t": "Mechanize the essentials, not the current version",
+      "l": "To automate well, find the essential job and redesign around the machine instead of copying how people did it.",
+      "b": "Moving from hand to machine accounting meant changing the accounting system. Moving from hand to machine fabrication meant moving from screws and bolts to rivets and welding. Field maintenance must be designed in from the start, since in the long run it often dominates all other costs.",
+      "q": "It has rarely proved practical to produce exactly the same product by machines as we produced by hand.",
+      "p": "Ch. 2",
+      "e": "On a rolling Navy ship, robots that run on ceiling rails avoid the debris that falls to the deck."
+     },
+     {
+      "t": "A tenfold change makes something new",
+      "l": "When something gets ten times faster or cheaper, it stops being the old thing improved and becomes a new thing to study on its own terms.",
+      "b": "Hamming was told endlessly that computers were just big, fast desk calculators. Those who believed it contributed nothing to computing. People made the same mistake treating digital filters as mere variants of analog ones. People like to feel comfortable in their minds, so they insist the new is like the old.",
+      "q": "Typically a single order of magnitude change (a factor of ten) produces fundamentally new effects",
+      "p": "Ch. 15"
+     },
+     {
+      "t": "Build reliable systems from unreliable parts",
+      "l": "Clever coding lets cheap, error-prone equipment deliver nearly perfect results.",
+      "q": "We see by proper code design we can build a system from unreliable parts and get a much more reliable machine",
+      "p": "Ch. 12",
+      "c": [
+       {
+        "t": "Repeaters erase noise amplifiers multiply",
+        "l": "Digital signals win because each relay station regenerates a clean pulse instead of amplifying the noise along with the signal.",
+        "b": "A continuous phone signal crossing the country might be amplified by a factor of 10 to the 120th power, so every error got amplified too, and amplifiers had to be built with exquisite accuracy. A digital repeater just decides whether a pulse is there and sends a fresh one. Sending through space and storing through time are the same problem.",
+        "q": "we actually use repeaters, not amplifiers",
+        "p": "Ch. 2"
+       },
+       {
+        "t": "Parity checks catch errors in the act",
+        "l": "An extra bit that makes the count of 1s even reveals any single error immediately.",
+        "b": "Relay computers used a 2-out-of-5 code, in which exactly two of five relays should be up for each decimal digit. Hamming noticed the bigger benefit: errors were caught almost as they happened, which pointed maintenance people straight to the failing part instead of having them misadjust good ones."
+       },
+       {
+        "t": "Codes are points spread apart",
+        "l": "A code corrects errors if its legal messages sit far enough apart that a few flipped bits still land nearest the original.",
+        "b": "Think of every string of bits as a corner of a high-dimensional cube, with distance counted as the number of differing bits. If legal messages are at least 3 apart, any single error is closer to the true message than to any other, so it can be corrected. At distance 4 you also detect double errors, and at 5 you correct them."
+       },
+       {
+        "t": "Design codes for how humans err",
+        "l": "People swap adjacent digits and double the wrong one, so codes for human use must catch those mistakes, not just random noise.",
+        "b": "Asked by AT&T how to code names made of letters, digits and spaces, Hamming pushed two colleagues until Ed Gilbert proposed a weighted sum checked modulo 37, a prime. It catches any single change and any swap of two symbols. Book ISBNs use the same idea with modulo 11, which is why some end in X.",
+        "q": "Trivial? Yes! Effective against human errors (as contrasted with the earlier white noise)? Yes!",
+        "p": "Ch. 11"
+       },
+       {
+        "t": "Self-checking systems are easy to maintain",
+        "k": "join",
+        "l": "Error correction's greatest gift is not just right answers but equipment that tells you when and where it is failing.",
+        "b": "Clean repeaters, parity checks, well-spaced code points and human-aware codes together make a machine that watches itself. In 1961 Hamming visited the first commercial electronic telephone office in Morris, Illinois, which used his codes heavily. The crew said no installation had ever gone in so easily: if a unit they had just set up developed a flaw while their backs were turned, it told them.",
+        "q": "error correction not only gets the right answer when running, it can by proper design also contribute significantly to field installation and field maintenance",
+        "p": "Ch. 12"
+       }
+      ]
+     },
+     {
+      "t": "Machines move symbols, people supply meaning",
+      "l": "A computer only shuffles bits according to other bits; all meaning comes from how humans use them.",
+      "b": "The machine's cycle is blind: fetch the next instruction, obey it, add one, repeat. It does not know where it has been or where it is going. Early on, few people grasped that computers are symbol manipulators, not just number crunchers, even when they nodded along.",
+      "q": "it is we who attach meaning to the bits",
+      "p": "Ch. 3",
+      "c": [
+       {
+        "t": "An interpreter makes any machine you want",
+        "l": "A small program that reads instructions and calls a routine for each one can turn a computer into any other computer.",
+        "b": "Hamming made IBM's fixed-point, two-address 650 behave like a floating-point, three-address machine. The routine behind each instruction number gave that instruction its meaning. This is Turing's universal machine in practice, though it was not clearly understood until people had built several. Mathematics works the same way: symbols mean only what their use makes them mean.",
+        "q": "Those subroutines define the meaning of the language",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Languages must fit humans, not logic",
+        "l": "Programming languages succeed when they suit how people actually think and err, not when they are logically elegant.",
+        "b": "FORTRAN won because it was just formula translation, what people already did in school. Logically designed rivals like Algol faded. APL has almost no redundancy, so changing one letter changes the meaning. Humans are unreliable and need redundancy: spoken language is about 60% redundant, written about 40%.",
+        "q": "Thus you should judge a language by how well it fits the human animal as it is",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Programming is closer to novel writing",
+        "l": "Give two programmers the same problem and you get very different programs, as with novelists, unlike engineers bound by physics.",
+        "b": "So 'engineering the production of software' is mostly wishful thinking for now. Good programmers differ from poor ones by far more than ten to one, experience may not make them better, and often the problem only becomes clear while you program it. The one method Hamming trusts is to think hard before you write, including how you will test it and maintain it.",
+        "q": "Hence my belief that current programming practice is closer to novel writing than it is to engineering.",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Put the problem owner at the keyboard",
+        "k": "join",
+        "l": "The direction of progress is to lift languages ever closer to human thought until the person with the problem writes the program.",
+        "b": "Since meaning is supplied by layers of interpreters, those layers can be built to fit people. Since programming is creative work, the best programmer is the one who understands the problem. Software history has been a steady move from absolute binary to symbolic names to FORTRAN to virtual machines, each step buffering the user from the hardware. Professionals resisted every step as 'sissy stuff', while Hamming's group got almost ten times as much done.",
+        "q": "What is wanted in the long run, of course, is that the man with the problem does the actual writing of the code",
+        "p": "Ch. 4"
+       }
+      ]
+     },
+     {
+      "t": "Decide for yourself whether machines think",
+      "l": "Whether machines can think is unsettled, but your answer will shape your career, so you must reason it out rather than inherit it.",
+      "b": "If you are sure computers cannot think, you will be slow to use them. If you are sure they can, you risk a first-class failure. The words *thinking*, *learning*, *information* and *intelligence* are too fuzzy to settle the question scientifically.",
+      "q": "Thus you cannot afford to either believe or disbelieve",
+      "p": "Ch. 6",
+      "c": [
+       {
+        "t": "Thinking may be a matter of degree",
+        "l": "Instead of a yes or no, thinking may come in amounts, like many other properties.",
+        "b": "Hamming spent a year trying to imagine the smallest program that could think before deciding it was the wrong question. He compares the debate to vitalism in chemistry: once chemists made urea in a test tube, the line between living and non-living compounds dissolved. One engineer simply defined thinking as what machines cannot do, which settles nothing.",
+        "q": "Perhaps “thinking” is not a yes/no thing, but maybe it is a matter of degree.",
+        "p": "Ch. 6"
+       },
+       {
+        "t": "Once a program does it, we call it rote",
+        "l": "Whenever a machine meets a test for learning or originality, people decide the test had a mechanical answer after all.",
+        "b": "Art Samuel's checkers program tuned its own parameters by playing copies of itself, beat its maker and a state champion. A geometry program found an elegant, surprising proof that an isosceles triangle has equal base angles by comparing the triangle with itself reversed. Was a learning program put into the machine? Yes, but a geometry course tries to put one into you too.",
+        "q": "the existence of the program automatically turns you against believing it is other than a rote process.",
+        "p": "Ch. 7"
+       },
+       {
+        "t": "Machines give psychological novelty",
+        "l": "A working program never does anything logically new, but it constantly surprises the people who wrote it.",
+        "b": "Can humans produce logical novelty either? Great discoveries usually trace back to the discoverer's past experiences. And once the axioms are set, all of mathematics is only psychologically novel. Psychological novelty is far from trivial.",
+        "q": "Machines do not produce logical novelty when working properly, but they certainly produce psychological novelty",
+        "p": "Ch. 7"
+       },
+       {
+        "t": "Maybe thinking is how, not what",
+        "l": "Perhaps whether something counts as thinking depends on the way it is done, not on the result.",
+        "b": "A child working out a three-digit multiplication seems to be thinking. Hamming doing the same sum feels like conditioned response. A computer doing it does not seem to think at all. Hard AI judges only results, which may be the root of much confusion.",
+        "q": "perhaps thinking should be measured not by what you do but how you do it",
+        "p": "Ch. 7"
+       },
+       {
+        "t": "Man plus machine beats the contest",
+        "k": "join",
+        "l": "The useful question is not whether machines can beat us but what humans and machines can do together.",
+        "b": "Thinking as a matter of degree, our habit of dismissing whatever machines achieve, the value of surprise, and the focus on how rather than what all point the same way: stop arguing about rivalry and start combining strengths. People who say they would never trust a machine forget pacemakers, computer-stabilized planes and monitors that call the nurse.\n\nComputer music shows the partnership: any possible sound, instant feedback to composers, exact control for conductors. Hamming prefers to ask which of life's burdens machines can relieve.",
+        "q": "It is the combination of man and machine which is important, and not the supposed conflict which arises from their all too human egos.",
+        "p": "Ch. 8"
+       }
+      ]
+     },
+     {
+      "t": "Prefer the general-purpose part",
+      "l": "A general-purpose chip programmed for your job usually beats a custom chip built just for it.",
+      "b": "Special chips flatter the ego but cost dearly to design and debug, and they lock you into your first design. With a common chip, other users find the bugs, write the manuals and push the maker for upgrades, and inventory is easy. Intel's first four-bit processor came from replacing custom chips for each customer with one programmable chip: computers enable the *mass production of a variable product*.",
+      "q": "Hence beware of special-purpose chips! Though many times they are essential.",
+      "p": "Ch. 2"
+     },
+     {
+      "t": "Ask what the new power should do",
+      "k": "join",
+      "l": "Once machines can do almost anything, the hard question shifts from what can we build to what we want to build.",
+      "b": "Redesigning around the essentials, treating big changes as new, building reliability from unreliable parts, supplying meaning through language, partnering with machines rather than competing, and choosing flexible general parts all move the work from capability to choice. Human factors increasingly decide good design.\n\nHamming also warns of side effects: computers let top managers micromanage, starving lower managers of real decisions and stifling ideas from the field.",
+      "q": "More than ever before, engineering is a matter of choice and balance rather than just doing what can be done.",
+      "p": "Ch. 2"
+     }
+    ]
+   },
+   {
+    "t": "See the whole system, beware the expert",
+    "l": "Good work keeps the larger goal in view and refuses to let local optimization or expert certainty block progress.",
+    "b": "In Hamming's parable, a visitor asks cathedral builders what they are doing. The stonemason is making stones, the carver a gargoyle. Only an old woman sweeping says she is helping build a cathedral. Most people stay locked in their own part.",
+    "c": [
+     {
+      "t": "Optimizing parts ruins the whole",
+      "l": "Making each component better on its own will probably make the whole system worse.",
+      "b": "A second differential analyzer arrived with greatly improved amplifiers and failed its first test. The better amplifiers pushed currents through inadequate grounding. Students cram to pass each course and lose the education the courses exist for. Math courses, each optimized alone, leave gaps such as induction, complex numbers and impossibility proofs.",
+      "q": "If you optimize the components, you will probably ruin the system performance.",
+      "p": "Ch. 28"
+     },
+     {
+      "t": "Design for change and overload",
+      "l": "Systems will be modified in ways you cannot foresee and pushed beyond their specifications, so build in flexibility and graceful failure.",
+      "b": "Hamming's second rule: prepare for changes so they can be made without harming the other parts. Even during the Nike field test there was a constant stream of field changes. His third rule concerns overload: a bridge designed exactly for its rated load collapses soonest when the load is exceeded.",
+      "q": "The closer you meet specifications, the worse the performance will be when overloaded.",
+      "p": "Ch. 28"
+     },
+     {
+      "t": "Solve the right problem, a little wrongly",
+      "l": "Clients describe symptoms, so a systems engineer must dig to the real cause and accept that every solution is temporary.",
+      "b": "There is no fixed problem and no final solution. Each solution changes the environment and creates new problems. When Hamming reserved hours for three-minute computer jobs, people split long jobs into short pieces. The Nike project grew from hitting one plane to coordinating a battery to defending targets so none was cheap for the enemy. A solution that brings no new insight is a poor one.",
+      "q": "I have seen many, many solutions offered which solved the wrong problem correctly.",
+      "p": "Ch. 28"
+     },
+     {
+      "t": "Experts resist new paradigms",
+      "l": "Experts judge everything through their accepted assumptions, so big new ideas usually come from outsiders and are resisted.",
+      "b": "Following Kuhn, normal science works inside a paradigm and ignores contradictions until a revolution. Continental drift was ridiculed for decades. Carbon dating came to archaeology from physics. Every impossibility proof rests on assumptions the expert rarely rechecks. Patent examiners 'knew' water could not be lifted more than 33 feet, until a man used standing waves to lift it to their roof.",
+      "q": "If an expert says something can be done he is probably correct, but if he says it is impossible then consider getting another opinion.",
+      "p": "Ch. 26"
+     },
+     {
+      "t": "What made you succeed will hold you back",
+      "l": "As fields change direction, the methods that brought success become obstacles, and today's pioneers become tomorrow's blockers.",
+      "b": "Hamming's analytic-minded bosses saw computers as beneath real mathematicians. Programmers who fought symbolic assembly and FORTRAN mostly dropped out of the field. Einstein helped start quantum mechanics and then dragged against it. Even inventors often understand their inventions less clearly than their followers. Hamming chose to stay out of computer-purchasing decisions late in his career so as not to block the next generation.",
+      "q": "What you did to become successful is likely to be counterproductive when applied at a later date.",
+      "p": "Ch. 26"
+     },
+     {
+      "t": "Keep the larger view",
+      "k": "join",
+      "l": "As specialists narrow, someone must keep the whole in view and make sure the work is done honestly.",
+      "b": "Avoiding component optimization, designing for change, finding the real problem, staying open to outsiders and refusing to rest on past methods all require one role: the generalist who sees the system.\n\nHamming played it often. He matched a physicist with noisy radiation counts to filter expert Jim Kaiser, made Kaiser accept that energy could play the role of time, stopped the physicist from tuning his cutoff to taste, and had him work in square roots of the counts. They wrote a classic paper.",
+      "q": "Someone has to keep the larger view and see to it things are done honestly.",
+      "p": "Ch. 17"
+     }
+    ]
+   },
+   {
+    "t": "Luck favors the prepared mind",
+    "l": "Great results come to people who have prepared themselves to recognize and seize chances, which is why they come to the same people again and again.",
+    "b": "Hamming quotes Pasteur constantly. He shared an office with Shannon when information theory and coding theory were 'in the air', yet the two of them, not the others nearby, created them. If it were mostly luck, great work would not cluster in the same people. Brains help, but many people without high IQs have done great things.",
+    "q": "Great results in science and engineering are “bunched” in the same person too often for success to be a matter of random luck.",
+    "p": "Preface",
+    "c": [
+     {
+      "t": "Work on important problems",
+      "l": "If you do not work on important problems, you will not do important work, yet most scientists spend their time on things they think are unimportant.",
+      "b": "At the chemistry lunch table Hamming asked what the important problems were, then why people were not working on them. He was no longer welcome, but one chemist spent the summer thinking about it, soon became group head and later joined the National Academy.\n\nA problem is important partly because there is a possible attack on it. Great people keep 10 to 20 such problems in mind and drop everything when a clue appears.",
+      "q": "If you do not work on important problems, then it is obvious you have little chance of doing important things.",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "Invert the problem",
+      "l": "When stuck, turn the problem around, and a handicap often becomes the key to a better result.",
+      "b": "Bell Labs would never give Hamming the 'acre of programmers' an aircraft company would. So he asked why machines should not do the details of programming themselves, which led him to a frontier of computer science. When simulating differential equations on a digital machine, he realized he was proving digital could beat analog on its home ground, so he cleaned up the method, and 'Hamming's method' was widely used.\n\nHarsh reality pushes you to discoveries that comfort would not. People who work with the door open get less done but tend to work on the right problems.",
+      "q": "When stuck, often inverting the problem and realizing the new formulation is better represents a significant step forward.",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "Drive compounds like interest",
+      "l": "Steady extra effort accumulates: the more you know, the more you can learn, so a little more work each day adds up enormously.",
+      "b": "One extra hour a day over a lifetime more than doubles total output. But the race is not simply to the hardest worker; effort must go to the right problems in the right way.\n\nFor years Hamming kept Friday afternoons, about 10% of his time, for 'great thoughts' about where computing was heading, so his steps all went in one direction.",
+      "q": "You would be surprised how much you would know if you had worked as hard as he has for as many years.",
+      "p": "Ch. 30",
+      "e": "Hamming asked his boss how anyone his age could know as much as John Tukey. That was the reply."
+     },
+     {
+      "t": "Have courage and tolerate ambiguity",
+      "l": "Great work needs the confidence to attempt it and the ability to believe in your field while seeing how much it needs to change.",
+      "b": "Shannon showed courage in averaging over all random codes and expecting the average to be good. At chess he would advance his queen saying 'I ain't scared of nothing', and Hamming learned to repeat it when stuck. Dwell on your successes more than your failures.\n\nBelieve too much and you will not see improvements; doubt too much and you will get nothing done.",
+      "q": "Great people can tolerate ambiguity; they can both believe and disbelieve at the same time.",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "Creativity needs immersion, then release",
+      "l": "Breakthroughs come after you commit emotionally, saturate your mind with a problem, step away, and let the subconscious work.",
+      "b": "Hamming's typical pattern: dimly recognize a problem, refine it without rushing into the conventional form, commit emotionally, think intensely, often drop it for a while, then the insight arrives. Then comes cleanup and presentation. When stuck, ask what a solution would have to look like.",
+      "c": [
+       {
+        "t": "Emotion powers breakthroughs",
+        "l": "Calm work extends ideas, but real breakthroughs tend to follow frustration and deep emotional involvement.",
+        "q": "The calm, cool, uninvolved researcher seldom makes really great new steps.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Saturate the subconscious",
+        "l": "Think about nothing else for days or weeks so your subconscious has only the problem to chew on.",
+        "b": "He also manages himself with deadlines, promising a result by a date and then, like a cornered rat, finding one. This only works with real pride and self-confidence.",
+        "q": "My method, and it is implied above, is to saturate the subconscious with the problem",
+        "p": "Ch. 25"
+       },
+       {
+        "t": "Build many hooks for analogy",
+        "l": "Turn each new idea over from many angles so you can retrieve it later when something reminds you of it.",
+        "b": "We reason mainly by analogy, and a useful analogy need only be suggestive: Kekulé's dream of a snake biting its tail suggested the carbon ring. Tukey recalled relevant facts far more often than Hamming because he had more 'hooks', so Hamming began deliberately imagining future uses for everything he learned.",
+        "q": "Probably the most important tool in creativity is the use of an analogy",
+        "p": "Ch. 25"
+       },
+       {
+        "t": "How the Hamming codes were found",
+        "l": "Angry that a relay computer kept dropping his weekend jobs, Hamming asked why a machine that detects an error cannot locate and fix it.",
+        "b": "He was prepared: he understood parity checks fundamentally and knew binary well when few did. He arranged bits in a rectangle with row and column checks, so two failed checks pinpoint the error. Riding to work, he improved it to a triangle, a cube, then higher dimensions. Finally he made the pattern of failed checks spell out the error's position in binary. It took three to six months of odd moments.",
+        "q": "If the machine can locate there is an error, why can it not locate where it is, and then fix it by simply changing the bit to the opposite state?",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Change yourself, habit by habit",
+        "k": "join",
+        "l": "Creativity can be learned, because we are the sum of our habits and habits can be changed.",
+        "b": "Emotional commitment, a saturated subconscious and well-hooked knowledge, all visible in the codes story, are habits rather than gifts. So the way to become more creative is to change yourself: know yourself, start with small reforms, and build up as dieters and quitters of smoking do. Know also when to drop a wrong problem, as Einstein never did with unified field theory.",
+        "q": "We are, in a very real sense, the sum total of our habits, and nothing more",
+        "p": "Ch. 25"
+       }
+      ]
+     },
+     {
+      "t": "Sell your ideas and let others build on them",
+      "l": "Good ideas do not win by themselves; you must present them clearly and make them easy for others to use and extend.",
+      "b": "A scientist must master three forms: written papers, prepared talks and impromptu talks. Hamming was frightened of public speaking, so he volunteered for evening talks to IBM customers until he got good, studying every speaker's style and even practicing jokes on secretaries. An after-dinner speech needs three good jokes.\n\nDo not make yourself indispensable or hoard ideas. Others must adopt and extend your work for you to get credit. Tukey named the Hamming window after him; credit given by friends beats credit you claim.",
+      "q": "many a good idea has had to be rediscovered because it was not well presented the first time",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "Prepared people find the opportunities",
+      "k": "join",
+      "l": "Life offers many chances for great work, and preparation is what lets you see and take them.",
+      "b": "Choosing important problems, inverting obstacles, steady drive, courage, immersion in a problem and the skill to share results are all forms of preparation. Hamming insists the codes were no miracle: many others were in the same situation, but he was the one trying to understand what lay beneath the surface. Anyone equally prepared, in his place, could have done it.",
+      "q": "life presents you with many, many opportunities for doing great things (define them as you will) and the prepared person usually hits one or more successes",
+      "p": "Ch. 12"
+     }
+    ]
+   },
+   {
+    "t": "Spend your one life on significant work",
+    "k": "join",
+    "l": "All these habits serve one aim: use the single life you have to make significant contributions instead of drifting comfortably.",
+    "b": "Preparing for the future gives the work direction. Fundamentals give it depth. Doubting tools and data keeps it honest. Understanding machines keeps it current. Systems thinking keeps it aimed at the real goal. Preparation lets you seize chances. Together they turn a career into a series of contributions rather than reactions.\n\nHamming calls this, in a sense, a religious course. He admits it is an opinion, not a fact, drawn from watching many lives.",
+    "q": "with apparently only one life to live on this earth, you ought to try to make significant contributions to humanity rather than just get along through life comfortably",
+    "p": "Ch. 1",
+    "c": [
+     {
+      "t": "A vision multiplies your steps",
+      "l": "With a direction in mind your choices add up; without one they cancel out like a drunken sailor's random steps.",
+      "b": "A sailor taking n random steps ends up only about the square root of n from the start. Give him a goal and the distance grows in proportion to n. Over a lifetime of choices that is a huge difference. The vision need not be accurate; going somewhere beats drifting, and there are many paths to greatness.",
+      "q": "No vision, not much of a future.",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Learn it yourself to lead",
+      "l": "Easy, spoon-fed learning prepares you to follow; what you work out for yourself prepares you to lead.",
+      "b": "Hamming told a dean he would fix his weightlifting class by cutting the weights in half. A simpler proof in class may do the same thing to the mind. He is skeptical of every promise of easy learning, from sleep-learning to computer tutors, which help with rote drills and conditioned responses but not with education. You get out only what you put in.",
+      "q": "What you learn from others you can use to follow; What you learn for yourself you can use to lead.",
+      "p": "Ch. 22"
+     },
+     {
+      "t": "Pick your own goals, make them high",
+      "l": "What counts as first-class work is your choice, but the goal should be ambitious.",
+      "b": "Hamming refuses to define greatness for you; which path you take is none of his business. He only asks that you privately say to yourself, 'If Hamming could, why not me?'",
+      "q": "What you consider first-class work is up to you; you must pick your goals, but make them high!",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "The gain is in the struggle",
+      "l": "The real reward of striving for excellence is who you become along the way, more than whether you win.",
+      "b": "A life without an effort to make yourself excellent, Hamming says, is merely existing. He closes the book, as he opened it, with Socrates: the unexamined life is not worth living.",
+      "q": "the chief gain is in the effort to change yourself, in the struggle with yourself, and it is less in the winning than you might expect.",
+      "p": "Ch. 30"
+     },
+     {
+      "t": "No excuse left",
+      "k": "join",
+      "l": "Having been shown how great work is done, you are responsible for trying it yourself.",
+      "b": "A vision gives direction, learning for yourself builds the power to lead, high goals set the bar, and valuing the struggle keeps you going when you fail. With all four, the remaining obstacle is will. Most of what Hamming teaches was never told to him; he had to discover it. Readers have been told, so he expects them to do better than he did.",
+      "q": "I have both told and shown you how to be great; now you have no excuse for not doing so!",
+      "p": "Ch. 12"
+     }
+    ]
+   }
+  ]
+ }
+}

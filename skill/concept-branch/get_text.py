@@ -13,7 +13,7 @@ Writes into SCRATCH_DIR (a fresh, empty folder):
 and prints the page count and word count. Exits non-zero if no text came out
 (for example a scanned PDF with no text layer): tell the person, don't guess.
 """
-import argparse, html, re, shutil, subprocess, sys, urllib.request, zipfile
+import argparse, html, re, shutil, subprocess, sys, urllib.parse, urllib.request, zipfile
 from pathlib import Path
 
 
@@ -71,9 +71,14 @@ def main():
             opf = next((n for n in z.namelist() if n.endswith(".opf")), None)
             if opf:   # follow the reading order (spine) when there is one
                 o = z.read(opf).decode("utf-8", "ignore")
-                man = dict(re.findall(r'<item[^>]*id="([^"]+)"[^>]*href="([^"]+)"', o))
+                man = {}
+                for tag in re.findall(r"<(?:\w+:)?item\b[^>]*>", o):   # attributes come in any order
+                    i = re.search(r'\sid\s*=\s*["\']([^"\']+)', tag)
+                    h = re.search(r'\shref\s*=\s*["\']([^"\']+)', tag)
+                    if i and h:
+                        man[i.group(1)] = urllib.parse.unquote(h.group(1))
                 base = opf.rsplit("/", 1)[0] + "/" if "/" in opf else ""
-                order = [base + man[i] for i in re.findall(r'<itemref[^>]*idref="([^"]+)"', o) if i in man]
+                order = [base + man[i] for i in re.findall(r'<(?:\w+:)?itemref\b[^>]*idref\s*=\s*["\']([^"\']+)', o) if i in man]
                 names = [n for n in order if n in z.namelist()] or names
             for i, n in enumerate(names, 1):
                 parts.append(f"\n=== section {i}: {n} ===\n" + strip_html(z.read(n).decode("utf-8", "ignore")))

@@ -1,0 +1,496 @@
+{
+ "slug": "revolution-in-the-valley",
+ "title": "Revolution in the Valley",
+ "author": "Andy Hertzfeld",
+ "year": "2004",
+ "kind": "book",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "O'Reilly EPUB edition (first published 2004, second release 2011). The text has no printed page numbers, so citations give the EPUB section number and the story title."
+ },
+ "tree": {
+  "t": "The Mac's spirit came from its makers",
+  "l": "The Macintosh felt friendly and alive because a small, passionate, irreverent team poured its own values into thousands of tiny design choices.",
+  "b": "This book is a collection of short true stories about building the original Macintosh, from 1979 to 1985, told by one of its main software authors. Read together, they make one argument: the way a thing is made shows up in the thing itself.\n\nThe team believed it could bring computers to ordinary people. It held itself to an artist's standards and squeezed magic out of cheap hardware. It tested ideas by building them. Steve Jobs drove it hard, and it behaved like a band of pirates inside a growing company. The Mac's personality grew out of all of that.",
+  "q": "The attitudes, values, and personalities of the designers are reflected in the thousands of subtle choices they made in the course of their design, coalescing into a spirit or feeling imparted to its users.",
+  "p": "sec. 15, Epilogue",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Hertzfeld, an Apple II fan turned Mac system programmer, first posted these stories on a website so the old team could add their own.",
+    "k": "context",
+    "b": "Hertzfeld spent most of his savings on an Apple II in 1978, fell in love with how it was built, left graduate school and joined Apple in 1979. He moved to the Mac team in 1981 and wrote much of its core system software.\n\nIn 2003 he started folklore.org, a site of short linked anecdotes that other team members could comment on and add to. He feared a single narrative would be \"limited, biased and self-serving.\" The book collects those stories, with pieces by Steve Capps, Donn Denman, Bruce Horn and Susan Kare and a foreword by Steve Wozniak.",
+    "q": "the anecdotal approach is inherently extensible, and multiple authors can elaborate the story indefinitely, without compromising their individual voices.",
+    "p": "sec. 9, Introduction"
+   },
+   {
+    "t": "Make computers for ordinary people",
+    "l": "The team believed a cheap, easy graphical computer could bring computing to people who weren't technical and change the world.",
+    "b": "The Apple II had made a personal computer affordable, but it was still too hard for most people to master. The Mac would use a powerful new chip, the Motorola 68000, to run a **graphical user interface** (windows, menus, icons and a mouse) at a price ordinary people could pay.",
+    "q": "We thought that we had a chance to create a product that could make computers useful to ordinary people and thereby truly change the world.",
+    "p": "sec. 9, Introduction",
+    "c": [
+     {
+      "t": "Raskin's appliance dream started it",
+      "l": "Jef Raskin began the Macintosh in 1979 as a tiny research project for a cheap, simple appliance computer, then lost control of it.",
+      "k": "context",
+      "b": "Raskin, who had run Apple's publications department, wrote papers he called *The Book of Macintosh* and named the project after his favorite apple. He hired the first team: Burrell Smith, Bud Tribble, Joanna Hoffman and Brian Howard. The project was nearly cancelled more than once.\n\nRaskin opposed the two things that came to define the Mac, the 68000 chip and the mouse. Steve Jobs took over in early 1981 and Raskin left. Hertzfeld credits him with starting the project and assembling the team, but says the finished Mac was very different from his plan.",
+      "q": "he is perhaps much more like an eccentric great uncle than the Macintosh's father.",
+      "p": "sec. 15, The Father of the Macintosh"
+     },
+     {
+      "t": "The command line shut people out",
+      "l": "Before graphical interfaces, you had to memorize cryptic typed commands, and each program worked differently.",
+      "b": "There was no standard way to use software, so every new application meant learning a new set of commands. For most people it wasn't worth the effort. The Mac's bet was that pointing, clicking and seeing would let anyone use a computer.",
+      "q": "Applications were usually controlled via a command line, where the user typed terse, cryptic commands that had to be memorized.",
+      "p": "sec. 9, Introduction"
+     },
+     {
+      "t": "Recapture the Apple II's spirit",
+      "l": "Woz built the Apple II to impress his friends rather than to sell, and the Mac team set out to recapture that playful, artistic spirit.",
+      "b": "Hertzfeld learned programming on the Apple II and found its code \"crazy, whimsical, and outrageous.\" It felt like something that could do anything if you were clever enough. Burrell Smith learned his craft repairing broken Apple IIs and studying Wozniak's tricks.",
+      "q": "It was clearly the work of a passionate artist.",
+      "p": "sec. 9, Introduction",
+      "e": "Asked on a press form which college he attended, Burrell, who never went, wrote \"Steve Wozniak University.\""
+     },
+     {
+      "t": "Build what you want yourselves",
+      "l": "The team were their own ideal customers, making the computer they most wanted to use.",
+      "b": "They weren't designing for a market segment described in a report. They were designing for themselves, their friends and their relatives. Hertzfeld treats this as the root of the project's energy, and the 2011 afterword names it as a lasting Apple value.",
+      "q": "Again, we were our own ideal customers, designing something that we wanted for ourselves more than anything else.",
+      "p": "sec. 9, Introduction"
+     },
+     {
+      "t": "Price is part of the promise",
+      "l": "A computer for everyone had to be affordable, so raising the price to pay for marketing felt like a betrayal.",
+      "b": "The target started at $500, rose to $1,000, then to $1,500 once the 68000 and 128K of memory were added. The Sony disk drive pushed it to $1,995. New CEO John Sculley then insisted on $2,495 to fund a bigger ad campaign and protect Apple II sales, and Jobs gave in.\n\nThe Mac sold fast at first and then slowed, partly because of the price. Hertzfeld says Apple kept overcharging for years, choosing high margins over a bigger market.",
+      "q": "It was crucial that it be affordable to ordinary people. $2500 felt like a betrayal of everything we were trying to accomplish.",
+      "p": "sec. 14, Price Fight"
+     },
+     {
+      "t": "A machine you'd give your family",
+      "l": "Because the makers designed for themselves and the people they loved, ease of use and a fair price were moral commitments, not marketing features.",
+      "k": "join",
+      "b": "- The command line problem said who was left out.\n- The Apple II showed that a machine built with love can feel magic.\n- Building for themselves kept the team honest about what was good.\n- The price fight showed what happens when that promise meets a business plan.\n\nTogether they set the purpose that every other choice in the book serves."
+     }
+    ]
+   },
+   {
+    "t": "Treat the computer as art",
+    "l": "The team held itself to an artist's standards, caring about beauty and elegance even where no customer would ever look.",
+    "b": "Jobs saw himself as an artist and told the team to see themselves that way too. Hertzfeld calls this \"the most unique ingredient\" of the team's motives. Their goal was greatness, not beating rivals.",
+    "q": "The goal was never to beat the competition or to make a lot of money; it was to do the greatest thing possible, or even a little greater.",
+    "p": "sec. 12, Signing Party",
+    "c": [
+     {
+      "t": "Beauty inside the box",
+      "l": "Jobs wanted even the circuit board to look beautiful, though nobody would ever see it.",
+      "b": "At a 1981 meeting, Jobs criticized the board's memory chip lines as ugly. An engineer protested that only function mattered. Jobs insisted, and they paid for a prettier layout. It didn't work electrically, as Burrell had warned, so they went back. The care was real even when it lost.",
+      "q": "A great carpenter isn't going to use lousy wood for the back of a cabinet, even though nobody's going to see it.",
+      "p": "sec. 12, PC Board Esthetics"
+     },
+     {
+      "t": "Artists sign their work",
+      "l": "The team's signatures were molded inside every Mac case, like artists signing a painting.",
+      "b": "In February 1982, about 35 team members signed a large sheet that was engraved into the tool that molded the plastic case. Customers needed a special tool to open the case, so almost nobody would see the names. That wasn't the point. Jobs also took the team to a Louis Comfort Tiffany exhibition, because Tiffany was an artist who learned to mass-produce his work.",
+      "e": "Later case redesigns slowly dropped the names until none were left."
+     },
+     {
+      "t": "Taste sets the bar",
+      "l": "Jobs acted as the team's sense of taste, pushing on details others barely noticed until they felt right.",
+      "b": "Hertzfeld calls Jobs the team's \"esthetic compass.\" He could be pompous about it, but his eye kept surprising people.",
+      "c": [
+       {
+        "t": "Round rects are everywhere",
+        "l": "Jobs pointed at real-world objects to convince Bill Atkinson that rounded rectangles were worth building.",
+        "b": "Atkinson had just made ovals draw blazingly fast. Jobs asked for rectangles with rounded corners, and Atkinson said it was too hard and not needed. Jobs walked him around the block pointing at every rounded sign and table. The next day Atkinson had them drawing almost as fast as plain rectangles, and they spread through menus and windows.",
+        "q": "Rectangles with rounded corners are everywhere! Just look around this room!",
+        "p": "sec. 12, Round Rects Are Everywhere!"
+       },
+       {
+        "t": "Let the critic design it",
+        "l": "When Jobs kept rejecting a calculator design, Chris Espinosa built a tool that let Jobs design it himself.",
+        "b": "Each version got new complaints: the background too dark, the lines too thick, the buttons too big. So Espinosa made the \"Steve Jobs Roll-Your-Own Calculator Construction Set,\" with menus for every visual setting. Jobs fiddled for ten minutes and settled on a design. It stayed the Mac calculator for many years."
+       },
+       {
+        "t": "Model after model for one case",
+        "l": "The case went through plaster model after plaster model as Jobs demanded curves and details others could barely see.",
+        "b": "Jobs talked about wanting the classic look of a car that won't go out of style, \"more like a Porsche.\" He chose a tall shape with the screen above the disk drive to save desk space. Jerry Manock and Terry Oyama made a new plaster model roughly every month. By the fourth, Hertzfeld couldn't tell it from the third, but Jobs loved or hated details on each one."
+       },
+       {
+        "t": "Details users feel but can't name",
+        "l": "Relentless attention to small visual details gave the Mac a polish people sensed without knowing why.",
+        "k": "join",
+        "b": "Rounded corners, a calculator's proportions and the curve of a case are each tiny. Together they make a machine that feels considered. The round rect story shows the method (look at the real world), the calculator shows the stubbornness, and the case shows the patience."
+       }
+      ]
+     },
+     {
+      "t": "Less code is better code",
+      "l": "The best programmers on the team judged their work by how small, fast and clear it was, not by how much they wrote.",
+      "c": [
+       {
+        "t": "Negative two thousand lines",
+        "l": "Asked how many lines of code he wrote that week, Bill Atkinson reported minus 2,000, because his rewrite had removed them.",
+        "b": "Lisa managers began tracking programmers by lines of code written each week. Atkinson had just rewritten QuickDraw's region engine with a simpler method that ran almost six times faster and was 2,000 lines shorter. After a few weeks they stopped asking him for the form.",
+        "q": "He thought his goal was to write as small and fast a program as possible, and the lines of code metric only encouraged writing sloppy, bloated, broken code.",
+        "p": "sec. 12, -2000 Lines of Code"
+       },
+       {
+        "t": "Cut the impressive feature",
+        "l": "Atkinson removed a dazzling text-recognition feature from MacPaint because it would have pulled the program away from its purpose.",
+        "b": "He had written elaborate code that turned painted pixels back into editable letters. Everyone loved it. A few days later he removed it, worried people would treat MacPaint as a poor word processor instead of a great drawing program. Hertzfeld admits he couldn't have walked away from that much work himself.",
+        "q": "He was afraid that if he left it in, people would actually use it a lot, and MacPaint would be regarded as an inadequate word processor instead of a great drawing program.",
+        "p": "sec. 13, MacPaint Evolution"
+       },
+       {
+        "t": "Clarity beats clever tricks",
+        "l": "Atkinson refused byte-saving hacks that made code harder to understand, and the others changed their fix to please him.",
+        "b": "While squeezing the ROM, Hertzfeld and Larry Kenyon used a trick that saved a memory access but pushed an unknown value onto the stack. Atkinson objected that it added needless uncertainty. They switched to his slower, clearer way and left a comment in the source: \"We're Not Hackers!\"",
+        "q": "Hey, that's not the right way to code. What are you guys, a bunch of hackers?",
+        "p": "sec. 14, We're Not Hackers!"
+       },
+       {
+        "t": "Elegance means knowing what to cut",
+        "l": "Great software came from removing what wasn't needed, whether lines, features or tricks.",
+        "k": "join",
+        "b": "Deleting code proved progress isn't volume. Removing a feature protected a program's identity. Refusing a hack protected the code's future readers. Each is the same act of restraint."
+       }
+      ]
+     },
+     {
+      "t": "Pride shows in the product",
+      "l": "When makers feel personally responsible, as artists do, their care becomes visible in the finished machine.",
+      "k": "join",
+      "b": "- Beautiful insides set a standard no customer could check.\n- Signatures made each person own the result.\n- Jobs's taste pushed visible details to a high bar.\n- Lean code kept the work elegant underneath.\n\nThis artistic pride is one of the main values the epilogue says flowed from the team into the Mac."
+     }
+    ]
+   },
+   {
+    "t": "Get the most from the least hardware",
+    "l": "Low cost meant few chips and tiny memory, so the team used cleverness and software to do what others did with extra hardware.",
+    "b": "The original Mac had 128K of memory (one eighth of a megabyte) and the screen alone took 22K of it. Nearly every story about its engineering is a story of fitting too much into too little.",
+    "c": [
+     {
+      "t": "Burrell's board was the seed",
+      "l": "Burrell Smith's wildly creative circuit board was the core that the rest of the project grew around.",
+      "b": "Burrell was a self-taught 23-year-old hired as a lowly repair technician. Hertzfeld calls his board \"the seed crystal of brilliance at the core of the project.\" When Hertzfeld saw it, he knew he had to work on the Mac.",
+      "q": "Somehow, Burrell's embryonic Macintosh board reeked of the same creative spirit so prevalent in the Apple II",
+      "p": "sec. 9, Introduction",
+      "c": [
+       {
+        "t": "The 68000 made it Apple's future",
+        "l": "Burrell found a cheap way to use the powerful 68000 chip, which turned a research toy into Apple's next big product.",
+        "b": "Bud Tribble wanted the Mac to run Bill Atkinson's Lisa graphics code, which needed the 68000. That chip normally required twice as many memory chips. Over Christmas 1980, Burrell designed a \"bus transformer\" circuit that let it work with half as many. The result ran faster than the Lisa at a fraction of the cost, which caught Jobs's attention."
+       },
+       {
+        "t": "Five Macintoshes before one shipped",
+        "l": "Burrell redesigned the whole board four times before the final design, so the shipped Mac was only the last of five.",
+        "b": "The first version used a weaker chip. The second switched to the 68000. The third added a networking chip and more memory. The fourth tried a single custom chip, the \"Integrated Burrell Machine.\" When that silicon failed, he folded its best ideas (a sharper 512 by 342 screen, better sound) into the fifth, and that design shipped.",
+        "q": "illustrating how the shipping product is only the tip of the iceberg of design effort required to create a breakthrough product such as the original Macintosh.",
+        "p": "sec. 13, Five Different Macintoshes"
+       },
+       {
+        "t": "Hardware that changes like software",
+        "l": "Burrell's programmable chips let him redesign hardware almost as fast as programmers rewrite code.",
+        "k": "join",
+        "b": "He built with PAL chips, small programmable logic parts that cut the chip count and could be changed quickly. That is what made five versions possible. The 68000 switch shows the payoff, and the five redesigns show the method."
+       }
+      ]
+     },
+     {
+      "t": "Do it in software, not hardware",
+      "l": "Instead of adding special chips, the team made the processor do the work in software, timed into tiny gaps while the screen redrew.",
+      "b": "The mouse cursor, the sound and even an Apple II mouse card were done with almost no special hardware. The trick was to work during the **blanking intervals**, the brief moments when the screen isn't being drawn.",
+      "q": "It did everything in software, which was more flexible anyway, during the vertical blanking interval to eliminate the possibility of flicker.",
+      "p": "sec. 12, Shut Up!",
+      "e": "Told to produce great sound by Monday or lose the speaker amplifier, Hertzfeld and Burrell spent a weekend getting four voices of sound by keeping every calculation inside the chip's 16 registers, never touching main memory."
+     },
+     {
+      "t": "Live inside 128K",
+      "l": "With so little memory, every byte was fought for, and programs ran right at the edge of crashing.",
+      "b": "The built-in software (the ROM) grew from 8K to 64K, and the team held code-shrinking marathons before each freeze. MacPaint used three screen-sized buffers and sometimes had only about 100 bytes free.\n\nTo find crashes, Steve Capps wrote \"The Monkey,\" which fed random clicks and keystrokes into programs all night. Hertzfeld saved his Puzzle game from being cut by rewriting it over a weekend in 600 bytes.",
+      "e": "The first entry in the Mac's system memory area was a flag called MonkeyLives, which let programs know the Monkey was testing them."
+     },
+     {
+      "t": "No slots, by design",
+      "l": "Jobs and Raskin both wanted a sealed Mac with no expansion slots, so every Mac would be identical and simple.",
+      "b": "The Apple II's seven slots had spawned a whole industry, but Raskin thought slots made computers complex and fragmented. Burrell feared his hardware would age before the software shipped. He tried to sneak a slot in, calling it a \"diagnostic port,\" and got caught. He did quietly add a few wires that let skilled users upgrade the memory.\n\nHertzfeld later calls the sealed box a courageous but impractical choice, because computers were changing too fast.",
+      "q": "they both felt the same way about hardware expandability: it was a bug instead of a feature.",
+      "p": "sec. 12, Diagnostic Port"
+     },
+     {
+      "t": "Ingenuity made a cheap machine fast",
+      "l": "Clever design under hard limits let a low-cost Mac feel faster and richer than far more expensive machines.",
+      "k": "join",
+      "b": "Burrell's lean board kept costs down, software tricks replaced extra chips, the memory squeeze forced tight programs, and the sealed box kept every Mac the same. The same pressure also produced shortcuts that later had to be undone, which the root's join returns to."
+     }
+    ]
+   },
+   {
+    "t": "Try it, then keep what works",
+    "l": "Instead of writing long specifications first, the team built quick prototypes, tried them on people and kept what worked.",
+    "b": "Other Apple groups wrote requirement documents before building anything. The Mac team argued less and tried more. Bill Atkinson took a Polaroid of the interface at every milestone, and the photos show soft keys, odd scroll bars and folder tabs coming and going before the familiar Mac appeared.",
+    "q": "We always had something running that represented our best thinking at the time.",
+    "p": "sec. 15, Epilogue",
+    "c": [
+     {
+      "t": "The interface was never finished",
+      "l": "The Mac's interface took about five years of experiments, many of them dead ends, and Hertzfeld thinks it should keep evolving.",
+      "b": "Early Lisa screens used a row of changing buttons along the bottom. Then came windows, a scroll bar on the left, a clipboard called \"the wastebasket\" and then \"the scrap,\" and menus attached to each window. Finally the menu bar moved to the top of the screen. The icon-based file manager arrived late, in 1982, built in secret in two weeks.",
+      "q": "A user interface is never good enough…",
+      "p": "sec. 13, Busy Being Born"
+     },
+     {
+      "t": "Ideas came down a long chain",
+      "l": "The Mac built on graphical interfaces from Xerox PARC and earlier researchers, which made later arguments about copying murky.",
+      "b": "Hertzfeld places the team in a chain running from Ivan Sutherland and Doug Engelbart in the 1960s through Alan Kay's group at Xerox PARC. Several key people came from Xerox. When Microsoft announced Windows in 1983 and Jobs accused Bill Gates of stealing, Gates answered with a famous comeback.",
+      "q": "we both had this rich neighbor named Xerox and I broke into his house to steal the TV set only to find that you had already stolen it.",
+      "p": "sec. 14, A Rich Neighbor Named Xerox"
+     },
+     {
+      "t": "Watch real users struggle",
+      "l": "Watching ordinary people use the software revealed problems the experts could never see in themselves.",
+      "b": "Larry Tesler ran user tests behind a one-way mirror. Some users kept clicking Cancel in confirmation boxes. One finally got angry: in the system font, the button \"Do It\" read as \"Dolt.\" The label became \"OK.\"\n\nA disk-copying bug that demanded 20 disk swaps only happened when beginners accidentally dropped an icon mid-drag. The experienced team never did that, so they couldn't reproduce it.",
+      "q": "I'm not a dolt. Why is the software calling me a dolt?",
+      "p": "sec. 13, Do It"
+     },
+     {
+      "t": "Explaining it exposes the flaws",
+      "l": "When writer Caroline Rose couldn't understand how part of the system worked, that usually meant the design itself was wrong.",
+      "b": "An earlier writer had filled the documentation with made-up guesses. Rose, a former programmer, kept asking questions until she understood every detail. Hertzfeld began fixing his code after her questions, and then imagining her questions as he wrote new code.",
+      "q": "Before long I figured out that if Caroline had trouble understanding something, it probably meant the design was flawed.",
+      "p": "sec. 13, Inside Macintosh"
+     },
+     {
+      "t": "Invite outside developers in",
+      "l": "Unlike the Lisa, the Mac was built from the start for outside programmers to write software for it.",
+      "b": "The Apple II's sales jumped more than tenfold after an outside company released VisiCalc, the first spreadsheet. So the Mac team wrote down its interface rules (the User Interface Guidelines), documented its toolbox in *Inside Macintosh*, and showed prototypes to Microsoft early. The risk was teaching strangers a new way to program, and possibly helping them copy it.",
+      "q": "We wanted all the people who resonated with our Macintosh dream to be able to extend it with their own creativity",
+      "p": "sec. 13, Inside Macintosh"
+     },
+     {
+      "t": "A shared language others could build on",
+      "l": "Prototyping, testing and clear documentation turned the team's experiments into a consistent interface that thousands of outside programs could follow.",
+      "k": "join",
+      "b": "Evolving prototypes found the design. Borrowed ideas gave it a starting point. User tests and a sharp writer caught what the experts missed. Opening it to developers meant every program would behave alike, which is what made the Mac easy to learn: learn one program and you know how to use the next."
+     }
+    ]
+   },
+   {
+    "t": "Jobs drove it by force of will",
+    "l": "Steve Jobs's vision, taste, urgency and persuasion pushed the team past what it thought possible, at real cost to the people around him.",
+    "b": "Jobs took over the project in January 1981 and ran it like a startup inside Apple, shielding it as \"a little island where Apple's original values could flourish.\" Hertzfeld portrays him as inspiring, funny, petty, generous and unfair, sometimes all in one day.",
+    "c": [
+     {
+      "t": "The reality distortion field",
+      "l": "Jobs could talk people into believing almost anything while he was in the room, including impossible schedules.",
+      "b": "Bud Tribble coined the term on Hertzfeld's first week, explaining why the official schedule had the Mac shipping in ten months when work had barely begun. It mixed charisma, an iron will and a readiness to bend facts. Tribble's advice: filter what Steve says, and expect him to call your idea stupid and then propose it back to you a week later as his own.",
+      "q": "In his presence, reality is malleable. He can convince anyone of practically anything.",
+      "p": "sec. 12, Reality Distortion Field"
+     },
+     {
+      "t": "Urgency, and real artists ship",
+      "l": "Jobs refused to let perfectionism become an excuse to never finish.",
+      "b": "He bet the Lisa chief $5,000 that the Mac would reach market first. His sayings included \"It's not done until it ships\" and \"Real artists ship.\" A week before launch, the team asked for two more weeks. He said no. They worked through the weekend on chocolate-covered espresso beans and delivered the final disk to the factory at 6 a.m.",
+      "q": "Just make it as good as you can. You better get back to work!",
+      "p": "sec. 14, Real Artists Ship"
+     },
+     {
+      "t": "Some edicts had to be disobeyed",
+      "l": "When Jobs was wrong, the team sometimes saved the Mac by quietly defying him, and he could admit it afterward.",
+      "b": "Apple's own floppy drive, Twiggy, was failing. Jobs ordered the team to build a new drive with a Japanese partner instead of using Sony's. Two managers kept working with Sony in secret, once hiding a Sony engineer in a janitor's closet when Jobs walked in. When the other drive turned out to be 18 months away, Sony saved the schedule.",
+      "q": "Steve swallowed his pride and thanked them for disobeying him and doing the right thing.",
+      "p": "sec. 13, Quick, Hide in This Closet!"
+     },
+     {
+      "t": "Credit to makers, not managers",
+      "l": "After Bill Atkinson was left out of press coverage of his own work, Jobs promised the Mac's launch would celebrate the people who built it.",
+      "b": "Magazine articles on the Lisa quoted only managers, not Atkinson, who had done most of its design. He threatened to quit. Jobs first brushed him off, then made him an Apple Fellow and put designers' names in the About boxes of Mac programs. It was messy, because nobody could fairly draw the line. Apple later stopped crediting programmers altogether.",
+      "q": "Steve promised that the Macintosh introduction would acknowledge the folks who actually created the design, rather than the managers who supervised them.",
+      "p": "sec. 13, Credit Where Due"
+     },
+     {
+      "t": "The father of the Macintosh",
+      "l": "Hertzfeld concludes that if anyone deserves the title, it is Jobs, because his will made the team meet its own impossible standards.",
+      "k": "join",
+      "b": "Raskin started it, Atkinson made the interface and Burrell made the board. But Jobs's persuasion set the pace, his urgency made it ship, his ability to back down kept bad orders from being fatal, and his promise on credit kept key people. Other people did the creative work, but the Mac wouldn't have happened in anything like its form without him.",
+      "q": "Steve's vision, passion for excellence, and sheer strength of will, not to mention his awesome powers of persuasion, drove the team to meet or exceed the impossible standards we set for ourselves.",
+      "p": "sec. 15, The Father of the Macintosh"
+     }
+    ]
+   },
+   {
+    "t": "A pirate band can't stay small",
+    "l": "The early Mac team was a playful, flat, rebellious startup inside Apple, and growth slowly turned it into the navy it used to mock.",
+    "b": "The team started as four people in an office full of beanbags and Nerf balls. By 1985 the division had over 700 employees. Many stories in the second half of the book trace how the original spirit fought, and mostly lost, against scale.",
+    "c": [
+     {
+      "t": "Better a pirate than the navy",
+      "l": "Jobs urged the growing team to keep its rebel identity, and they flew a pirate flag over their building to prove it.",
+      "b": "At a January 1983 retreat, Jobs said \"It's better to be a pirate than join the navy.\" When the team moved into Bandley 3, Steve Capps sewed a black flag, Susan Kare painted a skull with a rainbow Apple logo as the eye patch, and Capps nailed it to the roof. The Lisa team stole it once, and it flew for over a year.",
+      "q": "Steve wanted us to preserve our original spirit even as we were growing more like the Navy every day.",
+      "p": "sec. 13, Pirate Flag"
+     },
+     {
+      "t": "Play is part of the work",
+      "l": "Games, jokes and odd rituals weren't breaks from the work; they were how the team thought and bonded.",
+      "c": [
+       {
+        "t": "Make a mess, clean it up",
+        "l": "Burrell got good at the video game Defender by deliberately creating the worst situation and learning to survive it.",
+        "b": "Donn Denman watched Burrell shoot all his own humans, which turns every alien into a swarming mutant, then learn to circle the swarm and fire across it as one target. He lost at first, then mastered the game. Denman saw the same habit in Burrell's engineering: he sought out hard problems on purpose.",
+        "q": "Instead of avoiding the tough situations, he'd immediately create them, and then start learning how to handle the worst situation imaginable.",
+        "p": "sec. 13, Make a Mess, Clean It Up!"
+       },
+       {
+        "t": "Titles that defy hierarchy",
+        "l": "Given any business card title he liked, Hertzfeld chose \"Software Wizard,\" and silly titles spread across Apple.",
+        "b": "Burrell became \"Hardware Wizard,\" Bruce Horn \"Trailblazer,\" and one programmer simply \"Not Andy Hertzfeld.\" The point was to resist being placed on an org chart.",
+        "q": "because you couldn't tell where it fit in the corporate hierarchy and because it seemed a suitable metaphor to reflect the practical magic of software innovation.",
+        "p": "sec. 12, Software Wizard"
+       },
+       {
+        "t": "Ninety hours a week and loving it",
+        "l": "The young team worked brutal hours mostly because they wanted to, and a sweatshirt turned Jobs's boast into a team motto.",
+        "b": "Most were in their twenties with few family duties, coding past 11 p.m. every night. Others stayed late to hunt bugs in exchange for dinner. When Burrell quit in 1985, he taped over the 9 on his sweatshirt so it read \"0 Hours A Week And Loving It.\"",
+        "e": "On \"Steve Capps Day\" the whole software team came in dressed exactly like Capps, in white shirts, cut-off shorts and checkered Vans, to thank him for rescuing the Finder."
+       },
+       {
+        "t": "Work and play blurred together",
+        "l": "Because the team enjoyed each other and the problem, long hours felt less like sacrifice and more like life.",
+        "k": "join",
+        "b": "Seeking hard challenges for fun, refusing hierarchy and loving the work are one attitude. It explains how impossible schedules didn't become oppressive.",
+        "q": "We increasingly hung out together as the project demanded ever-greater chunks of our time, abandoning the distinction between work and play.",
+        "p": "sec. 15, Epilogue"
+       }
+      ]
+     },
+     {
+      "t": "Managers versus makers",
+      "l": "When a by-the-book manager arrived, he clashed hard with programmers who saw their work as a calling, not a job.",
+      "b": "Bob Belleville, a former Xerox engineer with a Navy background, became software manager in 1982 and then head of engineering. He wanted schedules, estimates and respect for the chain of command. He also didn't see why this computer was special.",
+      "q": "This computer will be obsolete in a year, and then there will be another one, and another one after that. What's so special about this one?",
+      "p": "sec. 13, You Can't Fire Bruce!",
+      "c": [
+       {
+        "t": "You can't fire Bruce",
+        "l": "Belleville tried to fire Bruce Horn for refusing to give a deadline, and Hertzfeld and Jobs stopped him.",
+        "b": "Horn, who had worked at Xerox PARC since he was 14, insisted the Resource Manager (a system for storing text and images apart from code, which made translating programs easy) had to come before the Finder and refused to guess at a date. Belleville called him insubordinate. Hertzfeld argued that losing Horn would set them back months, and Jobs quietly stepped in."
+       },
+       {
+        "t": "Thirty sticky notes",
+        "l": "Given 30 days to finish the Resource Manager or lose it, Horn counted down with sticky notes and then added ten more.",
+        "b": "He tore off one numbered note each morning. On the last day he posted ten new ones and called it overtime. Belleville let it stand, and the Resource Manager became a cornerstone of the system."
+       },
+       {
+        "t": "Too big for his britches",
+        "l": "Belleville gave Hertzfeld a bad review for insubordination, then denied saying it when Jobs called a meeting.",
+        "b": "On a walk around the block, Belleville said Hertzfeld's work was fine but his attitude undermined the team and that he must stop going straight to Jobs. Hertzfeld broke down in tears. Jobs rescinded the review, but in the group meeting Belleville denied everything. Hertzfeld stayed until the Mac shipped and then took a leave.",
+        "q": "You are too big for your britches.",
+        "p": "sec. 13, Too Big for My Britches"
+       },
+       {
+        "t": "Order against calling",
+        "l": "The clash was really between a manager trying to bring order to a growing team and makers who saw the work as a personal mission.",
+        "k": "join",
+        "b": "Looking back, Hertzfeld admits he was \"self-righteous and immature\" and disrespected authority, while Belleville was trying to make the team predictable enough to grow. Both were partly right. The Horn and Resource Manager stories show the idealists winning, and the review shows that the cost was growing."
+       }
+      ]
+     },
+     {
+      "t": "Growth swallows the island",
+      "l": "As the Mac team swelled and merged with the Lisa group, its perks grew and its startup spirit faded.",
+      "b": "The early team was underpaid and worked in a shabby office behind a Texaco station. By 1983 it had a glass \"fishbowl,\" fresh juice and a showpiece lobby with a grand piano. In 1984 it merged with the Lisa division, passing the 100-person limit Jobs had sworn to keep. Hertzfeld found the dream team had become the kind of bureaucracy they used to mock.",
+      "q": "I continue to think it was a lot more fun when we had a lot fewer resources.",
+      "p": "sec. 15, Spoiled?"
+     },
+     {
+      "t": "The founder pushed out",
+      "l": "When Mac sales slumped in 1984 and 1985, Apple's board sided with John Sculley and stripped Jobs of his role.",
+      "b": "After a strong start, sales fell to under 20,000 a month against forecasts of 75,000. Nobody dared tell Jobs, who kept acting as if all was well. He clashed with Sculley and lobbied for Sculley's removal, and the board chose Sculley. On May 31, 1985, Jobs was removed from running the Mac division. At his empty mansion two days later, he told the old team it was \"much worse than you can imagine.\"",
+      "q": "it was still inconceivable to me that the board could oust Steve Jobs, difficult as he could sometimes be, because he was clearly the heart and soul of the company.",
+      "p": "sec. 15, The End of an Era"
+     },
+     {
+      "t": "Small teams start, big ones carry on",
+      "l": "Bold new things need small, free, rebellious teams, but success brings size, and size brings the navy.",
+      "k": "join",
+      "b": "The pirate identity and the culture of play were the team's strengths. Clashes with managers, growth and the slump show what scale demands. Jobs himself told Hertzfeld, \"The Mac team had to grow up, and so do you.\" Hertzfeld's answer was to leave and keep making things in small teams, including Switcher, the Mac's first way to run several programs at once.",
+      "q": "I figured Apple would always need small teams and people like me to get the ball rolling on something new.",
+      "p": "sec. 15, Leave of Absence"
+     }
+    ]
+   },
+   {
+    "t": "What's fun to make is fun to use",
+    "l": "Because the team loved building the Mac, it came out fun and friendly to use, and that spirit outlasted the team itself.",
+    "k": "join",
+    "b": "Each branch feeds this one:\n- The dream of computing for everyone gave the work a purpose.\n- Artistic pride and lean code gave it polish.\n- Clever engineering made a cheap machine feel magic.\n- Prototyping and testing made it learnable.\n- Jobs's will made it ship.\n- The pirate culture supplied the urgency, humor and joy.\n\nThe epilogue's claim is that these feelings didn't stay in the building. They went into the product and on to the developers and customers who used it.",
+    "q": "Enthusiasm is contagious, and a product that is fun to create is much more likely to be fun to use.",
+    "p": "sec. 15, Epilogue",
+    "c": [
+     {
+      "t": "The interface won everywhere",
+      "l": "The graphical interface the team pioneered became the way hundreds of millions of people use computers, mostly on non-Apple machines.",
+      "b": "The Mac succeeded, though not as planned. Its ideas spread through Windows and beyond. Wozniak's foreword says every computer today is basically a Macintosh.",
+      "q": "Today, twenty years later, the user interface that we pioneered is ubiquitous, and used by hundreds of millions of people on a daily basis, even though most experience it through non-Apple platforms.",
+      "p": "sec. 9, Introduction"
+     },
+     {
+      "t": "Computers are still too hard",
+      "l": "Hertzfeld judges that in the biggest sense they failed, because ordinary people still find computers frustrating.",
+      "b": "The point of the Mac was to make computers easy for everyone. Twenty years on, he says that dream is not yet fully realized, and \"perhaps the best stories are yet to come.\" He even notes that the printed book was easier to read than his own website.",
+      "q": "But I also think in the largest sense we substantially failed, because computers remain frustratingly difficult to use for ordinary users.",
+      "p": "sec. 9, Introduction"
+     },
+     {
+      "t": "Built for now, lasting for decades",
+      "l": "The team designed for the tight limits of 1984 without realizing it was founding a line of computers that would last decades.",
+      "b": "In a chapter called \"Mea Culpa,\" Hertzfeld lists the shortcuts he regrets. Most came from the memory squeeze and from not imagining the Mac's long future.",
+      "q": "We thought we were making a great product while reincarnating the Apple II for the 1980s, but we were actually creating the first in a long line of compatible computers that would persist for decades.",
+      "p": "sec. 15, Mea Culpa",
+      "c": [
+       {
+        "t": "Borrowed bits came due",
+        "l": "Hertzfeld stored memory flags in address bits the chip ignored, and when newer chips used them, software across the Mac broke.",
+        "b": "The 68000 used only 24 of 32 address bits, so he hid \"locked\" and \"purgeable\" flags in the spare ones. When the Mac II's 68020 used all 32 bits in 1987, outside programs that had copied the trick had to be found and fixed. Making the software base \"32-bit clean\" took about a year.",
+        "q": "Of course, it was foolish to count on unused address bits to stay that way for very long",
+        "p": "sec. 15, Mea Culpa"
+       },
+       {
+        "t": "Fixed memory blocked multitasking",
+        "l": "Putting each program's system settings at fixed memory spots meant the Mac could only run one program at a time.",
+        "b": "With 128K, that didn't matter at first. When the 512K Mac arrived, Hertzfeld worked around it himself with Switcher, which swapped those memory spots each time you changed programs. It was a fix for his own earlier choice.",
+        "q": "Because each application required its own copy of the toolbox globals, it precluded us from running more than one application at a time.",
+        "p": "sec. 15, Mea Culpa"
+       },
+       {
+        "t": "Design for a future you can't see",
+        "l": "Shortcuts that are smart under today's limits become debts when a product lives far longer than anyone expected.",
+        "k": "join",
+        "b": "Both mistakes saved precious memory in 1984 and cost years later. Hertzfeld concludes they would have weighed the future more if they had known how long the Mac would last. He adds that the future only existed because they succeeded in the present."
+       }
+      ]
+     },
+     {
+      "t": "The values returned with Jobs",
+      "l": "When Jobs came back to Apple in 1997, he revived the original Mac values and built the iMac, iPod and iPhone on them.",
+      "b": "Writing in 2011 as Jobs stepped down, Hertzfeld says the Mac team's values had faded at Apple during Jobs's absence and came back with him. Apple became the world's most successful consumer electronics company by reimagining devices instead of extending old ones.",
+      "q": "all in the service of making something you want for yourself more than anything else in the world.",
+      "p": "sec. 17, Afterword for the New Edition"
+     },
+     {
+      "t": "The spirit is the real product",
+      "l": "What lasts from the Mac isn't its specs but its makers' values: simplicity, artistry, cleverness, rebellion, urgency and humor.",
+      "k": "join",
+      "b": "The interface spread. The usability goal remains unfinished. The shortcuts show the limits of designing only for the present. The return of these values under Jobs shows they can be rebuilt. Hertzfeld's afterword lists them as a set: design with simplicity, elegance, artistry and extreme cleverness, plus rebellion, impatience with the status quo, urgency, humor and no compromise. He notes they remain rare in business, which is why he wrote down the stories."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,563 @@
+{
+ "slug": "neuro-web-design",
+ "title": "Neuro Web Design: What Makes Them Click?",
+ "author": "Susan M. Weinschenk",
+ "year": "2009",
+ "kind": "book",
+ "themes": [
+  "Design and products",
+  "Love, desire and persuasion"
+ ],
+ "source": {
+  "label": "New Riders 2009 edition, EPUB. The text has no printed page numbers, so citations give the EPUB section number and the chapter (section 6 is chapter 1, section 16 is chapter 11)."
+ },
+ "tree": {
+  "t": "Sites win clicks by speaking to the unconscious",
+  "l": "We think we decide online by careful thought, but most clicks come from old, automatic and emotional parts of the brain, so the sites that work best speak to those parts too.",
+  "b": "Weinschenk splits the brain into three simple pieces: an **old brain** that watches for survival, a **mid brain** that makes feelings, and a **new brain** that thinks in words and plans. Only the new brain is conscious, so we assume it is in charge. It mostly isn't.\n\nEvery site has a **target behavior**: buy, register, donate, click an ad. The book takes classic persuasion research (social proof, reciprocity, scarcity, commitment, loss, stories) and shows how each one works on the hidden brain, and how a page can use it.",
+  "q": "The most effective Web sites are Web sites that talk to all three brains.",
+  "p": "Section 6 (ch. 1)",
+  "e": "You break your camera and shop for a new one online. The site you pick and whether you buy feel like reasoned choices, but they are steered by what the page shows your gut.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A psychologist who had spent decades applying psychology to technology saw that new brain science explained persuasion, but nobody had applied it to web design yet.",
+    "k": "context",
+    "b": "Susan Weinschenk has a Ph.D. in psychology and had worked since 1979 on fitting technology to how people actually behave. She wrote this book in 2008 and 2009, as social networks were taking off.\n\nShe notes that about a century of brain research had hinted at how much happens below awareness, and that brain scanning in the decade before the book let researchers confirm it. Most of her evidence comes from social psychology classics (Cialdini, Wilson, Latane and Darley) and from persuasive technology conferences."
+   },
+   {
+    "t": "Three brains, mostly running unseen",
+    "l": "The brain has a survival part, an emotional part and a thinking part, and the first two do most of the deciding without telling us.",
+    "c": [
+     {
+      "t": "Old, mid and new brain divide the work",
+      "l": "One part keeps you alive, one part feels, and one part thinks in words.",
+      "c": [
+       {
+        "t": "The old brain keeps you alive",
+        "l": "The oldest part runs breathing, digestion and movement, and constantly scans for what is safe and what isn't.",
+        "b": "It evolved first. It works automatically and never stops checking the surroundings for threats and opportunities."
+       },
+       {
+        "t": "The mid brain makes feelings",
+        "l": "Emotions are produced in the mid brain, especially in two almond-sized parts called the amygdala, and they drive a lot of impulse buying.",
+        "b": "When you hear a friend is in hospital, the amygdala lights up, your heart races and your immune system dips, all before you name the feeling as sadness."
+       },
+       {
+        "t": "The new brain thinks, talks and plans",
+        "l": "The cortex handles language, reading, music and planning, and it is the only part whose work we are aware of.",
+        "b": "Its front section, the **pre-frontal cortex**, does reasoning and logic. Many scientists say this is what makes us human."
+       },
+       {
+        "t": "Being human means all three at once",
+        "l": "What makes us human isn't the thinking brain alone but the three parts constantly working together, body and mind as one system.",
+        "b": "While you drive, the old brain steers, the mid brain relives a quarrel with your brother, and the new brain rehearses what you should have said. When the car ahead brakes, the old brain slams the brakes first and the others catch up.\n\nThe neuroscientist Antonio Damasio called the old belief that mind and body are separate **Descartes' Error**.",
+        "q": "What really makes us human is that we have all three. And all three work together.",
+        "p": "Section 6 (ch. 1)",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The unconscious handles nearly everything",
+      "l": "Our senses take in about 11 million pieces of information a second and we consciously handle about 40, so the unconscious sorts the rest.",
+      "b": "The unconscious, in Timothy Wilson's definition, is the set of mental processes we can't reach that still shape our judgments, feelings and actions. It sizes things up as good or bad, to approach or avoid.\n\nIt also keeps working on problems, which is why a solution pops up over lunch.",
+      "q": "Our unconscious is a huge efficient shortcut tool, showing us what to pay attention to consciously.",
+      "p": "Section 6 (ch. 1)"
+     },
+     {
+      "t": "Hidden cues steer what we do",
+      "l": "Words we read moments earlier can change how we behave, and we deny any effect.",
+      "b": "In John Bargh's 1996 study, people unscrambled sentences full of rude, polite or neutral words, then had to interrupt an experimenter to say they were done. Over 60 percent of the rude group interrupted within 10 minutes, against under 20 percent of the polite group. Every participant said the word task had no influence."
+     },
+     {
+      "t": "The unconscious learns rules we can't state",
+      "l": "People can master a complex pattern and get faster at a task without ever knowing a pattern exists.",
+      "b": "In Lewicki's 1988 study, an X jumped around four squares following hidden rules. People got steadily faster at pressing the right button but nobody could describe the rules. When the rules secretly changed, they slowed down and blamed lost rhythm or imaginary subliminal images."
+     },
+     {
+      "t": "We invent reasons and misread our likes",
+      "l": "When we don't know why we did something, we make up a believable reason, and we can even be wrong about what we enjoy.",
+      "b": "Psychologists call the made-up explanation **confabulation**. Feelings start in the mid brain, so the new brain can hold one story about our feelings while the mid brain holds another.",
+      "q": "We often don't know why we do the things we do. But we are quick to make up a reason that we actually believe, even though it's not true.",
+      "p": "Section 6 (ch. 1)",
+      "e": "For years the author thought she loved family camping, but every time she packed she felt anxious and irritable. She actually disliked sleeping on the ground."
+     },
+     {
+      "t": "Logic alone won't make anyone click",
+      "l": "Since most decisions are unconscious, a site that only presents a rational case leaves most of the brain untouched.",
+      "b": "Each piece adds to this:\n\n- The three brains run together, so you can't reach the decision by addressing one.\n- The unconscious does almost all the processing.\n- Hidden cues and hidden learning steer behavior.\n- Our reasons come after the fact.\n\nSo a site has to engage the old and mid brain as well as the new brain to get its target behavior.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Grab attention through the old brain",
+    "l": "Attention goes first to whatever the survival brain cares about: you, danger, food, sex and anything that changes.",
+    "c": [
+     {
+      "t": "To the old brain, it's all about you",
+      "l": "Because its job is your survival, the old brain perks up at the word \"you\".",
+      "b": "Compare \"This software allows photos to be uploaded and organized\" with \"You can upload your photos quickly and organize them any way you want.\" The second wins, and not because of conscious reasoning. Many cultures frown on self-focus, but that is how attention works.",
+      "q": "Your old brain is wired to keep you alive. It's all about survival. Therefore, nothing is more important to your old brain than you.",
+      "p": "Section 11 (ch. 6)"
+     },
+     {
+      "t": "Danger, food and sex hook the scanner",
+      "l": "The old brain scans for threats, a meal and a mate, so any hint of these grabs the eye.",
+      "c": [
+       {
+        "t": "Danger puts every system on alert",
+        "l": "Even watching someone else in danger, like a car chase on video, sets off alarms that make us process what follows deeply.",
+        "b": "Some ads stage a thrilling chase that ends with a soda or a credit card, so the product lands while every system is on high alert. Frightening pictures or headlines on a page get looked at automatically."
+       },
+       {
+        "t": "Food must be shown up close",
+        "l": "Pictures of food grab attention, but only if the food itself is big and obvious, not merely implied.",
+        "b": "A photo of diners in a restaurant suggests food but doesn't trigger the old brain. Luscious close-ups do, even on sites that sell something else."
+       },
+       {
+        "t": "A hint of sex is enough",
+        "l": "The faintest sexual cue, like a look in the eyes or a flash of skin, snags attention."
+       },
+       {
+        "t": "Survival relevance decides what gets noticed",
+        "l": "Whatever touches staying alive, eating or reproducing gets looked at before anything else on the page.",
+        "b": "Danger, food and sex are the old brain's three basic concerns. A page that shows one of them clearly doesn't have to ask for attention.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Any change catches the eye",
+      "l": "Because the old brain watches for change, anything that moves or swaps on a page pulls attention, for better or worse.",
+      "b": "That is why moving banner ads work, and why they annoy us: they help the advertiser and pull attention away from the rest of your page. Rotating photos or headlines can keep a page lively. But constant motion makes it hard to read anything else, and older visitors may find it irritating enough to leave."
+     },
+     {
+      "t": "Emotion writes events into memory",
+      "l": "Anything that happens while we are emotionally stirred, in a good or bad way, gets stored more strongly.",
+      "b": "You probably can't recall July 16, 2002, but you remember September 11, 2001 in detail. The amygdala tags emotional events, and the nearby **hippocampus** ties that feeling to memory.\n\nIn Phelps's study, people got a mild shock when they saw a blue square. Soon the square alone made their skin sweat slightly (a rise in **skin conductance response**) and lit up the amygdala.",
+      "q": "When we are aroused, we forget less quickly, so that's kind of the same thing as remembering better.",
+      "p": "Section 14 (ch. 9)"
+     },
+     {
+      "t": "Trip the survival alarm, and they notice and remember",
+      "l": "A page earns attention by triggering the old brain's survival scanner, and the arousal makes the message stick.",
+      "b": "Saying \"you\" makes it personal, danger, food and sex make it urgent, change makes it new, and emotion makes it memorable. Together they turn a glance into attention that lasts.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Stories and pictures are the unconscious's language",
+    "l": "We naturally think in stories and images, so information told as a story with pictures is absorbed and remembered best.",
+    "c": [
+     {
+      "t": "Everyone tells stories all day",
+      "l": "Most of our daily talk is stories, so much so that we don't notice we're telling them.",
+      "b": "A story here means characters and what happens to them over time. The character can be you, a friend, an animal or even your car.\n\nThe author notices that saying \"Let me tell you a story\" makes every head in an audience look up.",
+      "q": "A well-told story conveys great quantities of information in relatively few words in a format that is easily assimilated by the listener or viewer.",
+      "p": "Section 15 (ch. 10)",
+      "e": "Telling your family about a dream, a coworker about yesterday's meeting, a neighbor about a dog on your walk: all stories."
+     },
+     {
+      "t": "The brain breaks stories into chunks",
+      "l": "As we read a story, brain activity comes in bursts and pauses that match where scenes change.",
+      "b": "Nicole Speer scanned people reading everyday narratives. Later the same people marked where they felt one part ended and the next began, and their marks matched the pauses in brain activity. These breaks, called **event boundaries**, fall at changes of place or character. The theory is that we process the world itself as a story."
+     },
+     {
+      "t": "Stories let us feel what characters feel",
+      "l": "Reading about someone in pain lights up the parts of our brain that register how bad pain feels.",
+      "b": "Tania Singer found that some brain areas track where pain is and how intense it is, while others track how unpleasant it is. Reading about another person's pain activated only the unpleasantness areas. In part, we live the story ourselves."
+     },
+     {
+      "t": "We think and remember in pictures",
+      "l": "Half the brain's processing goes to vision, and we remember pictures far better than words we hear or read.",
+      "b": "This is the **pictorial superiority effect**. People can recognize over 2,500 pictures with 90 percent accuracy, and some still recall pictures a year later. Without pictures we keep only about 10 percent of what we hear or read.\n\nEven reading ends in pictures: the brain turns letters into words, words into meaning, and meaning into images."
+     },
+     {
+      "t": "The old brain ignores text",
+      "l": "The survival scanner reacts to images, not words, because we handled images for millions of years before writing existed."
+     },
+     {
+      "t": "Pictures plus stories are almost irresistible",
+      "l": "Put a real face next to a gripping story and a page gets attention, holds it, and gets remembered.",
+      "b": "Stories hold attention and come in digestible chunks. They make us feel, and they turn into pictures in our heads. Real pictures go straight to the old brain and into lasting memory. Together they cover everything.\n\nThe LifeLock home page pairs a person's photo with \"this is my story\", and the story's first word is \"thieves\", adding danger to the mix.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "We follow and trust people like us",
+    "l": "We look to others to decide how to act, and we listen most to people who seem similar to us or attractive.",
+    "c": [
+     {
+      "t": "When unsure, we copy the crowd",
+      "l": "The need to fit in is wired into us, so in unclear situations we watch others to see what to do.",
+      "b": "This is **social validation**. Most of us think we're independent, but at an unfamiliar religious service we glance around and copy whoever is kneeling or standing.",
+      "c": [
+       {
+        "t": "More bystanders, less help",
+        "l": "The more people are present, the less likely any one of them is to act, since each waits for the others.",
+        "b": "Latane and Darley started this research after the 1964 Kitty Genovese murder. Later reporting showed the story of 38 silent witnesses was exaggerated, but the findings held.\n\nA lone bystander helped a person faking a seizure 85 percent of the time, but with five present only 31 percent did. When smoke poured into a room, 75 percent of people alone reported it, but only 10 percent did when sitting with two calm actors."
+       },
+       {
+        "t": "Bystanders slow help online too",
+        "l": "In chat rooms each extra person adds about three seconds before anyone answers a question, unless you ask someone by name.",
+        "b": "Markey found replies took 30 seconds with two people present and over 65 seconds with 19. Naming one person brought it back to 30 seconds, as if nobody else were there."
+       },
+       {
+        "t": "Uncertainty hands the decision to the group",
+        "l": "The less sure we are, the more our behavior is set by what others around us do or don't do.",
+        "b": "Both studies show the same mechanism: when the right action is unclear, other people's behavior becomes the evidence.",
+        "q": "People look to others to decide what they should do. This is especially true when they are uncertain about whether or what action to take.",
+        "p": "Section 7 (ch. 2)",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Ratings from strangers sway us",
+      "l": "We trust reviews from total strangers and let them decide whether and what we buy, mostly without noticing.",
+      "b": "In a store, polling 13 hours of strangers would be absurd. Online, reading ratings is the fast version. A one-star product doesn't even get a second look.\n\nPut ratings up front, since visitors may never reach a later screen. Show how many reviewers there are, because more reviewers mean stronger pull. Show what others bought, how many watched a video, or what people are doing right now.\n\nIn De Vries and Pruyn's study, recommendations lifted camera sales 20 percent and travel choices 10 percent, rising to 20 percent with the recommender's photo.",
+      "e": "Charts of how many reviewers rated a shoe for comfort also give the new brain a logical-looking excuse for a choice already made unconsciously."
+     },
+     {
+      "t": "Reviews hit harder with a face and story",
+      "l": "A review moves us most when we know the writer and they tell a story, and least when it's a bare star rating.",
+      "b": "Weinschenk ranks reviews from most to least persuasive:\n\n- someone we know, telling a story\n- a stranger we can picture (name, persona, company), telling a story\n- an unknown person, but with a story\n- an unknown person giving only a rating\n\nIf a reader suspects fake reviews, a few mixed reviews from people who seem real usually quiet the doubt."
+     },
+     {
+      "t": "People similar to us feel safe",
+      "l": "We like and buy from people who look, dress and live like us, because the old brain reads similarity as safety.",
+      "b": "Similarity builds rapport and signals to the mid brain that this person can be trusted. So photos on a site should match the audience: young, hip people for a young audience, baby boomers for boomers. Sometimes it is better to show who the audience wants to be, as a beauty page for older women did with youthful faces.\n\nMany government sites in 2009 used no pictures of people at all, missing this entirely. Stories can do the same job: someone who sounds like me liked it, so I will too."
+     },
+     {
+      "t": "Attractive people win trust and votes",
+      "l": "We judge attractive people to be smarter and more capable, and we listen to them more, even while denying it.",
+      "b": "Efran and Patterson found attractive Canadian candidates got over 2.5 times as many votes, though 73 percent of voters said looks didn't matter. Gunes found people largely agree on which faces are attractive, based on facial proportions the unconscious reads instantly.",
+      "e": "The author's six-year-old would vote for the candidate with the best teeth, reasoning he must be responsible."
+     },
+     {
+      "t": "Attraction rubs off on objects",
+      "l": "When an attractive or famous person holds a product, their appeal bleeds onto the product.",
+      "b": "This is the logic of **product placement** in films and of celebrity endorsements. If a celebrity is out of reach, photos of attractive people do much of the same work. Add a sexual hint and you combine attention, attraction and association."
+     },
+     {
+      "t": "Show people like us doing the thing",
+      "l": "The old brain sizes up every person it sees, so a site persuades by showing relatable, appealing people already taking the action.",
+      "b": "In a split second, the old brain decides whether to flee, eat or mate. Social validation tells us what is normal, reviews tell us what others concluded, and similarity and attractiveness tell us whom to believe. A page that shows people we'd trust doing what it wants us to do uses all of them at once.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Debts and self-image bind us",
+    "l": "A gift makes us feel we owe something, and once we've acted we keep acting the same way to stay consistent with who we think we are.",
+    "c": [
+     {
+      "t": "A gift creates a debt we want to clear",
+      "l": "When someone gives us something, we feel indebted and want to give back, mostly to get rid of the feeling.",
+      "b": "This is **reciprocity**. It probably helped early groups survive, since a favor given could be called in later, which built cooperation. It seems to occur in nearly every culture.",
+      "q": "We are human because our ancestors learned to share their food and their skills in an honored network of obligation.",
+      "p": "Section 8 (ch. 3)",
+      "c": [
+       {
+        "t": "We repay more than we got",
+        "l": "The debt lingers until paid, and we usually return something worth more than the original gift.",
+        "b": "In Regan's study, people given a free soda by a stranger were twice as likely to buy his raffle tickets, which cost far more than the soda. Strangers who got Christmas cards from researchers kept sending cards back for years. A charity mailing with free address labels almost doubled donations, from 18 to 35 percent.",
+        "e": "The author once sent a business friend a holiday gift. Twenty years later they still swap gifts, including a box of cheese she doesn't need."
+       },
+       {
+        "t": "Only gifts with no strings count",
+        "l": "A free offer you had to earn feels like a trade, not a gift, so it creates no debt.",
+        "b": "Free shipping on orders over $75 is an even exchange: you spent more, they waived shipping. Zappos shipping free both ways, no conditions, feels like a real gift.",
+        "e": "Lands End once mailed the author a small ornament just to say thanks. Fifteen years later she still checks Lands End first."
+       },
+       {
+        "t": "Useful information is a gift",
+        "l": "Free guides, helpful recommendations or a donation made on your behalf all count as gifts that trigger repayment.",
+        "b": "In Gamberini's study, a site either demanded a form before showing its information (reward) or showed it first and asked afterward (reciprocity). The second approach got twice as many forms filled in. It's fine to ask for the return favor openly."
+       },
+       {
+        "t": "Give first, ask later",
+        "l": "Lead with something genuinely free and useful, then ask, because the visitor now wants to even the score.",
+        "b": "Debt is strong and lasting, it pays back extra, and only real gifts create it. So the order matters: a site should give before it asks for a purchase, signup or data.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Backing down is a gift too",
+      "l": "Ask for something big, accept the no, then ask for what you really wanted, and the retreat feels like a favor to repay.",
+      "b": "This is **concession**, or \"rejection then retreat\". A parent asking the school board for $7,500 and then offering a $5,000 plan walks out with $5,000.\n\nIn Cialdini's study, only 17 percent agreed to chaperone troubled youth to the zoo. When first asked to counsel youth for two years (everyone refused), 50 percent then agreed, and 85 percent of them actually showed up. The first request must be large but still reasonable, and the retreat must seem fair."
+     },
+     {
+      "t": "We act to fit our self-personas",
+      "l": "We carry stories about who we are, and we make choices that keep those stories true.",
+      "b": "We have several **self-personas**: as a partner, a parent, a worker, a neighbor. Mostly unconsciously, we act to stay consistent with them, so an action becomes far more likely once the right persona is activated.",
+      "q": "We make decisions based on staying true to our personas.",
+      "p": "Section 12 (ch. 7)",
+      "e": "A kid sells popcorn at your door. Whether you buy depends on whether you see yourself as a principled busy person, a supporter of schools, or a good neighbor."
+     },
+     {
+      "t": "Small yeses lead to big ones",
+      "l": "Agreeing to a small request shifts our self-image a little, which makes a bigger related request easier to accept.",
+      "b": "Freedman and Fraser asked Palo Alto homeowners to put a huge, ugly DRIVE CAREFULLY sign on their lawn. About 20 percent agreed. Among those who had earlier put a tiny Drive Carefully sticker in their car window, 76 percent agreed, and 46 percent among those who had signed an unrelated petition to keep California beautiful.\n\nOnline, a trivia game that donates clean water for each right answer turns a quiz fan into \"a person who donates aid\", ready for a real donation.",
+      "e": "A lifelong PC user bought an iPod, felt a small twinge, and a few years later bought a Mac without noticing the slide."
+     },
+     {
+      "t": "Written and public commitments stick",
+      "l": "Writing a view down, or stating it to others, locks it in far more than holding it silently.",
+      "b": "In Deutsch and Gerard's line-length study, people who wrote their estimate on paper were five times less likely to switch to the group's wrong answer than people whose writing was instantly erased. Signing made no further difference.\n\nA post-purchase survey quietly gets a customer to state support. A public review commits them more, and a positive review makes them want to stay consistent with the company."
+     },
+     {
+      "t": "Chosen or hard-won commitment runs deepest",
+      "l": "We commit most when we feel we chose freely, and going through difficulty for something deepens our loyalty.",
+      "b": "A large reward gets action but not ownership, so commitment fades. A mild nudge works better, because we then explain our behavior as our own choice. Pain works too: the harder it was to get, the more committed we become.",
+      "q": "You would think that these problems would erode my commitment to Apple, but it did just the opposite. It strengthened my commitment.",
+      "p": "Section 12 (ch. 7)"
+     },
+     {
+      "t": "Each small yes reshapes who we think we are",
+      "l": "Gifts and concessions win the first yes, and the drive to stay consistent turns that yes into lasting loyalty.",
+      "b": "Reciprocity and concession get people to act, and personas explain why acting changes them. Small steps stretch the persona, writing and going public fix it in place, and owning the choice or suffering for it deepens it. A site that gives, then asks small, then invites a public review, builds a customer step by step.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Missing out drives us harder than gaining",
+    "l": "We want what is scarce, and we are wired to dodge losses far more eagerly than we chase wins.",
+    "c": [
+     {
+      "t": "Scarce things seem more valuable",
+      "l": "If something looks hard to get, we assume it's better and want it more.",
+      "q": "If it's scarce, we think it is more valuable and more desirable.",
+      "p": "Section 9 (ch. 4)",
+      "b": "In Worchel's study, identical cookies were rated better from a jar of two than from a jar of ten, and better still when the jar had just been emptied. Add a sign that many others liked them and the pull grows: scarcity and social validation stack.",
+      "c": [
+       {
+        "t": "Limited stock creates urgency",
+        "l": "\"Only two left in your size\" makes us buy before it's gone.",
+        "e": "Long lines and waits for the first iPhone and some hybrid cars made people want them more, not less."
+       },
+       {
+        "t": "Deadlines create urgency",
+        "l": "\"For a limited time only\" or \"book now for this fare\" makes time itself scarce.",
+        "e": "A car dealer's end-of-month deal sold the author's friend a car that same afternoon, though she saw the tactic clearly."
+       },
+       {
+        "t": "Exclusive information feels truer",
+        "l": "Information that costs money or needs membership seems more accurate than the free version.",
+        "b": "A paid newsletter may say the same things as a free one but feels more valuable. Obama's 2008 campaign offered registered supporters news, like the running mate pick, before the public."
+       },
+       {
+        "t": "Pricey or banned means desirable",
+        "l": "We unconsciously treat expensive as better, and anything forbidden becomes the most wanted of all."
+       },
+       {
+        "t": "Scarcity pushes us to act now",
+        "l": "Making stock, time or access seem limited doesn't just raise value, it turns browsing into buying.",
+        "b": "Each form of scarcity says the same thing to the old brain: wait, and you may lose your chance.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The alarm system flags losses before we think",
+      "l": "Fast, unconscious parts of the brain spot possible losses and push us away from them long before reasoning catches up.",
+      "c": [
+       {
+        "t": "Gut feelings prune our options",
+        "l": "We don't weigh every option rationally; we imagine scenes, and the ones that feel like loss get dropped.",
+        "b": "Offered a big client who is your best friend's enemy, you don't do a full cost-benefit analysis. You picture little movies of what might happen. The mid brain reacts to each, the old brain sounds an alarm at the threatening ones, and the new brain then \"decides\" to drop them."
+       },
+       {
+        "t": "A fast road and a slow road",
+        "l": "Signals from the senses reach the amygdala by a quick, crude path before the thinking brain analyzes them properly.",
+        "b": "On a forest path you jump back from a \"snake\" before your visual cortex reports it's a stick. LeDoux and Phelps describe this **low road** that triggers fight or flight, and a slower, detailed road through the new brain."
+       },
+       {
+        "t": "The body knows before the mind",
+        "l": "In a card game, people's skin reacted to risky decks long before they consciously knew those decks lost money.",
+        "b": "In Bechara's study, two decks paid more per card but hid huge penalties. Players' skin conductance rose even when they just thought about those decks, well before they had a hunch. They switched to the safe decks after about 30 turns, and 30 percent never could explain why. Whalen showed fearful faces too fast to be seen, and the amygdala still lit up."
+       },
+       {
+        "t": "Loss detection runs ahead of awareness",
+        "l": "Our hidden brains are tuned above all to the chance of losing, and they steer us before we can say why.",
+        "q": "Our old and mid brains know what is going on before our new brain does.",
+        "p": "Section 14 (ch. 9)",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "We cling to what we already have",
+      "l": "Losing something we have, or almost have, hurts more than gaining the same thing pleases.",
+      "c": [
+       {
+        "t": "A bird in the hand wins",
+        "l": "Faced with keeping a friendship or winning a client, we usually keep what we already have."
+       },
+       {
+        "t": "Subtract, don't add",
+        "l": "People spend more when they start from the full package and remove options than when they start bare and add.",
+        "b": "In Barry Schwartz's car research, buyers who test-drove a fully loaded car and then had to strip options spent more than those who built up from the base price. A computer configurator that includes the better processor and lets you \"subtract\" money uses the same trick. Photos or video of the full package make giving parts up feel even worse."
+       },
+       {
+        "t": "Framing as loss scares us off",
+        "l": "\"A 90 percent chance of living\" persuades patients; \"a 10 percent chance of dying\" frightens them away, though they're the same.",
+        "b": "Damasio cites this from medical research: even a word choice can trigger fear of losing."
+       },
+       {
+        "t": "Make having feel like owning",
+        "l": "Once people feel something is theirs, a site can lean on their reluctance to give it up.",
+        "b": "Possession, near-possession and the wording of a choice all switch on the same reluctance. Show the full thing first and describe it as something to keep.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Fear of losing privacy and security cuts both ways",
+      "l": "Worry about personal data or identity theft can stop people acting on a site, or move them to act if the site eases it.",
+      "b": "A friend who took a fun online IQ test gave a fake birthday when it asked personal questions. Many older people avoided buying online for fear of identity theft. Giving useful information before asking for data (from the reciprocity research) eases the fear. An identity protection service like LifeLock turns the same fear, told through stories, into its pitch."
+     },
+     {
+      "t": "Design so acting means keeping, not losing",
+      "l": "Since the brain guards against loss above all, the strongest pages frame the click as holding on to something and the hesitation as the risk.",
+      "b": "Scarcity makes not acting feel like a lost chance. The early alarm system means loss is felt before it is thought. Our grip on what we have makes removing anything painful. And privacy fears show the lever works against a site too, unless the site removes that fear.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Choosing is quick, shallow and easily steered",
+    "l": "We believe we compare options carefully, but our choices hang on how many there are, when we get them, what they're next to, and which comes first.",
+    "c": [
+     {
+      "t": "Too many choices freeze us",
+      "l": "We say we want lots of options, but a big selection makes us less likely to choose anything.",
+      "b": "Iyengar and Lepper set up a jam tasting in a grocery store. Twenty-four jams drew 60 percent of passersby and six drew 40 percent, but 30 percent of the six-jam tasters bought, against 3 percent of the 24-jam tasters. Per 100 shoppers that's 12 buyers against 2. People also focus on only one or two features of a product at a time.",
+      "q": "Too many choices just makes us freeze and then we make no choice at all.",
+      "p": "Section 10 (ch. 5)",
+      "e": "Faced with hundreds of near-identical hard drives, the author needed ten visits and three hours to buy one."
+     },
+     {
+      "t": "Analyzing a choice spoils it",
+      "l": "Choices made by gut feel hold up better over time than choices we pick apart with lists of reasons.",
+      "b": "In Wilson's study, people preferred one of four identical pairs of pantyhose (mostly the one on the right) and then claimed it was softer or stronger. Couples who listed why they liked their partner broke up sooner. People who analyzed art posters were less happy with them two weeks later.\n\nDijksterhuis and van Olden found people who were distracted by anagrams before picking a poster, so they decided unconsciously, were the most satisfied."
+     },
+     {
+      "t": "The mid brain wants it now",
+      "l": "Imagining a reward right away lights up the brain's pleasure areas, which compete with the planning brain that is willing to wait.",
+      "b": "McClure's brain scans showed waiting for $40 later engaged the pre-frontal cortex, while $5 now engaged the mid brain's pleasure areas. Online shopping lacks the look and feel of a product in hand, so a site has to supply immediacy another way: \"order in the next 19 minutes, get it tomorrow\", or instant downloads like iTunes songs."
+     },
+     {
+      "t": "Contrast sets what a price feels like",
+      "l": "The old brain judges by simple comparisons, so a $90 case seems steep next to a $10 one but cheap next to a $690 camera.",
+      "b": "That's why up-selling works only at the moment of the big purchase. Afterwards we comparison-shop accessories against each other, and later we add a logical reason, like protecting our investment."
+     },
+     {
+      "t": "First on the list wins",
+      "l": "People mostly pick whatever appears first, then explain it with reasons about features.",
+      "b": "In Felfernig's study, a site recommended four tents compared on ten features. People picked the first-listed tent 200 times and the other three combined 60 times, then justified it as \"the most waterproof\". This is the **order effect**.",
+      "q": "Make sure the first item is the one you'd like to sell the most.",
+      "p": "Section 10 (ch. 5)"
+     },
+     {
+      "t": "Make the choice easy for the gut",
+      "l": "Offer a few options, put the preferred one first, set useful contrasts, and promise it soon, because the gut decides and the mind explains.",
+      "b": "Fewer options prevent freezing. Not pushing people to analyze keeps them happy afterwards. Immediacy wakes the mid brain, contrast feeds the old brain's quick judgments, and order quietly makes the pick.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Principles stack, and the social web multiplies them",
+    "l": "Persuasion principles grow stronger when combined, and social networks, built on our oldest drive to connect, spread them from person to person.",
+    "k": "join",
+    "b": "Each branch of the book feeds this:\n\n- The three-brain model says why logic alone fails and the gut must be reached.\n- Survival triggers, stories and pictures win attention and memory.\n- Social validation and similarity tell us whom to follow.\n- Reciprocity and consistency turn one action into loyalty.\n- Scarcity and loss make waiting feel costly.\n- Few, well-ordered options let the gut decide.\n\nUsed together, and carried through social networks where people persuade each other, these levers reach many people's three brains at once.",
+    "c": [
+     {
+      "t": "Principles are strongest in combination",
+      "l": "Each lever works alone, but pairing them, like scarcity with popularity or a story with danger, pulls much harder.",
+      "b": "Examples from across the book:\n\n- Few cookies left plus many people liking them.\n- An attractive person plus a hint of sex.\n- A story plus a photo plus danger, as on LifeLock.\n- A review that is social proof for readers and a public commitment for its writer."
+     },
+     {
+      "t": "We bend every technology toward talking",
+      "l": "Whatever a technology was invented for, people end up using it to connect with each other.",
+      "q": "humans will always take technology and find a way to use it to help them be social.",
+      "p": "Section 16 (ch. 11)",
+      "c": [
+       {
+        "t": "Inventors miss the social use",
+        "l": "Inventors judge new tech by present habits, so they rarely foresee how people will use it to connect.",
+        "b": "A Motorola engineer told the author his team shelved the cell phone for years, expecting to sell about ten, for heads of state to prevent world war. He never pictured people calling home to ask whether to pick up milk."
+       },
+       {
+        "t": "Users pull tools into the home",
+        "l": "The printing press, the telephone and others were pushed by ordinary people into tools for everyday communication.",
+        "b": "Early printing was largely pamphlets and one-page bulletins, fast mass communication. Telephones were planned as telegraph-office equipment, then for business. Consumers demanded them at home."
+       },
+       {
+        "t": "The Internet began from a wish to talk",
+        "l": "The network grew out of a researcher's frustration at needing three separate terminals to reach three colleagues.",
+        "b": "J.C.R. Licklider, heading ARPA from 1962, had a different terminal and command set for each partner site. He thought it should all work over one network. Email and instant messaging then became among the most used tools, and social sites followed: Classmates.com (1995), Epinions (1999), MySpace and LinkedIn (2003), Facebook (2004), Twitter (2006)."
+       },
+       {
+        "t": "Being social is the reliable forecast",
+        "l": "Since we're social animals, the one safe bet about any new technology is that people will make it social.",
+        "b": "Shortsighted inventors, users reshaping tools, and the Internet's own origin all point to the same pattern, which is the way out of our shortsightedness.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Ideas now spread person to person",
+      "l": "Social sites let content pass virally from friend to friend, reaching mass audiences in hours.",
+      "e": "The author's son posted a funny video of himself after wisdom-tooth surgery. Within hours a stranger in the grocery store told her how funny it was."
+     },
+     {
+      "t": "Mass interpersonal persuasion",
+      "l": "B.J. Fogg's term for persuasion that travels through personal connections at the scale of mass media.",
+      "b": "Fogg's example is Facebook apps such as iLike, a music-sharing app that grew to three million members in eight months and later 30 million. Fogg and Eckles describe a **behavior chain** that a social site must design for, step by step.",
+      "c": [
+       {
+        "t": "Discovery",
+        "l": "First people have to hear about the service and visit it."
+       },
+       {
+        "t": "Superficial involvement",
+        "l": "Next they try it out and get started."
+       },
+       {
+        "t": "True commitment",
+        "l": "Finally they create content, bring in others, and stay active and loyal."
+       },
+       {
+        "t": "Each step needs its own nudge",
+        "l": "A social site grows only if it plans what moves people from hearing, to trying, to creating and sharing.",
+        "b": "The last step closes the loop: content people are proud of gets shared, which brings the next wave of discoverers.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Popular social apps run on old principles",
+      "l": "The fastest-spreading Facebook apps use reciprocity, social validation and similarity to grow.",
+      "b": "Weiksner, Fogg and Liu analyzed apps like Poke and Superwall. If you poke me, I feel I should poke you back. That is reciprocity spreading an app."
+     },
+     {
+      "t": "The next big thing will be social",
+      "l": "Whatever comes next online will win by letting people connect, and by persuading through those connections.",
+      "b": "Combined principles pull hardest. People always make technology social, and social sites carry persuasion from person to person through a designed chain. So the sites that grow fastest will apply the book's principles inside social connection, speaking to all three brains of many people at once.",
+      "q": "But I do know that the next big thing will involve something social. Because it always does.",
+      "p": "Section 16 (ch. 11)",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ }
+}

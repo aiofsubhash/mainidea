@@ -1,0 +1,27 @@
+name: Check maps
+
+# Runs on every pull request: every map must pass the shape check and build,
+# and no API key may end up in the built site. Hosting (Vercel) builds the same way.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check and build every map
+        run: python skill/concept-branch/build_all.py maps --site _site
+      - name: No secrets in the site
+        run: |
+          if grep -rIl "sk-ant-" _site; then echo "An API key is in the site. Remove it."; exit 1; fi
+      - name: Report page weight
+        run: du -sh _site && du -sh _site/index.html _site/search.json

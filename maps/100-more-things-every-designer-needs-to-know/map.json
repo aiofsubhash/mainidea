@@ -1,0 +1,738 @@
+{
+ "slug": "100-more-things-every-designer-needs-to-know",
+ "title": "100 More Things Every Designer Needs to Know About People",
+ "author": "Susan M. Weinschenk",
+ "year": "2016",
+ "kind": "book",
+ "themes": [
+  "Design and products",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "New Riders 2016 EPUB. The text has no printed page numbers, so citations give the EPUB section (sec. 8 = preface, sec. 9 = How People See, sec. 10 = Think and Remember, sec. 11 = Decide, sec. 12 = Read, sec. 13 = Stories, sec. 14 = Other People and Technology, sec. 15 = Creativity, sec. 16 = Bodies, sec. 17 = Shop and Buy, sec. 18 = Generations, sec. 19 = Interfaces and Devices)."
+ },
+ "tree": {
+  "t": "Design must fit how people really work",
+  "l": "Most seeing, remembering, deciding and moving happens below awareness, so good design comes from research on real behavior, not from opinion, self-report or the designer's own taste.",
+  "b": "The book is 100 short research findings, each ending in practical takeaways. Read together, they make one case: people are fast, emotional, social, embodied and varied, and they mostly can't tell you why they do what they do.\n\nWeinschenk's answer is that the designer has to act like a **behavioral scientist**: know the research, watch what people actually do, test with the real audience, and decide where influence turns into manipulation.",
+  "q": "I hope that this book will help you design so that your creations fit the way people learn, work, think, and play.",
+  "p": "sec. 8",
+  "c": [
+   {
+    "t": "A sequel for a field that exploded",
+    "k": "context",
+    "l": "Weinschenk wrote the first 100 Things in 2011, and four years later brain science and technology had both moved so far that she found 100 more.",
+    "b": "She is a psychologist with more than thirty years as a behavioral scientist, consulting for big companies, start-ups and governments; clients call her \"The Brain Lady\".\n\nThe preface, written in July 2015, imagines a near future of headsets, gesture control and vests that pulse data into the skin. Designers will soon shape technology that lives in clothing, headsets and robots, so they need to know far more about people than screens ever required."
+   },
+   {
+    "t": "Fast unconscious processes run seeing and thinking",
+    "l": "Before people consciously think about a design, their eyes and brains have already chosen where to look, what they like, what feels true and what they remember.",
+    "c": [
+     {
+      "t": "Peripheral vision decides where you look",
+      "l": "The blurry edge of vision, not the sharp center, picks the next spot for the eyes, and it reacts fastest to danger.",
+      "b": "**Central vision** (the fovea) covers an area about two thumbnails wide yet uses half of the visual cortex. **Peripheral vision** is everything else. The two run at the same time, which makes vision one of the few true kinds of multitasking.",
+      "c": [
+       {
+        "t": "The edge picks the next target",
+        "l": "What peripheral vision notices, mostly unconsciously, tells central vision where to jump next.",
+        "b": "Research by Ludwig and colleagues (2014) showed this. Eye-tracking studies measure only central vision, so \"nobody looked at that picture\" does not prove the picture did nothing. Designers who leave the edges of a page blank give the periphery nothing to work with.",
+        "q": "Peripheral vision isn’t just dead space to be left blank.",
+        "p": "sec. 9",
+        "e": "You scan a news page and a headline at the side pulls your eyes over before you knew you'd noticed it."
+       },
+       {
+        "t": "The edge spots fear before the center",
+        "l": "People recognize a fearful face faster in peripheral vision than straight ahead, probably via a quick route to the brain's emotion center.",
+        "b": "Bayle's team found fear was spotted fastest at the edge, disgust a bit slower, and gender showed no edge advantage. To grab attention fast, put emotional or danger-tinged images where the periphery will catch them."
+       },
+       {
+        "t": "The edge sees a blurry summary",
+        "l": "Peripheral vision trades detail for a low-resolution gist, so complex detail out there simply turns to mush.",
+        "b": "Ruth Rosenholtz at MIT built a model of what the periphery \"sees\" (she calls the images *mongrels*). Run through it, the old Boston subway map lost its meaning at the edges, while the simpler winning redesign kept its gist even though it was less geographically exact."
+       },
+       {
+        "t": "Big screens need simpler edges, small screens can carry detail",
+        "k": "join",
+        "l": "Because the periphery steers the eyes but sees only blur, detail belongs where central vision falls, which flips the usual rule about small screens.",
+        "b": "The edge picks targets, spots emotion and reads only gist. Put together: on a laptop most of the screen is peripheral, so logos and icons there should be simple. On a phone or watch nearly everything sits in central vision, so more detail is fine, the opposite of the common guideline.",
+        "q": "The more of the visual field that’s in central vision, the more detail you can use, not less.",
+        "p": "sec. 9"
+       }
+      ]
+     },
+     {
+      "t": "People judge a design in half a second",
+      "l": "Within about 500 milliseconds people form a lasting opinion of how appealing a design is.",
+      "c": [
+       {
+        "t": "Visual complexity drives first appeal",
+        "l": "Sites of low to medium visual complexity are judged most appealing at a glance.",
+        "b": "Reinecke's team flashed 450 websites for half a second. Complexity mattered most; people over 45 liked even simpler pages. For infographics, colorfulness mattered more, and men and women split (women liked color, less complexity and less text)."
+       },
+       {
+        "t": "Brightness beats brand preference",
+        "l": "When choosing fast between products, people pick the most visually salient one, even over brands they say they prefer.",
+        "b": "Milosavljevic found that package brightness outweighed stated snack preferences, and the effect grew when people slowed down. A product decision can take about a third of a second. Brighter images, borders or highlighting can steer a choice toward an unfamiliar option."
+       },
+       {
+        "t": "Curves and symmetry feel safer and easier",
+        "l": "People like rounded shapes and symmetrical faces and layouts more than angular or lopsided ones.",
+        "b": "Bar and Neta think sharp angles signal threat; brain scans show more visual activity for curves. The curve preference vanishes for negative objects like razor blades. Symmetrical faces look more attractive, possibly as a cue of less DNA damage before birth. Symmetrical objects may just be faster to process. Men prefer symmetry in almost everything; women mainly in faces and bodies.",
+        "e": "Most smartphones and many famous logos use rounded corners and swooshes."
+       },
+       {
+        "t": "The first glance sticks, so make appeal instant",
+        "k": "join",
+        "l": "A verdict formed in half a second colors later judgments of usability and trust, so a design must look appealing before anyone reads a word.",
+        "b": "Complexity, brightness, curves and symmetry are all read in a blink. Together they make the first impression, and that impression lingers: people who liked the glance go on to rate the site as easier to use and more trustworthy. Months of design work are judged by unconscious visual cues."
+       }
+      ]
+     },
+     {
+      "t": "System 1 is the brain's default mode",
+      "l": "Most of the time people think fast and intuitively, switching to slow effortful thinking only when something is clearly hard.",
+      "b": "These are Daniel Kahneman's terms. **System 1** recognizes a sad face instantly. **System 2** grinds through 17 x 24 in your head; you can tell it is working because pupils dilate.",
+      "c": [
+       {
+        "t": "Fast thinking makes predictable mistakes",
+        "l": "Because people rarely think hard, they will misread, misclick and forget, so designs must make errors easy to undo.",
+        "b": "The bat and ball puzzle (answer five cents, not ten) and the widget puzzle (five minutes, not 100) show System 1's confident errors. Designers know their product too well to see this, so they should assume lots of mistakes and give clear feedback and easy recovery.",
+        "q": "Most of the time, most people are in System 1 mode.",
+        "p": "sec. 10"
+       },
+       {
+        "t": "What feels easy feels true",
+        "l": "Information that is repeated or paired with a related photo feels familiar, and the gut takes familiar as true.",
+        "b": "This is Stephen Colbert's **truthiness**. Hasher (1977) showed repeated false statements come to be believed. Frenda showed doctored news photos and half of 2,650 people \"remembered\" the fake events. Newman found a related photo made trivia claims seem truer. The chain: photo makes it easy, easy feels familiar, familiar feels true. Weinschenk's advice is to repeat key messages and assign a fact-checker for images."
+       },
+       {
+        "t": "Hard-to-read text is learned better",
+        "l": "A slightly awkward font makes people process material more deeply, so they remember more of it.",
+        "b": "**Disfluency** is the feeling that something is hard, and it nudges people into System 2. Diemand-Yauman found 14 percent better recall with harder fonts, and high school classes scored higher when their worksheets switched fonts. But hard-to-read colors make statements less believable (Reber and Schwarz).",
+        "q": "Apparently being easy to read isn’t the same thing as being easy to learn.",
+        "p": "sec. 12"
+       },
+       {
+        "t": "Ease for belief, effort for learning",
+        "k": "join",
+        "l": "Make things easy when you want them trusted, and add a little difficulty when you want people to think carefully or learn.",
+        "b": "Errors, truthiness and disfluency all flow from one default. Ease keeps people in System 1, where mistakes happen and familiarity passes for truth. A deliberate bump, like a harder font or a tricky question, switches on System 2, which is worth it for surgery, flying or study."
+       }
+      ]
+     },
+     {
+      "t": "Memory is rebuilt, not replayed",
+      "l": "Each time people recall an experience their brain rebuilds it, so some memories drift while repeated ones set hard.",
+      "c": [
+       {
+        "t": "Personal memories drift with each recall",
+        "l": "Memories of your own experiences, even vivid shocking ones, change and pick up errors over time.",
+        "b": "In user tests a man disliked a site's colors and half an hour later praised them; a woman near tears over a wire transfer later sincerely called it easy. **Flashbulb memories** of 9/11 changed a lot in the first year, then stayed stable but still wrong for ten years (Hirst, 2015)."
+       },
+       {
+        "t": "Repetition locks in facts and skills",
+        "l": "Facts and physical skills are hard to set but, once repeated enough, become stable and hard to change.",
+        "b": "**Semantic memory** holds facts, **procedural or muscle memory** holds skills like typing, and **sensory memory** briefly holds sights and sounds. Smell and taste go straight to the emotion center, so they trigger strong memories. Using a phone half asleep draws on all of these at once. A banking app that moves its menu icon around forces people to keep relearning.",
+        "q": "If you’re designing anything for people to use, then you’re actually designing the retrieval of memory traces.",
+        "p": "sec. 10"
+       },
+       {
+        "t": "Keep things where memory expects them",
+        "k": "join",
+        "l": "Design around the most frequent tasks and follow standards, so people can rely on stable habits instead of their shifting recollections.",
+        "b": "Since personal recollections drift but repeated habits hold, the safe bet is consistency: same place, familiar icons, industry conventions, one less thing to encode. Music is a special case: familiar songs revive memories and moods quickly, even in people with dementia."
+       }
+      ]
+     },
+     {
+      "t": "Win the unconscious first moment",
+      "k": "join",
+      "l": "Since the eyes, gut and habits act before conscious thought, a design succeeds or fails in the glance, the gut feeling and the habit.",
+      "b": "Peripheral vision chooses the target, the half-second glance sets the verdict, System 1 decides what is true, and memory supplies habits. The designer's real material is these fast processes, not the slow reasoning people think they use."
+     }
+    ]
+   },
+   {
+    "t": "Choices ride on feeling and felt certainty",
+    "l": "People decide when they feel sure enough, and on complex choices their feelings often pick better than a pile of facts.",
+    "b": "Most decisions are made unconsciously, whether or not a design means to ask for one. This part covers what tips them.",
+    "c": [
+     {
+      "t": "Feelings beat analysis on complex choices",
+      "l": "When a choice has many attributes, people told to go with their feelings choose better and feel happier than people told to weigh the facts.",
+      "c": [
+       {
+        "t": "Gut wins when attributes pile up",
+        "l": "With four cars and twelve attributes, 68 percent of the feelings group found the best car versus 26 percent of the information group.",
+        "b": "Joseph Mikels (2011) found no difference on simple choices. On complex ones the feelings group was also more satisfied and more confident. There is a caveat: people over 70 lean on intuition too much, and their gut choices on complex issues were often worse."
+       },
+       {
+        "t": "Mulling ruins a feelings-based choice",
+        "l": "Asking feeling-led deciders to deliberate makes their accuracy plummet, while fact-led deciders need a few quiet minutes.",
+        "b": "Information people who thought for three minutes caught up with the feelings group; distraction made them worse. So there are two good paths: facts plus time, or feelings plus a quick decision."
+       },
+       {
+        "t": "Catch the golden moment, then stop informing",
+        "k": "join",
+        "l": "Give only the critical information, ask for the decision right away, and then move people off the page before more data starts them deliberating.",
+        "b": "Gut choices are good but fragile to over-thinking. Most car sites ruin it: after photos and a family video win Jim over, they bury him in wheelbase and turning radius specs. Better to offer a short \"Yes, the X model is for me\" form and send him to next steps."
+       }
+      ]
+     },
+     {
+      "t": "Confidence, not importance, triggers decisions",
+      "l": "The best predictor of when someone decides is how sure they feel, and that feeling depends on evidence gathered and time spent.",
+      "b": "Kiani (2014) found the brain reads elapsed time as a sign of difficulty. The longer it takes, the harder it seems, the less certain the person feels, and the longer it takes: a loop.",
+      "q": "The best predictor of when someone is going to make a decision is how confident he is that he’s made the best decision.",
+      "p": "sec. 11",
+      "c": [
+       {
+        "t": "Small chunks feel like lots of evidence",
+        "l": "Breaking information into many little pieces and showing a running list of what was checked makes people feel they gathered plenty, quickly.",
+        "e": "A checklist reading \"mileage, safety, options, loan calculator\" tells Jim's brain he has done his homework."
+       },
+       {
+        "t": "Small clicks build toward the big click",
+        "l": "Getting people to take a series of small physical actions speeds the final go decision, because movement areas of the brain help decide.",
+        "e": "\"See safety ratings\", then \"choose a color\", then \"buy\"."
+       },
+       {
+        "t": "Make evidence pile up fast",
+        "k": "join",
+        "l": "Lots of evidence in little time tells the brain the choice is easy and the person is ready, which fires the decision.",
+        "b": "Chunked evidence raises the felt amount; small actions keep momentum and shorten the time. Together they break the slow-and-unsure loop."
+       }
+      ]
+     },
+     {
+      "t": "People decide from specific memories",
+      "l": "Choices draw on one or two concrete past experiences, not a general average of a category.",
+      "b": "Two theories competed for 30 years: **prototype** (a general summary) and **exemplar** (specific cases). Michael Mack's fMRI study (2013) mostly matched the exemplar pattern. A car site could build a \"past car parade\" of cars a buyer loved, then steer toward similar ones.",
+      "e": "Thinking \"sedan\" brings up your mom's gray Honda, not an abstract sedan."
+     },
+     {
+      "t": "Context tilts the choice",
+      "l": "Stress and the calendar change how and when people are willing to decide.",
+      "c": [
+       {
+        "t": "Stress recalls only past wins",
+        "l": "Under stress people remember similar decisions that ended well and ignore ones that ended badly, and men lean risky while women lean safe.",
+        "b": "Mather and Lighthall (2012) reviewed the research. For immediate risky choices under stress, men pick the higher-gain option and women the safer one. In the book's example, Alex should not push his stressed wife for an immediate decision about moving near his ailing parents."
+       },
+       {
+        "t": "Calendar landmarks open a fresh start",
+        "l": "People commit to change at the new year, after holidays, and in ages ending in nine.",
+        "b": "Dai, Milkman and Riis call it the **Fresh Start effect**. Alter and Hershfield found more 29-, 39- and 49-year-olds on an affair site, more first marathons, and higher suicide rates in those years: people ask \"what am I doing with my life?\""
+       },
+       {
+        "t": "Match the ask to the person's moment",
+        "k": "join",
+        "l": "Time offers to fresh-start dates, and under stress remind people of past successes and offer both safe and risky options.",
+        "b": "Stress narrows memory to wins and splits risk appetite by gender; landmarks make people reflective. Both say the same thing: the right offer depends on where someone is, not just on the offer."
+       }
+      ]
+     },
+     {
+      "t": "Fewer choices, even none, can serve people",
+      "l": "Many choices feel nice but slow and stress people, and older people want fewer still.",
+      "b": "Reed (2013) found preferred number of choices falls steadily with age from 18 to 90. Aaron Shapiro's **anticipatory design** goes further: research people well enough to make routine decisions for them, while letting them accept, change or cancel.",
+      "e": "Your usual latte is already being made as your phone shows you are near the café.",
+      "q": "Anticipatory design doesn’t mean you decide what people want.",
+      "p": "sec. 19"
+     },
+     {
+      "t": "Buying is shaped by feel, not just price",
+      "l": "How a payment feels, what numbers come first, and how long people wait all change what and how much they buy.",
+      "b": "Shoppers also don't split \"online\" from \"in store\": they buy from a brand, often browsing on a phone inside the shop (**webrooming** and **showrooming**), so retailers need one seamless experience.",
+      "c": [
+       {
+        "t": "Less tangible payment, more spending",
+        "l": "Cash hurts most to hand over; cards, stored details, one-click and subscriptions each make spending feel less real, so people spend more.",
+        "b": "This is **payment transparency**. Weinschenk gives the seller's playbook (stored payment, defaults, yearly subscriptions) plainly."
+       },
+       {
+        "t": "Dissonance sells before and after a purchase",
+        "l": "A clash between who people think they are and what they have pushes them to buy, and after buying they justify the choice.",
+        "b": "Leon Festinger's **cognitive dissonance**. \"I dress well\" plus \"my wardrobe looks dated\" makes discomfort a purchase can fix. Right after buying, people talk up their choice, so that is the best time to ask for a review."
+       },
+       {
+        "t": "The first number anchors the rest",
+        "l": "Whatever number people see first skews their sense of later numbers, even unrelated ones.",
+        "b": "Tversky and Kahneman: people estimated 8x7x6...x1 far higher than 1x2x3...x8. A \"limit 10 per customer\" soup sign raised average purchases from three cans to seven. Listing the priciest plan first anchors high."
+       },
+       {
+        "t": "Waiting builds excitement",
+        "l": "The brain's dopamine rises in anticipation of a reward, so waiting for a package can make online shopping more exciting than a store.",
+        "b": "Sapolsky's monkeys released the most dopamine when a treat came only half the time. Razorfish found 72 to 82 percent of shoppers more excited when online purchases arrived than buying in store. People wanted control over delivery timing more than free overnight shipping.",
+        "q": "Many people think that dopamine is released when the brain receives a reward, but dopamine is actually released in anticipation of a reward.",
+        "p": "sec. 17"
+       },
+       {
+        "t": "Spending follows felt pain and felt promise",
+        "k": "join",
+        "l": "Purchases rise when paying feels painless, the price frame is set high, a gap needs closing, and the reward still lies ahead.",
+        "b": "Transparency lowers the pain; dissonance and anchors set the frame; anticipation adds pull. Each is a feeling, not a calculation."
+       }
+      ]
+     },
+     {
+      "t": "Design the moment of decision",
+      "k": "join",
+      "l": "Because people decide by feeling sure, using concrete memories and their present state, a designer should shape when, how much and in what frame a choice appears.",
+      "b": "Feelings choose well if not over-informed; confidence comes from fast-accumulating evidence; specific memories and life context tilt the scale; fewer choices help; and buying runs on felt pain and promise. The decision is a moment the design builds, not a calculation it merely supports."
+     }
+    ]
+   },
+   {
+    "t": "Stories and belonging move behavior",
+    "l": "People change what they do through stories, other people's emotions and the sense of being connected, far more than through facts.",
+    "c": [
+     {
+      "t": "Stories make the brain live the event",
+      "l": "Hearing a story lights up the brain as if you were in it, so people understand more, enjoy it more and remember longer.",
+      "b": "Facts light up language areas; a story about a family in the Andes adds smell, movement and empathy areas. Stories also release chemicals: **cortisol** under tension, **oxytocin** when touching, **dopamine** at a happy ending. Designers already tell stories in scenarios and storyboards.",
+      "q": "Stories evoke a simulation of the event.",
+      "p": "sec. 13",
+      "c": [
+       {
+        "t": "Tension grabs attention",
+        "l": "Rising tension releases cortisol and holds attention long enough for people to identify with the character.",
+        "b": "That identification is called **transportation**: people smile and cry with the character. Short stories must build tension fast and keep the main character simple. Storyboards shown to stakeholders work better with a problem, tension and resolution."
+       },
+       {
+        "t": "Familiar arcs are easy to follow",
+        "l": "Stories that follow the classic dramatic arc or a known plot are easier to grasp and more gripping.",
+        "b": "Gustav Freytag's arc: exposition, rising action, climax, falling action, denouement. Joseph Campbell's hero's journey shapes Star Wars and many TED talks. The seven basic plots run from overcoming a monster to rebirth."
+       },
+       {
+        "t": "Tension then empathy changes what people do",
+        "k": "join",
+        "l": "A story with a full arc releases cortisol then oxytocin, and the more released, the more people give.",
+        "b": "Paul Zak's video of a father talking about his dying son Ben produced distress then empathy, and chemical levels predicted donations. A version without an arc, at the zoo, released nothing and lost attention. Tension holds people; the arc carries them to empathy and action.",
+        "q": "The narrative (story) is changing behavior by changing brain chemistry.",
+        "p": "sec. 13"
+       }
+      ]
+     },
+     {
+      "t": "People act to fit their self-story",
+      "l": "Everyone carries a story about who they are and filters choices to stay consistent with it.",
+      "c": [
+       {
+        "t": "Match the message to the self-story",
+        "l": "The same action sells better when the wording fits who the audience believes they are.",
+        "e": "For a charity run: \"Sign me up to help\" for helpers, \"I'm ready to run the 5K\" for fitness fans."
+       },
+       {
+        "t": "Nouns invite an identity",
+        "l": "Asking people to be something (\"a voter\") works better than asking them to do something (\"to vote\").",
+        "b": "Walton found nouns made preferences seem stronger and more stable. Bryan and Walton's noun wording raised interest in registering (62.5 vs 38.9 percent) and actual turnout by 11 percent. Weinschenk's theory: a noun invokes belonging to a group. Use common nouns, not made-up ones."
+       },
+       {
+        "t": "Small steps crack an old self-story",
+        "l": "A small action against your self-story creates a crack, and later steps widen it until a new story forms.",
+        "b": "Weinschenk swore she would never buy Apple; buying her kids iPods led to her own iPod, then an iPhone, a MacBook and more. Sellers can use a free trial, then a cheap short subscription, then a second product."
+       },
+       {
+        "t": "Public commitment hardens the new story",
+        "l": "Saying it publicly, through a share, survey, review or testimonial, strengthens the self-story more than a private act.",
+        "b": "Even a survey only the company sees feels like a public stand. But paying for reviews backfires: people then think they spoke for the reward.",
+        "q": "Rewards (extrinsic motivation) interfere with self-story change (intrinsic motivation).",
+        "p": "sec. 13"
+       },
+       {
+        "t": "Change the story, change the behavior",
+        "k": "join",
+        "l": "Hearing how others like you overcame the same problem can quietly replace a self-defeating story and change behavior for a year or more.",
+        "b": "Timothy Wilson's **story-prompting**: struggling first-year students spent 30 minutes seeing survey data and videos of older students whose grades rose. They earned better grades and dropped out less than controls. Fitting messages, identity nouns, small cracks and public commitments all work on the story; prompting a new one is the deepest lever. Weinschenk thinks letting people discover the parallel beats telling them."
+       }
+      ]
+     },
+     {
+      "t": "Emotions spread from face to face",
+      "l": "People catch the feelings of those around them, even strangers on video, partly by mimicking their posture and expression.",
+      "b": "Fowler traced happiness spreading three degrees through a community over 20 years; a happy neighbor raised your odds 34 percent. Amy Cuddy's work suggests postures themselves trigger feelings.",
+      "c": [
+       {
+        "t": "Joy and surprise keep viewers watching ads",
+        "l": "Surprise grabs attention best, joy holds it, and an emotional up-and-down keeps people from skipping.",
+        "b": "Thales Teixeira found people dislike ads in general and skip more when brand logos are prominent, so advertisers \"pulse\" logos subtly. Facial-expression tracking showed a peak-valley-peak pattern retained viewers best."
+       },
+       {
+        "t": "Surprise spreads, shock doesn't",
+        "l": "Surprising videos get shared, but once surprise tips into shock people keep watching yet stop sharing.",
+        "b": "A Bud Light swear-jar ad got shared; one where coworkers strip for charity did not. Extroverts and egocentric people, who share to look savvy, do most of the spreading."
+       },
+       {
+        "t": "Ride emotion, but stop short of shock",
+        "k": "join",
+        "l": "Show people faces and bodies that display the feeling you want them to catch, built for surprise then joy, never shock.",
+        "b": "Contagion makes emotion the carrier; joy and surprise are the strongest strains for attention; shock breaks the chain at the sharing step."
+       }
+      ]
+     },
+     {
+      "t": "Feeling connected makes people try harder",
+      "l": "Even a tiny sense of togetherness makes people cooperate, persist and enjoy work more.",
+      "c": [
+       {
+        "t": "Synchrony and shared ties bond people",
+        "l": "Doing the same thing at the same time, or merely sharing a birthday, makes people cooperate and adopt each other's goals.",
+        "b": "Singing or moving together releases **oxytocin**, the bonding chemical, and syncs heart rates. Wiltermuth and Heath found synchronous groups more cooperative even if they didn't enjoy it. Carr and Walton's \"working together\" puzzle group, who only got a tip supposedly from a peer, persisted longer and enjoyed it more."
+       },
+       {
+        "t": "A nearby phone pulls people apart",
+        "l": "A silent phone on the table lowers task performance and makes conversations feel less close and trusting.",
+        "b": "Phones train a conditioned response, like Pavlov's dogs, to buzzes and chirps that are short and unpredictable. Thornton found mere presence hurt thinking. Przybylski and Weinstein found a phone in view weakened closeness, trust and empathy, most in meaningful talks: the phone stands for everyone else."
+       },
+       {
+        "t": "Design for being together",
+        "k": "join",
+        "l": "Point out what people share, look for moments of doing things together, and keep alerts off and phones out of view.",
+        "b": "Synchrony and shared ties build the bond; phones and alerts erode it. Use \"we\" and \"team\", make alerts easy to turn off or off by default, and put phones away in meetings."
+       }
+      ]
+     },
+     {
+      "t": "People bond even with machines",
+      "l": "Giving a machine a few human traits raises trust and empathy, but making it almost human turns people off.",
+      "b": "In a driving simulator, people whose self-driving car had a name (Iris) and a voice trusted it more, blamed it less for a crash and stayed calmer (Waytz, 2014). But Mori's **uncanny valley** warns that near-human robots feel creepy, largely from dead-looking eyes. People hate hurting a dinosaur toy robot, show the same brain empathy as for a person, and pour out secrets to BlabDroid, a cardboard box with a smile."
+     },
+     {
+      "t": "Stories, mastery and belonging beat rewards",
+      "k": "join",
+      "l": "What really moves people comes from inside, through stories, the wish to get better and the need to belong, not through points and prizes.",
+      "b": "Stories, self-stories, contagious emotion, connection and even bonds with machines all work from within. That is why **gamification** so often fails: most versions offer only competition and rewards, which can even crowd out the desire for mastery. Real mastery needs autonomy, feedback without praise, and the right amount of challenge."
+     }
+    ]
+   },
+   {
+    "t": "Interaction is moving from screen to body",
+    "l": "People think through their bodies, are limited by them, and will soon control technology with gestures, voice, clothing and even unconscious senses.",
+    "c": [
+     {
+      "t": "People think with their bodies",
+      "l": "Movement and posture don't just express thought, they drive it.",
+      "b": "This is **embodied cognition**.",
+      "c": [
+       {
+        "t": "Bodies solve problems without calculating",
+        "l": "An outfielder catches a fly ball by moving so the ball looks steady, not by computing physics.",
+        "b": "That's why fielders curve and adjust instead of running straight; dogs do it too. The ASIMO robot runs on programs and topples at surprises; Boston Dynamics' BigDog walks rough ground by feedback from its legs."
+       },
+       {
+        "t": "Physical acts shape feelings and thoughts",
+        "l": "Closing a menu after choosing makes people more satisfied, and people gesture partly because gesturing helps them think.",
+        "b": "Gu (2013) found menu-closers happier with their tea. Natural gestures like a palm-out \"stop\" are easy; two-finger versus three-finger swipes must be memorized, a sign the designer bolted gestures onto the technology."
+       },
+       {
+        "t": "Research and sketch the moving user",
+        "k": "join",
+        "l": "Since the body does part of the thinking, design research and storyboards should show how people move, not just what they see.",
+        "b": "Bodies compute and acts change feelings, so a design that only fits visually may be unusable or unappealing in motion."
+       }
+      ]
+     },
+     {
+      "t": "Bodies set hard limits on screens",
+      "l": "Thumbs, hands and viewing distance don't scale with responsive layouts, so designs must fit them.",
+      "c": [
+       {
+        "t": "Thumbs reach the middle, not the corners",
+        "l": "People tap the center fastest and shift their grip or use two hands for edges, so the top-left menu is a poor spot.",
+        "b": "Hoober watched 1,333 people: one-handed thumb use only 49 percent of the time, plenty of cradling with one hand and tapping with the other. There's no \"ow\" zone; the thumb just doesn't reach."
+       },
+       {
+        "t": "Size targets by viewing distance",
+        "l": "What matters is how far the eye is from the screen, not the screen's resolution.",
+        "b": "Luke Wroblewski's rule of thumb: add half an inch (1.3 cm) of size for every foot (30 cm) of distance. A movie icon needs about 1 inch on a phone but 5.25 inches on a TV ten feet away."
+       },
+       {
+        "t": "Measure the body, not the pixels",
+        "k": "join",
+        "l": "Learn human factors and ergonomic standards, because gestures, augmented reality and virtual reality make the whole body a design constraint.",
+        "b": "Reach and distance are fixed by anatomy. As interfaces move into 3-D space, ergonomics stops being only an industrial designer's concern."
+       }
+      ]
+     },
+     {
+      "t": "Screen text is skimmed, not read",
+      "l": "What people do with words online is a different brain activity from reading a book, so most screen text is barely taken in.",
+      "c": [
+       {
+        "t": "Reading is learned, not wired in",
+        "l": "Brains aren't born able to read; learning to read rewires areas built for shapes, speech and gesture.",
+        "b": "Maryanne Wolf's *Proust and the Squid* and Nakamura's French-Chinese scans show this. Because it's learned, reading is the exception to humans changing slowly, and young people may grow up skimming before they ever learn **deep reading**.",
+        "q": "One of the ideas I talk about a lot when I give keynotes is that technology changes quickly but humans don’t.",
+        "p": "sec. 12"
+       },
+       {
+        "t": "Online readers stop around 60 percent",
+        "l": "Most visitors scroll through about 60 percent of an article, many leave in under 15 seconds, and sharing doesn't mean reading.",
+        "b": "Chartbeat's data on billions of visits; tweets cluster at 25 percent and at the end. Weinschenk proposes a strict definition: reading is at least five undistracted minutes, only turning pages. Everything else is skimming and scanning, a more external, visual activity."
+       },
+       {
+        "t": "Paper gives text a landscape",
+        "l": "Physical books offer weight, edges, corners and pages that build a mental map, and paper readers find and understand more.",
+        "b": "Mangen found Norwegian tenth graders reading PDFs scored lower and struggled to find passages. Ferris Jabr calls it a book's *topography*. Screens also strain eyes because they emit light rather than reflect it. Designers mostly just put letters on screens rather than designing a reading experience."
+       },
+       {
+        "t": "Voices and faces outcommunicate text",
+        "l": "A person talking, even over simple slides, carries emotion and meaning that text can't, because brains are built for faces and voices.",
+        "b": "Listeners' brains couple with speakers' brains, and the more they sync the more they understand (Stephens, 2010). The face area reads emotion, tone carries extra meaning, and gestures catch peripheral vision. Dogs even have similar voice areas."
+       },
+       {
+        "t": "Use less text and newer media",
+        "k": "join",
+        "l": "Since screen text is skimmed and poorly remembered, cut it, chunk it, and favor video, audio and interactive formats.",
+        "b": "Reading is a fragile learned skill, online habits stop early, screens lose paper's map, and voices carry more. Digital media still copies old forms (books to e-books, posters to infographics); sites like scaleofuniverse.com hint at what comes next."
+       }
+      ]
+     },
+     {
+      "t": "New inputs leave the keyboard behind",
+      "l": "Voice, gesture, smart clothing, mixed reality, wearables and implants are becoming everyday ways to use technology.",
+      "c": [
+       {
+        "t": "Voice still costs attention while driving",
+        "l": "Talking to a car beats tapping, but entering an address by voice still pulls eyes off the road, worse with cabin noise.",
+        "b": "Reimer (2015) compared a dash-mounted phone with two built-in car systems. Designers need to learn voice interface design and account for ambient noise."
+       },
+       {
+        "t": "Clothing, air and the brain become controls",
+        "l": "Conductive thread in jeans, holographic headsets and brain-signal headsets let people act without touching a screen.",
+        "b": "Project Jacquard (Google and Levi's) weaves touch controls into fabric. HoloLens-style mixed reality lets a \"screen\" appear anywhere. NeuroSky headsets read brain signals; implants raise questions of brain hacking. People will switch between modes if each is seamless."
+       },
+       {
+        "t": "Health devices move onto and into the body",
+        "l": "Wearables monitor blood pressure, glucose and sun exposure, and millions already carry implants that report out and can be reprogrammed.",
+        "b": "Tiny wearable screens are hard to design well. Medical devices bring strict regulation and harsh contexts, like operating rooms where a printer sixty seconds away breaks the workflow."
+       },
+       {
+        "t": "Pick the right mode for each task",
+        "k": "join",
+        "l": "With touch, voice, gesture and cloth all possible, designers must choose the modality that fits each moment and keep feature sets small.",
+        "b": "Each new input has its own cost and context. Clothing interfaces suit a few key actions like calling a contact, not bloated features."
+       }
+      ]
+     },
+     {
+      "t": "The unconscious can learn new senses",
+      "l": "Feed data to the skin or tongue and the brain, without conscious effort, learns to turn it into sight, sound or even good decisions.",
+      "b": "**Sensory substitution**: the BrainPort sends camera images to the tongue so blind people see shapes within about 15 minutes. David Eagleman's vest lets a deaf man feel words on his back. **Sensory addition**: wearers fed stock-market patterns learned to press buy or sell correctly without knowing what the data was. The conscious mind handles little data; the unconscious finds patterns in floods of it.",
+      "q": "It’s probably better to feed the data directly to sense organs and let the brain do the analytics.",
+      "p": "sec. 19"
+     },
+     {
+      "t": "The body becomes the interface",
+      "k": "join",
+      "l": "As screens and text fade, design shifts to fitting and feeding the whole body, including senses that work below awareness.",
+      "b": "The body thinks, sets limits, absorbs voices better than text, and now serves as input and even a data channel. This is where the book's opening vision of headsets and vests leads: designing directly for the unconscious processing it began with."
+     }
+    ]
+   },
+   {
+    "t": "Audiences differ, so don't design for yourself",
+    "l": "Age, gender, generation and place change what people see, like, own and can use, so the designer's own taste is a poor guide.",
+    "c": [
+     {
+      "t": "Gender and place shift visual taste",
+      "l": "How much color and contrast people find appealing varies with gender, age and country.",
+      "c": [
+       {
+        "t": "Color taste varies by country and sex",
+        "l": "People in Finland, Russia and Poland like few colors, those in Malaysia and Chile like many, women prefer more color with fewer contrasts.",
+        "b": "Reinecke and Gajos (2014): people over 40 liked more color; men liked gray or white backgrounds with a saturated primary; neighboring countries resembled each other. Men also prefer symmetry in nearly everything, while women care mainly about it in faces."
+       },
+       {
+        "t": "Some women see extra colors",
+        "l": "Up to 12 percent of women may carry a fourth color cone, though few have learned to use it.",
+        "b": "Most people have three cones and see about a million colors. H. L. de Vries hinted in 1948 that mothers and daughters of color-blind men could have four, seeing up to 100 million. Living in a world built for three cones, most never learn to tell the extra shades apart; the painter Concetta Antico did."
+       },
+       {
+        "t": "Match color and layout to who's looking",
+        "k": "join",
+        "l": "Choose color, contrast and symmetry for the actual audience and region, with someone from that region on the team.",
+        "b": "Tastes split by country and sex, and even color vision itself varies. A default palette is someone's preference, not a universal."
+       }
+      ]
+     },
+     {
+      "t": "Aging dulls senses more than minds",
+      "l": "Older users lose near focus, blue vision, hearing and later fine motor control, and they come to doubt memories that still work.",
+      "c": [
+       {
+        "t": "Eyes and ears change first",
+        "l": "After 40 near focus fades and blue grows hard to see, and nearly 100 million people over 65 have hearing problems.",
+        "b": "**Presbyopia** stabilizes around 65; let people enlarge text or use about 16-point type. Don't code meaning with blue or similar colors; keep contrast high. Caption audio and video and give volume control."
+       },
+       {
+        "t": "Fine motor skill holds until the mid-60s",
+        "l": "Tapping and swiping slow down only after about 65, so slowness may be the hand, not the mind.",
+        "b": "Caçola (2013). Space targets apart, make buttons at least 9.6 mm diagonally, and consider voice."
+       },
+       {
+        "t": "Older adults doubt memory they still have",
+        "l": "Older people often remember fine but don't trust it, so they keep using the GPS or recheck their work.",
+        "b": "Dayna Touron found 60- to 75-year-olds clung to the GPS and redid calculations, yet relied on memory when offered a small cash prize. Security questions about third-grade teachers or first streets fail them too: long ago, maybe never known."
+       },
+       {
+        "t": "Slow isn't the same as slow-witted",
+        "k": "join",
+        "l": "Design for older eyes, ears and hands, avoid asking for distant memories, and encourage older users to trust what they know.",
+        "b": "Senses fade, hands slow later, and confidence falls more than memory. Much of the time older users take is a design problem, not a thinking problem."
+       }
+      ]
+     },
+     {
+      "t": "Generations hold different models of technology",
+      "l": "Who uses technology and how they picture it shift by generation, and the youngest users are now toddlers.",
+      "c": [
+       {
+        "t": "\"Going online\" marks an older model",
+        "l": "People over about 55 treat the Internet as a place to go; people under about 34 just look things up.",
+        "b": "Saying \"look it up online\" is like saying \"the electric lamp\". Language that reflects the designer's model feels quaint or confusing to the other group, so test labels across ages."
+       },
+       {
+        "t": "Phones carry everyone's serious tasks",
+        "l": "Across ages people use smartphones for news, health, banking and job hunting, with age gaps mainly in social media, video and music.",
+        "b": "Pew (2014): 62 percent sought health information by phone; lower-income people were four times as likely to apply for jobs that way. All generations use phones for tasks under five minutes and switch to bigger devices for longer ones."
+       },
+       {
+        "t": "The youngest users are toddlers",
+        "l": "More than a third of babies swipe a touch screen before age one, and toddlers learn more when an activity makes them laugh.",
+        "b": "Kabali surveyed a low-income Philadelphia clinic. Esseily found laughing 18-month-olds learned a new action better. Design for two audiences, children and the parents who decide."
+       },
+       {
+        "t": "Don't assume your user is young",
+        "k": "join",
+        "l": "Unless your own data says otherwise, assume people of every age will use the product, while learning each generation's habits.",
+        "b": "58 percent of Americans over 65 used the Internet by 2015, gamers span all ages and are nearly half women, and Generation Z will be about 40 percent of consumers by 2020. Models differ, but nobody is absent."
+       }
+      ]
+     },
+     {
+      "t": "Access is far from universal",
+      "l": "Many people worldwide have basic phones but not smartphones, women often lack online access, and over 645 million have visual or hearing impairments.",
+      "b": "In Africa cell phones reached up to 89 percent of adults, skipping landlines, but smartphones top out around a third. The gender gap in online access averages 25 percent and reaches 45 percent in sub-Saharan Africa. Carousels, for example, are often unreadable by screen readers, so accessibility needs testing with real users and tools."
+     },
+     {
+      "t": "Test with your actual audience",
+      "k": "join",
+      "l": "Because taste, senses, mental models and access all vary, every design assumption should be checked with the real people it's for.",
+      "b": "Color taste, aging bodies, generational models and uneven access each make the designer an unreliable stand-in for the user.",
+      "q": "Be careful of using your aesthetic when making these decisions. You may not be representative of your target audience.",
+      "p": "sec. 9"
+     }
+    ]
+   },
+   {
+    "t": "Creativity is a process anyone can run",
+    "l": "For the designer's own brain, creativity isn't a gift some people have but a sequence of brain states anyone can switch on.",
+    "c": [
+     {
+      "t": "Creativity is a process, not a trait",
+      "l": "Creativity means producing something original and valuable to someone, and it applies to cooking, code and problem solving as much as art.",
+      "b": "Weinschenk, whose PhD research was on the brain's two hemispheres, debunks the \"left-brained versus right-brained\" myth: language sits mostly left, but music and much else use both sides, and the corpus callosum shuttles signals fast. People who say it mean thinking styles, not brain halves.",
+      "q": "Creativity is the process of generating new ideas, possibilities, or alternatives that result in outcomes that are original and of value",
+      "p": "sec. 15"
+     },
+     {
+      "t": "Three brain networks take turns",
+      "l": "Creative work needs focus, then letting go, then a sudden insight, each run by a different large-scale brain network.",
+      "c": [
+       {
+        "t": "Focus first on the right question",
+        "l": "Creativity starts with intense focus by the executive attention network, so the question you set must be the right one.",
+        "e": "A retailer asking \"how do we autoplay our videos?\" should first ask \"why aren't people watching them?\""
+       },
+       {
+        "t": "Step away so the mind can wander",
+        "l": "The default network, active when you daydream, runs simulations and searches memory for alternatives, but only when you stop concentrating.",
+        "b": "Found by accident in brain-scan control conditions (Buckner, 2008). The two networks can't run together, so walk, shower or do dishes. Jerome Singer showed positive constructive daydreaming is normal and creative. Moderate noise (about 70 dB, coffee-shop level) and music you like also help."
+       },
+       {
+        "t": "Sleep sorts and links ideas",
+        "l": "During sleep the brain replays the day, keeps what matters in REM sleep, and connects it with older knowledge.",
+        "b": "Matthew Wilson's sleeping rats re-ran mazes in their brain signals. Jeffrey Ellenbogen puts the creativity boost at 33 percent or more. State the problem an hour or two before bed and keep a pen nearby."
+       },
+       {
+        "t": "The salience network delivers the aha",
+        "l": "A monitoring network compares the wandering mind's options against the problem you set and pushes the best one into awareness.",
+        "b": "You can't force it; you can only set a clear question, step away, and be ready to write the answer down."
+       },
+       {
+        "t": "Focus, let go, catch the answer",
+        "k": "join",
+        "l": "Concentrate on a clear problem, then rest, wander or sleep, and capture the insight when it surfaces.",
+        "b": "Focus sets the target, wandering and sleep generate and connect options, and the salience network picks the winner. Teams should follow the same rhythm."
+       }
+      ]
+     },
+     {
+      "t": "Some constraints free creativity",
+      "l": "People list more white things to eat or drink than white things in general, because a tighter brief gives focus something to grip.",
+      "b": "The exercise comes from Keith Sawyer's *Zig Zag*. Too many constraints stifle, but too few leave the executive attention network with no clear target. Limit colors, sizes, style guides or time."
+     },
+     {
+      "t": "Write ideas before sharing them",
+      "l": "Brainwriting, where people write ideas and pass them along, beats talk-aloud brainstorming, especially with a trained facilitator who joins in.",
+      "b": "Isaksen and Gaulin's review: facilitated brainstorming groups averaged 126.5 unique ideas, facilitated brainwriting 208, individuals alone 58. Spoken first ideas anchor everyone else, and quiet people get drowned out. Even naming a target number of ideas lowered output."
+     },
+     {
+      "t": "Perfectionism stalls creative work",
+      "l": "Perfectionists fear criticism and failure, so they avoid starting, changing and collaborating.",
+      "b": "Brian Sullivan links perfectionism to shame, after Brené Brown. Some schools teach that mistakes help the whole class; Edison called failed filaments 10,000 ways that won't work.",
+      "q": "Turning the idea of failure into an idea of iteration is a great way to generate creative solutions.",
+      "p": "sec. 15"
+     },
+     {
+      "t": "Iterate in cycles of focus and release",
+      "k": "join",
+      "l": "Creative design comes from repeated rounds of a clear constrained question, time away, shared independent ideas, and imperfect tries.",
+      "b": "Anyone can do it; the networks give the rhythm; constraints sharpen focus; brainwriting widens the pool; letting go of perfection lets the cycle repeat. Teams need time and cycles built in."
+     }
+    ]
+   },
+   {
+    "t": "The designer works as a behavioral scientist",
+    "k": "join",
+    "l": "Since people act unconsciously, decide by feeling, move through stories and bodies, and differ widely, designers must study behavior like scientists and choose their influence with care.",
+    "b": "Every part points here. The unconscious and decision research says don't trust self-report; story and emotion research hands designers powerful levers; the body and audience research says test, don't assume; creativity research turns the method on the designer.",
+    "c": [
+     {
+      "t": "Watch behavior, don't trust what people say",
+      "l": "The brain settles a decision up to seven seconds before a person knows it, so interviews tell you sincere stories, not causes.",
+      "b": "Chun Siong Soon's scans predicted choices seconds early, even for abstract choices between word and math tasks. Combined with drifting memories, this means \"how do you decide?\" and \"which would you prefer?\" answers are unreliable. Observe use, and video-record sessions since your own memory drifts too.",
+      "q": "People don’t actually know why they do what they do, or when they actually decided.",
+      "p": "sec. 11"
+     },
+     {
+      "t": "Measure bodies as tools improve",
+      "l": "Pupils widen during a hard decision that goes against habit, and heart rate or skin signals can predict giving, so biometrics will become design tools.",
+      "b": "De Gee (2014) found dilation during, not after, tough choices. Eye trackers already capture it. Weinschenk advises planning now for cheaper biometric equipment."
+     },
+     {
+      "t": "Data often overturns design lore",
+      "l": "Received wisdom like \"nobody uses carousels\" or \"nobody scrolls\" falls apart when you count what people actually do.",
+      "b": "Counting swipes and taps, not just clicks, raised carousel interaction from 23 to 72 percent in Kyle Peatt's data. Chartbeat found 66 percent of time spent below the fold. Long videos become usable with skimmable \"video digests\". Vertical scrolling is fine; horizontal scrolling is not."
+     },
+     {
+      "t": "Influence needs a personal ethical line",
+      "l": "These findings can be used to manipulate, so each designer must decide which levers are fair.",
+      "b": "Homophone priming is the test case: reading \"bye\" near a \"Buy now\" button can nudge purchases, more so under heavy mental load, and nobody notices. Weinschenk, an expert witness in internet fraud cases, says showing a product in its best light is fine, while deceiving, confusing or harming people is not. Homophone priming falls in the middle, so she won't use it.",
+      "q": "Trying to change behavior is trying to change behavior.",
+      "p": "sec. 12"
+     },
+     {
+      "t": "Evidence over opinion, within an ethical line",
+      "k": "join",
+      "l": "Base each design choice on how people really behave, check it with the real audience and their bodies, and decide openly which influences you will not use.",
+      "b": "Observation replaces self-report, biometrics add what words can't, data corrects lore, and ethics limits the power all this gives. Together they define the designer the book's title calls for, one whose creations fit the way people learn, work, think and play."
+     }
+    ]
+   }
+  ]
+ }
+}

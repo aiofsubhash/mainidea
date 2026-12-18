@@ -1,0 +1,649 @@
+{
+ "slug": "introducing-game-theory",
+ "title": "Introducing Game Theory: A Graphic Guide",
+ "author": "Ivan Pastine and Tuvana Pastine, illustrated by Tom Humberstone",
+ "year": "2017",
+ "kind": "book",
+ "themes": [
+  "Science and thinking",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Icon Books 2017 ebook (EPUB). No printed page numbers in the text, so citations give the EPUB section; the whole main text is section 5."
+ },
+ "tree": {
+  "t": "Simple games show when we cooperate or clash",
+  "l": "When your best move depends on what others do, small stripped-down models called games explain why people, firms, nations and animals end up cooperating, fighting, or stuck in outcomes nobody wants.",
+  "b": "Game theory is a toolkit for situations where people are interconnected: what is best for you depends on what others do, or what you expect them to do. Some of these situations reward cooperation, some reward conflict, and many mix both.\n\nThe book's argument runs through a series of small games. Each one isolates a single force: how far people reason about each other, how self-interest can trap a group, how shared beliefs pick one outcome out of many, why being unpredictable can be smart, how the future and the order of moves change incentives, and how hidden information is overcome. Together they show that outcomes come from the structure of the game, so changing the structure changes the outcome.",
+  "q": "Game theory allows us to understand how people act in situations where they are interconnected.",
+  "p": "section 5",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Game theory became a field in the 1940s, but its core questions about cooperation and conflict are as old as human society.",
+    "k": "context",
+    "b": "The authors trace game-like reasoning back to Plato's account of Socrates at the battle of Delium in 424 BC: if each soldier reasons that his own fighting changes nothing, all desert and the army surely loses. Thomas Hobbes's *Leviathan* makes a similar case: without a strong government to enforce promises, each person fears the other will cheat, so cooperation collapses into violence.\n\nThe modern field grew from mathematics and Cold War strategy. Merrill Flood and Melvin Dresher devised the Prisoners' Dilemma in 1950 on a US Air Force project about nuclear strategy, and Albert Tucker gave it its name. John Nash applied the much older idea of equilibrium to games in general.\n\nThe book is a graphic guide by two economists, Ivan and Tuvana Pastine, drawn by Tom Humberstone. It deliberately avoids heavy mathematics and focuses on the central ideas.",
+    "q": "While game theory took hold as a field of study in the 1940s, its central themes of cooperation and conflict are as old as human society.",
+    "p": "section 5"
+   },
+   {
+    "t": "A game is a simplified picture of interdependence",
+    "l": "Game theory turns messy real situations into small models with players, choices and payoffs, then asks what each player will sensibly do.",
+    "c": [
+     {
+      "t": "The subject is strategic interaction",
+      "l": "A situation counts as a game whenever how well you do depends on other people's choices as well as your own.",
+      "b": "The name comes from board games, where your move affects the other player's and vice versa. The jargon is borrowed too: decision makers are **players**, and a decision is a **move**.\n\nBecause the idea is so general, it shows up across fields: firms guessing a rival's prices, politicians reacting to a rival's platform, animals deciding how hard to fight, networked computers competing for bandwidth, people deciding whether to show non-conformist views.",
+      "q": "Game theory is useful whenever there is strategic interaction , whenever how well you do depends on the actions of others as well as your own choices.",
+      "p": "section 5",
+      "e": "A candidate planning to run on healthcare reform has to rethink once a rival announces the same policy first."
+     },
+     {
+      "t": "Good models trade detail for insight",
+      "l": "Real interaction is too complex to analyse fully, so we build simple models that keep just the feature we want to understand.",
+      "c": [
+       {
+        "t": "Noughts and crosses explains chess draws",
+        "l": "A tiny game can explain why expert chess games so often end in a draw.",
+        "b": "Chess has about 10 to the power 40 sensible move sequences, far too many to analyse. Noughts and crosses shares its key features: fixed rules, turns, a limited set of moves, a clear win condition.\n\nChildren win and lose at noughts and crosses until they learn **backward induction**: working out how the opponent would answer each possible move before choosing your own. Once both players reason this way, every game is a draw. That is a simple model of why skilled chess players draw more often.",
+        "q": "Once players learn to reason via backward induction, all noughts & crosses games are likely to end in a draw.",
+        "p": "section 5"
+       },
+       {
+        "t": "There is no one true model",
+        "l": "Building a model is both science and art, and many models of the same situation can each highlight a different aspect.",
+        "b": "A good model must be simple enough to show clearly what motivates each player, yet keep the parts of reality that matter. Choosing which parts matter takes creative insight and judgement, not just mathematics.",
+        "q": "There is not one true model of any situation.",
+        "p": "section 5"
+       },
+       {
+        "t": "A model earns its place by what it reveals",
+        "l": "A model is useful not because it is realistic but because it makes one hidden force clear enough to reason about.",
+        "k": "join",
+        "b": "The chess example shows the payoff of simplifying: a toy game explains a real pattern. The point about many models shows the cost: each model sees only one side of things. Together they set the method of the whole book, which is to use many small games, each lighting up one mechanism.",
+        "q": "A cleverly chosen simple model can help us learn something useful about the complex real-world problem.",
+        "p": "section 5"
+       }
+      ]
+     },
+     {
+      "t": "Payoffs only need to rank outcomes",
+      "l": "The numbers in a game just record which outcomes each player prefers, and they can include caring about other people.",
+      "b": "Payoffs might be money, jail time, data speed, an animal's chance of reproducing (its **fitness**), or plain happiness (**utility**). The exact numbers do not matter, only whether one outcome is better or worse than another for that player.\n\nThis also handles kindness and spite. If a parent wants a child happy, or a divorcing couple wants to hurt each other, those wishes go straight into the payoff. Once everything a player cares about is counted, each player simply tries to get the highest payoff.",
+      "q": "The numbers are simply a convenient way to represent these preferences over outcomes.",
+      "p": "section 5",
+      "e": "A villain who gets 10 million from a bank robbery and values terrorising the city at 2 million has a payoff of 12 million."
+     },
+     {
+      "t": "Nash equilibrium: everyone's best response",
+      "l": "The central prediction of game theory is an outcome where each player is already doing the best they can, given what the others do.",
+      "c": [
+       {
+        "t": "Not knowing the other's move makes it simultaneous",
+        "l": "If players choose without seeing each other's choices, we treat them as moving at the same time, whatever the clock says.",
+        "b": "Two film studios each decide whether to release in October or December. December brings bigger audiences, but if both open the same month they steal viewers from each other.\n\nSuch a game is written as a table called the **strategic form** or **payoff matrix**: one player's choices are the rows, the other's are the columns, and each cell shows both payoffs.",
+        "e": "Rabbit Films and Weasel Studios picking release dates without knowing the rival's plan."
+       },
+       {
+        "t": "Mark each player's best responses",
+        "l": "For every move the rival might make, find your best reply; the cell where both players' best replies meet is the equilibrium.",
+        "b": "Whatever Weasel does, Rabbit does best releasing in December, and the same holds for Weasel. Underlining each player's best reply leaves only one cell with both entries underlined: both release in December.\n\nNash did not invent the idea, which is older, but he applied it to games in general rather than to single examples.",
+        "q": "in equilibrium each rational player chooses his or her best response to the choice of the other player.",
+        "p": "section 5"
+       },
+       {
+        "t": "Equilibrium is regret-free and expectations come true",
+        "l": "In equilibrium nobody wishes they had chosen differently, and what each player expected the other to do is what actually happens.",
+        "b": "Neither studio would gain by switching away from December. And each studio chose December expecting the other to do the same, which it did. That is why a Nash equilibrium is also called a **rational expectations equilibrium**.",
+        "e": "Both studios open in December and neither one wishes it had picked October."
+       },
+       {
+        "t": "A stable prediction of interdependent choices",
+        "l": "Writing the game as a table and finding where best replies meet gives an outcome nobody wants to leave and everyone correctly foresaw.",
+        "k": "join",
+        "b": "Treating hidden choices as simultaneous lets us write the whole game in one table. Marking best responses finds the cell where both players are content. Being regret-free and self-confirming is what makes that cell a believable prediction rather than a guess."
+       }
+      ]
+     },
+     {
+      "t": "Model the incentives, then find the resting point",
+      "l": "The basic method is to strip a situation to players, choices and ranked payoffs, then look for the outcome nobody wants to leave.",
+      "k": "join",
+      "b": "Strategic interaction defines what kind of problem we face. Simple models make it tractable. Payoffs capture what each player wants. Nash equilibrium predicts where things settle. Every later game in the book uses this same recipe, then asks what happens when its assumptions bend."
+     }
+    ]
+   },
+   {
+    "t": "Perfect rationality is a shaky assumption",
+    "l": "Game theory assumes everyone reasons perfectly and knows that everyone else does too, and real people often fall short of that.",
+    "c": [
+     {
+      "t": "Common knowledge of rationality is an endless chain",
+      "l": "It is not enough that we are both rational; I must know you are, know that you know I am, and so on forever.",
+      "b": "**Rationality** means players understand the game and reason about it. **Common knowledge of rationality** adds layer upon layer: I know you are rational, you know I know, I know you know I know, without end. Many predictions depend on this chain, and it is exactly the part most likely to break, especially with many players.",
+      "q": "Common knowledge of rationality requires that we are able to continue this chain of knowledge indefinitely.",
+      "p": "section 5"
+     },
+     {
+      "t": "Winning means guessing what the crowd expects",
+      "l": "In Keynes's beauty contest you win by picking the face others will pick, not the face you find prettiest.",
+      "b": "John Maynard Keynes compared investing to a newspaper contest where readers who pick the most popular face win. You stop asking which face is prettiest and start asking what others will think others will choose. Financial markets work the same way: profit comes from staying one step ahead of the average investor.",
+      "q": "we devote our intelligences to anticipating what average opinion expects the average opinion to be.",
+      "p": "section 5",
+      "e": "Buying a stock you think is overpriced because you expect others to keep buying it."
+     },
+     {
+      "t": "The guessing game: logic says zero, people said 13",
+      "l": "Richard Thaler's newspaper contest showed that perfect logic predicts one answer while real players land far from it.",
+      "c": [
+       {
+        "t": "Eliminate dominated guesses step by step",
+        "l": "If everyone is perfectly rational and knows it, repeatedly ruling out pointless guesses drives the answer all the way to zero.",
+        "b": "In 1997 Financial Times readers picked a whole number from 0 to 100; the winner was closest to two-thirds of the average.\n\nEven if everyone picked 100, two-thirds of the average would be 67, so any guess above 67 is **dominated**: worse than 67 whatever others do. If everyone knows this, nobody guesses above 67, so guesses above 45 are pointless, then above 30, and so on. This **iterative elimination of dominated strategies** ends at zero."
+       },
+       {
+        "t": "Most people stopped one or two steps in",
+        "l": "The most common guesses were 33 and 22, the average was 19, and the winning number was 13.",
+        "b": "Many readers assumed others would guess at random (average 50) and picked 33. Others thought one step further and picked 22. Some even chose 100, which can never be rational.\n\nIf you believe others stop at the first step, stopping at the second is the rational move. Zero only wins when everyone knows that everyone reasons all the way down.",
+        "q": "This suggests that many people reasoned one step and so chose 33.",
+        "p": "section 5"
+       },
+       {
+        "t": "Your best guess depends on how deep others think",
+        "l": "The right answer is not fixed by logic alone but by how many steps of reasoning you expect the others to take.",
+        "k": "join",
+        "b": "The step-by-step elimination shows what perfect, shared reasoning implies. The real entries show where people actually stop. Put together, winning requires modelling other minds as they are, one level deeper than the crowd, not as ideal reasoners."
+       }
+      ]
+     },
+     {
+      "t": "Real minds have bounded rationality",
+      "l": "People reason within limits set by how hard the problem is, how much time they have, and how much the decision matters to them.",
+      "b": "A fully rational person would instantly solve any calculation, however hard. Real behaviour is better described by **bounded rationality**: reasoning limited by the difficulty of the problem, our mental capacity, available time and the stakes. With a thousand strangers, it is also hard to believe that everyone knows everyone is rational.",
+      "q": "The concept of rationality requires unlimited cognitive capabilities.",
+      "p": "section 5"
+     },
+     {
+      "t": "Rational traders can still inflate bubbles",
+      "l": "Prices can soar far above true value even if every trader is rational, because nobody is sure the others are.",
+      "b": "A fund manager may know a stock is overpriced yet buy it, expecting others to push the price higher still so she can sell later. Her buying raises the price today. No one needs to be foolish; it is enough that rationality is not common knowledge.",
+      "q": "The purchase decision would lead to increased prices of the stock today, creating a price bubble even if all traders are rational.",
+      "p": "section 5"
+     },
+     {
+      "t": "Rational members can form an irrational group",
+      "l": "Even when every member has consistent preferences, a group's combined preferences can go round in circles.",
+      "c": [
+       {
+        "t": "Pairwise votes can cycle forever",
+        "l": "A council can prefer a school to a park, a recycling centre to a school, and a park to a recycling centre, all at once.",
+        "b": "Rational individuals have **transitive** preferences: if A beats B and B beats C, then A beats C. Three council members each favour a different use for an empty lot: park, school or recycling centre. Voting honestly two options at a time, the school beats the park 2 to 1, recycling beats the school 2 to 1, and then the park beats recycling 2 to 1.\n\nWhatever the group picks, a majority prefers something else, so the result depends on the order of votes.",
+        "e": "A member whose favourite lost asks to vote again next week in a different order, knowing it will change the winner."
+       },
+       {
+        "t": "Arrow: only a dictator guarantees consistency",
+        "l": "Kenneth Arrow proved that any group not run by a single dictator can sometimes make inconsistent choices.",
+        "b": "Arrow's Impossibility Theorem shows that every system short of autocracy can produce circular group preferences, can reject an option better for everyone, or can let an irrelevant option change the result. These are not flaws of a particular voting rule but of combining preferences at all.",
+        "q": "Attempts to form social judgements by aggregating individual expressed preferences always lead to the possibility of paradox.",
+        "p": "section 5"
+       },
+       {
+        "t": "Group choices depend on procedure, not just preferences",
+        "l": "Because group preferences can cycle, who sets the agenda and the order of votes can decide what a group chooses.",
+        "k": "join",
+        "b": "The voting cycle shows the problem in one committee; Arrow's theorem shows it cannot be designed away. Together they explain why committees and parliaments reopen settled issues and fight over the order of business.",
+        "q": "These problems are inherent in group decision making.",
+        "p": "section 5"
+       }
+      ]
+     },
+     {
+      "t": "Predict well by modelling minds as they are",
+      "l": "Game theory's predictions work best when reasoning is shared and simple, and must be adjusted when minds, crowds or groups fall short.",
+      "k": "join",
+      "b": "The endless chain of knowledge is the ideal. Keynes's contest and the guessing game show that winning depends on how far others actually reason. Bounded rationality explains why they stop. Bubbles show the market cost of missing common knowledge, and Arrow shows that even perfect individuals can add up to an inconsistent group. The tool stays useful, but only alongside a realistic picture of the players."
+     }
+    ]
+   },
+   {
+    "t": "Self-interest can defeat the common good",
+    "l": "Often each player's best move, taken on its own, leaves everyone worse off than if they had cooperated.",
+    "c": [
+     {
+      "t": "In the Prisoners' Dilemma, confessing always pays",
+      "l": "Two suspects each do better by confessing whatever the other does, so both confess and serve far more time than if both kept quiet.",
+      "b": "Alan and Ben are questioned in separate rooms. If both stay silent, each gets 1 year. If both confess, each gets 10. If only one confesses, he walks free and the other gets 15.\n\nFor each prisoner, confessing is a **dominant strategy**: better than silence no matter what the other does. So the equilibrium is both confessing, even though both would prefer mutual silence. Even a promise to stay silent would not help, since confessing still pays.",
+      "q": "The game illustrates the difficulty of acting together for common or mutual benefit given that people pursue self-interest.",
+      "p": "section 5"
+     },
+     {
+      "t": "The same trap appears everywhere",
+      "l": "Once you know the Prisoners' Dilemma, you see it in technology, ecology, war and the kitchen sink.",
+      "c": [
+       {
+        "t": "Routers shout over each other",
+        "l": "Nearby Wi-Fi routers each gain by broadcasting at high power, so both do and both run slower than if both used low power.",
+        "b": "Two routers on the same frequency interfere. At low power both would get 10 Mbps; if only one goes high it wins at the other's expense; both on high get 5 Mbps. High power is dominant, so the equilibrium is slow service.\n\nWhen one administrator controls both routers, settings can force low power, overriding the dilemma.",
+        "q": "Indeed, once one starts viewing the world through this lens, it is difficult not to see a Prisoners’ Dilemma everywhere.",
+        "p": "section 5"
+       },
+       {
+        "t": "Shared resources get overused",
+        "l": "The tragedy of the commons is the same logic: each user takes a little more, and the shared resource suffers.",
+        "b": "William Forster Lloyd described farmers overgrazing common land long before the Prisoners' Dilemma had a name. Economists now call any shared resource a **commons**, whether pasture or wireless bandwidth. The damage may or may not be permanent, but the pull to overuse is the same."
+       },
+       {
+        "t": "Arms races are dilemmas between nations",
+        "l": "The original Prisoners' Dilemma was about the US and USSR, each building nuclear weapons whatever the other did.",
+        "b": "Each country saves money and risk by not building more weapons, but gains position by building. Building is dominant for both, so the equilibrium is a global build-up, though both would be better off without it. If one stopped, the other would keep going to win superpower status.",
+        "q": "A world without nuclear weapons may be a dream, but you cannot base a sure defence on dreams.",
+        "p": "section 5"
+       },
+       {
+        "t": "Free riders leave the dishes and the emissions",
+        "l": "Roommates each hope the other cleans up, and nations each hope others cut carbon, so the mess piles up.",
+        "b": "In the Roommate Game, Alice and Beth both want a clean kitchen but neither likes washing up. Each is happiest when the other does it, so neither does: 10 each instead of 14 each for sharing. This is the **free-rider problem**.\n\nClimate policy is the same game on a world scale. Every country would like others to sign binding emission limits while it stays out, which is why major polluters have been hard to bring into treaties.",
+        "q": "It is always sweet to get a free ride.",
+        "p": "section 5"
+       },
+       {
+        "t": "Any shared benefit invites taking without giving",
+        "l": "Wherever individuals pay the cost of restraint but share its benefits, restraint tends to vanish.",
+        "k": "join",
+        "b": "Routers, pastures, arsenals and dirty dishes look unrelated, but each has the same payoff shape: grabbing helps me and hurts us. That shared shape is why one small game explains them all."
+       }
+      ]
+     },
+     {
+      "t": "Change the payoffs to escape the trap",
+      "l": "If the game's incentives cause the problem, the fix is to change the incentives so cooperating becomes each player's best move.",
+      "c": [
+       {
+        "t": "Guilt can make everyone better off",
+        "l": "A moral cost for shirking, learned at home or school, turns mutual cleaning into the equilibrium.",
+        "b": "If not doing your share costs each roommate 7 in guilt, then cleaning becomes the best reply and both clean, getting 14 each. Since they both cooperate, nobody actually feels guilty. Values that look like a burden end up raising both players' payoffs.",
+        "q": "Alice and Beth can be better off if both have moral values because it allows them to achieve the benefits of cooperation that were unattainable before.",
+        "p": "section 5"
+       },
+       {
+        "t": "Pressure and fines can rewrite national incentives",
+        "l": "Treaties with fines, or political pressure from activists, can make polluting costly for the leaders who choose it.",
+        "b": "A treaty that fines countries for excess emissions changes their payoffs, if they sign. Environmental activism can be seen as an effort to change social norms, raising the political cost to leaders who oppose green policy, much as guilt changed the roommates' payoffs."
+       },
+       {
+        "t": "Good outcomes need rewired incentives",
+        "l": "Cooperation appears when someone, through values, rules or pressure, makes defecting cost more than it gains.",
+        "k": "join",
+        "b": "Guilt works inside people; fines and pressure work from outside; a network administrator works by direct control. All three succeed the same way: they change the numbers in the payoff matrix rather than pleading with players to ignore them."
+       }
+      ]
+     },
+     {
+      "t": "Repetition can sustain cooperation",
+      "l": "When players expect to meet again and again, the threat of future punishment can keep them cooperating today.",
+      "c": [
+       {
+        "t": "Bertrand's puzzle: why do few firms collude?",
+        "l": "Theory says rival firms should undercut each other down to low profits, yet small groups of firms often keep prices high.",
+        "b": "In 1883 Joseph Bertrand showed that firms selling identical goods each gain by undercutting the other, like confessing in the Prisoners' Dilemma. Yet high collusive prices are common enough that most democracies have antitrust laws against them. The answer lies in looking beyond one-shot games to repeated ones."
+       },
+       {
+        "t": "A known final round unravels everything",
+        "l": "If everyone knows when the game ends, nobody cooperates in the last round, so nobody cooperates in any round.",
+        "b": "In the last round there is no future to protect, so it is just a one-shot dilemma: no cooperation. Knowing that, the second-to-last round is also one-shot, and so on back to the start. This is backward induction again.",
+        "q": "Backward induction unravels the game from the last round.",
+        "p": "section 5",
+        "e": "Roommates who know they split up when college ends in May never get round to sharing the dishes."
+       },
+       {
+        "t": "Without a last round, punishment threats work",
+        "l": "In a game with no known end, a strategy of cooperating until betrayed, then punishing forever, can keep both sides honest.",
+        "b": "Robert Aumann studied games repeated forever, where there is no last round for backward induction to start from. Under the **grim strategy**, a player cooperates at first and keeps cooperating as long as the other always has; one defection triggers permanent defection.\n\nIf both play this way, cheating today wins a one-time gain but loses all future cooperation, so cooperation can be an equilibrium."
+       },
+       {
+        "t": "Cooperation needs patience and a believable threat",
+        "l": "Players must value the future enough to resist a quick gain, and the punishment must be one they would really carry out.",
+        "b": "An impatient player, say a firm that needs cash now, will grab today's gain despite later punishment, and a rival who sees this will not cooperate either.\n\nPunishment also hurts the punisher, so after a breakdown both sides are tempted to **renegotiate** and start colluding again. If players expect quick renegotiation, the threat loses its force and collusion never starts. If renegotiation is slow, the threat holds."
+       },
+       {
+        "t": "People cooperate until the end comes into view",
+        "l": "Even without a fixed end, a good chance of another round sustains cooperation, and in experiments it breaks down as time runs out.",
+        "b": "If the end date is uncertain but another round is likely, defections can still be punished, so cooperation holds. If the game may well end soon, players grab what they can.\n\nReinhard Selten ran repeated Prisoners' Dilemma experiments for real money with a time limit. Players cooperated for long stretches and began defecting just before the end, broadly as the theory predicts.",
+        "q": "Typical behaviour of experienced subjects involves cooperation until shortly before the end of the game.",
+        "p": "section 5",
+        "e": "A sales manager who expects to lose her job next year floods the market this year, since she won't be around for the price war."
+       },
+       {
+        "t": "The shadow of the future makes cooperation pay",
+        "l": "Cooperation survives when an open, valued, credibly policed future outweighs the gain from cheating now.",
+        "k": "join",
+        "b": "Bertrand's puzzle poses the question. The unravelling result shows that a known end kills cooperation. The infinite game shows that an open future can save it. Patience, credible punishment and a likely next round are the conditions, and Selten's experiment shows real people follow them."
+       }
+      ]
+     },
+     {
+      "t": "Cooperation must be made to pay",
+      "l": "Left alone, self-interest often wrecks shared gains, but changed incentives or a long shared future can make cooperating the selfish choice.",
+      "k": "join",
+      "b": "The Prisoners' Dilemma shows the trap, and its many versions show how common it is. Changing payoffs through values, fines or control is one escape. Repetition is the other: the future itself becomes the payoff that cheating would forfeit. In both cases cooperation wins not by overriding self-interest but by being aligned with it."
+     }
+    ]
+   },
+   {
+    "t": "When many outcomes are stable, beliefs choose",
+    "l": "Many games have several equilibria, and which one happens depends on what everyone expects everyone else to do.",
+    "c": [
+     {
+      "t": "Two good outcomes can still end in failure",
+      "l": "In the Battle of the Sexes, a couple wants to be together but prefers different events, and without talking they may miss each other.",
+      "b": "Amy prefers dancing and Bob prefers football, but both would rather be together than alone. With the phones down, both going to football is an equilibrium, and so is both going dancing.\n\nNash equilibrium alone cannot say which will happen. If their expectations do not match, each goes where they think the other will be and they spend the evening apart, a **coordination failure**. Thomas Schelling made this problem of choosing between equilibria central to social science.",
+      "q": "The existence of multiple equilibria is a pervasive fact of life that needs to be appreciated and understood, not ignored.",
+      "p": "section 5",
+      "e": "Arriving on time and arriving half an hour late are both equilibria for a meeting, if everyone does the same."
+     },
+     {
+      "t": "Norms and history create focal points",
+      "l": "A social habit, like 'we usually do what Bob wants', tells everyone which equilibrium to expect.",
+      "b": "If Bob usually gets his way, both expect football, both go, and even Amy is better off than being alone. The authors note this gives an unsettling insight: even an unfair norm such as male dominance offers a coordination benefit, which may be one reason fairer arrangements are hard to reach.\n\nWhen history or setting points everyone toward one equilibrium, playing it is the rational response. This is the **focal-point effect**."
+     },
+     {
+      "t": "Shared signals coordinate expectations",
+      "l": "Without a norm, any observation both players share, like an advert both hear, can point them to the same choice.",
+      "b": "A dance studio that advertises on the radio station Amy and Bob both listen to gives them a **coordination device**. Each can reason that the other heard it too, and that the studio advertises precisely because listeners use ads to coordinate. So both head for the dance class.",
+      "e": "A radio ad saying 'come dancing tonight' heard by both partners during the day."
+     },
+     {
+      "t": "Bank runs are self-fulfilling",
+      "l": "A sound bank collapses if everyone expects everyone else to withdraw, because the expectation itself causes the run.",
+      "c": [
+       {
+        "t": "Every bank can be run",
+        "l": "Banks lend out most deposits, so no bank can pay everyone at once, however healthy it is.",
+        "b": "Lending deposits to homebuyers and businesses is useful for everyone, but the money is tied up until loans are repaid. So there are two equilibria: depositors who expect others to stay calm wait for their interest; depositors who expect a run rush to withdraw first.",
+        "q": "The belief that there will be a bank run is a self-fulfilling expectation: the expectation itself causes the bank run.",
+        "p": "section 5"
+       },
+       {
+        "t": "Safety nets remove the reason to rush",
+        "l": "Central banks as lenders of last resort, and deposit insurance, mean you get your money even if others panic.",
+        "b": "A central bank stands ready to lend to a bank facing an expectation-driven run. Deposit insurance guarantees small savers their money. Then there is less reason to join a run even if you expect one. But savers may still fear a delay before insurance pays out, so runs are not fully avoidable."
+       },
+       {
+        "t": "Reassurance can backfire",
+        "l": "A public promise that a bank is safe can be read as a sign of trouble and trigger the very run it meant to stop.",
+        "b": "In 2007 Northern Rock became the first UK bank in 150 years to suffer a run, during Mervyn King's time as Governor of the Bank of England. Depositors reasoned that the Bank would not announce support unless something was wrong.",
+        "q": "Even positive statements or actions by bankers or policymakers can backfire if people take them as a sign of weakness.",
+        "p": "section 5"
+       },
+       {
+        "t": "Banking rests on what depositors believe",
+        "l": "Since calm and panic are both stable, a bank's survival depends on managing expectations, not just on its accounts.",
+        "k": "join",
+        "b": "The structure of banking creates both equilibria. Safety nets push beliefs toward calm. But because announcements themselves shape beliefs, even helpful moves can tip things toward panic. Every policy is also a message."
+       }
+      ]
+     },
+     {
+      "t": "Culture and history shape rational choices",
+      "l": "When several outcomes are stable, the one we land on is chosen by shared expectations, which come from norms, signals and history.",
+      "k": "join",
+      "b": "The Battle of the Sexes shows why equilibrium alone cannot predict. Norms and coordination devices show how expectations get aligned. Bank runs show the stakes: the same economy can settle into prosperity or panic depending on belief. Rational behaviour is therefore not separate from culture; culture tells rational people what to expect.",
+      "q": "This focal-point effect means that culture and history can affect our rational behaviour.",
+      "p": "section 5"
+     }
+    ]
+   },
+   {
+    "t": "Being unpredictable can be rational",
+    "l": "In some games the only stable behaviour is to mix your choices at random, so others cannot exploit you.",
+    "c": [
+     {
+      "t": "Rock-paper-scissors has only a random equilibrium",
+      "l": "Any predictable pattern in rock-paper-scissors gets exploited, so the only equilibrium is choosing each option a third of the time.",
+      "b": "Rock-paper-scissors is a **zero-sum game**: one player's win is the other's loss. It has no **pure-strategy** equilibrium, where players pick one option for sure. It has a **mixed-strategy** equilibrium, where players randomise.\n\nNot just any randomising will do. If Jack plays rock 80% of the time, Susan should always play paper. The mix must itself be a best reply. Only equal thirds leave the opponent nothing to exploit.",
+      "q": "If a player is predictable, the other player will exploit that and win.",
+      "p": "section 5"
+     },
+     {
+      "t": "Indifference pins down the odds",
+      "l": "You only randomise when both options pay the same on average, so the equilibrium odds are the ones that make your rival indifferent.",
+      "b": "In shrinking Smallville, two grocers, Kalemart and Carrotco, each lose money if both stay but profit as the only store. Exiting pays zero for sure.\n\nCarrotco is willing to mix only if staying is worth zero on average to it. That happens when Kalemart stays with probability 2/3. Likewise Kalemart is indifferent only if Carrotco stays with probability 4/5. Each player's odds are set by the other's payoffs, not its own.",
+      "q": "a business randomizes between “stay” and “exit” only if it is indifferent between these actions.",
+      "p": "section 5"
+     },
+     {
+      "t": "Mixed play lets disasters happen in equilibrium",
+      "l": "When each side wants to be the one who holds out, random play means both sometimes hold out and both lose.",
+      "b": "In the **Chicken Game** two drivers speed at each other; each prefers the other to swerve. The pure equilibria have one swerving, so no crash. Only the mixed equilibrium allows the head-on collision that makes the game thrilling.\n\nIn Smallville, both stores stay and lose money with probability 2/3 times 4/5, which is 8/15. If firms can keep fighting round after round, it becomes a **war of attrition**, where losses pile up.",
+      "q": "Long and damaging fights can occur in these types of games even when the prize may be small in relation to the accumulated costs.",
+      "p": "section 5"
+     },
+     {
+      "t": "Surprise is built into speculative attacks",
+      "l": "Currency speculators must strike at unpredictable times, or the central bank would devalue first and spoil their profit.",
+      "b": "On Black Wednesday, 16 September 1992, speculators sold pounds massively; the Bank of England spent billions defending the currency, then let it fall over 10% the next day. George Soros became 'the man who broke the Bank of England'.\n\nWhy not devalue a day early? Because the attack's timing was random. The game has only a mixed equilibrium, so the bank cannot know the date.",
+      "q": "The element of surprise is in the very nature of speculative attacks.",
+      "p": "section 5"
+     },
+     {
+      "t": "Randomness need not mean flipping coins",
+      "l": "Critics doubt people really randomise, but mixed equilibria still make sense as uncertainty about others or as shares of a population.",
+      "c": [
+       {
+        "t": "Critics: do people really roll dice?",
+        "l": "Skeptics ask why anyone would randomise, and why they would choose exactly the odds that leave the rival indifferent.",
+        "b": "Supporters reply that many games, like rock-paper-scissors or currency attacks, have no other equilibrium, and that mixed equilibria capture the real uncertainty in games like Chicken. But the puzzle of motive remains, since in equilibrium players are indifferent among their options."
+       },
+       {
+        "t": "Purification: others' uncertainty looks like chance",
+        "l": "John Harsanyi showed that players choosing firmly, but slightly uncertain about each other's payoffs, look exactly as if they randomise.",
+        "b": "Sam takes the train if his bag is heavy and the bus if not. He is not randomising, but a friend who cannot see the bag sees a coin toss. Harsanyi proved that with tiny uncertainty about payoffs, the chances others assign match the mixed equilibrium exactly.",
+        "q": "This means that the mixed-strategy Nash equilibrium is relevant even if you don’t believe that it is human nature to randomize when making decisions.",
+        "p": "section 5"
+       },
+       {
+        "t": "Population shares: some always comply, some always evade",
+        "l": "In tax evasion, the mixed odds can describe what fraction of citizens cheat, while the tax office cannot tell who.",
+        "b": "Audits are expensive and useless if the taxpayer complies. If audits were certain, everyone would comply, so audits would be pointless; if there were none, everyone would evade, so audits would pay. No pure equilibrium exists.\n\nWith many citizens, each can play a fixed strategy; the mixed probabilities then give the share of evaders. The tax office knows the share, not the individuals, so honest people sometimes get audited too."
+       },
+       {
+        "t": "Mixed equilibria survive without dice",
+        "l": "Whether as hidden information or as population shares, the mixed equilibrium describes real patterns even if nobody literally randomises.",
+        "k": "join",
+        "b": "The critics' objection targets only the literal reading. Purification reinterprets the odds as one player's uncertainty about another; the tax example reinterprets them as shares of a crowd. Both keep the predictions while dropping the dice."
+       }
+      ]
+     },
+     {
+      "t": "Evolution finds the same mix without thought",
+      "l": "Animals programmed by genes or culture, not reasoning, end up in the same balance that rational randomising would produce.",
+      "c": [
+       {
+        "t": "The Hawk-Dove game models fights over prizes",
+        "l": "Hawks fight for a prize and risk injury; doves only posture and back down, and payoffs are survival and reproduction.",
+        "b": "Evolutionary game theory, developed by John Maynard Smith and George Price, asks not what individuals choose but which programmed behaviours survive. Payoffs are **evolutionary fitness**.\n\nIn the model a prize is worth 20. A hawk beats a dove and takes it all. Two doves split it on average. Two hawks fight; each wins half the time and the loser pays an injury cost C."
+       },
+       {
+        "t": "Cheap fights breed a species of hawks",
+        "l": "When fighting costs less than the prize, hawks always do better, so the whole species turns aggressive, even though all doves would fare better.",
+        "b": "With C of 8, a hawk beats a dove's payoff against either type, so selection drives doves out. An all-hawk population gets 6 each, while an all-dove population would get 10 each. Individual advantage beats group advantage, just as in the Prisoners' Dilemma.\n\nPhysical traits can follow the same logic. Cope's Rule says species tend to grow larger over time, which can help individuals win mates while making the species less efficient, until a leaner rival species pushes it out.",
+        "q": "Evolutionary forces do not necessarily lead to the best outcome for a species.",
+        "p": "section 5"
+       },
+       {
+        "t": "Costly fights settle into a stable mix",
+        "l": "When fighting costs more than the prize, hawks and doves coexist at a fixed ratio that evolution restores after disturbances.",
+        "b": "With C of 24, hawks thrive while rare (they mostly meet doves) but suffer when common (they mostly fight each other). The two types do equally well when 5 in 6 are hawks, so the population drifts to that ratio.\n\nThis is an **evolutionarily stable equilibrium**: add a few animals of another type and evolution brings the ratio back. Some games have several such equilibria, so a large shock can shift the population to another; some have none, and type shares cycle forever.",
+        "q": "But whenever the cost of conflict is higher than the value of the prize, evolutionary forces will drive the population to a point where both hawks and doves coexist.",
+        "p": "section 5"
+       },
+       {
+        "t": "Genes and reasoners solve the same equation",
+        "l": "The stable hawk share equals the odds rational players would mix with, because both require hawk and dove to pay the same.",
+        "k": "join",
+        "b": "Rational players mix only when indifferent; populations stop shifting only when both types are equally fit. That is one equation, so the stable 5/6 matches the mixed equilibrium. Like the tax example, the result reads as population shares. Evolutionary stability also helps choose among equilibria, ruling out those that small changes would destroy."
+       }
+      ]
+     },
+     {
+      "t": "Unpredictability is a stable strategy, not noise",
+      "l": "Mixed equilibria explain surprise attacks, costly stand-offs and mixed populations as steady features of strategic life.",
+      "k": "join",
+      "b": "Rock-paper-scissors shows why randomness can be forced on players, and indifference shows how the odds are set. Chicken and the Exit Game show that this lets disasters happen in equilibrium; currency attacks show surprise in practice. The reinterpretations and the evolutionary version show it holds even when nobody deliberately rolls dice, because what matters is others' uncertainty or a population's balance."
+     }
+    ]
+   },
+   {
+    "t": "Timing and hidden knowledge reshape the game",
+    "l": "Who moves first, and who knows what, change outcomes, and in both cases the key question is what others can believe.",
+    "c": [
+     {
+      "t": "In ordered moves, threats must be believable",
+      "l": "When players move in turn, only threats and promises a player would actually carry out shape what others do.",
+      "c": [
+       {
+        "t": "Game trees are solved from the end",
+        "l": "When players see earlier moves, we draw the game as a tree and work backward from the last decision.",
+        "b": "In a **sequential-move game** later players observe earlier choices. The **extensive form**, or **game tree**, shows the order of choices with **decision nodes** where a player decides.\n\nIn a dynamic Battle of the Sexes, Amy leaves work first, goes to an event and phones Bob. She reasons: if I go dancing, Bob prefers joining me to being alone, so he'll come. So she goes dancing and wins her favourite. Here moving first is an advantage, though in other games early commitment hurts.",
+        "e": "An entrepreneur who opens two coffee shops on a corner to scare off future rivals."
+       },
+       {
+        "t": "Subgame perfection discards empty threats",
+        "l": "An equilibrium that relies on a threat the player would not carry out when the moment came is thrown out.",
+        "b": "Bob could declare he'll go to football no matter what. If Amy believed it, she'd go to football too, and that is technically an equilibrium. But if Amy phoned from the dance class, Bob's best move would be to join her, so the threat is not credible.\n\nA **subgame-perfect equilibrium** requires best replies at every point in the tree. Players look forward and hold no grudges or goodwill for past moves.",
+        "q": "Subgame perfection discards Nash equilibria that depend on players making non-credible threats and non-credible promises.",
+        "p": "section 5"
+       },
+       {
+        "t": "Good loans die when promises are not credible",
+        "l": "A bank refuses a profitable safe project because it knows the borrower would switch to a risky one once she had the money.",
+        "b": "A borrower could invest in a safe project (good for both) or a risky one (better for her, a likely loss for the bank). The bank cannot monitor her. She may sincerely promise the safe project, but once funded, the risky one pays her more. Foreseeing this, the bank says no and both get nothing.\n\nThis is the **time-inconsistency problem**: a plan that is best beforehand is no longer best later.",
+        "q": "This is called the time-inconsistency problem : the decision maker does not find it optimal to follow the original action plan.",
+        "p": "section 5"
+       },
+       {
+        "t": "Collateral and group lending make promises credible",
+        "l": "Pledging something you would hate to lose, or tying your loan to your neighbours', makes sticking to the safe plan your best move.",
+        "b": "Collateral like a family home is a **commitment device**: it may be worth little to the bank after legal costs, but losing it would hurt the borrower so much that she picks the safe project.\n\nThe poor have no collateral, so they are shut out and the rich get richer. Muhammad Yunus, who won the 2006 Nobel Peace Prize, founded the Grameen Bank to lend to linked groups: if one fails to repay, the others lose future credit, so they keep each other on safe projects.",
+        "q": "You cannot create the bank of the poor with the same architecture as the bank of the rich.",
+        "p": "section 5"
+       },
+       {
+        "t": "Deterrence needs someone willing to retaliate",
+        "l": "Nuclear deterrence works only if retaliation is credible, so states hand the decision to those likely to strike back.",
+        "b": "Mutually assured destruction says any attack meets overwhelming retaliation. But once missiles are in the air, retaliation saves nothing, and a leader with moral scruples might not strike back. Then the threat is not credible and a first strike looks tempting.\n\nTwo fixes are used in practice: **delegation** to someone driven by revenge or duty, and **proliferation**, giving many people the power to retaliate so at least one will. Films imagine a third, an automatic Doomsday Device, but such a device only deters if publicised.",
+        "q": "As soon as it needs to be used, it has already failed its purpose.",
+        "p": "section 5"
+       },
+       {
+        "t": "Commitment turns weak promises into power",
+        "l": "Because rational opponents ignore what you would not really do, binding your own future hands is often your strongest move.",
+        "k": "join",
+        "b": "Working backward reveals what each player would really do later. Subgame perfection discards anything else. The loan shows the cost of being unable to commit; collateral and group lending show the cure. Deterrence shows the same logic with the highest stakes: delegation and proliferation are commitment devices for revenge."
+       }
+      ]
+     },
+     {
+      "t": "Hidden information distorts markets",
+      "l": "When one side knows more than the other, good deals fail unless the informed side can prove what it knows.",
+      "c": [
+       {
+        "t": "Asymmetric information kills good deals",
+        "l": "If a buyer cannot tell a good car from a bad one, she won't pay a good car's price, and good cars leave the market.",
+        "b": "Players may have **incomplete information** (not knowing others' payoffs or character) or **imperfect information** (not seeing past moves). The sharpest case is **asymmetric information**: one side knows more. Akerlof, Spence and Stiglitz shared the 2001 Nobel Prize for studying it.\n\nWe often model this as the other player having a hidden **type**, such as reliable or unreliable.",
+        "e": "A seller would happily take 6,000 for her reliable car, the buyer would pay 6,000 if sure, but uncertainty caps the offer at 2,000, so the car stays home."
+       },
+       {
+        "t": "Hidden effort helps explain unemployment",
+        "l": "Firms pay above the going wage so workers fear losing their jobs, and those high wages leave some people jobless.",
+        "b": "Why don't wages fall until everyone who wants work has it? Carl Shapiro and Joseph Stiglitz pointed to **hidden action**: managers cannot fully see whether workers slack off. If another job is easy to find, getting fired costs little, so shirking pays.\n\nTo give workers something to lose, firms pay **efficiency wages** above the market rate. When all firms do this, more people want jobs than there are jobs, and unemployment itself becomes the discipline.",
+        "q": "To induce its workers not to shirk the firm attempts to pay more than the “going wage”.",
+        "p": "section 5"
+       },
+       {
+        "t": "Costly signals separate good from bad",
+        "l": "Since anyone can claim quality, only actions that a low-quality type could not afford can prove it.",
+        "c": [
+         {
+          "t": "Warranties prove reliability",
+          "l": "Only a firm whose products rarely break can afford a long warranty, so offering one signals quality.",
+          "b": "Every maker claims its product is great, so claims are worthless. A firm with unreliable TVs would drown in repair costs under a long warranty, so it won't offer one. Each type chooses differently, a **separating equilibrium**, and buyers learn the type from the choice, even if they never use the warranty.",
+          "q": "So, direct statements by the firm have no value.",
+          "p": "section 5"
+         },
+         {
+          "t": "Big ad budgets signal repeat-worthy products",
+          "l": "Heavy advertising only pays for products good enough that new customers come back, so lavish ads hint at quality.",
+          "b": "For goods bought again and again, like shampoo, advertising costs the same whatever the quality. A bad product wins only one-off sales from people who try it once; a good one turns them into repeat buyers. So only a high-quality firm profits from a big campaign, and buyers can infer quality from the spending.",
+          "e": "Thinking 'if they're spending this much on ads, it must be worth the hype'."
+         },
+         {
+          "t": "Demanding rituals reveal true believers",
+          "l": "Hard religious practices keep out people who only want the material perks of belonging.",
+          "b": "Gilat Levy and Ronny Razin argue that religious communities cooperate more among members, which gives a material benefit that non-believers might fake belief to get. Costly rituals such as distinctive dress, public prayer and dietary rules are worth it only to those who also value the spiritual side, so they screen out pretenders.",
+          "q": "Ritual can signal to community members that a person is a true believer.",
+          "p": "section 5"
+         },
+         {
+          "t": "A signal works only if fakers cannot afford it",
+          "l": "Warranties, ads and rituals all convince because they cost a pretender more than they would gain.",
+          "k": "join",
+          "b": "Each signal has the same structure: the action is cheap or worthwhile for the genuine type and too costly for the fake. That difference in cost, not the message itself, carries the information.",
+          "q": "For this to work, the signal must be some observable action that a high-quality firm can take but that would not be worthwhile for a low-quality firm.",
+          "p": "section 5"
+         }
+        ]
+       },
+       {
+        "t": "Trust comes from actions that cost something",
+        "l": "When information is hidden, markets work only once the informed side takes a costly step that proves its type.",
+        "k": "join",
+        "b": "Asymmetric information shows how good deals collapse. Efficiency wages show a costly workaround that reshapes a whole labour market. Signals show the general cure: let the informed side reveal its type through what it is willing to pay for."
+       }
+      ]
+     },
+     {
+      "t": "Words matter only when backed by costs",
+      "l": "Threats, promises and claims change behaviour only when carrying them out, or faking them, is costly in the right way.",
+      "k": "join",
+      "b": "In sequential games, a threat counts only if the player would really follow through, which commitment devices ensure. In information games, a claim counts only if a pretender could not afford to make it, which costly signals ensure. Both branches reach the same rule: credibility is built from costs, not from words."
+     }
+    ]
+   },
+   {
+    "t": "Change the game, and you change the outcome",
+    "l": "Since outcomes come from incentives, beliefs, timing and information, better outcomes come from redesigning those, not from wishing players were different.",
+    "k": "join",
+    "b": "Each part of the book adds a piece. Models give the method. Limits on rationality say how far to trust predictions. The Prisoners' Dilemma shows stable outcomes can be bad for all, and payoffs or repetition can fix them. Multiple equilibria show beliefs choose outcomes. Mixed strategies and evolution show unpredictability and diversity can be stable. Timing and information show that credibility rests on costs. Together they turn game theory into a way of seeing which part of a situation to change.",
+    "c": [
+     {
+      "t": "Stable outcomes can be bad for everyone",
+      "l": "An equilibrium can be one where someone could be made better off without hurting anyone, and still nobody moves.",
+      "b": "An outcome is **Pareto efficient**, after Vilfredo Pareto, if no one can be made better off without someone being worse off. Some equilibria pass this test, like the film studios both choosing December. Many fail it: both prisoners confessing, routers on high power, an all-hawk species, a bank refusing a good loan. Equilibrium means stable, not good.",
+      "q": "An outcome is Pareto efficient if there is no other potential outcome where somebody is better off and nobody is worse off.",
+      "p": "section 5"
+     },
+     {
+      "t": "Five levers reshape any interaction",
+      "l": "You can change the payoffs, the shared beliefs, the length of the future, the ability to commit, or the information on show.",
+      "b": "The book's examples fall under a few levers:\n\n- **Payoffs**: guilt, fines and political pressure make cooperation pay.\n- **Beliefs**: norms, ads and deposit insurance steer which equilibrium happens.\n- **The future**: an open-ended relationship lets punishment sustain cooperation.\n- **Commitment**: collateral, group loans and delegated retaliation make promises and threats credible.\n- **Information**: warranties, ads and rituals let hidden types reveal themselves.",
+      "e": "A central bank stops runs not by making banks richer but by changing what depositors expect."
+     },
+     {
+      "t": "A small toolkit already goes far",
+      "l": "You don't need advanced mathematics to use game theory; the basic tools here answer real questions, and calculus handles continuous choices.",
+      "b": "With these tools you can ask new questions: if global warming makes resources scarcer, will a species grow more aggressive? Does a higher exchange rate invite speculative attacks? If tax rates rise, how does your chance of audit change?\n\nReal choices are often amounts, like how much to advertise, rather than yes or no. The logic is the same; calculus just finds the peak where the slope is zero. Robert Gibbons's *A Primer in Game Theory* is the suggested next step.",
+      "q": "you do not need every tool in the game theory toolbox in order to gain useful insights into new situations with opportunities for cooperation or conflict.",
+      "p": "section 5"
+     },
+     {
+      "t": "See every interaction as a structure you can redesign",
+      "l": "Game theory's deepest lesson is that conflict and failed cooperation are usually built into the situation, so they can be rebuilt.",
+      "k": "join",
+      "b": "Inefficient equilibria show what goes wrong; the levers show what can be adjusted; the compact toolkit shows anyone can do the analysis. Put together, they turn complaints like 'people are selfish' or 'markets are irrational' into a practical question: which payoff, belief, horizon, commitment or signal would make the better outcome the stable one?"
+     }
+    ]
+   }
+  ]
+ }
+}

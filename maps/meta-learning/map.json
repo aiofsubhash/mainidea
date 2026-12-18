@@ -1,0 +1,618 @@
+{
+ "slug": "meta-learning",
+ "title": "Meta Learning: How to Learn Deep Learning and Thrive in the Digital World",
+ "author": "Radek Osmulski",
+ "year": "2021",
+ "kind": "book",
+ "themes": [
+  "Learning and memory",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Self-published PDF edition. Page numbers are the printed page numbers (PDF index minus 3)."
+ },
+ "tree": {
+  "t": "Practice in public, persistently, and you learn fast",
+  "l": "You learn a hard field like deep learning fastest by doing real work, sharing it, guarding your focus, and keeping at it for years.",
+  "b": "Osmulski taught himself deep learning with no degree and little time. He argues that his talent did not change. What changed was how he learned.\n\nThe book's lessons fit together. Put practice before theory. Build a light, broad base of skills. Treat machine learning as a careful step by step process. Protect your attention and energy. Do your learning where others can see it. Holding all of this together is persistence, because learning compounds over years.",
+  "q": "In this book, I share the life-changing ideas I picked up along the way. They will allow you to learn faster and to accomplish more in a shorter period of time.",
+  "p": 4,
+  "c": [
+   {
+    "t": "From bored manager to deep learning researcher",
+    "l": "The author went from a dull corporate job and no coding skills in 2012 to winning a Kaggle competition and working at the frontier of AI.",
+    "k": "context",
+    "b": "In 2012 Osmulski could not program and had no college degree. He worked a corporate job that treated people as \"resources\". He found MOOCs, which are free online courses, and started learning to code just before his first daughter was born.\n\nFor years he moved slowly. He studied math for months and made little progress, and he took a detour into web development. Then he found the fast.ai courses. In 2018 he won a Kaggle computer vision competition. He went on to work for the health startup Curai and then the Earth Species Project, which tries to decode animal communication.\n\nHe says the book is a record of beliefs he once held and how experience changed them.",
+    "q": "Each chapter describes an idea or set of ideas that I held earlier and how they changed with experience.",
+    "p": 33
+   },
+   {
+    "t": "Practice leads, theory follows",
+    "l": "You understand a field by working on real problems and pulling in theory when those problems call for it, not by mastering theory first.",
+    "b": "This is the book's central correction. Osmulski once believed that real understanding came from studying theory, so he studied theory and fell behind. He does not dismiss theory. He moves it to second place, as something you learn in service of practice.",
+    "q": "You cannot achieve proficiency in a field, no matter how theoretical it seems, without making practice your highlight.",
+    "p": 21,
+    "c": [
+     {
+      "t": "Discovery usually comes before explanation",
+      "l": "Most inventions, even in mathematical fields like deep learning, were found by experimenting, and the theory came later.",
+      "b": "Mendeleev's periodic table, which predicted missing elements, is famous because theory-first discovery is so rare.\n\nDeep learning shows the usual pattern:\n- **Batch Normalization** made training up to 14 times faster. Its authors explained it with a theory (\"covariate shift\") that later turned out to be incomplete. The fuller explanation came years later.\n- **ULMFiT** introduced techniques like discriminative learning rates that came from intuition and experiment, with no theory beforehand.\n- **Geoffrey Hinton** drew ideas from physics, optimization and biology, but always pushed forward by experimenting.",
+      "q": "Overwhelmingly, theory follows practice.",
+      "p": 15,
+      "e": "Ian Goodfellow heard friends puzzle over how to make computers generate images. He went home, coded his idea overnight, and by morning generative adversarial networks worked."
+     },
+     {
+      "t": "Theory without a target is a random walk",
+      "l": "Studying math with no concrete problem pulls you deeper and deeper into prerequisites without bringing you closer to your goal.",
+      "b": "Online advice told Osmulski to learn calculus, linear algebra and probability. Calculus proofs led him to real analysis, and real analysis led him to set theory. He could derive backpropagation through a convolutional network in his sleep.\n\nThen he tried a Kaggle competition and was lost. He had only ever used tidy toy datasets. He could not load messy real data, and he could barely follow the forum talk.",
+      "q": "How much faster would I have progressed had I taken this approach as opposed to taking a random walk through various fields of mathematics?",
+      "p": 20
+     },
+     {
+      "t": "Only practice shows what you got wrong",
+      "l": "Training real models gives you feedback, and without it you can't tell whether what you think you understand is actually correct.",
+      "b": "Reading papers can make you feel your understanding growing. Without applying it, though, you have no feedback loop and no way to find your blind spots. Running a model is a test that your own confidence cannot fake.",
+      "q": "This feedback is essential, as without it we have no way of knowing whether our recently gained understanding is, indeed, correct.",
+      "p": 19
+     },
+     {
+      "t": "Let the problem choose the theory",
+      "l": "Start with a real dataset, and learn whichever theory the next obstacle in front of you requires.",
+      "b": "Pick a small dataset that has benchmarks, train a basic model, and see where it falls short. Each weakness points to something to study, such as a better architecture or a better way to optimize training. When you move to a new setting, new problems appear, such as unbalanced classes or noisy labels, and you learn those next.\n\nOn the way you also practice running experiments and collect results you can show to future collaborators.",
+      "e": "On Imagenette, a clean ten-class slice of ImageNet, you might decide the architecture is the bottleneck, so you read up on residual connections and try them."
+     },
+     {
+      "t": "Professions are learned from practitioners",
+      "l": "Like blacksmithing, a craft lives in the know-how of people who do it, not in the textbook science behind it.",
+      "b": "Imagine blacksmiths acting the way deep learning culture sometimes does: treating metallurgy as a badge of honor and looking down on anyone weaker at it. Knowing how metals behave does little for you when someone hands you a hammer. What matters is the know-how a senior colleague could pass on in a day: which tool to use, what to watch for, how to grip.\n\nMetallurgy may help you reach the artisan level, but only when combined with lots of practice.",
+      "q": "What makes you a good blacksmith are all the things a more senior colleague could explain to you in the course of a day.",
+      "p": 53
+     },
+     {
+      "t": "Spend most of your time doing",
+      "l": "Aim for roughly 80 percent doing and 20 percent reading theory, and count both as real learning.",
+      "k": "join",
+      "b": "Each sibling points here:\n- History shows that discovery comes from doing.\n- The author's math detour shows the cost of the opposite approach.\n- Feedback is what keeps understanding honest.\n- Letting the problem choose the theory tells you which reading is worth doing.\n- The blacksmith shows where professional skill actually lives.\n\nThe regret fast.ai students mention most is not having coded and experimented more. Osmulski once tweeted about splitting his time 60% doing and 40% \"real learning\". Today he would change both the ratio and the wording.",
+      "q": "To learn something new, I would aim to spend 80% of my time doing and 20% reading theory. Both activities constitute real learning!",
+      "p": 75
+     }
+    ]
+   },
+   {
+    "t": "Become a developer first, then learn by building",
+    "l": "Before deep learning you need a light but broad base of developer skills, and after that a course that teaches by making things.",
+    "b": "Osmulski describes the path he would take if he started over. He would make it fun, keep it easy, and know exactly what to focus on. The goal is to get to the fast.ai course \"Practical Deep Learning for Coders\" quickly and with the right tools, not to become a polished programmer first.",
+    "c": [
+     {
+      "t": "A developer stands on four legs",
+      "l": "Writing code is only one of four basic skills, next to using an editor, using version control, and operating the computer itself.",
+      "b": "No single course covers all four, so you have to piece together your own curriculum. The good news is that you only need a little of each.",
+      "q": "it is enough to get just a taste of each of the four disciplines I outline above; there is no need to become an expert at any of them.",
+      "p": 10,
+      "c": [
+       {
+        "t": "One beginner course is enough",
+        "l": "Take a single introductory programming course, then rely on search, documentation and Stack Overflow.",
+        "b": "Harvard's CS50 is a good choice because it also explains how computers work. The biggest mistake at this stage is taking more than one beginner course or trying to master a single language.\n\nWhat you really need is enough familiarity with the concepts to search well online. That sounds like a joke, but it is a core professional skill.",
+        "e": "Spending all your time on calligraphy makes little sense if you have nothing to write about."
+       },
+       {
+        "t": "Learn your editor as seriously as code",
+        "l": "Moving quickly through code in a good editor is an essential skill that most courses never teach.",
+        "b": "Any major editor works: vim, emacs, VS Code, Sublime and so on. If you can't decide, pick VS Code. You can switch later, and almost every developer does. What every good developer agrees on is that learning your editor well is worth real effort."
+       },
+       {
+        "t": "Version control lets you travel in time",
+        "l": "Git saves every version of your work, so you can go back or try new directions without fear of losing anything.",
+        "b": "Code is written in small steps, often by several people, and it is expensive to produce. Git turns a folder into a repository that can return to earlier states or branch into alternate timelines. GitHub adds sharing, collaboration and an off-site backup. Git's commands are awkward, and GitHub's own command line tool is gentler to learn."
+       },
+       {
+        "t": "Learn to drive the computer itself",
+        "l": "You need to work the command line, the file system and remote cloud machines, which is the hardest leg because few resources teach it.",
+        "b": "For deep learning this includes starting a cloud virtual machine, connecting to it over ssh, moving data around, and eventually setting up a home machine. Start small by learning to move around the file system, then add commands over time. MIT's \"Missing Semester of Your CS Education\" is the standout resource."
+       },
+       {
+        "t": "A sturdy table, not one polished leg",
+        "l": "A little of all four skills makes a stable platform, while perfecting just one leaves you unable to stand.",
+        "k": "join",
+        "b": "Basic coding lets you search and read. The editor makes you fast inside code. Git keeps your work safe. Command line skills let you reach the machines that train models. Together they are exactly what you need to take the fast.ai course, which can take you the rest of the way.",
+        "e": "If you build a table by working only on one leg, you can't complain when it won't stand."
+       }
+      ]
+     },
+     {
+      "t": "Programming is about what you have to say",
+      "l": "A programmer's worth lies in the useful things they can express, so learning the subject matter comes before polishing the language.",
+      "b": "Osmulski spent hours on \"the pickaxe\", a detailed Ruby reference, thinking language mastery made a good programmer. Later his ability to write a bit of Haskell was mostly something to chat about over coffee.\n\nA piece of syntax only makes sense as part of a program that means something. Clean-code skills like naming and refactoring matter only once you have a lot to say.",
+      "q": "The fastest way to learn to program is to learn how to say something useful.",
+      "p": 24,
+      "e": "To become a web developer, study how web apps work, and you'll pick up Ruby or JavaScript along the way."
+     },
+     {
+      "t": "Read and write lots of code",
+      "l": "The two practices that reliably turn beginners into great developers are reading other people's code and building your own small projects.",
+      "b": "Videos, MOOCs and textbooks are side dishes, not the main course.\n\n- **Read:** small, well-maintained GitHub repositories, ideally 100 to 200 lines and certainly under 1000. At first it feels like drinking from a firehose, but within weeks it starts to make sense.\n- **Write:** mini-projects that take a few hours to a few weeks. Many impressive projects began as a few lines exploring an idea.\n\nThe quality of what you produce along the way doesn't matter, as long as you keep reading and writing.",
+      "q": "The key to becoming a great developer is reading and writing a lot of code.",
+      "p": 29
+     },
+     {
+      "t": "The fast.ai loop removes the training wheels",
+      "l": "Each lecture becomes a series of exercises that start guided and end with you working alone on new problems.",
+      "b": "At first Osmulski thought this approach couldn't work. To him, learning meant sitting with a book for an hour or two. He was desperate enough to try it anyway, and now any other method feels like a waste of time.",
+      "c": [
+       {
+        "t": "Watch, then take the notebook apart",
+        "l": "After the lecture, run its code line by line, read the docs for anything new, and tweak settings to see what changes.",
+        "b": "The lecture notebook is a controlled setting. You find out how the pieces fit by running each line, looking at the outputs, and changing the arguments or hyperparameters (the settings that control training) to see what happens."
+       },
+       {
+        "t": "Rebuild it from a blank notebook",
+        "l": "Recreate the training pipeline yourself, looking back at the original as little as you can.",
+        "b": "It's an open-book exercise. Peeking at the lecture is allowed but should be rare. Searching online and reading documentation are encouraged, because that is what programming on your own really feels like."
+       },
+       {
+        "t": "Carry the technique to new data",
+        "l": "Once you match the lecture's result, apply the same method to a different dataset you find or build yourself.",
+        "b": "Your imagination is the only limit. fast.ai provides many research datasets you can download with one command. Building your own dataset is especially instructive, because deciding what to include and how to label it makes you think through how the model will be trained."
+       },
+       {
+        "t": "Invent your own projects",
+        "l": "Start small projects of your own before the course ends, since designing good exercises is a valuable skill in itself.",
+        "b": "The lectures are a starting platform. Forum threads of student projects, such as blog posts, repositories, videos and Kaggle entries, give ideas if you are stuck."
+       },
+       {
+        "t": "Solve problems you have never seen",
+        "l": "The loop ends with you comfortably applying what the lectures taught to brand new problems.",
+        "k": "join",
+        "b": "Exploring the notebook teaches the parts. Rebuilding it proves you can put them together. New data tests whether the technique transfers. Your own projects make you self-directed. Each step removes some support until none is left.",
+        "q": "With every new exercise, more of the training wheels come off, to the point where you're doing everything on your own from start to finish.",
+        "p": 11
+       }
+      ]
+     },
+     {
+      "t": "Learn tools by making things, a little daily",
+      "l": "The base skills and the course point the same way: you learn languages and tools by using them, gently and every day.",
+      "k": "join",
+      "b": "The four legs give you a platform. Having something to say makes the language meaningful. Reading and writing code builds fluency. The fast.ai loop turns lectures into practice.\n\nAll of it works best when kept fun and light. A few minutes a day build momentum, and soon you lose track of time exploring.",
+      "q": "When it comes to learning, consistency beats intensity every time.",
+      "p": 7
+     }
+    ]
+   },
+   {
+    "t": "In machine learning, the process is the solution",
+    "l": "Good results come less from a clever model than from a careful, step by step way of building and checking your work.",
+    "b": "Machine learning code is unusually easy to get subtly wrong. It can run, give a decent number, and still be broken. So Osmulski's practical advice is mostly about discipline: how to check, how to grow, and where to spend effort.",
+    "q": "The key to a satisfactory outcome is rarely any particular architecture or method that you chose to adopt along the way.",
+    "p": 42,
+    "c": [
+     {
+      "t": "Everything rests on generalizing to unseen data",
+      "l": "The real question in machine learning is whether a model trained on some data will work on data it hasn't seen, and how much to trust it.",
+      "b": "Being able to answer this makes you competent. Understanding how the answer is reached makes you great. Getting it slightly wrong can have tragic consequences once a model is used in the real world.\n\nHe points to Rachel Thomas's post on building a good validation set (data held back to test the model) as the best place to start.",
+      "q": "At the core of all machine learning lies the ability to generalize to unseen data.",
+      "p": 37
+     },
+     {
+      "t": "Grow a solution like a plant",
+      "l": "Give a project good soil, plant a tiny seed, and grow it bit by bit while checking it at every step.",
+      "b": "A machine learning project can't be willed into existence. If one necessary ingredient is missing, no amount of effort will make it grow.",
+      "c": [
+       {
+        "t": "A good validation split is the soil",
+        "l": "Dividing data properly into training, validation and test sets is the first condition for a healthy project.",
+        "b": "The split has to mirror how the model will meet new data. Sometimes a random split is fine. Sometimes it must keep class proportions (stratified), and sometimes it must split by time.\n\nOn Kaggle, the aim is for your local scores to move in the same direction as the public leaderboard. To check, train at least two models and confirm the better one wins in both places. If they disagree, revisit the split."
+       },
+       {
+        "t": "Plant the simplest baseline",
+        "l": "Start with the simplest thing that beats a dumb guess, so you learn what's possible and can catch bugs early.",
+        "b": "A baseline shows what results to expect and teaches you about the problem. It also forces you to write the plumbing for loading data, labeling it and evaluating. Because the model is so simple, you know roughly what the answer should be, so a strange result points to a bug or a misunderstanding while there is still little code to search through.",
+        "e": "To predict car prices, split cars into those built before and after 2010 and predict each group's average price."
+       },
+       {
+        "t": "Grow in small, checked steps",
+        "l": "Change one part at a time and rerun everything, moving from simple models toward complex ones.",
+        "b": "If performance suddenly drops, the problem is in the few lines you just wrote. Early on, try different architectures and write diagnostic code rather than fiddling with hyperparameters. Try a random forest or a small fully connected network before a state-of-the-art model.\n\nBuild complex models in pieces. Attach the loss to a simple model first, then check that a batch of data passes through new layers with the right output shape and not all zeros.",
+        "q": "The idea is to always move in small increments, using simpler models as a stepping stone to more complex ones.",
+        "p": 40
+       },
+       {
+        "t": "Iterate on a small slice of data",
+        "l": "Train on just 1 to 5 percent of the data while building, so each check runs fast and you stay focused.",
+        "b": "While you are growing the pipeline you don't need precise scores. You need to know the code still runs and that you're heading the right way. Long waits waste time and invite distraction. A random subset is often a one-line change and still lets you compare models."
+       },
+       {
+        "t": "Leave time for ideas to ripen",
+        "l": "Pushing into the unknown is creative work, and your mind keeps solving the problem while you walk, cook or rest.",
+        "b": "With experience you can reach a decent solution fast. Real insight, though, needs time spread across days, fed by reading about the problem. Beyond a certain point it can't be sped up.",
+        "q": "Just like learning, it cannot be crammed.",
+        "p": 41
+       },
+       {
+        "t": "Paranoid in the short run, sane in the long run",
+        "l": "Constant small checks are what let a complex, well-performing solution grow without collapsing into confusion.",
+        "k": "join",
+        "b": "The split makes every measurement meaningful. The baseline gives a trusted starting point. Small steps keep bugs local. Small data keeps the loop fast. Time lets insight arrive. Together they turn a seed into an intricate solution.",
+        "q": "The only way to maintain your sanity in the long run is to be paranoid in the short run.",
+        "p": 38
+       }
+      ]
+     },
+     {
+      "t": "Kaggle rewards daily, informed experiments",
+      "l": "Winning a Kaggle competition comes from starting early, learning from others, and improving a little every day.",
+      "b": "Kaggle hosts public machine learning competitions with a live leaderboard. Off-the-shelf solutions give decent results that would satisfy most businesses, but they won't win here. Going beyond them is where the challenge lies.",
+      "c": [
+       {
+        "t": "Join early because creativity is slow",
+        "l": "Setup takes days and good ideas take weeks, so the earlier you start, the more insights you can collect.",
+        "b": "Downloading the data and learning to feed it to a model can take a while. More importantly, top solutions need several flashes of inspiration, which come while driving or showering, not on command. The write-ups of winning solutions are remarkably varied, which shows how much creativity is involved.",
+        "q": "Creativity takes time.",
+        "p": 44
+       },
+       {
+        "t": "Read the forums every day",
+        "l": "Competitors share generously, so following the discussion daily gets you most of the way to a strong solution.",
+        "b": "Forums and shared notebooks get you unstuck and spark ideas. Top players hint at what works without revealing everything, so you have to dig. New information arrives fast, so only daily reading keeps up, and it keeps the problem on your mind.",
+        "q": "simply following the Kaggle forums will take you 80% of the way toward a very good solution.",
+        "p": 44
+       },
+       {
+        "t": "Skim papers and blogs for the essence",
+        "l": "Read research papers for their core idea and whether it could help, not to understand every paragraph.",
+        "b": "This skill comes from scanning many papers. If one is too hard, read related papers first and come back later, or ask about it on the forum. Blog posts are often a better entry point, and the best ones are as accurate as papers."
+       },
+       {
+        "t": "Explore widely before fine-tuning",
+        "l": "Early on, try varied models to learn the problem rather than tuning one approach.",
+        "b": "Small daily tweaks compound. Covering lots of ground teaches you where the signal in the data actually is.",
+        "e": "In a competition with tables and images, Osmulski jumped straight to a deep model on both and finished fifth. Afterward it turned out the tabular data held more signal than he had assumed."
+       },
+       {
+        "t": "Combine models whose errors differ",
+        "l": "Ensembling and cross-validation blend many models so their separate mistakes cancel out.",
+        "b": "If model A makes different errors from model B, averaging them fixes some of those errors, so diverse models help most. Cross-validation trains several models, each holding back a different slice of data, and combines them. It's hard to imagine a winning Kaggle entry without both."
+       },
+       {
+        "t": "The guaranteed prize is what you learn",
+        "l": "Follow the process and you always win, because the lasting reward is the skill you gain, not the ranking.",
+        "k": "join",
+        "b": "Starting early gives creativity room. Forums and papers feed you ideas. Broad exploration finds the signal. Ensembling squeezes out the last gains. Medals and prize money are nice, but the learning is worth more over a career.",
+        "q": "The real prize, the one worth fighting for, is what you learn.",
+        "p": 47
+       }
+      ]
+     },
+     {
+      "t": "Tools serve the work, not the reverse",
+      "l": "Fancy hardware matters far less than using what you have well and having quick ways to find bugs and slow code.",
+      "c": [
+       {
+        "t": "Any decent GPU will do",
+        "l": "Don't spend your time researching hardware: use the cloud until you're sure, then buy the GPU with the most memory you can afford.",
+        "b": "Every hour spent comparing parts to gain 2% speed or save $20 is an hour not spent on a lecture or experiment. If you are unsure deep learning is for you, use free cloud credits, Colab or Kaggle notebooks. These also teach useful skills like connecting to remote machines. If you are committed, a home machine is cheapest. A previous-generation GPU is fine.\n\nAfter a few projects you'll know what you need from watching your own resource usage.",
+        "q": "It really doesn't matter what hardware you have. What matters is how you use it.",
+        "p": 49
+       },
+       {
+        "t": "Learn to keep the hardware busy",
+        "l": "The skill worth having is finding bottlenecks so your GPU stays close to fully used.",
+        "b": "Ask the useful questions. Are you rereading data from disk that could sit in memory? Reading in order or jumping around? Preprocessing once, or again for every example? Where is training waiting?",
+        "e": "A flashy car doesn't make you a good driver, and you needn't be a mechanic, but a good driver can push any car to its limits."
+       },
+       {
+        "t": "Debug where the error happened",
+        "l": "Jupyter notebooks can drop you straight to the line that failed, so you can inspect values and try fixes on the spot.",
+        "b": "Machine learning bugs are hard to diagnose. Jumping into the moment of failure to look at variables and test changes makes debugging much less painful."
+       },
+       {
+        "t": "Time your code",
+        "l": "Measuring how long code takes reveals surprising slowdowns, which matter when you process millions of examples.",
+        "b": "In Jupyter, the %%timeit command makes this a habit. It matters most when building datasets and data loaders, because slow loading starves the GPU.",
+        "e": "Switching one operation from pandas to numpy made it nearly 2000 times faster."
+       },
+       {
+        "t": "Push whatever you have to its limits",
+        "l": "Skill with ordinary tools beats ownership of expensive ones.",
+        "k": "join",
+        "b": "Choosing hardware sensibly saves time. Keeping it busy saves more. Fast debugging and timing remove the hidden costs that slow every experiment. The result is more experiments per day, which is what actually improves your work."
+       }
+      ]
+     },
+     {
+      "t": "Trust a disciplined loop over a clever trick",
+      "l": "Validate everything, grow in small steps, learn from others, and keep tools lean, and good models follow.",
+      "k": "join",
+      "b": "Generalization defines what counts as success. The plant method tells you how to grow toward it. Kaggle shows the same loop under competitive pressure. Well-used tools speed up every turn of the loop. The method you end up with matters less than the process that found it."
+     }
+    ]
+   },
+   {
+    "t": "Guard your attention and energy",
+    "l": "Learning hard things needs long stretches of clear focus, so you must defend your mind and body from what drains them.",
+    "b": "Holding a complex program or idea in your head is expensive. Osmulski treats attention and physical energy as the scarce resources behind all the other advice.",
+    "c": [
+     {
+      "t": "Interruptions cost more than they seem",
+      "l": "Every distraction forces your mind to drop what it was holding and reload it later, at a real cost in time and energy.",
+      "b": "Before writing hard code you load a lot into your head: what functions do, how tests fit together, a useful framework from a blog post. A quick text or a sports headline throws part of it away. Developers call this \"context switching\".\n\nThe best remedy is long, uninterrupted sessions, often called deep work. A session lasts one to two and a half hours. One a day brings fast progress, and two is likely the human maximum.",
+      "q": "The moment you consider something other than your main activity, your mind switches contexts.",
+      "p": 26,
+      "e": "Put the phone away and move the browser to another workspace for one session, and see how much more you get done."
+     },
+     {
+      "t": "Remove friction to move toward flow",
+      "l": "Flow is total immersion in the work, and you get closer to it by cutting out small obstacles between what you intend and what happens.",
+      "b": "This is why programmers learn editors they can use without touching the mouse, since reaching for it adds a delay. Planning ahead, using tiny toy datasets and knowing your tools also help.\n\nThe encouraging part is that flow is a scale, not a switch. Any small improvement to your process counts.",
+      "q": "We are never fully in a state of flow, and, conversely, we are never completely not in it.",
+      "p": 31
+     },
+     {
+      "t": "Social media is built to take your attention",
+      "l": "Feeds are engineered to keep you scrolling, so getting their value without losing your mind takes deliberate defenses.",
+      "b": "Osmulski values Twitter enormously for learning, but he treats it as dangerous.",
+      "c": [
+       {
+        "t": "You are up against supercomputers",
+        "l": "Platforms use huge amounts of data and clever algorithms to show you whatever grabs you emotionally, whether or not it's good for you.",
+        "b": "More time on the platform means more ads and more money for the company. Many of the mechanisms target psychological blind spots and borrow from slot machine design.",
+        "q": "When we use social media, we are effectively pitting ourselves against supercomputers with unlimited access to data and we wage our well-being in the process.",
+        "p": 58
+       },
+       {
+        "t": "Turn off the feed's tricks",
+        "l": "Switch to a chronological timeline, kill notifications, and remove the app from your phone.",
+        "b": "With the algorithmic feed he spent 45 minutes or more a day scrolling, entertained and exhausted, learning nothing lasting. With a chronological feed, some days take five minutes. He also prunes whom he follows, keeps no Twitter tabs open while working, and doesn't know his own password, so he can't check on the go.\n\nHe quit Facebook entirely. Its feed is even more aggressive, and it gives you little control over what you see."
+       },
+       {
+        "t": "Do creative work before you check",
+        "l": "Spend your fresh morning mind on your most important work, and only then open social media.",
+        "b": "Social media brings excitement, worry about others' opinions, and constant small decisions about how to react, which wear you down. Delaying the first look, then checking a few times a day at most, keeps the value while limiting the damage. Overnight the mind resets."
+       },
+       {
+        "t": "Keep the value, cut the price",
+        "l": "Social media is worth using only if you protect the mental space your real work needs.",
+        "k": "join",
+        "b": "Knowing the platform is built against you explains why the defenses are needed. Changing settings removes the worst hooks. Morning-first work protects your best hours. What's left is the learning without the mush.",
+        "q": "You need mental space to make progress in any worthy endeavor.",
+        "p": 70
+       }
+      ]
+     },
+     {
+      "t": "Change by deciding what to stop",
+      "l": "Your time and energy are limited, so new habits only fit once you remove old ones.",
+      "b": "We are creatures of habit, and stopping the old is often harder than starting the new. Writing a list of things you will no longer do is a powerful first step. Osmulski found this while taking a fast.ai course.",
+      "q": "to welcome the new, we need to say goodbye to the old.",
+      "p": 78,
+      "e": "If you read textbooks for an hour and watch TV all evening, don't add practice on top. Cut something so practice can replace it."
+     },
+     {
+      "t": "Energy underlies everything else",
+      "l": "Without a working body and steady energy, no learning strategy matters.",
+      "b": "Osmulski stresses that he is not giving medical advice and that his specific fixes matter less than the general lesson.",
+      "c": [
+       {
+        "t": "Burnout came from running on empty",
+        "l": "Years of long study nights, poor sleep and sitting led to a back injury that left him barely able to work.",
+        "b": "He once studied on his commute, coded all day, and studied again late at night. Stress grew, his sleep worsened, and after nearly 30 years at screens he hurt his back lifting something heavy. For months he could barely work two hours, and his thinking felt sluggish. A standing desk stopped further harm but didn't bring his energy back."
+       },
+       {
+        "t": "Make the habit too easy to fail",
+        "l": "He did yoga every weekday as the first priority, and five minutes counted as success.",
+        "b": "Running, swimming and occasional classes once or twice a week did little. What worked was daily practice at home, done before anything else, with no pressure on length. After 16 weeks without missing a day, his back pain was gone and he slept better.",
+        "q": "it turns out that if you make it easy for yourself to succeed, you will.",
+        "p": 87
+       },
+       {
+        "t": "Eating less often sharpens the mind",
+        "l": "Eating within a shorter daily window and cutting sugar and processed carbs gave him a clear boost in focus.",
+        "b": "His reasoning is that humans didn't evolve to digest food all day. Time-restricted eating gives the body a rest from digesting. He follows his rules most of the time, not always, and recommends books his doctor suggested for the science."
+       },
+       {
+        "t": "Daily movement works like daily study",
+        "l": "Small, consistent care for the body compounds the same way learning does, and brings back optimism and clarity.",
+        "k": "join",
+        "b": "The burnout showed what goes wrong when energy is neglected. The easy daily habit and the eating changes rebuilt it with the same principles the book uses for learning: small, regular and forgiving.",
+        "q": "Moving your body daily seems to have the same effect as studying daily.",
+        "p": 87
+       }
+      ]
+     },
+     {
+      "t": "A rested, undistracted mind does the real work",
+      "l": "Protecting focus, flow and energy is what makes the deep sessions that drive learning possible.",
+      "k": "join",
+      "b": "Avoiding interruptions keeps your mental model intact. Low friction invites flow. Taming social media frees attention. Stopping old habits makes room. Physical energy fuels all of it."
+     }
+    ]
+   },
+   {
+    "t": "Learn in public, among others",
+    "l": "Sharing your work and joining a community speed up learning and build the credibility that opens doors.",
+    "b": "Osmulski is an introvert who once planned to learn alone. Sharing and community ended up shaping his career more than almost anything else.",
+    "c": [
+     {
+      "t": "Genuine work compounds",
+      "l": "Thinking alone fades by the next day, while notes, drafts and shared projects pile up into progress you can build on.",
+      "b": "Thinking about a blog post for days is like running on a treadmill. An outline is better, a shared draft better still, and feedback from others is best of all.\n\nLearning works the same way. Watching a lecture compounds slowly. Taking notes, reviewing them, doing exercises, and turning those into shared mini-projects each speed things up.",
+      "q": "Genuine work moves the atoms in the universe.",
+      "p": 35
+     },
+     {
+      "t": "Sharing makes you better at the work",
+      "l": "Going public sharpens your goals, your thinking, your communication and your code.",
+      "c": [
+       {
+        "t": "A public goal defines done",
+        "l": "Deciding to share something tells you exactly what finished looks like, which makes finishing easier.",
+        "b": "A planned post or release becomes a milestone: \"I'm done when I can share this, and for that, these pieces must be complete.\"",
+        "q": "It's much easier and quicker to finish something when you have a vision of the end state.",
+        "p": 61
+       },
+       {
+        "t": "Explaining forces reflection",
+        "l": "Writing for others makes you organize your thoughts, and you often discover things you'd otherwise miss.",
+        "b": "Each piece strengthens your personal network of ideas and practices the communication skills that pay off throughout a career."
+       },
+       {
+        "t": "Readers make you write cleaner code",
+        "l": "Code meant to be read by others becomes clearer, and clarity means fewer bugs.",
+        "b": "In deep learning, clean and concise code is a main defense against subtle bugs. Writing with readers in mind improves you almost without effort."
+       },
+       {
+        "t": "Helping others is human nature",
+        "l": "People are mostly cooperative, so sharing how to do something brings real satisfaction and purpose.",
+        "b": "The selfish, always self-interested \"homo economicus\" of old economics textbooks isn't us. We evolved in tight groups, and teaching others lets us act on that instinct.",
+        "q": "Cooperative inclinations are one of our strongest instincts.",
+        "p": 62
+       },
+       {
+        "t": "Each post weaves a net of credibility",
+        "l": "Everything you share sends your credibility outward and brings praise, ideas and opportunities back.",
+        "k": "join",
+        "b": "Clear goals, reflection, better code and the pleasure of helping make you more capable. Each public piece also adds to a net that works in both directions. This is personal branding: hard for many to embrace, impossible to deny."
+       }
+      ]
+     },
+     {
+      "t": "Start sharing before you feel ready",
+      "l": "Beginners have unique things to say, and the risks of sharing are far smaller than they feel.",
+      "c": [
+       {
+        "t": "Beginners see what experts forget",
+        "l": "Being new lets you notice what's confusing and explain it in words other newcomers understand.",
+        "b": "Some articles can only be written early. Osmulski wrote about the parts of PyTorch that felt unintuitive to him as a newcomer. It deepened his own understanding, and readers found it useful.",
+        "q": "Being new to something gives you superpowers.",
+        "p": 63
+       },
+       {
+        "t": "The worst outcome is silence",
+        "l": "If you post something weak, almost always nobody notices, and you can simply delete it.",
+        "b": "Everyone is scared to share. Feedback is free, and the damage to your reputation you imagine rarely happens. When you're low on emotional energy or unhappy with a post, delete it. People do it all the time.",
+        "q": "All the reputational costs we imagine that we are likely to suffer exist only in our heads.",
+        "p": 65
+       },
+       {
+        "t": "Speak only to your own experience",
+        "l": "Share what you did, how, how it felt, and what results you got, and nothing personal unless you choose to.",
+        "b": "Your experience draws a map others can follow and shows what's possible. You can keep the topic as narrow as you like, say image segmentation, and skip politics, lunch and family entirely. Starting impersonal is easier and often more effective.",
+        "q": "Speak to your experience. This is one of the most valuable things that we all have to offer.",
+        "p": 67
+       },
+       {
+        "t": "Make experimenting emotionally cheap",
+        "l": "Lower both the real and the felt cost of sharing, and the benefits keep coming in.",
+        "k": "join",
+        "b": "Beginner status gives you material. Knowing the downside is just silence removes the fear. Sticking to your experience keeps it safe and useful. Together they make sharing a low-risk habit."
+       }
+      ]
+     },
+     {
+      "t": "Borrow from community and mentors",
+      "l": "Other learners and experienced people hand you proven methods you would never find alone.",
+      "c": [
+       {
+        "t": "A community hands you proven blueprints",
+        "l": "Watching others like you, a step ahead, shows you subtle methods that work, so you don't reinvent everything.",
+        "b": "Belonging to a group is our natural environment, and it's motivating and fun. You can just read or join in, though more activity brings more value. Osmulski feared talking to people. Asking questions on the fast.ai forums slowly opened him up to others facing the same obstacles.",
+        "q": "We learn the fastest when we are part of a community of learners.",
+        "p": 83
+       },
+       {
+        "t": "Mentors can teach you from afar",
+        "l": "A great mentor can be someone world-class who shares through books, courses or threads and never meets you.",
+        "b": "Look for someone very good at what you care about who explains it clearly. Balance two needs: someone like you is easier to follow, while someone unlike you widens your ideas.\n\nBusy experts can't answer everyone, which is why many make materials that scale. If you do reach out, be extremely concise, and prefer public channels like forums so others benefit too.",
+        "q": "The mentor doesn't need to know you or even be aware that you exist.",
+        "p": 72
+       },
+       {
+        "t": "Give value first to earn attention",
+        "l": "You can attract strong mentors by doing useful work in the open before asking for anything.",
+        "b": "Ideas like \"Permissionless Apprenticeship\" and \"Learn in Public\" share the same principle. Contribute to someone's open source project or build on their work publicly, and they may notice and help. Jeremy Howard did this for Osmulski, sharing his early pieces with no concern for his own reputation. In the end it comes down to one person lifting up another."
+       },
+       {
+        "t": "Join the field's conversation on Twitter",
+        "l": "The deep learning community, from founders to newcomers, gathers on Twitter, and a light presence brings most of the value.",
+        "b": "Follow a few people first; Jeremy Howard and Rachel Thomas amplify voices that deserve attention. Comment on posts and connect with friends and colleagues. Then consider stopping. Growing a large following is rewarding but very draining."
+       },
+       {
+        "t": "Progress travels through people",
+        "l": "Communities and mentors multiply your effort in ways solo study can't.",
+        "k": "join",
+        "b": "Communities give you blueprints and morale. Distant mentors give you world-class know-how. Giving first earns direct help. Twitter connects you to all of it. Without people who extend a hand, effort is much harder to turn into results."
+       }
+      ]
+     },
+     {
+      "t": "Credibility beats the resume",
+      "l": "Jobs increasingly come from people who've seen your shared work and know you exist, not from paper credentials.",
+      "b": "Resumes have lost power, and for people without the expected degree or with names that don't sound \"white\", they never worked well. Interviews often test pedigree rather than job skills.\n\nInstead, meet people who influence hiring where they hang out: forums, social media, meetups and your blog. Showing your work and helping others demonstrates that you can do something non-trivial. If you're looking, say so openly in your bio, at the end of your posts, and to people you know.",
+      "q": "There is only one name to this game and that is credibility.",
+      "p": 55
+     },
+     {
+      "t": "Learning, not likes, is the point",
+      "l": "Big followings are irrelevant: you can get every benefit in this book with a handful of followers or none.",
+      "b": "Social media pushes vanity metrics like likes and follower counts, using casino-style design. Content that grows a following is often different from content that helps you learn. You don't need to be big online to land your first deep learning job.",
+      "q": "But do not chase meaningless bits in a computer, number of likes, number of followers, when, instead, you could be chasing your dreams.",
+      "p": 69
+     },
+     {
+      "t": "Shared work turns into opportunity",
+      "l": "Learning in the open, with others, makes you better faster and makes the right people aware of you.",
+      "k": "join",
+      "b": "Genuine work gives you something to share. Sharing improves the work. Starting early makes it a habit. Community and mentors speed you up. Credibility turns all of it into jobs. Keeping learning, not fame, as the aim keeps the whole thing healthy."
+     }
+    ]
+   },
+   {
+    "t": "Keep going and let learning compound",
+    "l": "Progress is hard to see day to day, but a few changed habits, kept for years and checked against reality, add up to a different life.",
+    "k": "join",
+    "b": "This is where every branch leads. Practice-first learning, a broad base, a careful process, protected focus and public work each improve you only a little at a time. Their payoff arrives through compounding, so staying with them is the decisive act.",
+    "q": "Learning compounds and you need to give it time before you start seeing the exponential results.",
+    "p": 77,
+    "c": [
+     {
+      "t": "Test your beliefs against reality",
+      "l": "Your assumptions about what's needed are often wrong, and only acting shows you how things really are.",
+      "b": "Osmulski thought programmers were mythical creatures and that he couldn't get hired without a degree. Sick with flu, he answered a job ad from a local Ruby on Rails company and got two offers on the spot. Employers cared about shipping code quickly and making sites look professional, not about what he had assumed mattered.\n\nStrong emotions are a sign you may not be seeing clearly. Before a tweet he fears looking stupid, so he asks what will most likely happen, which is that few people will notice.",
+      "q": "if you want to live a different life tomorrow than you are living today, you have to put your beliefs to the test.",
+      "p": 32
+     },
+     {
+      "t": "Persistence is what sets people apart",
+      "l": "The people who succeed in this field are ordinary, and the one clear difference is how long they keep at it.",
+      "b": "Eight years in, Osmulski still feels like a beginner. His code has bugs, and he applies his own advice imperfectly. Yet his results keep improving. He agrees with Jeremy Howard, who has met far more learners: the main factor is persistence. Combine it with community involvement, he says, and you can't be stopped.",
+      "q": "The only apparent distinguishing factor is how persistent one is.",
+      "p": 77
+     },
+     {
+      "t": "Watch your results and change course",
+      "l": "If you're not getting the results you want, change your approach, and that alone may be enough.",
+      "b": "For six years his strategy was almost purely learning, not networking or blogging, which then felt scary. The few contacts and posts he made came as side effects of learning. A simple rule does most of the work: notice whether you're getting results, and if not, adjust.",
+      "q": "Even if you focus solely on learning, whatever learning means to you, there is a great chance you will be alright.",
+      "p": 79
+     },
+     {
+      "t": "Be gentle and change one thing at a time",
+      "l": "Pick one area, give it time, and only then move on, without expecting overnight change.",
+      "b": "Most days it feels like standing still, because progress is invisible over days or weeks. No superhuman effort is needed, only a few small things done differently and often. Talking about the ideas or blogging about one helps them sink in.",
+      "q": "But, to start getting exponentially different results, you need to start doing just a few things differently on a regular basis.",
+      "p": 6
+     },
+     {
+      "t": "Connect the dots looking back",
+      "l": "You can't plan the whole path ahead, but steady small steps make it clear in hindsight how you got there.",
+      "k": "join",
+      "b": "Testing beliefs keeps you pointed at reality. Persistence keeps you moving. Watching results lets you steer. Gentle, one-at-a-time change makes all of it sustainable. Years later the scattered steps line up into a trajectory, as they did for a manager who couldn't code and became a deep learning researcher.",
+      "q": "You can't connect the dots looking forward. You can only connect them looking backwards",
+      "p": 6
+     }
+    ]
+   }
+  ]
+ }
+}

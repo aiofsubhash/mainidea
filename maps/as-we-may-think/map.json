@@ -1,0 +1,290 @@
+{
+ "slug": "as-we-may-think",
+ "title": "As We May Think",
+ "author": "Vannevar Bush",
+ "year": "1945",
+ "kind": "article",
+ "themes": [
+  "Technology and society",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "The Atlantic Monthly, July 1945, electronic version by Denys Duchier (1994). Page numbers are the PDF page index of this file, not printed magazine pages."
+ },
+ "tree": {
+  "t": "Science should help us use the human record",
+  "l": "Once the war ends, scientists should build machines that let people find and connect what humanity already knows, the way the mind does.",
+  "b": "Bush argues that science has mostly made our bodies stronger: better food, shelter, weapons. Its next job is to strengthen the mind, by changing how we **make**, **store** and above all **consult** the record of everything people have learned.\n\nHe builds the case step by step. There is a crisis of too much unusable knowledge. There are now cheap, reliable machines. Those machines can help with recording, storage and routine thinking. All of that points to one key invention: a desk that finds things by association, the **memex**.",
+  "q": "Thus science may implement the ways in which man produces, stores, and consults the record of the race.",
+  "p": 17,
+  "c": [
+   {
+    "t": "A wartime science chief asks what's next",
+    "l": "In 1945 Bush, who had run America's wartime science effort, asked where scientists should point their skills once the fighting stopped.",
+    "k": "context",
+    "b": "Bush directed the Office of Scientific Research and Development, which coordinated about six thousand scientists working on the war. Physicists in particular had dropped their academic work to build weapons and detection devices.\n\nAs peace approached, he wanted a goal worthy of their talent and teamwork. The Atlantic's editor framed the essay as a call to turn from machines that extend the fist and eye to machines that extend the mind.",
+    "q": "Now, as peace approaches, one asks where they will find objectives worthy of their best.",
+    "p": 2
+   },
+   {
+    "t": "We are drowning in our own findings",
+    "l": "Knowledge is piling up faster than anyone can read, find or remember it, so important work gets lost.",
+    "c": [
+     {
+      "t": "Specialists can't keep up with each other",
+      "l": "As fields split up, each researcher faces thousands of other people's results with no time to grasp them, and links between fields stay shallow.",
+      "b": "Specialization is needed for progress, Bush admits. But it means a scientist who reads diligently all month would struggle to recall much of it on demand. The effort to connect one discipline to another becomes superficial.",
+      "q": "The investigator is staggered by the findings and conclusions of thousands of other workers",
+      "p": 2
+     },
+     {
+      "t": "Great ideas vanish in the noise",
+      "l": "Important discoveries can go unnoticed for decades because they never reach the few people able to build on them.",
+      "q": "truly significant attainments become lost in the mass of the inconsequential",
+      "p": 3,
+      "e": "Mendel worked out the laws of genetics, but his paper sat unread by the right people for a generation."
+     },
+     {
+      "t": "Our search tools are centuries old",
+      "l": "The record keeps growing fast, yet we still hunt through it the way people did in the age of sailing ships.",
+      "q": "the means we use for threading through the consequent maze to the momentarily important item is the same as was used in the days of square-rigged ships.",
+      "p": 3
+     },
+     {
+      "t": "The trouble is using the record, not making it",
+      "l": "We don't publish too much. We simply can't make real use of what has been published.",
+      "k": "join",
+      "b": "Overwhelmed specialists, lost discoveries and ancient search methods all point to the same gap. Producing knowledge has raced ahead of our ability to find and use it. The fix has to be on the using side.",
+      "q": "publication has been extended far beyond our present ability to make real use of the record",
+      "p": 3
+     }
+    ]
+   },
+   {
+    "t": "Cheap, reliable complexity has arrived",
+    "l": "Machines that once cost too much and broke too often can now be mass produced and trusted, so the tools for a fix finally exist.",
+    "c": [
+     {
+      "t": "Good ideas wait for economics",
+      "l": "Leibniz and Babbage designed calculating machines that couldn't catch on, because building them cost more labor than they saved and they broke down.",
+      "b": "Before mass production, every complex part had to be made by hand, and complexity meant unreliability. Anything Leibniz's machine could do, enough pencil and paper could do more cheaply.",
+      "e": "Give a Pharaoh perfect plans for a car and building one would drain his kingdom, and it would still break down on its first trip to Giza.",
+      "p": 4
+     },
+     {
+      "t": "Mass production made intricate parts dependable",
+      "l": "Interchangeable parts and better understanding turned delicate devices into cheap items that simply work.",
+      "b": "The radio tube, a fragile web of metal in glass, would once have taken a master craftsman months. Now it is made by the hundred million and costs thirty cents.",
+      "e": "An automatic telephone exchange has hundreds of thousands of electrical contacts and still runs reliably.",
+      "p": 4
+     },
+     {
+      "t": "Something is bound to come of it",
+      "l": "Now that complex devices are cheap and reliable, a transformation in how we keep and use records is within reach.",
+      "k": "join",
+      "b": "The old barrier was economic: smart designs that cost too much and failed too often. Mass production removed that barrier, so ideas that once stalled can now be built.",
+      "q": "The world has arrived at an age of cheap complex devices of great reliability; and something is bound to come of it.",
+      "p": 4
+     }
+    ]
+   },
+   {
+    "t": "Machines can make and store the record",
+    "l": "Photography, microfilm and speech machines could let a scientist capture observations hands-free and shrink whole libraries to desk size.",
+    "b": "Bush insists a useful record must be extended, stored and consulted. Here he projects existing technology forward to cover the first two, deliberately sticking to things already known and improving.",
+    "c": [
+     {
+      "t": "Capture what you see as you see it",
+      "l": "A tiny head-worn camera and instant dry photography would let a researcher snap anything worth keeping without stopping work.",
+      "b": "Bush pictures a camera the size of a walnut on the forehead, triggered by a cord down the sleeve and aimed with a small square on one's glasses. **Dry photography** means pictures that need no wet chemical developing, so they are ready at once.",
+      "e": "A scientist walking through a lab squeezes his fingers each time he sees something worth recording, and the picture is taken silently.",
+      "p": 5
+     },
+     {
+      "t": "Talk directly to the record",
+      "l": "A machine that turns speech into key presses, joined to a shorthand typing machine, would give you a typewriter you just talk to.",
+      "b": "The Vocoder picked up speech and moved keys. The stenotype typed a phonetic shorthand. Hooked together, they suggest dictation straight into text.\n\nBush adds that languages might even reshape themselves to suit such machines, which would make scientific jargon still harder for outsiders.",
+      "q": "Combine these two elements, let the Vocoder run the stenotype, and the result is a machine which types when talked to.",
+      "p": 8
+     },
+     {
+      "t": "Shrink the library to a desk",
+      "l": "Microfilm at a hundredfold reduction would fit huge libraries into tiny spaces and make copies cost pennies.",
+      "b": "Shrinking each side of a page by 100 shrinks its bulk by 10,000. A million-volume library would fit at one end of a desk, and everything printed since movable type would fit in a moving van. A microfilm encyclopedia could be mailed for a cent.",
+      "q": "The Encyclopoedia Britannica could be reduced to the volume of a matchbox.",
+      "p": 7
+     },
+     {
+      "t": "Maybe someday skip the senses",
+      "l": "Nerves carry electrical signals much like a TV cable does, so Bush wonders whether people and records might one day connect directly, without keys, speech or eyes.",
+      "b": "He notes that brain recordings already pick up electrical activity, crude as they are. He offers this as a suggestion, not a prediction, because guesses about unknown technology are far shakier than extending known trends.",
+      "q": "prophecy based on extension of the known has substance, while prophecy founded on the unknown is only a doubly involved guess.",
+      "p": 18
+     },
+     {
+      "t": "A bigger record we still can't read",
+      "l": "Better recording and storage alone leave us worse off, because the pile grows while our ability to consult it does not.",
+      "k": "join",
+      "b": "Cameras, dictation and microfilm all make the record bigger, faster and cheaper. None of them helps you find the one item you need. Bush says compression is not enough, and even great libraries are barely used.",
+      "q": "Even the modern great library is not generally consulted; it is nibbled by a few.",
+      "p": 7
+     }
+    ]
+   },
+   {
+    "t": "Hand repetitive thinking to machines",
+    "l": "Much thinking just follows fixed rules, and that part can be done by machines, which frees people for the judgment only they can supply.",
+    "c": [
+     {
+      "t": "Creative and repetitive thought differ",
+      "l": "Choosing which data and which method to use is creative. Grinding through the method afterward is routine.",
+      "b": "Whenever you combine facts by an established logical process, the only creative step is the choosing. The rest is mechanical and fit for machines.",
+      "q": "For mature thought there is no mechanical substitute. But creative thought and essentially repetitive thought are very different things.",
+      "p": 8
+     },
+     {
+      "t": "Electric calculators will follow instructions",
+      "l": "Future calculating machines will be electric, a hundred times faster, and will follow instructions on a card or film, picking and processing their own data.",
+      "b": "Business calculators and punched-card machines already exist, but Bush calls them embryos for complex work. Physicists counting cosmic rays had already built tube circuits counting 100,000 pulses a second. Advanced machines for science will come first in small numbers, because there is no mass market for them.",
+      "e": "Hollerith's punched-card machine, built for the census, now runs whole businesses.",
+      "p": 9
+     },
+     {
+      "t": "A mathematician chooses, not calculates",
+      "l": "A mathematician's real skill is high-level reasoning and knowing which steps to take. The steps themselves should go to machines.",
+      "b": "Bush compares this to driving: you trust the engine under the hood without turning the crankshaft yourself. Only then can mathematics be applied fully to chemistry, metallurgy and biology.",
+      "q": "especially he is a man of intuitive judgment in the choice of the manipulative processes he employs.",
+      "p": 11
+     },
+     {
+      "t": "Even logic can be cranked out",
+      "l": "Relay circuits can turn premises into valid conclusions, and one day everyday arguments might be checked as easily as ringing up a sale.",
+      "b": "Bush notes a snag. Mathematical notation grew haphazardly and is inconsistent, so a cleaner, machine-friendly notation must come before machines can rearrange equations by themselves.",
+      "p": 12
+     },
+     {
+      "t": "Wherever thought runs in a groove, a machine fits",
+      "l": "Any rule-following stretch of thinking, from sums to formal logic, can be offloaded, leaving people to pick what matters and how to approach it.",
+      "k": "join",
+      "b": "The split between creative and routine thought explains why calculators, equation machines and logic machines all make sense. In each case the human keeps the choosing, and the machine does the turning of the crank.",
+      "q": "Whenever logical processes of thought are employed, that is, whenever thought for a time runs along an accepted groove, there is an opportunity for the machine.",
+      "p": 11
+     }
+    ]
+   },
+   {
+    "t": "A memex that links ideas into trails",
+    "l": "The key invention is a personal machine that finds things by chains of linked ideas instead of rigid indexes, so each person can build and share paths through the record.",
+    "k": "join",
+    "b": "Everything before leads here. The record is too big to use, machines can now be built cheaply, storage and routine thinking can be mechanized. What is still missing is **selection**, getting at the right item. Bush's answer copies the mind: tie items together directly so one calls up the next.",
+    "q": "The process of tying two items together is the important thing.",
+    "p": 16,
+    "c": [
+     {
+      "t": "Selection is the bottleneck",
+      "l": "Using knowledge starts with picking out the right item, and that is exactly where we are weakest.",
+      "b": "A library may hold millions of fine thoughts, but if a scholar can dig out only one a week, his thinking cannot keep up. Bush calls our selection tools a stone axe in the hands of a cabinetmaker.",
+      "q": "The prime action of use is selection, and here we are halting indeed.",
+      "p": 12
+     },
+     {
+      "t": "Machines already select, but narrowly",
+      "l": "Card sorters and the telephone exchange show machines can pick items fast, either by checking every item or by narrowing down class by class.",
+      "b": "**Simple selection** scans every card for certain marks. The **telephone exchange** is smarter: it attends only to the class given by the first digit, then the next, and reaches one line out of a million without checking them all. Bush sketches how this could fetch any of a million sheets in a second or two.",
+      "e": "A factory clerk drops a few thousand employee cards into a sorter and gets a list of everyone who lives in Trenton and speaks Spanish.",
+      "p": 12
+     },
+     {
+      "t": "Indexes are artificial",
+      "l": "Filing puts each item in one place, reached by clumsy rules, and after each find you have to climb out and start a new search.",
+      "b": "Alphabetical and numerical filing forces you down from class to subclass. An item lives in only one spot unless you make copies. Bush blames this artificiality, more than slow adoption of machines, for our clumsiness at getting at the record.",
+      "p": 14
+     },
+     {
+      "t": "The mind leaps by association",
+      "l": "The brain jumps straight from one thought to the next linked one along a web of trails, though those trails fade with disuse.",
+      "b": "A machine can't match the mind's speed or flexibility. But it can beat the mind on **permanence** and **clarity**, since its records don't decay. So the lesson is to copy the mind's method of selection by association.",
+      "q": "The human mind does not work that way. It operates by association.",
+      "p": 14
+     },
+     {
+      "t": "The memex, a desk holding your library",
+      "l": "Bush imagines a desk with screens, a keyboard and levers that stores all your books, records and letters on microfilm and shows any page in moments.",
+      "b": "Most contents arrive as ready-made microfilm. Your own notes and photos are copied in by laying them on a glass plate and pulling a lever. You call up a book by tapping its code, flip pages one, ten or a hundred at a time with a lever, keep several items on separate screens, and write margin notes with a stylus.\n\nStorage is so compact that adding 5,000 pages a day would take centuries to fill it.",
+      "q": "It is an enlarged intimate supplement to his memory.",
+      "p": 15
+     },
+     {
+      "t": "Trails tie any item to any other",
+      "l": "With one key you join two items so either can call up the other, and chains of such links become trails you can run through like a new book.",
+      "b": "Linking is the **essential feature** of the memex. Each join is recorded on both items, so it works in both directions. Any item can sit in many trails at once, which is more than a physical book allows.",
+      "q": "It is exactly as though the physical items had been gathered together to form a new book.",
+      "p": 16,
+      "c": [
+       {
+        "t": "Build a trail as you research",
+        "l": "You link items as you go, add your own comments and branch into side trails, mapping your path through a maze of material.",
+        "e": "Studying why the short Turkish bow beat the English longbow in the Crusades, a user links an encyclopedia entry to a history, then branches off into textbooks on elasticity and adds a page of his own analysis.",
+        "p": 16
+       },
+       {
+        "t": "Trails last and travel",
+        "l": "Years later the trail is still there, and you can copy it out and hand it to a friend to link into their own memex.",
+        "e": "Chatting about how people resist useful innovations, the user recalls that Europeans never adopted the better Turkish bow, pulls up his old trail, and gives the friend a copy.",
+        "q": "And his trails do not fade.",
+        "p": 17
+       },
+       {
+        "t": "A trail is thinking made permanent and shareable",
+        "l": "A trail captures the route of someone's reasoning, not just where it ended, in a form that others can pick up and extend.",
+        "k": "join",
+        "b": "Building trails records how you moved through the material. Because trails don't fade and can be copied, that route outlives your memory and can join someone else's web."
+       }
+      ]
+     },
+     {
+      "t": "A shared web of trails passes on wisdom",
+      "l": "When trails are blazed, shared and inherited, humanity can finally absorb its own experience and grow wiser instead of being buried by it.",
+      "k": "join",
+      "b": "Selection was the bottleneck. Indexes failed and the mind showed another way. The memex made association mechanical, and trails made it lasting and portable. Put together across a whole society, that changes how knowledge is passed down.",
+      "c": [
+       {
+        "t": "Every profession gets its trails",
+        "l": "Lawyers, patent attorneys, doctors, chemists and historians would each have trails running through their whole field's literature.",
+        "e": "A puzzled doctor pulls up the trail from an earlier similar case and runs through matching case histories, with side links to the anatomy texts.",
+        "p": 17
+       },
+       {
+        "t": "Encyclopedias come prewoven, trail blazers emerge",
+        "l": "New encyclopedias would arrive with links built in, and a new kind of worker would enjoy laying useful trails through the common record.",
+        "q": "There is a new profession of trail blazers, those who find delight in the task of establishing useful trails through the enormous mass of the common record.",
+        "p": 17
+       },
+       {
+        "t": "Students inherit the scaffolding",
+        "l": "A master's legacy would include not only his results but the whole set of trails by which he reached them.",
+        "q": "The inheritance from the master becomes, not only his additions to the world's record, but for his disciples the entire scaffolding by which they were erected.",
+        "p": 17
+       },
+       {
+        "t": "The freedom to forget",
+        "l": "Trusting the machine to find things again lets people stop cramming their memory and enjoy thinking more.",
+        "b": "Bush sees a civilization so complex that it overloads human memory. Mechanizing the record lets people forget what they don't need right now, confident they can retrieve it if it turns out to matter.",
+        "q": "reacquire the privilege of forgetting the manifold things he does not need to have immediately at hand",
+        "p": 19
+       },
+       {
+        "t": "Wisdom from the race's experience, if we survive",
+        "l": "Science built us comfortable homes and cruel weapons, and it may yet help us grasp our whole record and grow wiser, if conflict doesn't destroy us first.",
+        "k": "join",
+        "b": "Professional trails, ready-linked encyclopedias, inherited scaffolding and freed memory together let people review their past honestly and study present problems more fully. Bush admits humanity might perish before learning to use its record well. But he argues this is the worst possible moment to stop applying science to human needs, or to lose hope.",
+        "q": "They may yet allow him truly to encompass the great record and to grow in the wisdom of race experience.",
+        "p": 19
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

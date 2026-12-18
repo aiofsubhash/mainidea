@@ -9,7 +9,7 @@ description: Concept branch any source (a book, paper, article, talk transcript,
 
 **Output:** `maps/<slug>/index.html`, a page that opens straight in a browser.
 - Built from `maps/<slug>/map.json`, which is the source of truth.
-- The shelf `maps/index.html` lists every map.
+- The shelf `maps/index.html` ("Learning tiles", written by `shelf.py`) shows one tile per map: title, author, year, the central idea and its fundamentals. It searches every idea in every map, filters by theme, and shows how much of each map the reader has opened.
 - An old zoom-book `book.json` has the same shape and builds as is.
 
 **Your job:** read the whole source and write the tree of ideas.
@@ -103,6 +103,8 @@ Write `map.json` with a Python script that builds a dict and calls `json.dump(m,
 ```
 
 - `kind` is optional: `book`, `paper`, `article`, `talk`, `notes` or `several`.
+- `year` is optional: the year the source first came out, as a string (`"1989"`). The shelf shows it under the author.
+- `themes` is optional: 1 or 2 of `Mind and consciousness`, `Psychedelics and plants`, `Learning and memory`, `Science and thinking`, `Design and products`, `Work and building companies`, `Story, art and craft`, `Love, desire and persuasion`, `Body and health`, `Technology and society`. The first is the main one; the shelf groups tiles by it. Edit the list in `shelf.py` to add a theme.
 - `author` is optional for your own notes. For several sources, add `"sources": [{ "label": "...", "author": "...", "url": "..." }]` and leave `author` out or name them all.
 
 ### 4. Build and check
@@ -145,6 +147,20 @@ Say:
 - the page path, plus the live link if you published
 
 If the project uses git, offer to commit `maps/<slug>/`. `.ask-key.js` stays ignored.
+
+## Many sources at once, through the API (optional)
+
+When there are more sources than a session can read, `api_branch.py` does steps 2 to 4 through the Claude API: one request reads a whole source (1M-token context), the same shape and quote checks go back to the model until the map passes, and `build.py` builds the page.
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install anthropic
+# key in .env at the project root: ANT_API_KEY=sk-ant-... (keep .env in .gitignore)
+.venv/bin/python $SKILL/api_branch.py --batch items.json --maps maps --model opus --limit 100 --workers 4 --skip-built
+```
+
+- `items.json` is a list of `{"slug": ..., "dir": ...}`, each `dir` made by `get_text.py`. One source: `--source DIR --slug SLUG`.
+- `--limit` is a hard cap in US dollars. Real spend goes into `.spend.json`, and a call that could pass the cap is never sent. Rerun with a higher `--limit` to carry on; `--skip-built` skips finished maps.
+- Opus 5.5 costs about $1 for a 50,000-word book. Sonnet 5.5 (`--model sonnet`) is about half that, with shallower trees.
 
 ## The page (for reference)
 

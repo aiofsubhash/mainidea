@@ -1,0 +1,554 @@
+{
+ "slug": "how-to-tell-a-story",
+ "title": "How to Tell a Story",
+ "author": "Aristotle (translated by Philip Freeman)",
+ "kind": "book",
+ "themes": [
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Princeton University Press 2022 edition (Ancient Wisdom for Modern Readers), translated by Philip Freeman. Page numbers are the printed English page numbers; roman numerals are the introduction."
+ },
+ "tree": {
+  "t": "A story is one action, shaped to move us",
+  "l": "Every story imitates people in action, and the best ones arrange that action into a single, tightly linked plot that makes us understand and feel.",
+  "b": "Aristotle's Poetics looks like a list of rules, but one idea runs under all of them. Stories copy human action. What matters most is how the events are arranged: one complete chain where each thing happens *because of* the last.\n\nDone well, that chain lets an audience grasp how life tends to go and feel pity and fear along the way. Character, language and spectacle all serve that arrangement.",
+  "q": "In summary, tragedy is the imitation of action",
+  "p": 45,
+  "c": [
+   {
+    "t": "Lecture notes that became a rulebook",
+    "k": "context",
+    "l": "The Poetics is Aristotle's rough teaching notes from the 300s BCE, half lost, and still used by working writers today.",
+    "b": "Aristotle was born in Macedonia in 384 BCE. He studied for about twenty years at Plato's Academy, tutored the young Alexander the Great, then founded his own school in Athens, the Lyceum, where he studied everything from art to zoology.\n\nOnly about thirty of his roughly two hundred works survive, mostly as lecture notes. The Poetics is rougher than most. It has gaps and contradictions, copyists jumbled it over the centuries, and its whole second half, on comedy, is lost. Freeman's translation adds headings and bullet points so the threads are easier to follow.\n\nIts focus is Greek tragedy, like Sophocles' *Oedipus Rex*, but writers apply it to novels and film.",
+    "q": "The rulebook is the Poetics by Aristotle. All the rules are there.",
+    "p": "xv"
+   },
+   {
+    "t": "All storytelling is imitation",
+    "l": "Every story, play or song copies people doing things, and that copying is a deep human instinct.",
+    "b": "Aristotle's word is *mimesis*, imitation or representation. Epic, tragedy, comedy, choral song and even music for pipe and lyre all represent something. Even the wildest invented story reflects the world we know, or nobody could relate to it.",
+    "c": [
+     {
+      "t": "Humans are born imitators",
+      "l": "We copy others from childhood, it is how we learn our first lessons, and rhythm and melody come to us just as naturally.",
+      "b": "Aristotle names two natural causes of poetry. The first is imitation. It is one thing that sets humans apart from other animals, and it is how children learn.\n\nThe second is our feel for melody and rhythm, and poetic meter is a kind of rhythm. People with a special talent for both slowly turned improvisation into poetry.",
+      "e": "A toddler copying a parent on the phone is learning by imitation long before any lesson."
+     },
+     {
+      "t": "Arts differ in media, objects and manner",
+      "l": "Any story can be sorted by what it is made of, whom it shows, and how it is told.",
+      "c": [
+       {
+        "t": "Media: what the story is made of",
+        "l": "Stories are built from rhythm, language and melody, used alone or mixed together.",
+        "b": "Pipe music uses melody and rhythm. Dance uses rhythm alone, yet it still imitates character, emotion and action. Storytelling in plain words, prose or verse, had no name in Greek. We would say *literature*.\n\nMeter alone doesn't make someone a poet. Homer and the philosopher Empedocles both wrote in the same verse, but Homer is a poet and Empedocles a scientist.",
+        "e": "A science textbook set in rhyming couplets is still a textbook, not a story."
+       },
+       {
+        "t": "Objects: people better, worse, or like us",
+        "l": "A story shows people who are better than us, worse than us, or about the same.",
+        "b": "Painters show the same split. Polygnotus painted superior people, Pauson inferior ones, Dionysius ordinary ones.\n\nThis is the key difference between the two great dramatic forms. Tragedy imitates people better than we are. Comedy imitates people worse than we are.",
+        "e": "A film about a heroic surgeon and a sitcom about a bumbling one can share a hospital and still be opposite kinds of story."
+       },
+       {
+        "t": "Manner: told or acted out",
+        "l": "You can narrate a story, speak through characters' voices, or have the characters act it out directly.",
+        "b": "Homer mixes plain narration with characters speaking in their own voices. Drama puts the characters in front of us doing things. Some say the word *drama* comes from *dran*, to do.\n\nAristotle adds a short aside on the Dorians' claim to have invented both tragedy and comedy, a claim they based on their words for village and for acting."
+       },
+       {
+        "t": "Every form blends all three",
+        "k": "join",
+        "l": "A genre is a particular mix of medium, object and manner, so two works can match on one and differ on another.",
+        "b": "The three differences give a grid for placing any work.\n\n- **Objects**: Sophocles matches Homer, because both show superior people.\n- **Manner**: Sophocles matches the comic writer Aristophanes, because both put characters on stage acting.\n- **Media**: later, tragedy's six elements fit the same grid. Speech and music are its media, spectacle is its manner, and plot, character and reasoning are its object."
+       }
+      ]
+     },
+     {
+      "t": "Genres grew until they found their nature",
+      "l": "Tragedy and comedy evolved step by step from rough improvised songs until each settled into its proper shape.",
+      "b": "Serious poets wrote of noble deeds and lighter poets mocked, so poetry split by the poet's own character. Homer set the model for both. The *Iliad* and *Odyssey* point toward tragedy, and his comic *Margites* points toward comedy.\n\nTragedy grew from the leaders of choruses singing to Dionysus. Aeschylus added a second actor and Sophocles a third, plus painted scenery. The meter shifted to iambic lines, the rhythm closest to everyday speech.\n\nComedy grew from rowdy phallic songs. Nobody took it seriously at first, so its early history went unrecorded, until Crates gave it plots with wider appeal than personal mockery.",
+      "q": "In a sense, tragedy first arose accidentally, as did comedy.",
+      "p": 27
+     },
+     {
+      "t": "Poets show what could happen",
+      "l": "A historian reports what did happen. A storyteller shows what would probably or necessarily happen.",
+      "b": "The difference isn't verse versus prose. Put Herodotus' history into meter and it is still history.",
+      "q": "The historian tells us what has happened, the poet what could happen.",
+      "p": 59,
+      "c": [
+       {
+        "t": "Poetry deals in universals",
+        "l": "Stories show what a certain kind of person would likely say or do, which makes poetry closer to philosophy than history is.",
+        "b": "History deals in particulars: what Alcibiades actually did. Poetry deals in *universals*: what someone like him would probably do in that situation. Poetry is about the pattern even when it attaches a real name.\n\nComedy makes this obvious. Comic writers build the plot on probability first, then make up the names.",
+        "e": "A novel about a fictional con artist can teach you more about how cons work than a news report about one real case."
+       },
+       {
+        "t": "Real names lend belief, not a rule",
+        "l": "Tragedians use famous names because what really happened feels possible, but invented stories please just as much.",
+        "b": "Audiences tend to doubt that something could happen until it has. Agathon's *Antheus*, though, invented both its events and its characters and was still a pleasure to watch.\n\nClinging to traditional stories would be absurd anyway. Even famous tales are known to only a few people, and they still please everyone."
+       },
+       {
+        "t": "A poet is a maker of plots",
+        "k": "join",
+        "l": "Since stories imitate actions, a writer's real job is building plots, not polishing verses.",
+        "b": "In Greek *poietes* means both poet and maker, and Aristotle plays on that.\n\nIf poetry is about universals, the writer's craft is arranging events so they follow probably or necessarily. Real names are allowed because some real events happen to be probable ones. Even writing about actual history, a dramatist stays a poet, because what he takes from it is the probable and the possible.",
+        "q": "a writer should be a maker of plots more than of verses",
+        "p": 63
+       }
+      ]
+     },
+     {
+      "t": "Imitation that reveals how life tends to go",
+      "k": "join",
+      "l": "Storytelling is a natural human craft of copying action in some medium and manner, aimed at the patterns behind events.",
+      "b": "The parts stack into one picture of what a story is.\n\n- The instinct to imitate is why stories exist at all.\n- Media, objects and manner sort the forms that instinct takes.\n- History shows those forms settling into their true shapes.\n- The poet-versus-historian contrast says what all of it aims at: the probable and universal, built through plot.\n\nThat makes plot the place to look next."
+     }
+    ]
+   },
+   {
+    "t": "Plot is the soul of a story",
+    "l": "Of everything that goes into a story, the arrangement of events matters most, and the rest serves it.",
+    "b": "Aristotle ranks tragedy's six elements: plot, character, reasoning, speech, music and spectacle. Plot comes first by a wide margin.",
+    "q": "so to speak, the soul of tragedy",
+    "p": 45,
+    "c": [
+     {
+      "t": "Tragedy in one definition",
+      "l": "Tragedy is an acted imitation of a serious, complete action of proper length, told in rich language, that stirs pity and fear.",
+      "b": "Every phrase matters.\n\n- **Serious and complete**: the action is weighty and whole.\n- **Proper length**: long enough, but not too long.\n- **Embellished language**: it uses rhythm and melody, partly spoken and partly sung.\n- **Acted**: performers do it rather than a narrator telling it.\n- **Pity and fear**: it rouses them and so brings about *catharsis*.",
+      "q": "Tragedy is acted, not narrated.",
+      "p": 35
+     },
+     {
+      "t": "Happiness lies in what we do",
+      "l": "Stories imitate actions rather than personalities, because people are made happy or miserable by what they do.",
+      "b": "We have qualities by nature, but we find happiness or unhappiness through action. The goal of life, and of drama, is an activity, not a trait.\n\nSo actors are not on stage to display character. Character comes along as a by-product of action.",
+      "e": "You learn more about a friend from what they do in a crisis than from any description of their personality."
+     },
+     {
+      "t": "Character without plot falls flat",
+      "l": "A story can work with thin characters but not without action, and fine speeches can't rescue a missing plot.",
+      "b": "Many modern tragedies of Aristotle's day lacked character, like the paintings of Zeuxis next to those of Polygnotus, and they still worked. A string of beautiful, well-reasoned speeches with no action would not.\n\nThe most powerful effects, reversals and recognitions, are plot events. Beginners can master dialogue and characterization before they can build a story. In painting, a simple outline of a figure pleases more than the finest colors smeared at random.",
+      "q": "You cannot have a tragedy without action, but you could without character.",
+      "p": 43
+     },
+     {
+      "t": "Thought and words rank third and fourth",
+      "l": "Characters' reasoning and the words they use matter, but they serve the action.",
+      "b": "**Reasoning** is a character's ability to say what fits the situation: arguing that something is or isn't so, or stating a general view. Aristotle sends readers to his *Rhetoric* for the details.\n\nCharacter shows in *choices*, so a speech where nobody chooses anything reveals no character. **Speech** is simply the use of words to express meaning."
+     },
+     {
+      "t": "Spectacle is the least artful part",
+      "l": "Staging can stir emotion, but it belongs to the set makers more than to the writer.",
+      "b": "Of the remaining elements, music gives the most pleasure. Spectacle, meaning what appears on stage, has very little to do with the art of writing.\n\nA tragedy's power doesn't depend on actors or performance. You can be deeply moved just by reading it.",
+      "e": "A blockbuster with dazzling effects and a weak script is forgotten by the time you reach the parking lot."
+     },
+     {
+      "t": "Characters exist for the action's sake",
+      "k": "join",
+      "l": "Every element of a story earns its place by what it does for the sequence of events.",
+      "b": "The ranking adds up to one rule.\n\n- The definition makes tragedy an imitation of *action*.\n- Happiness lives in action, so action is the subject.\n- Plotless character pieces fail.\n- Reasoning and speech are tools characters use inside scenes.\n- Spectacle is decoration.\n\nSo the next question is what makes the action itself well built."
+     }
+    ]
+   },
+   {
+    "t": "A plot must be one whole action",
+    "l": "A good plot is a single complete chain of events, with a real beginning, middle and end, and every piece needed.",
+    "c": [
+     {
+      "t": "Beginning, middle and end",
+      "l": "A complete story starts where nothing has to come before, and ends where nothing has to come after.",
+      "b": "A **beginning** doesn't follow from anything, but things follow from it. An **end** follows from what came before, and nothing follows it. A **middle** has things on both sides.\n\nA well-built plot doesn't start or stop at some arbitrary point. Many stories start strong, lose their way, and end weakly or with an unbelievable event.",
+      "e": "A series finale that wraps up with a random car crash feels like the story just stopped rather than ended."
+     },
+     {
+      "t": "Big enough, but graspable at once",
+      "l": "A story should be as long as it can be while the audience can still hold the whole thing in mind.",
+      "b": "Beauty needs size as well as order. A tiny animal is over before we can see it. One a thousand miles long can't be taken in at once. Plots are the same: they should be long enough to be remembered as one whole.\n\nTime limits set by festivals or attention spans are not the art's concern. The natural limit is the story's own.",
+      "q": "long enough to allow a change from good fortune to bad or bad fortune to good, in accord with what is probable or necessary",
+      "p": 55
+     },
+     {
+      "t": "One hero does not make one story",
+      "l": "Being about a single person doesn't unify a plot. Being about a single action does.",
+      "b": "Endless things happen to one person, and they don't add up to anything. Poets who wrote a whole life of Hercules or Theseus got this wrong.\n\nHomer got it right. The *Odyssey* skips Odysseus' boyhood wound on Mount Parnassus and his faked madness to dodge the war, because nothing links those events.\n\nThe test: if you could move or remove an episode and the whole wouldn't change, it isn't really part of the whole."
+     },
+     {
+      "t": "Tie the knot, then untie it",
+      "l": "Every story builds a complication up to the turning point, then resolves it from there to the end.",
+      "b": "The Greek words are *desis*, knot, and *lusis*, untying. The complication runs from the start, including events before the play, up to the moment just before fortune turns. The resolution runs from that turn to the end.\n\nThe fairest way to judge and compare plays is how well they handle both halves.",
+      "q": "Some writers are good at creating complications, but bad at resolutions.",
+      "p": 123
+     },
+     {
+      "t": "Outline first, then fill in",
+      "l": "Sketch the story's skeleton in general terms, then add names and episodes that truly belong to it.",
+      "b": "Aristotle reduces *Iphigenia* to a few steps. A girl vanishes at her sacrifice, becomes a priestess abroad who must sacrifice strangers, her brother arrives and is captured, recognition happens, and he is saved.\n\nOnly then do you add names and episodes, and they must be integral. Orestes' fit of madness gets him caught, and the purification ritual lets him escape.\n\nPlays keep episodes short. Epics stretch them. Writers who crammed the whole fall of Troy into one play were hissed off the stage.",
+      "e": "Screenwriters still pitch a film in one sentence before writing a single scene.",
+      "q": "That is the essential plot of the Odyssey. The rest is details.",
+      "p": 117
+     },
+     {
+      "t": "Probable or necessary links bind it all",
+      "k": "join",
+      "l": "What makes a plot one whole is that each event follows from the last, by probability or necessity.",
+      "b": "Each sibling serves this link.\n\n- The beginning, middle and end are defined by what follows from what.\n- The right size is the room needed for a probable change of fortune.\n- Unity means removing a part would break the chain.\n- The knot and untying are the chain's two halves.\n- The outline is the chain with the details stripped off.",
+      "c": [
+       {
+        "t": "Because of, not merely after",
+        "l": "Events must cause one another, not just come one after another.",
+        "b": "*Episodic* plots, where scenes follow without probability or necessity, are the worst kind. Bad writers make them out of weakness. Good writers sometimes make them to give actors showpieces, stretching the plot out of shape.\n\nThe translator compares the old fallacy *post hoc ergo propter hoc*: coming after something is not the same as being caused by it.",
+        "q": "Concerning plots and actions, the episodic are the worst.",
+        "p": 65
+       },
+       {
+        "t": "Solutions come from inside the story",
+        "l": "A plot's problems should be solved by its own events, not by a god swooping in.",
+        "b": "Greek stages had a crane, the *mechane*, for lowering gods in. That is the source of the Latin *deus ex machina*. Medea escapes in the sun god's chariot, and Athena stops the Greek army fleeing in the *Iliad*. Aristotle faults both.\n\nThe supernatural belongs only outside the drama, to reveal past or future things beyond human knowledge. Anything irrational should sit outside the plot too, like Oedipus never having asked how Laius died."
+       },
+       {
+        "t": "Surprise that feels inevitable",
+        "k": "join",
+        "l": "The most astonishing plots are those where events happen unexpectedly yet because of each other.",
+        "b": "This is where the chain pays off. Real causation keeps events tight, and internal solutions forbid cheating.\n\nEvents that look like pure chance seem most striking when they look purposeful. At Argos, the statue of Mitys fell and killed the man who had murdered Mitys, while he stood looking up at it. Such things feel meant, and plots built that way are better.\n\nThat surprise-yet-logic is the engine of reversal and recognition."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Turning fortune stirs pity and fear",
+    "l": "The strongest plots hinge on a sudden reversal or discovery that makes us pity a character and fear for ourselves.",
+    "b": "A **simple** plot changes fortune smoothly. A **complex** plot changes it through reversal, recognition or both. The best tragedies are complex.",
+    "c": [
+     {
+      "t": "Reversal: an action turns into its opposite",
+      "l": "A reversal is when what someone does to bring one result brings about the exact opposite.",
+      "b": "The Greek is *peripeteia*, a sharp turn rather than slow drift, and it must still be probable or necessary.\n\nIn *Oedipus*, a messenger comes to cheer Oedipus and free him from fear about his mother. By revealing who Oedipus really is, he does the reverse. In *Lynceus*, a man led off to die is saved, and the man meaning to kill him dies.",
+      "e": "A detective's careful investigation finally names the killer, and it is the detective."
+     },
+     {
+      "t": "Recognition: from ignorance to knowledge",
+      "l": "A recognition is the moment a character learns the truth about someone, turning them toward love or hatred.",
+      "b": "The Greek is *anagnorisis*. It works best between people whose fortunes hang on it, and best of all when it lands together with a reversal, as in *Oedipus*.\n\nIt can be one-sided. Orestes recognizes Iphigenia from her letter, and she needs a separate scene to recognize him.",
+      "c": [
+       {
+        "t": "Tokens and scars are the laziest",
+        "l": "Identifying someone by a birthmark, scar or necklace is the least artful kind of recognition.",
+        "b": "Writers use it most because it needs the least talent. Signs can be inborn, like a birthmark, or acquired, on the body (scars) or outside it (necklaces, the boat in *Tyro*).\n\nEven tokens can be used well or badly. Odysseus showing his scar to the swineherds as proof is weak. His old nurse discovering it by surprise while bathing his feet is better."
+       },
+       {
+        "t": "Forced, remembered or tricked recognitions",
+        "l": "Recognitions also come from the writer simply declaring them, from a memory triggered, or from a false inference.",
+        "b": "- **Invention**: in *Iphigenia*, Orestes just announces who he is. He says what the writer needs, not what the plot produces.\n- **Memory**: Odysseus weeps when a bard sings of Troy, and his host Alcinous notices.\n- **Composite**: a lost play about a bow tricks the audience into a false inference."
+       },
+       {
+        "t": "Reasoning it out comes second",
+        "l": "A character who deduces the truth from clues gives the second-best kind of recognition.",
+        "b": "In Aeschylus' *Libation Bearers*, Electra finds a lock of hair like her own and reasons that only Orestes is like her, so Orestes must have come. In *The Sons of Phineus*, women reason they are fated to die at the place where they were left as babies."
+       },
+       {
+        "t": "The best discovery grows out of events",
+        "k": "join",
+        "l": "Top recognitions need no tokens. They arise from probable actions in the story itself.",
+        "b": "The ranking runs from props to plot. Tokens and declarations are pasted on from outside. Memory and reasoning come closer to the events. The best kind grows out of them.\n\nIn *Iphigenia*, it is natural that she would want to send a letter home, and the letter reveals her. In *Oedipus*, the truth surfaces through the investigation itself.",
+        "q": "The best kind of recognition arises naturally from the course of events",
+        "p": 109
+       }
+      ]
+     },
+     {
+      "t": "Suffering: the painful deed",
+      "l": "The third ingredient of a tragic plot is an act of destruction or pain, like a death, agony or wound.",
+      "b": "Reversal and recognition turn the story. Suffering gives it weight: violent deaths, physical agony, wounds and the like."
+     },
+     {
+      "t": "The best hero is decent but errs",
+      "l": "Tragedy works best when a fairly good person falls into misery through a mistake, not through wickedness.",
+      "b": "Aristotle runs through the possible combinations of character and outcome and rules out all but one.",
+      "c": [
+       {
+        "t": "A good person ruined only disgusts",
+        "l": "Watching a truly admirable person destroyed doesn't move us to pity. It just repels us.",
+        "q": "This evokes only shock and disgust in an audience, not pity and fear.",
+        "p": 79
+       },
+       {
+        "t": "Villains rising or falling leave us cold",
+        "l": "A wicked person rising offends us, and a wicked person falling satisfies us but moves us little.",
+        "b": "A villain rising from misery to happiness is the least tragic plot of all. A villain falling may be agreeable, but it rouses neither emotion.\n\nPity needs a victim who doesn't deserve it. Fear needs someone like us.",
+        "q": "we reserve our pity for undeserving victims of misfortune",
+        "p": 79
+       },
+       {
+        "t": "Fall through error, not wickedness",
+        "k": "join",
+        "l": "The ideal tragic hero is in between, prominent and fortunate, and falls because of a serious mistake.",
+        "b": "Ruling out the saint and the villain leaves the middle person, which is where most of us place ourselves. That is why we feel for them.\n\nThe fall comes through *hamartia*, a word that first meant missing the target with a spear. Think of Oedipus or Thyestes.\n\nThe best plot has a single story line and moves from good fortune to bad. Critics who blame Euripides for his unhappy endings are wrong, because his plays are the most tragic of all."
+       }
+      ]
+     },
+     {
+      "t": "Harm between loved ones cuts deepest",
+      "l": "The most powerful conflicts happen between family and close friends, not enemies or strangers.",
+      "c": [
+       {
+        "t": "Enemies and strangers barely move us",
+        "l": "When enemies or strangers hurt each other, we feel little beyond the bare fact of suffering.",
+        "b": "Aristotle's word for the close circle is *philoi*: those tied to you by family or friendship. Brother against brother, son against father, mother against son is where a tragedian should look."
+       },
+       {
+        "t": "Knowing, unknowing, or stopped in time",
+        "l": "A terrible deed can be done knowingly, done in ignorance and then discovered, or avoided at the last second through recognition.",
+        "b": "Someone either acts or doesn't, and either knows or doesn't. Aristotle ranks the results.\n\n- **Worst**: knowing and not acting, like Haemon threatening Creon. It shocks without tragedy.\n- **Next**: acting knowingly, like Medea killing her children.\n- **Better**: acting in ignorance and learning the truth after, like Oedipus.\n- **Best**: about to act, then recognizing in time, like Merope about to kill her son.\n\nThe translator notes many readers find this last ranking odd, given everything before.",
+        "q": "It’s much better to go ahead and do the wicked deed.",
+        "p": 93
+       },
+       {
+        "t": "Use the old stories creatively",
+        "l": "You can't change the core of a traditional tale, but you can tell it with skill.",
+        "b": "Orestes must still kill Clytemnestra. Early poets found the most effective plots by trial and chance rather than art. That is why the best tragedies keep returning to a few troubled families where such deeds happened.",
+        "q": "The task of the writer instead is to be creative and make good use of a given tradition.",
+        "p": 89
+       },
+       {
+        "t": "Closeness turns harm into tragedy",
+        "k": "join",
+        "l": "Violence within a bond of love produces the strongest pity and fear, especially when ignorance and recognition shape it.",
+        "b": "Harm between enemies lacks the bond. The knowledge options show how recognition sharpens harm between loved ones. Tradition hands the writer exactly these family stories to work with."
+       }
+      ]
+     },
+     {
+      "t": "Pity and fear must come from the plot",
+      "k": "join",
+      "l": "A tragedy should be so well built that just hearing its events told makes you shudder and pity.",
+      "b": "Every piece of this branch is a plot device.\n\n- Reversal and recognition turn the story.\n- Suffering gives it weight.\n- The erring hero makes us pity and fear.\n- Family bonds raise the stakes.\n\nTogether they put the emotion in the structure itself. Anyone simply hearing *Oedipus* told feels horror. Getting the same effect through staging needs a producer's money, not a writer's art.",
+      "q": "But plot is the best way and should be the aim of the best writers",
+      "p": 85
+     }
+    ]
+   },
+   {
+    "t": "Characters and language serve the plot",
+    "l": "Character, style and even believability are judged by how well they serve the action and its effect.",
+    "c": [
+     {
+      "t": "Four marks of a good character",
+      "l": "Characters should be good, fitting, lifelike and consistent.",
+      "c": [
+       {
+        "t": "Good, as shown in choices",
+        "l": "A character is good when their deliberate choices, in speech or action, are good.",
+        "b": "Aristotle calls this the most important quality. It is possible in every class of person, though he adds his own era's view that women and slaves are lesser. That is a bias of his time, as the translator notes.\n\nHis example of needless wickedness is Menelaus in Euripides' *Orestes*."
+       },
+       {
+        "t": "Fitting the type",
+        "l": "A character's traits should suit who they are in the story.",
+        "b": "Aristotle's examples reflect his time. He faults Odysseus' lament in the *Scylla* as too womanly and Melanippe's scientific speech as too clever for a woman."
+       },
+       {
+        "t": "Like us",
+        "l": "Characters should resemble real people closely enough for us to relate to them.",
+        "b": "The Greek word is *homoios*, meaning like or similar. We have to feel connected to them."
+       },
+       {
+        "t": "Consistent, even if inconsistent",
+        "l": "A character should behave in a steady way, even if their nature is erratic.",
+        "b": "His bad example: Iphigenia at Aulis begs for her life, then later embraces her death with no bridge between the two.",
+        "q": "in your story they should be consistently inconsistent",
+        "p": 97
+       },
+       {
+        "t": "Character obeys probability too",
+        "k": "join",
+        "l": "Like events, a character's words and deeds should be what is necessary or likely for that person.",
+        "b": "Goodness shows in choices, fit and likeness make the choices believable, and consistency keeps them steady. All four apply to people the rule that governs plot: what someone like this would probably do."
+       }
+      ]
+     },
+     {
+      "t": "Paint people better than they are",
+      "l": "Like a good portrait painter, a writer keeps a person recognizable but makes them finer.",
+      "b": "Since tragedy imitates people better than us, writers should flatter while staying true. Even angry or lazy characters can be shown as decent at heart. Homer's Achilles is a model of harsh stubbornness and still a good man."
+     },
+     {
+      "t": "See it and feel it as you write",
+      "l": "Picture each scene as if you were watching it, and feel what your characters feel.",
+      "b": "Seeing the action vividly reveals what fits and exposes inconsistencies. Carcinus had Amphiaraus return from a temple without the audience grasping it, and the play failed.\n\nWriters who are gripped by their characters' emotions convey them most truly. Aristotle concludes that the best writers are either highly gifted, with versatile imaginations, or a little mad."
+     },
+     {
+      "t": "Style: clear but not ordinary",
+      "l": "Good story language is easy to understand without sounding flat.",
+      "c": [
+       {
+        "t": "Language is built from small parts",
+        "l": "Words break down into letters, syllables, nouns, verbs and other building blocks.",
+        "b": "Aristotle catalogs vowels, consonants, syllables, connectives, nouns, verbs, inflections and statements. The translator calls this section tedious.\n\nHe also hands off how lines are delivered, as command or prayer or question, to actors and voice experts. He waves away the sophist Protagoras' complaint that the *Iliad*'s first line gives the Muse an order instead of praying."
+       },
+       {
+        "t": "Everyday words give clarity",
+        "l": "Ordinary words make writing clearest, but used alone they make it dull.",
+        "b": "The poets Cleophon and Sthenelus are his examples of clear but pedestrian writing."
+       },
+       {
+        "t": "Rare words give dignity",
+        "l": "Unusual words lift language, but too many turn it into riddles or gibberish.",
+        "b": "Foreign words, metaphors and stretched forms make language distinguished. All metaphor becomes a riddle, and all foreign words become gibberish.\n\nOne word can transform a line. Aeschylus wrote of the cancer that *eats* the flesh of my foot. Euripides changed it to *feasts on*.\n\nSave elaborate language for quiet stretches with little action or character.",
+        "q": "Overly brilliant language overshadows character and thought.",
+        "p": 181
+       },
+       {
+        "t": "Metaphor is the gift you can't be taught",
+        "l": "Making good metaphors means seeing likenesses, and that is natural talent, not something learned.",
+        "b": "Aristotle lists four kinds: general for specific, specific for general, one species for another, and analogy.\n\nAnalogy is the richest. If old age is to life as evening is to the day, you can call evening \"the day's old age\" or old age \"the evening of life\".",
+        "e": "Calling a long meeting \"a slow drowning\" works because you've spotted a real likeness."
+       },
+       {
+        "t": "Mix the special and the ordinary",
+        "k": "join",
+        "l": "The best style blends plain words for clarity with uncommon ones for distinction, all in moderation.",
+        "b": "The parts are the ingredients. Ordinary words bring clarity, rare words bring lift, and metaphor brings the most lift of all.\n\nCritics like Eucleides who mocked poets' stretched words missed that any device used in excess turns silly. Different forms suit different words: compounds for choral songs, rare words for epic, metaphor for tragic dialogue.",
+        "q": "What a writer should aim for in language is a mixture of the special and the ordinary.",
+        "p": 153
+       }
+      ]
+     },
+     {
+      "t": "Believable impossibilities beat unbelievable facts",
+      "l": "Something impossible that feels convincing works better in a story than something possible that doesn't.",
+      "b": "Homer taught everyone how to tell untruths well, using a false inference. If B follows from A and we see B, we assume A happened. Characters and audiences both fall for it.\n\nAvoid irrational elements. If you need one, put it outside the plot, not on stage like the anachronistic Pythian games in *Electra*. \"The plot would collapse without it\" is no excuse; don't build such plots. Homer gets away with the Phaeacians' improbable voyage only because his other gifts hide it."
+     },
+     {
+      "t": "Answering the critics",
+      "l": "Many charges against a story dissolve once you know what writers may imitate and how to read them.",
+      "c": [
+       {
+        "t": "Three things a writer may imitate",
+        "l": "A writer may show things as they are, as people say they are, or as they ought to be.",
+        "b": "Sophocles said he drew people as they should be, while Euripides drew them as they are. Stories about gods may be neither ideal nor true, but \"that's what people believe\". Old customs, like spears planted butt-down, may simply be how things were done.\n\nJudge a character's deed by who does it, to whom, when and why, for instance whether it averts a greater evil."
+       },
+       {
+        "t": "Errors of art versus errors of fact",
+        "l": "Getting a fact wrong on purpose or by accident matters less than failing at the craft itself.",
+        "b": "Painting a doe with horns is a smaller fault than painting an ugly deer. An impossibility is still a mistake, unless it makes the story more astonishing, like Achilles chasing Hector around Troy, and nothing better was available.",
+        "q": "then the fault is anatomical but not artistic",
+        "p": 183
+       },
+       {
+        "t": "Read closely before you blame",
+        "l": "Apparent errors often vanish once you consider rare words, metaphor, pronunciation, punctuation, ambiguity or custom.",
+        "b": "Homer's plague striking \"mules\" may really mean \"sentinels\". \"All\" the gods sleeping may stand for \"many\". Treat contradictions as you would in an argument: same thing, same relation, same sense?\n\nSome critics bring false assumptions and then blame the author for them. They assume Penelope's father was Spartan and fault Homer when Telemachus doesn't meet him in Sparta."
+       },
+       {
+        "t": "Fair blame hits only the needless",
+        "k": "join",
+        "l": "Criticism is fair when something irrational or depraved serves no purpose in the story.",
+        "b": "Critics' objections come in five kinds: impossible, irrational, harmful, contradictory, or against the rules of art. The three permitted objects, the art-versus-fact distinction and close reading answer most of them.\n\nWhat survives is real failure: needless absurdity, like Aegeus' pointless arrival in *Medea*, or needless wickedness, like Menelaus in *Orestes*."
+       }
+      ]
+     },
+     {
+      "t": "Every craft choice answers to the whole",
+      "k": "join",
+      "l": "Character, style and believability are all tested by one question: do they serve the action and its effect?",
+      "b": "Each branch applies that one test.\n\n- Good characters follow probability like events do.\n- Idealizing, visualizing and feeling make them live.\n- Style balances clarity and lift so words never drown the action.\n- Believability is about conviction, not literal fact.\n- Criticism is fair only where a flaw serves nothing.\n\nAll of it points at the effect the whole story should produce."
+     }
+    ]
+   },
+   {
+    "t": "Concentrated imitation gives the deepest pleasure",
+    "k": "join",
+    "l": "All this craft aims at one specific pleasure, understanding life while feeling pity and fear, and tragedy delivers it most purely.",
+    "b": "Each part feeds this end.\n\n- Imitation is natural, so stories give the pleasure of understanding.\n- Plot is the soul, so the pleasure comes through action.\n- Whole, causal plots make that action graspable.\n- Reversal, recognition and suffering supply pity and fear.\n- Character and style serve without stealing focus.\n\nAristotle closes by asking which form delivers this pleasure best.",
+    "c": [
+     {
+      "t": "Understanding is a deep pleasure",
+      "l": "We enjoy imitations, even of ugly things, because recognizing what they show is a kind of learning.",
+      "b": "We delight in accurate images of vile creatures or corpses that would distress us in life. Everyone enjoys understanding, philosophers most, but everyone does to some degree.\n\nLooking at a picture, we work out \"Oh, that's so-and-so!\" If we've never seen the subject, we can still enjoy the skill or the color, but not the imitation itself.",
+      "e": "A crime documentary can be gripping precisely because it helps you understand something terrible."
+     },
+     {
+      "t": "Pity and fear, cleansed",
+      "l": "Tragedy makes us feel pity for the hero and fear for ourselves, and in doing so it cleanses those emotions.",
+      "b": "Pity says \"that poor person\". Fear says \"that could happen to me\". *Catharsis* literally means a cleansing, and it is one of the Poetics' most famous and most argued-over ideas.",
+      "q": "it brings about a catharsis or purging of emotions",
+      "p": 35
+     },
+     {
+      "t": "Each form owes its own pleasure",
+      "l": "A tragedy shouldn't chase every kind of enjoyment, only the one that belongs to it.",
+      "b": "Shows that use spectacle to produce mere amazement have nothing to do with tragedy. The double plot where the good are rewarded and the bad punished, as in the *Odyssey*, pleases weak audiences. That is comedy's pleasure, where deadly enemies like Orestes and Aegisthus might walk off as friends.\n\nEvery art should produce its specific, proper pleasure."
+     },
+     {
+      "t": "Epic: grand, varied and wondrous",
+      "l": "Epic shares tragedy's elements but uses narration, so it can run longer and range wider.",
+      "b": "Epic needs the same kinds of plot and the same parts, minus music and staging. Homer did it all first and best. The *Iliad* is simple and full of suffering, the *Odyssey* complex and full of recognitions.",
+      "c": [
+       {
+        "t": "Narration can show many things at once",
+        "l": "Because it is told, not staged, epic can follow simultaneous actions and gain grandeur from variety.",
+        "b": "A stage shows one place at a time. Narration can weave parallel strands together, which adds weight and variety. Tragedy's sameness can grow tedious and sink a play.\n\nEpic's stately hexameter verse, proven by experience, suits its grand scale and its rare words and metaphors."
+       },
+       {
+        "t": "Epic has more room for wonder",
+        "l": "Things that would look silly on stage can astonish when narrated.",
+        "b": "Achilles chasing Hector around Troy while the army stands still would look ridiculous on stage, but it works in epic. Wonder is pleasant. We all exaggerate a little when telling a story to delight our listeners."
+       },
+       {
+        "t": "Homer steps back and lets characters speak",
+        "l": "A narrator should say as little as possible in their own voice and let characters carry the story.",
+        "b": "Speaking as yourself isn't imitation. Other epic poets talk throughout and rarely imitate. Homer gives a brief opening, then brings on a man, woman or other character, and none of them lacks character."
+       },
+       {
+        "t": "Epic's breadth is also its looseness",
+        "k": "join",
+        "l": "Epic's size and variety are its strengths, but they also make it less unified than tragedy.",
+        "b": "Simultaneous strands, wonder and Homer's restraint make epic great, but the same breadth spreads it thin. Homer wisely took only one part of the Trojan War. The poets of the *Cypria* and *Little Iliad* built plots with so many parts that each yields eight or more tragedies, while the *Iliad* or *Odyssey* yields one or two."
+       }
+      ]
+     },
+     {
+      "t": "Tragedy wins by concentration",
+      "k": "join",
+      "l": "Tragedy reaches the goal of storytelling better than epic because it delivers the same power in a tighter, more unified form.",
+      "b": "Catharsis and the pleasure of understanding are the goal. Each form owes its proper pleasure. Epic is the strongest rival. So the question becomes which form hits the target best, and Aristotle weighs an objection first.",
+      "c": [
+       {
+        "t": "The charge: tragedy plays to the crowd",
+        "l": "Some argued tragedy is vulgar because its actors overact for audiences who need everything shown.",
+        "b": "Older actors mocked younger ones. Mynniscus called Callippides a monkey for his exaggerated movements. On this view, epic suits refined listeners who need no gestures, and tragedy suits the crowd."
+       },
+       {
+        "t": "The fault lies with actors, not the art",
+        "l": "Overacting is a problem of performance, and epic reciters can overact just as badly.",
+        "b": "Rhapsodes reciting epic can wildly gesture too. Not all movement is bad, any more than all dance is. Only crude performers deserve the blame."
+       },
+       {
+        "t": "Tragedy works even when read",
+        "l": "A tragedy's power shows on the page, and it has everything epic has plus music and spectacle.",
+        "b": "Just reading a tragedy shows its quality, and it stays vivid. It can even borrow epic's verse."
+       },
+       {
+        "t": "Concentrated beats diluted",
+        "l": "A story told compactly pleases more than the same story stretched thin.",
+        "b": "Imagine Sophocles' *Oedipus* stretched to the length of the *Iliad*. Epic is also less unified. If an epic poet tells one story, it ends abruptly or gets watered down to fill the length.",
+        "e": "A tight two-hour film often hits harder than the ten-episode series version of the same story."
+       },
+       {
+        "t": "Tragedy reaches imitation's goal best",
+        "k": "join",
+        "l": "Since every art should produce its own proper pleasure, the form that produces it most fully is the best storytelling.",
+        "b": "The objection fails, because the fault belongs to actors. Tragedy has all of epic's means and more, and works even when read. It is more concentrated and more unified. So it achieves its purpose, pity, fear and understanding through one whole action, more completely.\n\nThe book ends by turning to comedy. That second half is lost.",
+        "q": "achieves its purpose better than epic and is the superior kind of storytelling",
+        "p": 209
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

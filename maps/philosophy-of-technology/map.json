@@ -1,0 +1,390 @@
+{
+ "slug": "philosophy-of-technology",
+ "title": "Philosophy of Technology",
+ "kind": "notes",
+ "themes": [
+  "Technology and society",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Lecture notes (35 pages); page numbers are the printed page numbers at the foot of each page, which match the PDF pages"
+ },
+ "tree": {
+  "t": "Technology is a way of life, not a neutral tool",
+  "l": "The tools we build carry values and shape what kind of people we become, so designing them is a choice about human life.",
+  "b": "Most people treat technology as a dumb instrument that waits for orders. These notes argue the opposite. Science and technology can transform almost anything, but they cannot say what is worth transforming. So something else always steers them: market convenience, class interest, gender, or a whole way of seeing the world.\n\nThe notes walk through several lenses (Borgmann, critical theory, Weber, Heidegger, feminism). Each one shows a different place where values hide inside machines. Taken together, they point at the designer's desk, where those values get built in.",
+  "q": "What concept of human life and a human being is embodied in our technology?",
+  "p": 4,
+  "c": [
+   {
+    "t": "Lecture notes built from six books",
+    "l": "These are course notes for design students, freely adapted from philosophers and sociologists of technology.",
+    "k": "context",
+    "b": "The sources are Albert Borgmann on devices, Andrew Feenberg on critical theory, Michael Zimmerman on Heidegger, Stephen Kalberg on Max Weber, Judy Wajcman on technofeminism, and Robert Pool on engineering.\n\nThe stated goals are to tell apart the critical, substantive and feminist views of technology, and to link them to design practice. The author often adds sharp questions in the footnotes, pushing back on the thinkers being summarized."
+   },
+   {
+    "t": "Technology can change anything but not choose what",
+    "l": "Science gives us huge power to change the world, but no guidance on which changes are worth making.",
+    "b": "Science explains an event by fitting it under general laws, starting from some initial conditions. If you change the conditions, you change the outcome. That gives enormous power to transform things, and modern technology is the drive to use it.\n\nTwo questions stay open, though. Who decides which problems deserve explaining? And which of the endless possible changes should we actually make?",
+    "c": [
+     {
+      "t": "Science explains but does not articulate the world",
+      "l": "Science tells us how things work, but unlike older worldviews it does not tell us where anything belongs or what it is for.",
+      "b": "Aristotle's picture of the world both explained it and *articulated* it. Ethics, physics and astronomy all fit one order, and everything had a rank and a place.\n\nModern science only explains. It works by deduction from laws (*deductive-nomological*), and it is silent on meaning and purpose.",
+      "q": "Science explains the world in a deductive-nomological sense but it does not articulate the world.",
+      "p": 1
+     },
+     {
+      "t": "Capturing a phenomenon makes it controllable",
+      "l": "Once science turns something into variables and conditions, that thing can be steered and supplied on demand.",
+      "b": "Science pins a phenomenon down as dependent and independent variables. Once it is captured like this, it becomes available to be controlled and procured. The starting conditions are themselves chosen, not given.\n\nIf the world is seen as purposeless stuff made of one uniform material that can be rearranged forever, then technology follows almost automatically. The notes say this is very close to Heidegger.",
+      "e": "Once a crop's yield is expressed as a function of water, nitrogen and light, a farm can be run like a dial board."
+     },
+     {
+      "t": "Endless power without a compass",
+      "l": "Put together, science's control and its silence on meaning give us a will to transform with nothing to tell us what is worthy.",
+      "k": "join",
+      "b": "Explanation without articulation tells us how to change things but not why. Capturing phenomena as variables makes everything changeable. The result is a technology that is pure determination to transform, with the question of value left to someone else.",
+      "q": "Neither science nor technology has a theory of what is worthy and in need of a transformation.",
+      "p": 1
+     }
+    ]
+   },
+   {
+    "t": "Devices serve up commodities and hide their workings",
+    "l": "Modern devices deliver goods effortlessly by hiding the machinery behind them and cutting us off from context.",
+    "b": "Following Albert Borgmann, the promise of technology is liberation and enrichment through *availability*. A **device** delivers a **commodity**, a good or service, while its machinery disappears from view and asks nothing of our skill, attention or strength.",
+    "c": [
+     {
+      "t": "Things belong to a place, devices do not",
+      "l": "A real thing ties us to a setting and to effort, while a device just hands us the result.",
+      "b": "For Borgmann a **thing** cannot be separated from its world and from our engagement with it. A device replaces the thing with a commodity that floats free of any time or place.\n\nThe device's machinery can change completely, getting faster, easier and safer, while the end product stays the same.",
+      "e": "A hearth needs wood cut, a fire tended and a family gathered around it. A thermostat just delivers warmth to every room."
+     },
+     {
+      "t": "Availability means easy, everywhere, safe, instant",
+      "l": "Technology's promise is to make goods available without burdens, which means removing any demand they make on us.",
+      "b": "Making something available frees us from toil, but it also releases us from other people (Borgmann calls this social disburdenment and anonymity). Securing the commodity also implies domination over whatever supplies it.",
+      "q": "To be made available is for something to be made easy, ubiquitous, safe, and instantaneous.",
+      "p": 2
+     },
+     {
+      "t": "Hidden machinery makes technology feel like magic",
+      "l": "The more a device hides how it works, the more its results seem to come from nowhere.",
+      "b": "As the end product grows more prominent, the means grow more hidden and unfamiliar. Means and ends come to seem totally separate.",
+      "q": "The machinery of the device which makes available the commodity vanishes, means and ends are seen as completely separate and independent, and technology becomes magic.",
+      "p": 2
+     },
+     {
+      "t": "Consumption without context",
+      "l": "Together these make a world of using up isolated goods with no preparation, resonance or consequence.",
+      "k": "join",
+      "b": "Things lose their place, availability strips away effort and relationships, and hidden machinery makes it all feel like magic. What is left is the technological world as Borgmann sees it: many commodities, consumed with little effort and little risk of surprise.",
+      "q": "Consumption is to use up an isolated commodity, without preparation, resonance, and consequence.",
+      "p": 2
+     }
+    ]
+   },
+   {
+    "t": "Two familiar views both treat technology as fate",
+    "l": "Whether you see technology as a mere tool or as an all-devouring force, you end up unable to change it.",
+    "b": "The notes sort theories of technology along two questions. Is technology neutral or loaded with values? Is it humanly controlled or autonomous? Two common answers, instrumentalism and substantivism, look opposite but share a hidden assumption.",
+    "c": [
+     {
+      "t": "The map: neutral or loaded, controlled or autonomous",
+      "l": "Crossing two questions gives four theories of technology: determinism, instrumentalism, substantivism and critical theory.",
+      "b": "- **Determinism**: neutral and autonomous. Technology drives progress by itself.\n- **Instrumentalism**: neutral and controlled. It all depends on how we use it.\n- **Substantivism**: value-laden and autonomous. Technology carries its own values and forms a way of life.\n- **Critical theory**: value-laden and controlled. The values built in are socially specific, and we can choose other means and ends."
+     },
+     {
+      "t": "Instrumentalism: a tool is just a tool",
+      "l": "On this view technology has no values of its own, works the same in any culture, and is judged only by efficiency.",
+      "b": "Instrumentalism makes four claims. Technology can serve any end. It transfers across cultures with cost as the only issue. It rests on universal rational truths. And its standard is efficiency everywhere.\n\nSo any other goal, such as protecting the environment, shows up as a trade-off: a little less efficiency in exchange.",
+      "q": "The technical sphere can be limited by non technical values but cannot be transformed by them.",
+      "p": 3
+     },
+     {
+      "t": "Substantivism: technology as a world-devouring destiny",
+      "l": "On this view technology is a new culture that turns the whole world, people included, into material to be controlled.",
+      "b": "Substantivism, drawing on Heidegger, sees technology as having an unstoppable inner drive to expand and dominate. Its essence is not technical at all. It is a nihilistic *Will to Will* that treats everything as mere objects.",
+      "q": "The world is converted to standing reserve or undifferentiated raw material.",
+      "p": 3
+     },
+     {
+      "t": "Take it or leave it",
+      "l": "Both views leave us only two moves: accept technology as it is, or fence it in from outside.",
+      "k": "join",
+      "b": "If technology is a neutral tool, design is just efficiency and no moral debate is needed. If it is a juggernaut, we can only retreat or go back to a simpler life.\n\nEither way, the only option is to put moral or political limits around technology, never to change what it is. The notes add that such limits barely work, because we are all caught up in the good life technology offers.",
+      "q": "In both cases, technology is destiny; reason in its technological form is beyond human intervention.",
+      "p": 4
+     }
+    ]
+   },
+   {
+    "t": "Critical theory: designs carry the interests of the powerful",
+    "l": "Machines are not neutral, because the interests of whoever controls them are built into their design from the start.",
+    "b": "Critical theory, here mainly Andrew Feenberg, says technology is an ambivalent process hanging between different possibilities. The values of a social system and its ruling class are present in machines before anyone assigns them a goal. Because that is a historical choice, it can be contested.\n\nIt attacks capitalism by attacking its kind of rationality. That rationality claims to be neutral and universal, but it was invented for purposes in particular settings.",
+    "c": [
+     {
+      "t": "Choosing technologies chooses who we become",
+      "l": "Which tools a society adopts shapes what kind of people its members turn into, which then shapes their next choices.",
+      "b": "Technical arrangements make up a world in which practices arise, and those practices structure how we perceive. There is no free use in the instrumental sense, because following one technological path makes the user into one kind of human with one set of values.",
+      "q": "By choosing our technologies, we become what we are, which in turn influences future choices.",
+      "p": 4
+     },
+     {
+      "t": "Formal rationality turns objects into mere means",
+      "l": "Calculating reason strips things down to the functions they can serve and ignores their own purpose.",
+      "b": "Formal rationality abstracts a few measurable properties from a whole and judges objects by what they can be made to do in an outside system. It looks *value-free* because it does not say what the ends should be.\n\nIt is also *value-laden*, because it overlooks the object's own **telos** (its inner aim or fulfilment). Objects are treated as frozen and ready to be manipulated from above, which serves whoever sets the goals."
+     },
+     {
+      "t": "Interests harden into technical codes",
+      "l": "When one group's interests win, they get written into the technical rules for how things are built.",
+      "b": "Every technological system serves some participants' interests and ignores others. A social order privileges some interests, which then get codified twice: as rights in ethical demands, and as laws and **technical codes**.\n\nA technical code is an interest turned into a technically coherent solution. A classic example is breaking skilled work into simple steps for the sake of efficiency. An ethical demand can also sink below the surface into a technical code.",
+      "q": "Ethics are realized not only in discourse and in action but also in artifacts.",
+      "p": 5
+     },
+     {
+      "t": "Deskilling moves skill into capital",
+      "l": "Machines that split complex work into simple tasks shift power from workers to owners without any open force.",
+      "b": "Deskilling cuts labour costs, but it also takes workers' skills and turns them into an objective power owned by the capitalist. This is **hegemony**: rule that feels like common sense rather than force. Rationality now does the job religion and tradition once did.\n\nFreed from guilds, custom and community, the capitalist gains **operational autonomy**, the power to choose among ways of organizing work regardless of tradition or workers' wishes. Technical decisions keep reproducing that autonomy.",
+      "q": "Thus the worker is subordinated to the conditions of work, but this is not coercive in nature, instead it is achieved through technology.",
+      "p": 6
+     },
+     {
+      "t": "Bias lives in the configuration, not the parts",
+      "l": "The building blocks of a machine may be neutral, but how they are combined and introduced reflects someone's interests.",
+      "b": "Technologies are assembled from fairly neutral technical elements. Social criteria then select one arrangement out of many possible ones. The bias sits in the choice of time, place and manner of introduction.\n\nTechnology only looks neutral when we picture a machine as the sum of its abstract parts.",
+      "q": "Technologies are “formally biased”, the bias originates not in their technical elements but in their specific configurations in a real world of concrete contingencies.",
+      "p": 7
+     },
+     {
+      "t": "What the powerful shaped, others can reshape",
+      "l": "Because technology follows social interests, a different group with different interests can redesign it.",
+      "k": "join",
+      "b": "If choosing tools makes us who we are, formal reason hides its bias, interests become codes, deskilling shows the code at work, and the bias lies in configurations, then technology is not destiny. It is a dependent variable.\n\nCritical theory calls for a new modernity with more democratic participation in technology. It aims at what Feenberg calls *secondary instrumentalization*, the level where artifacts meet social and cultural context. There it seeks redesigns that account for effects on users, workers and the environment.",
+      "q": "Technology is a dependent variable in the social system, shaped to achieve the interests of the dominant social class, and can thus be reshaped to achieve new interests by a different group.",
+      "p": 5
+     }
+    ]
+   },
+   {
+    "t": "Modern rationality cannot give us a way of life",
+    "l": "Max Weber shows that the calculating reason of science, law and markets runs our institutions but cannot tell us how to live.",
+    "b": "Weber, read through Stephen Kalberg, treats rationality as plural. There are different ways the mind tries to turn scattered events into a meaningful order, and each tends to produce its own way of life.",
+    "c": [
+     {
+      "t": "Four ways to master reality",
+      "l": "Weber names practical, theoretical, substantive and formal rationality, each ordering life by a different standard.",
+      "b": "- **Practical**: choosing the best means for one's own interests, accepting reality as it is (merchants, traders).\n- **Theoretical**: mastering reality through abstract concepts rather than action (priests, philosophers, scientists).\n- **Substantive**: ordering action by a value, such as friendship, patriotism or socialism.\n- **Formal**: calculating means and ends by universal rules, \"without regard to persons\" (bureaucracy, law, markets, experimental science).\n\nWhat is non-rational for Weber is action from tradition, custom or emotion.",
+      "q": "All rationalities can be understood as mental processes that consciously strive to master reality.",
+      "p": 7
+     },
+     {
+      "t": "Institutions can run on different motives",
+      "l": "The same rule-bound system can be kept going by belief, by self-interest or by habit.",
+      "b": "Prussian civil servants were punctual and precise because they believed in a bureaucratic ethic. In other times a bureaucracy might run on fear of losing your job, or on custom.\n\nCapitalism itself grew from the Protestant work ethic, which made disciplined work and frugal reinvestment a path to salvation. That belief has vanished, but the formal economic activity continues: once a calling, now something we are forced into."
+     },
+     {
+      "t": "Only an ethic of conviction orders a whole life",
+      "l": "Neither self-interest nor rules can reshape how people live, only a unified set of moral values held as binding.",
+      "b": "Scientists do not run their friendships by hypotheses, and managers do not live by procedure manuals. In daily life both fall back on practical self-interest.\n\nOnly substantive rationality, when its values are worked into a single comprehensive ethic, can rule a whole life. It opens a gap between how things are and how they should be, and pushes action to close it.",
+      "q": "Only ethical rational action can rupture traditional ways of life and attitudes.",
+      "p": 10
+     },
+     {
+      "t": "Science is a hidden value system that empties meaning",
+      "l": "Science claims to be value-free, yet the scientific worldview is itself a set of values, and it has drained meaning from life.",
+      "b": "In the West the scientific worldview has replaced the Judeo-Christian one. Science treats values as outside its subject matter, yet the worldview as a whole is a substantive rationality.\n\nValues get pulled out of belief and subjected to measurement. Older religious systems now look empty, and with ethical rationality suppressed, practical self-interest comes back to compete with formal rules."
+     },
+     {
+      "t": "Rules and self-interest with no ethic above them",
+      "l": "Together these leave modern people caught between impersonal rules and private interest, asking what being human means.",
+      "k": "join",
+      "b": "Rationality comes in many types. Systems can run on any motive. Only ethics can order a life, and science has crowded ethics out. So law, economy, knowledge and politics now run unchecked by ethical claims, and only self-interest predominates.",
+      "q": "What sort of humans are we in the scientific age?",
+      "p": 11
+     }
+    ]
+   },
+   {
+    "t": "Heidegger: technology is a way of revealing the world",
+    "l": "For Heidegger, modern technology is above all a way of seeing that makes everything, ourselves included, show up as raw material.",
+    "b": "Read through Michael Zimmerman, Heidegger gives modern technology three meanings: industrial techniques and systems, the modern worldview, and a way of *disclosing* things that makes both possible. The third mattered most to him.",
+    "c": [
+     {
+      "t": "A thinker resisting modernity",
+      "l": "Heidegger built his critique out of hostility to Enlightenment values and to industrial technology.",
+      "k": "context",
+      "b": "The notes say Heidegger developed his view in resistance to modernist ideas. The author keeps flagging problems in the footnotes: Heidegger's determinism, his weakening of human agency, and whether he simply raises humans above animals in a new way."
+     },
+     {
+      "t": "We meet things as tools before objects",
+      "l": "In everyday life we deal with things as useful equipment, and only later step back to see them as objects to analyze.",
+      "b": "Things are first **ready-to-hand** (in use) rather than **present-at-hand** (objects for study). A cobbler's hammer is part of a web of references: leather, nails, shoe, customer. While the work goes well, the hammer vanishes from attention.\n\nWhen the tool breaks or goes missing, that whole web suddenly shows itself. Practice comes before theory, and detached scientific seeing is derived from engaged doing.",
+      "q": "The tool becomes transparent in the course of work, tools must be invisible to work right, to be authentically ready-to-hand it must withdraw.",
+      "p": 12
+     },
+     {
+      "t": "Humans are the clearing where things show up",
+      "l": "Human existence is the open space in which anything can appear as meaningful at all.",
+      "b": "**Dasein** (\"being there\") is the kind of being that understands its own being and others'. It is always already *thrown* into a world of relationships, and its basic way of being is **care**.\n\nTruth is first **aletheia**, unconcealment: things showing themselves. Matching statements to facts comes later. Language is not a tool we have. It opens the world, so in a sense language has us. And because we are finite and mortal, things never show themselves fully. They always keep something hidden.",
+      "q": "If there is no human existence, beings would not “mean” anything.",
+      "p": 12
+     },
+     {
+      "t": "Enframing turns everything into standing reserve",
+      "l": "The essence of technology is a way of revealing that treats every being as stock waiting to be used.",
+      "b": "**Gestell** (*enframing*, literally a rack or frame) is the historical stamp that makes us see everything as **Bestand**, standing reserve. Things become stockpiles of interchangeable energy and matter.\n\nThis way of revealing comes *before* modern science, not after it. It shows up as the drive to abolish distance, so that homogeneous space replaces rooted *place*. It shows up as the \"world picture\", where everything exists only as set before a viewing subject. And work is recast as mere function and performance.",
+      "q": "The essence of technology is by no means technological.",
+      "p": 21
+     },
+     {
+      "t": "Humans become raw material too",
+      "l": "In the end the technological system treats people themselves as resources to be steered, measured and normalized.",
+      "b": "Cybernetics, the science of steering through feedback, erases the difference between machines, animals and humans, since information makes no distinctions. Humanity becomes its own object, as in genetics.\n\nFollowing Foucault, modern institutions such as factories, hospitals and barracks keep people under constant watch to produce \"normal\" people suited to the system. Old power was visible and its subjects hidden. Now power is invisible and its subjects are made completely visible.",
+      "q": "Technology is no longer an instrument serving the ends of man; man has become the means for a technological end which is no longer foreseeable or under human control.",
+      "p": 18
+     },
+     {
+      "t": "Making once meant letting things come forth",
+      "l": "The Greek idea of craft, techne, was about revealing and caring for what a thing could be, not forcing matter into shape.",
+      "b": "We usually think of making as *causing*: a force pushes matter into a form. Heidegger rereads Aristotle's four causes as four ways a thing is *indebted* for coming into being.\n\nA silver chalice owes itself to the silver, to its form, to its purpose as a sacrificial vessel, and to the silversmith. She is not the one who effects it but the one who considers carefully and gathers the other three together. For Heidegger the craftsman's hand, tied to language and thought, is how a world gets opened up.",
+      "q": "Techne is not making, manipulating, or in the using of means, but rather the revealing, a disclosing, that brings forth, and is therefore not a manufacturing.",
+      "p": 24
+     },
+     {
+      "t": "Release comes through openness, not control",
+      "l": "We cannot escape technology by mastering it, only by loosening our urge to master everything.",
+      "k": "join",
+      "b": "Engaged tool use, the human clearing, enframing, the reduction of humans to resources, and the older sense of techne all lead to one point. The danger is a way of seeing, so a new gadget or a new plan cannot fix it.\n\nThe ego that tries to solve technology by doing something only repeats the will to control. What remains is a change in how we stand toward things.",
+      "q": "There is no exit from technology, no non technological utopia.",
+      "p": 22,
+      "c": [
+       {
+        "t": "Accepting technology's grip loosens it",
+        "l": "Someone free of the compulsion to control can be released from technology by accepting that it cannot be mastered.",
+        "b": "Such a person no longer sees herself as a walled-off ego that must dominate everything to feel safe. She has a meditative openness to the being of things that is neither rational nor irrational, which Heidegger calls an \"understanding standing still\"."
+       },
+       {
+        "t": "Art opens a place in homogeneous space",
+        "l": "A work of art creates a real place where things can meet, instead of the uniform grid of technological space.",
+        "b": "Entities show up for no reason; they simply are. Because the technological world has no ultimate ground, things could be otherwise. Art embodies a place within an existing historical world and also opens a new one.",
+        "q": "Art is about letting things be, as they are, independent of our projections.",
+        "p": 26
+       },
+       {
+        "t": "Shepherds of being, not beasts of prey",
+        "l": "Our highest calling is to let things show themselves and to protect them, rather than devour them for security and comfort.",
+        "k": "join",
+        "b": "Openness frees us from the will to control. Art shows what letting be looks like in practice. Together they point to a different human role. Technological humanity acts like a predator whose devices are its fangs, denying its own mortality. The alternative is a humble, finite caretaker of what appears.",
+        "q": "Human Dasein’s highest calling is to free entities and let them be, to be the “shepherd of being”.",
+        "p": 15
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Feminism: technology and gender shape each other",
+    "l": "Feminist thinkers show that machines encode ideas about men and women, and that those ideas are reinforced through machines.",
+    "b": "Feminist approaches start by doubting *technological evangelism*, the belief that technology will bring freedom, equality and good jobs for all. They ask who designs, who uses, who benefits, and whose skills count.",
+    "c": [
+     {
+      "t": "Adding women leaves the culture untouched",
+      "l": "Liberal feminism wants more women in science and engineering, but assumes those fields themselves are neutral.",
+      "b": "The liberal view treats the gender gap as a matter of opportunity and encouragement. It does not ask whether science would need to change to admit women, or whether women must trade their identity for a masculine one, for example by fitting long research careers around childcare. Meanwhile the language and symbols of technology stay masculine."
+     },
+     {
+      "t": "Machine logic dominates nature and women's bodies",
+      "l": "Radical feminism sees Western technology as a project of control over nature, women and other peoples.",
+      "b": "Machine logic cuts living links, dissects organisms into parts, and rebuilds them to male engineers' plans. Reproductive technologies such as IVF and sex selection can treat the female body as raw material.\n\nThe notes flag a paradox. The birth control pill can be read as freeing women from the tie between sex and reproduction, or as men exploiting women's bodies.",
+      "q": "Nature is a machine to be exploited in the name of progress and not a living organism.",
+      "p": 27
+     },
+     {
+      "t": "Skilled work is defined as men's work",
+      "l": "What counts as skilled has been tied to men and machines, so women get the least technical jobs.",
+      "b": "Labour process theory shows capitalists designing technology to control workers, but it misses gender. Craft guilds kept women out of skilled jobs from the industrial revolution on.\n\nWhen British typesetting moved from hot metal to computer photocomposition, male printers felt it as an attack on their masculinity. Unpaid housework and the sexual division of labour keep women away from control of technology at home and at work.",
+      "q": "The association between technology and masculinity is what constitutes skilled work.",
+      "p": 28
+     },
+     {
+      "t": "Social choices, not merit, decide which technology wins",
+      "l": "Technologies are socially shaped, so the one that succeeds is not necessarily the best one.",
+      "b": "The constructionist view rejects determinism. Many technical options exist, and social factors pick among them (*interpretative flexibility*).\n\n- The quieter, effective gas fridge lost to the electric one because General Electric had more clout.\n- The microwave began as a gadget for men next to stereos, then was reframed as a kitchen good for housewives.\n- The Pill was built around a standard 28-day cycle, as if all women's bodies were the same.\n- Typewriters were made in sewing machine factories with piano-style keys, which made typing \"women's work\".",
+      "q": "Technological change is a contingent and heterogeneous process.",
+      "p": 29
+     },
+     {
+      "t": "Cyberspace promises escape from the body",
+      "l": "Cyberfeminism hoped digital networks would free women from gender, but this can excuse doing nothing.",
+      "b": "Cyberfeminists saw digital tech as fluid, non-linear and parallel, which they linked to women's ways of working. They saw online identity as free of sex, age and race.\n\nThe notes push back. Fleeing the body is an old male fantasy of space as freedom. Real communities rest on resources and on unpaid care work, mostly done by women. And calling the medium inherently feminine is its own technological determinism.",
+      "q": "If digital technology is inherently feminine, there is no need for social and political action; the status quo is therefore legitimated and maintained.",
+      "p": 32
+     },
+     {
+      "t": "Even objectivity was built by gentlemen witnesses",
+      "l": "Science's claim to neutral truth rested on a social setup that counted only certain men as reliable observers.",
+      "b": "Donna Haraway calls the view from nowhere the *god trick*. Boyle's air pump experiments needed three technologies: the pump, a literary way of reporting to absent readers, and social rules among gentlemen.\n\nThe ideal **modest witness** was a calm, uninvolved, white European man. Women entered the Royal Society nearly 300 years later. Meanwhile science pictured nature as a passive woman to be mastered.",
+      "q": "Therefore a “Matter of fact” is both a sociological construct, as well as an epistemological category",
+      "p": 32
+     },
+     {
+      "t": "The cyborg blurs every boundary, for better or worse",
+      "l": "The cyborg, a human-machine hybrid, breaks categories like male and female, but it is also a child of militarism and capitalism.",
+      "b": "The cyborg crosses lines between living and dead, human and machine, nature and culture. The OncoMouse, a patented cancer-research mouse, is one: life turned into private property.\n\nThe notes see the cyborg as two-faced. It is potentially liberating against fixed gender essences, yet it echoes the old male dream of escaping the body.",
+      "q": "The Cyborg stands for hybridization, a denial of traditional gender categories and a defeat of essentialisms.",
+      "p": 34
+     },
+     {
+      "t": "Technofeminism: gender and machines are made together",
+      "l": "Technology and gender produce each other, so changing one means working on both.",
+      "k": "join",
+      "b": "Each strand adds a piece. Liberal feminism exposes the masculine culture. Radical feminism shows the domination built in. The labour studies show skill is gendered. Constructionism shows outcomes are contingent. The critique of cyberfeminism warns against tech-based escape. Haraway reveals that objectivity is social, and the cyborg shows categories can break.\n\nJudy Wajcman's **technofeminism** joins them. Technology is a seamless network of artifacts, people, organizations and meanings. Gender is materialized in machines, and masculinity and femininity get their meaning through them.",
+      "q": "Technology is both a source and consequence of gender relations.",
+      "p": 34
+     }
+    ]
+   },
+   {
+    "t": "Design is where we choose what humans become",
+    "l": "If values live inside technology, then the design process is where we decide which values, and whose life, get built in.",
+    "k": "join",
+    "b": "Each lens feeds this point. Science supplies power with no compass. Borgmann shows convenience quietly replacing engagement. The fatalist views are cleared away. Critical theory shows interests are built in and can be rebuilt. Weber shows calculation cannot supply meaning. Heidegger shows a whole way of seeing at stake. Feminism shows gender woven through the machines.\n\nWhat remains is a practical question for designers: what concept of human life is this object carrying?",
+    "c": [
+     {
+      "t": "Designers write scripts into things",
+      "l": "Every design carries a plan for how users should act, and the finished object enforces that plan.",
+      "b": "A developer maps out how a system will be used and inscribes that plan into it. The plan sets roles for users and for the artifact. Non-human things become **actants** that shape how people move and behave.\n\nOnce a technical system is woven into social life it disappears from view, ready-to-hand.",
+      "q": "The technology becomes an actant imposing its programmes of actions on users.",
+      "p": 34,
+      "e": "A speed bump makes every driver slow down, whether or not anyone is watching."
+     },
+     {
+      "t": "No designer stands outside society",
+      "l": "Designers are shaped by the same social context they are trying to design for, so they cannot see it from outside.",
+      "b": "Technology comes from *heterogeneous engineering*: building an environment in which the favored product looks viable, through economic, political and cultural pressures as much as technical ones. The notes ask how a designer can grasp all of this when she is made by it.\n\nDesign also does not end in the lab. Users and markets keep reshaping a product, as the microwave's journey shows."
+     },
+     {
+      "t": "Whether it works depends on who judges",
+      "l": "There is no neutral test of a technology, because each group measures success by its own background assumptions.",
+      "b": "Different groups bring different criteria, and every test rests on hidden assumptions. There is no independent fact apart from theory.\n\nAutomated machine tools show this. A design that copied skilled machinists' movements was dropped for numerical control, chosen to weaken unions. Yet management still needed skilled machinists to run the new tools."
+     },
+     {
+      "t": "Fixes fail when social relations stay put",
+      "l": "Adding new technology rarely helps if the relationships around it, such as who does the housework, do not change.",
+      "b": "The \"wired home\" focuses on heating, security and entertainment, which is a masculine picture of a house. Time-saving appliances have not lightened women's domestic load. Women who earn more mostly buy their way out with hired help and takeaways.\n\nThe possibilities of a technology lie in the social relations around it, not in the artifact alone.",
+      "q": "Most design focuses on technological fixes, and not a change in the social relations between men and women.",
+      "p": 35
+     },
+     {
+      "t": "Bring the missing voices into design",
+      "l": "Because politics is already inside technology, the fix is to let women and other excluded groups help decide what gets built.",
+      "k": "join",
+      "b": "Scripts are inscribed by people who cannot step outside their context, judged by contested criteria, and too often aimed at fixes rather than relationships. The answer the notes reach for is participation: participatory design that counts the knowledge of women and other marginalized groups, and democratic say over research and design.\n\nThat also means asking about a product's material realities, such as the mining of coltan and sweatshop labour. And it means asking which interests drive innovation at all. Since technology already embodies values, it can be made to embody different ones."
+     }
+    ]
+   }
+  ]
+ }
+}

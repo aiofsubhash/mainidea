@@ -1,0 +1,378 @@
+{
+ "slug": "hybrid-recommender-systems-for-mental-health",
+ "title": "Exploring the Impact of Hybrid Recommender Systems on Personalized Mental Health Recommendations",
+ "author": "Idayati Mazlan, Noraswaliza Abdullah, Norashikin Ahmad",
+ "year": "2023",
+ "kind": "paper",
+ "themes": [
+  "Technology and society",
+  "Body and health"
+ ],
+ "source": {
+  "label": "IJACSA Vol. 14, No. 6, 2023 (printed journal page numbers, 935 to 944)"
+ },
+ "tree": {
+  "t": "Blending recommendation methods personalizes mental health help",
+  "l": "Apps that combine several ways of choosing suggestions can match mental health support to each person better than any single method can.",
+  "b": "A **recommender system** is software that guesses what you will find useful and puts it in front of you, like the \"you might also like\" row in a shop or streaming app.\n\nThis paper reviews how such systems are used in mental health apps. It argues that **hybrid** systems, which mix several recommending methods, give suggestions that are more accurate, more relevant and more varied. That raises engagement with support. The authors add that this only works with good data, careful design, honest ways of measuring success, and attention to privacy and fairness.",
+  "q": "Hybrid recommender systems combine two or more recommendation techniques to optimize algorithms and address limitations",
+  "p": 935,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A 2023 review by three computer scientists in Malaysia, written as digital mental health resources multiplied.",
+    "k": "context",
+    "b": "The authors work at the Universiti Teknikal Malaysia Melaka, in a centre for advanced computing. Mental health apps, online therapy and self-help libraries had grown fast, and people faced a flood of options.\n\nMost research on hybrid recommenders dealt with shopping, banking or entertainment. The authors set out to gather what was known about hybrids for mental health specifically.",
+    "q": "this study adds a valuable perspective to the broader body of knowledge that predominantly encompasses general domains such as e-commerce or entertainment",
+    "p": 941
+   },
+   {
+    "t": "Mental health help must fit the person",
+    "l": "People seeking support differ so much that generic suggestions waste their time and lose their interest.",
+    "c": [
+     {
+      "t": "Too many options overwhelm people",
+      "l": "A recommender cuts a huge library of resources down to the few that suit you.",
+      "b": "The paper lists the benefits of recommenders for digital mental health: less **option overload**, better engagement with digital therapy, better use of personal data, and support for managing your own care.\n\nThe resources involved include self-help articles, therapy exercises, guided meditations, worksheets for cognitive behavioural therapy, and relaxation and mindfulness practices.",
+      "e": "Instead of scrolling through 300 meditations, an anxious user sees three short breathing exercises that people like them found calming."
+     },
+     {
+      "t": "Tailored tasks keep people engaged",
+      "l": "When an app learns which therapy tasks you find useful or enjoyable, you are more likely to keep doing them.",
+      "b": "Treatments backed by research, which the paper calls **empirically supported treatments**, may work better in practice when they are adjusted to the individual. People with severe mental illness may also need individual support, such as flexible appointments and follow-up that does not wait for them to ask.\n\nPersonal recommendations let users drift toward the assignments they actually benefit from, which keeps them involved."
+     },
+     {
+      "t": "Personal tuning beats redesigning for groups",
+      "l": "Adjusting help for each person can be cheaper and easier than building separate versions of a treatment for every group.",
+      "b": "Adapting a therapy for a whole population group means creating and testing a new version, which costs money and eats into clinic capacity. Tuning to the individual inside one system sidesteps that.\n\nThe paper also notes that predicting a patient's outcomes and costs from their starting data could guide treatment choices before therapy even begins.",
+      "q": "Alternatives to adaptation for various groups, which can be expensive to create and evaluate, challenging to execute in everyday clinical practice, and may diminish service capacity, include personalization on an individual level",
+      "p": 938
+     },
+     {
+      "t": "Suggestions can stretch a therapist's reach",
+      "l": "Good automatic suggestions can keep online treatment personal even when no therapist is constantly watching.",
+      "b": "A system can draw on your past choices, the opinions of similar users and your current situation to propose the next therapy task. That keeps treatment personal between sessions, or in apps with no human therapist at all.\n\nRecommenders aimed at ordinary people, not clinicians, can also nudge users to change behaviour by offering better options and useful knowledge.",
+      "q": "This method of personalization can enhance participation and results in online mental health treatments without necessitating constant interaction with a real-world therapist",
+      "p": 938
+     },
+     {
+      "t": "A recommender as a scalable personal guide",
+      "l": "Software that sorts resources for each person can carry tailored support to many people without needing more clinicians.",
+      "k": "join",
+      "b": "Each part adds a reason:\n\n- Filtering a flood of options makes help usable.\n- Tailoring keeps people engaged.\n- Individual tuning is cheaper than redesigning treatments for groups.\n- Automatic suggestions work between or without therapist visits.\n\nTogether they make the recommender a guide that can grow to serve many people, which the paper says can improve decisions and outcomes and lower healthcare costs."
+     }
+    ]
+   },
+   {
+    "t": "Hybrids join methods that each see one slice",
+    "l": "Every single way of recommending has a blind spot, so hybrids blend them, though the blending is hard in its own right.",
+    "c": [
+     {
+      "t": "Each single method misses something",
+      "l": "There are five main ways to pick suggestions, and each relies on one kind of information.",
+      "c": [
+       {
+        "t": "Collaborative filtering: people like you found this useful",
+        "l": "This method recommends what similar users rated highly, without needing to understand the items themselves.",
+        "b": "Users rate things, and the system treats those ratings as a rough sign of interest. It finds your \"neighbours\", people whose ratings look like yours, and weights their preferences to make suggestions.\n\nIt predicts well, but it has known weak points:\n- **Cold start**: new users and new items have no ratings yet.\n- **Sparsity**: most people rate only a few items, so data is thin.\n- **Scalability**: comparing everyone with everyone gets heavy as users grow.",
+        "q": "before being recommended, a new item must have a high number of user ratings in collaborative filtering",
+        "p": 936,
+        "e": "People whose mood logs resemble yours rated a morning walking exercise highly, so the app suggests it to you."
+       },
+       {
+        "t": "Content-based filtering: more of what suits you",
+        "l": "This method describes each item by its features and recommends items whose features match what you have liked.",
+        "b": "Here the system looks at the items themselves: topic, format, length, and so on. It compares them with your profile, often built from your browsing and engagement in the app.\n\nOne study built a system that links a health video on YouTube to trustworthy health education pages on MedlinePlus by matching their meaning. The problems in mental health are thin data and the need to keep the system updated so it stays relevant.",
+        "q": "One challenge is the lack of data on mental health, which can limit the effectiveness of the recommendation system.",
+        "p": 936
+       },
+       {
+        "t": "Knowledge-based filtering: what clinical rules advise",
+        "l": "This method suggests activities based on medical records and clinical guidelines rather than on other users' tastes.",
+        "b": "Clinical knowledge is stored in an **ontology**, a structured map of concepts and how they relate, such as which symptoms point to which care steps. A **clinical decision support system** reads this map together with patient information and gives clinicians options and alerts.\n\nOne example is a monitoring system for patients with bipolar I disorder. Because it needs no ratings, this method can help where the others have no data yet."
+       },
+       {
+        "t": "Demographic filtering: suggestions by who you are",
+        "l": "This method recommends therapy tasks based on facts like age, gender and location.",
+        "b": "It is crude on its own, but it works from the first minute, before the user has rated anything. The paper notes elsewhere that demographics can also change how strongly people respond to personalization, so this information matters beyond simple matching."
+       },
+       {
+        "t": "Context-aware filtering: what fits right now",
+        "l": "This method adjusts suggestions to your current mood, place and time of day.",
+        "b": "The same person may need a calming exercise late at night and an activity plan on a Saturday morning. Context-aware versions of collaborative filtering, such as **factorization machines**, fold these circumstances into the prediction. In a cited study they beat simpler baseline methods by roughly 8 percent on prediction error.",
+        "e": "At 11 pm, with a logged low mood, the app offers a sleep wind-down instead of a social outing."
+       },
+       {
+        "t": "Every method's blind spot is another's strength",
+        "l": "Because each method fails in a different place, putting them together lets one fill the gaps another leaves.",
+        "k": "join",
+        "b": "Each method brings one kind of information and one weakness:\n\n- Collaborative filtering knows crowd taste but stalls without ratings.\n- Content-based filtering knows the items but lacks mental health data.\n- Knowledge-based filtering knows clinical rules and works from day one.\n- Demographic filtering knows who you are before you click anything.\n- Context-aware filtering knows your moment but needs the others to know you.\n\nThat pattern of matching strengths and gaps is the case for building hybrids."
+       }
+      ]
+     },
+     {
+      "t": "Three ways to combine methods",
+      "l": "Methods can be blended by weighting their scores, showing their results side by side, or running one after another.",
+      "c": [
+       {
+        "t": "Weighted: blend scores by trust",
+        "l": "Each method's scores count in proportion to how well it performs, and the blend makes one final list.",
+        "b": "One cited study ran baseline, content-based and collaborative models separately, kept the best two, and combined them with weights. This is a form of **ensemble learning**, where several models vote together.",
+        "q": "This strategy assigns different weights to different recommendation techniques based on their performance and combines them to generate a final recommendation list",
+        "p": 937
+       },
+       {
+        "t": "Mixed: show several lists together",
+        "l": "Results from different methods appear side by side in the app instead of being merged into one score.",
+        "b": "The blending happens at the screen, not in the maths. The paper cites a book recommender built this way and deployed on a popular platform.",
+        "e": "A home screen shows \"Popular with people like you\" next to \"Based on what you've read\"."
+       },
+       {
+        "t": "Cascade: one method filters, another ranks",
+        "l": "A first method narrows the field, then a second method orders what is left.",
+        "b": "This suits methods with different strengths, such as a broad but rough filter followed by a precise ranker. A close cousin, the **augmented** hybrid, feeds one method's output in as extra input to another. A cited system for online discussion groups passed the output of one algorithm into a second.",
+        "q": "Cascade hybrids use one technique to pre-filter items and another technique to rank the filtered items",
+        "p": 938
+       },
+       {
+        "t": "Strategies turn separate strengths into one service",
+        "l": "Each blending strategy is a different way to let one method cover another's weakness.",
+        "k": "join",
+        "b": "Weighting trusts the better method more, mixing lets users see different angles, and cascading uses each method where it is strongest. Hybrids built this way already serve shopping sites and banks, sometimes adding **sentiment analysis**, which reads the feeling in customer reviews. The authors argue the same strategies can make mental health suggestions accurate, relevant and personal."
+       }
+      ]
+     },
+     {
+      "t": "Combining methods brings its own problems",
+      "l": "Mixing methods raises new problems with data, tuning and choosing what to combine, and it does not fully cure cold start.",
+      "c": [
+       {
+        "t": "Different methods need different data",
+        "l": "Each method feeds on its own kind of data, and merging those data cleanly is hard.",
+        "b": "Data may not fit together, may need heavy cleaning, or may be of poor quality. Only when the merge works does the system get a full view of both the person and the items.",
+        "q": "collaborative filtering requires user-item interaction data, while content-based filtering requires item content data.",
+        "p": 941
+       },
+       {
+        "t": "Fusing algorithms means finding the right balance",
+        "l": "Algorithms built on different assumptions must be tuned so their outputs combine well.",
+        "b": "Tools include weighted averaging, **stacking** (training one model to combine others' predictions) and other ensemble methods. The hard part is finding the weights or rules that balance each algorithm's contribution."
+       },
+       {
+        "t": "Choosing which methods to use",
+        "l": "The best mix depends on the data you have, how much of it there is, and what the system is for.",
+        "b": "With so many algorithms available, picking the right ones is a problem in itself. The paper suggests systems might even use machine learning to choose the best algorithm for each request on the fly."
+       },
+       {
+        "t": "Cold start does not fully go away",
+        "l": "Even a hybrid struggles to make good suggestions for brand-new users or items.",
+        "b": "Knowledge-based rules and asking users for feedback help, because they work without a rating history. But the first days of a new user remain the weakest point.",
+        "q": "However, it is still difficult to ensure correct suggestions during the cold start phase",
+        "p": 941
+       },
+       {
+        "t": "Blending well takes deliberate choices",
+        "l": "A hybrid only beats its parts when its data, mix and tuning are chosen with care.",
+        "k": "join",
+        "b": "Merging data, balancing algorithms, picking the mix and covering new users are all design decisions. Get them right and combining methods is a powerful way to improve results; get them wrong and the hybrid inherits its parts' weaknesses."
+       }
+      ]
+     },
+     {
+      "t": "One list built from many views of the user",
+      "l": "A well-designed hybrid merges crowd taste, content, clinical knowledge and context into one better set of suggestions.",
+      "k": "join",
+      "b": "The single methods supply different views of the person. The blending strategies supply ways to merge those views. The problems of combining set the conditions for doing it well.\n\nTogether, a hybrid can weigh what similar people found helpful, what the content is, what clinical guidance says and what the person needs right now."
+     }
+    ]
+   },
+   {
+    "t": "A hybrid needs a fuller picture of the person",
+    "l": "Good mental health suggestions depend on combining data about the person, their condition, their treatment and how they use the app.",
+    "c": [
+     {
+      "t": "Who the user is and what they like",
+      "l": "Basic facts, personality and stated preferences shape which suggestions will land.",
+      "b": "The paper's example table lists:\n- **Demographics**: age, gender, language.\n- **Personal characteristics**: introvert or extrovert, openness to new experience.\n- **Preferences**: favoured kinds of treatment, content and language."
+     },
+     {
+      "t": "The mental health profile",
+      "l": "The person's diagnosis and current symptoms tell the system what kind of help is relevant.",
+      "b": "Examples include diagnosed conditions such as anxiety, depression or bipolar disorder, and symptoms such as mood, sleep and thinking problems."
+     },
+     {
+      "t": "What treatment has already been tried",
+      "l": "Past therapies and medications show what a person has used and for how long.",
+      "b": "The table lists therapy type and duration, alternative therapies, and the type of medication and how long it was used. Clinical systems can combine this history with guidelines to suggest options to doctors."
+     },
+     {
+      "t": "How users answer and act in the app",
+      "l": "Onboarding answers, coaching chats and browsing habits reveal needs as the person uses the service.",
+      "b": "One platform matched content using users' answers to sign-up questions, or the similarity in meaning between a coaching conversation's transcript and the descriptions of content cards. Usage statistics such as browsing history, engagement with resources and community activity also feed the system."
+     },
+     {
+      "t": "Choosing features that capture mental health",
+      "l": "Combining these sources and picking the right features is what lets a hybrid personalize therapy.",
+      "k": "join",
+      "b": "Personal facts say who someone is, the profile says what they are dealing with, treatment history says what has been tried, and app behaviour says what they need now. A **feature** is a measurable detail the algorithm uses. Choosing features that reflect mental health, not just shopping-style preferences, keeps suggestions accurate and relevant.",
+      "q": "By combining different data sources and selecting appropriate features, hybrid recommender systems can provide important therapy personalization services in mental health care",
+      "p": 939
+     }
+    ]
+   },
+   {
+    "t": "Success is hard to measure in mental health",
+    "l": "Judging a mental health recommender takes several kinds of tests, because no single number shows whether people got better.",
+    "c": [
+     {
+      "t": "Offline tests replay past data",
+      "l": "Offline evaluation checks the system against historical records, with no live users involved.",
+      "b": "The data is split into a training set the system learns from and a testing set it is graded on. It is cheap and repeatable. In one study it showed collaborative filtering beating a basic baseline at predicting how much users would gain from a new therapy task.",
+      "q": "However, offline evaluation may not capture real-time user interactions and feedback.",
+      "p": 939
+     },
+     {
+      "t": "Online tests watch real users",
+      "l": "Online evaluation puts the system in front of real people and records how they respond.",
+      "b": "Methods include **A/B testing**, where two groups see different versions, and **randomized controlled trials**. These reveal satisfaction, engagement and behaviour. The paper notes there is little published work on online evaluation of hybrid systems specifically.",
+      "q": "However, it can be challenging to control external factors and account for user biases.",
+      "p": 940
+     },
+     {
+      "t": "Accuracy metrics check whether hits are right",
+      "l": "Accuracy metrics compare suggestions with what users actually wanted or did.",
+      "b": "- **Precision**: what share of the suggestions were relevant.\n- **Recall**: what share of all relevant items were suggested.\n- **F1 score**: a balance of the two.\n- **Mean absolute error (MAE)**: how far predicted ratings land from real ones on average.\n\nEven these are not computed the same way everywhere.",
+      "q": "The only statistic that all papers and libraries agree on is precision; other metrics may be interpreted differently",
+      "p": 940
+     },
+     {
+      "t": "Ranking metrics check whether good items come first",
+      "l": "Relevance metrics reward a system for putting the most useful suggestions at the top of the list.",
+      "b": "Examples are **Mean Average Precision (MAP)**, **Normalized Discounted Cumulative Gain (NDCG)** and **Precision at K** (how many of the top K are relevant). A proposed measure that combines list order with prediction error is described as sharper for top-of-list recommendations.",
+      "e": "A list with the most helpful exercise in first place scores higher than one that buries it at number nine."
+     },
+     {
+      "t": "Satisfaction metrics ask the user",
+      "l": "Surveys, ratings and comments show whether people felt the suggestions fit them.",
+      "b": "These capture subjective experience: acceptance and perceived relevance. The paper says satisfaction should be tested before a system goes into real use, and cites work linking satisfaction to both accuracy and variety.",
+      "q": "the most accurate and diverse recommendations are those that would result in the highest levels of consumer satisfaction",
+      "p": 940
+     },
+     {
+      "t": "What counts is wellbeing, not just correct guesses",
+      "l": "In mental health the real targets are satisfaction, sticking with treatment and clinical improvement, and these are the hardest to measure.",
+      "k": "join",
+      "b": "Offline tests give control, online tests give realism. Accuracy, ranking and satisfaction metrics each catch something the others miss. No single metric captures how a hybrid performs, so metrics must be chosen for the problem at hand.\n\nBehind all of them sit the outcomes that matter: does the person stay with treatment and feel better?",
+      "q": "These metrics can be challenging to evaluate due to the subjective nature of user satisfaction and the complexity of measuring treatment adherence and clinical outcomes.",
+      "p": 939
+     }
+    ]
+   },
+   {
+    "t": "Early evidence from real apps",
+    "l": "A handful of small studies suggest recommenders help in mental health apps, but the evidence is still young.",
+    "c": [
+     {
+      "t": "A therapy game predicted helpful tasks",
+      "l": "In a behavioural activation therapy game, collaborative filtering predicted which new tasks would help users better than a simple baseline.",
+      "b": "Using techniques such as **matrix factorization** (finding hidden patterns in a ratings table) and **k-nearest neighbours** (borrowing from the most similar users), prediction error fell by about 6.5 to 8.3 percent compared with the baseline."
+     },
+     {
+      "t": "Recommended content got finished most",
+      "l": "On an on-demand mental health platform, content opened from the recommendations section had the highest completion rates.",
+      "b": "Two content recommenders were compared. Suggestions based on sign-up answers worked best for brand-new users and for people who used the app only for content. Suggestions based on coaching conversations could change as new information came up in sessions."
+     },
+     {
+      "t": "A phone app nudged patients toward enjoyable activities",
+      "l": "A smartphone system for behavioural activation helped depressed patients plan and do more pleasant activities.",
+      "b": "**Behavioural activation** is a therapy for depression built on scheduling rewarding activities, since doing them tends to lift mood. The system recommended activities from a checked list based on content similarity. An 8-week feasibility study with 17 depressed patients found it supported planning and taking part in more enjoyable activities."
+     },
+     {
+      "t": "A hybrid helped smokers attempt to quit",
+      "l": "A hybrid health recommender led to more quit attempts among smokers who filled out their profiles.",
+      "b": "This is outside mental health strictly, but the authors use it to show hybrids can change health behaviour when they have enough information about the user."
+     },
+     {
+      "t": "The paper's headline gains rest on review",
+      "l": "The paper says hybrids beat single methods on five metrics, but it describes no experiment of its own.",
+      "b": "The results section reports that the hybrid outperformed single techniques on precision, recall, F1, MAP and NDCG. Yet the paper is a literature review, with no dataset, setup or numbers for such a comparison. A careful reader should take this as the authors' reading of the cited studies, not as a new finding.",
+      "q": "the hybrid recommender system consistently outperformed them in terms of precision, recall, F1 score, MAP, and NDCG.",
+      "p": 941
+     },
+     {
+      "t": "Promising, but still to be proven in trials",
+      "l": "Small, early studies point the right way, and randomized trials plus feedback-driven upgrades are the next step.",
+      "k": "join",
+      "b": "The game, the platform, the phone app and the smoking study each show recommenders raising engagement or predicting benefit. But they are small, short or partly outside mental health, and the paper's own summary goes beyond them. The cited researchers plan randomized controlled trials to test cause and effect, and to improve the algorithms using user feedback."
+     }
+    ]
+   },
+   {
+    "t": "A personal, scalable complement to mental health care",
+    "l": "Done well, hybrids give each person more accurate, more varied and more engaging suggestions, which strengthens mental health support.",
+    "k": "join",
+    "b": "Each branch feeds this conclusion. The need for personal help sets the goal. Combining methods supplies the engine. Rich data gives it a full picture of the person. Careful evaluation keeps it honest. Early studies hint that it works.\n\nThe authors see hybrids complementing, not replacing, human care: helping professionals deliver tailored plans and helping people find self-care that suits them.",
+    "c": [
+     {
+      "t": "More accurate and relevant matches",
+      "l": "By using preferences, content and clinical knowledge together, hybrids find interventions that fit a person's needs and goals.",
+      "b": "Each technique captures a different signal: what users like, what the content is, and what domain experts know. Combining them raises the chance that a person finds something both relevant and beneficial."
+     },
+     {
+      "t": "Variety instead of the same few suggestions",
+      "l": "Hybrids avoid showing everyone the same popular items and mix mainstream with alternative options.",
+      "b": "**Homogeneity** is when a recommender keeps pushing the same narrow set of items. Different methods surface different things, so their blend widens the menu, which the paper links to engagement and satisfaction.",
+      "q": "they strike a balance between mainstream and alternative interventions, catering to the unique needs and preferences of individuals seeking mental health support",
+      "p": 942
+     },
+     {
+      "t": "Suggestions that resonate keep people coming back",
+      "l": "When recommended help fits a person's needs, background and goals, they engage more and stick with treatment.",
+      "b": "Personalized intervention selection uses the user's profile to tailor what is offered. The authors claim this improves satisfaction, engagement and treatment adherence, and gives mental health professionals a tool for building tailored treatment plans."
+     },
+     {
+      "t": "Next: richer data, smarter models, users' voices",
+      "l": "Future hybrids should draw on new data, stronger AI and active user feedback.",
+      "c": [
+       {
+        "t": "New data from wearables and social media",
+        "l": "Data from wearables, social media, phone apps and health records could reveal mental states that ratings miss.",
+        "b": "Going beyond clicks and ratings would give deeper insight into a person's condition, behaviour and preferences, making suggestions more precise and better suited to the moment.",
+        "e": "A wearable showing several nights of poor sleep could prompt the app to suggest a sleep routine before the user asks."
+       },
+       {
+        "t": "AI and machine learning to sharpen suggestions",
+        "l": "Newer AI and machine learning methods could make recommendations more precise and relevant.",
+        "b": "The paper points to applying these to digital mental health therapy to raise participation and improve results."
+       },
+       {
+        "t": "Feedback loops that let users steer",
+        "l": "Asking users for ratings, surveys and reviews lets the system reweight its methods and keep up as people change.",
+        "b": "Feedback can adjust the weights or ranking that decide how much each technique counts, adapt to shifting preferences, and improve the overall experience. It also helps with cold start."
+       },
+       {
+        "t": "Deeper insight, more responsive advice",
+        "l": "New data shows more of the person, better models read it more precisely, and feedback keeps the system tied to what users actually want.",
+        "k": "join",
+        "b": "Each direction fixes a different limit: thin data, rough prediction, and a system that cannot learn from its mistakes. Together they point to recommendations that follow the person's state in real time."
+       }
+      ]
+     },
+     {
+      "t": "Trust needs privacy, fairness and explanation",
+      "l": "The more personal mental health recommenders become, the more they must protect privacy, avoid bias and explain themselves.",
+      "b": "Mental health data is highly sensitive, and recommenders can be biased, for example by treating demographic groups differently. The authors call for ethical principles built in from the start: privacy, transparency and fairness. **Explainable AI** means the system can say why it suggested something, so users can make informed choices about their own care.",
+      "q": "Techniques such as explainable AI and algorithmic transparency can help users understand how recommendations are generated",
+      "p": 942
+     },
+     {
+      "t": "Better support for people in need, earned responsibly",
+      "l": "Accurate, varied, engaging and trustworthy suggestions together are what turn a recommender into real mental health support.",
+      "k": "join",
+      "b": "Accuracy gets the right help to the person, variety keeps options open, engagement keeps them using it, future work keeps it improving, and ethics keeps it safe. The authors conclude that hybrids can improve support, treatment adherence and wellbeing, but only if research continues to tackle their challenges and limits."
+     }
+    ]
+   }
+  ]
+ }
+}

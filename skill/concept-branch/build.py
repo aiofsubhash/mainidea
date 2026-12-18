@@ -10,7 +10,7 @@
   word for word. Repeat --source once per source when the map draws on several.
   Leave --source out to skip the quote check (the build says so).
 - Writes DIR/index.html, copies the tree to DIR/map.json (unless it already lives in DIR),
-  then writes a shelf page at DIR/../index.html listing every map.
+  then writes the shelf page (Learning tiles, see shelf.py) at DIR/../index.html.
 - With --key-from (a .properties or .env file holding an Anthropic key), writes DIR/../.ask-key.js
   for the Ask AI button. Keep that file out of git and out of zips; it holds a secret.
 
@@ -111,34 +111,10 @@ def byline(m):
 
 
 def write_shelf(root):
-    maps = []
-    for d in sorted(p for p in root.iterdir() if p.is_dir()):
-        f = d / "map.json" if (d / "map.json").exists() else d / "book.json"
-        if f.exists() and (d / "index.html").exists():
-            maps.append((d.name, json.loads(f.read_text())))
-    items = "\n".join(
-        f'<a class="b" href="{d}/index.html"><b>{html.escape(m["title"])}</b><span>{html.escape(byline(m))}</span>'
-        f'<i>{html.escape(m["tree"]["t"])}</i></a>' for d, m in maps)
-    (root / "index.html").write_text(f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Concept maps</title>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{{--paper:#f6f1e7;--sheet:#fffdf8;--ink:#22201c;--ink-2:#5b554b;--ink-3:#8c8478;--rule:#e3dacb}}
-@media (prefers-color-scheme: dark){{:root:not([data-theme="light"]){{--paper:#191714;--sheet:#221f1b;--ink:#ede6da;--ink-2:#b7ad9e;--ink-3:#857c6f;--rule:#36312a}}}}
-:root[data-theme="dark"]{{--paper:#191714;--sheet:#221f1b;--ink:#ede6da;--ink-2:#b7ad9e;--ink-3:#857c6f;--rule:#36312a}}
-body{{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif}}
-main{{max-width:760px;margin:0 auto;padding:48px 16px}}
-h1{{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:34px;margin:0 0 24px}}
-.b{{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit;background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:12px}}
-.b:hover{{border-color:var(--ink-3)}}
-.b b{{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:22px}}
-.b span{{font-size:13px;color:var(--ink-3)}}
-.b i{{font-family:Newsreader,Georgia,serif;color:var(--ink-2);margin-top:8px}}
-</style></head><body><main><h1>Concept maps</h1>
-{items}
-</main></body></html>
-""")
+    """The shelf page ("Learning tiles") lives in shelf.py."""
+    sys.path.insert(0, str(HERE))
+    from shelf import write_shelf as shelf
+    shelf(root)
 
 
 def main():

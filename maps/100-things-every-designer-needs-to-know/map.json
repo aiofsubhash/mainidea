@@ -1,0 +1,1085 @@
+{
+ "slug": "100-things-every-designer-needs-to-know",
+ "title": "100 Things Every Designer Needs to Know About People",
+ "author": "Susan Weinschenk",
+ "year": "2011",
+ "kind": "book",
+ "themes": [
+  "Design and products",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "New Riders EPUB edition (2011). The text shows no printed page numbers, so citations give the EPUB section number (file order), with the book's numbered 'thing' in brackets."
+ },
+ "tree": {
+  "t": "Design for the brain people actually have",
+  "l": "People see, remember, choose and feel through a brain that guesses, tires quickly and works mostly out of sight, so good design starts from how they really work.",
+  "b": "Weinschenk gathers a hundred findings from psychology and brain research. Read together, they make one case: the person using your product is not the careful, rational, fully aware user that designers imagine.\n\nReal people take shortcuts and hold only a few things in mind. They act on feelings and habits they can't report, they respond to other people, and they make mistakes. Design that fits this real person feels easy. Design that fights it fails, however clever it is.",
+  "q": "And the totality of your audience’s experience is profoundly impacted by what you know, or don’t know, about them.",
+  "p": "Section 7 (introduction)",
+  "c": [
+   {
+    "t": "A designer who reads the research",
+    "l": "Weinschenk is a psychologist who has designed interfaces for decades, and she read hundreds of studies to pick the ones designers most need.",
+    "b": "She says she is 'one of those strange people who likes to read research'. She combined favourite theories and studies with her own years of designing software, websites and medical devices.\n\nThe book builds on her earlier *Neuro Web Design: What Makes Them Click?*, which was about unconscious mental processing and the idea of an 'old', 'mid' and 'new' brain. She also admits to a training in operant conditioning (learning through rewards), which shows in her chapters on motivation.",
+    "k": "context"
+   },
+   {
+    "t": "Seeing and reading are the brain's guesses",
+    "l": "The eyes send raw signals, and the brain builds what you 'see' and read out of expectations and past experience.",
+    "b": "Half the brain's resources go to vision, but the picture you experience is an interpretation. The same is true of reading: you don't take in letters one by one, you predict them.",
+    "q": "What our eyes physically perceive is only one part of the story.",
+    "p": "Section 8 (How People See)",
+    "c": [
+     {
+      "t": "The brain fills in what it expects",
+      "l": "Flooded with millions of signals a second, the brain uses rules of thumb from past experience to guess shapes, groups and uses.",
+      "b": "In the Kanizsa triangle you 'see' a white triangle that is only empty space between partial circles. Optical illusions like this show the shortcuts at work. Most of the time the guesses are right, which is why the brain relies on them.",
+      "c": [
+       {
+        "t": "Simple shapes are recognized fastest",
+        "l": "People identify objects from a small set of basic shapes, so simple, flat icons drawn from slightly above are the quickest to read.",
+        "b": "Irving Biederman proposed that we recognize about 24 basic shapes, called *geons*, and build every object from them. Simple geometric drawings expose those shapes quickly. 3D effects can slow recognition, because the eye delivers a flat 2D image to the brain anyway.\n\nPeople also picture objects from the *canonical perspective*, slightly above and a little to one side. They recognize and remember objects fastest from that angle, even animals they usually see from high above.",
+        "e": "Ask people anywhere to draw a coffee cup and most draw it from just above and off to the side, not straight down from the top.",
+        "img": {
+         "src": "img/05.jpg",
+         "cap": "Biederman's geons are basic 3D shapes, and familiar objects like a phone, mug, briefcase and lamp can be built from them. People identify objects by recognizing these simple building blocks.",
+         "alt": "Diagram of numbered basic geon shapes and everyday objects built from them",
+         "p": "section 11"
+        },
+        "w": [
+         {
+          "t": "The US Department of Transportation and AIGA created a set of 50 simple pictograms for airports and stations. They drew things like toilets, baggage claim and taxis as plain silhouettes that travellers can read in an instant whatever language they speak.",
+          "label": "AIGA/DOT symbol signs (1974)"
+         }
+        ]
+       },
+       {
+        "t": "Things close together seem to belong together",
+        "l": "If two items sit near each other, people assume they go together, most strongly when they are side by side.",
+        "b": "Spacing alone can group or separate items. Before adding boxes and lines, try changing the white space. It groups things just as well and adds less visual noise.",
+        "e": "A photo placed tight against the text on its right gets read as part of that text, even if it was meant for the caption below.",
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "A news page puts a photo right beside a headline, so readers assume they go together, yet the photo actually belongs to the story below it. The confusion shows how strongly closeness signals grouping.",
+         "alt": "Newspaper web page with a photo placed next to an unrelated headline",
+         "p": "section 17"
+        },
+        "w": [
+         {
+          "t": "Each Google search result packs its title, web address and snippet tightly together and leaves extra space between results. People read each cluster as one result without any borders.",
+          "label": "Google search results page"
+         }
+        ]
+       },
+       {
+        "t": "Objects should show how they are used",
+        "l": "Good objects signal what you can do with them, and wrong signals cause frustration.",
+        "b": "James Gibson called these signals *affordances*, the action possibilities an object offers. Don Norman added *perceived* affordances: people must be able to see and interpret what to do.\n\nOn screens, shadows make a button look pressable, and blue underlined text says 'link'. Many sites are dropping these cues, and links that only reveal themselves on hover give no cue at all on a touch screen.",
+        "e": "A door handle shaped for pulling, with a PUSH sign on it.",
+        "img": {
+         "src": "img/08.jpg",
+         "cap": "This door handle is shaped to be grabbed and pulled, yet its sign says PUSH. It is a classic incorrect affordance, where the object signals the wrong action.",
+         "alt": "Brass pull handle on a door with a PUSH sign above it",
+         "p": "section 15"
+        },
+        "w": [
+         {
+          "t": "The first iPhone's lock screen showed an arrow inside a groove with the words 'slide to unlock'. The control itself told people which gesture to make.",
+          "label": "iPhone slide to unlock (2007)"
+         }
+        ]
+       },
+       {
+        "t": "Hand the brain the cues it already hunts for",
+        "l": "Because perception runs on expected patterns, design works best when it supplies clear shapes, groupings and action cues rather than making people work them out.",
+        "b": "Simple shapes feed pattern recognition directly. Spacing does the grouping the brain would do anyway. Affordances turn recognition into action. Each one lets the brain's shortcuts land on the right answer.",
+        "k": "join",
+        "img": {
+         "src": "img/03.jpg",
+         "cap": "The same four words read as 'Stop War, Peace Now' or 'Stop Peace, War Now' depending on how color groups them. Clear grouping cues decide what people take away.",
+         "alt": "Two grids of the words STOP, WAR, PEACE, NOW shaded in different groupings",
+         "p": "section 9"
+        }
+       }
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "The Kanizsa triangle is made only of lines and partial circles, yet the brain sees a white triangle on top. It builds a shape that is not there because that is what it expects to see.",
+       "alt": "Kanizsa triangle illusion made of partial black circles and broken lines",
+       "p": "section 9"
+      }
+     },
+     {
+      "t": "Vision has a fast gist channel and a slow detail channel",
+      "l": "Side vision grabs what a scene is about and catches movement, while central vision handles the details.",
+      "c": [
+       {
+        "t": "Peripheral vision decides what a page is about",
+        "l": "People judge what a screen or scene is from a quick glimpse of its edges, not from the spot they stare at.",
+        "b": "Larson and Loschky blurred out either the centre or the edges of photos of rooms. Without the centre, people still knew it was a kitchen. Without the edges, they couldn't tell.\n\nFear works faster at the edges too: the brain's alarm centre reacted to scary pictures in about 80 milliseconds in peripheral vision, against 140 to 190 in central vision. That is why blinking ads at the side of a page are so hard to ignore.",
+        "img": {
+         "src": "img/04.jpg",
+         "cap": "In this Larson and Loschky test image the center is blanked out and only the edges of the room remain. People could still tell what kind of scene it was, which shows peripheral vision carries the gist.",
+         "alt": "Gray photo of a room with the central area masked, leaving only the edges visible",
+         "p": "section 10"
+        }
+       },
+       {
+        "t": "Faces get their own fast lane",
+        "l": "A dedicated brain area recognizes faces faster than any other object, and people follow a face's gaze.",
+        "b": "The *fusiform face area* lets faces skip the usual processing and sits near the brain's emotional centre. Newborns under an hour old already prefer face-like patterns, and people judge whether a face is alive mainly from the eyes.\n\nA face looking straight out of a web page creates emotional impact. A face looking at a product makes viewers look at the product too.",
+        "img": {
+         "src": "img/06.jpg",
+         "cap": "A woman's face looks up toward a product bottle. Eye tracking shows that viewers follow a face's gaze and look where it looks.",
+         "alt": "Woman's face gazing up at a pink shampoo bottle",
+         "p": "section 12"
+        },
+        "w": [
+         {
+          "t": "Nancy Kanwisher and colleagues used brain scans to identify the fusiform face area. This region responds much more strongly to faces than to other objects.",
+          "label": "Fusiform face area study (1997)"
+         },
+         {
+          "t": "A photo of a Martian mesa taken by Viking 1 was widely seen as a giant face. It shows how eagerly the brain finds faces even in rocks and shadows.",
+          "label": "'Face on Mars' (1976)"
+         }
+        ]
+       },
+       {
+        "t": "Looking is not seeing",
+        "l": "People can stare right at something and still miss it, especially a change they weren't expecting.",
+        "b": "In the famous gorilla video, eye tracking shows everyone's eyes land on the gorilla, yet only about half are aware of it. This is *inattention* or *change blindness*.\n\nSo eye-tracking data can mislead: it records where central vision pointed, not what was noticed, and it ignores peripheral vision. When a screen refreshes with one small change, users may not realize anything changed at all.",
+        "w": [
+         {
+          "t": "In a study by Daniel Simons and Daniel Levin, an experimenter asking for directions was swapped for a different person while a door was carried between them. About half the people giving directions didn't notice the change.",
+          "label": "Simons and Levin 'door study' (1998)"
+         }
+        ]
+       },
+       {
+        "t": "Screens are scanned by habit",
+        "l": "People look first at the centre of a screen, skip the edges, then move in their usual reading direction.",
+        "b": "Years of logos and navigation bars have taught people that edges rarely matter. Regular users look straight to where they expect things, such as the search box on a shopping site they know. When something goes wrong, they narrow their view to the problem area.",
+        "img": {
+         "src": "img/07.jpg",
+         "cap": "Annotated web page showing that people skip the screen edges and logo area and treat the start of meaningful content as the true top left. Scanning follows learned habits about where useful information sits.",
+         "alt": "Annotated website screenshot marking ignored edges and the point where meaningful content begins",
+         "p": "section 14"
+        },
+        "w": [
+         {
+          "t": "Nielsen Norman Group eye-tracking studies found that people often scan text-heavy web pages in an F-shaped pattern. Readers sweep across the top, then go down the left side.",
+          "label": "Nielsen Norman Group F-pattern (2006)"
+         }
+        ]
+       },
+       {
+        "t": "Put meaning where the eye skims",
+        "l": "Make the first glance and the edges say what a page is for, use faces to steer the eye, and add a strong cue when something changes.",
+        "b": "Peripheral vision sets the gist, so the edges must communicate. Faces pull attention and point it. Change blindness means important changes need an extra signal such as a sound or a flash. Scanning habits say where the key content should go: the top third or the middle.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Reading is guessing ahead",
+      "l": "Readers don't decode every letter; they anticipate letters and words from context and from what they already know.",
+      "c": [
+       {
+        "t": "The eyes jump and read ahead",
+        "l": "Reading eyes leap seven to nine letters at a time, pausing briefly, and use side vision to preview what comes next.",
+        "b": "The jumps are *saccades*; the pauses, about a quarter of a second each, are *fixations*. During a jump you are effectively blind. About 10 to 15 percent of jumps go backwards to reread.\n\nReaders preview about 15 letters ahead but only get meaning from the first seven or so. This is why a paragraph of scrambled words stays readable as long as the first and last letters are in place.",
+        "img": {
+         "src": "img/12.jpg",
+         "cap": "Two lines of text with dots marking where the eyes pause and arcs marking the jumps between pauses, including some backward jumps. Reading moves in leaps, not letter by letter.",
+         "alt": "Sentences with arcs and dots showing saccade and fixation eye movements",
+         "p": "section 22"
+        }
+       },
+       {
+        "t": "All capitals are slow only from habit",
+        "l": "Uppercase text is read more slowly simply because people see it less often, not because words lose their shape.",
+        "b": "The 'word shape' theory dates from James Cattell in 1886. Later research by Paap and Rayner showed we read by recognizing letters, not word outlines. With practice, all caps reads just as fast. Still, people aren't used to it and now read it as shouting, so save it for headlines and urgent warnings.",
+        "img": {
+         "src": "img/11.jpg",
+         "cap": "Words outlined to show the old word-shape theory: lowercase words have bumpy outlines while all-capital words are plain rectangles. The book explains that research does not support this theory, and capitals are slower only because they are less familiar.",
+         "alt": "Garbage and Bread in mixed case and all caps with outlines traced around each word",
+         "p": "section 22"
+        },
+        "w": [
+         {
+          "t": "The US National Weather Service stopped issuing its forecasts in all capital letters and switched to mixed case. The all-caps style was a leftover from old teletype machines.",
+          "label": "National Weather Service mixed case (2016)"
+         }
+        ]
+       },
+       {
+        "t": "Understanding needs a frame",
+        "l": "Being able to read a passage is not the same as understanding it; meaning depends on prior knowledge, point of view and a good title.",
+        "b": "A biochemistry paragraph is readable to anyone but understood only by biologists. People reading a story about a house remember different details if told to think like a buyer or like a burglar. A meaningful headline is one of the most important things a writer can provide.",
+        "e": "A muddled paragraph about sorting items and loading a machine suddenly makes sense once it is titled 'Using your new washing machine'."
+       },
+       {
+        "t": "Hard-to-read text feels hard to do",
+        "l": "When type is a strain to read, people transfer that difficulty to the task the text describes.",
+        "b": "Song and Schwarz gave exercise instructions in a plain font or a fancy script. With the fancy font, people guessed the exercise would take nearly twice as long and were less willing to try it.\n\nSerif versus sans serif makes no measurable difference. What matters is avoiding fonts so decorative they break letter recognition, using a big enough size (a large *x-height*, the height of a small 'x', makes text look bigger), and strong contrast, ideally black on white, since screens tire the eyes more than paper.",
+        "q": "If people have trouble reading the font, they will transfer that feeling of difficulty to the meaning of the text itself and decide that the subject of the text is hard to do or understand.",
+        "p": "Section 24 (No. 15)",
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "Exercise instructions shown in a plain font and in a hard-to-read script. In the study, people reading the script version judged the exercise harder and longer to do.",
+         "alt": "Neck exercise instructions in a clear font and in a script font",
+         "p": "section 24"
+        }
+       },
+       {
+        "t": "People prefer what slows them down",
+        "l": "People read faster with long lines and one wide column, yet prefer short lines and multiple columns, and wrongly believe they read those faster.",
+        "b": "Mary Dyson found about 100 characters per line is fastest on screen, because each line break interrupts the jump-and-pause rhythm. People prefer 45 to 72. Designers must choose between speed and liking."
+       },
+       {
+        "t": "Write for a reader who guesses",
+        "l": "Give a clear headline, plain words, legible type and familiar letter shapes so the reader's predictions come true quickly.",
+        "b": "Saccades and previewing mean readers predict, so familiar forms read fastest. Habit explains the caps result. A frame makes prediction possible. Legible type keeps the task from feeling hard. And because preferences don't match performance, decide what matters more: speed or comfort.",
+        "k": "join",
+        "img": {
+         "src": "img/13.jpg",
+         "cap": "The same sentence set in four fonts, from a plain one to increasingly decorative scripts. The fancier fonts make familiar letter shapes harder to recognize, which slows the reader's guesses.",
+         "alt": "Same paragraph shown in plain, script, distressed and cursive fonts",
+         "p": "section 24"
+        }
+       }
+      ]
+     },
+     {
+      "t": "Color carries meaning and hidden traps",
+      "l": "Colors can strain the eyes, disappear for color-blind viewers and mean different things to different groups, so color should never carry meaning alone.",
+      "b": "Red next to blue seems to sit at a different depth, an effect called *chromostereopsis*, and is tiring to read. About 9 percent of men and 0.5 percent of women have some color blindness, most often between reds and greens, so any color code needs a second cue such as line thickness or a box.\n\nMeanings shift by group and culture: white means purity at Western weddings but death elsewhere. Gold is one of the few colors that means quality almost everywhere.",
+      "e": "A sales VP colored the western region red on a revenue map. The accountants in the room gasped, because to them red means losing money. The region had actually had a great quarter.",
+      "img": {
+       "src": "img/10.jpg",
+       "cap": "A road conditions map as someone with red-green color blindness would see it. Several legend colors become hard to tell apart, which is why color should never carry meaning on its own.",
+       "alt": "Road map with color legend simulated for red-green color blindness",
+       "p": "section 19"
+      },
+      "w": [
+       {
+        "t": "Traffic lights keep red on top and green on the bottom. Drivers who can't tell red from green can still read the signal from position alone.",
+        "label": "Standard traffic light order"
+       }
+      ]
+     },
+     {
+      "t": "Design for the interpretation, not the pixels",
+      "l": "What counts is what people's brains make of a screen, and that depends on their expectations, their eyes and their background.",
+      "b": "Pattern-filling shows the brain adds what it expects. The two visual channels show where meaning gets picked up. Reading shows prediction at work on text. Color shows the same signal landing differently in different eyes and cultures. Together they say: test what people actually perceive, not what you put on the screen.",
+      "k": "join"
+     }
+    ],
+    "img": {
+     "src": "img/02.jpg",
+     "cap": "In the Müller-Lyer illusion the two vertical lines are the same length, but one looks longer. The brain is interpreting the image rather than simply recording it.",
+     "alt": "Müller-Lyer illusion with two equal lines capped by outward and inward arrowheads",
+     "p": "section 9"
+    }
+   },
+   {
+    "t": "The conscious mind has room for very little",
+    "l": "Only a tiny share of what reaches the brain gets conscious attention, and memory and focus break easily.",
+    "b": "The book cites estimates that the brain takes in billions of signals a second but only about 40 reach awareness. Being aware of something is also far cheaper than thinking about it, remembering it or acting on it.",
+    "c": [
+     {
+      "t": "Working memory holds about four things",
+      "l": "People can keep only three or four items in mind at once, and only while they stay focused on them.",
+      "q": "The research now shows that the “magical” number is four.",
+      "p": "Section 30 (No. 20)",
+      "c": [
+       {
+        "t": "Seven plus or minus two is a legend",
+        "l": "The famous 'seven items' rule came from a talk, not a study, and later research puts the limit at about four.",
+        "b": "George Miller's 1956 paper was him thinking aloud about limits. Alan Baddeley and Nelson Cowan did the studies that found four. Even a chimpanzee named Ai scored 95 percent with four numbers but 65 percent with five."
+       },
+       {
+        "t": "Chunking stretches the limit",
+        "l": "Grouping items into chunks lets people hold more, as long as each chunk has four items or fewer.",
+        "b": "A phone number is ten digits but three chunks, and a known area code drops out entirely. The same limit shows up in long-term recall: people remembered categories perfectly with up to three items each, and less and less as categories grew.",
+        "e": "712-569-4532 is three chunks, not ten numbers.",
+        "w": [
+         {
+          "t": "Credit card numbers are printed in groups of four digits. A 16-digit string becomes four small chunks that are easier to read and type.",
+          "label": "Credit card number grouping"
+         }
+        ]
+       },
+       {
+        "t": "People sort the world into categories",
+        "l": "Faced with lots of information, people group it, and if you don't organize it for them they will try on their own.",
+        "b": "Card-sorting sessions, where people group labelled cards into piles, are among the most engaging tasks Weinschenk runs. Her own research found it didn't matter much who did the organizing; what mattered was how well the material was organized. Categorizing only develops around age seven.",
+        "w": [
+         {
+          "t": "Melvil Dewey's library system sorts all books into ten main classes with numbered subdivisions. It gives readers a ready-made way to group a huge collection.",
+          "label": "Dewey Decimal Classification (1876)"
+         }
+        ]
+       },
+       {
+        "t": "Working memory breaks under interruption and stress",
+        "l": "Anything that pulls attention away, including stress, wipes out what was being held in mind.",
+        "b": "Holding something in working memory depends on focused attention, run by the prefrontal cortex just behind the forehead. Brain scans show that area does less under stress. Asking someone a question while they hold a phone number in their head makes them lose it."
+       },
+       {
+        "t": "Hand people chunks of four or fewer",
+        "l": "Organize information into small, well-labelled groups and never make people carry details from one screen to another in their heads.",
+        "b": "The four-item limit sets the size of a chunk. Chunking and categories are how people cope with more. Interruption shows why nothing should depend on memory surviving a page change. People also lean on notes, lists and calendars, so designs should too.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Memory is rebuilt, not replayed",
+      "l": "Memories are not stored like video clips; they are reconstructed each time, and they shift and fade.",
+      "c": [
+       {
+        "t": "Each recall rewrites the memory",
+        "l": "Every time people remember an event, later experiences and the words used to ask about it can change it.",
+        "b": "Elizabeth Loftus showed a car crash, then asked how fast the cars were going when they 'hit' or 'smashed' each other. 'Smashed' raised speed estimates and more than doubled reports of broken glass that wasn't there. People also fill gaps with what usually happens, and the made-up parts feel real.",
+        "e": "If an aunt is usually at family dinners, she may slowly appear in your memory of one she missed.",
+        "w": [
+         {
+          "t": "Elizabeth Loftus showed that by suggesting a made-up childhood event, being lost in a shopping mall, researchers could lead some adults to 'remember' it.",
+          "label": "Loftus 'lost in the mall' study (1995)"
+         }
+        ]
+       },
+       {
+        "t": "Vivid memories are often wrong",
+        "l": "Dramatic 'flashbulb' memories feel crystal clear but are as error-filled as any other.",
+        "b": "The day after the Challenger shuttle exploded, Ulric Neisser had students write down what happened. Three years later over 90 percent of their accounts differed, and half got two-thirds of the details wrong. One student, shown her old account, said she couldn't possibly have written it.",
+        "q": "Because these memories are so vivid, we tend to think they are more true. But we are wrong.",
+        "p": "Section 36 (No. 26)",
+        "w": [
+         {
+          "t": "Ulric Neisser asked students the day after the Challenger explosion how they heard the news, then asked again about two and a half years later. Many later accounts were confidently and substantially different.",
+          "label": "Neisser Challenger study (1986)"
+         },
+         {
+          "t": "NBC anchor Brian Williams was suspended after repeating a story that he had been in a helicopter hit by fire in Iraq. He later called it a misremembering.",
+          "label": "Brian Williams (2015)"
+         }
+        ]
+       },
+       {
+        "t": "Forgetting is a feature",
+        "l": "The brain must throw most things away to function, and it does so quickly unless information reaches long-term memory.",
+        "b": "Hermann Ebbinghaus's *forgetting curve* from 1886 shows memories fading fast over time. What gets kept is decided mostly unconsciously, and largely keeps us alive.",
+        "q": "If you remembered every single thing, you’d be unable to function; you have to forget some things.",
+        "p": "Section 35 (No. 25)"
+       },
+       {
+        "t": "Memories stick through use and connection",
+        "l": "Information moves into long-term memory when it is repeated or hooked onto something the person already knows.",
+        "b": "Repetition strengthens the connections between brain cells until a sequence fires as a whole. *Schemata*, mental bundles like 'head' or 'office', let new facts attach to old ones. Experts pack huge amounts into a single schema, the way a chess master reads a whole board at once.\n\nSleep helps: the brain replays the day's experiences while you sleep and decides what to keep. Concrete words and pictures are easier to store than abstract terms, and rhymes help recall."
+       },
+       {
+        "t": "Recognizing is easier than recalling",
+        "l": "Picking the right item from a list is far easier than pulling it out of memory unaided.",
+        "b": "Recognition gets help from context. Recall leans on schemata, which also cause *inclusion errors*: after memorizing a list of office words, people 'remember' desk or pencil even though they weren't on it. Young children, with weaker schemata, make fewer of these errors.",
+        "w": [
+         {
+          "t": "Google's search box suggests completions as you type. People only have to recognize the query they mean instead of composing it from memory.",
+          "label": "Google Autocomplete (2008)"
+         }
+        ]
+       },
+       {
+        "t": "Keep knowledge in the world, not in the head",
+        "l": "Show the options, let people look things up, and treat anything they 'remember' about past use with caution.",
+        "b": "Rewriting and false vividness mean people's accounts of the past can't be trusted. Forgetting means important information must be provided, not expected. Repetition and schemata show how to teach what must be learned. Recognition shows the cheaper path: put choices on the screen.",
+        "k": "join",
+        "w": [
+         {
+          "t": "Office programs and most operating systems show a list of recently opened files. People don't have to remember where they saved something.",
+          "label": "Recent files lists"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Attention is narrow and selective",
+      "l": "People can focus on only one thing at a time, and they filter out most of the rest without knowing it.",
+      "c": [
+       {
+        "t": "People notice what they expect",
+        "l": "Attention follows beliefs and habits: people take in information that fits what they expect and overlook what doesn't.",
+        "b": "In 1988 the crew of the USS Vincennes decided early that a plane on radar was hostile, filtered every clue through that belief, and shot down a passenger jet with 290 people aboard.\n\nExpectations of frequency do the same: airport screeners who see lotion bottles all day miss a rare loaded gun. And people only attend to the *salient cues* a task needs. Most can't pick a real penny from fakes, because they only ever check its color and size.",
+        "q": "People seek out and pay attention to information and cues that confirm their beliefs.",
+        "p": "Section 53 (No. 41)"
+       },
+       {
+        "t": "Nobody actually multitasks",
+        "l": "People only switch quickly between tasks, and those who think they multitask best are often the most easily distracted.",
+        "b": "The one exception is a very well-practised physical skill alongside a mental task, and even walking while phoning makes people miss a unicycling clown. Ophir and Nass found heavy media multitaskers were worse at ignoring irrelevant information. Overhearing half a phone call distracts more than a full conversation, because the missing half is unpredictable. Hands-free phones don't fix driving, because the problem is attention, not hands.",
+        "q": "the research is clear: people can’t actually multitask.",
+        "p": "Section 58 (No. 46)"
+       },
+       {
+        "t": "Focus fades fast and wanders often",
+        "l": "Sustained attention lasts about 7 to 10 minutes, and minds drift off-task about 30 percent of the time.",
+        "b": "On an empty highway, mind wandering can reach 70 percent, and people think it is only about 10 percent. Wandering lets a higher goal stay alive in the background and is linked to creativity, but it also makes people miss things without noticing. Long videos and demos need breaks or something new every few minutes."
+       },
+       {
+        "t": "Signals must match the cost of a miss",
+        "l": "Sensing a signal isn't the same as noticing it, so a signal's strength should depend on whether missing it or false alarms are worse.",
+        "b": "*Signal detection theory* sorts outcomes into hits, misses, false alarms and correct rejections. An air traffic display should shout, because a miss is deadly. A radiologist's screen should be calmer, because false alarms lead to needless treatment.\n\nPeople also *habituate*: a clock chiming every hour soon goes unheard. Loud or urgent sounds should be saved for things that can't be undone, and varied so they keep working.",
+        "w": [
+         {
+          "t": "The Joint Commission warned US hospitals about alarm fatigue. So many monitor alarms were going off, most of them not urgent, that staff were tuning out ones that mattered.",
+          "label": "Joint Commission alarm safety alert (2013)"
+         }
+        ]
+       },
+       {
+        "t": "Make what matters stand out, and spend loud signals rarely",
+        "l": "Because attention is filtered, single-tracked and brief, critical information must be made unmistakable, and alarms kept for what truly needs them.",
+        "b": "Expectation filtering means important items need far more emphasis than seems necessary; Weinschenk suggests ten times. No multitasking means never splitting attention on purpose. Short focus spans set the length of content. Signal detection and habituation say when to turn a signal up and when to hold back.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Thinking costs more than looking or clicking",
+      "l": "Asking people to think or remember uses far more mental resources than asking them to look at something or move a mouse.",
+      "q": "Clicking is less of a load than thinking.",
+      "p": "Section 39 (No. 28)",
+      "c": [
+       {
+        "t": "Loads rank cognitive, visual, motor",
+        "l": "Thinking and remembering is the costliest demand, searching the screen comes next, and physical movement is cheapest.",
+        "b": "Paying bills online mixes all three: deciding amounts (cognitive), finding fields (visual), clicking and typing (motor). Motor load still matters: *Fitts's law* links target size and distance to speed and accuracy, so small, far-away buttons get overshot. Switching between keyboard and mouse also costs.\n\nGames are interfaces where loads are raised on purpose to create challenge."
+       },
+       {
+        "t": "Show only what's needed now",
+        "l": "Progressive disclosure gives people a little information at a time, with links to more for those who want it.",
+        "b": "MailChimp lists its features with an image each; a click gives more detail, and another click gives full detail. People don't mind clicking if each step gives them what they expect. In one of Weinschenk's tests, people went through more than ten clicks and said 'That was easy!'\n\nThe catch: this only works if research tells you what most people want at each step.",
+        "w": [
+         {
+          "t": "TurboTax walks people through their taxes as an interview, asking a question or two per screen. It never presents the whole tax form at once.",
+          "label": "TurboTax interview flow"
+         }
+        ]
+       },
+       {
+        "t": "Mental effort stretches time",
+        "l": "The more thinking a task demands, and the less predictable its waits, the longer it feels.",
+        "b": "A routine three-minute export with a progress bar feels fine. The same three minutes feels endless when the wait is sometimes thirty seconds and sometimes five minutes. Expectations also drift: a twenty-second page load once felt normal.",
+        "q": "It’s mental processing that makes something seem to take a long time.",
+        "p": "Section 47 (No. 36)",
+        "w": [
+         {
+          "t": "Houston airport got complaints about waits at baggage claim. It moved arrival gates farther away so passengers walked longer and waited idle less, and complaints dropped even though total time didn't shrink.",
+          "label": "Houston airport baggage claim"
+         }
+        ]
+       },
+       {
+        "t": "Show, don't tell",
+        "l": "People learn best from examples, so screenshots and short videos beat written instructions.",
+        "b": "A page of MailChimp's campaign-building steps is a wall of text. Paired with screenshots, and with videos walking through it, it becomes easy. Video combines movement, sound and sight and needs no reading.",
+        "e": "A how-to that shows the actual screen beside each step."
+       },
+       {
+        "t": "Trade clicks for thought",
+        "l": "When in doubt, add steps, pictures or movement if it means people have to think and remember less.",
+        "b": "The ranking of loads sets the exchange rate. Progressive disclosure, steady waits and worked examples are all ways of spending cheap visual and motor effort to save expensive mental effort.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "People do the least work that will do",
+      "l": "People *satisfice*: they pick the first good-enough option rather than hunting for the best one.",
+      "b": "Herbert Simon coined the word from 'satisfy' and 'suffice'. Weighing every option is costly and often impossible, so conserving effort makes evolutionary sense. Steve Krug applies it to the web: visitors glance, scan, and click the first link that roughly fits. Pages work like billboards, and a page that looks easy in its first second (white space, big type, search front and centre) keeps people.\n\nShortcuts get used only if they are easy to find. Defaults save work but can quietly cause errors, so use them only when a wrong default is cheap to fix.",
+      "e": "Weinschenk's shoe order went to her daughter because the site silently defaulted to the last shipping address."
+     },
+     {
+      "t": "Lighten the load at every step",
+      "l": "Spend people's scarce memory, attention and mental effort as if it were money, because they have very little of it.",
+      "b": "Working memory sets how much can be held at once. Rebuilt, fading memory says don't depend on recall. Narrow attention says what will be noticed. The cost of thinking says which demands to cut first. Satisficing says people won't pay more effort than they must, so the easy path has to be the right one.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Most of the mind works out of sight",
+    "l": "Decisions, goals and preferences mostly form unconsciously, and people can't reliably say why they act as they do.",
+    "c": [
+     {
+      "t": "The gut decides before the reasons arrive",
+      "l": "The unconscious mind reacts and chooses first, and conscious explanations come later, if at all.",
+      "c": [
+       {
+        "t": "The body senses danger before the mind",
+        "l": "In a card game with rigged decks, people's skin reacted to the losing decks long before they could say anything was wrong.",
+        "b": "In Antoine Bechara's study, decks A and B paid more per card but held big penalties. After about 30 cards most players switched to the safer decks. Skin sensors showed stress spikes when they reached for the bad decks well before any conscious hunch, and 30 percent never could explain their preference."
+       },
+       {
+        "t": "Unconscious doesn't mean irrational",
+        "l": "Unconscious decisions follow rules of thumb that serve people well most of the time.",
+        "b": "Because conscious thought can't process the flood of data, the unconscious weighs things like what others are buying, whether a choice fits your self-image, whether you owe someone, and fear of losing out. These shape a TV purchase more than the spec comparison people think they made.",
+        "q": "This is the genesis of “trusting your gut,” and most of the time it works.",
+        "p": "Section 107 (No. 90)"
+       },
+       {
+        "t": "Everyone thinks others are the gullible ones",
+        "l": "People are swayed by words and images without noticing, yet believe only other people are influenced.",
+        "b": "In John Bargh's study, people who unscrambled sentences with words like 'Florida' and 'elderly' walked down the hall more slowly, and denied any effect. This belief that persuasion works on others but not on oneself is the *third-person effect*, and it is strongest for topics people think they don't care about.",
+        "q": "Yes, other people are affected by these things, but I’m not.",
+        "p": "Section 116 (No. 99)"
+       },
+       {
+        "t": "Insight comes when conscious effort stops",
+        "l": "Some creative breakthroughs only arrive after people step away and let the unconscious work.",
+        "b": "Arne Dietrich describes four kinds of creativity, deliberate or spontaneous, cognitive or emotional. Edison's thousands of experiments were deliberate and cognitive. A solution that pops up on a lunchtime walk is spontaneous and cognitive: the problem leaves awareness and the unconscious recombines what you know.\n\nSleep helps. After REM sleep people solved 40 percent more puzzles, and sleeping between sessions nearly tripled the number who found a hidden shortcut in a number task."
+       },
+       {
+        "t": "Persuade the gut, then give the head a reason",
+        "l": "Design for unconscious motives, but still supply a logical reason, because people want one even when it isn't why they chose.",
+        "b": "The card game shows the gut leads. Rules of thumb show it is usually sensible. The third-person effect shows people can't see it happening. Incubated insight shows the unconscious doing real work. So reach the unconscious directly, and hand the conscious mind a tidy justification.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Dopamine drives seeking, not satisfaction",
+      "l": "The brain chemical dopamine makes people want and search, and that urge is stronger than the feeling of being satisfied.",
+      "q": "You seek more than you are satisfied.",
+      "p": "Section 65 (No. 52)",
+      "c": [
+       {
+        "t": "Wanting and liking are separate systems",
+        "l": "Dopamine produces desire and curiosity, while a different system produces pleasure and lets seeking pause.",
+        "b": "Kent Berridge distinguishes 'wanting' (dopamine) from 'liking' (the opioid system). Anticipating a reward lights up the brain more than getting it. Rats with their dopamine cells destroyed can still chew and swallow but starve beside food, having lost the urge to go get it. Seeking kept our ancestors exploring rather than sitting in caves."
+       },
+       {
+        "t": "Unpredictable rewards are the most gripping",
+        "l": "Rewards that come after a varying number of actions produce the most persistent behavior.",
+        "b": "B. F. Skinner tested reward schedules based on time or on number of actions, either fixed or varying. The *variable ratio* schedule, reward after an unpredictable number of tries, keeps behavior going hardest. It is the slot machine's schedule, and email and social media run on it too, since you never know when the next good message will arrive.",
+        "w": [
+         {
+          "t": "Loren Brichter's pull-to-refresh gesture, later spread across social apps, works like a slot machine lever. Each pull may or may not bring something new.",
+          "label": "Pull-to-refresh in Tweetie (2009)"
+         }
+        ]
+       },
+       {
+        "t": "Cues and small bits keep the loop spinning",
+        "l": "A notification sound or a short, unfinished bit of information restarts the search every time.",
+        "b": "Like Pavlov's dogs salivating at a bell, people get a dopamine hit from the ping that signals a message. Short messages such as 140-character tweets never fully satisfy, so they feed the loop. To break a loop, get away from the device and turn off the alerts.",
+        "w": [
+         {
+          "t": "Netflix began automatically starting the next episode after a short countdown. The end of one episode became the cue for the next.",
+          "label": "Netflix post-play autoplay (2012)"
+         }
+        ]
+       },
+       {
+        "t": "Seeking loops can be built and broken",
+        "l": "Easy access, unpredictable arrivals, alert cues and bite-sized information create compulsive seeking, and removing them ends it.",
+        "b": "Wanting without liking explains why the loop never settles. Variable rewards keep it running. Cues and fragments restart it. A designer can use these to drive engagement, and a user can remove them to get free.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Inner rewards outlast outer ones",
+      "l": "People keep going longer for progress, mastery and control than for prizes and pay.",
+      "c": [
+       {
+        "t": "Promised rewards can kill interest",
+        "l": "Children promised a certificate for drawing drew less later than children who got no reward or a surprise one.",
+        "b": "Lepper, Greene and Nisbett ran this in 1973, and similar results followed with adults. Promised money activates the same brain area as addictive drugs, and people then won't work without it. Daniel Pink argues rewards suit rule-following work but not open-ended work where the task itself must motivate. If you give an outside reward, make it unexpected.",
+        "q": "Contingent rewards (rewards given based on specific behavior that is spelled out ahead of time) resulted in less of the desired behavior if the reward was not repeated.",
+        "p": "Section 67 (No. 54)"
+       },
+       {
+        "t": "Closeness to a goal speeds people up",
+        "l": "People accelerate as a goal gets near, even when the progress is only apparent.",
+        "b": "Clark Hull's rats ran faster near the end of a maze in 1934. Ran Kivetz found coffee drinkers filled a 12-stamp card with two free stamps faster than a blank 10-stamp card, though both needed ten coffees. Focusing on what's left motivates more than looking at what's done. Motivation then drops sharply right after the reward, the moment customers are most likely to leave.",
+        "e": "A coffee card that starts with two stamps already filled.",
+        "w": [
+         {
+          "t": "LinkedIn showed a profile completeness meter that told users how close they were to a complete profile. It nudged them to fill in the last few sections.",
+          "label": "LinkedIn profile strength meter"
+         }
+        ]
+       },
+       {
+        "t": "Progress, mastery and autonomy pull people in",
+        "l": "People do hard, unpaid work for the feeling of improving and of doing things their own way.",
+        "b": "Wikipedia and open-source software run on this. Small signs of progress work well, like LinkedIn's profile-completion bar or a language site's dashboard. Pink calls mastery an *asymptote*: you get ever closer but never arrive, which keeps it compelling.\n\nPeople also like doing things themselves, as with ATMs and self-service sites. Weinschenk ties this to the old brain's need for control, which feels like safety.",
+        "w": [
+         {
+          "t": "Wikipedia was written by unpaid volunteers who choose what to edit and build reputations for expertise. It shows people doing hard work for mastery and autonomy rather than pay.",
+          "label": "Wikipedia (2001)"
+         }
+        ]
+       },
+       {
+        "t": "Flow needs clear goals, feedback and control",
+        "l": "Total absorption in a task happens when the goal is clear, challenging but doable, feedback is constant and you control your own actions.",
+        "b": "Mihaly Csikszentmihalyi's *flow* state is pleasurable, alters the sense of time and dissolves self-consciousness. Distractions break it, as does a task too hard or too easy, or a feeling that the self is threatened. It appears across cultures. Game designers stage difficulty to keep players in it.",
+        "w": [
+         {
+          "t": "Tetris gives a clear goal, instant feedback on every move and speed that rises with skill. This is why players famously lose track of time.",
+          "label": "Tetris (1984)"
+         }
+        ]
+       },
+       {
+        "t": "Habits form slowly in small steps",
+        "l": "New daily behaviors took an average of 66 days to become automatic, and anywhere from 18 to 254.",
+        "b": "Philippa Lally found automaticity rises then levels off. Complex behaviors such as exercise took longer than eating fruit at lunch. Missing one day didn't matter; missing several did. Starting with a small commitment changes how people see themselves and opens the door to bigger ones.",
+        "w": [
+         {
+          "t": "Duolingo asks for a few minutes of practice a day and tracks a daily streak. It builds a language habit through small repeated steps.",
+          "label": "Duolingo streaks"
+         }
+        ]
+       },
+       {
+        "t": "Fewer rivals make people try harder",
+        "l": "People compete harder when they believe they face a handful of competitors rather than a crowd.",
+        "b": "Garcia and Tor found SAT scores were higher in rooms with fewer test-takers. In the lab, students told they faced 10 rivals finished a quiz faster than those told they faced 100, though no one else was present. They call it the *N effect*."
+       },
+       {
+        "t": "Show progress and hand over control",
+        "l": "Lasting motivation comes from visible progress toward a near goal, real choices about how to act, and small steps repeated over time.",
+        "b": "Promised rewards show what to avoid. The goal gradient says make progress visible and the goal feel close. Mastery, autonomy and flow say what people truly work for. Habit research sets the pace. The N effect says keep competition small.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Choice feels like control, but too much stops people",
+      "l": "People want lots of options because choice feels like control, yet big menus leave them unable to decide.",
+      "b": "In Sheena Iyengar's jam study, a table with 24 jams drew more shoppers than one with 6, but only 3 percent of them bought, against 31 percent at the small table. Even so, rats prefer a branching path to food over a straight one, people prefer a table with two identical roulette wheels, and babies get upset when a string stops controlling their music.\n\nSo offer three or four options at a time, narrow in stages, and keep old ways of doing things when adding new ones.",
+      "q": "likewise they can decide from among only three or four things at a time.",
+      "p": "Section 109 (No. 92)",
+      "w": [
+       {
+        "t": "On returning to Apple, Steve Jobs cut a confusing range of Macs down to a simple grid of four: consumer and pro, desktop and portable.",
+        "label": "Apple product line cut (1997)"
+       }
+      ]
+     },
+     {
+      "t": "Beliefs protect themselves",
+      "l": "Faced with clashing evidence, people usually deny it rather than change their minds, and doubt makes them argue harder.",
+      "b": "Leon Festinger called the discomfort of holding conflicting ideas *cognitive dissonance*. Forced to argue a view, people often adopt it. When they aren't forced, they dig in. Gal and Rucker made people feel uncertain, and those people wrote more and stronger arguments for their diets and computer brands.\n\nDissonance also explains why hard initiations make people value a group more: having suffered to get in, they decide it must be worth it. The way to shift a belief is a very small commitment, not a pile of evidence.",
+      "q": "When people were less certain, they would dig in and argue even harder.",
+      "p": "Section 41 (No. 30)",
+      "w": [
+       {
+        "t": "Leon Festinger and colleagues studied a group expecting a flood to end the world. When the date passed, many members became more committed and began recruiting.",
+        "label": "When Prophecy Fails (1956)"
+       }
+      ]
+     },
+     {
+      "t": "Shape behavior below awareness, not by lecture",
+      "l": "Rewards, cues, choices and small commitments move people more than arguments aimed at their conscious minds.",
+      "b": "The gut decides first. Dopamine and reward schedules drive seeking. Inner rewards sustain effort. Choice must be sized to what people can handle. Beliefs resist direct argument. Each says the lever sits below awareness, where design can reach and persuasion by facts mostly can't.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "People are social, feeling animals",
+    "l": "An ancient survival brain, deep social wiring and emotions shape what people notice, trust and do.",
+    "c": [
+     {
+      "t": "The old brain scans for survival",
+      "l": "The oldest part of the brain constantly checks the surroundings for food, mates and danger, and grabs attention when it finds them.",
+      "q": "Can I eat it? Can I have sex with it? Will it kill me?",
+      "p": "Section 59 (No. 47)",
+      "c": [
+       {
+        "t": "Food, sex, danger, motion and faces seize attention",
+        "l": "People can't help noticing these, whether or not they act on them.",
+        "b": "Weinschenk describes three brains: the reasoning 'new' brain, the emotional mid-brain and the survival-focused 'old' brain. The old brain is why traffic slows at every accident. Movement, close-up faces, stories and loud noises also grab attention, so use them when you need to be seen."
+       },
+       {
+        "t": "Novelty is craved",
+        "l": "The brain doesn't just notice the unexpected; it finds it rewarding.",
+        "b": "Gregory Berns squirted water or juice into people's mouths in a scanner. The brain's reward area responded most to unexpected squirts, regardless of which drink people liked. Consistency helps people finish tasks, but new content and surprises bring them back.",
+        "w": [
+         {
+          "t": "Spotify's Discover Weekly delivers a fresh playlist of unfamiliar songs every Monday, turning new music into a weekly treat.",
+          "label": "Spotify Discover Weekly (2015)"
+         }
+        ]
+       },
+       {
+        "t": "Fear sends people to the familiar",
+        "l": "When sad or scared, people reach for brands and things they know; when happy, they try new things.",
+        "b": "Marieke De Vries found this, and found mood is easy to shift: a Muppets clip lifts it, a Schindler's List clip lowers it. Weinschenk ties it to fear of loss. A known brand is a safety signal, especially online where the product can't be touched, so fear messages suit established brands and fun messages suit new ones.",
+        "w": [
+         {
+          "t": "In the early weeks of the Covid-19 pandemic, shoppers stocked up on long-established brands like Campbell's soup, which saw a sharp jump in sales.",
+          "label": "Pandemic pantry buying (2020)"
+         }
+        ]
+       },
+       {
+        "t": "Some pleasures are wired in by evolution",
+        "l": "Certain landscapes, smells and music reach feeling directly, beneath thought.",
+        "b": "Denis Dutton argues people everywhere love scenes with water, trees, open views and a path because they marked safe, food-rich land. A walk in an arboretum restores attention, and hospital patients with a view of nature heal faster, though a screen view doesn't give the same health effect.\n\nSmell is the only sense that skips the thalamus, the brain's relay station, and goes straight to the emotional centre near memory, which is why scents spark memories and why hotels brand themselves with scent. Favourite music releases dopamine, and so does anticipating its best moments.",
+        "e": "The smell of a dish your mother cooked can make you smile before you know why."
+       },
+       {
+        "t": "Grab with novelty, reassure with the familiar",
+        "l": "Use survival cues and surprises to win attention, and familiar signals to make people feel safe when stakes are high.",
+        "b": "Survival cues and novelty explain what draws the eye. Fear of loss explains when people retreat to what they know. Built-in pleasures show emotions that can be triggered without argument. Together they say which emotional button fits which moment.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Every interaction is social, even online",
+      "l": "People bring the expectations, instincts and bonds of face-to-face life to every screen they use.",
+      "q": "all online interactions are social interactions.",
+      "p": "Section 80 (No. 66)",
+      "c": [
+       {
+        "t": "Screens are judged by social manners",
+        "l": "A slow site feels like being ignored, and an early demand for personal details feels like a stranger getting too personal.",
+        "b": "A site that forgets you between visits is like a friend who doesn't recognize you. Basic usability guidelines turn out to be mostly rules of polite conversation.",
+        "e": "A campaign site that demanded an email address and zip code before showing anything, like a man who snatches back his brochure until you give him your details.",
+        "w": [
+         {
+          "t": "Microsoft's animated Office Assistant, Clippy, was widely disliked for interrupting people with unasked-for advice, much like a pushy coworker.",
+          "label": "Clippy in Office 97"
+         },
+         {
+          "t": "Byron Reeves and Clifford Nass found people rated a computer more kindly when the computer itself asked for the rating, as if sparing its feelings.",
+          "label": "The Media Equation (1996)"
+         }
+        ]
+       },
+       {
+        "t": "We copy and feel what we watch",
+        "l": "Watching someone act fires some of the same brain cells as acting yourself, which drives imitation and empathy.",
+        "b": "These are *mirror neurons*. Babies stick out their tongues at adults who do. In Chartrand and Bargh's studies, people unconsciously copied a partner's gestures and liked partners who copied them. Watching someone feel regret lights up the same brain regions as feeling it. So show people doing what you want others to do.",
+        "w": [
+         {
+          "t": "Sitcoms add recorded laughter because hearing others laugh makes viewers more likely to laugh along.",
+          "label": "TV laugh tracks"
+         }
+        ]
+       },
+       {
+        "t": "Doing things together bonds people",
+        "l": "Moving, singing or laughing in time with others builds cooperation and attachment.",
+        "b": "Wiltermuth and Heath found people who walked or sang in step cooperated more afterwards, even if they didn't enjoy it. Robert Provine found laughter is mostly social, not about jokes: only 20 percent follows humour, people laugh 30 times more with others, and laughter is contagious. Most online life is asynchronous and misses this, so live video and audio are rare chances to restore it."
+       },
+       {
+        "t": "Close ties are few and special",
+        "l": "People can keep about 150 stable relationships, and the brain treats friends and family differently from like-minded strangers.",
+        "b": "Robin Dunbar linked brain size to group size and found about 150 holds for villages, armies and settlements through history. Large online networks are mostly weak ties, which have their own value. Fenna Krienen found a brain region tied to value lights up for friends and relatives, but not for similar strangers, which may be why people check Facebook more than LinkedIn.",
+        "w": [
+         {
+          "t": "The social network Path limited each user's friends to 50, later 150, citing Robin Dunbar's research on how many close relationships people can maintain.",
+          "label": "Path social network (2010)"
+         }
+        ]
+       },
+       {
+        "t": "The medium changes honesty",
+        "l": "People lie and judge more harshly in some media than others.",
+        "b": "In Naquin's studies, 92 percent of students lied about money by email against 63 percent on paper, and managers did the same. Peer reviews were harsher by email. Diary studies found people lie most on the phone. Albert Bandura's *moral disengagement* idea suggests people behave worse when they feel distant from the consequences."
+       },
+       {
+        "t": "Show real people, in motion",
+        "l": "Live or recorded video of real people speaking builds understanding, bonding and trust better than text or still photos.",
+        "b": "Social manners say interactions must feel human. Mirror neurons say watching others moves us. Synchrony and laughter need real-time presence. Strong ties need closeness. Medium effects show the channel matters. The book adds two findings: a listener's brain syncs with a speaker's, and understanding rises with the sync; and fake smiles are much easier to spot on video than in photos.",
+        "k": "join",
+        "w": [
+         {
+          "t": "President Obama moved the weekly presidential address onto YouTube as video. People saw him speaking rather than reading a transcript or hearing radio.",
+          "label": "Obama weekly video addresses (2009)"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Feelings steer judgment",
+      "l": "Emotion decides what people remember, trust, value and choose, often more than facts do.",
+      "c": [
+       {
+        "t": "Stories carry information and imply cause",
+        "l": "People process information most naturally as stories, and they assume one event in a story caused the next.",
+        "b": "Weinschenk won over a hostile class with 'Let me tell you a story.' Stories follow Aristotle's beginning, middle and end. Told that Joey's mother was furious and the next day he was bruised, people later 'remember' reading that she hit him. Even an annual report gains from a patient's story.",
+        "q": "Stories are very powerful. They grab and hold attention.",
+        "p": "Section 44 (No. 33)",
+        "w": [
+         {
+          "t": "Humans of New York pairs a street portrait with a short personal story, and it reached millions of followers. One person's story carries more than a statistic about the city.",
+          "label": "Humans of New York (2010)"
+         }
+        ]
+       },
+       {
+        "t": "Anecdotes beat data",
+        "l": "One person's story persuades more than percentages, because it triggers empathy and emotion that deepen processing and memory.",
+        "b": "Lead a customer-research presentation with one customer's story, ideally on video, and back it with the numbers.",
+        "e": "'Mary M. from San Francisco shared how she uses our product' lands harder than '75 percent of customers said'.",
+        "w": [
+         {
+          "t": "In a study by Small, Loewenstein and Slovic, people gave more to help Rokia, a single named girl in Mali, than in response to statistics about millions facing hunger.",
+          "label": "'Rokia' donation study (2007)"
+         }
+        ]
+       },
+       {
+        "t": "Look and feel decides first trust",
+        "l": "People reject untrustworthy sites in seconds based on design, and only then judge the survivors on content.",
+        "b": "In Elizabeth Sillence's study of health sites, 83 percent of reasons for rejecting a site were about design: first impression, navigation, color, text size. Reasons for trusting a site were 74 percent about content, such as a known organization and expert advice.",
+        "q": "People make quick decisions about what is not trustworthy.",
+        "p": "Section 94 (No. 79)",
+        "w": [
+         {
+          "t": "B.J. Fogg's Stanford web credibility research found that comments on a site's visual design and look were the most common reason people gave for judging it credible or not.",
+          "label": "Stanford Web Credibility study (2002)"
+         }
+        ]
+       },
+       {
+        "t": "The body feeds back into feeling",
+        "l": "Facial muscles don't just show emotions; moving or freezing them changes what people feel.",
+        "b": "People given Botox, which paralyzes facial muscles, reacted less to emotional videos. Holding a smile made it hard to feel angry. Paul Ekman found seven universal facial expressions: joy, sadness, contempt, fear, disgust, surprise and anger.",
+        "e": "Tiny type that makes people squint and frown may stop them feeling friendly toward your product."
+       },
+       {
+        "t": "Mood changes how people choose",
+        "l": "People in a good mood value things more when they choose by gut, and people in a sad mood when they choose by weighing pros and cons.",
+        "b": "In De Vries's study, people valued a thermos more when the decision method matched their mood or their usual style. Since a short video clip can shift mood, a design can shift mood and then suggest the matching way to decide."
+       },
+       {
+        "t": "People misjudge their own feelings over time",
+        "l": "People overestimate how strongly future events will affect them, and feel better before and after an experience than during it.",
+        "b": "Daniel Gilbert found people return to their usual level of happiness after both windfalls and disasters. Terence Mitchell found travellers loved their trips in anticipation and memory but less during them. And Christopher Hsee found people choose idleness yet are happier busy, if the busyness seems worthwhile.",
+        "e": "Asking for a satisfaction rating a few days after use gets warmer answers than asking mid-task.",
+        "w": [
+         {
+          "t": "Donald Redelmeier and Daniel Kahneman found colonoscopy patients' memory of pain depended mostly on the worst moment and the final moments, not on how long the procedure lasted.",
+          "label": "Colonoscopy peak-end study (1996)"
+         }
+        ]
+       },
+       {
+        "t": "Wrap the facts in feeling",
+        "l": "Information lands and persuades when it arrives through stories, faces, good looks and the right mood.",
+        "b": "Stories and anecdotes carry facts in emotional form. Look and feel opens the door to trust. The body and mood set how people feel and decide. Mistaken forecasts warn that what people say they'll feel is a poor guide.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Others decide for the uncertain",
+      "l": "When people aren't sure, they look to other people, and groups often follow whoever speaks first.",
+      "c": [
+       {
+        "t": "Unsure people copy others",
+        "l": "In doubt, people do what those around them do, even ignoring smoke pouring into a room.",
+        "b": "Latane and Darley found people alone reported the smoke; people with others who ignored it often did nothing. Online, this *social validation* shows up as reviews and ratings. Reviews from ordinary visitors swayed book buyers more than expert or site recommendations, and details about the reviewer add weight.",
+        "w": [
+         {
+          "t": "Hotel cards saying most guests in that room reused their towels got more reuse than cards that appealed to protecting the environment.",
+          "label": "Hotel towel reuse study (2008)"
+         }
+        ]
+       },
+       {
+        "t": "Groups follow the first voice",
+        "l": "Groups usually adopt the first answer proposed, and dominant people tend to speak first.",
+        "b": "Anderson and Kilduff found leaders weren't the best at maths and didn't bully; for 94 percent of problems the group's final answer was the first one offered. Mojzisch and Schulz-Hardt found that hearing others' preferences first made people skim the actual evidence, and most meetings start exactly that way.",
+        "q": "The leaders spoke first.",
+        "p": "Section 114 (No. 97)"
+       },
+       {
+        "t": "Two heads help only when they argue openly",
+        "l": "Pairs beat individuals only if both are competent and they freely discuss disagreements and how confident they are.",
+        "b": "Bahador Bahrami found that simply pooling verdicts without discussion gave no gain."
+       },
+       {
+        "t": "Gather views before revealing them",
+        "l": "Have people study the evidence and write down ideas and confidence alone before any group discussion.",
+        "b": "Copying explains why reviews work. First-voice anchoring explains how groups go wrong. Open disagreement shows what makes groups work. The fix is order: independent thought first, then open debate.",
+        "k": "join",
+        "w": [
+         {
+          "t": "RAND's Delphi method collects experts' forecasts anonymously and separately before sharing them. This keeps the first or loudest voice from steering the group.",
+          "label": "RAND Delphi method (1950s)"
+         },
+         {
+          "t": "Amazon meetings famously open with everyone silently reading a written memo before anyone speaks.",
+          "label": "Amazon six-page memo"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Connect with the whole animal",
+      "l": "Reach people through survival cues, social presence and emotion, not through information alone.",
+      "b": "The old brain decides what gets noticed. Social wiring decides whom people trust and copy. Feelings decide what sticks and what they choose. Other people decide for them when they're unsure. A design that speaks only to the reasoning mind misses most of the person.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "People will always make mistakes",
+    "l": "No design can prevent all errors, so good design expects them, studies them and makes recovery easy.",
+    "c": [
+     {
+      "t": "No product is fail-safe",
+      "l": "Error-free systems are impossible, and getting close is enormously expensive.",
+      "b": "Three Mile Island and Chernobyl show the cost. Critical systems need two or three times the usual testing and training. When errors happen, a good message says what the person did, explains the problem, tells them how to fix it in plain active language, and shows an example.",
+      "q": "the best error message is no error message",
+      "p": "Section 101 (No. 85)",
+      "e": "Not '#402: invoice payment must be later than create date', but 'You entered a payment date earlier than the invoice date. Change it so it comes after.'",
+      "w": [
+       {
+        "t": "An emergency worker in Hawaii sent a false ballistic missile alert to phones statewide. The mistake was blamed partly on a confusing menu where the drill and the real alert sat side by side.",
+        "label": "Hawaii false missile alert (2018)"
+       }
+      ]
+     },
+     {
+      "t": "Stress narrows thinking",
+      "l": "A little stress sharpens performance, but too much makes people miss things and repeat failing actions.",
+      "b": "The *Yerkes-Dodson law* (1908) traces an upside-down U: performance rises with arousal, then falls, sooner for hard tasks. Under high stress, *tunnel action* sets in, doing the same thing over and over. Experts can choke too, overthinking skills they normally do automatically.\n\nTasks are often more stressful than designers think: an insurance form feels huge if a mistake could cost someone their treatment.",
+      "q": "The more stressed I got, the more trouble I had filling in the form.",
+      "p": "Section 102 (No. 86)"
+     },
+     {
+      "t": "Automatic actions overshoot",
+      "l": "Well-practised steps run without conscious attention, which frees the mind but lets people sail past where they meant to stop.",
+      "b": "Weinschenk's children played recital pieces while 'just watching my fingers'. The same automaticity makes someone clicking Delete, Yes, Delete, Yes on 25 files delete a few too many. Let people undo whole sequences, and let them select items and act on all of them at once.",
+      "e": "Deleting file after file in a confirm-dialog rhythm until one you needed is gone.",
+      "w": [
+       {
+        "t": "Gmail added a short delay after pressing Send so people could catch an email that went out on autopilot.",
+        "label": "Gmail Undo Send (2009)"
+       }
+      ]
+     },
+     {
+      "t": "Errors fall into predictable kinds",
+      "l": "Mistakes can be sorted by what went wrong and by what it led to, which tells you which to fix first.",
+      "b": "Morrell's taxonomy splits *performance errors* (extra steps, missed steps, wrong action at the right step) from *motor-control errors* such as a swipe that turns the page instead of rotating the picture. Van der Linden adds consequences: some errors teach something useful, some are neutral, and some send people backwards or can't be undone. Fix the negative ones first.\n\nJames Reason's *Swiss cheese model* shows small failures lining up through an organization until a disaster gets through. In high-stakes fields a system like HFACS analyses them."
+     },
+     {
+      "t": "People recover in different styles",
+      "l": "After an error, some people explore systematically, some try things at random, and some repeat the same failing action.",
+      "b": "Kang and Yoon found older adults finished as many tasks as younger ones but took more steps, repeated failing actions more and felt less sure. Their extra trial and error came from inexperience with the device, not age. Think novice versus expert, not old versus young."
+     },
+     {
+      "t": "Plan for errors and test with real users",
+      "l": "Predict the likely mistakes, prototype with the actual people who will use the product, and make recovery and undo easy.",
+      "b": "No fail-safe design means errors must be planned for. Stress and automaticity explain when they rise. Error types and recovery styles give the categories to watch in testing. Test nurses with nurses, not with the designers down the hall.",
+      "k": "join",
+      "w": [
+       {
+        "t": "After a prototype Boeing bomber crashed because pilots forgot to release a control lock, test pilots introduced a written checklist. Pre-flight checklists became standard in aviation.",
+        "label": "Boeing Model 299 crash and the pilot's checklist (1935)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fit the product to the model in people's heads",
+    "l": "An interface feels intuitive when the way it actually works matches the way its users already expect it to work.",
+    "b": "Every earlier lesson describes the person a design must fit: their guessing perception, tiny working memory, unconscious drives, social instincts and mistakes. The practical method that ties them together is matching the product's model to the user's model.\n\n- Seeing and reading say people perceive through expectations, which is what a mental model is.\n- The small conscious mind says the fit must be close, because people can't hold a mismatch in their heads.\n- The unconscious mind and the social, feeling animal say people won't tell you their models; you must observe them.\n- Inevitable mistakes say mismatches show up as errors, which testing reveals.",
+    "q": "The secret to designing an intuitive user experience is making sure that the conceptual model of your product matches, as much as possible, the mental models of your audience.",
+    "p": "Section 43 (No. 32)",
+    "k": "join",
+    "c": [
+     {
+      "t": "Everyone arrives with a mental model",
+      "l": "Before they even touch a product, people already have a picture of how it will work, built from past experience.",
+      "b": "Kenneth Craik introduced the idea in 1943. A *mental model* comes from similar products, assumptions and what others have said, and it changes with use. People use it to predict what the product will do and what they should do.",
+      "q": "Mental models are based on incomplete facts, past experiences, and even intuitive perceptions.",
+      "p": "Section 42 (No. 31)",
+      "e": "Handed an iPad for reading books, you already expect how pages will turn and how bookmarks will work.",
+      "w": [
+       {
+        "t": "Software still uses a floppy disk icon for Save, long after floppies vanished, because people's model of saving is tied to that symbol.",
+        "label": "Floppy disk Save icon"
+       }
+      ]
+     },
+     {
+      "t": "The interface is the conceptual model",
+      "l": "The screens and buttons present the product's actual model, and any gap with the user's model makes it hard to learn or rejected.",
+      "b": "Gaps appear when designers trust untested assumptions about users, design for one type of user among many, or let the interface simply mirror the database so it only fits the programmers' model.",
+      "w": [
+       {
+        "t": "Windows 8 removed the familiar Start button in favour of a tile screen. After widespread confusion and complaints, Microsoft brought a Start button back in Windows 8.1.",
+        "label": "Windows 8 Start button (2012)"
+       }
+      ]
+     },
+     {
+      "t": "Different people bring different models",
+      "l": "Culture, expertise and experience give each audience its own models, so findings from one group may not apply to another.",
+      "b": "Richard Nisbett's work shows East Asians look more at the background and context of a scene, Westerners at the main object, and brain scans differ too. Experts hold richer schemata than novices. Card sorting reveals how a particular audience groups things. Test in every market you design for."
+     },
+     {
+      "t": "Watch what people do, not what they say",
+      "l": "People's own accounts of their preferences, habits and reasons are unreliable, so observe behavior.",
+      "b": "People insist they read short lines faster, claim to multitask well, ask for every option, predict feelings wrongly and remember the past inaccurately. Interviewers and experts also make the *fundamental attribution error*, blaming personality rather than circumstances for what people do. Phone surveys draw the most lies; in-person, one-on-one feedback is most accurate.",
+      "w": [
+       {
+        "t": "Coca-Cola's new formula won blind taste tests, yet when it replaced the original, the public backlash forced the return of Coca-Cola Classic within months.",
+        "label": "New Coke (1985)"
+       },
+       {
+        "t": "Netflix replaced five-star ratings with thumbs up or down, saying what people actually watched mattered more than how they rated films.",
+        "label": "Netflix thumbs ratings (2017)"
+       }
+      ]
+     },
+     {
+      "t": "Retrain the model when you must break it",
+      "l": "When a truly new product can't match anyone's model, training should reshape the model before people use it.",
+      "b": "Weinschenk sees adjusting the mental model to fit the product as one of the best uses of training.",
+      "e": "A short video, sent before the device arrives, showing how reading on it differs from a paper book.",
+      "w": [
+       {
+        "t": "Steve Jobs's launch keynote spent long stretches demonstrating swiping, scrolling and pinching to zoom before most people had touched a multi-touch phone.",
+        "label": "iPhone launch keynote (2007)"
+       }
+      ]
+     },
+     {
+      "t": "Research first, then design on purpose",
+      "l": "Learn your audience's real models by observing them, design the conceptual model deliberately rather than letting it bubble up from the technology, and test the fit.",
+      "b": "Mental models tell you what people expect. The conceptual model is what you control. Differences across groups mean you must study your specific audience. Unreliable self-reports mean you must watch rather than ask. Training covers the cases where the fit can't be made. This is the working method behind all hundred findings.",
+      "k": "join",
+      "w": [
+       {
+        "t": "ABC's Nightline filmed the design firm IDEO redesigning a shopping cart in five days. The team began by observing shoppers and store staff before sketching anything.",
+        "label": "IDEO shopping cart on Nightline (1999)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

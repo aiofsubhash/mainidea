@@ -1,3 +1,20 @@
 **/.ask-key.js
 .DS_Store
 __pycache__/
+.env
+.venv/
+.spend.json
+.spend.lock
+.spend.tmp
+# generated: CI builds these from each map.json
+maps/index.html
+maps/*/index.html
+maps/.index.html.tmp
+_site/
+# book text never goes in the repo
+plain.txt
+source.txt
+*.epub
+*.pdf
+maps/search.json
+maps/.search.json.tmp

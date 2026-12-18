@@ -1,0 +1,691 @@
+{
+ "slug": "how-to-make-what-people-want",
+ "title": "Click: How to Make What People Want",
+ "author": "Jake Knapp and John Zeratsky",
+ "year": "2025",
+ "kind": "book",
+ "themes": [
+  "Design and products",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Avid Reader Press 2025 ebook. The text shows no printed page numbers, so p gives the EPUB section number (file order)."
+ },
+ "tree": {
+  "t": "Make it click with a tested, simple promise",
+  "l": "A new product wins when it clicks with customers, and a team can get there reliably by focusing hard on the fundamentals, writing them down as a guess, and testing that guess before building.",
+  "b": "Jake Knapp and John Zeratsky (JZ) argue that team, technology, pricing, timing and luck all feed one decisive question: **does it click?** Most products flop. That is less about laziness than about the usual way projects start: months of meetings and slide decks, then a bet on a hunch.\n\nTheir alternative is a system. A two-day **Foundation Sprint** sets the fundamentals and produces a **Founding Hypothesis**. Week-long **Design Sprints** then test that hypothesis with real customers. The book boils this down to ten lessons, and the map follows their argument rather than the chapter order.",
+  "q": "There is a system for making things that people love",
+  "p": "section 5",
+  "c": [
+   {
+    "t": "Built from 300 sprints with startups",
+    "k": "context",
+    "l": "The method grew out of a teenage game-making lesson, a make-or-break week at Google, and more than a decade of working side by side with founders as investors.",
+    "b": "At fifteen, Knapp spent a year building a castle adventure game. His friends shrugged and went off to shoot hoops. So he started bringing a new prototype to school every week until one, a maze game called Mealy Mouse, had everyone fighting for the keyboard, the math teacher included.\n\nLater he worked on Gmail and cofounded Google Meet, while JZ worked on Google Ads and YouTube. Since 2012 the two have run more than 300 sprints with startups, first at Google Ventures and then at their own fund, Character Capital, with Eli Blee-Goldman. Their earlier Design Sprint (from the book *Sprint*) was good at testing ideas. But founders needed help even earlier: choosing a direction and standing out. That gap produced the Foundation Sprint. They admit part of the motive is selfish, because their money is on the line.",
+    "e": "Mealy Mouse got loud, humiliating sound effects for mistakes, and that tweak is what finally made friends lean in."
+   },
+   {
+    "t": "Clicking is the question that decides everything",
+    "l": "A product succeeds when it fits its customer like two LEGO bricks, and teams lose sight of this surprisingly easily.",
+    "c": [
+     {
+      "t": "Click means important, distinct and sensible",
+      "l": "A product clicks when it solves an important problem, stands out from the alternatives, and makes sense to people at once. Otherwise it is a dud.",
+      "b": "When a new way clicks, it makes the old way look like junk. People hear about it, try it, and it delivers. This short test is the target everything else in the book aims at.",
+      "q": "If a product solves an important problem, stands out from the competition, and makes sense to people, it clicks. If not, it's a dud.",
+      "p": "section 6"
+     },
+     {
+      "t": "The obvious stuff isn't obvious",
+      "l": "Teams often can't agree on basics like who their customer is or what makes them different.",
+      "b": "Knapp was at first embarrassed to ask founders such simple questions. When he finally did, the answers were all over the place. Asking a team what set them apart started an hour-long debate.",
+      "q": "If I asked three cofounders to write down their startup's target customer, I got three different answers.",
+      "p": "section 6"
+     },
+     {
+      "t": "The usual way to start is chaos",
+      "l": "Most projects begin with months of meetings, decks and office politics, and then bet years of work on a hunch.",
+      "b": "The authors list very human reasons. Cognitive biases trip us up. Group dynamics are hard. People fall in love with their first idea. Leaders can't tell vision from assumption, and nobody knows how to run fast experiments. Done this way, forming a strategy can take six months or more.",
+      "q": "The old way is like assembling IKEA furniture by tossing parts, an Allen wrench, and a dozen squirrels into a broom closet, then hoping for the best.",
+      "p": "section 6"
+     },
+     {
+      "t": "A simple promise, found on purpose",
+      "k": "join",
+      "l": "Products click through one simple, compelling promise, so teams need a deliberate way to find it instead of hoping.",
+      "b": "The three parts combine like this:\n\n- the click test defines the target,\n- the muddled basics show that teams rarely share that target,\n- the chaotic default process shows that the usual way of starting won't find it.\n\nThe promise must be simple or customers won't pay attention. Every winning team the authors worked with had one. The book claims to compress six months of strategy into about ten hours.",
+      "q": "We'll solve your overflowing inbox problems better than Outlook, Hotmail, and Yahoo because we offer more storage and great search.",
+      "p": "section 6",
+      "e": "Gmail's promise named a customer problem, the rivals and two reasons to switch, all in one sentence."
+     }
+    ]
+   },
+   {
+    "t": "Drop everything and sprint on what matters",
+    "l": "Big projects need intense, shared focus, so clear the calendar and give the most important challenge your whole attention until it is done.",
+    "b": "The modern workday is full of meetings, messages and juggling several projects. That trades the big win, a great product, for the small daily wins of keeping colleagues happy. Strategy, choosing among options and prototyping all need focus that normal work doesn't allow, especially focus shared by a whole team.",
+    "q": "The normal way of working does not allow for intense focus",
+    "p": "section 10",
+    "c": [
+     {
+      "t": "A week in Stockholm saved Google Meet",
+      "k": "context",
+      "l": "After a year and a half of slide decks, three Googlers cleared one week, built a working video-call prototype, and it became Google Meet.",
+      "b": "Knapp, Serge Lachapelle and Mikael Drugge had piled feature on feature, including a 3-D virtual conference room. Then the 2008 financial crisis made Google start closing Nordic offices. In January 2009 they gave themselves one week, said no to every meeting, logged out of email, and built only the core idea: the easiest multi-way video calls possible. Googlers started using it for real meetings, and it spread from there.",
+      "q": "Not a proposal, not a slide deck. A prototype.",
+      "p": "section 10"
+     },
+     {
+      "t": "Focus compounds over unbroken days",
+      "l": "Scattered hours lose much of their time to switching context, while whole days let focus deepen and the brain keep working overnight.",
+      "b": "Before Stockholm, Knapp's time on the project came in small islands between other duties. In Stockholm it was a continent. Better still, the time was higher quality. There was even room for silence, where people mostly thought and worked instead of talking.",
+      "q": "In Stockholm, there were no context switches. Staying in context has a compounding benefit.",
+      "p": "section 10",
+      "e": "In an hour-long call, the team spent half the time catching up on context and half wrapping up."
+     },
+     {
+      "t": "Put the Decider in the room",
+      "l": "The person who makes the project's decisions has to take part, so choices happen fast and stick.",
+      "b": "The **Decider** is the real boss of the project: the CEO in a startup, the project lead in a big company. Having them in the room replaces stressful internal pitches. They also add their insight just as the strategy forms. The authors are blunt: if the Decider won't make time, the project probably isn't important.",
+      "q": "when the sprint is over, you don't have to convince the boss of the outcome, because the boss was in the room all along.",
+      "p": "section 12"
+     },
+     {
+      "t": "Keep the team tiny and mixed",
+      "l": "Use five people at most, including the Decider, chosen for contrasting viewpoints.",
+      "b": "Competing perspectives lead to better decisions, but past five people the gains drop off fast.",
+      "e": "Instead of a CEO and four engineers, bring the CEO plus the heads of engineering, sales, product and marketing."
+     },
+     {
+      "t": "Declare a good emergency",
+      "l": "Clear your schedule the way you would for a broken bone, with an honest note saying you're focused until it's done.",
+      "b": "In a real emergency everyone accepts cancelled meetings and slow replies. Starting a big project well deserves the same treatment. The Decider sends an \"eject lever\" message to everyone the team works with, and each member sets it as their out-of-office status.",
+      "q": "Good emergencies are real, but grossly underutilized",
+      "p": "section 12",
+      "e": "\"Hey, our team is totally focused on our most important project, so I have to cancel and I'll be slow to reply until it's done.\""
+     },
+     {
+      "t": "Work alone together",
+      "l": "Instead of talking ideas out as a group, people think, propose and vote in silence, and then the Decider chooses.",
+      "q": "Group brainstorms are in our DNA. They're fun, at least, for extroverts. But they don't work.",
+      "p": "section 12",
+      "c": [
+       {
+        "t": "Group brainstorms breed mediocre consensus",
+        "l": "In open discussion, the first or loudest idea takes over and the group settles on it.",
+        "b": "Brainstorms also shut out people who dislike pitching out loud or who think best in silence. Few people can talk and think well at the same time.",
+        "q": "one idea jumps out, either because it's the first reasonable suggestion or because it's presented by the loudest voice, and then that idea dominates the discussion.",
+        "p": "section 20"
+       },
+       {
+        "t": "Note-and-Vote: silent ideas, silent votes",
+        "l": "Everyone writes anonymous answers on sticky notes, posts them, and votes for favourites in silence before any debate.",
+        "b": "The steps:\n\n- ask one question,\n- give five minutes of silent writing, one answer per note, no names,\n- put all the notes up,\n- spend five silent minutes reviewing and placing two or three votes,\n- hold a short debate only if the Decider is unsure.\n\nBecause the notes are anonymous, nobody has to flatter or offend a colleague. The method recurs through the whole sprint.",
+        "q": "With a Note-and-Vote, you boost quality by tapping the power of working alone together.",
+        "p": "section 20"
+       },
+       {
+        "t": "The Decider decides, not the votes",
+        "l": "Votes inform the choice, but one person makes it, so the group never stalls hunting for agreement.",
+        "q": "The Decider chooses one proposal. They do not have to follow the votes.",
+        "p": "section 18"
+       },
+       {
+        "t": "Faster, more honest choices that use everyone's thinking",
+        "k": "join",
+        "l": "Silent work plus a single decision-maker gives better ideas, fuller participation and quicker decisions than open discussion.",
+        "b": "Dropping the brainstorm removes the loud-voice problem. Note-and-Vote collects everyone's independent thinking. The Decider turns it into a choice in minutes. The authors call it awkward at first and then second nature."
+       }
+      ]
+     },
+     {
+      "t": "Get started, not perfect",
+      "l": "The goal is a rough draft you can test right away, because wrong choices will show up quickly once customers see prototypes.",
+      "q": "You're more likely to arrive at a solution that clicks if you start fast and run lots of experiments, rather than spending forever refining your hunch in hopes of guessing your way to a perfect plan.",
+      "p": "section 12"
+     },
+     {
+      "t": "Shared deep focus without politics",
+      "k": "join",
+      "l": "Together these turn a scattered group into a small team that makes quick, well-considered decisions inside a protected block of time.",
+      "b": "Unbroken days give depth. The Decider and a tiny mixed team make decisions real. The good emergency protects the time. Working alone together keeps quality high. \"Get started, not perfect\" keeps things moving. People inside and outside the sprint tend to embrace it, because focus is inspiring."
+     }
+    ]
+   },
+   {
+    "t": "Know the basics before you build",
+    "l": "First pin down who the customer is, what real problem you solve, what your team uniquely brings, and who you are really up against.",
+    "c": [
+     {
+      "t": "Start with a real customer and problem",
+      "l": "Begin from the person you serve and a real problem they have, not from what you want to make.",
+      "q": "Start by identifying your customer and a real problem you can solve.",
+      "p": "section 16",
+      "c": [
+       {
+        "t": "Beware the Skyscraper Robot",
+        "l": "Projects built around what the company wants, not what customers need, end up like the absurd toy in the movie Big.",
+        "b": "In *Big*, an executive pitches a robot that turns into a skyscraper, full of market-share figures. Tom Hanks's character, a kid in a grown-up body, simply asks what is fun about playing with a building. Knapp's own 3-D conference room with fake woodgrain tables was one of these: cool to him, useless to customers.",
+        "q": "A lot of projects out there are Skyscraper Robots. We focus on what we want rather than what we can do for our customers.",
+        "p": "section 16"
+       },
+       {
+        "t": "Treat customers as honored guests",
+        "l": "Teams that respect and serve customers tend to win, while teams that see them as eyeballs and wallets struggle.",
+        "b": "Knapp learned the word *customer* as a restaurant busboy. His job was to solve guests' problems before they happened. Even when self-focused teams make money, he says, they end up the least satisfied with their work.",
+        "q": "A customer was a guest, and I was their host.",
+        "p": "section 16"
+       },
+       {
+        "t": "Say it in plain words",
+        "l": "Name customers and problems in everyday language, so everyone understands and fluff can't hide behind jargon.",
+        "q": "Technical or business jargon creates a barrier of abstraction between the team and their customers.",
+        "p": "section 20",
+        "e": "Google Meet's customer was \"teams with people in different locations,\" not \"distributed enterprise orgs.\""
+       },
+       {
+        "t": "Pass the common sense test",
+        "l": "Ask the team whether the chosen customer and problem actually make sense in the real world.",
+        "q": "Customers should be real people. Problems should be real problems.",
+        "p": "section 20"
+       },
+       {
+        "t": "A starting point everyone shares",
+        "k": "join",
+        "l": "A real customer and problem, stated plainly and checked against common sense, puts the whole team on the same page about who they are helping.",
+        "b": "Avoiding the Skyscraper Robot keeps the focus outward. Treating customers as guests adds care. Plain words and the common sense test keep the definition honest. Changing the target later is fine. This first thread runs through everything that follows and keeps the work meaningful."
+       }
+      ]
+     },
+     {
+      "t": "Take advantage of your advantages",
+      "l": "Name what your team can do that others can't, and shape the solution around it instead of copying others.",
+      "b": "Advantages are so obvious to a team that they fade from view. Nobody wants to brag or ask colleagues why they're qualified. But a team's strengths are a decision-making tool: they point to a solution only that team can deliver. They come in three flavors.",
+      "q": "When you ignore your advantages, you slip into the swamp of mediocrity.",
+      "p": "section 21",
+      "c": [
+       {
+        "t": "Capability: what few can match",
+        "l": "Capability is a skill or resource your team has that few others do, often plain expert know-how.",
+        "b": "A big company might bring a famous brand or money. A startup might bring speed and focus.",
+        "q": "Capability is what you can do that few can match.",
+        "p": "section 23",
+        "e": "Katie Hoffman knew industrial controls, Jim Gao knew data centers, and Veda Panneershelvam knew AI."
+       },
+       {
+        "t": "Motivation: the fire that points the way",
+        "l": "A specific reason you care about this problem, often plain frustration, tells you where to aim your strengths.",
+        "b": "\"Make the world better\" is too vague to guide decisions. Specific motivation does. Katie was frustrated that factory retrofits got torn out every few years. Jim was frustrated by the limits of physical cooling systems.",
+        "q": "You don't have to start with a grand vision. Fury works.",
+        "p": "section 23"
+       },
+       {
+        "t": "Insight: understanding others lack",
+        "l": "Insight is a deep understanding of the problem and the customer that gives you a view no one else has.",
+        "q": "Insight is a deep understanding of the problem and of customers.",
+        "p": "section 23",
+        "e": "Katie's insight into how industrial plants, and the companies running them, actually make decisions unlocked Phaidra's strategy."
+       },
+       {
+        "t": "Together they make a unique advantage",
+        "k": "join",
+        "l": "Combined, capability, motivation and insight point to a solution only your team can deliver.",
+        "b": "The Phaidra story shows it. Veda's team at DeepMind built AlphaGo, which beat Go champion Lee Sedol in 2016. Jim saw that tuning a data center's cooling was like choosing a Go move, and together they built an AI that cut Google's data-center cooling electricity by 40 percent. Then Katie's real-world plant know-how let them take it into messy factories, and the three founded Phaidra in 2019.\n\nIn the sprint, the Decider picks one advantage of each type.",
+        "q": "capability + insight + motivation = unique advantage",
+        "p": "section 23"
+       }
+      ]
+     },
+     {
+      "t": "Get real about the competition",
+      "l": "List who and what customers already use, and measure yourself against the strongest of them.",
+      "b": "In the film *Air*, Nike in 1984 is a distant third in basketball shoes, behind Converse and Adidas. Scout Sonny Vaccaro wins Michael Jordan's family by predicting exactly how the rivals' pitches will fall short. Most teams skip this step, or wave rivals away.",
+      "q": "Or they dismiss the competition, naively assuming their new solution will be so good that customers will forget the alternatives.",
+      "p": "section 24",
+      "c": [
+       {
+        "t": "No direct rivals is a warning",
+        "l": "Start with the well-known products that already solve the problem, and be suspicious if you can't find any.",
+        "b": "Don't over-research: the familiar alternatives are the ones you compete with in customers' minds. Consultants call an empty market a \"green field opportunity.\" The authors usually read it as a sign the problem isn't real.",
+        "q": "No competition usually means there's not a real problem.",
+        "p": "section 26"
+       },
+       {
+        "t": "Substitutes and workarounds",
+        "l": "Often the real rival is a makeshift solution customers already use, and beating it can be a big opportunity.",
+        "b": "Ask customers how they solve the problem today. If the answer involves no time or money, the problem probably isn't worth solving.",
+        "q": "Breakthrough products are more likely to compete with substitutes than direct competitors.",
+        "p": "section 26",
+        "e": "Phaidra didn't face other AIs. It faced plant engineers adjusting the controls by hand."
+       },
+       {
+        "t": "Sometimes you compete with nothing",
+        "l": "Customers may have a real problem nobody solves yet, so you must beat the inertia of doing nothing.",
+        "b": "A carbon-accounting startup found its rival was small businesses doing nothing and feeling bad about it. Too few would pay, so it pivoted. House Rx, which helps clinics run in-house pharmacies, offered enough value to overcome that inertia.",
+        "q": "These are the riskiest opportunities, but also the most exciting.",
+        "p": "section 26"
+       },
+       {
+        "t": "Go for the gorilla",
+        "l": "Compare yourself with the biggest, toughest alternative, not the easy ones.",
+        "q": "To make your solution click, you'll have to stand out from the best.",
+        "p": "section 26",
+        "e": "In 2015 Slack ignored small chat apps and picked a fight with email. Nine months later its users had grown from 500,000 to over 2 million."
+       },
+       {
+        "t": "Know what you must beat in customers' minds",
+        "k": "join",
+        "l": "An honest map of direct rivals, substitutes, doing nothing and the gorilla shows the bar your solution has to clear.",
+        "b": "Each kind of rival exposes a different test. The gorilla sets the height of the bar. Nike's strategy came straight from the rivals' weaknesses. Adidas looked disorganized, so Nike made a bold offer. Converse wouldn't put Jordan above its other stars, so Nike gave him his own shoe.",
+        "q": "Sonny's knowledge of the competition earns Deloris's respect.",
+        "p": "section 24"
+       }
+      ]
+     },
+     {
+      "t": "A one-page picture of the battlefield",
+      "k": "join",
+      "l": "Customer, problem, advantage and competition together show what only you can offer someone, and against whom. That is the raw material for standing out.",
+      "b": "The customer and problem say whom to serve. Advantages say what you uniquely bring. Competition says what you must beat. The team writes all four on one page by about the middle of day one, and the afternoon turns them into differentiation."
+     }
+    ]
+   },
+   {
+    "t": "Differentiation makes products click",
+    "l": "Customers switch only to something clearly and radically better on what they care about, so standing out is the heart of strategy.",
+    "c": [
+     {
+      "t": "Every change has a cost",
+      "l": "Switching costs money, time, effort, risk or brainpower, so a new product has to stand out enough to be worth it.",
+      "q": "When you create a new product or service, you're asking people to make a change, and every change has a cost.",
+      "p": "section 31"
+     },
+     {
+      "t": "Change how customers judge",
+      "l": "The best products don't just score a little higher. They give customers a new set of criteria for judging solutions.",
+      "b": "In 2009 Google Meet couldn't beat Tandberg's video quality or Skype's huge network. So it ignored both and competed on \"just a browser\" and \"multi-way.\" Orbital Materials, which uses AI to invent molecules, first overwhelmed chemical companies with a dozen benefits. Then it narrowed down to quality and reliability, proved both in detail, and signed its first pilot customers.",
+      "q": "The most successful products change how customers see the world.",
+      "p": "section 33",
+      "e": "Nike couldn't outspend Converse, so it offered something new: a rookie's signature shoe plus a cut of revenue."
+     },
+     {
+      "t": "Find differentiators you can deliver",
+      "l": "Look where what customers value most overlaps with what only your team can deliver.",
+      "q": "The best differentiators are at the intersection of what is super valuable to customers and what you can uniquely deliver.",
+      "p": "section 33",
+      "c": [
+       {
+        "t": "Use realistic optimism",
+        "l": "Picture the project finished with everything gone as well as it could in the real world, and judge from there.",
+        "b": "Too much pessimism sells the team short. Dream-world optimism picks promises you can't keep. You imagine the same team in the same world, but doing everything right.",
+        "q": "This is no compromise, it's pure optimism; it's just tethered to reality.",
+        "p": "section 33"
+       },
+       {
+        "t": "Try the classics first",
+        "l": "Check the tried-and-true contrasts people grasp instantly, like fast vs slow, easy vs hard and free vs expensive.",
+        "b": "The full list: fast vs slow, easy vs difficult, free vs expensive, focused vs unfocused, simple vs complicated, integrated vs siloed, automatic vs manual, smart vs not so smart. Each person silently marks where the finished product could sit on each scale against rivals."
+       },
+       {
+        "t": "Invent your own good vs crummy scales",
+        "l": "Create custom scales for what your customers care about, each pairing your strength with a weak opposite that describes the rivals.",
+        "b": "Like unusual pizza toppings, these aren't for everyone, but they can be irresistible to the right person. Some dots will land on the wrong end, and that's fine. The point is to find where you truly stand apart.",
+        "e": "The study app ASI chose \"individually tailored\" and \"automated\" against one-size-fits-all tools and paper and pencil."
+       },
+       {
+        "t": "Two differentiators, chosen by the Decider",
+        "k": "join",
+        "l": "Realistic scoring on classic and custom scales gives a shortlist, and the Decider picks the two strongest to try first.",
+        "b": "Realistic optimism sets the attitude, the classics give tested options, and custom scales add something unique. Everyone votes silently on their top six, and the Decider chooses two."
+       }
+      ]
+     },
+     {
+      "t": "Own the top-right corner alone",
+      "l": "Plot your rivals on a 2x2 chart of your two differentiators and adjust until you, and only you, sit in the top right, honestly.",
+      "b": "In 2007 Steve Jobs showed a chart of smart vs not smart and easy vs hard to use. Phones and smartphones sat elsewhere, and the iPhone sat alone in the top right. Apple then built what it marketed.\n\nMost 2x2s are throwaway filler about technology, with a crowded top right. A good one is about customer perception and pushes everyone else into the L-shaped zone Knapp calls Loserville. But no hype: differentiation only works if you deliver it.",
+      "q": "If you're only 3 percent better than the competition, it won't be worth the calories for your customers to even think about trying your product.",
+      "p": "section 33"
+     },
+     {
+      "t": "Principles that turn differentiation into decisions",
+      "l": "Write a few practical rules, drawn from your differentiators, that settle everyday choices on the project.",
+      "b": "Most teams' principles, like \"pursue excellence,\" are abstract and ignored. The useful kind actually decides arguments.",
+      "q": "Decision-making requires relevant opinions, not cultural clichés or vague ideals.",
+      "p": "section 36",
+      "c": [
+       {
+        "t": "Google's three were a decision manual",
+        "l": "\"Focus on the user,\" \"do one thing really well\" and \"fast is better than slow\" settled countless choices and kept Google distinct.",
+        "b": "Engineers and executives quoted them constantly. New features were measured in milliseconds added or saved. Each decision they shaped reinforced Google's edge over Yahoo!, MSN and AOL.",
+        "q": "These principles weren't just platitudes: they were a manifesto for decision-making.",
+        "p": "section 34"
+       },
+       {
+        "t": "Project survival rules, not company values",
+        "l": "Write principles for this project, now, with urgency, rather than timeless values for a company.",
+        "b": "Mike Markkula wrote Apple's three principles in 1977 to get the Apple II out the door. Paraphrased: understand customer needs better than anyone, drop unimportant opportunities, and know that people do judge a book by its cover.",
+        "q": "Urgency is what made them great.",
+        "p": "section 36"
+       },
+       {
+        "t": "Differentiate, differentiate, safeguard",
+        "l": "Write one principle for each differentiator, plus one that stops the product from succeeding in a way that hurts people.",
+        "b": "A good principle answers: what advice would I give a new teammate so we follow through on our differentiation? ASI wrote \"Remove the fog in academic exploration.\" Google's old \"Don't be evil\" worked as a safeguard.",
+        "q": "The only thing worse than a project that flops is one that clicks, but accidentally screws up customers' lives.",
+        "p": "section 36",
+        "e": "Phaidra's safeguard was \"Empower don't replace\": help plant engineers rather than put them out of work."
+       },
+       {
+        "t": "Keep group wordsmithing to five minutes",
+        "l": "Fix unclear phrasing quickly together, then stop, because these principles are experiments, not marble.",
+        "q": "The best writing and editing is done by individuals thinking quietly, so don't spend more than five minutes on wordsmithing as a group.",
+        "p": "section 36"
+       },
+       {
+        "t": "The Mini Manifesto",
+        "k": "join",
+        "l": "The 2x2 chart plus about three practical principles, on one sheet, guide every decision that follows.",
+        "b": "Google's example shows what working principles look like. Urgency makes them usable. The formula ties them to differentiation and adds a safeguard. Fast wordsmithing keeps them from getting watered down. The Mini Manifesto ends day one.",
+        "q": "Print it out and stick it on the wall.",
+        "p": "section 36"
+       }
+      ]
+     },
+     {
+      "t": "A North Star for customers and team",
+      "k": "join",
+      "l": "Clear differentiation helps customers notice, adopt and recommend you, and it tells the team what to build and why it matters.",
+      "b": "Because change is costly, you need a big gap. Reframing the criteria creates the gap. The right differentiators make it real, the 2x2 makes it visible, and principles carry it into daily choices.\n\nFor customers, differentiation explains why to look, why to switch and what to tell friends. For the team, copying rivals is demoralizing, while doing something new that matters is energizing.",
+      "q": "Differentiation builds clarity and momentum.",
+      "p": "section 33"
+     }
+    ]
+   },
+   {
+    "t": "Pre-pivot: weigh rival approaches first",
+    "l": "Before committing, list several ways to solve the problem and judge them from clashing viewpoints, so you change course on paper rather than after years.",
+    "c": [
+     {
+      "t": "Pivots work, but cost years",
+      "l": "Most hits changed direction at least once, but changing course after a launch usually takes months or years that teams can't afford.",
+      "b": "Slack began as a game called Glitch: two years to build, then two more before Slack launched. Nike spent seven years as Blue Ribbon Sports, importing Japanese running shoes. Most teams run out of conviction, cohesion, motivation or money first.",
+      "q": "But what if you could pivot before you even began?",
+      "p": "section 42"
+     },
+     {
+      "t": "Seek alternatives to your first idea",
+      "l": "Come up with at least three approaches before choosing, even when the first one feels obviously right.",
+      "q": "If we followed our first idea, it would have killed the company.",
+      "p": "section 42",
+      "c": [
+       {
+        "t": "Genius Loci's fragile app",
+        "l": "A GPS app for hidden landmarks seemed perfect, but it needed accurate data, cell signal and prior downloads, while signs plus a website were robust.",
+        "b": "On a Swiss hike, Eglé Minkstimaité and Stéph Cruchon found an unmarked ruined church and wanted its story. Years later they founded Genius Loci. Stéph was ready to build the app. Eglé asked for a pause to list other options: other technology, a website, physical signs, combinations.\n\nThe \"clunky\" combination won: steel badges with QR codes that open a web page of local stories. It is now in use across Switzerland and France.",
+        "q": "An app with GPS could be magical, but that magic was fragile.",
+        "p": "section 42"
+       },
+       {
+        "t": "Ways to find more options",
+        "l": "Start with ideas you already have, then ask what you would do if your plan hit a dead end, what a new rival would try, and which other customers you could serve.",
+        "e": "Phaidra weighed data centers, paper mills and chemical plants as possible first customers."
+       },
+       {
+        "t": "Boring is fine",
+        "l": "Options only need to be workable, not dazzling.",
+        "q": "You're not trying to win a creativity contest here.",
+        "p": "section 44"
+       },
+       {
+        "t": "One page per option",
+        "l": "Give each approach a title, one sentence linking it to the problem and the differentiation, and a quick doodle, so everyone pictures the same thing.",
+        "b": "\"Physical sign\" might mean a steel badge to one person and a tacky billboard to another. Doodles get five minutes, no more.",
+        "q": "Never assume that everyone on the team understands what everyone else is talking about.",
+        "p": "section 44"
+       },
+       {
+        "t": "A measured choice, not a knee-jerk one",
+        "k": "join",
+        "l": "A clear menu of options, each described the same way, means even sticking with the first idea becomes a deliberate decision.",
+        "b": "The Genius Loci story shows the stakes. The prompts widen the list, permission to be boring keeps it practical, and one-pagers make the options comparable.",
+        "q": "it will be a measured decision rather than a knee-jerk reaction.",
+        "p": "section 46"
+       }
+      ]
+     },
+     {
+      "t": "Consider conflicting opinions",
+      "l": "Big decisions need dissent, even when the team happens to agree.",
+      "b": "Knapp's father kept telling him that Abraham Lincoln brought his rivals into his cabinet and listened to them. At Google, Knapp began listing colleagues' views on a whiteboard before deciding. Most daily disagreements can stay polite. But the rare big decisions, which shape all the rest of the work, deserve a structured argument.",
+      "q": "Sometimes I'd find one dissenting viewpoint that was so compelling I had to change my mind.",
+      "p": "section 47"
+     },
+     {
+      "t": "Magic Lenses make viewpoints visible",
+      "l": "Plot each approach on several 2x2 charts, each one a different viewpoint, so you can see which option wins without juggling it all in your head.",
+      "q": "It's an opportunity to turn a like-minded team into a team of rivals, to have a thorough argument without raising anyone's blood pressure",
+      "p": "section 49",
+      "c": [
+       {
+        "t": "The classic team of rivals",
+        "l": "Use four default lenses: a product visionary (customer), a pragmatic engineer, a growth-hungry marketer and a profit-minded finance expert.",
+        "b": "These four characters turn up on many teams. If you have the real people, each draws their own chart. If not, the charts stand in for them, which beats ignoring those views."
+       },
+       {
+        "t": "Custom lenses for your key risks",
+        "l": "Add one to three lenses for whatever could make or break your project, and include your differentiation chart.",
+        "b": "Reclaim, an AI calendar assistant, built a \"Revenue + Cure\" lens: would customers pay, and would it relieve their calendar stress?",
+        "e": "Genius Loci's \"middle-of-nowhere\" lens asked what works with weak signal for a tourist who has never heard of you. The app landed in the bottom left."
+       },
+       {
+        "t": "Zoom out and look for patterns",
+        "l": "Lay out all the charts and see which option keeps landing top right, or which lens matters most.",
+        "b": "Reclaim's team came in with other favorites, but \"Smart Scheduling Links\" won on every lens. It became their fastest-growing feature, and Dropbox acquired the company in 2024.",
+        "q": "Magic Lenses changed their minds.",
+        "p": "section 53"
+       },
+       {
+        "t": "Charts stretch limited working memory",
+        "k": "join",
+        "l": "Drawing many viewpoints as simple charts frees the mind from juggling options and factors, so the best path shows up as a pattern.",
+        "b": "The four classic lenses bring outside voices. Custom lenses target real risks. Zooming out turns many charts into one picture.",
+        "q": "It strains the boundaries of our limited working memory.",
+        "p": "section 49"
+       }
+      ]
+     },
+     {
+      "t": "A top bet and a backup",
+      "k": "join",
+      "l": "The Decider picks one approach to try first and one to switch to if it fails, both chosen on purpose.",
+      "b": "Knowing that pivots are costly gives the reason. Generating options gives the menu. Dissent supplies the challenge, and Magic Lenses make the comparison visible. The result is a pivot done in advance, ready before the first wrong turn."
+     }
+    ]
+   },
+   {
+    "t": "It's just a hypothesis until you prove it",
+    "l": "Your whole foundation is an educated guess that is probably wrong somewhere, so treat it as something to test, not a plan to defend.",
+    "q": "First guesses might be off by a lot or a little, but they are almost always off.",
+    "p": "section 57",
+    "c": [
+     {
+      "t": "Biases turn guesses into false conviction",
+      "l": "Four common mental shortcuts push us to lock onto one option, and from the inside they feel like certainty.",
+      "b": "The greatest hits:\n\n- **anchoring**: falling for the first option,\n- **self-serving**: favoring what boosts our ego,\n- **overconfidence**: ignoring risk,\n- **confirmation**: seeking only data that agrees with us.\n\nThey hunt together like a pack of wolves.",
+      "q": "once we're under their sway, we don't feel biased, we feel conviction.",
+      "p": "section 57"
+     },
+     {
+      "t": "Be Einstein, not Le Verrier",
+      "l": "Brilliant people get things wrong. What matters is admitting it and updating.",
+      "b": "Urbain Le Verrier predicted Neptune from Newton's laws. Then he insisted for eighteen years that a planet, Vulcan, explained Mercury's odd orbit, and fell for all four biases. Einstein's relativity later explained the orbit. Einstein himself wrongly called the universe static, and when Hubble showed otherwise he called it his biggest blunder and changed his equations.",
+      "q": "When Einstein was proven wrong, he acknowledged the error",
+      "p": "section 57"
+     },
+     {
+      "t": "Call it a hypothesis, not a plan",
+      "l": "A plan feels like a commitment with your reputation at stake, while a hypothesis is meant to be tested and revised.",
+      "q": "A hypothesis is intended to be tested, proven wrong, and updated. It's a tool for learning.",
+      "p": "section 57"
+     },
+     {
+      "t": "The Founding Hypothesis sentence",
+      "l": "Fill in one sentence: for this customer with this problem, our approach will beat these rivals because of these differentiators.",
+      "b": "It is a fill-in-the-blanks sentence that gathers every key decision from the sprint (the book shows its template as an image). Written plainly, it can be startling. Applied to the Skyscraper Robot, it exposes the absurdity. Genius Loci's showed they had to beat Apple and Google, though on a problem those giants weren't trying to solve.",
+      "q": "When I saw it all in one place, it was like, Oh my god, we have to beat Apple AND Google!?",
+      "p": "section 59"
+     },
+     {
+      "t": "Each prediction becomes a test question",
+      "l": "A scorecard asks of each blank: right customer, right problem, right approach, will people choose it over rivals, do they care about the differentiators, does it click?",
+      "q": "Each prediction in the Founding Hypothesis lends itself to an existential, testable question about the project.",
+      "p": "section 59"
+     },
+     {
+      "t": "Hidden predictions, dragged into the light",
+      "k": "join",
+      "l": "Stating your guesses plainly, with no ego at stake, makes them testable right away instead of only after a launch.",
+      "b": "Biases explain why we cling. Einstein shows how to let go. Calling it a hypothesis lowers the stakes. The sentence and scorecard turn the guess into concrete questions. The old way answers them only by building and launching, which is frightening, so most teams avoid looking.",
+      "q": "With the Founding Hypothesis, you pull those predictions onto center stage, and hit them with a dazzling spotlight.",
+      "p": "section 59"
+     }
+    ]
+   },
+   {
+    "t": "Experiment in tiny loops, then build",
+    "l": "Test the hypothesis with fast, fake-but-realistic prototypes again and again until customers react strongly, and only then commit to building.",
+    "c": [
+     {
+      "t": "Real launches are long loops",
+      "l": "Ambitious projects take at least a year, which is far too long to wait to learn whether your guess was right.",
+      "b": "Knapp's \"Laws of Project Motion\": ambitious projects take at least a year, or twice as long as planned, whichever is greater. At Microsoft, boxed software took over a year to give real data. At Google, three-month plans became a year. Even startups' minimum viable products (MVPs, stripped-down first versions) grow ambitious and take a year.",
+      "q": "Ambitious projects take at least a year.",
+      "p": "section 63"
+     },
+     {
+      "t": "The Design Sprint: a week to see the future",
+      "l": "Map the problem Monday, sketch Tuesday, decide Wednesday, build a realistic prototype Thursday, and test with customers Friday.",
+      "b": "It works for almost anything: software, sales decks, ads, devices, services, printed medical reports, changes to how an organization works.",
+      "q": "When prototypes don't click with customers, you can adjust in hours.",
+      "p": "section 63"
+     },
+     {
+      "t": "Phaidra's second week clicked",
+      "l": "A dashboard prototype failed to win plant engineers' trust, and a more detailed version a week later had them ready to sign up.",
+      "b": "Phaidra's autopilot didn't exist yet. The team built a realistic fake of its dashboard and asked four engineers whether they'd sign up for a trial. Nobody would, because the design hid how the AI decided. Customer, problem and approach still looked right; the differentiation just wasn't delivered. The next week's version showed a full timeline of past actions and forecasts, with details on tap, and skeptics started nodding.",
+      "q": "It doesn't matter how good the technology is if our customers don't understand it or trust it.",
+      "p": "section 61"
+     },
+     {
+      "t": "Aim each test where it counts",
+      "l": "Point sprints at your biggest risks and your product's story, with rival prototypes and real competitors side by side.",
+      "c": [
+       {
+        "t": "Target your biggest risks",
+        "l": "List what could sink the project and use sprints to defuse those first.",
+        "e": "\"Can we build trust?\" topped Phaidra's list, so its prototypes focused there."
+       },
+       {
+        "t": "Prove the story first",
+        "l": "Test how customers discover, understand and decide to try you, using a sales deck or marketing site, which is easier than building the product.",
+        "q": "testing your product's story gives you a chance to assess many of the key questions on your scorecard",
+        "p": "section 63"
+       },
+       {
+        "t": "Pit prototypes head-to-head",
+        "l": "Build and test more than one solution at once, which you could never afford with real products.",
+        "b": "Steve Jobs had Apple prototype both a click-wheel phone and a touch-screen phone. The touch screen won.",
+        "q": "The biggest advantage of Design Sprints over MVPs is that you can try multiple solutions at once.",
+        "p": "section 63",
+        "e": "Slack tested a chatbot \"work game\" against a plain product tour. People found the chatbots confusing, but the tour made them want a demo."
+       },
+       {
+        "t": "Face the real competition",
+        "l": "Test your prototype next to the top rival, substitute or status quo, and watch customers choose.",
+        "q": "Every time, watching customers \"shop\" for the best choice adds a valuable dose of reality",
+        "p": "section 63"
+       },
+       {
+        "t": "Each loop sharpens the hypothesis",
+        "k": "join",
+        "l": "Well-aimed tests often lead teams to change the customer, differentiators or approach, which counts as a cheap pivot, not a failure.",
+        "b": "Risks pick the target, the story test reaches many questions cheaply, rival prototypes speed learning, and real competitors keep it honest. Repeat until it clicks.",
+        "q": "JZ and I don't think of these adjustments as failures, but hyperefficient pivots.",
+        "p": "section 63"
+       }
+      ]
+     },
+     {
+      "t": "Read reactions, not feedback",
+      "l": "Advice from customers helps a little, but unguarded reactions, like leaning in or asking to start now, show when it truly clicks.",
+      "b": "For certainty, add a payment form or a demo sign-up to the prototype. Critics say one-on-one tests aren't the market. True, it's a simulation, but would you rather fly with a pilot trained on a hunch or in a simulator? A market is just a group of individuals. If five to fifteen of them react strongly, that is a real signal.",
+      "q": "But reactions, that is, genuine unguarded moments when people respond to your product, are solid gold.",
+      "p": "section 63"
+     },
+     {
+      "t": "Many cheap tries instead of one costly bet",
+      "k": "join",
+      "l": "Tiny loops turn a stressful one-shot gamble into practice you can repeat until you master it.",
+      "b": "Long loops explain why. The Design Sprint makes loops cheap. Phaidra shows a failed week turning into a win. Aiming and reading reactions make each loop count.\n\nAs a kid, Knapp kept dying at the coin-op Super Mario machine, with a crowd watching and a quarter per try. At home on his own Nintendo, failure cost nothing, so he played, learned and finally beat the boss.",
+      "q": "There was no penalty for failure and no big audience.",
+      "p": "section 61"
+     }
+    ]
+   },
+   {
+    "t": "Foundation Sprint, then Design Sprints",
+    "k": "join",
+    "l": "All the lessons fit into one system: two days to form a Founding Hypothesis, then weeks of tests until it clicks.",
+    "b": "Each part of the book feeds the system:\n\n- the click test sets the goal,\n- cleared calendars make the focus possible,\n- the basics and differentiation fill day one,\n- weighing approaches fills day two,\n- the hypothesis is the output,\n- tiny loops prove or fix it.",
+    "q": "This system, a Foundation Sprint followed by consecutive Design Sprints, is powerful.",
+    "p": "section 64",
+    "c": [
+     {
+      "t": "Two days to a testable foundation",
+      "l": "Day one sets the basics and differentiation, day two picks an approach, and about ten hours yield the Founding Hypothesis.",
+      "b": "The checklist runs roughly 10 a.m. to 4 p.m. with breaks. Yellow sticky notes and black markers keep ideas anonymous. Most of the authors' sprints have been run over video.",
+      "q": "This book compresses six months into ten hours.",
+      "p": "section 6"
+     },
+     {
+      "t": "A month of loops turns novices into experts",
+      "l": "Ideally a team runs one Foundation Sprint and then three Design Sprints over four weeks, getting several chances to click.",
+      "b": "This is what Character Labs does with brand-new founders. Some see a click in the first Design Sprint. Others are still adjusting their differentiation at the end of the month, but all move much faster.",
+      "q": "You enter week one as a novice; you exit week four as a wizard of differentiation.",
+      "p": "section 6"
+     },
+     {
+      "t": "It works far beyond startups",
+      "l": "Doctors, charities, transit agencies, factories, schools and toy makers have used the same loop of hypothesis and test.",
+      "b": "Other examples: Sebastian Stricker's \"get one, give one\" snack business in Germany, the Brussels transit agency testing signs with real commuters (and fare cheaters), more than a hundred sprints at Tetra Pak, and hundreds at LEGO.",
+      "e": "Dr. Camille Fleming tested a mock website for a rural clinic. Locals shrugged, she adjusted and retested, and today she has a waiting list."
+     },
+     {
+      "t": "Sprints build trust and purpose",
+      "l": "Working this way helps teammates see each other's contributions and reconnect with why they took the job.",
+      "b": "People tell the authors they had been stuck in business as usual. Sprinting gave them time for the work that matters, and some say they felt like kids, like inventors, again.",
+      "q": "what's most amazing to me is how it builds trust and camaraderie within the team.",
+      "p": "section 64"
+     },
+     {
+      "t": "Start small if you must",
+      "l": "If a full sprint isn't possible, use pieces: Note-and-Vote in meetings, Magic Lenses for big calls, or just one of the two days.",
+      "b": "Day one alone is a \"Differentiation Sprint\" and day two alone is an \"Opportunity Sprint,\" though the days work best together. It is not too late mid-project. Run it as written at least once before changing it.",
+      "q": "Try introducing the Note-and-Vote in meetings.",
+      "p": "section 68"
+     },
+     {
+      "t": "Success for makers, value for customers",
+      "k": "join",
+      "l": "Keeping customers at the center of fast, focused work makes a project both a winning business and meaningful work.",
+      "b": "Compressing time and looping fast give teams the odds of success. Trust and purpose make the work worth doing. Spreading the method in small pieces is how it starts. Knapp says he is biased toward outcomes as an investor and toward meaning as a human, and the system serves both. It needs a leader, and the book's last word is that the leader can be you.",
+      "q": "I want projects to be both successful for their creators and valuable to the people they serve.",
+      "p": "section 6"
+     }
+    ]
+   }
+  ]
+ }
+}

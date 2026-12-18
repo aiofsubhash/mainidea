@@ -1,0 +1,583 @@
+{
+ "slug": "that-will-never-work",
+ "title": "That Will Never Work",
+ "author": "Marc Randolph",
+ "year": "2019",
+ "kind": "book",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Little, Brown 2019 ebook. It has no printed page numbers, so citations give the EPUB section number (section 8 is Chapter 1, section 26 is the Epilogue)."
+ },
+ "tree": {
+  "t": "Ideas become real by doing, not epiphany",
+  "l": "Netflix didn't arrive in a flash of genius. It was found by trying many bad ideas fast, focusing hard, and building with trusted people, because nobody can know in advance what will work.",
+  "b": "Randolph wrote this memoir partly to puncture the famous origin story, where Reed Hastings gets a $40 late fee and invents Netflix on the spot. The real path ran from personalized shampoo to DVDs by mail to a subscription service nobody had planned.\n\nThe book is a startup story, but its lessons are general: distrust the lightning bolt, test against reality early, put the customer first, cut everything that distracts, treat people like adults, and accept that you can't build anything alone. Under all of it sits one attitude: start, and love the problem more than any particular solution.",
+  "q": "The truth is that for every good idea, there are a thousand bad ones. And sometimes it can be hard to tell the difference.",
+  "p": "section 8",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Randolph was a direct-mail marketer, raised by a tinkering engineer father, who found himself idle during a corporate merger in 1997 and wanted to build his own company.",
+    "k": "context",
+    "b": "His father, a nuclear engineer turned Wall Street adviser, spent evenings building working miniature steam trains he rarely ran. What he loved was the building, and he told his son to own his own business. Randolph is related to Sigmund Freud and to Edward Bernays, the father of modern public relations.\n\nRandolph co-founded MacUser and MacWarehouse and worked at Borland. Reed Hastings bought his startup, then agreed to a merger that left them both with months of paid time and nothing to do. Their daily carpool over the Santa Cruz Mountains became a brainstorming lab. He wrote the book about twenty years later, reconstructing conversations from memory.",
+    "q": "Marketing was my middle name.",
+    "p": "section 9"
+   },
+   {
+    "t": "The idea was found, not struck",
+    "l": "Netflix came out of months of pitching bad ideas and watching them get killed, until a change in technology made one idea suddenly workable.",
+    "b": "Randolph had only two goals in 1997: start his own company, and sell something on the internet. Everything else came from a slow, argumentative search. The product, the timing and even the first test were shaped by numbers and by luck, not inspiration.",
+    "c": [
+     {
+      "t": "Origin stories are tidied myths",
+      "l": "The tale of Reed's late fee sparking Netflix is emotionally true but not what happened. The early service even charged late fees.",
+      "b": "Silicon Valley loves an origin story built on a single moment: Airbnb's air mattress, Uber's $800 ride. We like these stories because they fit a romantic idea of genius, like Newton's apple or Archimedes in the bath.\n\nThe real birth of most ideas is messier: many people, many arguments, many dead ends. Randolph later notes that a neat story is still useful for selling a company. It just isn't how ideas are made.",
+      "e": "Isaac Newton is remembered for the falling apple, not for the years of calculation that came after it."
+     },
+     {
+      "t": "Pitch daily and let ideas die",
+      "l": "Randolph pitched Reed a new idea nearly every morning in the car, and Reed shot almost all of them down.",
+      "b": "Custom baseball bats, personalized surfboards, dog food blended for your dog, shampoo by mail. Randolph kept a numbered notebook of ideas, and his colleagues Christina Kish and Te Smith researched each one before it reached Reed's ears.",
+      "c": [
+       {
+        "t": "A skeptic in the passenger seat",
+        "l": "Reed's blunt verdict, \"That will never work,\" made the ideas better because each side argued hard without taking offense.",
+        "b": "Reed would go silent for thirty seconds, run a mental cost-benefit analysis, then deliver the verdict. Randolph pushed back with his own research. Voices rose, but nobody got angry. This style of argument later became the company's habit of radical honesty.",
+        "q": "It’s an argument, but it’s a productive one.",
+        "p": "section 8"
+       },
+       {
+        "t": "Sell something that scales and repeats",
+        "l": "Custom products never get easier, so the target had to be something where selling twelve takes the same effort as selling one, and customers come back often.",
+        "b": "Reed killed custom pet food because making a dozen is exactly twelve times the work of making one. He also wanted a product people buy again and again, so one customer brings many sales. Toothpaste wasn't frequent enough. Videotapes were.",
+        "q": "You want something where the effort it takes to sell a dozen is identical to the effort it takes to sell just one.",
+        "p": "section 9"
+       },
+       {
+        "t": "Sell what already exists, online",
+        "l": "Like Amazon with books, they wanted a product that already existed and could simply be reached better through the internet.",
+        "b": "Amazon had just gone public, proving that things once tied to physical stores could be sold online, and sold better. You don't have to write books to sell them. That framing pointed at video rental, an $8 billion a year business still done entirely in shops.",
+        "e": "Online shops for diapers and shoes were springing up for the same reason: anything that fit in a box looked like a target."
+       },
+       {
+        "t": "Constraints turn brainstorming into a search",
+        "l": "Tough criticism plus a few clear rules narrowed endless ideas down to one promising category: movie rental by mail.",
+        "k": "join",
+        "b": "The skeptic killed weak ideas fast. The scale-and-repeat rule ruled out anything custom or rare. The sell-what-exists rule pointed at markets the internet could improve. Together they turned random pitching into a search with a direction, and videotapes were the first thing to fit all three."
+       }
+      ]
+     },
+     {
+      "t": "VHS by mail died on the numbers",
+      "l": "Tapes cost $75 to $80, were bulky to ship both ways, and turned over too slowly by mail to ever earn back their cost.",
+      "b": "Christina's math was brutal. Buy a tape for $80, rent it for $4, clear about a dollar after postage and packing, so it must rent 80 times to break even. A store can rent a hit 25 times a month. By mail, maybe four. By the time a new release paid for itself, it wasn't new anymore.\n\nPlus there was a Blockbuster within fifteen minutes of almost everyone. Even Randolph's wife Lorraine said it would never work.",
+      "q": "unless tapes got cheaper, or the post office got faster, renting movies through the mail would be almost impossible.",
+      "p": "section 9"
+     },
+     {
+      "t": "DVD flipped the math",
+      "l": "A new disc format, small, light and cheaply priced, turned the dead idea of movies by mail into a live one.",
+      "b": "DVDs had only reached US test markets in 1997, and almost nobody owned a player. That was a risk, but also the opening.",
+      "c": [
+       {
+        "t": "Small, light, one stamp",
+        "l": "A disc the size of a CD could fit in an ordinary envelope and travel for a 32-cent stamp instead of costly box shipping.",
+        "b": "The industry had settled on compact disc size to avoid another VHS versus Betamax format war. That one detail caught Randolph's eye, because it collapsed the shipping cost that had sunk the VHS idea."
+       },
+       {
+        "t": "Studios priced DVDs to own",
+        "l": "Studios planned to sell DVDs for $15 to $25 as collectibles, far cheaper than rental-priced VHS tapes.",
+        "b": "In the 1980s, the \"first sale\" doctrine let video stores buy one tape and rent it hundreds of times. Studios answered by pricing tapes so high that only stores bought them. With DVD they wanted a reset: cheap discs that families would buy and keep, like music CDs. That cheap price made a rental library affordable for Netflix too."
+       },
+       {
+        "t": "A lucky CD in the mail",
+        "l": "They mailed a Patsy Cline CD in a greeting card envelope to Reed's house, and it arrived unbroken, which convinced them the idea could work.",
+        "b": "Months later a postmaster explained that local Santa Cruz mail was sorted gently by hand. Mail to almost any other town went through machines in San Jose that would probably have cracked a naked disc. The test only passed because of where Reed lived.",
+        "q": "It's called a false positive, also known as being lucky.",
+        "p": "section 10",
+        "e": "If Reed had lived one town over, Randolph jokes, the book might have been about shampoo."
+       },
+       {
+        "t": "A window only a newcomer could use",
+        "l": "Because stores wouldn't stock DVDs until players spread, a mail service could be the only real DVD library for a while.",
+        "b": "Small size made shipping cheap, low prices made inventory affordable, and the lucky test gave them nerve. Together these meant they could get in early, own the biggest selection, and make waiting for the mail matter less when no store had the disc anyway.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Good ideas reveal themselves slowly",
+      "l": "The best ideas show up gradually over weeks and months, and you may not even recognize one when you have it.",
+      "k": "join",
+      "b": "Debunking the myth clears the way. Daily pitching and Reed's rules narrowed the search. The failed VHS math showed exactly which numbers had to change, and DVD changed them. None of these steps felt like a breakthrough at the time. Randolph calls this a hard-won truth: distrust epiphanies.",
+      "q": "The best ideas rarely come on a mountaintop in a flash of lightning.",
+      "p": "section 8"
+     }
+    ]
+   },
+   {
+    "t": "Collide with reality as soon as possible",
+    "l": "Plans and predictions are mostly wrong, so the fastest way forward is to put the idea in front of real customers and watch what they do.",
+    "b": "In 1997 there was no cloud, no website builders and no payment services, so even a test took months and millions. That made Netflix obsessive about measuring everything once the site was live. Its biggest wins came from tests, not from planning.",
+    "c": [
+     {
+      "t": "No business plan survives a customer",
+      "l": "Detailed business plans go obsolete the moment the business starts, so Randolph barely wrote one.",
+      "b": "Market-share forecasts and revenue projections look precise but are mostly guesses. Instead of polishing them, the team sketched the website by hand and aimed at launching.",
+      "q": "The truth is that no business plan survives a collision with a real customer.",
+      "p": "section 10"
+     },
+     {
+      "t": "Launch day turns planning into reacting",
+      "l": "Before launch you predict problems. The moment you go live, you are mostly reacting to problems you never imagined.",
+      "b": "Netflix opened on April 14, 1998, with a bell that rang for each order.",
+      "c": [
+       {
+        "t": "Before launch you dream, after it you fight",
+        "l": "Pre-launch work is hopeful and creative. Post-launch work is a constant scramble against surprises.",
+        "b": "Randolph had launched many software products, where the product is finished and shipped long before launch day. A website is different: launch is when the real work starts, and it never shuts down at night.",
+        "q": "The second you launch, you're in the fog of war.",
+        "p": "section 15"
+       },
+       {
+        "t": "Crashes are good problems",
+        "l": "The servers crashed within fifteen minutes, again and again, because far more people came than expected.",
+        "b": "They had two servers, no error page and no automated confirmation emails. Engineers made repeat runs to an electronics store for new computers. The team expected 15 to 20 orders and got 137, and ran out of boxes, tape, paper and ink.",
+        "q": "It was popular. In fact, it was a bit too popular.",
+        "p": "section 15"
+       },
+       {
+        "t": "Scout what could go wrong",
+        "l": "Like a mountaineer checking downstream before crossing a river, a founder thinks through disasters and how to respond.",
+        "b": "Before wading a stream, Randolph walks downstream looking for branches to grab and loosens his pack's waist belt so he can shed it if he falls. Most dangers never come, but when one does, the prepared person is the one holding the mop.",
+        "q": "when I’m at elevation, I’m always asking myself, “What is going to go wrong?”",
+        "p": "section 15"
+       },
+       {
+        "t": "Prepare, then expect to be surprised",
+        "l": "Preparation helps you survive the day, but launch always brings problems no amount of planning foresaw.",
+        "k": "join",
+        "b": "The shift from dreaming to fighting is unavoidable. Scouting ahead got the orders to the post office by 3:00 p.m. The crashes showed how much they still hadn't seen coming. Being both the prepared one and the one in trouble is normal."
+       }
+      ]
+     },
+     {
+      "t": "Scale breaks the prototype",
+      "l": "The single CD in a card had set the budget, but real mailers grew heavy and costly once they had to work by the thousands.",
+      "b": "Protective sleeves, labels and a return flap pushed most mailers to two ounces or more, blowing the 32-cent postage budget. One night Randolph raided his kids' craft bag and cut, folded and taped new mailer mock-ups for testing.",
+      "q": "Go ahead and write up a plan, but don’t put too much faith in it. The only real way to find something out is to do it.",
+      "p": "section 16"
+     },
+     {
+      "t": "Test the idea, not the polish",
+      "l": "A sloppy test of a good idea still wins, and a beautiful test of a bad idea still fails.",
+      "b": "Netflix built its site so even small changes could be measured. Broken links or misspellings in a test didn't matter much, because customers who truly wanted something would fight past them, even phoning in orders.",
+      "q": "If people want what you have, they will break down your door, leap over broken links, and beg you for more.",
+      "p": "section 20"
+     },
+     {
+      "t": "Test everything at once",
+      "l": "Short on time and money, they bundled their three half-decent ideas into one offer called Marquee, and it took off.",
+      "b": "Randolph wanted to test each idea separately, about two weeks apiece. Reed said there wasn't time, so test them together. One in ten customers was shown the combined offer.",
+      "c": [
+       {
+        "t": "Keep the discs, no late fees",
+        "l": "Customers could keep a few DVDs at home as long as they liked, so a movie was always waiting.",
+        "b": "Most people don't plan what to watch days ahead. With discs sitting on the TV, you can pick by mood the moment you want one. Mail's slowness stopped mattering, which turned their worst weakness into a strength."
+       },
+       {
+        "t": "A queue that refills itself",
+        "l": "Customers kept a list of wanted movies, and each returned disc automatically triggered the next one.",
+        "b": "Once a watched DVD went into the mailbox, people forgot to come back and order. The list, named the Queue (with help pages called \"Queue Tips\"), removed that step."
+       },
+       {
+        "t": "A monthly subscription",
+        "l": "Instead of paying per rental, customers paid one flat monthly fee, billed automatically unless they canceled.",
+        "b": "Randolph pushed for the \"negative option\": after the free month, keep billing unless the customer cancels. Reed thought it was unethical. Randolph argued that anyone who handed over a card for a free trial would probably be happy to stay, and on the first billing day they did."
+       },
+       {
+        "t": "Customers voted with their credit cards",
+        "l": "Ninety percent of people shown the offer gave their card number, a result nobody had predicted.",
+        "k": "join",
+        "b": "No late fees made rentals easy, the queue kept them flowing, and the subscription paid for it. Each idea alone was unproven. Together they made a model Randolph says he would never have guessed, even on a three-option multiple choice test.",
+        "q": "“This probably won’t work,” I told Christina. “But, hey, at least we’ll know.”",
+        "p": "section 20"
+       }
+      ]
+     },
+     {
+      "t": "Trust your gut, but test it",
+      "l": "Next-day delivery seemed not to matter in the data, until a special test in Sacramento showed it drove new sign-ups by word of mouth.",
+      "b": "Retention looked the same in fast San Jose and slow Florida. Randolph still suspected speed mattered. For months an employee drove the discs to Sacramento every day. Cancellations didn't change, but sign-ups climbed toward Silicon Valley levels, because thrilled customers told friends. Christina spotted why.",
+      "q": "trust your gut, but also test it.",
+      "p": "section 21"
+     },
+     {
+      "t": "Data decides what opinion can't",
+      "l": "Plans, polish and expert hunches lose to watching real customers act, so the test, not the argument, settles the question.",
+      "k": "join",
+      "b": "Plans go stale, launches expose hidden problems, and scale breaks prototypes. Rough tests reveal what people want, bundled tests save time, and a careful second test can rescue a hunch the first data missed. In every case, reality had the last word."
+     }
+    ]
+   },
+   {
+    "t": "Give people movies they'll love",
+    "l": "Netflix's lasting value was never the disc or the mail. It was connecting each customer with a movie they'd enjoy, quickly and reliably.",
+    "b": "Shipping and formats would change. What would outlast them was a relationship with customers built on finding them the right film, the way a great video store clerk does.",
+    "c": [
+     {
+      "t": "The dogs must eat the dog food",
+      "l": "The working name \"Kibble\" was a reminder that clever marketing is worthless if the product itself isn't loved.",
+      "b": "Advice from board member Steve Kahn: pick a beta name so bad you'll be forced to replace it. Randolph chose Kibble from an old advertising saying. The final name, NetFlix, was chosen almost by exhaustion, despite fears it sounded like porn.",
+      "q": "It doesn’t make a difference how good the ads are if the dogs don’t eat the dog food.",
+      "p": "section 14"
+     },
+     {
+      "t": "Never leave a renter empty-handed",
+      "l": "Where video stores ran out of hits, Netflix bought far more copies so customers almost always got what they asked for.",
+      "b": "Blockbuster called its approach \"managed dissatisfaction\": when the hit is gone, push something else and hope they return. Netflix bought 50 or 60 copies where a store bought 5, and 500 of L.A. Confidential. Movie expert Mitch Lowe guessed the quantities.",
+      "q": "the cost of all those extra discs wasn’t expensive inventory, it was inexpensive advertising.",
+      "p": "section 14"
+     },
+     {
+      "t": "A computer clerk who knows your taste",
+      "l": "Cinematch, launched in 2000, predicted what you'd like and steered you toward it, like a good video store clerk.",
+      "b": "Online browsing is hard: one page at a time, no friendly clerk. Hand-written genre pages couldn't keep up with 5,000 titles. Reed pushed for automated slots on the home page. Randolph hated it at first, but it became the seed of today's recommendations.",
+      "c": [
+       {
+        "t": "Renting isn't liking",
+        "l": "Matching people by what they rented didn't work, because you might rent a film for your kids or hate it.",
+        "b": "Amazon-style \"collaborative filtering\" groups customers who bought the same things. But a rental history only says what you took home, not whether you enjoyed it.",
+        "e": "If two people both rented Armageddon, one might have loved it and the other turned it off after twenty minutes."
+       },
+       {
+        "t": "Everyone's a critic",
+        "l": "Asking customers to rate films with one to five stars gave the system what it needed: what people actually liked.",
+        "b": "You can rate any movie you've ever seen, rented or not, and people love being asked their opinion. Ratings piled up fast. Hundreds of hours went into arguing over half-stars and where the widget should sit.",
+        "q": "Everyone’s a critic.",
+        "p": "section 21"
+       },
+       {
+        "t": "Steer people to what's in stock",
+        "l": "Recommendations also nudged customers away from scarce new releases toward older films they'd like just as much.",
+        "b": "New releases were expensive and always in short supply. The ideal engine would take someone who loved Pleasantville and suggest a similar older film, like Randolph's secret favorite, Doc Hollywood. The customer is happy and the shelves are used well."
+       },
+       {
+        "t": "Automation that feels human",
+        "l": "Combining ratings with stock levels made a system that felt like a knowing clerk, so smooth that customers barely noticed it.",
+        "k": "join",
+        "b": "Ratings fixed the flaw of rental-based matching, and stock data made the advice affordable. The result served taste and business at the same moment.",
+        "q": "Actually, it felt better than human. It felt invisible.",
+        "p": "section 21"
+       }
+      ]
+     },
+     {
+      "t": "Make the mailbox feel like magic",
+      "l": "Tom Dillon got next-day delivery nationwide with about sixty small hubs that sent returned discs straight back out to the next customer.",
+      "b": "People watch what everyone else is watching, so a disc returned in one city is usually wanted by someone nearby the same day. Each hub opened the mail, scanned discs, and by afternoon printed labels to new customers. About ninety in a hundred discs went right back out, and only two or three returned to the main warehouse.",
+      "q": "They weren’t warehouses; they were “reflection points.”",
+      "p": "section 25"
+     },
+     {
+      "t": "Be ready to lose the disc",
+      "l": "From early on they expected the internet to replace DVDs, and planned for movies to arrive without discs or mail.",
+      "b": "Investor Alexandre Balkanski called the idea \"sheet\" because downloads would soon kill DVDs. He was right about the destination but wrong on timing. Studios feared piracy after Napster, broadband was slow, and computers weren't connected to TVs. By 2002 Randolph was working on streaming, though Microsoft and others saw Netflix as just a company using the post office.",
+      "q": "But like most pioneers, Alexandre was too early.",
+      "p": "section 12"
+     },
+     {
+      "t": "The business is matching, not shipping",
+      "l": "What Netflix really sold was the right movie for each person, something that would still matter whatever technology came next.",
+      "k": "join",
+      "b": "A product people love, deep inventory, smart recommendations and fast delivery all serve one goal: connecting viewers with films they'll enjoy. Because the goal never depended on DVDs, it survived the shift to streaming. Randolph sees his own mark on Netflix here: never losing sight of the individual customer, at 150 or 150 million."
+     }
+    ]
+   },
+   {
+    "t": "Focus is the secret weapon",
+    "l": "A startup can barely get one thing right, so Netflix kept dropping profitable or tempting side paths to pour everything into its core.",
+    "b": "Again and again the hard choice was what to stop doing. Each cut hurt and looked risky, and each one made the company stronger.",
+    "c": [
+     {
+      "t": "Drop sales to save rental",
+      "l": "Selling DVDs brought in almost all the money, but Netflix dropped it to focus on rentals before Amazon crushed them.",
+      "b": "In 1998 sales earned $93,000 a month and rentals about $1,000. But anyone could sell DVDs, so margins would vanish once Amazon arrived, and doing both confused customers and the warehouse. After visiting Amazon, whose staff worked at desks made from old doors, and turning down its vague buyout offer, Randolph argued to quit sales. Reed warned it put all their eggs in one basket. Randolph replied that's the only way not to break any.",
+      "q": "Focus is imperative. Even when the thing you’re focusing on seems impossible. Especially then.",
+      "p": "section 17"
+     },
+     {
+      "t": "The Canada Principle",
+      "l": "Expanding to Canada would have added about 10 percent in revenue, but the same effort spent on the core business would pay off far more.",
+      "b": "Canada looked easy: close, low postage, simple rules. But French translation, a different \"dollar\" and different envelopes would add hidden headaches. More importantly, any short-term gain would pull attention from what mattered. The name became shorthand for saying no to good-looking distractions.",
+      "q": "Expanding to Canada would have been a short-term move, with short-term benefits. It would have diluted our focus.",
+      "p": "section 21"
+     },
+     {
+      "t": "Drop one-at-a-time rentals too",
+      "l": "Once subscriptions worked, Netflix ended single rentals by early 2000, even though some loyal customers liked them.",
+      "b": "Randolph first wanted to keep both for a while to soften the blow. Then he saw it was the same choice as dropping sales: a small group of users, extra complexity, confused customers. The subscription became the whole company, at $19.99 a month.",
+      "q": "Now Netflix was Marquee and Marquee was Netflix.",
+      "p": "section 21"
+     },
+     {
+      "t": "Scrape barnacles off the hull",
+      "l": "Old tests, features and plans pile up and slow a company down, so they regularly cut anything no longer pulling its weight.",
+      "b": "Netflix had tested dozens of prices and plans. Once a test taught its lesson, keeping it alive only made every new feature harder to build. Every meeting started by listing things to stop doing. Some customers lost favorite deals, and the team accepted upsetting a thousand to get it right for ten thousand.",
+      "q": "Most times, deciding what not to do is harder than deciding what to do.",
+      "p": "section 24"
+     },
+     {
+      "t": "The IPO that fell through helped",
+      "l": "The 2000 stock offering collapsed with the dot-com crash, which freed Netflix from a bloated \"movie portal\" plan.",
+      "b": "Bankers wanted Netflix to be a portal: showtimes, reviews, columns, everything for every movie lover. When the market crashed in the very week they filed, the bank pulled out. Randolph later saw this as luck, since a do-everything site was the opposite of focus, and they quietly dropped the portal features and the \".com\" in the name."
+     },
+     {
+      "t": "Cut deep to survive",
+      "l": "With venture money gone after the crash, Netflix laid off about 40 percent of its staff to reach profit on fewer subscribers.",
+      "b": "Finance chief Barry McCarthy showed they needed 2 million subscribers to make a profit and would run out of cash first, so costs had to fall until 1 million was enough. Choosing who stayed was agonizing: skill, attitude, families, married couples. Afterward the leaner team of stars hit one million subscribers months early.",
+      "q": "We were more efficient. More creative. More decisive.",
+      "p": "section 25"
+     },
+     {
+      "t": "Focus is a kind of courage",
+      "l": "Cutting good things to protect the one thing that matters can look ruthless, but it takes nerve to bet everything on the future.",
+      "k": "join",
+      "b": "Dropping sales, refusing Canada, ending single rentals, scraping old features, losing the portal and laying off friends were all the same move: give up part of the present to serve the future. Each time the remaining effort went further.",
+      "q": "Sometimes, focus this intense looks like ruthlessness, and it is, a little bit. But it’s more than that. It’s something akin to courage.",
+      "p": "section 21"
+     }
+    ]
+   },
+   {
+    "t": "Treat people like adults",
+    "l": "Netflix's famous culture grew from hiring capable people, giving them hard problems and clear goals, and then trusting them.",
+    "b": "The culture wasn't designed in meetings. It came from how the founders treated each other and their small team, and was only written down years later as \"Freedom and Responsibility.\"",
+    "c": [
+     {
+      "t": "Culture is what you do",
+      "l": "A culture comes from founders' daily choices, not mission statements, so spending showed what Netflix valued.",
+      "b": "The first office was a former bank with green carpet, folding tables, scavenged dining chairs and beach chairs brought from home. Money went to computers, not perks. The message: it's about customers, and you work here for meaningful problems, not snacks.",
+      "q": "Culture isn’t what you say. It’s what you do.",
+      "p": "section 14"
+     },
+     {
+      "t": "Say where, not how",
+      "l": "Leaders should give a clear destination and let skilled people choose their own route to it.",
+      "c": [
+       {
+        "t": "Lessons from the backcountry",
+        "l": "On a trailless trip, scouts, rafters and load carriers should each take the route that suits them to the same campsite.",
+        "b": "Randolph learned leadership leading wilderness trips. Forcing everyone up the same path wastes each person's strengths. A leader picked people for their judgment, so the leader's job is to name the destination.",
+        "q": "So as a leader, the best way to ensure that everyone arrives at the campsite is to tell them where to go, not how to get there.",
+        "p": "section 14"
+       },
+       {
+        "t": "People don't want hot tubs",
+        "l": "At lavish Borland, Randolph saw engineers complaining about the company while sitting in the company hot tub.",
+        "b": "Randolph and HR manager Patty McCord concluded that perks don't make people happy. What they want is a mission they believe in, a problem to solve, room to solve it, and colleagues they respect.",
+        "q": "People want to be treated like adults.",
+        "p": "section 14"
+       },
+       {
+        "t": "Loosely coupled, tightly aligned",
+        "l": "Everyone agrees on the goal and why it matters, then works independently on how to reach it.",
+        "k": "join",
+        "b": "The backcountry shows that freedom of route works when the destination is shared. The hot tub shows that perks can't replace that trust. Put together, alignment on the goal plus freedom on the method is what good people actually want."
+       }
+      ]
+     },
+     {
+      "t": "Argue hard, then commit",
+      "l": "Netflix expected loud, honest disagreement regardless of rank, then everyone backed the answer once it was clear.",
+      "b": "Reed and Randolph argued so fiercely that colleagues looked like kids watching their parents fight. Weekly meetings opened with each leader saying what wasn't working. One analyst was let go in the layoffs not for lack of skill but because he couldn't let go when he lost an argument.",
+      "q": "It didn’t matter who was right, all that mattered was that we got it right.",
+      "p": "section 24"
+     },
+     {
+      "t": "Freedom comes with responsibility",
+      "l": "Staff could work where and when they liked, as long as results didn't slip.",
+      "b": "A manager asked to fly to his girlfriend every Friday. Randolph said he didn't care where he worked, but he wouldn't lower expectations for the manager's team. The receptionist got no list of rules, just one goal, and became excellent at it.",
+      "q": "his job description was a single sentence: Put the best face forward for the company .",
+      "p": "section 20"
+     },
+     {
+      "t": "Scale culture without killing it",
+      "l": "As Netflix grew, Patty McCord built rules that protected freedom instead of restricting it.",
+      "b": "She dropped fixed vacation days and fussy expense approvals, trusting people who already made million-dollar decisions. The quirky ritual of new hires dressing as a character from their favorite film survived by filling a room with costumes. Other things were lost: the company had to leave Santa Cruz to recruit engineers who wouldn't make the long commute.",
+      "q": "She knew how to do something rare: scale up culture.",
+      "p": "section 20"
+     },
+     {
+      "t": "Protect a life outside work",
+      "l": "Randolph left at 5:00 p.m. sharp every Tuesday for date night with his wife, no matter what crisis was underway.",
+      "b": "Long hours were a given, but they were chosen, not forced. He took mornings off to bike and clear his head. The team learned to schedule around his deadline. He saw rest and family as what kept founders sane enough to change an industry.",
+      "q": "I didn’t want to be one of those successful entrepreneurs who are on their second or third startup but also on their second or third spouse.",
+      "p": "section 14"
+     },
+     {
+      "t": "Trust attracts people with judgment",
+      "l": "Companies that build rules for people without judgment drive away the ones who have it. Trusting people keeps the best.",
+      "k": "join",
+      "b": "A frugal, mission-first office, clear goals with free routes, honest argument, freedom paired with responsibility, rules that protect freedom, and time for life all send one message: you are trusted. Capable people love that, and it lets a company grow without losing its spirit.",
+      "q": "People who have the judgment to make decisions responsibly love having the freedom to do so.",
+      "p": "section 20"
+     }
+    ]
+   },
+   {
+    "t": "No one builds it alone",
+    "l": "A startup is lonely, so a founder's real job is getting other people, from employees to investors to giant partners, to believe in the idea.",
+    "b": "Randolph frames starting a company as getting others to latch on to an idea, and asking for help as one of the hardest and most necessary skills.",
+    "c": [
+     {
+      "t": "Hire a team, not positions",
+      "l": "Early on, you hire brilliant generalists who can learn anything, chosen for how they think.",
+      "b": "Christina turned visions into schedules, Te was a publicity queen, and Mitch Lowe, a video store owner, was a \"movie sommelier\" who knew what customers would love. Jim Cook had no operations experience and ran operations. Later, seasoned specialists replaced many of these generalists, a normal but painful startup change.",
+      "q": "You’re hiring a team, not a set of positions.",
+      "p": "section 18"
+     },
+     {
+      "t": "The naked ask",
+      "l": "Begging for change on a city street, as a training exercise, taught Randolph that asking for money gets easier when you tell the simple truth.",
+      "b": "Dropped in Hartford for three days with no money, he froze for hours before asking anyone. What finally worked was honesty: \"I'm really hungry.\" The worst part was being ignored. After that, asking an investor for $25,000 felt easy.",
+      "q": "Panhandling is salesmanship at its purest. It’s the totally naked ask: money for nothing.",
+      "p": "section 12"
+     },
+     {
+      "t": "Other people's money tests the idea",
+      "l": "Asking outsiders to invest separates polite enthusiasm from real belief, and forces you out of your own echo chamber.",
+      "b": "Startup veterans say \"OPM\" (other people's money): risk your time, not your savings. Reed cut his own investment so others had to buy in. Randolph's mentor Steve Kahn and his mother each put in money, mostly out of love, and his mother's stake later bought her an apartment in Manhattan.",
+      "q": "Convincing someone to part with their money tends to separate those who are blindly supportive (“I love that idea!”) from those who are supporting you with their eyes wide open.",
+      "p": "section 12"
+     },
+     {
+      "t": "Give partners the magic glasses",
+      "l": "Netflix solved its chicken-and-egg problem by getting Toshiba, then Sony, to pack free-rental coupons with DVD players.",
+      "b": "Few people owned DVD players, and players sold slowly because there were few discs to play. A coupon helped both sides. Big electronics firms move slowly and avoid risk, but Toshiba's Steve Nickerson took the bet, and Sony followed once a rival did. Randolph calls Nickerson one of the most important people in Netflix's history.",
+      "q": "Give them the magic glasses that will let them see your vision of the future.",
+      "p": "section 16"
+     },
+     {
+      "t": "No doesn't always mean no",
+      "l": "Rejections from investors, Microsoft and Blockbuster were often about timing or blindness, and persistence outlasted them.",
+      "b": "Fresh out of college, Randolph lost an ad agency job, wrote to every interviewer asking what he lacked, and was hired, since the agency had rejected everyone to test who would push back. In 2000 Blockbuster's CEO nearly laughed at a $50 million price for Netflix. Randolph's reply on the flight home: now they'd have to beat them. Years later Blockbuster was down to one store.",
+      "q": "It pays to be the person who won’t take no for an answer, since in business, no doesn’t always mean no.",
+      "p": "section 25"
+     },
+     {
+      "t": "The dream stops being yours alone",
+      "l": "Once others pour in their work, money and trust, the dream belongs to all of them, and the founder owes it to them.",
+      "k": "join",
+      "b": "Teammates, the hard ask, outside money, big partners and refusing to accept no each pull more people into the dream. By the time it is real, forty or four hundred people have bet their jobs on it. That shared ownership sets up the hardest choice Randolph faced.",
+      "q": "When your dream becomes a reality, it doesn’t just belong to you.",
+      "p": "section 19"
+     }
+    ]
+   },
+   {
+    "t": "Start, test, and love the problem",
+    "l": "Since no one can predict which ideas will work, the only path is to start, keep testing, and care more about the problem than about any role or result.",
+    "k": "join",
+    "b": "This is what the earlier parts add up to. The slow discovery of the idea and the surprising test results show that nobody knows in advance. Customer focus and ruthless focus show what to keep working on. Trusting people and enlisting believers show that the dream outgrows the founder. Randolph's own story ends with him giving up first his title and then his job, because what he loved was building.",
+    "c": [
+     {
+      "t": "Nobody knows anything",
+      "l": "Screenwriter William Goldman's rule for Hollywood holds for startups: no one can tell in advance what will succeed.",
+      "b": "Star-studded Heaven's Gate flopped. Cheap, scriptless The Blair Witch Project made over $250 million. Everyone, including Randolph and his wife, was wrong about Netflix in some way. This is freeing: if no one knows, any idea might be the one, so you must test it yourself and be willing to fail.",
+      "q": "“Nobody Knows Anything” isn’t an indictment. It’s a reminder. An encouragement.",
+      "p": "section 21"
+     },
+     {
+      "t": "Get out of the shower and start",
+      "l": "Everyone has ideas. The difference is doing something about them: build, sell or test something now.",
+      "b": "Randolph quotes Atari co-founder Nolan Bushnell: everyone has ideas in the shower, but the ones who towel off and act make the difference. You learn whether an idea is good only by trying it.",
+      "q": "You’ll learn more in one hour of doing something than in a lifetime of thinking about it.",
+      "p": "section 26"
+     },
+     {
+      "t": "Give up the role to save the dream",
+      "l": "In 1998 Reed told Randolph he was losing faith in him as sole CEO, and Randolph accepted becoming president under Reed.",
+      "b": "Reed arrived with a PowerPoint listing Randolph's accomplishments, then his weaknesses in strategy, hiring and finance, and proposed running the company together with himself as CEO. Investors had backed Netflix largely because Reed promised to be involved.",
+      "c": [
+       {
+        "t": "Honesty aimed at you hurts",
+        "l": "The same blunt honesty the founders had always used on each other suddenly landed on Randolph, and it stung.",
+        "b": "Reed served a \"shit sandwich\": praise, then bad news, then a plan, a technique Randolph had taught him. Randolph first suspected Reed just wanted back in. Later he saw the slides as Reed's nervous attempt to say hard things carefully, with no hidden motive.",
+        "q": "Radical honesty is great, until it’s aimed at you.",
+        "p": "section 19"
+       },
+       {
+        "t": "Builder versus scaler",
+        "l": "Randolph saw he was great at starting things, but Reed was better at the fast-growth stage ahead.",
+        "b": "He rates himself in the 98th percentile as an entrepreneur and Reed in the 99.9th: bolder, more focused, and far more trusted by investors, which mattered most when money was the biggest need. Building a team and a culture is a different skill from growing rapidly.",
+        "e": "Their work split neatly: Randolph kept marketing, the website and content, Reed took finance, operations and engineering."
+       },
+       {
+        "t": "My title or their jobs",
+        "l": "Looking at his employees' cars in the parking lot, Randolph weighed his title against the livelihoods depending on the company.",
+        "b": "Forty people had adopted his dream as their own, working nights and weekends. If stepping aside raised the odds they all kept their jobs, his pride counted for less.",
+        "q": "What was more important, my title or their jobs?",
+        "p": "section 19"
+       },
+       {
+        "t": "Two dreams, keep the bigger one",
+        "l": "Randolph had two dreams, a company and himself at its head, and he gave up the second to secure the first.",
+        "k": "join",
+        "b": "The honest critique, the clear view of his strengths and his duty to employees all point to the same choice. He calls that night's drive home his proudest moment of courage, and says Netflix would not be what it is without Reed in charge. They worked as a pair, like the close harmony of the barbershop singing he loved.",
+        "q": "The company needed us to run it. Together.",
+        "p": "section 19"
+       }
+      ]
+     },
+     {
+      "t": "Leave when the building is done",
+      "l": "By 2003 Randolph loved Netflix but no longer loved working at a big company, and left after his last project was turned down.",
+      "b": "He and Mitch Lowe tested a rental kiosk in a Las Vegas supermarket, and customers loved it. Reed rejected it as a distraction, invoking the Canada Principle, which left Randolph without a role. Mitch went on to found Redbox. Randolph left with a roast of limericks and became a coach and investor for young founders.",
+      "q": "My dream was building things. My dream was the process of making Netflix.",
+      "p": "section 26"
+     },
+     {
+      "t": "Success is doing what you love, with family",
+      "l": "Randolph measures success by doing work he enjoys and is good at, while staying close to his wife and kids.",
+      "b": "On IPO day in 2002 he celebrated with a slice of New York pizza with his son. Money mattered less than the joy of solving problems with smart people. His father's handwritten \"Randolph's Rules for Success\", such as doing 10 percent more than asked and quantifying where possible, still hang by his mirror.",
+      "q": "success is not defined by what a company accomplishes. Instead, I have a different definition: Success is what you accomplish.",
+      "p": "section 26"
+     },
+     {
+      "t": "Love the problem, not the solution",
+      "l": "If you love the problem rather than one answer, you keep going through failures and can let go of answers that stop working.",
+      "k": "join",
+      "b": "Not knowing anything means your first answer will probably be wrong. Starting puts you into the problem. Giving up a title, a job and favorite plans hurts less when the problem is what you care about. And the reward is the work itself, not the result.",
+      "q": "You have to learn to love the problem, not the solution.",
+      "p": "section 26",
+      "c": [
+       {
+        "t": "It always takes longer",
+        "l": "Turning a dream into reality is slow and full of obstacles, and loving the problem is what keeps you engaged.",
+        "b": "Netflix took years of changes, new strategies and plain luck before a version worked. Even Randolph admits the original idea really would not have worked. Someone attached to one solution would have quit at the first failed test."
+       },
+       {
+        "t": "Your idea is the inciting event",
+        "l": "Like a movie, every dream starts with an event that sets the story going, then faces obstacles before the ending.",
+        "b": "From Goldman, Randolph takes the screenwriter's view: a hero wants something, and obstacles stand in the way. Complications are not signs of failure. They are what makes the story.",
+        "q": "And your idea is your inciting event.",
+        "p": "section 26"
+       },
+       {
+        "t": "You write your own story",
+        "l": "Whatever people say about your idea, \"that will never work\" is only the opening line, and you decide how it ends.",
+        "k": "join",
+        "b": "Slow progress is normal, and every story needs its obstacles. That makes the founder both the hero and the author. The book's title, the line Lorraine and Reed both said, becomes an invitation to the reader to prove it wrong.",
+        "q": "You’re both the protagonist and the writer of your movie.",
+        "p": "section 26"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "slug": "100-things-every-presenter-needs-to-know",
+ "title": "100 Things Every Presenter Needs to Know About People",
+ "author": "Susan Weinschenk",
+ "year": "2012",
+ "kind": "book",
+ "themes": [
+  "Love, desire and persuasion",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "New Riders 2012 ebook. The text has no printed page numbers, so citations give the book's numbered item (Ch. 1 to 100) or the named section (Preface, part introductions, Steps 1 to 5 of How to Craft Your Presentation, 90-day plan)."
+ },
+ "tree": {
+  "t": "Design every talk around the audience's brain",
+  "l": "A presentation works when it fits how listeners actually think, pay attention, feel, judge the speaker and decide. Knowing your material is not enough.",
+  "b": "The book collects 100 short findings from psychology and brain research and turns each one into advice for presenters. One idea runs through all of them: the speaker and the listener have very different experiences.\n\nThe speaker is moving, full of adrenaline and excited about the topic. The listener is sitting still, can hold only a few things in mind, has a wandering mind and is sizing the speaker up without knowing it. Each part of the book closes a piece of that gap. The last part shows how to build one talk that closes all of it.",
+  "q": "There are two sides to every presentation. You are speaking, but an audience is listening.",
+  "p": "Preface",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Weinschenk is a psychologist and design consultant who has given hundreds of talks. She applies to presenting the same research she had applied to web design.",
+    "k": "context",
+    "b": "She has a Ph.D. in psychology and once taught it at a college, where students who were there only for a required class taught her that enthusiasm alone doesn't motivate anyone. She later moved into user experience work and wrote *Neuro Web Design* and *100 Things Every Designer Needs to Know About People*. This book is the presenter's companion to those.\n\nShe calls herself her own worst critic. Borrowing from Daniel Pink's *Drive*, she treats mastery as something you keep approaching but never fully reach.",
+    "q": "Like any great artist or performer, great presenters are constantly striving to improve their performance and their craft.",
+    "p": "Preface"
+   },
+   {
+    "t": "Minds hold little, so offer few, organized ideas",
+    "l": "The conscious mind can juggle only a handful of things, so a talk must come in small, well-organized pieces that connect to what people already know.",
+    "b": "The brain takes in a huge flood of sensory information every second, but only a tiny trickle reaches conscious thought. The most common presenter mistake is giving too much at once.",
+    "c": [
+     {
+      "t": "Working memory holds about four things",
+      "l": "People can keep only three or four items in mind at once, and only if nothing interrupts them.",
+      "b": "*Working memory* is the short holding area for things you need for less than a minute, like a phone number you are about to dial. The famous rule of 'seven plus or minus two' came from George Miller's 1956 talk, which was a speculation and not an experiment. Later work by Alan Baddeley and Nelson Cowan put the real limit at about four.",
+      "q": "The research now shows that the \"magical\" number is four.",
+      "p": "Ch. 9",
+      "c": [
+       {
+        "t": "Distraction and stress wipe the slate",
+        "l": "Holding something in working memory takes steady attention, so an interruption or stress makes it vanish.",
+        "b": "Brain scans show less activity behind the forehead under stress, which weakens working memory. Interruptions matter too. If someone checks their phone mid-talk, they keep the beginning and lose the end (the *suffix effect*). Without interruption, people remember the end best (the *recency effect*).",
+        "p": "Ch. 8"
+       },
+       {
+        "t": "Chunking turns four into more",
+        "l": "Grouping items into chunks, like the three blocks of a phone number, lets people hold far more than four loose pieces.",
+        "b": "Recall stays near perfect with one to three items per category and drops steadily as categories grow. Broadbent found that people recall familiar sets like the Seven Dwarfs in clusters of two to four.",
+        "e": "A 12-topic talk on running a small business becomes three groups: selling, marketing, and the business side of the business.",
+        "p": "Ch. 9"
+       },
+       {
+        "t": "Three or four chunks, revealed in steps",
+        "l": "Organize a talk into three or four big topics with no more than four points each, and show them one step at a time.",
+        "b": "This is *progressive disclosure*. Give the high-level picture first, then the details, and bring in slide bullets one at a time. A demo of tax software that explained step one in exhaustive detail before anyone saw step two lost the room before step two began. To do this well you must know what the audience already knows.",
+        "k": "join",
+        "q": "Progressive disclosure means providing only the information people need at the moment.",
+        "p": "Ch. 1"
+       }
+      ]
+     },
+     {
+      "t": "Ideas stick only when used and connected",
+      "l": "Moving an idea into long-term memory takes repetition or a link to something the listener already knows.",
+      "c": [
+       {
+        "t": "Repetition and schemas build lasting memory",
+        "l": "Repeating something strengthens the links between neurons, and fitting it into an existing mental framework makes it easy to store and find.",
+        "b": "Memories are stored as patterns of connections between neurons. Repeat a pattern often enough and starting it triggers the rest. A *schema* is a bundle of knowledge stored as one unit, the way 'head' holds eyes, nose and hair. Experts pack whole chessboards into a single schema while beginners need dozens of small ones.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Memory rebuilds and forgets on purpose",
+        "l": "Each time people recall something they rebuild it, filling gaps and drifting, and the brain throws much away on purpose.",
+        "b": "Later events reshape earlier memories, and imagined details feel real. After memorizing a list of office words, people 'recall' words like desk that were never on it, because the office schema supplies them. Forgetting isn't a flaw. Remembering everything would make life impossible.",
+        "q": "Your brain is constantly deciding what to remember and what to forget.",
+        "p": "Ch. 14"
+       },
+       {
+        "t": "Beginnings and endings survive best",
+        "l": "People remember the start and the end of a talk far better than the middle.",
+        "b": "So make the opening and the close strong, and break any middle longer than 20 minutes into mini-presentations with their own beginnings and ends. Concrete words and pictures are remembered more easily than abstract words. Sleep helps the brain sort the day's memories, so spread long training over several days.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Repeat, connect, and hand it over",
+        "l": "Say key points several times, tie them to schemas the audience already has, and give a handout so nobody has to rely on memory.",
+        "b": "Recognizing something is easier than recalling it from scratch, so a talk shouldn't be a memory test. During exercises, put instructions on a slide or handout. Afterwards, send a summary with the references. Telling people a summary is coming lets them relax and listen instead of scribbling.",
+        "k": "join",
+        "p": "Ch. 11"
+       }
+      ]
+     },
+     {
+      "t": "Audiences arrive with models that filter you",
+      "l": "Before you say a word, people already hold expectations and beliefs, and they tune out whatever contradicts them.",
+      "c": [
+       {
+        "t": "Mental models come from past experience",
+        "l": "Everyone carries a rough, partly wrong picture of how your topic works, built from their own history.",
+        "b": "A *mental model* is a person's working understanding of how something works. It guides what they notice and how they react. Someone who has lived through a company acquisition walks into a talk about one with a different model than someone who hasn't. The fix is research: ask the host about job titles, experience and prior knowledge.",
+        "p": "Ch. 5"
+       },
+       {
+        "t": "People hear what confirms their beliefs",
+        "l": "Listeners favor information that fits what they already believe and ignore or discount what doesn't.",
+        "b": "Psychologists call this *confirmation bias*, and it is stronger the more firmly someone holds a belief. The author, a devoted Apple user, refused even to look at a friend's Android phone.",
+        "q": "People seek out and pay attention to information and cues that confirm their beliefs.",
+        "p": "Ch. 3"
+       },
+       {
+        "t": "Doubt makes people argue harder",
+        "l": "When people feel unsure of a belief, they defend it more loudly rather than drop it.",
+        "b": "Gal and Rucker made some people recall a time of doubt. Those people wrote more and stronger arguments for their diet or computer choice. But when people are pushed to state a new view publicly, the uncomfortable clash between belief and statement (*cognitive dissonance*) tends to move their belief toward what they said.",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Start where they are, then surprise them",
+        "l": "Open by confirming something they already believe, then loosen the filter with surprising facts, gentle dissonance or a show of hands.",
+        "b": "Opening with the opposite of their view loses them at once. Aim for small shifts in belief, not instant conversions, and present the benefits of a new belief rather than attacking the old one as illogical.",
+        "k": "join",
+        "e": "The author only got curious about Android phones after hearing they outsold iPhones.",
+        "p": "Ch. 3"
+       }
+      ]
+     },
+     {
+      "t": "Stories and examples carry understanding",
+      "l": "Ideas wrapped in a story or shown through an example are processed more deeply and remembered longer than bare facts.",
+      "q": "Stories are the natural way people process information.",
+      "p": "Ch. 6",
+      "c": [
+       {
+        "t": "Stories run beginning, middle and end",
+        "l": "Aristotle's simple structure sets up characters and a conflict, piles on obstacles, then reaches a climax and resolution.",
+        "e": "The author faced a class that didn't want to be there, her usual opening failed, and she won them back by saying 'Let me tell you a story.'",
+        "p": "Ch. 6"
+       },
+       {
+        "t": "Stories make listeners infer causes",
+        "l": "Because stories run in time order, people assume earlier events caused later ones, even when nothing says so.",
+        "b": "Told that Joey's mother was furious and the next day he had bruises, people later 'remember' reading that she hit him. A story about a red button nobody pressed persuades more than the bare rule that red means stop.",
+        "q": "People are quick to assign causality.",
+        "p": "Ch. 6"
+       },
+       {
+        "t": "Show it, even in serious talks",
+        "l": "Pairing every principle with a concrete example or case makes it stick, however dry or formal the topic.",
+        "b": "Walking through how Aristotle's structure fits a real story teaches more than stating the structure. At a shareholder meeting, one patient's recovery with the company's spinal products says more than 'helped hundreds of patients.'",
+        "k": "join",
+        "p": "Ch. 7"
+       }
+      ]
+     },
+     {
+      "t": "People learn by doing, with feedback",
+      "l": "Listening alone teaches little. People learn when they try things, make mistakes, get feedback and stay absorbed.",
+      "c": [
+       {
+        "t": "Mistakes teach only with feedback",
+        "l": "Errors become lessons when people get prompt feedback and a chance to try again, in a setting where failing feels safe.",
+        "b": "In Downar's study of doctors, some brains lit up with problem-solving after negative feedback and improved. Others shut the feedback out. Start with activities that have no wrong answers, use small groups, and reframe errors gently: 'I see why you might think that.'",
+        "p": "Ch. 22"
+       },
+       {
+        "t": "Flow needs activity, challenge and control",
+        "l": "Deep absorption comes from a clear, reachable goal, constant feedback, some control and no threat, and only while doing, never while just listening.",
+        "b": "Mihaly Csikszentmihalyi named this state *flow*. Time distorts and the sense of self fades. It needs undistracted time, often 20 minutes or more, and a challenge that is neither too easy nor too hard.",
+        "e": "Workshop participants look up stunned: 'It's already 4 p.m.?'",
+        "p": "Ch. 18"
+       },
+       {
+        "t": "Mix seeing, hearing and moving",
+        "l": "People seem to differ in whether they learn best from visuals, talk or physical activity, and presenters tend to teach in their own style.",
+        "b": "The author admits that learning styles (the visual, auditory, kinesthetic or *VAK* model) lack solid research and reliable tests, but she still finds them useful. In one workshop, a third of the class understood a concept from the talk, half from a picture and the rest only after acting it out as a dance.",
+        "p": "Ch. 21"
+       },
+       {
+        "t": "Build activities in every 20 minutes",
+        "l": "Break the talk into segments of about 20 minutes, each ending in a short break or exercise where people use what they just heard.",
+        "b": "In Maureen Murphy's study, the same talk split into 20-minute chunks was enjoyed more and remembered better a month later. Several short breaks beat one long one. Heavy mental effort also makes time feel longer, so smaller steps make a talk feel shorter.",
+        "k": "join",
+        "p": "Ch. 20"
+       }
+      ]
+     },
+     {
+      "t": "Few ideas, organized and put to use",
+      "l": "A talk teaches when it picks a few important ideas, groups them into chunks, meets existing beliefs, makes them concrete with stories, and has people use them.",
+      "b": "- The four-item limit decides how much to say.\n- Memory's fragility decides how often to repeat and what to put in a handout.\n- Mental models decide where to start.\n- Stories and examples decide how to say it.\n- Activities make it stay.\n\nHow well material is organized matters more than who organized it. The author's own master's research found that better-organized information was simply remembered better.",
+      "k": "join",
+      "q": "You can have great content, but if it is poorly organized it won't seem great",
+      "p": "Ch. 15"
+     }
+    ]
+   },
+   {
+    "t": "Attention is short, unconscious and easily stolen",
+    "l": "People can focus on a talk for only minutes at a time, an ancient part of the brain keeps scanning for other things, and slides or the room can pull them away.",
+    "b": "The speaker's own attention is fuelled by adrenaline and movement. The audience is sitting in chairs. That gap makes presenters badly overestimate how long people are with them.",
+    "c": [
+     {
+      "t": "Focus fades within seven to ten minutes",
+      "l": "Even an interested listener holds steady attention on a speaker for only about seven to ten minutes before needing a change.",
+      "q": "Assume that you have at most 7 to 10 minutes of a person's attention.",
+      "p": "Ch. 23",
+      "c": [
+       {
+        "t": "Minds wander a third of the time",
+        "l": "During ordinary activities people drift to unrelated thoughts up to 30 percent of the time, far more than they think.",
+        "b": "People guess about 10 percent. Wandering can't be stopped, and it may even help creativity, but an engaging, well-paced talk reduces it.",
+        "p": "Ch. 27"
+       },
+       {
+        "t": "Repeated signals fade into background",
+        "l": "The brain stops noticing anything that keeps happening the same way, and it misses what it doesn't expect.",
+        "b": "Guests can't sleep for the chiming clock while the family no longer hears it. Airport screeners who constantly see lotion bottles catch those and miss the rare gun. A predictable talk gets tuned out the same way, and a well-placed pause breaks the pattern.",
+        "p": "Ch. 25"
+       },
+       {
+        "t": "Change something on an irregular beat",
+        "l": "Plan in roughly ten-minute pieces and end each with a small change, such as a question, a story, a new spot on stage, a new topic or a stretch break.",
+        "b": "Ignite and Pecha Kucha events work because each talk lasts only five or six minutes. Vary the timing of your changes a little so they don't become predictable too.",
+        "k": "join",
+        "p": "Ch. 23"
+       }
+      ]
+     },
+     {
+      "t": "The old brain directs attention first",
+      "l": "A survival system that works below awareness notices food, sex, danger, faces and movement before the conscious mind chooses what to attend to.",
+      "b": "The author describes three brains: a reasoning 'new' brain, an emotional mid-brain, and a survival-focused 'old' brain that evolved first.",
+      "q": "The job of your old brain is to constantly scan the environment and answer the questions \"Can I eat it? Can I have sex with it? Will it kill me?\"",
+      "p": "Ch. 24",
+      "c": [
+       {
+        "t": "Survival cues pull the eye",
+        "l": "People cannot help noticing food, attractive people, danger and movement at the edge of their vision.",
+        "b": "Peripheral vision catches the gist of a scene and alerts the emotional brain to threats faster than direct vision does. So a door opening at the side of the room pulls every head. Talking about food just before lunch keeps minds on lunch. Pacing constantly makes you the distraction.",
+        "p": "Ch. 48"
+       },
+       {
+        "t": "Faces get their own brain area",
+        "l": "A dedicated region of the brain, the fusiform face area, recognizes faces fast and sends their emotion straight to the feeling centers.",
+        "b": "Newborns already prefer face-like shapes. Full-front faces work best on slides. People also look where a face is looking, so a presenter who keeps turning to the screen pulls everyone's eyes off themselves.",
+        "p": "Ch. 49"
+       },
+       {
+        "t": "Use attention magnets on purpose",
+        "l": "Place faces, images and movement where you want attention, and remove the stray ones that compete with you.",
+        "k": "join",
+        "b": "Seat the audience so doors are out of view, avoid food references near meals, and move toward people only to make a point.",
+        "p": "Ch. 24"
+       }
+      ]
+     },
+     {
+      "t": "People cannot read and listen at once",
+      "l": "The brain can only switch between tasks, so a text-heavy slide pulls people away from what you are saying.",
+      "c": [
+       {
+        "t": "Multitasking is costly task switching",
+        "l": "What feels like doing two things at once is rapid switching, which wastes time and adds errors.",
+        "b": "People texting during a talk aren't listening, and handouts given out early get read instead of the speaker being heard. Taking notes is the one side task that fits reasonably well.",
+        "q": "People will tell you they can multitask, but they actually can't.",
+        "p": "Ch. 26"
+       },
+       {
+        "t": "Text slides compete with your voice",
+        "l": "Reading and listening use competing channels, so a slide full of words silences the speaker.",
+        "b": "Half the brain's resources go to vision, which is exactly why visuals must be fewer, not more. Use slides for simple photos or diagrams that fit the message. Press the b key to blank the screen when telling a story. Plan the talk without slides first.",
+        "q": "Know what to call slides with a lot of text on them? Your notes!",
+        "p": "Ch. 40"
+       },
+       {
+        "t": "Hard to read means hard to do",
+        "l": "When text is hard to read, people judge the idea itself as harder, so any words on screen must be easy to read.",
+        "b": "Instructions for an exercise printed in a fancy script font made people estimate it would take nearly twice as long. Serif versus sans serif makes no difference. Capitals are slow only because we rarely read them. A title gives a paragraph its meaning. Below about 30-point type there is probably too much text.\n\nColor matters too. Red next to blue strains the eyes. About 9 percent of men are color blind, so add a second cue beyond color. Colors carry meanings: to accountants, red means losing money.",
+        "q": "If people have trouble reading the font, they will transfer that feeling of difficulty to the meaning of the presentation itself",
+        "p": "Ch. 46"
+       },
+       {
+        "t": "You are the presentation, not the slides",
+        "l": "Put more effort into the message and delivery than the slides, and set up the stage so you are what people see first.",
+        "b": "Audiences that read left to right scan from the left, so stand to the left of the screen as they see it, using a handheld remote. If people only came to read slides, a report would have done.",
+        "k": "join",
+        "q": "If you are giving a presentation, then you are the critical part of the message, not your slides.",
+        "p": "Ch. 43"
+       }
+      ]
+     },
+     {
+      "t": "The room quietly sets the audience's state",
+      "l": "Crowding, light, sightlines, seating, temperature, hunger and connectivity decide how much attention people have left for you.",
+      "c": [
+       {
+        "t": "Full rooms have energy",
+        "l": "A buzzing, mostly full room energizes both audience and speaker, while a half-empty one drains them.",
+        "b": "In a big room people spread out. Ask for a room that will be at least two-thirds full, or remove chairs and materials to pull people together.",
+        "p": "Ch. 53"
+       },
+       {
+        "t": "People must see you, in good light",
+        "l": "Dim lights put people to sleep, and poor sightlines hide the speaker, so keep the lights up and the seating clear.",
+        "b": "Modern projectors don't need a dark room. Banquet layouts leave many seats facing away from the speaker. Tables of four to eight signal that the session will be interactive, and people engage most with those they face.",
+        "p": "Ch. 55"
+       },
+       {
+        "t": "Discomfort beats any content",
+        "l": "Hungry, tired, cold, hot or cramped people cannot pay attention, however good the talk.",
+        "b": "Avoid speaking right before a meal. The presenter, who is moving, always feels warmer than the seated audience. People now expect Wi-Fi and power outlets. Online audiences drift fastest of all, so keep online sessions short and check in often.",
+        "p": "Ch. 60"
+       },
+       {
+        "t": "Arrive early and sit in their seats",
+        "l": "Check the room from the audience's chairs before they arrive, and fix what you can.",
+        "b": "Send a layout diagram ahead of time, but don't trust it. More than half the time the room isn't set up as asked. The author once got a panel moved to a room for 250 instead of 100.",
+        "k": "join",
+        "p": "Ch. 60"
+       }
+      ]
+     },
+     {
+      "t": "Protect attention by design",
+      "l": "Short segments, few words on screen, deliberate use of what the old brain notices, and a comfortable room keep attention on you.",
+      "b": "- The ten-minute limit sets the rhythm.\n- The old brain decides what to show and what to hide.\n- The reading and listening conflict shrinks the slides.\n- The room decides how much attention people bring in the first place.",
+      "k": "join",
+      "p": "Ch. 27"
+     }
+    ]
+   },
+   {
+    "t": "Feelings open the door to the message",
+    "l": "People feel before they think, so a talk must engage emotion or listeners won't even take in the facts.",
+    "q": "without engaging people emotionally, you can't even get them to listen to what you are saying.",
+    "p": "Intro, How People React Emotionally",
+    "c": [
+     {
+      "t": "One person's story beats a table of data",
+      "l": "An anecdote about a real person moves an audience more than percentages, because the brain partly feels what the character feels.",
+      "b": "Tania Singer found that reading about someone in pain activates the brain areas for how unpleasant pain feels, though not the areas for where it hurts. A good story is short, has a point, has a character people care about, and fits the section it's in. Keep a file of stories and reuse them, since each can carry many morals.",
+      "e": "Instead of '75 percent of customers said...', tell how Mary M. from San Francisco actually uses the product.",
+      "q": "When we hear a story, we give the storyteller all of our attention.",
+      "p": "Ch. 63"
+     },
+     {
+      "t": "Balance surprise with predictability",
+      "l": "People enjoy surprises but need to know roughly what's coming to feel safe.",
+      "q": "Your job as the presenter is to balance surprise with predictability.",
+      "p": "Ch. 65",
+      "c": [
+       {
+        "t": "The brain craves the unexpected",
+        "l": "Reward areas of the brain respond more to an unexpected treat than to a treat they prefer.",
+        "b": "In Gregory Berns's study, unpredictable squirts of juice or water drove the brain's pleasure center more than which liquid people liked. Build in small surprises: a demo, a switch to video, a sudden exercise.",
+        "p": "Ch. 64"
+       },
+       {
+        "t": "Predictability makes people feel safe",
+        "l": "When people know what comes next, they relax and trust the speaker.",
+        "b": "Predictability cues include an overview at the start, returning to it for a 'you are here' moment, and saying what happens next.",
+        "p": "Ch. 65"
+       },
+       {
+        "t": "Confidence earns room for surprise",
+        "l": "The more confident the speaker seems, the more unpredictability an audience will accept.",
+        "b": "New presenters and new talks need more predictability cues. Experienced speakers can show a high-level outline that hides when activities will happen, so the surprises stay surprising.",
+        "k": "join",
+        "p": "Ch. 65"
+       }
+      ]
+     },
+     {
+      "t": "People join in when it feels safe and worthwhile",
+      "l": "Audiences participate after a tiny, shared first step, never when they fear looking silly, and they are happier busy than idle, as long as the task means something.",
+      "b": "Bobby McFerrin gets a reserved theater of 1,500 singing by asking for one simple note that everyone makes together, then building from there, and he never mocks anyone. Christopher Hsee found people happier when kept busy, but only with tasks that felt worthwhile, not busywork. Sitting and listening comes dangerously close to doing nothing.",
+      "q": "People will do a task rather than be idle, but the task has to be seen as worthwhile.",
+      "p": "Ch. 67"
+     },
+     {
+      "t": "Mood can be set on purpose",
+      "l": "Pictures, music, familiarity and scarcity shift how people feel and what they value.",
+      "c": [
+       {
+        "t": "Nature and music lift the mood",
+        "l": "Pastoral scenes and music people love produce good feelings and even restore tired attention.",
+        "b": "Denis Dutton argues we evolved to love landscapes with water, trees and a path. A walk in an arboretum restored people's focus more than a walk downtown. Music releases *dopamine*, a brain chemical tied to reward. Slides that are orderly yet original also look beautiful.",
+        "p": "Ch. 68"
+       },
+       {
+        "t": "Scared people want the familiar",
+        "l": "Sad or frightened people stick with what they know, while happy people are open to the new.",
+        "b": "For a talk about scary change, use the usual room and a familiar slide design. For welcome change, use new places and new themes.",
+        "p": "Ch. 70"
+       },
+       {
+        "t": "Scarce things feel valuable",
+        "l": "Information or products that seem rare, costly or forbidden feel more desirable.",
+        "b": "Identical cookies were rated better from a jar of two than from a jar of ten. Point out what in your talk isn't available elsewhere, and consider charging for it.",
+        "p": "Ch. 71"
+       },
+       {
+        "t": "Match the mood to the message",
+        "l": "Choose images, sound and setting to put the audience in the state your message needs.",
+        "k": "join",
+        "b": "Play music before the talk and in breaks, use calming or familiar cues for hard news, and novelty or scarcity when you want energy.",
+        "p": "Ch. 69"
+       }
+      ]
+     },
+     {
+      "t": "Engage feeling so people will listen",
+      "l": "Stories, well-judged surprise, safe participation and a deliberate mood turn a room of listeners into a room of engaged people.",
+      "b": "Stories create empathy. Surprise balanced with predictability keeps people interested without making them anxious. Safe, worthwhile participation makes them active. Mood decides how open they are to anything new.",
+      "k": "join",
+      "p": "Intro, How People React Emotionally"
+     }
+    ]
+   },
+   {
+    "t": "The messenger is part of the message",
+    "l": "Audiences judge the speaker instantly and without knowing it, and that judgment shapes how they hear every word.",
+    "q": "You can't separate the message from the messenger; it's a package.",
+    "p": "Intro, How People React to You",
+    "c": [
+     {
+      "t": "You start with authority and can lose it",
+      "l": "Simply standing at the front gives you authority, but what you do in the first seconds can keep or squander it.",
+      "q": "being the presenter gives you automatic authority.",
+      "p": "Ch. 72",
+      "c": [
+       {
+        "t": "People obey authority figures",
+        "l": "People defer to someone in charge far more than they expect, as Milgram's shock experiments showed.",
+        "b": "Experts guessed 1 to 2 percent of participants would give the maximum shock on command. Two-thirds did.",
+        "p": "Ch. 72"
+       },
+       {
+        "t": "Audiences judge you in a second",
+        "l": "Within about a second, before you speak, people have decided whether you're confident, nervous or boring, and the verdict tends to stick.",
+        "b": "Write your own short introduction for the host to read. Walk up tall and unhurried, then set your feet, look at the audience, breathe and smile slightly before beginning.",
+        "p": "Ch. 73"
+       },
+       {
+        "t": "Whoever speaks first tends to lead",
+        "l": "In groups, the person who proposes the first answer usually becomes the leader, so the presenter must speak first.",
+        "b": "Anderson and Kilduff found groups adopted the first answer proposed 94 percent of the time. The author once handed the projector to a dominant vice president, who took over for an hour.",
+        "p": "Ch. 92"
+       },
+       {
+        "t": "Take and keep control of the room",
+        "l": "Audiences want someone clearly in charge and grow uneasy without one, so keep control through many small actions.",
+        "b": "Start and end on time, resume promptly after breaks, don't rush the end, stand even in small meetings, and handle interrupters firmly but with respect. Interaction is fine, on your terms.",
+        "k": "join",
+        "q": "People hope that someone is in charge, and they hope that it is you.",
+        "p": "Ch. 84"
+       }
+      ]
+     },
+     {
+      "t": "Body, hands, voice and face carry meaning",
+      "l": "Listeners read posture, gestures, tone and expression all through the talk and draw conclusions from them.",
+      "c": [
+       {
+        "t": "Posture signals confidence or nerves",
+        "l": "Facing people directly, standing balanced with nothing in between and keeping the head straight read as confident. Leaning, tilting and fidgeting read as weak or nervous.",
+        "b": "Posture also works in reverse. Taking a confident stance makes you feel more confident, so practice it backstage before you go on. Move toward people before an important point and stand still while making it.",
+        "p": "Ch. 75"
+       },
+       {
+        "t": "Hand gestures say what you mean",
+        "l": "Open palms tilted show honesty, palms down show certainty, clasped hands or face-touching show nerves, and hands hidden show nothing worth trusting.",
+        "b": "Big gestures mark big ideas, but too many look chaotic. Some gestures change meaning across cultures: two raised fingers got the author three pastries in Lisbon.",
+        "p": "Ch. 76"
+       },
+       {
+        "t": "Vary your voice and use pauses",
+        "l": "Tone carries as much meaning as words, so vary pitch and volume, speak up, finish your words, and pause.",
+        "b": "*Paralinguistics* is everything about speech besides the words. Nervous speakers rush. Experienced ones pause before and after key points and between topics.",
+        "q": "Your silence can be as important as your words.",
+        "p": "Ch. 77"
+       },
+       {
+        "t": "Faces and eyes leak emotion",
+        "l": "Your face shows emotions you may not notice, and your eyes signal interest, nervousness or threat.",
+        "b": "Paul Ekman found seven emotions read the same in every culture. Hold eye contact with one person for 2 to 3 seconds, then move on. Staring threatens, and darting eyes look nervous or dishonest.",
+        "p": "Ch. 78"
+       },
+       {
+        "t": "Record yourself, fix one habit at a time",
+        "l": "Video and audio recordings reveal the tics and tones you can't feel, and practice makes the fixes automatic.",
+        "k": "join",
+        "b": "A well-known speaker lost the room by stepping forward and back in a little dance the whole talk. Pick one habit, drill it until it is automatic, then pick the next.",
+        "p": "Ch. 77"
+       }
+      ]
+     },
+     {
+      "t": "Your feelings spread to the audience",
+      "l": "Audiences mirror the speaker's emotions and even sync their brain activity with the speaker's, so whatever you feel, they come to feel.",
+      "b": "*Mirror neurons* fire both when we act and when we watch others act, which may be where empathy starts. People unconsciously copy each other's gestures and like those who copy them. Greg Stephens found listeners' brains couple with a speaker's, and the closer the match, the better the understanding. That is one reason hearing you beats reading your slides. So show real passion. If a topic doesn't excite you, find an angle that does.",
+      "q": "Feelings and emotions are contagious.",
+      "p": "Ch. 79"
+     },
+     {
+      "t": "People trust those close and similar to them",
+      "l": "Audiences listen most to speakers who seem like them, look appealing, and feel like people they know.",
+      "c": [
+       {
+        "t": "Clothes and similarity raise trust",
+        "l": "People follow those who dress with authority and are persuaded by those who seem similar or attractive.",
+        "b": "Three and a half times as many pedestrians followed a jaywalker in a suit. Attractive Canadian candidates got over 2.5 times the votes, though voters denied it mattered. To build rapport, dress like the audience. To gain authority, dress one notch above, and know the details: generic jeans don't match an audience in designer jeans.",
+        "p": "Ch. 80"
+       },
+       {
+        "t": "Friends get a different brain response",
+        "l": "The brain's social value center responds to people we know personally, not to strangers who merely share our views.",
+        "b": "Fenna Krienen found that a brain region tied to value and social behavior lit up for friends whether or not they were similar, but not for similar strangers. So greet people at the door and talk with early arrivals.",
+        "p": "Ch. 83"
+       },
+       {
+        "t": "Get known before you speak",
+        "l": "Meeting people beforehand and showing what you share with them turns a room of strangers into something closer to friends.",
+        "k": "join",
+        "b": "Use what you learn about the audience in your words, your manner and your clothes.",
+        "p": "Ch. 83"
+       }
+      ]
+     },
+     {
+      "t": "When things go wrong, be honest",
+      "l": "Mishaps happen to every presenter, and owning them with honesty and a little self-mocking humor keeps your standing.",
+      "b": "The author has faced no projector, a power cut, mismatched shoes and toilet paper stuck to her shoe. You can ignore a problem, acknowledge it and ask for patience, or acknowledge it with a joke. If you built confidence early, the audience will forgive.",
+      "p": "Ch. 74"
+     },
+     {
+      "t": "Confident, warm and in charge",
+      "l": "Audiences follow a speaker who holds the authority they're given, sends confident and honest signals, shares real feeling, and feels familiar.",
+      "b": "Authority gets you heard. Body and voice confirm or undercut it. Contagious passion carries the feeling. Closeness and similarity make people want to agree. Honesty repairs the slips.",
+      "k": "join",
+      "p": "Ch. 84"
+     }
+    ]
+   },
+   {
+    "t": "People decide unconsciously, then explain with logic",
+    "l": "Action comes mostly from hidden drives like progress, fear of loss, copying others and staying true to oneself, with logic added afterwards as justification.",
+    "b": "Unconscious doesn't mean irrational. It is the brain's shortcut through far more data than consciousness can handle. But it means the stated reasons for a decision often aren't the real ones.",
+    "q": "Even though people make decisions based on unconscious factors, they want a rational, logical reason for the decisions they make.",
+    "p": "Ch. 85",
+    "c": [
+     {
+      "t": "Motivation comes from progress, mastery and choice",
+      "l": "People push harder when they can see progress, enjoy the task for itself, and feel in control.",
+      "c": [
+       {
+        "t": "Effort speeds up near the goal",
+        "l": "People accelerate as they near a goal, even when the progress is an illusion.",
+        "b": "This is the *goal-gradient effect*. Rats run faster near food. A coffee card of 12 stamps with 2 already filled gets completed faster than a blank card of 10. Counting down a 'Top 10' list builds excitement toward number one.",
+        "p": "Ch. 28"
+       },
+       {
+        "t": "Expected rewards kill interest",
+        "l": "Promising a reward for an activity can make people like the activity less once the reward stops.",
+        "b": "Children promised a drawing certificate later drew less in free play than children who got none or got one as a surprise. For lasting change, let the activity reward itself. Social connection is a strong built-in motivator.",
+        "q": "Contingent rewards … resulted in less of the desired behavior.",
+        "p": "Ch. 33"
+       },
+       {
+        "t": "Autonomy and mastery drive people",
+        "l": "People want to do things their own way and to feel themselves getting better, which is why they volunteer expert work for free.",
+        "b": "Let people pick their case study, form their own teams, sometimes work alone, and choose their call to action. Give exercises where they show themselves they've mastered something.",
+        "p": "Ch. 39"
+       },
+       {
+        "t": "Show progress, give quick wins, hand over choices",
+        "l": "Mark where the talk is, scatter 'aha' moments throughout, and let people steer parts of it.",
+        "b": "Walter Mischel's marshmallow studies suggest some people simply can't wait for a payoff, and every audience contains some of them. Learning 'right now' keeps them in.",
+        "k": "join",
+        "p": "Ch. 35"
+       }
+      ]
+     },
+     {
+      "t": "Rewards and cues shape behavior in the room",
+      "l": "Simple conditioning, rewarding what you want and pairing signals with actions, works on audiences as it does on rats.",
+      "c": [
+       {
+        "t": "Unpredictable rewards work hardest",
+        "l": "Rewarding a behavior some of the time, unpredictably, produces the most of it, as slot machines prove.",
+        "b": "B. F. Skinner's *variable ratio schedule* rewards after an unpredictable number of actions. Reward speaking up with a smile, a nod or candy, but not every time. To stop a behavior, such as someone hogging questions, withdraw all attention.",
+        "p": "Ch. 29"
+       },
+       {
+        "t": "Behavior can be shaped step by step",
+        "l": "Reward each small step toward the behavior you want, then reward only the next step, until the full behavior appears.",
+        "b": "First reward eye contact after a question, then a raised hand, then speaking up. In the same way, as psychology legend has it, students once steered a professor out of the door.\n\nCues work alongside: music means break, music off means back, and the presenter uncapping a flip-chart pen means it's time to answer.",
+        "p": "Ch. 30"
+       },
+       {
+        "t": "Dopamine drives seeking, not liking",
+        "l": "The brain chemical dopamine makes people want and search for information, and anticipation excites the brain more than the payoff.",
+        "b": "Kent Berridge separates 'wanting', driven by dopamine, from 'liking', driven by the opioid system, and wanting is stronger. An opening that lays out the problem and promises '10 changes' keeps people seeking. A flat agenda doesn't.",
+        "p": "Ch. 31"
+       },
+       {
+        "t": "Reward the participation you want",
+        "l": "Decide which audience behaviors you want, pick rewards this audience actually values, and use cues and partial rewards to grow them.",
+        "k": "join",
+        "b": "Hungry rats want food pellets. Ask what your particular audience wants.",
+        "p": "Ch. 29"
+       }
+      ]
+     },
+     {
+      "t": "Hidden forces tip decisions",
+      "l": "Fear of loss, what others do, mood and how a thing is framed sway choices more than people realize.",
+      "c": [
+       {
+        "t": "Fear of loss beats hope of gain",
+        "l": "People act more to avoid losing what they have, or nearly have, than to win something new.",
+        "b": "In Bechara's card game, players' skin reacted to the losing decks long before they knew why. Car buyers who started with every option and removed them spent more than those who added options to a basic car. Frame the case as what they'll lose by not acting.",
+        "q": "People are most afraid of losing what they already have or what they almost have.",
+        "p": "Ch. 86"
+       },
+       {
+        "t": "Uncertain people copy others",
+        "l": "When unsure, people do what those around them do, and groups decide worse when members share their opinions first.",
+        "b": "Alone, people reported smoke coming into a room. Sitting with people who ignored it, they did nothing. So say '79 percent of adults don't smoke', not '21 percent do'. Groups that open with preferences skip the evidence. Pairs who discuss their disagreements and their confidence decide better. Everyone thinks only others are influenced, which is false.",
+        "p": "Ch. 93"
+       },
+       {
+        "t": "Mood and framing change perceived value",
+        "l": "Mentioning time, matching a decision style to mood, and having the real product present all raise what people will pay or do.",
+        "b": "A lemonade sign about spending time drew twice the buyers, paying more, than one about spending money. Happy people value things more when deciding by gut feeling, sad people when deliberating. People bid up to 60 percent more for an item physically in front of them than for a picture of it.",
+        "p": "Ch. 89"
+       },
+       {
+        "t": "Appeal to the unconscious, add logic on top",
+        "l": "Learn what really drives this audience, frame the request around those drives, and still supply the rational reasons they'll repeat to others.",
+        "b": "Learning that a client's boss saw himself as a maverick, the author pitched pausing development as the bold move. It worked, with the logical arguments added too.",
+        "k": "join",
+        "p": "Ch. 85"
+       }
+      ]
+     },
+     {
+      "t": "Offer few choices, but always some",
+      "l": "People ask for many options but freeze when given them, yet they need some choice to feel in control.",
+      "b": "In Sheena Iyengar's jam study, 24 jars drew more tasters but only 3 percent bought. With 6 jars, 31 percent bought. Still, rats, pigeons and gamblers all prefer having choices, even identical ones, and infants get upset when music stops responding to their pull. So give three or four calls to action, never one and never ten.",
+      "q": "Even though it isn't necessarily true that more choices means more control, people feel that it does.",
+      "p": "Ch. 88"
+     },
+     {
+      "t": "Commitment grows from small steps",
+      "l": "People do the minimum and act to stay consistent with who they think they are, so lasting change starts with a small commitment.",
+      "c": [
+       {
+        "t": "People do the least that will do",
+        "l": "People settle for good enough rather than best, so one talk can only move them a short way.",
+        "b": "Herbert Simon called this *satisficing*. New habits took 18 to 254 days to become automatic in Lally's study, 66 on average, and complex ones took longer. Ask for small, easy changes, perhaps one per session.",
+        "p": "Ch. 36"
+       },
+       {
+        "t": "People act to stay true to their personas",
+        "l": "Everyone carries stories about who they are, and they choose actions that keep those stories consistent.",
+        "b": "Whether you buy the neighbor kid's popcorn depends on whether you see yourself as principled, pro-school or a good neighbor. Tell a story about a person like them and state exactly what that kind of person does: 'Someone like Bill would donate $50.'",
+        "p": "Ch. 96"
+       },
+       {
+        "t": "A small act rewrites the persona",
+        "l": "Getting people to take one small, public step toward an idea shifts their self-story, making the bigger request feel natural later.",
+        "b": "Early in usability talks, the author has groups list software that frustrated them. Afterwards they see themselves as people who care about usability. Writing a commitment by hand on paper also locks it in, even unsigned.",
+        "q": "Taking an action, even if small, results in changes to a persona, which will lead to larger actions later on.",
+        "p": "Ch. 97"
+       },
+       {
+        "t": "Gifts and refusals create debts",
+        "l": "People act to repay a favor, and a refused big request makes a smaller follow-up hard to refuse.",
+        "b": "Free address labels nearly doubled donations. Small gifts settle big debts, and a genuinely useful talk is itself a gift. Asking first for two years of youth counseling, which everyone refused, raised agreement to a zoo trip from 17 to 50 percent, and more of those people showed up.",
+        "p": "Ch. 100"
+       },
+       {
+        "t": "Ask small first, then for the real thing",
+        "l": "Build an early small commitment, give something, and if useful make a larger ask, so the final call to action feels consistent and owed.",
+        "k": "join",
+        "b": "The first request must be big but still reasonable, and the retreat request must feel fair.",
+        "p": "Ch. 97"
+       }
+      ]
+     },
+     {
+      "t": "End on a small, chosen, loss-framed call to action",
+      "l": "Ask for a reachable step, framed around what they stand to lose, offered as a few options, prepared by earlier small commitments and backed by logic.",
+      "b": "- Progress and autonomy make people want to move.\n- Conditioning keeps them participating.\n- Loss framing and social proof tip the decision.\n- A few choices keep it doable.\n- Small commitments make the final yes feel like who they already are.",
+      "k": "join",
+      "p": "Ch. 87"
+     }
+    ]
+   },
+   {
+    "t": "Research the audience, then build to the call to action",
+    "l": "All hundred findings come together in one process: learn the audience, design from their current problem to a clear call to action, and practice.",
+    "b": "Knowing the findings helps only a little. Real improvement means building each talk so it takes them into account automatically, and that takes time and homework.",
+    "k": "join",
+    "p": "How to Craft Your Presentation",
+    "c": [
+     {
+      "t": "Research the audience before writing anything",
+      "l": "Find out who is coming, what they and the host want, and how far they can reasonably be moved.",
+      "c": [
+       {
+        "t": "Separate what you know from what you assume",
+        "l": "Write down facts about the audience and, separately, your guesses, then check the guesses with the host.",
+        "e": "The author assumed a conference of city clerks would be reserved. They were the most rambunctious, playful group she had met.",
+        "p": "Step 1"
+       },
+       {
+        "t": "Pin down goals as visible behavior",
+        "l": "Ask the host what people should say and do as they leave, and push vague goals into specific actions.",
+        "b": "Host and audience goals can differ, so learn both. If the host says 'understand X', ask what people would do differently if they did: call someone, read a book, add a research phase to the next project.",
+        "p": "Step 1"
+       },
+       {
+        "t": "A goal that stretches, not breaks",
+        "l": "Size the gap between where people are and the goal so it's a real stretch but still reachable.",
+        "b": "Asking for a $100 donation is a good stretch for regular donors, no stretch for big givers, and too much for people who have just lost their jobs.",
+        "k": "join",
+        "q": "An effective presentation that really hits the mark is a presentation that stretches people, but not past the breaking point.",
+        "p": "Step 1"
+       }
+      ]
+     },
+     {
+      "t": "The Magic Presentation Formula",
+      "l": "Open with a one-minute version of the whole argument, then move through current state, consequences and solution to a call to action.",
+      "b": "Weinschenk adapted the formula from Timothy Koegel's *The Exceptional Presenter*. You plan it backwards from the end but deliver it in order.",
+      "c": [
+       {
+        "t": "Start planning from the call to action",
+        "l": "Decide first what you'll ask people to do, with no more than four options, since that's what the talk exists to bridge.",
+        "q": "Without a call to action, you are just another person talking; with a call to action that you can build your presentation around, you are a presenter.",
+        "p": "Step 2"
+       },
+       {
+        "t": "Describe the current state in their terms",
+        "l": "Lay out the problem as the audience experiences it, with stories, data and pictures, because the old brain cares about 'me'.",
+        "e": "A company's expensive sales staff were spending hours formatting Word documents instead of meeting customers.",
+        "p": "Step 2"
+       },
+       {
+        "t": "Show the consequences they care about",
+        "l": "Paint what happens if nothing changes, using the outcomes this audience values most.",
+        "b": "Frustrated sales staff was true but didn't matter to the CEO. Lost revenue, slow closing and smaller territories did.",
+        "p": "Step 2"
+       },
+       {
+        "t": "Offer the solution",
+        "l": "Present your fix and show how each part answers the problems and goals you just named.",
+        "p": "Step 2"
+       },
+       {
+        "t": "Open with the whole arc in a minute",
+        "l": "The first 30 to 60 seconds are a mini version of the body: current state, consequences and solution, stated sharply.",
+        "b": "The sales opening named the wasted hours, up to four million dollars lost a year, and a promise of 30 percent more revenue. The CEO and president were on the edge of their seats for an hour. The opening uses curiosity, loss framing and progress all at once.",
+        "p": "Step 2"
+       },
+       {
+        "t": "From their problem to your action",
+        "l": "The formula turns the talk into a loss-framed story about the audience, ending in a few clear actions they can take.",
+        "k": "join",
+        "b": "It also makes planning easier, because it tells you what content belongs in the talk and in what order.",
+        "p": "Step 2"
+       }
+      ]
+     },
+     {
+      "t": "Plan content before opening slide software",
+      "l": "Map each section on a storyboard, sticky notes or an outline, deciding the format and media before making any slides.",
+      "b": "Pair each part with what you'll say and any visual you'll use, and mark whether it's an explanation, question, story or activity. Opening PowerPoint first pushes you into thinking slide by slide instead of designing the talk.",
+      "p": "Step 3"
+     },
+     {
+      "t": "Practice the opening, ending and transitions",
+      "l": "Memorize the first minute, plan the last sentences and smooth the transitions, but don't memorize the whole talk.",
+      "b": "Full memorization sounds wooden. Reusing proven stories and sections across talks lets you polish them, as comedians polish their material.",
+      "q": "Memorize that critical opening.",
+      "p": "Step 4"
+     },
+     {
+      "t": "Improvement never ends",
+      "l": "Getting better means recording yourself, fixing a few things at a time, and repeating the cycle for good.",
+      "b": "The 90-day plan: watch good speakers, record a short talk, list five strengths and five weaknesses, fix two at a time, then build and deliver a new talk with the full process.",
+      "q": "The process of improving as a presenter never ends.",
+      "p": "90-day plan"
+     },
+     {
+      "t": "A talk built for people moves them to act",
+      "l": "When content, delivery and room all fit the listener's brain, people leave remembering, feeling, and ready to do the one thing you asked.",
+      "b": "- Research tells you who the brains in the room belong to.\n- The formula arranges memory, attention, emotion and decision into one path.\n- Planning before slides keeps the speaker at the center.\n- Practice makes the authority signals real.\n- Steady improvement makes each talk better than the last.",
+      "k": "join",
+      "p": "How to Craft Your Presentation"
+     }
+    ]
+   }
+  ]
+ }
+}

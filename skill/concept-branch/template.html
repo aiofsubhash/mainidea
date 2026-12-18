@@ -41,6 +41,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
 .brand b{font-family:var(--serif);font-weight:500;font-size:19px;white-space:nowrap}
 .brand span{font-size:12px;color:var(--ink-3)}
+a.brand{color:inherit;text-decoration:none;border-radius:8px;padding:4px 8px;margin-left:-8px;transition:background .15s}
+a.brand:hover{background:var(--sheet)}
+a.brand:hover b::before{content:"\2190  ";color:var(--ink-3)}
 .depthbar{display:flex;gap:3px;align-items:center}
 .depthbar button{border:0;background:none;padding:8px 0;width:24px}
 .depthbar i{display:block;height:4px;border-radius:2px;background:var(--rule);transition:background .15s}
@@ -109,6 +112,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--accent);background:var(--paper);border-radius:0 10px 10px 0;font-family:var(--serif);font-size:18px;line-height:1.45}
 blockquote cite{display:block;margin-top:6px;font-family:var(--sans);font-style:normal;font-size:12px;color:var(--ink-3)}
 .example{font-size:15px;color:var(--ink-2);max-width:64ch}
+.pic{margin:0}
+.pic img{display:block;max-width:100%;max-height:62vh;margin:0 auto;border-radius:10px;border:1px solid var(--rule);background:#fff}
+.pic figcaption{font-size:14px;color:var(--ink-2);margin-top:10px;max-width:64ch;text-align:center;margin-left:auto;margin-right:auto}
+.pic figcaption span{color:var(--ink-3);font-size:12px}
+.world{margin:0;padding-left:20px;max-width:64ch;font-size:15px;color:var(--ink-2)}
+.world li{margin:0 0 10px}
+.world a,.world span{font-size:12px;color:var(--ink-3)}
+.world a:hover{color:var(--ink)}
 .panel .go{margin-top:6px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:14px}
 .panel .go:hover{border-color:var(--ink-3)}
 
@@ -203,7 +214,7 @@ blockquote cite{display:block;margin-top:6px;font-family:var(--sans);font-style:
 <body>
 
 <div class="bar"><div class="wrap">
-  <div class="brand"><b id="bookTitle"></b><span id="bookAuthor"></span></div>
+  <a class="brand" href="../" title="All learning tiles"><b id="bookTitle"></b><span id="bookAuthor"></span></a>
   <nav class="depthbar" id="depthbar" aria-label="Depth"></nav>
 </div></div>
 
@@ -301,6 +312,8 @@ const PANELS = [
   ["elaborate", "Elaborate", n => n.b],
   ["book", "From the source", n => n.q || n.p],
   ["example", "Example", n => n.e],
+  ["picture", "Picture", n => n.img && n.img.src],
+  ["world", "In the world", n => n.w && n.w.length],
   ["origin", "Where it came from", n => n.backstory],
 ];
 const TOUCH = matchMedia("(hover: none)").matches;
@@ -398,6 +411,8 @@ function panelHtml(key, n) {
   if (key === "elaborate") return `<div class="panel"><div class="body">${md(n.b)}</div></div>`;
   if (key === "book") return `<div class="panel">${n.q ? `<blockquote>“${esc(n.q)}”<cite>${cite(n.p)}</cite></blockquote>` : `<div class="example">See ${cite(n.p)}.</div>`}</div>`;
   if (key === "example") return `<div class="panel"><div class="example">${inline(n.e)}</div></div>`;
+  if (key === "picture") { const im = n.img; return `<div class="panel"><figure class="pic"><img src="${esc(im.src)}" alt="${esc(im.alt || im.cap || n.t)}" loading="lazy">${im.cap || im.p ? `<figcaption>${im.cap ? inline(im.cap) : ""}${im.p ? ` <span>${cite(im.p)}</span>` : ""}</figcaption>` : ""}</figure></div>`; }
+  if (key === "world") return `<div class="panel"><div class="pl"><span>Beyond the book</span></div><ul class="world">${n.w.map(x => `<li>${inline(x.t)}${x.src ? ` <a href="${esc(x.src)}" target="_blank" rel="noopener">${esc(x.label || "source")} \u2197</a>` : x.label ? ` <span>${esc(x.label)}</span>` : ""}</li>`).join("")}</ul></div>`;
   if (key === "origin") { const c = n.backstory; return `<div class="panel">
       <div class="body"><p><strong>${esc(c.t)}.</strong> ${esc(c.l)}</p></div>
       <button class="go" data-go="${c.id}">Go into it →</button></div>`; }
@@ -617,6 +632,8 @@ function outline() {
     if (n.b) out.push(pad + "  Explanation: " + n.b.replace(/\s*\n\s*/g, " "));
     if (n.q) out.push(pad + `  Quote (${cite(n.p)}): "${n.q}"`);
     if (n.e) out.push(pad + "  Example: " + n.e);
+    if (n.img && n.img.cap) out.push(pad + "  Picture from the book: " + n.img.cap);
+    if (n.w) n.w.forEach(x => out.push(pad + "  In the world (not from the book): " + x.t));
     if (n.backstory) walk(n.backstory, d + 1);
     n.c.forEach(c => walk(c, d + 1));
   })(TREE, 0);

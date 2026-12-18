@@ -6,7 +6,7 @@
 MAPS_DIR is maps (the shelf plus one folder per map). NAME becomes the
 address: https://NAME.<account>.workers.dev  (use the map's slug, e.g. human-scale-development).
 
-Only index.html files are copied, so .ask-key.js (the secret) never goes up and Ask AI
+Only index.html files and each map's img/ pictures are copied, so .ask-key.js (the secret) never goes up and Ask AI
 simply hides itself online. Needs Node (npx) and a Cloudflare login: if `npx wrangler whoami`
 says you're not logged in, the person must run `npx wrangler login` themselves.
 """
@@ -30,7 +30,8 @@ def main():
     pub.mkdir(parents=True)
 
     pages = [p for p in src.rglob("index.html") if ".ask-key" not in p.name]
-    for p in pages:
+    pics = [p for p in src.glob("*/img/*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg")]
+    for p in pages + pics:
         dest = pub / p.relative_to(src)
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(p, dest)
