@@ -304,7 +304,7 @@ def main():
     a = ap.parse_args()
 
     root = HERE.parent.parent
-    client = anthropic.Anthropic(api_key=load_key(root), max_retries=4)
+    client = anthropic.Anthropic(api_key=load_key(root), max_retries=4, timeout=anthropic.Timeout(3600, connect=30))
     ledger = Ledger(root / ".spend.json", a.limit)
     lock = threading.Lock()
 

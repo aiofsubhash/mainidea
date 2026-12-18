@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the shelf page, "Learning tiles": one tile per concept map in a folder.
+"""Write the shelf page, "Main idea": every concept map in a folder as a book on a shelf.
 
     python3 shelf.py MAPS_DIR
 
@@ -101,85 +101,80 @@ def write_shelf(root):
 
 PAGE = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Learning tiles</title>
-<meta name="description" content="Books as zoomable maps of ideas. Start from one central idea and zoom into its fundamentals.">
+<title>Main idea</title>
+<meta name="description" content="Every book wants to give you one main idea. Open it, and zoom in one idea at a time.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f6f1e7;--sheet:#fffdf8;--ink:#22201c;--ink-2:#5b554b;--ink-3:#8c8478;--rule:#e3dacb;--accent:#b4532a;
-  --shadow:0 1px 2px rgba(60,40,10,.06),0 8px 28px rgba(60,40,10,.07);--lift:0 2px 4px rgba(60,40,10,.06),0 18px 44px rgba(60,40,10,.13);
-  --serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--dark:0}
-@media (prefers-color-scheme: dark){:root{--paper:#191714;--sheet:#221f1b;--ink:#ede6da;--ink-2:#b7ad9e;--ink-3:#857c6f;--rule:#36312a;--accent:#e08a5f;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.28);--lift:0 2px 4px rgba(0,0,0,.3),0 18px 44px rgba(0,0,0,.45);--dark:1}}
+  --serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme: dark){:root{--paper:#191714;--sheet:#221f1b;--ink:#ede6da;--ink-2:#b7ad9e;--ink-3:#857c6f;--rule:#36312a;--accent:#e08a5f}}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
 
-/* hero */
-header{padding:72px 0 28px}
-header h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.02em;margin:0}
+/* header */
+header{padding:64px 0 8px}
+header h1{font-family:var(--serif);font-weight:500;font-size:clamp(46px,7vw,80px);line-height:1;letter-spacing:-.02em;margin:0}
 header h1 em{font-style:italic;color:var(--accent)}
-header p{font-family:var(--serif);font-size:clamp(19px,2.2vw,23px);color:var(--ink-2);max-width:38ch;margin:18px 0 0;line-height:1.38}
-.stats{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
-.stats div{display:flex;flex-direction:column}
-.stats b{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1}
-.stats span{font-size:12px;color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+header p{font-family:var(--serif);font-size:clamp(19px,2.2vw,22px);color:var(--ink-2);max-width:40ch;margin:14px 0 0;line-height:1.38}
 
-/* controls */
-.controls{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);padding:14px 0 12px;border-bottom:1px solid transparent}
+/* search + filter */
+.controls{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);padding:18px 0 14px;border-bottom:1px solid transparent}
 .controls.stuck{border-bottom-color:var(--rule)}
 .row{display:flex;gap:10px;align-items:center}
 .search{flex:1;position:relative}
-.search input{width:100%;font:inherit;font-size:16px;background:var(--sheet);color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:12px 44px 12px 42px;outline:none;transition:border-color .15s,box-shadow .15s}
+.search input{width:100%;font:inherit;font-size:16px;background:var(--sheet);color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:12px 16px 12px 42px;outline:none;transition:border-color .15s,box-shadow .15s}
 .search input:focus{border-color:var(--ink-3);box-shadow:0 0 0 4px color-mix(in srgb,var(--ink) 6%,transparent)}
 .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--ink-3)}
-.search kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:500 12px var(--sans);color:var(--ink-3);border:1px solid var(--rule);border-radius:6px;padding:1px 7px}
-.surprise{border:1px solid var(--rule);background:var(--sheet);border-radius:12px;padding:12px 16px;font-size:14px;font-weight:500;white-space:nowrap;transition:border-color .15s}
-.surprise:hover{border-color:var(--ink-3)}
-.chips{display:flex;gap:6px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-.chips::-webkit-scrollbar{display:none}
+.filter{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);background:var(--sheet);border-radius:12px;padding:12px 16px;font-size:14px;font-weight:500;white-space:nowrap;transition:border-color .15s}
+.filter:hover{border-color:var(--ink-3)}
+.filter.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.filter i{width:8px;height:8px;border-radius:50%;background:var(--c,transparent);display:none}
+.filter.set i{display:block}
+.chips{display:none;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips.open{display:flex}
 .chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--rule);background:transparent;border-radius:999px;padding:6px 12px;font-size:13px;color:var(--ink-2);white-space:nowrap;transition:all .15s}
 .chip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
-.chip small{color:var(--ink-3);font-size:12px}
 .chip:hover{border-color:var(--ink-3);color:var(--ink)}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.chip.on small{color:color-mix(in srgb,var(--paper) 65%,transparent)}
 
-/* sections + grid */
-main{padding:18px 0 120px}
-section{margin-top:44px}
-section h2{display:flex;align-items:baseline;gap:12px;font-family:var(--serif);font-weight:500;font-size:28px;margin:0 0 18px;letter-spacing:-.01em}
-section h2 i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-3px)}
-section h2 small{font:500 12px var(--sans);color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+/* shelves */
+main{padding:8px 0 100px}
+section{margin-top:40px}
+section h2{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:-.01em;margin:0 0 4px}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:212px;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 28px 26px;margin:0 -28px;scrollbar-width:none;scroll-padding:0 28px}
+.shelf::-webkit-scrollbar{display:none}
+.filtered .shelf{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));grid-auto-columns:auto;overflow:visible;row-gap:44px}
 
-/* tile */
-.tile{position:relative;display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);padding:22px 22px 18px;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s;animation:in .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 18ms)}
+/* a book */
+.book{scroll-snap-align:start;display:flex;flex-direction:column;animation:in .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 15ms)}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
-.tile::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
-.tile:hover,.tile:focus-visible{transform:translateY(-3px);box-shadow:var(--lift);border-color:color-mix(in srgb,var(--c) 45%,var(--rule));outline:none}
-.tile .kind{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
-.tile h3{font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.08;letter-spacing:-.01em;margin:8px 0 4px;text-wrap:balance}
-.tile .by{font-size:13px;color:var(--ink-3)}
-.tile .root{position:relative;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.3;color:var(--ink);margin:18px 0 0;padding-left:14px;text-wrap:pretty}
-.tile .root::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:2px;border-radius:2px;background:var(--c);opacity:.7}
-.tile .rl{font-size:14px;color:var(--ink-2);margin:8px 0 0 14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tile .parts{list-style:none;margin:18px 0 0;padding:14px 0 0;border-top:1px dashed var(--rule);display:grid;gap:7px}
-.tile .parts li{transition:color .2s}
-.tile:hover .parts li{color:var(--ink)}
-.tile .parts li{display:flex;gap:9px;align-items:baseline;font-size:13.5px;line-height:1.35;color:var(--ink-2)}
-.tile .parts li b{flex:none;width:7px;height:7px;border-radius:50%;background:var(--l);transform:translateY(-1px)}
-.tile .parts li.j{color:var(--ink);font-weight:500}
-.tile .parts li.j b{border-radius:2px;transform:translateY(-1px) rotate(45deg)}
-.tile .foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink-3)}
-.tile .foot .meter{flex:1;height:3px;border-radius:2px;background:var(--rule);overflow:hidden}
-.tile .foot .meter i{display:block;height:100%;width:var(--p);background:var(--c)}
-.tile .foot .go{color:var(--ink-2);font-weight:500;opacity:0;transform:translateX(-4px);transition:all .2s}
-.tile:hover .go{opacity:1;transform:none}
-@media (hover:none){.tile .go{opacity:1;transform:none}}
+.cover{position:relative;aspect-ratio:2/3;border-radius:3px 8px 8px 3px;overflow:hidden;padding:22px 18px 18px 24px;display:flex;flex-direction:column;color:#fff;
+  background:radial-gradient(120% 80% at var(--gx) 0%,rgba(255,255,255,.22),transparent 60%),linear-gradient(160deg,var(--c),var(--c2));
+  box-shadow:0 1px 1px rgba(0,0,0,.08),0 10px 22px -6px rgba(40,25,5,.35),0 24px 40px -18px rgba(40,25,5,.4);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.cover::before{content:"";position:absolute;inset:0 auto 0 0;width:9px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.18) 55%,rgba(0,0,0,.08))}
+.cover::after{content:"";position:absolute;inset:0;background:var(--mark);opacity:.16;pointer-events:none}
+.book:hover .cover,.book:focus-visible .cover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 1px 1px rgba(0,0,0,.08),0 18px 30px -8px rgba(40,25,5,.42),0 34px 54px -20px rgba(40,25,5,.45)}
+.book:focus-visible{outline:none}
+.cover h3{position:relative;z-index:1;font-family:var(--serif);font-weight:600;font-size:var(--fs);line-height:1.06;letter-spacing:-.01em;margin:0;text-wrap:balance;text-shadow:0 1px 12px rgba(0,0,0,.12)}
+.cover .au em{display:block;font-style:normal;font-weight:500;letter-spacing:.04em;opacity:.75;margin-top:3px}
+.cover .au{position:relative;z-index:1;margin-top:auto;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;opacity:.92}
+.cover .meter{position:absolute;left:9px;right:0;bottom:0;height:4px;background:rgba(0,0,0,.18)}
+.cover .meter i{display:block;height:100%;width:var(--p);background:rgba(255,255,255,.85)}
+.meta{padding:4px 2px 0}
+.meta .t{font-weight:600;font-size:15px;line-height:1.3}
+.meta .a{font-size:13px;color:var(--ink-3);margin-top:1px}
+.mi{margin-top:12px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.28;color:var(--ink);text-wrap:pretty}
+.mi small{display:block;font:600 10.5px var(--sans);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.parts{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:5px}
+.parts li{display:flex;gap:8px;align-items:baseline;font-size:13px;line-height:1.35;color:var(--ink-2)}
+.parts li b{flex:none;width:6px;height:6px;border-radius:50%;background:var(--l);transform:translateY(-1px)}
+.parts li.more{color:var(--ink-3)}
+.parts li.more b{background:none;border:1px solid var(--ink-3)}
 
 /* search results */
 #results{display:none}
@@ -199,27 +194,28 @@ section h2 small{font:500 12px var(--sans);color:var(--ink-3);letter-spacing:.06
 
 footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--ink-3);font-size:13px}
 footer p{max-width:62ch;margin:0}
+footer a{text-decoration:underline;text-underline-offset:2px}
 @media (max-width:640px){
-  .wrap{padding:0 16px} header{padding:44px 0 18px} .stats{gap:20px} .stats b{font-size:24px}
-  .surprise span{display:none} .search kbd{display:none}
-  .grid{grid-template-columns:1fr} .tile{min-height:0}
-  section h2{font-size:24px}
+  .wrap{padding:0 18px} header{padding:40px 0 4px}
+  .shelf{grid-auto-columns:188px;gap:20px;padding:14px 18px 22px;margin:0 -18px;scroll-padding:0 18px}
+  .filtered .shelf{grid-template-columns:repeat(2,1fr);gap:28px 16px}
+  .filter span{display:none}
+  section h2{font-size:23px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head>
 <body>
 <div class="wrap">
 <header>
-  <h1>Learning <em>tiles</em></h1>
-  <p>Every book here is one idea. Open a tile and zoom in, one idea at a time, down to its fundamentals.</p>
-  <div class="stats" id="stats"></div>
+  <h1>Main <em>idea</em></h1>
+  <p>Every book wants to give you one main idea. Open one and zoom in, one idea at a time, down to its fundamentals.</p>
 </header>
 </div>
 <div class="controls" id="controls"><div class="wrap">
   <div class="row">
     <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Search every idea in every book" autocomplete="off" aria-label="Search ideas"><kbd>/</kbd></label>
-    <button class="surprise" id="surprise" title="Open a random idea">&#x2726; <span>Surprise me</span></button>
+      <input id="q" type="search" placeholder="Search every idea in every book" autocomplete="off" aria-label="Search ideas"></label>
+    <button class="filter" id="filter" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><i></i><span id="flabel">Filter</span></button>
   </div>
   <div class="chips" id="chips"></div>
 </div></div>
@@ -228,82 +224,95 @@ footer p{max-width:62ch;margin:0}
   <div id="shelf"></div>
   <div id="results"></div>
 </main>
-<footer><p>Each map is built by reading the whole source. Every quote is checked word for word against the text; everything else is a plain-language retelling. Your progress is kept in this browser only.</p></footer>
+<footer><p>Each map is made by reading the whole book. Quotes are checked word for word against the text; everything else is a plain-language retelling. Your reading progress stays in this browser. <a href="https://github.com/subhash-kashyap/mainidea">Add a book</a>.</p></footer>
 </div>
 <script>
 const MAPS = /*__MAPS__*/[];
 const THEMES = /*__THEMES__*/[];
 const dark = matchMedia("(prefers-color-scheme: dark)").matches;
-const colour = name => { const t = THEMES.find(x => x[0] === name) || THEMES[THEMES.length - 1]; return dark ? t[2] : t[1]; };
+const theme_ = name => THEMES.find(x => x[0] === name) || THEMES[THEMES.length - 1];
+const colour = name => dark ? theme_(name)[2] : theme_(name)[1];
 const LINES = dark ? ["#e8875a","#6aa7d6","#b391d1","#66c2b9","#e07e9c"] : ["#c0582c","#2f6f9f","#7a4f9a","#2f8a83","#b5476b"];
-const JOIN = dark ? "#d9b04a" : "#b38a1e";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fmt = n => n.toLocaleString("en");
 const $ = s => document.querySelector(s);
+const hash = s => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; };
 
 function opened(m) {
   try { return Object.keys(JSON.parse(localStorage.getItem("concept-branch-" + m.s)) || {}).length; } catch (e) { return 0; }
 }
 
-/* stats */
-const total = MAPS.reduce((a, m) => a + m.n, 0);
-const authors = new Set(MAPS.map(m => m.a)).size;
-const read = MAPS.reduce((a, m) => a + Math.min(opened(m), m.n), 0);
-$("#stats").innerHTML = [[MAPS.length, MAPS.length === 1 ? "tile" : "tiles"], [fmt(total), "ideas"], [authors, "authors"]]
-  .concat(read ? [[fmt(read), "ideas opened"]] : [])
-  .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
-
-/* themes present, in list order */
-const present = THEMES.map(t => t[0]).filter(t => MAPS.some(m => m.th[0] === t));
-let theme = new URLSearchParams(location.search).get("theme") || "";
-function chips() {
-  $("#chips").innerHTML = `<button class="chip ${theme ? "" : "on"}" data-t="">All <small>${MAPS.length}</small></button>` +
-    present.map(t => `<button class="chip ${theme === t ? "on" : ""}" data-t="${esc(t)}" style="--c:${colour(t)}"><i></i>${esc(t)} <small>${MAPS.filter(m => m.th.includes(t)).length}</small></button>`).join("");
+/* each cover gets its own look from its title: a shade of its theme colour and one of a few quiet marks */
+const MARKS = [
+  "radial-gradient(circle at 78% 72%,transparent 0 34%,#fff 34% 35%,transparent 35% 46%,#fff 46% 47%,transparent 47%)",
+  "repeating-linear-gradient(135deg,#fff 0 1px,transparent 1px 14px)",
+  "linear-gradient(#fff,#fff) 24px 62%/calc(100% - 48px) 1px no-repeat,linear-gradient(#fff,#fff) 24px 64.5%/40% 1px no-repeat",
+  "radial-gradient(circle at 100% 100%,#fff 0 30%,transparent 30.5%)",
+  "repeating-radial-gradient(circle at 0 100%,transparent 0 18px,#fff 18px 19px)",
+  "linear-gradient(90deg,transparent 0 62%,#fff 62% 63%,transparent 63%)",
+];
+function shade(hex, amt) {
+  const n = parseInt(hex.slice(1), 16), f = v => Math.max(0, Math.min(255, Math.round(v + amt * 255)));
+  return "#" + [f(n >> 16), f(n >> 8 & 255), f(n & 255)].map(v => v.toString(16).padStart(2, "0")).join("");
 }
-$("#chips").addEventListener("click", e => {
-  const b = e.target.closest(".chip"); if (!b) return;
-  theme = b.dataset.t; chips(); shelf();
-  history.replaceState(null, "", theme ? "?theme=" + encodeURIComponent(theme) : location.pathname);
-  if ($("#q").value) { $("#q").value = ""; search(); }
-});
 
-const KINDS = { book: "Book", paper: "Paper", article: "Essay", talk: "Talk", notes: "Notes", several: "Several sources" };
-const label = m => { const here = theme || m.th[0], other = m.th.find(t => t !== here); return (KINDS[m.k] || "Book") + (other ? ", also " + other : ""); };
-function tile(m, i) {
-  const c = colour(m.th[0]), o = Math.min(opened(m), m.n), p = Math.round(100 * o / m.n);
-  let li = 0;
-  const parts = m.p.map(([t, j]) => `<li class="${j ? "j" : ""}" style="--l:${j ? JOIN : LINES[li++ % 5]}"><b></b>${esc(t)}</li>`).join("");
-  return `<a class="tile" href="${m.s}/" style="--c:${c};--i:${i}">
-    <span class="kind">${esc(label(m))}</span>
-    <h3>${esc(m.t)}</h3>
-    <span class="by">${esc(m.a)}${m.y ? ", " + esc(m.y) : ""}</span>
-    <p class="root">${esc(m.r)}</p>
-    ${m.rl ? `<p class="rl">${esc(m.rl)}</p>` : ""}
-    <ul class="parts" aria-label="Fundamentals">${parts}</ul>
-    <div class="foot"><span>${fmt(m.n)} ideas, ${m.d} deep</span>${o ? `<span class="meter" title="${o} of ${m.n} opened" style="--p:${p}%"><i></i></span><span>${p}%</span>` : `<span style="flex:1"></span>`}<span class="go">Open &rarr;</span></div>
+let theme = new URLSearchParams(location.search).get("theme") || "";
+const present = THEMES.map(t => t[0]).filter(t => MAPS.some(m => m.th[0] === t));
+
+function book(m, i) {
+  const h = hash(m.s), base = theme_(m.th[0])[1], c = shade(base, ((h % 7) - 3) * 0.025), c2 = shade(base, -0.16 - (h >> 3) % 5 * 0.02);
+  const o = Math.min(opened(m), m.n), p = Math.round(100 * o / m.n);
+  const len = m.t.length, fs = len > 60 ? 19 : len > 40 ? 22 : len > 24 ? 25 : 29;
+  const parts = m.p.filter(x => !x[1]), shown = parts.slice(0, 3), rest = m.p.length - shown.length;
+  return `<a class="book" href="${m.s}/" style="--c:${colour(m.th[0])};--i:${i}" aria-label="${esc(m.t)} by ${esc(m.a)}">
+    <div class="cover" style="filter:hue-rotate(${(h % 9 - 4) * 6}deg);--c:${c};--c2:${c2};--gx:${20 + h % 60}%;--mark:${MARKS[h % MARKS.length]};--fs:${fs}px">
+      <h3>${esc(m.t)}</h3><span class="au">${esc(m.a)}${m.y ? `<em>${esc(m.y)}</em>` : ""}</span>
+      ${o ? `<span class="meter" title="${o} of ${m.n} ideas opened" style="--p:${p}%"><i></i></span>` : ""}
+    </div>
+    <div class="meta">
+      <p class="mi"><small>Main idea</small>${esc(m.r)}</p>
+      <ul class="parts">${shown.map(([t], k) => `<li style="--l:${LINES[k % 5]}"><b></b>${esc(t)}</li>`).join("")}${rest > 0 ? `<li class="more"><b></b>+${rest} more</li>` : ""}</ul>
+    </div>
   </a>`;
 }
 
 function shelf() {
-  const list = MAPS.filter(m => !theme || m.th.includes(theme));
+  document.body.classList.toggle("filtered", !!theme);
   const groups = theme ? [theme] : present;
   let i = 0;
   $("#shelf").innerHTML = groups.map(t => {
-    const ms = list.filter(m => theme ? true : m.th[0] === t).sort((a, b) => a.t.localeCompare(b.t));
+    const ms = MAPS.filter(m => theme ? m.th.includes(t) : m.th[0] === t).sort((a, b) => a.t.localeCompare(b.t));
     if (!ms.length) return "";
-    return `<section style="--c:${colour(t)}"><h2><i></i>${esc(t)} <small>${ms.length} ${ms.length === 1 ? "tile" : "tiles"}</small></h2>
-      <div class="grid">${ms.map(m => tile(m, i++)).join("")}</div></section>`;
+    return `<section><h2>${esc(t)}</h2><div class="shelf">${ms.map(m => book(m, i++)).join("")}</div></section>`;
   }).join("");
 }
 
+/* filter: the categories stay tucked away until asked for */
+function chips() {
+  $("#chips").innerHTML = `<button class="chip ${theme ? "" : "on"}" data-t="">All</button>` +
+    present.map(t => `<button class="chip ${theme === t ? "on" : ""}" data-t="${esc(t)}" style="--c:${colour(t)}"><i></i>${esc(t)}</button>`).join("");
+  const f = $("#filter");
+  f.classList.toggle("set", !!theme); f.style.setProperty("--c", theme ? colour(theme) : "transparent");
+  $("#flabel").textContent = theme || "Filter";
+}
+$("#filter").addEventListener("click", () => {
+  const open = $("#chips").classList.toggle("open");
+  $("#filter").classList.toggle("on", open); $("#filter").setAttribute("aria-expanded", open);
+});
+$("#chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  theme = b.dataset.t; chips(); shelf();
+  $("#chips").classList.remove("open"); $("#filter").classList.remove("on"); $("#filter").setAttribute("aria-expanded", false);
+  history.replaceState(null, "", theme ? "?theme=" + encodeURIComponent(theme) : location.pathname);
+  if ($("#q").value) { $("#q").value = ""; search(); }
+});
+
 /* search every idea */
-const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 /* every idea's title and line live in search.json, fetched the first time someone searches,
    so the shelf itself stays small however many books there are */
-let INDEX = MAPS.map(m => ({ m, id: "", t: m.t, l: m.a, d: -1, h: norm(m.t + " " + m.a), ht: norm(m.t) })), IDS = null, loading = null;
+let INDEX = MAPS.map(m => ({ m, id: "", t: m.t, l: m.a, d: -1, h: norm(m.t + " " + m.a), ht: norm(m.t) })), loading = null;
 function loadIndex() {
   return loading || (loading = fetch("search.json").then(r => r.json()).then(all => {
-    IDS = all;
     INDEX = INDEX.concat(MAPS.flatMap(m => (all[m.s] || []).map(([id, t, l, d]) => ({ m, id, t, l, d, h: norm(t + " " + l), ht: norm(t) }))));
     if ($("#q").value.trim()) search();
   }).catch(() => {}));
@@ -323,7 +332,7 @@ function search() {
   hits.forEach(h => { if (!by.has(h.m)) by.set(h.m, []); by.get(h.m).push(h); });
   $("#results").innerHTML = `<p style="color:var(--ink-3);font-size:14px;margin:8px 0 0">${hits.length} ${hits.length === 1 ? "idea" : "ideas"} in ${by.size} ${by.size === 1 ? "book" : "books"}</p>` +
     [...by].slice(0, 30).map(([m, hs]) => `<div class="res-book" style="--c:${colour(m.th[0])}"><h3><i></i><a href="${m.s}/">${esc(m.t)}</a> <small>${esc(m.a)}</small></h3>` +
-      hs.slice(0, 6).map(h => `<a class="hit" href="${m.s}/${h.id ? "#" + h.id : ""}"><b>${mark(h.t, words)}</b>${h.l ? `<span>${mark(h.l, words)}</span>` : ""}<div class="lvl">${h.d < 0 ? "The whole book" : h.d === 0 ? "Central idea" : "Level " + h.d}</div></a>`).join("") +
+      hs.slice(0, 6).map(h => `<a class="hit" href="${m.s}/${h.id ? "#" + h.id : ""}"><b>${mark(h.t, words)}</b>${h.l ? `<span>${mark(h.l, words)}</span>` : ""}<div class="lvl">${h.d < 0 ? "The whole book" : h.d === 0 ? "Main idea" : "Level " + h.d}</div></a>`).join("") +
       (hs.length > 6 ? `<p style="color:var(--ink-3);font-size:13px;margin:4px 0 0">and ${hs.length - 6} more in this book</p>` : "") + `</div>`).join("");
 }
 let timer;
@@ -331,12 +340,6 @@ $("#q").addEventListener("input", () => { loadIndex(); clearTimeout(timer); time
 addEventListener("keydown", e => {
   if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); }
   if (e.key === "Escape" && document.activeElement === $("#q")) { $("#q").value = ""; search(); $("#q").blur(); }
-});
-$("#surprise").addEventListener("click", () => {
-  const pool = MAPS.filter(m => !theme || m.th.includes(theme)); if (!pool.length) return;
-  const m = pool[Math.floor(Math.random() * pool.length)];
-  loadIndex().then(() => { const xs = (IDS && IDS[m.s]) || []; const x = xs[1 + Math.floor(Math.random() * Math.max(xs.length - 1, 0))] || xs[0];
-    location.href = m.s + "/" + (x ? "#" + x[0] : ""); });
 });
 const ctl = $("#controls");
 new IntersectionObserver(([e]) => ctl.classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1], rootMargin: "-1px 0px 0px 0px" }).observe(ctl);
