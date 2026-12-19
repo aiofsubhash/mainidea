@@ -42,7 +42,13 @@
       "l": "Even when we know we're unhappy, worry about bills and the unknown keeps us at the same desk.",
       "b": "When his best friend Mike died in a car crash, Frank thought of quitting. Mike always said life was too short to do work you don't care about. Frank worried about the mortgage and whether he could find anything else, and was back at his desk the day after the funeral.",
       "q": "you have to find something you care about enough to build your life around it.",
-      "p": "section 9"
+      "p": "section 9",
+      "w": [
+       {
+        "t": "Economists William Samuelson and Richard Zeckhauser showed that people pick whatever option is framed as the current one far more often than chance would predict. Sticking with the familiar feels safer even when something else would serve them better.",
+        "label": "Status quo bias study (1988)"
+       }
+      ]
      },
      {
       "t": "Wrong doors open the way",
@@ -50,7 +56,13 @@
       "b": "Frank had no idea what he was looking for when he followed two workers through seven white doors. Diane didn't throw him out. She believes chance meetings happen for a reason, and the rest of his journey grows from that one accident.",
       "q": "And you know, I believe in the importance of wrong doors, of serendipity.",
       "p": "section 7",
-      "e": "Taking a different route home and stumbling on a class or a shop that changes what you do next."
+      "e": "Taking a different route home and stumbling on a class or a shop that changes what you do next.",
+      "w": [
+       {
+        "t": "After dropping out of Reed College, Steve Jobs sat in on a calligraphy class out of pure curiosity. He later said it shaped the multiple typefaces and careful spacing of the first Macintosh.",
+        "label": "Steve Jobs, Stanford commencement (2005)"
+       }
+      ]
      },
      {
       "t": "Say it out loud",
@@ -64,7 +76,13 @@
       "l": "People at Cirque keep reinventing themselves, because they believe they can always choose something else.",
       "b": "Martin, an acrobat on crutches, says that if he stops being happy he'll simply do something else. Lars left Hollywood at 28, sent in a tape of himself surfing and break-dancing, taught himself the German wheel at night, and became a designer. Claudia tried ballet, skating and sculpture before finding makeup.",
       "q": "You are never trapped in life. When you realize that, you find you're free to accomplish incredible things!",
-      "p": "section 10"
+      "p": "section 10",
+      "w": [
+       {
+        "t": "Julia Child enrolled at Le Cordon Bleu in Paris in her late thirties, with no culinary background, after a career in government work. She went on to co-write Mastering the Art of French Cooking and became a television star.",
+        "label": "Julia Child's career change"
+       }
+      ]
      },
      {
       "t": "Rekindling is a choice you keep making",
@@ -101,7 +119,13 @@
       "l": "Nobody remembers how often you missed, so the more swings you take, the more hits you get.",
       "b": "Martin made the cut by doing the craziest version of every move he was asked for. Frank realizes he once did the same, signing unknown players and pitching odd ad ideas, before worry about mistakes made him stop swinging.",
       "q": "But in life, no one cares how many times you strike out; all that matters is your home runs.",
-      "p": "section 10"
+      "p": "section 10",
+      "w": [
+       {
+        "t": "In this ad Michael Jordan lists the thousands of shots he missed and the game-winners he failed to make, and ends with the point that this is why he succeeds.",
+        "label": "Nike \"Failure\" commercial (1997)"
+       }
+      ]
      },
      {
       "t": "Mistakes are how you learn",
@@ -121,7 +145,13 @@
         "l": "On the German wheel, the first skill is falling safely, and everything else builds on it.",
         "b": "When Frank rolls the wheel into a concrete wall, Lars claps. A beginner's time on the wheel is mostly crashes. The rule is to stay inside the wheel and never let go, so hands and feet aren't crushed.",
         "q": "If you don't learn how to crash correctly, you're not going to learn anything else about the German wheel.",
-        "p": "section 10"
+        "p": "section 10",
+        "w": [
+         {
+          "t": "Judo students learn ukemi, the art of falling safely, before they learn throws. Being thrown stops being dangerous, and that frees them to practice hard.",
+          "label": "Judo breakfalls (ukemi)"
+         }
+        ]
        },
        {
         "t": "Once failure is safe, it becomes play",
@@ -129,7 +159,23 @@
         "k": "join",
         "b": "Safe practice and safe crashing together remove the dread of screwing up. Freed of it, Frank starts testing what each lean of his body does to the wheel, which is how real learning begins.",
         "q": "And I quit being afraid of screwing up. That's when it becomes fun!",
-        "p": "section 10"
+        "p": "section 10",
+        "w": [
+         {
+          "t": "Google's study of its own teams found that psychological safety, meaning members feel safe to take risks and admit mistakes, was the strongest predictor of team effectiveness.",
+          "label": "Google Project Aristotle (2015)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "3M chemist Spencer Silver made an adhesive that was too weak for its intended purpose. Years later his colleague Art Fry used it to keep bookmarks in his hymnal, and that became the Post-it Note.",
+        "label": "3M Post-it Note"
+       },
+       {
+        "t": "James Dyson built thousands of prototypes of his bagless vacuum over roughly five years, with each failed version teaching him what to change next.",
+        "label": "Dyson cyclone vacuum"
        }
       ]
      },
@@ -138,7 +184,13 @@
       "l": "Courage isn't recklessness: good risks serve a vision and are taken with control.",
       "b": "Coach Igor reminds Frank that Cirque is a costly business where one flop does real damage, so you must take the risks that fulfil the vision. Murray, the man who burns on stage every night, controls every detail of fuel, clothing and timing, and says a big gamble is for fools.",
       "q": "I'll take a little risk with fire, but not a big one. Only a fool does that.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Before climbing El Capitan without ropes, Alex Honnold spent years rehearsing the route on ropes and memorizing every move. The risk was extreme, but it was deliberate and prepared.",
+        "label": "Alex Honnold's Free Solo climb (2017)"
+       }
+      ]
      },
      {
       "t": "Comfort is the real danger",
@@ -146,7 +198,17 @@
       "k": "join",
       "b": "Courage over talent, fearing success, swinging often, learning by mistakes and picking smart risks all point one way: deliberately stay a little scared. Maurice, artistic director of the touring show Saltimbanco, welcomes the pressure of a tough Paris audience. The clown Philippe says he never regrets his failures, only what he passed up out of fear.",
       "q": "The greatest danger is not failing but getting comfortable, of reaching a certain altitude and putting the show on autopilot.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Kodak engineer Steve Sasson built a digital camera in 1975, but the company stayed comfortable with its profitable film business. It filed for bankruptcy in 2012.",
+        "label": "Kodak and the digital camera"
+       },
+       {
+        "t": "Blockbuster passed on a chance to buy Netflix in 2000 while its store rental model was still making money. Netflix later replaced it.",
+        "label": "Blockbuster and Netflix (2000)"
+       }
+      ]
      }
     ]
    },
@@ -159,14 +221,26 @@
       "l": "Behind every daring leap is a person quietly making sure it is safe.",
       "b": "In the bungee act, six riggers, one per performer, constantly adjust the safety lines so the artists can forget about them and just fly. Frank has to put his life in the harness before he can somersault.",
       "q": "I had learned the art of trusting my coach, my rigger, and myself.",
-      "p": "section 9"
+      "p": "section 9",
+      "w": [
+       {
+        "t": "When an oxygen tank exploded on the way to the Moon, the astronauts survived because ground teams in Houston worked around the clock to plan power, air and the return trajectory.",
+        "label": "Apollo 13 mission control (1970)"
+       }
+      ]
      },
      {
       "t": "Never blame the artist",
       "l": "Cirque's riggers treat every accident as their own fault, because blaming others makes you sloppy.",
       "b": "René, the head rigger, says accidents are usually human error, like an unlocked harness. He still counts them as his team's failure: the design wasn't simple enough, or the training wasn't good enough. Acrobats aren't technicians, so equipment must be easy and consistent to use.",
       "q": "We cannot afford to blame the artist. It is too easy, and it would make us sloppy, knowing we can blame someone else.",
-      "p": "section 9"
+      "p": "section 9",
+      "w": [
+       {
+        "t": "NASA's Aviation Safety Reporting System lets pilots and controllers report errors confidentially and without punishment. The goal is to fix the system rather than blame individuals, and it has long been credited with improving aviation safety.",
+        "label": "Aviation Safety Reporting System (1976)"
+       }
+      ]
      },
      {
       "t": "Trust your gut beyond the checklist",
@@ -177,14 +251,26 @@
         "l": "A tight routine for finding problems stops people from fixing the wrong thing.",
         "b": "Backstage at KÀ, the stage lifts failed minutes before showtime. The crew ran their checklist and found a computer glitch in a couple of minutes. Months earlier they would have tried to fix the whole hydraulic system.",
         "q": "The trick is, not trying to solve the problem before you've figured out what it is.",
-        "p": "section 7"
+        "p": "section 7",
+        "w": [
+         {
+          "t": "The World Health Organization introduced a short checklist covering steps like confirming the patient, the procedure and the site. A study led by Atul Gawande found that complications and deaths fell after hospitals adopted it.",
+          "label": "WHO Surgical Safety Checklist (2008)"
+         }
+        ]
        },
        {
         "t": "Instinct catches the rest",
         "l": "An expert's senses can pick up danger that no inspection rule would.",
         "b": "During a rehearsal René heard a tiny click from a mechanical bird flying sixty feet up. Nobody else heard it. He stopped everything, and a pulley turned out to be falling apart. He also had the authority to stop the show without asking.",
         "q": "Diagnosing that was not engineering. That was instinct.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Psychologist Gary Klein describes a fire lieutenant who ordered his crew out of a house on a vague bad feeling, just before the floor collapsed. The fire was burning in the basement beneath them, and his trained senses had picked up the unusual heat and quiet.",
+          "label": "Gary Klein, Sources of Power (1998)"
+         }
+        ]
        },
        {
         "t": "Routine dulls the senses",
@@ -192,7 +278,13 @@
         "k": "join",
         "b": "The checklist and the gut work together, but both need someone paying attention. Frank recalls ignoring his inner voice while pushing a young basketball client toward a paid TV game instead of a kids' camp. The client saw through it and left for a rival agency.",
         "q": "When we fall into a routine, we're no longer bringing all our senses, our intuition, our complete attention to what we do.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "The Joint Commission warned US hospitals about alarm fatigue: staff hear so many routine monitor beeps that they tune them out and miss real emergencies.",
+          "label": "Joint Commission alarm fatigue alert (2013)"
+         }
+        ]
        }
       ]
      },
@@ -209,7 +301,13 @@
       "l": "Giving up control for a while, sight and speech included, can teach you to listen.",
       "b": "Frank, who is claustrophobic, has his head covered in plaster for a cast. After a flash of panic he stops fighting it, steadies his breath and notices smells, music and old memories. He realizes how much he talks just to fill silence, and wonders whether he has gone deaf to what clients really feel.",
       "q": "It made me wonder, how often did I speak just to fill an empty moment, rather than allowing my unvoiced ideas to really take shape?",
-      "p": "section 10"
+      "p": "section 10",
+      "w": [
+       {
+        "t": "Visitors walk through completely dark rooms guided by blind hosts. They have to rely on hearing, touch and trust, and many say they come out paying closer attention.",
+        "label": "Dialogue in the Dark exhibition"
+       }
+      ]
      },
      {
       "t": "Trust turns a stranger into a hero",
@@ -232,7 +330,13 @@
       "l": "A looming deadline turns scattered ideas into a finished act.",
       "b": "Bernard, one of Cirque's first coaches, admits he doesn't know where ideas come from. One came to him at four in the morning from a Brazilian band. A deadline is what makes such sparks into something usable. Frank wonders whether his agency loses clients because it moves too slowly.",
       "q": "If you have two days to design a transition from a trapeze act to a trampoline, you will think of something!",
-      "p": "section 9"
+      "p": "section 9",
+      "w": [
+       {
+        "t": "President Kennedy committed the United States to landing a man on the Moon before the decade was out. The fixed date pulled a sprawling space program toward one concrete goal, met in 1969.",
+        "label": "Kennedy's Moon speech (1961)"
+       }
+      ]
      },
      {
       "t": "No compromise forces invention",
@@ -260,7 +364,13 @@
         "k": "join",
         "b": "Standing on the wire grid, René pulls four wires inward to show it: safe, artistic, built into the act, and unnoticed. The square they leave is tiny, so old solutions don't fit and invention is forced. The boat in the sky is what fits through.",
         "q": "This gives you a much smaller target, so you have to find new ways to satisfy all four.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Engineers had to make a square carbon dioxide filter fit a round socket using only items aboard the spacecraft, such as plastic bags, cardboard and duct tape. The tight constraints left room for very few workable answers.",
+          "label": "Apollo 13 CO2 scrubber fix (1970)"
+         }
+        ]
        }
       ]
      },
@@ -269,14 +379,26 @@
       "l": "A concrete problem gives creativity something to push against, while total freedom can leave you stuck.",
       "b": "Wally makes costumes. For \"O\" the costumes get dunked in chlorinated water twice a night, so his team invented new fabrics and dyes that look like seal skin. For Varekai he had to make spiky sleeves that still let an acrobat move, and the answer came to him in bed. He cites Buckminster Fuller: if the solution isn't beautiful, you missed something.",
       "q": "The worst thing someone can do to me is give me a blank white page and say, 'Create something.'",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Dr. Seuss wrote Green Eggs and Ham after publisher Bennett Cerf bet him he couldn't write a book using only 50 different words.",
+        "label": "Green Eggs and Ham (1960)"
+       }
+      ]
      },
      {
       "t": "Imagination needs discipline",
       "l": "Wild ideas only stand up when backed by hard work, knowledge and craft.",
       "b": "Igor points to the fantastic headquarters building: it took imagination, but without physics, good materials and careful building it would fall down. Wally adds that if you wait for your muse, you wait all day.",
       "q": "Everybody is creative, and everybody is talented. I just don't think everybody is disciplined.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "The Wright brothers' dream of flight only worked after they built their own wind tunnel and tested hundreds of wing shapes to correct the flawed published data.",
+        "label": "Wright brothers' wind tunnel (1901)"
+       }
+      ]
      },
      {
       "t": "Red tape deadens the magic",
@@ -289,7 +411,13 @@
       "t": "Good limits sharpen, bad ones smother",
       "l": "Limits that set a goal or a deadline spark ideas, while limits that only add permission and paperwork stifle them.",
       "k": "join",
-      "b": "Deadlines, no-compromise standards and concrete problems all narrow the target and point the mind at what it can do. Discipline makes the result sound. Red tape narrows nothing useful; it just makes people think about what's forbidden. The skill is telling the two kinds apart."
+      "b": "Deadlines, no-compromise standards and concrete problems all narrow the target and point the mind at what it can do. Discipline makes the result sound. Red tape narrows nothing useful; it just makes people think about what's forbidden. The skill is telling the two kinds apart.",
+      "w": [
+       {
+        "t": "Twitter's original 140-character limit forced users to be concise and helped create a distinct, punchy style of writing.",
+        "label": "Twitter's 140-character limit"
+       }
+      ]
      }
     ]
    },
@@ -304,21 +432,43 @@
       "l": "Ideas improve by being argued over and combined until nobody can say whose they were.",
       "b": "Cirque's founders argued about everything, from costumes to lighting. Diane says real creativity needs collaboration and even conflict, which is only possible when people get along well enough to speak freely.",
       "q": "Our first idea was almost never our last.",
-      "p": "section 9"
+      "p": "section 9",
+      "w": [
+       {
+        "t": "Pixar's directors show unfinished films to a group of peers who pick them apart candidly. Ed Catmull describes how stories get reshaped through these sessions until they work.",
+        "label": "Pixar Braintrust"
+       }
+      ]
      },
      {
       "t": "Cross-pollinate from everywhere",
       "l": "Borrowing from painting, film, music, travel and street performers keeps the work fresh.",
       "b": "The touring shows run workshops with jugglers, mimes and dance groups in each city. A French group of urban climbers, Les Yamakazi, shaped the leaping act in KÀ. The costume designer for \"O\" went to Venice to watch water. Frank notices how cut off he has become from interests outside his field.",
       "q": "It just goes to show, you never know where such a chance encounter will lead!",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Picasso drew on African and Iberian sculpture for Les Demoiselles d'Avignon, a painting that helped launch Cubism.",
+        "label": "Les Demoiselles d'Avignon (1907)"
+       },
+       {
+        "t": "Swiss engineer George de Mestral got the idea for Velcro after noticing how burrs clung to his dog's fur on a walk.",
+        "label": "Velcro"
+       }
+      ]
      },
      {
       "t": "Mix different people on purpose",
       "l": "Pairing people with different backgrounds and personalities produces more original work.",
       "b": "Staff come from over forty countries. Wally's teammate Tai sees problems he misses. Lars says that, unlike Hollywood, good ideas at Cirque rise regardless of seniority or office politics, and his tape reached the top in ten days.",
       "q": "Cirque purposely teams up people from different backgrounds with different personalities, in the hopes that we'll come up with something more original.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "MIT's temporary wartime Building 20 housed physicists, linguists, engineers and others side by side. It became famous for producing work across fields, including radar advances and early linguistics research.",
+        "label": "MIT Building 20"
+       }
+      ]
      },
      {
       "t": "The ensemble is the star",
@@ -345,14 +495,26 @@
         "l": "Watching your own show as a spectator shows you why it matters.",
         "b": "Artistic director Charina gives a ticket to any artist who has a night off. Many had never seen their whole show. Sitting beside a crying first-time viewer, they finally understand the ensemble and why they train so hard. Office staff are sent to rehearsals for the same reason.",
         "q": "After just one night in the audience, the artists themselves are transformed.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "In Adam Grant's research, university fundraising callers who briefly met a student helped by the scholarships went on to raise substantially more money than callers who did not.",
+          "label": "Adam Grant's call center study (2007)"
+         }
+        ]
        },
        {
         "t": "Leaders show up and listen",
         "l": "People work as hard as the boss does, and they need to feel their ideas are taken seriously.",
         "b": "Charina attends every show and gives notes after each one, including positive notes so they aren't met with groans. A director who slipped in only for the last five minutes lost the artists' trust. Trapeze coach Johann never flatly rejects an artist's idea; he says, \"Let's see how we can work with this.\"",
         "q": "In this business, in all businesses, your people will rarely work harder than the boss.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Hewlett-Packard's founders popularized management by walking around, in which leaders spent time on the floor talking with employees instead of managing from an office.",
+          "label": "HP's management by walking around"
+         }
+        ]
        },
        {
         "t": "Every job can be creative",
@@ -360,7 +522,19 @@
         "k": "join",
         "b": "Posters, audience seats and present leaders all tell each worker that their part matters, and that invites them to bring more to it. A cutter takes designers' ideas further than asked. A receptionist auditions and becomes a touring musician. Riggers bring imagination to safety work.",
         "q": "I don't understand people who say, 'It's not my job to be creative.' Well, then, you're selling your job short!",
-        "p": "section 11"
+        "p": "section 11",
+        "w": [
+         {
+          "t": "Southwest Airlines flight attendants became known for turning the routine safety briefing into jokes and songs, showing that even a scripted task can carry personality.",
+          "label": "Southwest Airlines safety announcements"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Jeff Bezos was known for leaving an empty chair in Amazon meetings to stand for the customer, the person all the work was ultimately for.",
+        "label": "Amazon's empty chair"
        }
       ]
      },
@@ -385,7 +559,13 @@
       "l": "Hitting the move isn't enough; the goal is to make an audience feel something.",
       "b": "Gymnasts are trained to follow rules and win points. Igor had to learn to turn acrobatic elements into artistic ones that move an audience, not just impress it. The rope-and-song audition tests who can leave their comfort zone and connect. Monique's Mongolian coach told her never to think it's just a trick.",
       "q": "what we do at Cirque is not mere athletics. We want artists!",
-      "p": "section 8"
+      "p": "section 8",
+      "w": [
+       {
+        "t": "Jayne Torvill and Christopher Dean won Olympic gold with an ice dance to Ravel's Boléro. Judges awarded perfect scores for artistic impression because the skating told a story, not just because the technique was clean.",
+        "label": "Torvill and Dean's Boléro (1984)"
+       }
+      ]
      },
      {
       "t": "Makeup reveals, it doesn't hide",
@@ -399,7 +579,13 @@
       "l": "Our hardships are like the grain of sand in an oyster: worked on, they become what we have to give.",
       "b": "Karine was too tall for gymnastics, so she switched to swimming and then synchronized swimming, leaving a coach she loved. She lost her fiancé before the 1992 Olympics, competed anyway and won gold. As a Cirque coach she sees herself as a teacher who helps each artist find their own pearl. Athletes are told \"do it my way\"; Cirque tells them to be themselves.",
       "q": "Think about how pearls are made, from a grain of sand, an irritant.",
-      "p": "section 12"
+      "p": "section 12",
+      "w": [
+       {
+        "t": "Frida Kahlo began painting seriously while recovering from a devastating bus accident, and her pain and injuries became central subjects of her work.",
+        "label": "Frida Kahlo after her 1925 accident"
+       }
+      ]
      },
      {
       "t": "Fresh every night",
@@ -438,14 +624,26 @@
       "l": "The agents who ignored the fire performer until he was on TV missed him, and Frank sees he'd become one of them.",
       "b": "Murray's agents said fire was a dead end until his David Letterman appearance, then all called. Frank realizes Diane wanted him to hear that story: he had lost the eye for unknowns that made him good, and so had his industry.",
       "q": "Only after he appeared on television did the agents knock down his doors.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Decca Records auditioned the Beatles on New Year's Day 1962 and turned them down. Months later EMI's Parlophone label signed them.",
+        "label": "Decca rejects the Beatles (1962)"
+       }
+      ]
      },
      {
       "t": "Reinvent the job, not just quit it",
       "l": "You can change how you work without changing careers.",
       "b": "Offered the agency's two biggest clients, Frank declines and proposes a New Talent Division instead: scouting small schools and taking chances on kids no one has heard of. The work is riskier and less glamorous, with real misses, but far more creative. He plans long careers rather than quick paydays.",
       "q": "I could reinvent my job, whether or not I changed my profession or career.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Amy Wrzesniewski and Jane Dutton described job crafting, using examples such as hospital cleaners who saw their work as part of patient care and reshaped their tasks around it.",
+        "label": "Job crafting research (2001)"
+       }
+      ]
      },
      {
       "t": "Pass the spark on",
@@ -467,7 +665,13 @@
       "k": "join",
       "b": "Spotting talent early, reshaping his job, mentoring and stepping through the door all come from something Frank always had. The book ends with Sofia, a seven-year-old blending Mongolian contortion and Senegalese dance into something new. Balanced on her hands, she waves goodbye to Frank with her foot.",
       "q": "the creative spark that burns within us all; it was as innocent and powerful as the improvised wave of a little girl's foot.",
-      "p": "section 12"
+      "p": "section 12",
+      "w": [
+       {
+        "t": "Ken Robinson argued that children are naturally creative and that schooling often trains it out of them. The talk became one of the most watched TED talks ever.",
+        "label": "Ken Robinson, \"Do Schools Kill Creativity?\" (2006)"
+       }
+      ]
      }
     ]
    }

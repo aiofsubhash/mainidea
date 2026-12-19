@@ -42,7 +42,13 @@
         "t": "Distraction and stress wipe the slate",
         "l": "Holding something in working memory takes steady attention, so an interruption or stress makes it vanish.",
         "b": "Brain scans show less activity behind the forehead under stress, which weakens working memory. Interruptions matter too. If someone checks their phone mid-talk, they keep the beginning and lose the end (the *suffix effect*). Without interruption, people remember the end best (the *recency effect*).",
-        "p": "Ch. 8"
+        "p": "Ch. 8",
+        "w": [
+         {
+          "t": "Participants who were made to count backward by threes right after seeing a three-letter string forgot most of it within about 18 seconds. A small distraction was enough to empty working memory.",
+          "label": "Peterson and Peterson memory study (1959)"
+         }
+        ]
        },
        {
         "t": "Chunking turns four into more",
@@ -55,7 +61,13 @@
          "cap": "A chessboard in mid game. Expert players store the whole position as a single chunk, which lets them hold far more than a few loose pieces.",
          "alt": "Chessboard with pieces in mid game",
          "p": "section 18"
-        }
+        },
+        "w": [
+         {
+          "t": "Credit card numbers are printed as four groups of four digits. Sixteen loose digits are hard to hold in mind, but four chunks are easy to read out and copy.",
+          "label": "Credit card number formatting"
+         }
+        ]
        },
        {
         "t": "Three or four chunks, revealed in steps",
@@ -63,7 +75,13 @@
         "b": "This is *progressive disclosure*. Give the high-level picture first, then the details, and bring in slide bullets one at a time. A demo of tax software that explained step one in exhaustive detail before anyone saw step two lost the room before step two began. To do this well you must know what the audience already knows.",
         "k": "join",
         "q": "Progressive disclosure means providing only the information people need at the moment.",
-        "p": "Ch. 1"
+        "p": "Ch. 1",
+        "w": [
+         {
+          "t": "Steve Jobs introduced the iPhone as three products, an iPod, a phone and an internet communicator, revealing them one at a time before saying they were a single device.",
+          "label": "iPhone launch keynote (2007)"
+         }
+        ]
        }
       ],
       "img": {
@@ -87,20 +105,38 @@
          "cap": "A close-up photo of a smiling face. Eyes, nose, mouth and hair are all stored as one schema called a head, and that makes the parts easier to remember.",
          "alt": "Close-up portrait of a smiling man",
          "p": "section 18"
-        }
+        },
+        "w": [
+         {
+          "t": "Subjects heard a vague passage about a procedure. Those told beforehand that it was about doing laundry understood and recalled it far better, because they now had a framework to hang it on.",
+          "label": "Bransford and Johnson laundry passage (1972)"
+         }
+        ]
        },
        {
         "t": "Memory rebuilds and forgets on purpose",
         "l": "Each time people recall something they rebuild it, filling gaps and drifting, and the brain throws much away on purpose.",
         "b": "Later events reshape earlier memories, and imagined details feel real. After memorizing a list of office words, people 'recall' words like desk that were never on it, because the office schema supplies them. Forgetting isn't a flaw. Remembering everything would make life impossible.",
         "q": "Your brain is constantly deciding what to remember and what to forget.",
-        "p": "Ch. 14"
+        "p": "Ch. 14",
+        "w": [
+         {
+          "t": "People who watched a car crash film and were asked how fast the cars 'smashed' into each other were later more likely to remember broken glass, which the film never showed.",
+          "label": "Loftus and Palmer car crash study (1974)"
+         }
+        ]
        },
        {
         "t": "Beginnings and endings survive best",
         "l": "People remember the start and the end of a talk far better than the middle.",
         "b": "So make the opening and the close strong, and break any middle longer than 20 minutes into mini-presentations with their own beginnings and ends. Concrete words and pictures are remembered more easily than abstract words. Sleep helps the brain sort the day's memories, so spread long training over several days.",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "w": [
+         {
+          "t": "In free recall of word lists, people remembered the first and last words much better than the middle ones. This produced the classic U-shaped serial position curve.",
+          "label": "Murdock serial position study (1962)"
+         }
+        ]
        },
        {
         "t": "Repeat, connect, and hand it over",
@@ -126,13 +162,25 @@
         "l": "Listeners favor information that fits what they already believe and ignore or discount what doesn't.",
         "b": "Psychologists call this *confirmation bias*, and it is stronger the more firmly someone holds a belief. The author, a devoted Apple user, refused even to look at a friend's Android phone.",
         "q": "People seek out and pay attention to information and cues that confirm their beliefs.",
-        "p": "Ch. 3"
+        "p": "Ch. 3",
+        "w": [
+         {
+          "t": "Supporters and opponents of capital punishment read the same mixed evidence. Each side rated the studies that agreed with them as more convincing and came away more polarized.",
+          "label": "Lord, Ross and Lepper death penalty study (1979)"
+         }
+        ]
        },
        {
         "t": "Doubt makes people argue harder",
         "l": "When people feel unsure of a belief, they defend it more loudly rather than drop it.",
         "b": "Gal and Rucker made some people recall a time of doubt. Those people wrote more and stronger arguments for their diet or computer choice. But when people are pushed to state a new view publicly, the uncomfortable clash between belief and statement (*cognitive dissonance*) tends to move their belief toward what they said.",
-        "p": "Ch. 4"
+        "p": "Ch. 4",
+        "w": [
+         {
+          "t": "Festinger and colleagues studied a group that predicted a flood that never came. Afterward many members recruited new followers more eagerly than before.",
+          "label": "When Prophecy Fails (1956)"
+         }
+        ]
        },
        {
         "t": "Start where they are, then surprise them",
@@ -161,14 +209,26 @@
         "l": "Because stories run in time order, people assume earlier events caused later ones, even when nothing says so.",
         "b": "Told that Joey's mother was furious and the next day he had bruises, people later 'remember' reading that she hit him. A story about a red button nobody pressed persuades more than the bare rule that red means stop.",
         "q": "People are quick to assign causality.",
-        "p": "Ch. 6"
+        "p": "Ch. 6",
+        "w": [
+         {
+          "t": "Viewers who watched a short animation of moving triangles and a circle described it as a story about bullying, chasing and escape. They read cause and intention into simple shapes.",
+          "label": "Heider and Simmel animation (1944)"
+         }
+        ]
        },
        {
         "t": "Show it, even in serious talks",
         "l": "Pairing every principle with a concrete example or case makes it stick, however dry or formal the topic.",
         "b": "Walking through how Aristotle's structure fits a real story teaches more than stating the structure. At a shareholder meeting, one patient's recovery with the company's spinal products says more than 'helped hundreds of patients.'",
         "k": "join",
-        "p": "Ch. 7"
+        "p": "Ch. 7",
+        "w": [
+         {
+          "t": "During the Challenger hearing, Richard Feynman dropped a piece of O-ring material into a glass of ice water to show that it lost its resilience in the cold. That one demonstration made the technical finding clear to everyone watching.",
+          "label": "Feynman at the Rogers Commission (1986)"
+         }
+        ]
        }
       ]
      },
@@ -180,14 +240,26 @@
         "t": "Mistakes teach only with feedback",
         "l": "Errors become lessons when people get prompt feedback and a chance to try again, in a setting where failing feels safe.",
         "b": "In Downar's study of doctors, some brains lit up with problem-solving after negative feedback and improved. Others shut the feedback out. Start with activities that have no wrong answers, use small groups, and reframe errors gently: 'I see why you might think that.'",
-        "p": "Ch. 22"
+        "p": "Ch. 22",
+        "w": [
+         {
+          "t": "Flight simulators let pilots crash safely, get immediate feedback and try the maneuver again. Airlines use them to train for emergencies that would be too dangerous to practice in a real plane.",
+          "label": "Airline flight simulator training"
+         }
+        ]
        },
        {
         "t": "Flow needs activity, challenge and control",
         "l": "Deep absorption comes from a clear, reachable goal, constant feedback, some control and no threat, and only while doing, never while just listening.",
         "b": "Mihaly Csikszentmihalyi named this state *flow*. Time distorts and the sense of self fades. It needs undistracted time, often 20 minutes or more, and a challenge that is neither too easy nor too hard.",
         "e": "Workshop participants look up stunned: 'It's already 4 p.m.?'",
-        "p": "Ch. 18"
+        "p": "Ch. 18",
+        "w": [
+         {
+          "t": "Tetris gives players a clear goal, instant feedback on every piece and a difficulty that rises as they improve. Players famously lose track of time while playing it.",
+          "label": "Tetris (1984)"
+         }
+        ]
        },
        {
         "t": "Mix seeing, hearing and moving",
@@ -229,13 +301,29 @@
         "t": "Minds wander a third of the time",
         "l": "During ordinary activities people drift to unrelated thoughts up to 30 percent of the time, far more than they think.",
         "b": "People guess about 10 percent. Wandering can't be stopped, and it may even help creativity, but an engaging, well-paced talk reduces it.",
-        "p": "Ch. 27"
+        "p": "Ch. 27",
+        "w": [
+         {
+          "t": "Researchers used an iPhone app to ping thousands of people during their day. Nearly half the time, people said they were thinking about something other than what they were doing.",
+          "label": "Killingsworth and Gilbert, Science (2010)"
+         }
+        ]
        },
        {
         "t": "Repeated signals fade into background",
         "l": "The brain stops noticing anything that keeps happening the same way, and it misses what it doesn't expect.",
         "b": "Guests can't sleep for the chiming clock while the family no longer hears it. Airport screeners who constantly see lotion bottles catch those and miss the rare gun. A predictable talk gets tuned out the same way, and a well-placed pause breaks the pattern.",
-        "p": "Ch. 25"
+        "p": "Ch. 25",
+        "w": [
+         {
+          "t": "Usability research found that web users learn to ignore anything that looks like a banner ad, even when it holds useful information.",
+          "label": "Banner blindness"
+         },
+         {
+          "t": "Viewers counting basketball passes often failed to notice a person in a gorilla suit walking through the scene.",
+          "label": "Simons and Chabris invisible gorilla (1999)"
+         }
+        ]
        },
        {
         "t": "Change something on an irregular beat",
@@ -263,14 +351,26 @@
         "t": "Faces get their own brain area",
         "l": "A dedicated region of the brain, the fusiform face area, recognizes faces fast and sends their emotion straight to the feeling centers.",
         "b": "Newborns already prefer face-like shapes. Full-front faces work best on slides. People also look where a face is looking, so a presenter who keeps turning to the screen pulls everyone's eyes off themselves.",
-        "p": "Ch. 49"
+        "p": "Ch. 49",
+        "w": [
+         {
+          "t": "A Viking 1 orbiter photo of an eroded Martian hill looked so much like a human face that it became a pop culture sensation. People's brains find faces even in rock and shadow.",
+          "label": "Face on Mars photo (1976)"
+         }
+        ]
        },
        {
         "t": "Use attention magnets on purpose",
         "l": "Place faces, images and movement where you want attention, and remove the stray ones that compete with you.",
         "k": "join",
         "b": "Seat the audience so doors are out of view, avoid food references near meals, and move toward people only to make a point.",
-        "p": "Ch. 24"
+        "p": "Ch. 24",
+        "w": [
+         {
+          "t": "Hans Rosling animated bubble charts of country health and income moving across the screen over decades, and he narrated them like a sports commentator. The movement held the audience on exactly the data he wanted them to see.",
+          "label": "Hans Rosling TED talk (2006)"
+         }
+        ]
        }
       ]
      },
@@ -283,7 +383,13 @@
         "l": "What feels like doing two things at once is rapid switching, which wastes time and adds errors.",
         "b": "People texting during a talk aren't listening, and handouts given out early get read instead of the speaker being heard. Taking notes is the one side task that fits reasonably well.",
         "q": "People will tell you they can multitask, but they actually can't.",
-        "p": "Ch. 26"
+        "p": "Ch. 26",
+        "w": [
+         {
+          "t": "Rubinstein, Meyer and Evans measured the time lost each time people switched between tasks. The cost grew with task complexity.",
+          "label": "Task-switching study (2001)"
+         }
+        ]
        },
        {
         "t": "Text slides compete with your voice",
@@ -296,7 +402,13 @@
          "cap": "A slide crowded with bullet points about a target customer. A slide like this forces the audience to read, so they stop listening to the speaker.",
          "alt": "Text-heavy slide titled What We Know About Our Target Customer",
          "p": "section 51"
-        }
+        },
+        "w": [
+         {
+          "t": "Edward Tufte showed how a crucial warning about the foam strike on the Space Shuttle Columbia was buried in small bullet points on a crowded slide.",
+          "label": "Tufte, The Cognitive Style of PowerPoint (2003)"
+         }
+        ]
        },
        {
         "t": "Hard to read means hard to do",
@@ -309,7 +421,13 @@
          "cap": "The same exercise instructions printed in a plain font and in a decorative script. People who read the script version judged the exercise harder and expected it to take about twice as long.",
          "alt": "Exercise instructions shown in a simple font and in a hard-to-read script font",
          "p": "section 57"
-        }
+        },
+        "w": [
+         {
+          "t": "People who read an exercise routine printed in a hard-to-read font estimated that it would take longer and be harder than people who read the same routine in a clear font.",
+          "label": "Song and Schwarz font study (2008)"
+         }
+        ]
        },
        {
         "t": "You are the presentation, not the slides",
@@ -323,7 +441,13 @@
          "cap": "A presenter standing to the left of the screen, which is where an audience that reads left to right looks first. Setting up the stage this way makes the speaker the first thing people see.",
          "alt": "Presenter standing left of a projection screen, gesturing toward the slide",
          "p": "section 54"
-        }
+        },
+        "w": [
+         {
+          "t": "Ken Robinson used no slides at all. For years this was the most watched talk in TED's history.",
+          "label": "Ken Robinson, Do Schools Kill Creativity? (2006)"
+         }
+        ]
        }
       ],
       "img": {
@@ -359,7 +483,13 @@
         "t": "Discomfort beats any content",
         "l": "Hungry, tired, cold, hot or cramped people cannot pay attention, however good the talk.",
         "b": "Avoid speaking right before a meal. The presenter, who is moving, always feels warmer than the seated audience. People now expect Wi-Fi and power outlets. Online audiences drift fastest of all, so keep online sessions short and check in often.",
-        "p": "Ch. 60"
+        "p": "Ch. 60",
+        "w": [
+         {
+          "t": "An analysis of Israeli parole hearings found that favorable rulings became much less likely the longer judges went without a food break, then rose again after they ate.",
+          "label": "Danziger parole judges study (2011)"
+         }
+        ]
        },
        {
         "t": "Arrive early and sit in their seats",
@@ -397,7 +527,13 @@
       "b": "Tania Singer found that reading about someone in pain activates the brain areas for how unpleasant pain feels, though not the areas for where it hurts. A good story is short, has a point, has a character people care about, and fits the section it's in. Keep a file of stories and reuse them, since each can carry many morals.",
       "e": "Instead of '75 percent of customers said...', tell how Mary M. from San Francisco actually uses the product.",
       "q": "When we hear a story, we give the storyteller all of our attention.",
-      "p": "Ch. 63"
+      "p": "Ch. 63",
+      "w": [
+       {
+        "t": "People gave more money to help Rokia, a single named girl from Mali, than to help millions of people described with hunger statistics.",
+        "label": "Small, Loewenstein and Slovic study (2007)"
+       }
+      ]
      },
      {
       "t": "Balance surprise with predictability",
@@ -447,7 +583,13 @@
          "cap": "A painting of a river winding through trees at sunset, the kind of pastoral scene found on walls everywhere. Scenes like this reliably produce good feelings, which is why they can help set the mood.",
          "alt": "Painting of a river and trees under a golden evening sky",
          "p": "section 81"
-        }
+        },
+        "w": [
+         {
+          "t": "Surgery patients whose hospital windows looked out on trees had shorter stays and needed fewer strong painkillers than patients facing a brick wall.",
+          "label": "Ulrich window view study (1984)"
+         }
+        ]
        },
        {
         "t": "Scared people want the familiar",
@@ -459,7 +601,13 @@
         "t": "Scarce things feel valuable",
         "l": "Information or products that seem rare, costly or forbidden feel more desirable.",
         "b": "Identical cookies were rated better from a jar of two than from a jar of ten. Point out what in your talk isn't available elsewhere, and consider charging for it.",
-        "p": "Ch. 71"
+        "p": "Ch. 71",
+        "w": [
+         {
+          "t": "People rated the same cookies as more desirable when they came from a jar holding two cookies than from a jar holding ten.",
+          "label": "Worchel cookie jar study (1975)"
+         }
+        ]
        },
        {
         "t": "Match the mood to the message",
@@ -501,13 +649,25 @@
          "cap": "The shock generator used in Milgram's obedience experiments, with its row of voltage switches. Participants kept pressing these switches because an authority figure told them to.",
          "alt": "Milgram experiment shock generator with a row of switches and a dial",
          "p": "section 86"
-        }
+        },
+        "w": [
+         {
+          "t": "Nurses got a phone order from an unknown 'doctor' to give a patient an overdose of an unfamiliar drug. Nearly all of them started to comply before researchers stopped them.",
+          "label": "Hofling hospital experiment (1966)"
+         }
+        ]
        },
        {
         "t": "Audiences judge you in a second",
         "l": "Within about a second, before you speak, people have decided whether you're confident, nervous or boring, and the verdict tends to stick.",
         "b": "Write your own short introduction for the host to read. Walk up tall and unhurried, then set your feet, look at the audience, breathe and smile slightly before beginning.",
-        "p": "Ch. 73"
+        "p": "Ch. 73",
+        "w": [
+         {
+          "t": "Strangers watched silent clips of teachers lasting only seconds. Their ratings closely predicted the end-of-semester evaluations from the teachers' actual students.",
+          "label": "Ambady and Rosenthal thin slices study (1993)"
+         }
+        ]
        },
        {
         "t": "Whoever speaks first tends to lead",
@@ -552,7 +712,13 @@
         "l": "Tone carries as much meaning as words, so vary pitch and volume, speak up, finish your words, and pause.",
         "b": "*Paralinguistics* is everything about speech besides the words. Nervous speakers rush. Experienced ones pause before and after key points and between topics.",
         "q": "Your silence can be as important as your words.",
-        "p": "Ch. 77"
+        "p": "Ch. 77",
+        "w": [
+         {
+          "t": "Martin Luther King Jr. built his speech with rising volume, a changing pace, repeated phrases and deliberate pauses. Its delivery is as famous as its words.",
+          "label": "I Have a Dream speech (1963)"
+         }
+        ]
        },
        {
         "t": "Faces and eyes leak emotion",
@@ -565,7 +731,13 @@
         "l": "Video and audio recordings reveal the tics and tones you can't feel, and practice makes the fixes automatic.",
         "k": "join",
         "b": "A well-known speaker lost the room by stepping forward and back in a little dance the whole talk. Pick one habit, drill it until it is automatic, then pick the next.",
-        "p": "Ch. 77"
+        "p": "Ch. 77",
+        "w": [
+         {
+          "t": "Professional football teams review game film after every match so players can see mistakes they could not notice while playing, then drill specific fixes.",
+          "label": "NFL game film review"
+         }
+        ]
        }
       ]
      },
@@ -584,7 +756,13 @@
         "t": "Clothes and similarity raise trust",
         "l": "People follow those who dress with authority and are persuaded by those who seem similar or attractive.",
         "b": "Three and a half times as many pedestrians followed a jaywalker in a suit. Attractive Canadian candidates got over 2.5 times the votes, though voters denied it mattered. To build rapport, dress like the audience. To gain authority, dress one notch above, and know the details: generic jeans don't match an audience in designer jeans.",
-        "p": "Ch. 80"
+        "p": "Ch. 80",
+        "w": [
+         {
+          "t": "Pedestrians were more likely to obey a stranger's odd street request, such as picking up litter, when he wore a guard's uniform than when he wore ordinary clothes.",
+          "label": "Bickman uniform study (1974)"
+         }
+        ]
        },
        {
         "t": "Friends get a different brain response",
@@ -605,7 +783,13 @@
       "t": "When things go wrong, be honest",
       "l": "Mishaps happen to every presenter, and owning them with honesty and a little self-mocking humor keeps your standing.",
       "b": "The author has faced no projector, a power cut, mismatched shoes and toilet paper stuck to her shoe. You can ignore a problem, acknowledge it and ask for patience, or acknowledge it with a joke. If you built confidence early, the audience will forgive.",
-      "p": "Ch. 74"
+      "p": "Ch. 74",
+      "w": [
+       {
+        "t": "When a live Windows 98 demo crashed to a blue screen on stage, Bill Gates joked that this must be why they weren't shipping Windows 98 yet. The audience laughed with him instead of at him.",
+        "label": "Windows 98 demo crash at COMDEX (1998)"
+       }
+      ]
      },
      {
       "t": "Confident, warm and in charge",
@@ -631,14 +815,26 @@
         "t": "Effort speeds up near the goal",
         "l": "People accelerate as they near a goal, even when the progress is an illusion.",
         "b": "This is the *goal-gradient effect*. Rats run faster near food. A coffee card of 12 stamps with 2 already filled gets completed faster than a blank card of 10. Counting down a 'Top 10' list builds excitement toward number one.",
-        "p": "Ch. 28"
+        "p": "Ch. 28",
+        "w": [
+         {
+          "t": "LinkedIn shows a profile completeness meter that nudges users to add the last few sections and finish their profile.",
+          "label": "LinkedIn profile strength meter"
+         }
+        ]
        },
        {
         "t": "Expected rewards kill interest",
         "l": "Promising a reward for an activity can make people like the activity less once the reward stops.",
         "b": "Children promised a drawing certificate later drew less in free play than children who got none or got one as a surprise. For lasting change, let the activity reward itself. Social connection is a strong built-in motivator.",
         "q": "Contingent rewards … resulted in less of the desired behavior.",
-        "p": "Ch. 33"
+        "p": "Ch. 33",
+        "w": [
+         {
+          "t": "Preschoolers who were promised a 'Good Player' award for drawing later spent less free time drawing than children who got no award or got one unexpectedly.",
+          "label": "Lepper, Greene and Nisbett study (1973)"
+         }
+        ]
        },
        {
         "t": "Autonomy and mastery drive people",
@@ -650,7 +846,13 @@
          "cap": "A curve showing mastery rising over time and flattening without ever reaching an endpoint. This endless approach is part of why mastery motivates people so strongly.",
          "alt": "Asymptote curve of level of mastery over time",
          "p": "section 44"
-        }
+        },
+        "w": [
+         {
+          "t": "Unpaid volunteers write and edit Wikipedia's millions of articles. They choose their own topics and build expertise and reputation in the process.",
+          "label": "Wikipedia (2001)"
+         }
+        ]
        },
        {
         "t": "Show progress, give quick wins, hand over choices",
@@ -675,13 +877,25 @@
          "cap": "A chart comparing four reinforcement schedules. The variable ratio schedule, where rewards come unpredictably, produces the steepest climb in responses.",
          "alt": "Line chart of responses over time for variable ratio, fixed ratio, variable interval and fixed interval schedules",
          "p": "section 39"
-        }
+        },
+        "w": [
+         {
+          "t": "Pull-to-refresh, introduced in the Tweetie app, works like a slot machine lever. Each pull might or might not bring something new, which keeps people pulling.",
+          "label": "Pull-to-refresh in Tweetie (2009)"
+         }
+        ]
        },
        {
         "t": "Behavior can be shaped step by step",
         "l": "Reward each small step toward the behavior you want, then reward only the next step, until the full behavior appears.",
         "b": "First reward eye contact after a question, then a raised hand, then speaking up. In the same way, as psychology legend has it, students once steered a professor out of the door.\n\nCues work alongside: music means break, music off means back, and the presenter uncapping a flip-chart pen means it's time to answer.",
-        "p": "Ch. 30"
+        "p": "Ch. 30",
+        "w": [
+         {
+          "t": "B. F. Skinner trained pigeons to play a form of ping-pong by rewarding each small step toward the final behavior.",
+          "label": "Skinner's ping-pong pigeons"
+         }
+        ]
        },
        {
         "t": "Dopamine drives seeking, not liking",
@@ -707,19 +921,37 @@
         "l": "People act more to avoid losing what they have, or nearly have, than to win something new.",
         "b": "In Bechara's card game, players' skin reacted to the losing decks long before they knew why. Car buyers who started with every option and removed them spent more than those who added options to a basic car. Frame the case as what they'll lose by not acting.",
         "q": "People are most afraid of losing what they already have or what they almost have.",
-        "p": "Ch. 86"
+        "p": "Ch. 86",
+        "w": [
+         {
+          "t": "Students given a coffee mug demanded roughly twice as much to sell it as other students were willing to pay to buy it.",
+          "label": "Kahneman, Knetsch and Thaler mug experiment (1990)"
+         }
+        ]
        },
        {
         "t": "Uncertain people copy others",
         "l": "When unsure, people do what those around them do, and groups decide worse when members share their opinions first.",
         "b": "Alone, people reported smoke coming into a room. Sitting with people who ignored it, they did nothing. So say '79 percent of adults don't smoke', not '21 percent do'. Groups that open with preferences skip the evidence. Pairs who discuss their disagreements and their confidence decide better. Everyone thinks only others are influenced, which is false.",
-        "p": "Ch. 93"
+        "p": "Ch. 93",
+        "w": [
+         {
+          "t": "Hotel guests reused their towels more often when a card said most previous guests in that room had done so than when it only gave an environmental appeal.",
+          "label": "Goldstein, Cialdini and Griskevicius towel study (2008)"
+         }
+        ]
        },
        {
         "t": "Mood and framing change perceived value",
         "l": "Mentioning time, matching a decision style to mood, and having the real product present all raise what people will pay or do.",
         "b": "A lemonade sign about spending time drew twice the buyers, paying more, than one about spending money. Happy people value things more when deciding by gut feeling, sad people when deliberating. People bid up to 60 percent more for an item physically in front of them than for a picture of it.",
-        "p": "Ch. 89"
+        "p": "Ch. 89",
+        "w": [
+         {
+          "t": "People chose differently between identical disease programs depending on whether the outcomes were framed as lives saved or lives lost.",
+          "label": "Tversky and Kahneman Asian disease problem (1981)"
+         }
+        ]
        },
        {
         "t": "Appeal to the unconscious, add logic on top",
@@ -735,7 +967,13 @@
       "l": "People ask for many options but freeze when given them, yet they need some choice to feel in control.",
       "b": "In Sheena Iyengar's jam study, 24 jars drew more tasters but only 3 percent bought. With 6 jars, 31 percent bought. Still, rats, pigeons and gamblers all prefer having choices, even identical ones, and infants get upset when music stops responding to their pull. So give three or four calls to action, never one and never ten.",
       "q": "Even though it isn't necessarily true that more choices means more control, people feel that it does.",
-      "p": "Ch. 88"
+      "p": "Ch. 88",
+      "w": [
+       {
+        "t": "After returning to Apple, Steve Jobs cut a sprawling product line down to a simple grid of four computers: consumer or professional, desktop or portable.",
+        "label": "Apple product line cut (1997)"
+       }
+      ]
      },
      {
       "t": "Commitment grows from small steps",
@@ -745,7 +983,13 @@
         "t": "People do the least that will do",
         "l": "People settle for good enough rather than best, so one talk can only move them a short way.",
         "b": "Herbert Simon called this *satisficing*. New habits took 18 to 254 days to become automatic in Lally's study, 66 on average, and complex ones took longer. Ask for small, easy changes, perhaps one per session.",
-        "p": "Ch. 36"
+        "p": "Ch. 36",
+        "w": [
+         {
+          "t": "When a company made retirement plan enrollment automatic, participation jumped. Most employees simply kept the default rather than make an active choice.",
+          "label": "Madrian and Shea 401(k) default study (2001)"
+         }
+        ]
        },
        {
         "t": "People act to stay true to their personas",
@@ -758,13 +1002,25 @@
         "l": "Getting people to take one small, public step toward an idea shifts their self-story, making the bigger request feel natural later.",
         "b": "Early in usability talks, the author has groups list software that frustrated them. Afterwards they see themselves as people who care about usability. Writing a commitment by hand on paper also locks it in, even unsigned.",
         "q": "Taking an action, even if small, results in changes to a persona, which will lead to larger actions later on.",
-        "p": "Ch. 97"
+        "p": "Ch. 97",
+        "w": [
+         {
+          "t": "Homeowners who first agreed to display a small 'Be a safe driver' sign were far more likely to later accept a large, ugly safe-driving billboard on their lawn.",
+          "label": "Freedman and Fraser foot-in-the-door study (1966)"
+         }
+        ]
        },
        {
         "t": "Gifts and refusals create debts",
         "l": "People act to repay a favor, and a refused big request makes a smaller follow-up hard to refuse.",
         "b": "Free address labels nearly doubled donations. Small gifts settle big debts, and a genuinely useful talk is itself a gift. Asking first for two years of youth counseling, which everyone refused, raised agreement to a zoo trip from 17 to 50 percent, and more of those people showed up.",
-        "p": "Ch. 100"
+        "p": "Ch. 100",
+        "w": [
+         {
+          "t": "Students who first refused a huge request to mentor juvenile offenders for two years were much more likely to agree to a smaller request: chaperoning them on a single zoo trip.",
+          "label": "Cialdini door-in-the-face study (1975)"
+         }
+        ]
        },
        {
         "t": "Ask small first, then for the real thing",
@@ -864,7 +1120,13 @@
       "t": "Plan content before opening slide software",
       "l": "Map each section on a storyboard, sticky notes or an outline, deciding the format and media before making any slides.",
       "b": "Pair each part with what you'll say and any visual you'll use, and mark whether it's an explanation, question, story or activity. Opening PowerPoint first pushes you into thinking slide by slide instead of designing the talk.",
-      "p": "Step 3"
+      "p": "Step 3",
+      "w": [
+       {
+        "t": "Jeff Bezos replaced slide decks in Amazon senior meetings with written six-page narratives, so the thinking had to be worked out before any presentation.",
+        "label": "Amazon six-page memo"
+       }
+      ]
      },
      {
       "t": "Practice the opening, ending and transitions",

@@ -34,7 +34,13 @@
       "b": "People earning over ten million dollars a year are only slightly happier than their own staff. In sixteen countries, 25 percent of married people and 21 percent of singles called themselves very happy. Americans in 1940 rated their happiness 7.5 out of 10; today, with homes twice the size and doubled income, they rate it 7.2.\n\nLooks work the same way. When judges rated photos of students, the happiest were no better looking than the rest; they only *believed* they were. And students in sunny California were no happier overall than students in the Midwest, because people do not weigh any single part of life, like the weather, when judging their whole life.",
       "q": "and now I don’t, but my happiness level is the same. There is no difference.",
       "p": "Sec. 11 (Ch. 1)",
-      "e": "Neil, a drummer who had fame, Grammy nominations and a big house, lost all of it and found his happiness unchanged."
+      "e": "Neil, a drummer who had fame, Grammy nominations and a big house, lost all of it and found his happiness unchanged.",
+      "w": [
+       {
+        "t": "Brickman, Coates and Janoff-Bulman compared recent lottery winners with ordinary people and found the winners were not significantly happier. People paralysed in accidents also rated themselves less unhappy than outsiders would expect.",
+        "label": "Lottery winners and accident victims study (1978)"
+       }
+      ]
      },
      {
       "t": "We adapt to every gain",
@@ -42,14 +48,30 @@
       "b": "In a fifteen-year German study of 25,000 people, those who married got a happiness boost for about two years and then returned to baseline. Lottery winners were no happier than anyone else within a year.\n\nTwo things drive this: **rising aspirations** (the new normal makes you want more) and **social comparison** (new neighbors have nicer cars). The good side is that we also adapt to bad events: people on kidney dialysis reported moods as good as healthy people, though both groups predicted otherwise.",
       "q": "We’re running faster and faster, but we seem to end up in exactly the same place.",
       "p": "Sec. 12 (Ch. 2)",
-      "e": "The author's laser eye surgery thrilled her on day one; after about two weeks, perfect vision felt ordinary."
+      "e": "The author's laser eye surgery thrilled her on day one; after about two weeks, perfect vision felt ordinary.",
+      "w": [
+       {
+        "t": "Psychologists Philip Brickman and Donald Campbell coined the term 'hedonic treadmill' for the way people return to a neutral point after good or bad changes in their lives.",
+        "label": "Brickman and Campbell's hedonic treadmill (1971)"
+       },
+       {
+        "t": "Richard Lucas and colleagues followed thousands of Germans over many years. Life satisfaction rose around the time of marriage and then, on average, drifted back to people's earlier baseline.",
+        "label": "German Socio-Economic Panel marriage study (2003)"
+       }
+      ]
      },
      {
       "t": "Chasing money backfires",
       "l": "Making wealth your main goal predicts being less satisfied later, because the target keeps moving and it crowds out what matters.",
       "b": "Freshmen whose top goal was making money were less satisfied with their lives at age 37. Materialists suffer more mental disorders. People earning under $30,000 say $50,000 would thrill them; those earning over $100,000 say they need $250,000.\n\nHigher earners do not spend their days in more enjoyable activities and feel more daily anxiety and anger. The exception is real poverty: below the line where basic needs go unmet, more money matters a lot.",
       "q": "we think money will bring lots of happiness for a long time, and actually it brings a little happiness for a short time.",
-      "p": "Sec. 11 (Ch. 1)"
+      "p": "Sec. 11 (Ch. 1)",
+      "w": [
+       {
+        "t": "Tim Kasser and Richard Ryan found that people who rated financial success as a central life aspiration reported lower well-being and more anxiety than those focused on relationships or growth.",
+        "label": "Kasser and Ryan, 'A Dark Side of the American Dream' (1993)"
+       }
+      ]
      },
      {
       "t": "Happiness is made, not found",
@@ -73,17 +95,35 @@
      {
       "t": "Half the difference is inherited",
       "l": "Twin studies show identical twins have very similar happiness levels, even when raised apart, while fraternal twins do not.",
-      "b": "In the Minnesota twin studies, income explained under 2 percent of happiness and marital status under 1 percent. Yet an identical twin's happiness, even measured ten years earlier, predicted the other twin's happiness far better than every fact of their lives.\n\nThe **set point** works like a set point for weight: after good or bad events people drift back to it, often within months. Some people are simply born with a sunnier disposition."
+      "b": "In the Minnesota twin studies, income explained under 2 percent of happiness and marital status under 1 percent. Yet an identical twin's happiness, even measured ten years earlier, predicted the other twin's happiness far better than every fact of their lives.\n\nThe **set point** works like a set point for weight: after good or bad events people drift back to it, often within months. Some people are simply born with a sunnier disposition.",
+      "w": [
+       {
+        "t": "David Lykken and Auke Tellegen studied twins in the Minnesota Twin Registry and found identical twins' well-being scores were strongly correlated, even for twins reared apart. The match was much weaker for fraternal twins.",
+        "label": "Minnesota Twin Study, Lykken and Tellegen (1996)"
+       }
+      ]
      },
      {
       "t": "Genes need an environment to switch on",
       "l": "Even strongly inherited traits change with how people live, because genes are expressed only under certain conditions.",
-      "b": "Height is about 90 percent heritable, yet Europeans have grown about two centimeters per decade, partly from better nutrition. PKU is entirely genetic, yet a special diet prevents its brain damage.\n\nA New Zealand study found that people carrying a \"short\" version of a serotonin-related gene became depressed after heavy stress, but only if they carried it and only if the stress came. Supportive families protected carriers. Whether a tendency shows up depends partly on the life you build."
+      "b": "Height is about 90 percent heritable, yet Europeans have grown about two centimeters per decade, partly from better nutrition. PKU is entirely genetic, yet a special diet prevents its brain damage.\n\nA New Zealand study found that people carrying a \"short\" version of a serotonin-related gene became depressed after heavy stress, but only if they carried it and only if the stress came. Supportive families protected carriers. Whether a tendency shows up depends partly on the life you build.",
+      "w": [
+       {
+        "t": "Phenylketonuria is a purely inherited disorder that used to cause severe intellectual disability. A special low-phenylalanine diet started in infancy largely prevents that outcome, so the environment decides how the gene plays out.",
+        "label": "Phenylketonuria (PKU) and newborn screening"
+       }
+      ]
      },
      {
       "t": "The baseline shows up in the brain",
       "l": "Happy people show more activity in the left front of the brain than the right, which suggests the set point is wired into our biology.",
-      "b": "Richard Davidson's EEG studies found this left-sided tilt in people who smile more and feel enthusiastic and engaged; the right side lights up with negative feelings. It does not prove a set point, but it supports one."
+      "b": "Richard Davidson's EEG studies found this left-sided tilt in people who smile more and feel enthusiastic and engaged; the right side lights up with negative feelings. It does not prove a set point, but it supports one.",
+      "w": [
+       {
+        "t": "Neuroscientist Richard Davidson scanned experienced Tibetan Buddhist meditators, including the monk Matthieu Ricard. Their brains showed unusually strong left prefrontal activity, the pattern linked to positive emotion.",
+        "label": "Richard Davidson's studies of meditating monks"
+       }
+      ]
      },
      {
       "t": "Raise your level, not your set point",
@@ -121,7 +161,13 @@
       "t": "Happiness pays dividends",
       "l": "Becoming happier does more than feel good: happy people do better at work, in love, in health and in their communities.",
       "b": "Compared with less happy peers, happier people are more sociable, energetic, charitable and creative, earn more, lead and negotiate better, have stronger immune systems and live longer. Students happy as freshmen earned more sixteen years later; women with genuine smiles in college yearbook photos were more likely to be married by 27 and happily married at 52.",
-      "e": "Bhutan's king chose to aim for gross domestic happiness rather than gross domestic product."
+      "e": "Bhutan's king chose to aim for gross domestic happiness rather than gross domestic product.",
+      "w": [
+       {
+        "t": "Researchers read short autobiographies that Catholic nuns wrote in their early twenties. Decades later, the nuns whose essays expressed the most positive emotion had lived significantly longer than those whose essays expressed the least.",
+        "label": "The Nun Study, Danner, Snowdon and Friesen (2001)"
+       }
+      ]
      },
      {
       "t": "Effort is the price of entry",
@@ -188,14 +234,26 @@
         "b": "Gratitude here means a sense of wonder and appreciation for life, not just saying thank you. It works in many ways: it helps you savor good things, boosts self-worth, helps you cope with trauma, encourages kindness, strengthens bonds, curbs comparisons with others, crowds out anger, and above all stops you from taking good things for granted.\n\nMethods include a journal of three to five blessings, a letter thanking someone, or a gratitude visit to read it aloud. In one study, gratitude visits produced the biggest boost of any exercise, lasting a month. Even unsent letters helped.",
         "q": "Gratitude is an antidote to negative emotions, a neutralizer of envy, avarice, hostility, worry, and irritation.",
         "p": "Sec. 16 (Ch. 4)",
-        "e": "A student who wrote to her mother later reread the letter while stuck on a paper and found her bad mood lifted almost instantly."
+        "e": "A student who wrote to her mother later reread the letter while stuck on a paper and found her bad mood lifted almost instantly.",
+        "w": [
+         {
+          "t": "Robert Emmons and Michael McCullough had participants list things they were grateful for each week. Compared with people who listed hassles, they felt better about their lives and were more optimistic about the coming week.",
+          "label": "Emmons and McCullough, 'Counting Blessings Versus Burdens' (2003)"
+         }
+        ]
        },
        {
         "t": "Cultivate optimism",
         "l": "Picturing a bright future you can work toward, and challenging gloomy thoughts, lifts mood and makes you try harder.",
         "b": "In the **Best Possible Selves** exercise, you write about your life in the future after everything has gone as well as it could. Laura King found it raised mood and even reduced illness months later. Writing helps because it organizes thoughts into goals you see you can reach.\n\nOptimists persist, set harder goals, cope actively and are healthier. Other methods: break goals into steps, and catch \"barrier thoughts\" and ask what else the situation could mean. Optimism is not denial: optimists are actually more alert to risks. Seligman recommends a flexible optimism.",
         "q": "The world can be a horrible, cruel place, and at the same time it can be wonderful and abundant. These are both truths.",
-        "p": "Sec. 16 (Ch. 4)"
+        "p": "Sec. 16 (Ch. 4)",
+        "w": [
+         {
+          "t": "Martin Seligman studied life insurance salespeople at MetLife. Those who scored as optimists sold more policies and were less likely to quit than pessimists.",
+          "label": "Seligman's MetLife salespeople research (1980s)"
+         }
+        ]
        },
        {
         "t": "Stop overthinking and comparing",
@@ -204,20 +262,38 @@
          {
           "t": "Rumination deepens the hole",
           "l": "Brooding over your problems feels like it brings insight, but it worsens sadness and clouds thinking.",
-          "b": "Susan Nolen-Hoeksema's research shows **overthinking** sustains sadness, biases thinking negatively, hurts problem-solving, saps motivation and concentration. People feel they are gaining insight but mostly gain a distorted, pessimistic view.\n\nIn the author's lab, after being told they had failed a test, unhappy participants filled word blanks as DUMB, LOSER, IDIOT. Happy participants shook the failure off."
+          "b": "Susan Nolen-Hoeksema's research shows **overthinking** sustains sadness, biases thinking negatively, hurts problem-solving, saps motivation and concentration. People feel they are gaining insight but mostly gain a distorted, pessimistic view.\n\nIn the author's lab, after being told they had failed a test, unhappy participants filled word blanks as DUMB, LOSER, IDIOT. Happy participants shook the failure off.",
+          "w": [
+           {
+            "t": "Susan Nolen-Hoeksema happened to have mood data on Stanford students just before the earthquake. Those with a ruminative style were more depressed in the weeks that followed.",
+            "label": "Loma Prieta earthquake study (1989)"
+           }
+          ]
          },
          {
           "t": "Happy people barely compare",
           "l": "Very happy people judge themselves by their own standards and are glad for others' success instead of threatened by it.",
           "b": "When the author asked very happy people about comparing themselves with others, they barely understood the question. In a lab task, a stooge solved puzzles faster or slower than participants. Happy people felt fine either way; unhappy people felt worse and rated their own ability lower when outpaced. Upward comparisons breed inferiority; downward ones breed guilt and fear.",
           "q": "You can’t be envious and happy at the same time.",
-          "p": "Sec. 16 (Ch. 4)"
+          "p": "Sec. 16 (Ch. 4)",
+          "w": [
+           {
+            "t": "Medvec, Madey and Gilovich rated footage of Olympic medalists. Bronze winners looked happier than silver winners, apparently because silver medalists compared themselves with gold, while bronze medalists compared themselves with finishing without a medal.",
+            "label": "Olympic medalists study (1995)"
+           }
+          ]
          },
          {
           "t": "Break free, act, and zoom out",
           "l": "Interrupt the loop with distraction, take a small concrete step on the problem, and ask whether it will matter in a year.",
           "b": "- **Break free:** absorb yourself in something engrossing; tell yourself \"Stop!\"; set a fixed worry time; talk to a calm, trusted friend; write the thoughts out.\n- **Act:** take one small step toward solving the real problem now.\n- **Avoid traps:** notice the places, times and people that set you off.\n- **Zoom out:** picture yourself as a dot in the galaxy, or ask what lesson the trouble teaches.",
-          "e": "A woman nursing her dying mother spent a daily hour and a half at a lively farmers' market and felt real joy there."
+          "e": "A woman nursing her dying mother spent a daily hour and a half at a lively farmers' market and felt real joy there.",
+          "w": [
+           {
+            "t": "Suzy Welch's rule asks how you will feel about a decision or worry in 10 minutes, 10 months and 10 years. It is a simple way to shrink a problem by zooming out in time.",
+            "label": "Suzy Welch's 10-10-10 rule"
+           }
+          ]
          },
          {
           "t": "Redirect attention instead of chewing",
@@ -245,7 +321,13 @@
         "b": "In the author's experiments, people doing five kind acts a week grew happier. Kindness makes you see others more charitably, feel lucky by comparison, see yourself as capable and caring, and win gratitude and friendship. Noticing how much recipients appreciated their acts was a key reason helpers got happier.\n\nFive women with multiple sclerosis who phoned other patients monthly gained seven times more life satisfaction than the patients they helped. Caveats: relentless caregiving can depress, forced help breeds resentment, and unwanted help can feel condescending.",
         "q": "being generous and willing to share makes people happy.",
         "p": "Sec. 17 (Ch. 5)",
-        "e": "The author paid $1.15 for a short young man at the grocery checkout; minutes later she saw him helping a woman in a wheelchair with her bags."
+        "e": "The author paid $1.15 for a short young man at the grocery checkout; minutes later she saw him helping a woman in a wheelchair with her bags.",
+        "w": [
+         {
+          "t": "Elizabeth Dunn, Lara Aknin and Michael Norton gave people $5 or $20 to spend by the end of the day. Those told to spend it on others or on charity ended the day happier than those told to spend it on themselves.",
+          "label": "Dunn, Aknin and Norton in Science (2008)"
+         }
+        ]
        },
        {
         "t": "Nurture your relationships",
@@ -261,17 +343,35 @@
          {
           "t": "Make time and show admiration",
           "l": "Lasting couples talk more and keep their positive moments far ahead of their negative ones.",
-          "b": "John Gottman, who predicts divorce with 91 percent accuracy, found successful couples spend about five more hours a week together. Happy relationships run roughly five positive acts for every negative one. Have a reunion talk each evening, protect a weekly ritual, and voice specific praise. Partners who support each other's ideal selves bring out the best in each other, called the **Michelangelo effect**."
+          "b": "John Gottman, who predicts divorce with 91 percent accuracy, found successful couples spend about five more hours a week together. Happy relationships run roughly five positive acts for every negative one. Have a reunion talk each evening, protect a weekly ritual, and voice specific praise. Partners who support each other's ideal selves bring out the best in each other, called the **Michelangelo effect**.",
+          "w": [
+           {
+            "t": "John Gottman observed couples talking and arguing in his lab. He found that stable marriages kept roughly five positive interactions for every negative one, even during conflict.",
+            "label": "Gottman's 5 to 1 ratio"
+           }
+          ]
          },
          {
           "t": "Cheer good news and fight fairly",
           "l": "How you react to a partner's good news, and how you argue, predict closeness more than how you handle bad times.",
-          "b": "Respond **actively and constructively**: ask questions, relive it, celebrate. Silent support or pointing out downsides weakens bonds. In conflict, unhappy couples use harsh openings, criticism, contempt, defensiveness and stonewalling; happy couples fight just as loudly but make small repair attempts, like friendly humor or \"I see your point.\""
+          "b": "Respond **actively and constructively**: ask questions, relive it, celebrate. Silent support or pointing out downsides weakens bonds. In conflict, unhappy couples use harsh openings, criticism, contempt, defensiveness and stonewalling; happy couples fight just as loudly but make small repair attempts, like friendly humor or \"I see your point.\"",
+          "w": [
+           {
+            "t": "Shelly Gable's research showed that responding to a partner's good news with enthusiastic, engaged interest predicts relationship satisfaction better than responding to bad news does.",
+            "label": "Gable's active-constructive responding (2004)"
+           }
+          ]
          },
          {
           "t": "Friends and hugs count too",
           "l": "Happiness does not require a romantic partner; deep friendships and simple physical affection matter as well.",
-          "b": "Lifelong single women often have a dozen devoted long-term friends. Aim for about three friends you can really count on: make rituals, disclose yourself, listen, and stay loyal. Students told to give at least five hugs a day for four weeks became much happier than students who logged their reading."
+          "b": "Lifelong single women often have a dozen devoted long-term friends. Aim for about three friends you can really count on: make rituals, disclose yourself, listen, and stay loyal. Students told to give at least five hugs a day for four weeks became much happier than students who logged their reading.",
+          "w": [
+           {
+            "t": "The Harvard Study of Adult Development has followed men since 1938. Its director Robert Waldinger summed up its main finding in a widely watched talk: warm relationships of all kinds predicted health and happiness in old age more than wealth or fame.",
+            "label": "Harvard Study of Adult Development, Waldinger TED talk (2015)"
+           }
+          ]
          },
          {
           "t": "Invest in people for an upward spiral",
@@ -300,19 +400,37 @@
          {
           "t": "Fix what you can, soothe what you can't",
           "l": "Problem-focused coping tackles the situation; emotion-focused coping manages your feelings when the situation cannot be changed.",
-          "b": "Problem-focused copers make a plan and act, and are less depressed afterward. When a loved one dies, there is nothing to fix, so emotion-focused coping takes over: seeking support, reframing, acceptance, faith.\n\nBoth can be taught. Grieving men benefited more from learning emotional coping and women from problem-solving, likely because each learned what they did not already do. Women facing infertility needed both."
+          "b": "Problem-focused copers make a plan and act, and are less depressed afterward. When a loved one dies, there is nothing to fix, so emotion-focused coping takes over: seeking support, reframing, acceptance, faith.\n\nBoth can be taught. Grieving men benefited more from learning emotional coping and women from problem-solving, likely because each learned what they did not already do. Women facing infertility needed both.",
+          "w": [
+           {
+            "t": "The prayer asks for serenity to accept the things one cannot change, courage to change the things one can, and wisdom to know the difference. It is a compact statement of problem-focused versus emotion-focused coping.",
+            "label": "Reinhold Niebuhr's Serenity Prayer, adopted by Alcoholics Anonymous"
+           }
+          ]
          },
          {
           "t": "Many find benefit and growth in trauma",
           "l": "Most people who suffer a major loss eventually find some gain in it, and some end up stronger than before.",
           "b": "Seventy to eighty percent of bereaved people report some benefit, such as new priorities or closer relationships. Two-thirds of breast cancer survivors said their lives had improved in some way. Men who saw benefits seven weeks after a heart attack were healthier eight years later.\n\nAfter trauma a person may merely survive, recover to where they were, or **thrive** above it, which researchers call posttraumatic growth. Growth usually comes alongside distress, not instead of it.",
           "q": "There’s absolutely nothing good about tragedy and loss, but something of value can come from the struggle in their aftermath.",
-          "p": "Sec. 18 (Ch. 6)"
+          "p": "Sec. 18 (Ch. 6)",
+          "w": [
+           {
+            "t": "Psychologists Richard Tedeschi and Lawrence Calhoun coined the term 'posttraumatic growth' for the positive changes, such as closer relationships and new priorities, that many survivors report after crises.",
+            "label": "Tedeschi and Calhoun's posttraumatic growth (1990s)"
+           }
+          ]
          },
          {
           "t": "Write, talk and dispute to make meaning",
           "l": "Writing about trauma, leaning on good confidants, and arguing with pessimistic thoughts all help turn chaos into a story you can live with.",
-          "b": "In James Pennebaker's studies, writing about your deepest feelings on a trauma for fifteen to thirty minutes over several days led to fewer doctor visits and less depression. The benefit comes from building a coherent story, not from venting: people who used more words like *because* and *realize* improved most.\n\nSupportive people lower stress hormones and even boost immune activity, though bad confidants make things worse. The ABCDE method has you write the Adversity, Belief, Consequence, then Dispute the belief and notice how that Energizes you."
+          "b": "In James Pennebaker's studies, writing about your deepest feelings on a trauma for fifteen to thirty minutes over several days led to fewer doctor visits and less depression. The benefit comes from building a coherent story, not from venting: people who used more words like *because* and *realize* improved most.\n\nSupportive people lower stress hormones and even boost immune activity, though bad confidants make things worse. The ABCDE method has you write the Adversity, Belief, Consequence, then Dispute the belief and notice how that Energizes you.",
+          "w": [
+           {
+            "t": "James Pennebaker had students write about their deepest feelings on a traumatic experience for about 15 minutes over several days. They made fewer visits to the health center in the following months than students who wrote about trivial topics.",
+            "label": "Pennebaker's expressive writing studies (1986)"
+           }
+          ]
          },
          {
           "t": "Make sense of the blow, then rebuild",
@@ -328,7 +446,13 @@
         "b": "Forgiveness means your wish to harm or avoid the person shrinks and goodwill grows. It is not reconciling, pardoning, excusing, condoning or forgetting. You do it for yourself, and some acts may remain inexcusable.\n\nForgiving people are less hostile, depressed and anxious, and forgiveness training raises self-esteem and hope. Methods: recall being forgiven yourself, imagine empathizing with the offender, write an unsent forgiveness letter, imagine their apology, and cut the rumination that keeps anger alive. Venting anger in fantasy raises hostility rather than releasing it.",
         "q": "When I walked out of the gate I knew that if I continued to hate these people I was still in prison.",
         "p": "Sec. 18 (Ch. 6)",
-        "e": "Amy Biehl's mother forgave one of the men who killed her daughter in South Africa, gave him a job at her foundation, and now calls him family."
+        "e": "Amy Biehl's mother forgave one of the men who killed her daughter in South Africa, gave him a job at her foundation, and now calls him family.",
+        "w": [
+         {
+          "t": "After a gunman killed five girls at an Amish schoolhouse in Pennsylvania, members of the community publicly forgave him, attended his funeral and comforted his widow and family.",
+          "label": "Nickel Mines Amish school shooting (2006)"
+         }
+        ]
        },
        {
         "t": "Hardship handled well need not lower you",
@@ -348,7 +472,13 @@
         "b": "Mihaly Csikszentmihalyi found artists lost track of hunger and time while painting. Flow sits between boredom (too easy) and anxiety (too hard), and since mastery makes things easy, it keeps pushing you to grow.\n\nWays to get more: control your attention, stay open and keep learning, notice when you flow, turn dull waits into games with rules, give full attention in conversation, use leisure actively rather than vegetating, and craft your job into a calling. Some hospital cleaners described their work as helping patients heal. Beware: flow activities can become addictive and crowd out people.",
         "q": "My experience is what I agree to attend to.",
         "p": "Sec. 19 (Ch. 7)",
-        "e": "A driver beat traffic frustration by tapping in exact time with the bass line of each song."
+        "e": "A driver beat traffic frustration by tapping in exact time with the bass line of each song.",
+        "w": [
+         {
+          "t": "Tetris speeds up as the player improves, so the challenge keeps pace with skill. That balance is exactly the condition Csikszentmihalyi described for flow, and it helps explain why players lose track of time.",
+          "label": "Tetris (1984)"
+         }
+        ]
        },
        {
         "t": "Savor life's joys",
@@ -356,7 +486,13 @@
         "b": "Savoring steps slightly outside an experience to appreciate it, whereas flow is full immersion. Ways to savor: linger over everyday pleasures, reminisce with friends, mentally replay a happy day, celebrate good news, open yourself to beauty and awe, practice mindfulness, focus on the senses, keep a small savoring album, take photos mindfully, and embrace bittersweet endings. Seniors told graduation was only 1,200 hours away savored more and grew happier.\n\nDo not savor by writing: writing analyzes and helps you get past experiences, which is good for trauma but bad for joy. Just replay and share.",
         "q": "Enjoy the little things, for one day you may look back and realize they were the big things.",
         "p": "Sec. 19 (Ch. 7)",
-        "e": "Prisoners in a Nazi camp held imaginary formal dinners, describing the starched shirts and fine wines in detail."
+        "e": "Prisoners in a Nazi camp held imaginary formal dinners, describing the starched shirts and fine wines in detail.",
+        "w": [
+         {
+          "t": "Carlo Petrini started the Slow Food movement in Italy in protest at a McDonald's opening near Rome's Spanish Steps. The movement promotes eating slowly and attentively, a cultural form of savoring.",
+          "label": "Slow Food movement (1986)"
+         }
+        ]
        },
        {
         "t": "Attention is where life happens",
@@ -380,12 +516,24 @@
        {
         "t": "Choose goals that are intrinsic and active",
         "l": "Goals you enjoy and value, framed as moving toward something, in harmony with each other, give far more happiness than goals set by others.",
-        "b": "- **Intrinsic** goals (growth, relationships, community) beat **extrinsic** ones (money, fame, image) because they meet needs for autonomy, competence and relatedness.\n- **Authentic** goals you own beat goals you pursue for your parents.\n- **Approach** goals (\"eat healthy\") beat **avoidance** goals (\"don't get fat\").\n- Goals should not conflict, should fit your life stage, and should be **activities** rather than circumstance changes. In one study, people adapted to a better apartment within weeks but a new activity still lifted them at twelve weeks."
+        "b": "- **Intrinsic** goals (growth, relationships, community) beat **extrinsic** ones (money, fame, image) because they meet needs for autonomy, competence and relatedness.\n- **Authentic** goals you own beat goals you pursue for your parents.\n- **Approach** goals (\"eat healthy\") beat **avoidance** goals (\"don't get fat\").\n- Goals should not conflict, should fit your life stage, and should be **activities** rather than circumstance changes. In one study, people adapted to a better apartment within weeks but a new activity still lifted them at twelve weeks.",
+        "w": [
+         {
+          "t": "Kennon Sheldon and Andrew Elliot found that students pursuing 'self-concordant' goals, ones matching their own interests and values, put in more sustained effort and gained more well-being when they made progress.",
+          "label": "Sheldon and Elliot's self-concordance research (1999)"
+         }
+        ]
        },
        {
         "t": "Commit publicly, plan steps, stay flexible",
         "l": "Successful strivers commit openly, break big goals into concrete steps, expect obstacles, and adjust when life changes.",
-        "b": "People who announced New Year's resolutions were ten times more likely to succeed. Write \"implementation intentions\": where, when and how you will act. Retirees in Montreal who learned this in workshops became happier for six months after.\n\nWhen obstacles appear, keep the higher goal and change the subgoals, like switching from running to cycling after an injury. Beware of turning play into work: children promised a reward for drawing later drew less in free play."
+        "b": "People who announced New Year's resolutions were ten times more likely to succeed. Write \"implementation intentions\": where, when and how you will act. Retirees in Montreal who learned this in workshops became happier for six months after.\n\nWhen obstacles appear, keep the higher goal and change the subgoals, like switching from running to cycling after an injury. Beware of turning play into work: children promised a reward for drawing later drew less in free play.",
+        "w": [
+         {
+          "t": "Peter Gollwitzer's research shows that turning a goal into specific if-then plans, such as 'if it is 7 a.m., then I go for a run', makes people much more likely to follow through.",
+          "label": "Gollwitzer's implementation intentions"
+         }
+        ]
        },
        {
         "t": "Happiness lives in the striving",
@@ -404,28 +552,52 @@
        {
         "t": "Practice religion and spirituality",
         "l": "Faith and a search for the sacred bring support, meaning and comfort that make people happier and help them cope.",
-        "b": "47 percent of people attending services several times a week call themselves very happy, versus 28 percent of rare attenders. Part of it is community, but also a felt relationship with God and a sense that events have purpose, which helps in loss and illness. Meditative prayer, simply being in God's presence, is linked with the most happiness.\n\nNonbelievers can **sanctify** ordinary life, seeing work as a calling or children as blessings. Downsides exist: believing in a punishing God or passively leaving everything to God is linked with worse health."
+        "b": "47 percent of people attending services several times a week call themselves very happy, versus 28 percent of rare attenders. Part of it is community, but also a felt relationship with God and a sense that events have purpose, which helps in loss and illness. Meditative prayer, simply being in God's presence, is linked with the most happiness.\n\nNonbelievers can **sanctify** ordinary life, seeing work as a calling or children as blessings. Downsides exist: believing in a punishing God or passively leaving everything to God is linked with worse health.",
+        "w": [
+         {
+          "t": "A Pew Research Center analysis of surveys from dozens of countries found that people who regularly take part in religious congregations were more likely to describe themselves as very happy than people who were not religious, in many of the countries studied.",
+          "label": "Pew Research Center religion and happiness report (2019)"
+         }
+        ]
        },
        {
         "t": "Meditate",
         "l": "Regular meditation trains attention and brings calm, more positive emotion and even better immune function.",
         "b": "Forms vary, from focusing on one object to mindfully observing every thought, but aim to be nonjudgmental, patient, open and to let thoughts go. After eight weeks of mindfulness training, workers showed the left-tilted brain pattern of happy people and a stronger response to a flu vaccine. Practice: sit straight, follow the breath, and gently return when the mind wanders, building from five to twenty minutes.",
         "q": "The core ingredient that underlies them all is the cultivation of attention.",
-        "p": "Sec. 21 (Ch. 9)"
+        "p": "Sec. 21 (Ch. 9)",
+        "w": [
+         {
+          "t": "Richard Davidson and Jon Kabat-Zinn gave employees at a biotech company eight weeks of mindfulness training. Afterward, the meditators showed a shift toward left-side frontal brain activity and produced more antibodies to a flu vaccine than a waitlist group.",
+          "label": "Davidson and Kabat-Zinn mindfulness study (2003)"
+         }
+        ]
        },
        {
         "t": "Move your body",
         "l": "Regular physical activity may be the fastest happiness booster of all, rivaling medication for depression.",
         "b": "In the SMILE study of depressed adults over fifty, four months of aerobic exercise matched an antidepressant, and exercisers were less likely to relapse. Exercise builds a sense of mastery, offers flow and distraction, brings social contact, and improves fitness and mood chemistry. The \"runner's high\" from endorphins has little support.\n\nIf exercise feels awful, you are probably overdoing it or picking the wrong kind. Choose something that fits your life, start gently, and get enough sleep.",
         "q": "Aerobic exercise was just as effective at treating depression as was Zoloft, or as a combination of exercise and Zoloft.",
-        "p": "Sec. 21 (Ch. 9)"
+        "p": "Sec. 21 (Ch. 9)",
+        "w": [
+         {
+          "t": "James Blumenthal's team at Duke assigned older adults with major depression to aerobic exercise, the antidepressant sertraline, or both. After 16 weeks, the exercise group had improved about as much as the medication group.",
+          "label": "Duke SMILE exercise trial (1999)"
+         }
+        ]
        },
        {
         "t": "Act like a happy person",
         "l": "Smiling and acting lively send signals from body to brain that create mild real happiness and draw warmth from others.",
         "b": "In the **facial feedback** studies, people holding a pen in their teeth, which forms a smile, found cartoons funnier. In a small study, depressed women treated with Botox in their frown lines mostly stopped being depressed. Widowed people who laughed while recalling their marriages coped better. Smiles also invite friendly responses, starting an upward spiral.",
         "q": "Live as if you liked yourself, and it may happen.",
-        "p": "Sec. 21 (Ch. 9)"
+        "p": "Sec. 21 (Ch. 9)",
+        "w": [
+         {
+          "t": "Fritz Strack and colleagues had people hold a pen in their teeth, forcing a smile-like expression, and found they rated cartoons as funnier. A large multi-lab replication in 2016 did not confirm the effect, so the size of facial feedback remains debated.",
+          "label": "Strack's pen-in-mouth study (1988)"
+         }
+        ]
        },
        {
         "t": "The body is a door to the mind",
@@ -489,18 +661,36 @@
         "l": "Happiness depends on how often you feel good, so many small recurring joys outlast one large purchase.",
         "b": "Given a windfall, spend it on weekly massages, fresh flowers or calls to a faraway friend rather than a luxury car or new bathroom, which you would quickly adapt to. We overrate big events because they are the ones we remember and discuss.",
         "q": "Happiness consists more in small conveniences or pleasures that occur every day, than in great pieces of good fortune that happen but seldom.",
-        "p": "Sec. 23 (Ch. 10)"
+        "p": "Sec. 23 (Ch. 10)",
+        "w": [
+         {
+          "t": "Ed Diener, Ed Sandvik and William Pavot argued from their data that how often people feel positive emotion predicts their happiness better than how intense their best moments are.",
+          "label": "Diener, Sandvik and Pavot, 'Happiness Is the Frequency, Not the Intensity' (1991)"
+         }
+        ]
        },
        {
         "t": "Good feelings broaden and build",
         "l": "Positive emotions widen your thinking and build skills and relationships, setting off upward spirals.",
         "b": "Barbara Fredrickson's work shows positive emotions open the mind and build social, physical and mental resources. People who felt joy or contentment recovered faster from a stressful speech threat. Happy moods also make people judge their days as more meaningful, so pleasure and meaning are not rivals.",
-        "e": "Exercise lifts your energy, which sparks an idea to delight your partner, which strengthens the marriage, which makes you more grateful and optimistic."
+        "e": "Exercise lifts your energy, which sparks an idea to delight your partner, which strengthens the marriage, which makes you more grateful and optimistic.",
+        "w": [
+         {
+          "t": "Barbara Fredrickson and Christine Branigan showed people short film clips that made them feel joy, contentment, fear or nothing. Those in a positive mood saw the bigger picture in attention tasks and listed more things they wanted to do.",
+          "label": "Fredrickson and Branigan film clip study (2005)"
+         }
+        ]
        },
        {
         "t": "Positive emotions push back depression",
         "l": "Depression is largely a lack of joy and hope, so activities that generate positive feelings, thoughts and events directly counter it.",
-        "b": "Depressed people struggle less with expecting bad things than with believing good things will come. Recovery is often sparked by a positive \"fresh start.\" In the author's lab, people practicing happiness activities felt more positive emotions for months, which in turn reduced depressive symptoms six months later."
+        "b": "Depressed people struggle less with expecting bad things than with believing good things will come. Recovery is often sparked by a positive \"fresh start.\" In the author's lab, people practicing happiness activities felt more positive emotions for months, which in turn reduced depressive symptoms six months later.",
+        "w": [
+         {
+          "t": "Martin Seligman and colleagues had people write down three things that went well each day for a week. Participants reported more happiness and fewer depressive symptoms for months afterward.",
+          "label": "'Three good things' online study (2005)"
+         }
+        ]
        },
        {
         "t": "Self-made pleasure renews itself",
@@ -550,13 +740,25 @@
        {
         "t": "Support makes change stick",
         "l": "People pursuing change with others complete and maintain it far more often than people going it alone.",
-        "b": "In a weight-loss program, 76 percent of solo participants finished and 24 percent kept the weight off; among those joining with three others, 95 percent finished and 66 percent kept it off. Patients with family support follow strict blood pressure regimens better, and resolutions last longer with support."
+        "b": "In a weight-loss program, 76 percent of solo participants finished and 24 percent kept the weight off; among those joining with three others, 95 percent finished and 66 percent kept it off. Patients with family support follow strict blood pressure regimens better, and resolutions last longer with support.",
+        "w": [
+         {
+          "t": "AA pairs newcomers with a sponsor, a more experienced member who offers advice, practical help and encouragement. Personal support of this kind is built into the program's design.",
+          "label": "Alcoholics Anonymous sponsorship (founded 1935)"
+         }
+        ]
        },
        {
         "t": "Recruit a happiness buddy",
         "k": "join",
         "l": "Because support supplies motivation, reminders and comfort when you slip, even one caring partner can turn a short burst into lasting change.",
-        "b": "The three forms of support explain how it helps; the studies show how much. You do not need a crowd; one friend or an online group with similar goals can do it."
+        "b": "The three forms of support explain how it helps; the studies show how much. You do not need a crowd; one friend or an online group with similar goals can do it.",
+        "w": [
+         {
+          "t": "Parkrun began as a free, timed 5k run in a London park and spread worldwide. Regulars often say the friends and volunteers they see each week are what keep them coming back.",
+          "label": "parkrun (2004)"
+         }
+        ]
        }
       ]
      },
@@ -597,12 +799,24 @@
        {
         "t": "Repetition ties actions to cues",
         "l": "Doing something repeatedly in the same context links it to cues that later trigger it without a decision.",
-        "b": "The author's alarm clock and running gear now trigger her run automatically. In the same way, a family dinner can come to cue savoring and a traffic jam can cue appreciation, but only after much practice."
+        "b": "The author's alarm clock and running gear now trigger her run automatically. In the same way, a family dinner can come to cue savoring and a traffic jam can cue appreciation, but only after much practice.",
+        "w": [
+         {
+          "t": "Phillippa Lally's team at University College London had volunteers repeat a new behavior in the same daily context. On average it took about 66 days for the behavior to feel automatic, with wide variation between people.",
+          "label": "Lally habit formation study (2009)"
+         }
+        ]
        },
        {
         "t": "Most people change after several tries",
         "l": "Lasting change is more common than treatment statistics suggest, though it usually takes repeated attempts.",
-        "b": "Clinic studies report huge relapse rates, but Stanley Schachter found 63 percent of ordinary people who tried had cured their own smoking or obesity, often after several failures. Among people who kept off weight for years, 42 percent said keeping it off was easier than losing it."
+        "b": "Clinic studies report huge relapse rates, but Stanley Schachter found 63 percent of ordinary people who tried had cured their own smoking or obesity, often after several failures. Among people who kept off weight for years, 42 percent said keeping it off was easier than losing it.",
+        "w": [
+         {
+          "t": "James Prochaska and Carlo DiClemente built their stages of change model partly from studying smokers who quit on their own. The model treats relapse as a normal step that people often cycle through before lasting change.",
+          "label": "Prochaska and DiClemente's Stages of Change model"
+         }
+        ]
        },
        {
         "t": "Make starting automatic, keep doing fresh",

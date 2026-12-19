@@ -50,14 +50,26 @@
         "b": "This is the **halo effect**, named by Edward Thorndike in 1915. Officers who thought a soldier looked strong also rated him smarter and a better leader. Raters could not see a person as a set of separate qualities.",
         "q": "Obviously a halo of general merit is extended to influence the rating for the special ability, or vice versa",
         "p": "section 9",
-        "e": "A handsome job candidate gets assumed to be more competent than a plain one with the same record."
+        "e": "A handsome job candidate gets assumed to be more competent than a plain one with the same record.",
+        "w": [
+         {
+          "t": "Edward Thorndike found that army officers who rated a soldier highly on one quality, such as physique, tended to rate him highly on unrelated ones like intelligence and loyalty. He named this the halo effect.",
+          "label": "Thorndike's halo effect paper (1920)"
+         }
+        ]
        },
        {
         "t": "Feeling sure survives being proven wrong",
         "l": "Danny kept feeling confident about his recruit predictions even after he learned they predicted nothing.",
         "b": "He compared it to the Müller-Lyer illusion, where two equal lines look different lengths even after you measure them. If perception can beat a ruler in so simple a case, it can beat evidence in harder ones.",
         "q": "The impression we had of each candidate's character was as direct and compelling as the color of the sky.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Philip Tetlock tracked thousands of predictions by political experts over many years and found they did little better than simple rules. The most confident experts were often the least accurate, and they rarely changed their confidence afterward.",
+          "label": "Tetlock, Expert Political Judgment (2005)"
+         }
+        ]
        },
        {
         "t": "Ask what he did, not what you think",
@@ -65,7 +77,19 @@
         "k": "join",
         "b": "The halo and false confidence both come from forming one overall impression. So Danny banned it. Interviewers asked factual questions, scored each trait from 1 to 5 before moving on, and kept their opinions to themselves. They hated it (\"You're turning us into robots\"), but the score predicted success far better, and the Israeli army still uses it.",
         "q": "The question was not \"What do I think of him?\" but \"What has he done?\"",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Google's head of people operations, Laszlo Bock, said the company's famous brainteaser questions predicted nothing. Google moved to structured interviews with set questions about past behavior, scored against a common rubric.",
+          "label": "Google drops brainteaser interviews (2013)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Alexander Todorov and colleagues showed people photos of US congressional candidates for about a second. Their snap judgments of which face looked more competent picked the winner in roughly two thirds of Senate races, a strong feeling formed with no information about the candidates' records.",
+        "label": "Todorov face study, Science (2005)"
        }
       ]
      },
@@ -75,14 +99,26 @@
       "b": "Paul Meehl's 1954 book showed simple algorithms out-predicting psychoanalysts. In Oregon, Lew Goldberg's team asked radiologists which seven signs suggest stomach cancer, then built an equation that weighed them equally.\n\nThe results were what Goldberg called terrifying. The doctors disagreed with each other, and even contradicted themselves when shown the same X-ray twice. The equation, made from the doctors' own knowledge, beat every doctor, including the best one. Experts are not machines: they get bored, tired and distracted.",
       "q": "it would appear that only rarely, if at all, will the utilities favor the continued employment of man over a model of man.",
       "p": "section 13",
-      "e": "Graduate students were as accurate as trained psychiatrists at predicting which patients were safe to release."
+      "e": "Graduate students were as accurate as trained psychiatrists at predicting which patients were safe to release.",
+      "w": [
+       {
+        "t": "Economist Orley Ashenfelter predicted the prices of Bordeaux vintages from a few weather numbers, such as winter rain and summer heat. His equation rivaled the forecasts of famous wine critics who tasted the wine.",
+        "label": "Ashenfelter's Bordeaux equation (1990s)"
+       }
+      ]
      },
      {
       "t": "Models miss what data cannot see",
       "l": "A statistical model is blind to anything not in its numbers, so it still needs people watching it.",
       "b": "Morey's model loved Joey Dorsey, who flopped: he was 24 and had been beating younger players. It dismissed DeAndre Jordan, who had barely tried in his one college year and became a star. One of Morey's scouts had seen Jordan's talent.\n\nSo Morey had to blend model and humans, knowing that every human he let back in brought the old illusions with him.",
       "q": "You have to figure out what the model is good and bad at, and what humans are good and bad at,",
-      "p": "section 8"
+      "p": "section 8",
+      "w": [
+       {
+        "t": "Google Flu Trends estimated flu levels from search queries. In the 2012 to 2013 season it badly overestimated the flu, partly because media coverage drove searches that had nothing to do with actual illness.",
+        "label": "Google Flu Trends miss (2013)"
+       }
+      ]
      },
      {
       "t": "Biases hide where judges look",
@@ -93,12 +129,24 @@
         "l": "Scouts decide fast, then arrange the facts to fit what they already think.",
         "b": "This is **confirmation bias**. A disliked player \"has no position\"; a liked one is \"multipositional\". Scouts also favor players who remind them of their younger selves.",
         "q": "Confirmation bias is the most insidious because you don't even realize it is happening",
-        "p": "section 8"
+        "p": "section 8",
+        "w": [
+         {
+          "t": "Peter Wason told people that 2, 4, 6 fit a hidden rule and asked them to discover it. Most people quickly settled on a guess and only tested numbers that confirmed it, so they never found the much broader real rule.",
+          "label": "Wason's 2-4-6 task (1960)"
+         }
+        ]
        },
        {
         "t": "We see what we have seen before",
         "l": "People judge newcomers by how much they look like familiar successes, and miss talent that looks new.",
-        "b": "Every scout thought Jeremy Lin was unathletic; when measured, he had the quickest first step in the league. Morey could think of no reason but that Lin was Asian. After Stephen Curry's success, players who looked like Curry got drafted more.\n\nMorey's fix: comparisons were only allowed across racial lines. When forced, people stopped seeing false likenesses."
+        "b": "Every scout thought Jeremy Lin was unathletic; when measured, he had the quickest first step in the league. Morey could think of no reason but that Lin was Asian. After Stephen Curry's success, players who looked like Curry got drafted more.\n\nMorey's fix: comparisons were only allowed across racial lines. When forced, people stopped seeing false likenesses.",
+        "w": [
+         {
+          "t": "Tom Brady looked slow and unathletic at the NFL scouting combine and was drafted 199th. He did not match the familiar picture of a star quarterback and went on to win seven Super Bowls.",
+          "label": "Tom Brady's draft (2000)"
+         }
+        ]
        },
        {
         "t": "A label changes a player's value",
@@ -113,7 +161,19 @@
         "k": "join",
         "b": "In a Harvard class, a teacher showed that the last digits of students' phone numbers swayed their guesses about African countries in the UN. Then she warned them and did it again. They were still swayed. Confirmation, resemblance and labels all work below awareness, so awareness alone is not enough.",
         "q": "Simply knowing about a bias wasn't sufficient to overcome it",
-        "p": "section 8"
+        "p": "section 8",
+        "w": [
+         {
+          "t": "In the Muller-Lyer illusion, two equal lines look different lengths because of the arrowheads on their ends. The lines keep looking unequal even after you measure them and know the truth.",
+          "label": "Muller-Lyer illusion (1889)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "When major American orchestras began holding auditions behind a screen, women became much more likely to advance and be hired. Judges who believed they were judging only sound had been swayed by what they saw.",
+        "label": "Goldin and Rouse, blind orchestra auditions (2000)"
        }
       ]
      },
@@ -246,20 +306,42 @@
         "l": "After several heads, people think tails is due, as if the coin remembered.",
         "b": "This is the **gambler's fallacy**. The same scientists guessed that a sample of 50 children whose first child had an IQ of 150 would still average 100, as if a low outlier must follow. The right answer is 101.",
         "q": "Even the fairest coin, however, given the limitations of its memory and moral sense, cannot be as fair as the gambler expects it to be.",
-        "p": "section 12"
+        "p": "section 12",
+        "w": [
+         {
+          "t": "At the Monte Carlo Casino, a roulette wheel landed on black 26 times in a row. Gamblers kept betting on red because they believed it was due, and they lost large sums.",
+          "label": "Monte Carlo roulette streak (1913)"
+         }
+        ]
        },
        {
         "t": "Every fluke gets an explanation",
         "l": "When two small samples disagree, scientists invent a reason instead of blaming chance.",
         "b": "Asked what a student should do if a theory held in one group but failed in another, most psychologists chose \"find an explanation for the differences\" over \"get a bigger sample\".",
         "q": "His belief in the law of small numbers, therefore, will forever remain intact.",
-        "p": "section 12"
+        "p": "section 12",
+        "w": [
+         {
+          "t": "US counties with the lowest kidney cancer rates are mostly small and rural, and it is tempting to credit clean country living. But the counties with the highest rates are also small and rural. Small populations simply produce extreme rates by chance.",
+          "label": "Kidney cancer county rates (Wainer)"
+         }
+        ]
        },
        {
         "t": "Small samples let luck pose as discovery",
         "l": "Trusting small samples and explaining away contradictions means researchers mistake luck for findings and never notice.",
         "k": "join",
-        "b": "Many psychologists used samples of 40, which gave only a coin-flip chance of reflecting the population. Expecting chance to even out makes small samples feel safe; explaining away failures hides the cost. People pull more certainty from data than the data contain."
+        "b": "Many psychologists used samples of 40, which gave only a coin-flip chance of reflecting the population. Expecting chance to even out makes small samples feel safe; explaining away failures hides the cost. People pull more certainty from data than the data contain.",
+        "w": [
+         {
+          "t": "The Open Science Collaboration tried to replicate 100 published psychology findings. Fewer than half produced significant results again, which suggests many original effects were luck in small samples.",
+          "label": "Reproducibility Project: Psychology (2015)"
+         },
+         {
+          "t": "The Gates Foundation invested heavily in small schools after noticing that small schools were overrepresented among the top performers. Small schools were also overrepresented among the worst, because small samples swing to both extremes.",
+          "label": "Gates Foundation small schools push (2000s)"
+         }
+        ]
        }
       ]
      },
@@ -275,7 +357,13 @@
         "l": "Real chance produces clusters and streaks, but our image of randomness is smooth, so we see patterns that are not there.",
         "b": "People thought the birth order girl-boy-girl-boy-boy-girl was likelier than boy-girl-boy-boy-boy-boy; both are equally likely. Londoners thought German bombs were aimed because some areas were hit repeatedly. Later, Amos showed the basketball \"hot hand\" is an illusion, and with Don Redelmeier showed arthritis pain does not track the weather, though patients kept believing it did.",
         "q": "single day of severe pain and extreme weather might sustain a lifetime of belief in a relation between them",
-        "p": "section 15"
+        "p": "section 15",
+        "w": [
+         {
+          "t": "Users complained that the iPod's shuffle was not random because it sometimes played the same artist twice in a row. Steve Jobs said Apple was making it less random to make it feel more random.",
+          "label": "iPod shuffle change (2005)"
+         }
+        ]
        },
        {
         "t": "A vivid description drowns out the odds",
@@ -312,7 +400,17 @@
        {
         "t": "Easy memories feel more common",
         "l": "People think more words start with K than have K third, because first letters are easier to search.",
-        "b": "In fact K, and letters like R, L, N and V, appear about twice as often in third place. In another test, a list with more men's names but famous women's names was judged to contain more women."
+        "b": "In fact K, and letters like R, L, N and V, appear about twice as often in third place. In another test, a list with more men's names but famous women's names was judged to contain more women.",
+        "w": [
+         {
+          "t": "After the September 11 attacks, many Americans drove instead of flying. Gerd Gigerenzer estimated that this shift caused roughly 1,500 extra road deaths in the following year, because vivid images of the attacks made flying seem far riskier than it was.",
+          "label": "Post 9/11 driving deaths (Gigerenzer)"
+         },
+         {
+          "t": "Heavy news coverage made 2001 the 'Summer of the Shark' in the US. Shark attacks were not unusually frequent that year, but they suddenly felt common.",
+          "label": "Summer of the Shark (2001)"
+         }
+        ]
        },
        {
         "t": "Our first story locks in",
@@ -320,7 +418,13 @@
         "b": "Will Egypt attack? Will my husband leave? People answer with stories, not odds, and their own plans are easier to imagine than an opponent's.",
         "q": "There is much evidence showing that, once an uncertain situation has been perceived or interpreted in a particular fashion, it is quite difficult to view it in any other way.",
         "p": "section 13",
-        "e": "A Jew in Paris in 1939 could easily imagine the Germans behaving as in the last war, and hardly at all as they actually would."
+        "e": "A Jew in Paris in 1939 could easily imagine the Germans behaving as in the last war, and hardly at all as they actually would.",
+        "w": [
+         {
+          "t": "A 2004 US Senate Intelligence Committee report found that analysts assessing Iraq's weapons programs started from the assumption that Iraq had them. They then read ambiguous evidence to fit that story and called the problem a kind of groupthink.",
+          "label": "Senate report on Iraq WMD intelligence (2004)"
+         }
+        ]
        },
        {
         "t": "Memory writes our forecasts",
@@ -335,21 +439,43 @@
      {
       "t": "Starting numbers drag estimates",
       "l": "Any number you see first, even a meaningless one, pulls your guess toward it.",
-      "b": "Students asked to quickly estimate 8x7x6x5x4x3x2x1 guessed a median of 2,250; those shown 1x2x3 and so on up to 8 guessed 512. The real answer is 40,320. A spun wheel of fortune also shifted guesses about African nations in the UN. They called this **anchoring**, though they never agreed whether it was a true heuristic."
+      "b": "Students asked to quickly estimate 8x7x6x5x4x3x2x1 guessed a median of 2,250; those shown 1x2x3 and so on up to 8 guessed 512. The real answer is 40,320. A spun wheel of fortune also shifted guesses about African nations in the UN. They called this **anchoring**, though they never agreed whether it was a true heuristic.",
+      "w": [
+       {
+        "t": "Dan Ariely, George Loewenstein and Drazen Prelec had students write the last two digits of their Social Security number before bidding on items like wine. Students with higher digits bid noticeably more.",
+        "label": "Social Security number bidding study (2003)"
+       },
+       {
+        "t": "Gregory Northcraft and Margaret Neale gave real estate agents the same house with different listing prices. The agents' appraisals moved with the listing price, though most denied it had influenced them.",
+        "label": "Northcraft and Neale real estate study (1987)"
+       }
+      ]
      },
      {
       "t": "Regression to the mean fools teachers",
       "l": "Extreme performances tend to be followed by ordinary ones, so praise seems to backfire and criticism seems to work.",
       "b": "Israeli flight instructors believed scolding beat praise: pilots praised after a great flight did worse next time, and scolded ones did better. Danny explained they would have drifted back to average anyway. This is **regression to the mean**.",
       "q": "it is part of the human condition that we are statistically punished for rewarding others and rewarded for punishing them.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Athletes who appear on the cover of Sports Illustrated often slump afterward, which fans call a jinx. They usually made the cover after an unusually strong stretch, so a return toward their normal level was likely anyway.",
+        "label": "Sports Illustrated cover jinx"
+       }
+      ]
      },
      {
       "t": "The past looks inevitable afterward",
       "l": "Once we know an outcome, we believe we saw it coming, which hides how uncertain the world is.",
       "b": "Baruch Fischhoff asked people to predict events of Nixon's 1972 trip to China, then later recall their predictions. They remembered giving higher odds to what actually happened. He named it **hindsight bias**. Amos told a room of historians that their tidy narratives were the same error, which he called creeping determinism. Danny saw it earlier when psychoanalysts said a patient's suicide had been obvious, after the fact.",
       "q": "He who sees the past as surprise-free is bound to have a future full of surprises.",
-      "p": "section 14"
+      "p": "section 14",
+      "w": [
+       {
+        "t": "Roberta Wohlstetter showed that the warnings before Pearl Harbor looked obvious only in hindsight. At the time they were buried among many conflicting signals, or noise.",
+        "label": "Wohlstetter, Pearl Harbor: Warning and Decision (1962)"
+       }
+      ]
      },
      {
       "t": "Biases are footprints of heuristics",
@@ -375,7 +501,13 @@
         "l": "Bernoulli explained caution by saying money's value shrinks the more you have.",
         "b": "In 1738 Daniel Bernoulli asked why a pauper would sell a 50-50 ticket for 20,000 ducats for just 9,000. His answer was **utility** with diminishing value. It explained buying insurance, but not buying lottery tickets.",
         "q": "The more money one has, the less he values each additional increment",
-        "p": "section 16"
+        "p": "section 16",
+        "w": [
+         {
+          "t": "Daniel Kahneman and Angus Deaton found that Americans' life evaluations kept rising with income. Day-to-day emotional well-being, however, rose much less beyond an annual income of about 75,000 dollars.",
+          "label": "Kahneman and Deaton income study (2010)"
+         }
+        ]
        },
        {
         "t": "Rationality has consistency rules",
@@ -411,14 +543,26 @@
         "l": "The closer you came to winning, the worse losing feels.",
         "b": "People whose lottery ticket was one digit off the winner felt worse than those far off. Later research found bronze medalists happier than silver medalists.",
         "q": "In defiance of logic, there is a definite sense that one comes closer to winning the lottery when one's ticket number is similar to the number that won",
-        "p": "section 16"
+        "p": "section 16",
+        "w": [
+         {
+          "t": "Researchers rated the faces of Olympic medalists and found bronze medalists looked happier than silver medalists. Silver winners compared themselves with gold, while bronze winners compared themselves with getting nothing.",
+          "label": "Medvec, Madey and Gilovich Olympic study (1995)"
+         }
+        ]
        },
        {
         "t": "Acting feels worse than not acting",
         "l": "People regret things they did more than things they failed to do.",
         "b": "After 1973, Israelis regretted being surprised, not failing to return the Sinai, which might have prevented the war. Changing the status quo carries more blame than keeping it, which explains much hesitation.",
         "q": "When one fails to take action that could have avoided a disaster, one does not accept responsibility for the occurrence of the disaster.",
-        "p": "section 16"
+        "p": "section 16",
+        "w": [
+         {
+          "t": "Ilana Ritov and Jonathan Baron found that many parents would not vaccinate a child if the vaccine itself carried a small risk of death. They accepted a larger risk of the child dying from the disease, because harm from acting felt worse than harm from not acting.",
+          "label": "Ritov and Baron vaccination study (1990)"
+         }
+        ]
        },
        {
         "t": "Caution is a fee to avoid regret",
@@ -436,14 +580,30 @@
       "b": "Jack and Jill both have 5 million today, but yesterday Jack had 1 million and Jill 9. They are not equally happy. Like light or sound, money is felt as change. Kenneth Arrow asked the key question: what counts as a loss? It depends on expectations. A trader expecting a $1 million bonus who gets $500,000 feels a loss.",
       "q": "The reference point was a state of mind.",
       "p": "section 17",
-      "e": "A monkey happy with a cucumber throws it back once the monkey next door gets a banana."
+      "e": "A monkey happy with a cucumber throws it back once the monkey next door gets a banana.",
+      "w": [
+       {
+        "t": "Philip Brickman and colleagues found that lottery winners were not much happier than ordinary people a while after their win. They had quickly adjusted to their new wealth as the new reference point.",
+        "label": "Brickman lottery winner study (1978)"
+       }
+      ]
      },
      {
       "t": "Losses hurt more than gains please",
       "l": "People play safe to protect gains but gamble to avoid a sure loss, and need big odds to accept any risk of losing.",
       "b": "Amos asked: what if we flip the signs? Offered $500 sure or a 50-50 shot at $1,000, people take the sure thing. Facing a sure $500 loss or a 50-50 chance of losing $1,000, they gamble. To flip a coin for $100, most want to win $200. This **loss aversion** likely helped survival.",
       "q": "For most people, the happiness involved in receiving a desirable object is smaller than the unhappiness involved in losing the same object.",
-      "p": "section 17"
+      "p": "section 17",
+      "w": [
+       {
+        "t": "Devin Pope and Maurice Schweitzer analyzed millions of PGA Tour putts. Golfers sank putts for par more often than equally hard putts for birdie, because missing par feels like a loss.",
+        "label": "Pope and Schweitzer PGA putting study (2011)"
+       },
+       {
+        "t": "Boston condo owners facing a loss relative to their purchase price set higher asking prices than other owners and took longer to sell.",
+        "label": "Genesove and Mayer Boston condo study (2001)"
+       }
+      ]
      },
      {
       "t": "Long odds get too much weight",
@@ -451,14 +611,30 @@
       "b": "A one-in-a-billion chance is felt like one-in-ten-thousand. Weighting probabilities this way also explains the Allais paradox.",
       "q": "If you think about the possibilities at all, you think of them too much",
       "p": "section 17",
-      "e": "When your daughter is late, a tiny risk fills your mind."
+      "e": "When your daughter is late, a tiny risk fills your mind.",
+      "w": [
+       {
+        "t": "When the US Powerball jackpot reached about 1.5 billion dollars, people lined up across the country to buy tickets. The odds of winning stayed around one in 292 million.",
+        "label": "Powerball record jackpot (2016)"
+       }
+      ]
      },
      {
       "t": "Wording flips the choice",
       "l": "The same options described as gains or as losses lead people to opposite decisions.",
       "b": "In the Asian Disease Problem, most chose to save 200 of 600 people for sure. Told instead that 400 would die for sure, most chose the gamble. Lung cancer patients chose surgery far more often when told of a 90 percent survival rate than a 10 percent death rate. They called this **framing**.",
       "q": "People did not choose between things. They chose between descriptions of things.",
-      "p": "section 17"
+      "p": "section 17",
+      "w": [
+       {
+        "t": "Irwin Levin and Gary Gaeth found that people rated the same ground beef better when it was labeled 75 percent lean than when it was labeled 25 percent fat.",
+        "label": "Levin and Gaeth ground beef study (1988)"
+       },
+       {
+        "t": "The US credit card industry pushed for any price difference to be described as a discount for paying cash, not a surcharge for using a card. A surcharge feels like a loss.",
+        "label": "Cash discount versus card surcharge"
+       }
+      ]
      },
      {
       "t": "Prospect theory: math with psychology",
@@ -594,7 +770,13 @@
         "l": "A tidy explanation can hide a more common cause, so doctors must recall base rates.",
         "b": "A crash victim's irregular heartbeat was blamed on her history of overactive thyroid. Redelmeier asked for more common causes and they found a collapsed lung. Her thyroid was normal.",
         "q": "You need to be so careful when there is one simple diagnosis that instantly pops into your mind that beautifully explains everything all at once.",
-        "p": "section 15"
+        "p": "section 15",
+        "w": [
+         {
+          "t": "Medical students are taught the saying 'When you hear hoofbeats, think horses, not zebras.' It reminds them that a common disease is usually more likely than an exotic one that seems to fit perfectly.",
+          "label": "Theodore Woodward's 'think horses' maxim (1940s)"
+         }
+        ]
        },
        {
         "t": "Endings shape memories of pain",
@@ -616,7 +798,17 @@
         "k": "join",
         "b": "Base-rate neglect, peak-end memory and the split between patient and policy are all systematic, which is exactly what makes them fixable. Redelmeier also proved phone use while driving is as dangerous as legal-limit drinking.",
         "q": "What was so compelling is that the mistakes were predictable and systematic.",
-        "p": "section 15"
+        "p": "section 15",
+        "w": [
+         {
+          "t": "The World Health Organization's 19-item Surgical Safety Checklist was tested in eight hospitals around the world. Deaths and major complications fell sharply after it was introduced.",
+          "label": "WHO Surgical Safety Checklist (2008)"
+         },
+         {
+          "t": "Peter Pronovost's simple checklist for inserting central lines nearly eliminated those catheter infections in Michigan intensive care units.",
+          "label": "Michigan Keystone ICU project (2000s)"
+         }
+        ]
        }
       ]
      },
@@ -625,27 +817,55 @@
       "l": "Richard Thaler used their work to show that people's mistakes do not cancel out in markets, founding behavioral economics.",
       "b": "Thaler kept a list of things people do that economics says they don't: refusing to sell what they own at prices they'd never pay (the **endowment effect**), going to games only because they paid (ignoring **sunk cost**), wanting fewer choices. Economists said errors were random and washed out. Kahneman and Tversky showed they were not.",
       "q": "They had one idea. Which was systematic bias.",
-      "p": "section 17"
+      "p": "section 17",
+      "w": [
+       {
+        "t": "Richard Thaler and Shlomo Benartzi's Save More Tomorrow plan had workers commit in advance to putting part of future raises into savings. Savings rates at participating firms rose substantially, and Thaler later won the 2017 economics Nobel.",
+        "label": "Save More Tomorrow (2004)"
+       }
+      ]
      },
      {
       "t": "Policy can arrange the choices",
       "l": "Cass Sunstein used their ideas in the White House to design how choices are presented, so people do better without being forced.",
       "b": "People follow the path of least resistance and respond to descriptions. **Choice architecture** uses that: automatic enrollment in retirement plans raised participation by about 30 points; automatic school meals for homeless children fed about 40 percent more poor kids; fuel labels began showing gallons per hundred miles.",
-      "e": "Making the healthy option the default rather than asking people to sign up."
+      "e": "Making the healthy option the default rather than asking people to sign up.",
+      "w": [
+       {
+        "t": "The UK government's Behavioural Insights Team sent tax letters saying that most people in the recipient's area pay on time. Late payers paid more promptly, with no new penalties.",
+        "label": "UK Behavioural Insights Team tax letters (2010s)"
+       }
+      ]
      },
      {
       "t": "Change the cockpit, not the pilot",
       "l": "Amos told Delta that pilots' mental errors can't be trained away, so the crew must be free to question the captain.",
       "b": "People rarely see their own errors but can spot others'. Delta changed cockpit culture so autocratic captains were no longer accepted, and wrong-airport landings stopped.",
       "q": "You aren't going to train the decision-making weaknesses out of the pilots.",
-      "p": "section 19"
+      "p": "section 19",
+      "w": [
+       {
+        "t": "United Airlines Flight 173 ran out of fuel near Portland while the captain focused on a landing gear problem and the crew failed to press him. United responded by creating crew resource management training, which teaches crews to challenge the captain.",
+        "label": "United Flight 173 and crew resource management (1978)"
+       },
+       {
+        "t": "In the deadliest accident in aviation history, a KLM captain began his takeoff without clearance at Tenerife. Crew members' doubts were not forcefully voiced, and the disaster pushed the industry toward flatter cockpits.",
+        "label": "Tenerife airport disaster (1977)"
+       }
+      ]
      },
      {
       "t": "Numbers alone don't move leaders",
       "l": "When Danny gave Israel's foreign ministry precise odds of war, an official shrugged them off, and he gave up on decision analysis.",
       "b": "They had hoped leaders would state probabilities and judge decisions by process rather than outcome. A 10 percent rise in the chance of war with Syria seemed \"a small difference\" to the official, who preferred his gut. Checks must work with how people think, not just hand them numbers.",
       "q": "No one ever made a decision because of a number. They need a story.",
-      "p": "section 16"
+      "p": "section 16",
+      "w": [
+       {
+        "t": "The night before the Challenger launch, engineers at Morton Thiokol warned that cold weather could make the O-ring seals fail. Managers overruled them, and the shuttle broke apart shortly after liftoff.",
+        "label": "Challenger launch decision (1986)"
+       }
+      ]
      },
      {
       "t": "Accept error as human, not shameful",
@@ -653,7 +873,13 @@
       "k": "join",
       "b": "Checklists in hospitals, behavioral economics, default options, questioning crews, and the lesson that bare numbers fail all rest on one shift: error is neither denied nor demonized, just expected. As Amos said, it is sometimes easier to make the world better than to prove you did.",
       "q": "Amos gave everyone permission to accept human error",
-      "p": "section 20"
+      "p": "section 20",
+      "w": [
+       {
+        "t": "NASA's Aviation Safety Reporting System lets pilots and controllers confidentially report their own mistakes and near misses, with limited protection from penalties. Treating errors as normal data rather than disgrace has helped make flying far safer.",
+        "label": "NASA Aviation Safety Reporting System (1976)"
+       }
+      ]
      }
     ]
    }

@@ -47,20 +47,42 @@
         "l": "Strict criteria can turn away a clearly suffering person for missing one symptom or a few days.",
         "b": "As a Stanford lab manager, Wang ran long structured diagnostic interviews. A man who wept at random and was plainly depressed could be ruled out of a depression study because he had four of the nine symptoms instead of five, or had felt this way for a week and a half instead of two.",
         "q": "doing hundreds, if not thousands, of interviews made it clear to me that diagnoses were rarely cut-and-dried.",
-        "p": "section 11, Diagnosis"
+        "p": "section 11, Diagnosis",
+        "w": [
+         {
+          "t": "Under DSM-5, a schizophrenia diagnosis requires signs of the disturbance lasting at least six months. Someone with the same symptoms for a shorter stretch falls into a different category, schizophreniform disorder, purely because of the calendar.",
+          "label": "DSM-5 duration criterion for schizophrenia (2013)"
+         }
+        ]
        },
        {
         "t": "The manual shifts with the culture",
         "l": "Each new edition of the DSM redraws the lines, which changes who counts as ill.",
         "b": "An earlier edition listed a form of homosexuality as a disorder. The 2013 edition dropped the schizophrenia subtypes, such as \"paranoid,\" and tightened schizoaffective disorder so that it is judged across a whole lifetime of illness. Wang read the changes nervously, afraid her own diagnosis had been erased.",
-        "e": "Pop culture lost \"paranoid schizophrenic\" as an official label to hang crimes on when the subtype disappeared."
+        "e": "Pop culture lost \"paranoid schizophrenic\" as an official label to hang crimes on when the subtype disappeared.",
+        "w": [
+         {
+          "t": "The American Psychiatric Association voted to remove homosexuality as a mental disorder from the DSM, so millions of people stopped counting as ill overnight without any change in their brains.",
+          "label": "APA removes homosexuality from the DSM (1973)"
+         },
+         {
+          "t": "DSM-5 folded Asperger's disorder into the single category of autism spectrum disorder. People who had built an identity around the old label suddenly found it no longer officially existed.",
+          "label": "Asperger's merged into autism spectrum disorder (2013)"
+         }
+        ]
        },
        {
         "t": "Biology can't replace categories yet",
         "l": "Researchers want brain-based measures instead of symptom lists, but they are not close to delivering them.",
         "b": "In 2013 the US National Institute of Mental Health said the DSM was not good enough for research and launched its own project to classify disorders by brain biology. The DSM's defenders replied that patients are suffering now. A psychiatrist Wang interviewed doubted that schizophrenia could ever have a single biomarker, since so many different paths lead to the same syndrome.",
         "q": "I think trying to do biomarkers of schizophrenia as an entity is probably a hopeless task",
-        "p": "section 11, Diagnosis"
+        "p": "section 11, Diagnosis",
+        "w": [
+         {
+          "t": "The US National Institute of Mental Health launched the Research Domain Criteria to study mental illness through brain circuits and behavior rather than DSM categories. More than a decade later, clinics still diagnose with symptom checklists.",
+          "label": "NIMH Research Domain Criteria (RDoC, 2009)"
+         }
+        ]
        },
        {
         "t": "Crude categories still guide care",
@@ -68,7 +90,13 @@
         "k": "join",
         "b": "Cutoffs that exclude people, a manual that keeps changing and biology that is not ready all lead to one conclusion. Diagnosis rests on human judgment. A psychiatrist can treat the \"almost depressed\" man the lab turned away. That same judgment holds great power over how patients see themselves and how courts, families and insurers treat them.",
         "q": "Clinical flexibility has its benefits. It also has the potential for human error, as well as the ability to harm.",
-        "p": "section 11, Diagnosis"
+        "p": "section 11, Diagnosis",
+        "w": [
+         {
+          "t": "The antipsychotic quetiapine (Seroquel) is widely prescribed off-label in low doses for sleep and anxiety. Doctors stretch a drug approved for one category to cover very different problems, and this sometimes helps and sometimes carries serious side effects.",
+          "label": "Off-label quetiapine prescribing"
+         }
+        ]
        }
       ]
      },
@@ -77,7 +105,13 @@
       "l": "Wang identifies with schizophrenia as a broad group of related psychotic disorders, not one fixed disease.",
       "b": "Eugen Bleuler coined \"schizophrenia\" in 1908 and wrote of \"the group of schizophrenias\": a genus rather than a species. The name means \"split mind,\" which led to sloppy everyday uses (a \"schizophrenic\" stock market) and to confusion with split personality, a different condition.\n\nWang's own diagnosis is unfamiliar to most people, so she claims the wider family. Her phrase for it: \"the shaggy, sharp-toothed thing, and not the wolf.\"",
       "q": "As a concept, the schizophrenias encompass a range of psychotic disorders, and it is a genus that I choose to identify with",
-      "p": "section 11, Diagnosis"
+      "p": "section 11, Diagnosis",
+      "w": [
+       {
+        "t": "DSM-5 groups schizophrenia with schizoaffective disorder, delusional disorder, brief psychotic disorder and others in one chapter called the 'schizophrenia spectrum and other psychotic disorders,' which treats them as related conditions.",
+        "label": "DSM-5 schizophrenia spectrum chapter (2013)"
+       }
+      ]
      },
      {
       "t": "Causes and explanations answer different questions",
@@ -87,7 +121,17 @@
         "t": "Genes load the gun, stress fires",
         "l": "A genetic weak spot may only become illness when enough stress presses on it.",
         "b": "Identical twins share all their genes, yet only 40 to 50 percent of the time do both develop schizophrenia. The **diathesis-stress model** says vulnerability blooms only under enough strain, including strain before birth. Wang's birth was difficult, and her newly immigrated mother was under heavy stress.\n\nOn a train in Taiwan, her mother drew the family tree and marked the mentally ill with X's. What struck Wang was the number of blank branches. Her mother refused to mark herself.",
-        "e": "Her mother told Wang's first psychiatrist there was no mental illness in the family: \"No one talks about these things.\""
+        "e": "Her mother told Wang's first psychiatrist there was no mental illness in the family: \"No one talks about these things.\"",
+        "w": [
+         {
+          "t": "The Genain sisters were identical quadruplets who all developed schizophrenia. NIMH studied them for decades, and although they shared the same genes, their illness varied in severity, which pointed to environment shaping how a shared vulnerability played out.",
+          "label": "Genain quadruplets (NIMH studies)"
+         },
+         {
+          "t": "A large Psychiatric Genomics Consortium study in Nature found 108 genetic locations linked to schizophrenia. Each one has a small effect, so the findings point to many genes raising risk rather than to a single cause.",
+          "label": "Schizophrenia genetics study, Nature (2014)"
+         }
+        ]
        },
        {
         "t": "Spiritual stories supply a capital-W Why",
@@ -101,7 +145,13 @@
         "l": "The idea that schizophrenia persists because it fuels genius is tempting, but it can keep people from getting help.",
         "b": "Some researchers ask why schizophrenia genes survive at all. One theory says they were dragged along with the genes for language and creativity. Another says people with schizophrenia were evolution's cult leaders, splitting groups apart. Wang worries that the genius framing makes staying psychotic look worth it. She and her loved ones would never pay that price.",
         "q": "I worry that seeing schizophrenia as a gateway to artistic brilliance glamorizes the disorder in unhealthy ways, therefore preventing suffering schizophrenics from seeking help.",
-        "p": "section 11, Diagnosis"
+        "p": "section 11, Diagnosis",
+        "w": [
+         {
+          "t": "The Oscar-winning film about mathematician John Nash tied schizophrenia and genius together in the public mind. That framing makes the illness seem like the price of brilliance.",
+          "label": "A Beautiful Mind (2001)"
+         }
+        ]
        },
        {
         "t": "Every origin story asks what to do",
@@ -137,21 +187,39 @@
        {
         "t": "Possession tales leave out the inside",
         "l": "Stories of the \"possessed\" focus on the terrified family and never show what the ill person felt.",
-        "b": "In 1988 Lothell Tate shot her brother Malcoum, who had severe paranoid schizophrenia, thirteen times while their mother waited in the car. Headlines called it the end of the family's \"nightmare.\" Wang pairs the case with *The Exorcist*, where sweet Regan simply vanishes once possessed.\n\nIn both stories we see the nightmare to be solved. Of Malcoum's inner life we have only hearsay and his last words: \"Whatcha doing?\""
+        "b": "In 1988 Lothell Tate shot her brother Malcoum, who had severe paranoid schizophrenia, thirteen times while their mother waited in the car. Headlines called it the end of the family's \"nightmare.\" Wang pairs the case with *The Exorcist*, where sweet Regan simply vanishes once possessed.\n\nIn both stories we see the nightmare to be solved. Of Malcoum's inner life we have only hearsay and his last words: \"Whatcha doing?\"",
+        "w": [
+         {
+          "t": "The film tells its story through the frightened mother and the priests. The possessed girl Regan appears almost entirely as a monster to be fought, not as someone whose experience we share.",
+          "label": "The Exorcist (1973)"
+         }
+        ]
        },
        {
         "t": "Alzheimer's, not diabetes",
         "l": "Depression is compared to a manageable illness, while schizophrenia is compared to an incurable decline.",
         "b": "The diabetes comparison says: not your fault, and fine if you manage it. The Alzheimer's comparison says: not your fault, but you are gone and a burden until you die. A NAMI mother uses exactly this comparison to argue for forced treatment.",
         "q": "Schizophrenia, on the other hand, is compared to Alzheimer’s, it’s still not your fault if you get it, but there’s no fixing it",
-        "p": "section 12, Toward a Pathology of the Possessed"
+        "p": "section 12, Toward a Pathology of the Possessed",
+        "w": [
+         {
+          "t": "Emil Kraepelin named the illness 'dementia praecox,' meaning premature dementia. From the start, the name built in the expectation of an inevitable mental decline.",
+          "label": "Kraepelin's 'dementia praecox' (1890s)"
+         }
+        ]
        },
        {
         "t": "News ties psychosis to massacres",
         "l": "The press mentions schizophrenia mostly beside violence, so the public pictures killers.",
         "b": "A 2015 Newsweek piece on the Charleston shooting linked psychosis to a series of mass shooters. Wang notes that this is nearly the only context in which she sees schizophrenia in the news.",
         "q": "Schizophrenics are seen as some of the most dysfunctional members of society: we are homeless, we are inscrutable, and we are murderers.",
-        "p": "section 13, High-Functioning"
+        "p": "section 13, High-Functioning",
+        "w": [
+         {
+          "t": "After Jared Loughner shot Representative Gabby Giffords and others in Tucson, his schizophrenia diagnosis became a central thread of national coverage. That reinforced the link between the illness and mass violence.",
+          "label": "Tucson shooting coverage (2011)"
+         }
+        ]
        },
        {
         "t": "She refuses to presume deletion",
@@ -168,14 +236,26 @@
       "l": "Relatives of severely ill people often have nowhere to turn, and that burden can break them.",
       "b": "NAMI, the largest US mental health group, was started by mothers and mainly serves families. Its course treats a relative's diagnosis as a trauma for the family. One NAMI member, Beth, says her schizoaffective relative has been hospitalized over seventy times, and that there is no long-term care anywhere unless you are rich.\n\nWang cannot help sympathizing with Beth, and cannot feel completely hostile even toward the Tates. On the stand, Lothell described the killing as an act of love.",
       "q": "The burden of care becomes the burden that breaks people.",
-      "p": "section 12, Toward a Pathology of the Possessed"
+      "p": "section 12, Toward a Pathology of the Possessed",
+      "w": [
+       {
+        "t": "The National Alliance on Mental Illness was founded by family members of people with serious mental illness. They had found little support and organized around a kitchen table in Madison, Wisconsin.",
+        "label": "NAMI founding (1979)"
+       }
+      ]
      },
      {
       "t": "Lack of insight becomes license to force",
       "l": "If the ill are assumed unable to know they are ill, their choices can be overruled.",
       "b": "In psychiatry, **insight** means awareness of your own illness. California's AB 1421 allowed court-ordered outpatient treatment on that basis. At the hearings the room literally split: well-dressed family members on one side, people with the illnesses on the other.\n\nPeer advocate Julian Plumadore got better only after being told he knew best what he needed. He argues that forced treatment traumatizes and that people must decide what goes into their own bodies.",
       "q": "Sartre claimed, “We are our choices,” but what has a person become when it’s assumed that said person is innately incapable of choice?",
-      "p": "section 12, Toward a Pathology of the Possessed"
+      "p": "section 12, Toward a Pathology of the Possessed",
+      "w": [
+       {
+        "t": "Andrew Goldstein, who had untreated schizophrenia, pushed Kendra Webdale in front of a subway train. New York then passed a law letting courts order people into outpatient psychiatric treatment against their wishes.",
+        "label": "Kendra's Law, New York (1999)"
+       }
+      ]
      },
      {
       "t": "On the ward, nothing you say counts",
@@ -186,21 +266,39 @@
         "l": "Patients' true statements are doubted, while false things about them are accepted.",
         "b": "Nellie Bly, who faked madness in 1887 to expose an asylum, found that the more she insisted she was sane, the more the doctors doubted it. A nurse asked Wang how she was \"really\" doing. In Louisiana she said she felt \"unsafe.\" The hospital read that as both suicidal and paranoid and recorded a conspiracy delusion she never described.",
         "q": "a primary feature of the experience of staying in a psychiatric hospital is that you will not be believed about anything.",
-        "p": "section 16, On the Ward"
+        "p": "section 16, On the Ward",
+        "w": [
+         {
+          "t": "In David Rosenhan's study, sane volunteers got themselves admitted to psychiatric hospitals. Once inside, staff described their ordinary note-taking as 'writing behavior,' a symptom. The study's methods have since been seriously questioned, but it shaped debate for decades.",
+          "label": "Rosenhan, 'On Being Sane in Insane Places' (1973)"
+         }
+        ]
        },
        {
         "t": "Locked in with no end date",
         "l": "Involuntary patients can't know when, or if, they will be released.",
         "b": "\"Discharge\" becomes a sacred word on the ward. Voluntary patients can check out like guests at a hotel. In the ER, Wang was held in leather restraints and threatened with more after slipping one hand free. Bly and the researcher David Rosenhan, whose healthy volunteers got themselves admitted, always had a way out: they could reveal the trick.",
         "q": "I doubt they ever felt the absolute terror that coincides with not knowing when, or if, you will get out of such a place.",
-        "p": "section 16, On the Ward"
+        "p": "section 16, On the Ward",
+        "w": [
+         {
+          "t": "California's 5150 hold lets someone be detained for 72 hours. It can then be extended with a 14-day certification (a 5250) and beyond, so a patient who enters for three days may not know when they will leave.",
+          "label": "California 5150 and 5250 holds"
+         }
+        ]
        },
        {
         "t": "Treatment resembles prison",
         "l": "Involuntary holds share the core features of incarceration, and many ill people end up in actual jails.",
         "b": "California's \"5150\" hold comes with a script telling people they may leave a note saying where they have been taken, wording that reads like a kidnapping. One woman Wang interviewed was put on a hold after asking a welfare office for help, and saw no care at all. About 1.3 million people with mental illness are in US jails and prisons.",
         "q": "For those of us living with severe mental illness, the world is full of cages where we can be locked in.",
-        "p": "section 16, On the Ward"
+        "p": "section 16, On the Ward",
+        "w": [
+         {
+          "t": "Large county jails such as Cook County Jail in Chicago and the Los Angeles County jail system are often described as among the largest mental health facilities in the United States, because so many inmates are mentally ill.",
+          "label": "US jails as de facto psychiatric institutions"
+         }
+        ]
        },
        {
         "t": "Forced care scarred more than it healed",
@@ -217,7 +315,13 @@
       "l": "Universities often remove mentally ill students to limit their own liability instead of accommodating them.",
       "b": "At Yale, friends warned Wang never to tell the health service she had thought about suicide. Her mood stabilizer had never once reached a working level in her blood. After a second hospitalization she was told to leave at once and to call it a \"voluntary\" leave so it wouldn't mark her record. A year later she was denied readmission without explanation.\n\nReporting in 2014 found the same pattern nationally, despite disability law. Schools fear lawsuits over suicides and shootings.",
       "q": "we don’t necessarily think you’ll be safer at home. But we just can’t have you here.",
-      "p": "section 14, Yale Will Not Save You"
+      "p": "section 14, Yale Will Not Save You",
+      "w": [
+       {
+        "t": "George Washington University suspended student Jordan Nott after he sought hospital care for depression and suicidal thoughts. He sued, and the university settled.",
+        "label": "Jordan Nott v. George Washington University (2006 settlement)"
+       }
+      ]
      },
      {
       "t": "Losing credibility means losing personhood",
@@ -259,7 +363,13 @@
       "l": "Society, and even researchers, measure whether someone with schizophrenia is doing well mainly by whether they work.",
       "b": "Employment is the main marker of \"high-functioning\" in research. Elyn Saks was advised to work fast food before returning to law school. Wang tells her insurer she can't work at McDonald's but can run her own freelance business, because she needs control over her schedule. Her disability benefits for a \"mental nervous condition\" were capped at twenty-four months.",
       "q": "Most critically, a capitalist society values productivity in its citizens above all else",
-      "p": "section 13, High-Functioning"
+      "p": "section 13, High-Functioning",
+      "w": [
+       {
+        "t": "US Social Security disability rules hinge on 'substantial gainful activity.' Earning above a set monthly amount can count as evidence that someone is not disabled, however ill they are.",
+        "label": "SSDI substantial gainful activity rule"
+       }
+      ]
      },
      {
       "t": "Distancing from her own people",
@@ -281,7 +391,13 @@
       "k": "join",
       "b": "The pecking order, the credentials, the armor, the job test, the distancing and the bent ambition all meet here. Her mind fractures, then reassembles, and she is once again a recognizable self. After her talk, a clinician said it reminded her that patients are human. Wang knew she had either fooled or convinced her: \"Either way, I knew, was a victory.\"\n\nSome markers of doing well come down to fate. Others can be changed: early-intervention programs that let young patients help steer their own care improve their odds.",
       "q": "Like Saks, I am high-functioning, but I’m a high-functioning person with an unpredictable and low-functioning illness.",
-      "p": "section 13, High-Functioning"
+      "p": "section 13, High-Functioning",
+      "w": [
+       {
+        "t": "Elyn Saks is a USC law professor and MacArthur fellow who has schizophrenia. In her memoir she describes holding an elite career while still having severe psychotic episodes.",
+        "label": "Elyn Saks, The Center Cannot Hold (2007)"
+       }
+      ]
      }
     ]
    },
@@ -294,7 +410,13 @@
       "l": "Before a psychotic episode she feels an agitated sense that the world no longer holds together.",
       "b": "Clinicians can observe hallucinations and delusions from outside. Nobody has a checklist for how they feel. In the early phase (the **prodrome**), every object, the sky, the curtains, the dog, demands attention as a separate thing.\n\nWang responds by building structure: rearranging her studio, buying five planners, defining her core values. Her therapist later said ritual helps but is no solution.",
       "q": "The more I consider the world, the more I realize that it’s supposed to have a cohesion that no longer exists, or that it is swiftly losing",
-      "p": "section 18, Reality, On-Screen"
+      "p": "section 18, Reality, On-Screen",
+      "w": [
+       {
+        "t": "Psychiatrist Karl Jaspers described a 'delusional atmosphere' that comes before full delusions: an uncanny sense that everything has changed and means something, though the person cannot say what.",
+        "label": "Jaspers, General Psychopathology (1913)"
+       }
+      ]
      },
      {
       "t": "Then belief turns porous",
@@ -344,14 +466,26 @@
       "l": "Immersive films and books can pull her into their worlds when her hold on reality is weak.",
       "b": "During the film *Lucy*, about a woman who unlocks her whole brain, Wang felt herself gaining powers and took her emergency medication. While psychotic, after an episode of *Doctor Who*, she needed her husband to explain what television is. An audiobook convinced her she rode horses at a boarding school.\n\nMovies are built to make us believe, and better special effects make them more convincing. When she was well, she watched *Catching Fire* with her boundaries intact.",
       "q": "The trouble for you might be that she can actually do them.",
-      "p": "section 18, Reality, On-Screen"
+      "p": "section 18, Reality, On-Screen",
+      "w": [
+       {
+        "t": "Psychiatrist Joel Gold and philosopher Ian Gold described patients who believed their lives were being secretly filmed like the movie The Truman Show. A film's plot became the shape of their delusion.",
+        "label": "The 'Truman Show delusion'"
+       }
+      ]
      },
      {
       "t": "Make-believe sits close to delusion",
       "l": "Children's games of pretend can slide toward shared delusion, as in the Slender Man stabbing.",
       "b": "In 2014 two twelve-year-olds stabbed a friend nineteen times to please the Slender Man, an internet monster backed by faked documents. One girl was later diagnosed with schizophrenia, like her father.\n\nIn second grade, Wang insisted to her friends that they lived inside *The NeverEnding Story* and would not admit it was a game, even as a friend sobbed. She wonders what forums full of \"proof\" would have done to her.",
       "q": "Imagination has a power in childhood that it lacks in older years.",
-      "p": "section 17, The Slender Man, the Nothing, and Me"
+      "p": "section 17, The Slender Man, the Nothing, and Me",
+      "w": [
+       {
+        "t": "Teenagers Pauline Parker and Juliet Hulme built an elaborate shared fantasy world, then killed Parker's mother in Christchurch, New Zealand. The case was later dramatized in the film Heavenly Creatures (1994).",
+        "label": "Parker-Hulme murder case (1954)"
+       }
+      ]
      },
      {
       "t": "Insight can live inside the madness",
@@ -359,7 +493,13 @@
       "k": "join",
       "b": "The prodrome, porous belief, Cotard's, the pull of fiction and the slide from play to delusion all show psychosis from within. A watching self is still there. In a Reno hotel she covered the mirrors and hid in a closet, and from inside it she coherently messaged a friend about why. Told only from outside, the story sounds like a classic lunatic tale.",
       "q": "I don’t dispute that I was insane in Reno. I did, however, possess insight into my own situation.",
-      "p": "section 16, On the Ward"
+      "p": "section 16, On the Ward",
+      "w": [
+       {
+        "t": "German judge Daniel Paul Schreber wrote a detailed, lucid account of his own psychosis while still believing his delusions. Freud and later psychiatrists studied it closely.",
+        "label": "Schreber, Memoirs of My Nervous Illness (1903)"
+       }
+      ]
      }
     ]
    },
@@ -383,7 +523,13 @@
         "l": "She binged violent thrillers about murdered women, perhaps as a kind of self-made exposure therapy.",
         "b": "Her first hallucinations, as a Stanford senior, were girls screaming for help outside her window. She called the police, and no one was there. Later, with PTSD, she filled every waking hour with crime novels and shows in which women are found in pieces.",
         "q": "They once appeared to me unbidden, demanding that I pay attention. Now I hunt them down.",
-        "p": "section 19, John Doe, Psychosis"
+        "p": "section 19, John Doe, Psychosis",
+        "w": [
+         {
+          "t": "Prolonged exposure therapy, developed by psychologist Edna Foa, treats PTSD by having survivors deliberately and repeatedly face memories and reminders of the trauma until they lose some of their power.",
+          "label": "Prolonged exposure therapy for PTSD"
+         }
+        ]
        },
        {
         "t": "A hunch no one can reality-check",
@@ -411,21 +557,39 @@
         "l": "A Lyme specialist told her the bacteria may have infected her brain and caused the schizoaffective disorder.",
         "b": "In 2013 she was fainting, numb and losing weight. A neurologist found odd antibodies but no diagnosis. In 2015 a \"Lyme-literate\" doctor diagnosed **chronic Lyme**, which the CDC does not recognize. Its world has its own tests, language and costly uninsured treatments. Suddenly her psychiatric illness became one problem among a constellation of bodily ones.",
         "q": "A chronic Lyme diagnosis is a kind of belief system.",
-        "p": "section 22, Chimayó"
+        "p": "section 22, Chimayó",
+        "w": [
+         {
+          "t": "Syphilis infecting the brain, known as general paresis, once filled asylums with psychotic patients. Julius Wagner-Jauregg won the Nobel Prize for treating it by inducing malaria fevers, an early case of madness turning out to be infection.",
+          "label": "General paresis and Wagner-Jauregg's Nobel (1927)"
+         }
+        ]
        },
        {
         "t": "Autoimmune research blurs mind and body",
         "l": "Some psychosis turns out to be the immune system attacking the brain, which raises questions about all psychiatric illness.",
         "b": "A teenager diagnosed as bipolar recovered almost at once when treated for autoimmune encephalitis. One Danish study found that a history of autoimmune disease raised schizophrenia risk by 45 percent. Wang's neurologist predicted that someday all mental illness would be traced to autoimmune disorders.",
         "q": "If an autoimmune disorder of the brain could so closely resemble psychiatric illnesses … then what, really, were these illnesses?",
-        "p": "section 22, Chimayó"
+        "p": "section 22, Chimayó",
+        "w": [
+         {
+          "t": "Josep Dalmau and colleagues described anti-NMDA receptor encephalitis, in which antibodies attack the brain and can cause psychosis that looks psychiatric but responds to immune treatment.",
+          "label": "Anti-NMDA receptor encephalitis (described 2007)"
+         }
+        ]
        },
        {
         "t": "Failed by medicine, she tries the margins",
         "l": "Sick people turn to alternative medicine because conventional medicine has no answer for them.",
         "b": "Wang trusts science and authority, yet she accepted a fringe diagnosis because she had nothing else. She can no longer look down on people who believe they have Morgellons, an itching disease widely considered delusional. Desperation and a medicine that calls their suffering psychosomatic link them all.",
         "q": "Sick people, as it turns out, generally stray into alternative medicine not because they relish the idea of indulging in what others call quackery, but because traditional Western medicine has failed them.",
-        "p": "section 22, Chimayó"
+        "p": "section 22, Chimayó",
+        "w": [
+         {
+          "t": "After his pancreatic tumor was diagnosed in 2003, Steve Jobs delayed surgery for months while trying diets and other alternative approaches, as his biographer Walter Isaacson later reported.",
+          "label": "Steve Jobs's delayed cancer surgery (2003-2004)"
+         }
+        ]
        },
        {
         "t": "Negative tests leave her waiting",
@@ -502,7 +666,13 @@
       "l": "Her husband patiently tells her what is real when she can no longer tell.",
       "b": "At dawn, believing she was dead, she crawled into bed and asked him to describe everything: who she is, where her parents live, where the furniture came from. He reasoned that when people die you stop seeing them, and he still saw her. It didn't solve the delusion, but it comforted her like a bedtime story. Her own journal list did the same work: \"I am Esmé. I am a writer.\"",
       "q": "Tell me about what is real.",
-      "p": "section 20, Perdition Days"
+      "p": "section 20, Perdition Days",
+      "w": [
+       {
+        "t": "Finland's Open Dialogue approach, developed in Western Lapland, treats psychosis through meetings with the patient's family and friends, who help build a shared understanding of what is happening.",
+        "label": "Open Dialogue, Western Lapland"
+       }
+      ]
      },
      {
       "t": "Sacred arts as a container",
@@ -513,7 +683,13 @@
         "l": "Many cultures and online seekers wonder whether hallucinations are psychic abilities rather than illness.",
         "b": "Her mother suggested Wang's first voices meant she might become a \"soul reader.\" Her spiritual mentor, Bri, calls people like her \"thin-skinned,\" open to other realms. Shows like *Legion* make madness a superpower, which viewers worry could keep people from seeking help. Wang once seemed to see with her eyes closed, twice, and the ability faded.",
         "q": "Schizophrenia is one diagnosis that doesn’t require the presence of distress in addition to other symptoms, which leaves room for interpretation",
-        "p": "section 23, Beyond the Hedge"
+        "p": "section 23, Beyond the Hedge",
+        "w": [
+         {
+          "t": "Dutch psychiatrist Marius Romme and researcher Sandra Escher, prompted by voice-hearer Patsy Hage, started the Hearing Voices Movement. It treats voices as meaningful experiences to understand rather than only symptoms to suppress.",
+          "label": "Hearing Voices Movement (1987)"
+         }
+        ]
        },
        {
         "t": "Nonrational is not irrational",
@@ -535,7 +711,13 @@
         "k": "join",
         "b": "Seeing psychosis as a possible gift, separating nonrational from irrational, and keeping one foot firmly here leave a modest result. The comfort isn't in believing the doctrines. It's in having a step to take. Bri herself warned that belief does not simplify life.",
         "q": "To say this prayer, burn this candle, perform this ritual, create this salt or honey jar, is to have something to do when it seems that nothing can be done.",
-        "p": "section 23, Beyond the Hedge"
+        "p": "section 23, Beyond the Hedge",
+        "w": [
+         {
+          "t": "Anthropologist Bronisław Malinowski observed that Trobriand Islanders used magic for dangerous open-sea fishing but not for safe lagoon fishing. Ritual filled the space where skill could not guarantee the outcome.",
+          "label": "Malinowski, Magic, Science and Religion (1925)"
+         }
+        ]
        }
       ]
      },
@@ -563,14 +745,26 @@
         "l": "She rejects person-first language because it assumes a person separate from the illness.",
         "b": "Advocates trained her to say \"person living with\" a disorder, as if illness lay over people like a blanket. If she thinks, therefore she is, and her thoughts are mottled with confusion, then the confusion is part of the self.",
         "q": "this is why I use the word “schizophrenic,” although many mental health advocates don’t.",
-        "p": "section 14, Yale Will Not Save You"
+        "p": "section 14, Yale Will Not Save You",
+        "w": [
+         {
+          "t": "Autistic activist Jim Sinclair argued for 'autistic person' over 'person with autism,' saying the condition is not something separable from the self. Many in the autistic community now prefer identity-first language.",
+          "label": "Jim Sinclair, 'Why I dislike person first language' (1999)"
+         }
+        ]
        },
        {
         "t": "Acceptance over cure",
         "l": "Her doctors and she herself expect the schizophrenias to stay, managed rather than gone.",
         "b": "Doctors called her case medication-resistant and told her that full functioning was unrealistic. She keeps taking two antipsychotics rather than test whether she needs them. She hasn't hallucinated in years, but she still treads carefully through near-psychotic spells.",
         "q": "I experience mild psychosis here and there, but do not consider it possible to ever be completely free of the schizophrenias.",
-        "p": "section 22, Chimayó"
+        "p": "section 22, Chimayó",
+        "w": [
+         {
+          "t": "Psychologist Patricia Deegan, who was diagnosed with schizophrenia as a teenager, helped define the recovery movement. In that view, recovery means building a meaningful life with the illness rather than waiting for it to vanish.",
+          "label": "Patricia Deegan, 'Recovery: The Lived Experience of Rehabilitation' (1988)"
+         }
+        ]
        },
        {
         "t": "Bearing it as the life she was made for",

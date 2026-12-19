@@ -38,20 +38,42 @@
        {
         "t": "Nobody can define a drug",
         "l": "If a drug is anything we swallow that changes us, then chicken soup, sugar and a placebo all count.",
-        "b": "The US Food and Drug Administration gave up and defined drugs as \"articles other than food\" that appear on its own official list of drugs, which is a circle. An *illicit* drug is simply whatever a government says it is."
+        "b": "The US Food and Drug Administration gave up and defined drugs as \"articles other than food\" that appear on its own official list of drugs, which is a circle. An *illicit* drug is simply whatever a government says it is.",
+        "w": [
+         {
+          "t": "Britain's 2016 law banned any substance capable of producing a psychoactive effect. It then had to list exemptions for alcohol, caffeine, nicotine and food, because the definition swept them all in.",
+          "label": "UK Psychoactive Substances Act (2016)"
+         }
+        ]
        },
        {
         "t": "Every reason for a ban breaks down",
         "l": "Addictiveness, poison, pleasure and mind-changing power each fail as the test, because legal substances have them too.",
         "b": "- Addictive? Tobacco is legal to grow.\n- Toxic? Datura, castor beans and rhubarb leaves can kill, and anyone may plant them.\n- Used for pleasure? You can brew your own wine or cider.\n- Changes the mind? So does Prozac, which, like opium, imitates the brain's own chemicals.",
         "q": "The war on drugs is in truth a war on some drugs, their enemy status the result of historical accident, cultural prejudice, and institutional imperative.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "A panel of experts led by David Nutt scored drugs on harm to users and to others. Alcohol came out as the most harmful overall, ahead of heroin and crack cocaine.",
+          "label": "Nutt et al., The Lancet (2010)"
+         },
+         {
+          "t": "Nutt was dismissed as the UK government's chief drug adviser after arguing that the official drug rankings did not match the evidence on harm.",
+          "label": "Firing of David Nutt (2009)"
+         }
+        ]
        },
        {
         "t": "Legality is a choice, not a fact of nature",
         "l": "Since no test of harm explains the list, the list reflects history and the interests of whoever drew it up.",
         "k": "join",
-        "b": "Without a definition, the label has to come from somewhere other than the substance. Once every rationale for a ban fails, what remains is accident, prejudice and institutional habit."
+        "b": "Without a definition, the label has to come from somewhere other than the substance. Once every rationale for a ban fails, what remains is accident, prejudice and institutional habit.",
+        "w": [
+         {
+          "t": "Portugal decriminalized personal possession of all drugs and treated use as a health matter instead of a crime. This shows the legal status of the same substances is a policy decision.",
+          "label": "Portugal decriminalization (2001)"
+         }
+        ]
        }
       ]
      },
@@ -59,7 +81,17 @@
       "t": "The same plant switches sides over time",
       "l": "Drugs move from banned to blessed and back as the times change, and sometimes the user, not the drug, decides which.",
       "b": "Coffee was put on trial in Mecca in 1511. Charles II of England tried to close the coffeehouses in 1675 as nests of sedition, then gave up after eleven days because everyone ignored him. During Prohibition a Connecticut farmer broke federal law every time he made hard cider, while temperance crusaders relaxed with tonics made from opium. As late as 1915 the US Department of Agriculture recommended opium poppies as a cash crop for northern farmers. Today psilocybin looks set to become an approved medicine, and peyote is legal only if you belong to a tribe.",
-      "e": "The apple tree in Pollan's garden was a menace in 1925 and is harmless now, while the poppy went the other way."
+      "e": "The apple tree in Pollan's garden was a menace in 1925 and is harmless now, while the poppy went the other way.",
+      "w": [
+       {
+        "t": "The US banned alcohol nationwide in 1920 and made it legal again in 1933. The chemistry of beer never changed.",
+        "label": "Prohibition (1920 to 1933)"
+       },
+       {
+        "t": "In 2012 Colorado and Washington became the first US states to legalize recreational cannabis, which federal law still lists among the most tightly controlled drugs.",
+        "label": "Colorado and Washington cannabis votes (2012)"
+       }
+      ]
      },
      {
       "t": "In the poppy garden, knowledge makes the crime",
@@ -69,7 +101,13 @@
        {
         "t": "The seed is legal, the flower is a felony",
         "l": "Federal law allows poppy seeds but treats the growing plant like cocaine, with prison terms of up to twenty years.",
-        "b": "The Controlled Substances Act lists the opium poppy and its dried pods as Schedule II substances, next to cocaine and PCP. It exempts the seeds because bakers use them. The result is a loop: illegal plants make legal seeds, which grow into illegal plants. Growing counts as \"manufacturing\", whether or not you ever touch the sap. A state trooper, Martha Stewart's magazine and most gardeners all believed it was legal."
+        "b": "The Controlled Substances Act lists the opium poppy and its dried pods as Schedule II substances, next to cocaine and PCP. It exempts the seeds because bakers use them. The result is a loop: illegal plants make legal seeds, which grow into illegal plants. Growing counts as \"manufacturing\", whether or not you ever touch the sap. A state trooper, Martha Stewart's magazine and most gardeners all believed it was legal.",
+        "w": [
+         {
+          "t": "Elaine fails a workplace drug test because she ate poppy seed muffins. This shows how close the legal seed sits to the banned plant.",
+          "label": "Seinfeld, \"The Shower Head\" (1996)"
+         }
+        ]
        },
        {
         "t": "What you know decides your guilt",
@@ -96,7 +134,13 @@
         "l": "A lawyer warned that the essay itself could serve as a confession, letting the government seize Pollan's home without even charging him.",
         "b": "Under civil forfeiture, property can in effect be \"convicted\" of a drug crime on a weaker standard of proof than a person can. Pollan cut the pages describing the tea he made and how it felt. His publisher signed an extraordinary promise to buy him a new house if the government took his. The missing pages turned up 24 years later on an old disk.",
         "q": "From an evidentiary point of view, my article was a bonfire of self-incrimination.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Indiana seized Tyson Timbs's Land Rover over a small drug sale through civil forfeiture. The Supreme Court ruled that the Constitution's ban on excessive fines limits such seizures by states.",
+          "label": "Timbs v. Indiana (2019)"
+         }
+        ]
        },
        {
         "t": "A crime with no basis in nature",
@@ -117,14 +161,26 @@
         "l": "A Nixon adviser reportedly admitted the drug war was designed to break up the antiwar left and Black communities.",
         "b": "John Ehrlichman was quoted in 1994 saying the White House linked hippies with marijuana and Black people with heroin so it could raid and vilify both groups. Some of his colleagues dispute the quote. Arrests then hit Black Americans far more than hippies, filled prisons, and stripped away civil liberties. There were about 1.25 million drug arrests in 1997 and about the same number in 2019.",
         "q": "Did we know we were lying about the drugs? Of course we did.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "This law punished crack cocaine 100 times more harshly than the same weight of powder cocaine. Black defendants bore the brunt, and Congress reduced the gap only in 2010.",
+          "label": "Anti-Drug Abuse Act (1986)"
+         }
+        ]
        },
        {
         "t": "The real crisis came with a prescription",
         "l": "In the same summer the DEA chased gardeners, Purdue Pharma launched OxyContin and sold doctors the lie that it was safe.",
         "b": "Purdue's marketing turned a modest problem into an epidemic: more than 230,000 overdose deaths, $35 billion for the Sackler family, and most new heroin users starting on prescription pills. Purdue was headquartered sixty miles down the road from Pollan's garden.",
         "q": "I doubt anyone has ever died of an overdose of illicit poppy tea.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Purdue and three of its executives pleaded guilty to misleading the public about OxyContin's addiction risk and paid over 600 million dollars. Opioid deaths kept rising for years afterward.",
+          "label": "Purdue Pharma guilty plea (2007)"
+         }
+        ]
        },
        {
         "t": "The headline was a distraction from the history",
@@ -142,6 +198,16 @@
       "q": "in a society's choice of psychoactive substances we can read a great deal about both its fears and its desires.",
       "p": "section 7"
      }
+    ],
+    "w": [
+     {
+      "t": "San Francisco banned opium dens in 1875, decades before any national drug law. The ordinance targeted Chinese immigrants rather than the drug's effects, since opium-based patent medicines stayed legal for white customers.",
+      "label": "San Francisco opium den ordinance (1875)"
+     },
+     {
+      "t": "In 1675 King Charles II ordered London's coffeehouses closed because he saw them as nests of political gossip and sedition. The public outcry was so strong that the order was withdrawn within days.",
+      "label": "Charles II's coffeehouse proclamation (1675)"
+     }
     ]
    },
    {
@@ -153,7 +219,13 @@
       "t": "The molecules began as weapons",
       "l": "Morphine, caffeine and mescaline are bitter poisons that discourage animals from eating the plants that make them.",
       "b": "These chemicals are *alkaloids*: bitter compounds plants make for defense. Caffeine kills insects at high strength and may even stop rival plants from sprouting nearby. A botanist left a peyote top on a rock where wild pigs called javelinas walked. By morning one had bitten it and spat it out.",
-      "e": "A scrub jay took a bite out of Pollan's peyote cactus and left the chunk lying next to the plant."
+      "e": "A scrub jay took a bite out of Pollan's peyote cactus and left the chunk lying next to the plant.",
+      "w": [
+       {
+        "t": "Nicotine was used for centuries as a farm insecticide. Today's neonicotinoid pesticides are synthetic chemicals modeled on it.",
+        "label": "Neonicotinoid insecticides"
+       }
+      ]
      },
      {
       "t": "Better to confuse than to kill",
@@ -173,14 +245,30 @@
       "l": "Morphine is shaped almost exactly like the molecules our brains make to manage pain and pleasure, which is a startling coincidence.",
       "b": "Pollan finds the scientific explanation deepens the mystery rather than solving it. One answer is coevolution: the poppies that gave people the most relief and pleasure were the ones people planted most, just as human taste shaped the tomato and the rose.",
       "q": "For what are the odds that a molecule produced by a flower out in the world would turn out to hold the precise key required to unlock the physiological mechanism governing the economy of pleasure and pain in my brain?",
-      "p": "section 9"
+      "p": "section 9",
+      "w": [
+       {
+        "t": "Candace Pert and Solomon Snyder showed that the brain has dedicated receptors that opiates bind to. That finding led to the discovery of the body's own endorphins.",
+        "label": "Opioid receptor discovery (1973)"
+       },
+       {
+        "t": "Naloxone reverses an opioid overdose by occupying the same receptors and blocking the drug from them.",
+        "label": "Narcan (naloxone)"
+       }
+      ]
      },
      {
       "t": "Humans became the plants' carriers",
       "l": "Coffee and tea used our craving to spread from small native ranges across tens of millions of acres worldwide.",
       "b": "Coffee left a corner of East Africa and Arabia and now covers more than 27 million acres, tended by 25 million people. Tea spread from southwest China across Asia. Unlike rice or wheat, these plants didn't win us over with calories. They won by changing how we feel, and we throw away almost all of their bulk after soaking it in hot water.",
       "q": "What began as war has evolved into marriage.",
-      "p": "section 7"
+      "p": "section 7",
+      "w": [
+       {
+        "t": "Botanist Robert Fortune smuggled tea plants and seeds out of China for the East India Company. That helped establish the vast tea plantations of British India.",
+        "label": "Robert Fortune's tea mission (1848)"
+       }
+      ]
      },
      {
       "t": "Who is using whom?",
@@ -202,7 +290,13 @@
       "l": "Almost every culture has found at least one plant or fungus in its environment that changes the mind.",
       "b": "Through long and dangerous trial and error, people found plants that kill pain, sharpen alertness, make us sociable, bring awe or visions, and seem to put us in touch with ancestors or gods.",
       "q": "Evidently, normal everyday consciousness is not enough for us humans; we seek to vary, intensify, and sometimes transcend it",
-      "p": "section 7"
+      "p": "section 7",
+      "w": [
+       {
+        "t": "Kava in the Pacific islands, betel nut across South and Southeast Asia, khat in Yemen and the Horn of Africa, and coca leaf in the Andes each give a region its own mind-changing plant.",
+        "label": "Kava, betel, khat and coca"
+       }
+      ]
      },
      {
       "t": "Relief, focus and escape from ruts",
@@ -214,12 +308,28 @@
       "l": "Most ideas a drugged mind produces are useless, but once in a while one changes history.",
       "b": "Radiation can mutate genes, and now and then a mutation helps a species. In the same way, an altered mind occasionally throws off a new metaphor, theory or way of seeing that spreads through a culture. Pollan suggests caffeine's arrival in Europe helped bring on the Age of Reason.",
       "q": "It's useful to think of these psychoactive molecules as mutagens, but mutagens operating in the realm of human culture rather than in biology.",
-      "p": "section 7"
+      "p": "section 7",
+      "w": [
+       {
+        "t": "Kary Mullis, who won the Nobel Prize for inventing PCR, said in interviews that his LSD experiences helped him think in the way that led to the technique.",
+        "label": "Kary Mullis and PCR (1983)"
+       }
+      ]
      },
      {
       "t": "Awe may have seeded religion",
       "l": "Visions from plant chemicals may have given humans the very idea of a hidden world, an afterlife or a god.",
-      "b": "Some scholars argue that psychedelics helped start religion. Meditation and fasting can also bring mystical experiences, but plants are a proven tool. Used in ceremony, they also bind people together and shrink the sense of a separate self."
+      "b": "Some scholars argue that psychedelics helped start religion. Meditation and fasting can also bring mystical experiences, but plants are a proven tool. Used in ceremony, they also bind people together and shrink the sense of a separate self.",
+      "w": [
+       {
+        "t": "Walter Pahnke gave psilocybin to divinity students at a Good Friday service in Boston's Marsh Chapel. Most of those who received it reported profound mystical experiences.",
+        "label": "Good Friday Experiment (1962)"
+       },
+       {
+        "t": "Gordon Wasson, Albert Hofmann and Carl Ruck argued in a 1978 book that the sacred drink of ancient Greece's Eleusinian Mysteries contained a psychoactive ergot compound.",
+        "label": "The Road to Eleusis (1978)"
+       }
+      ]
      },
      {
       "t": "Altered states earn their place",
@@ -264,7 +374,13 @@
         "t": "Dependence hides itself",
         "l": "The experiment shows that caffeine's grip only becomes visible when you step out of it, and it tightens again almost at once.",
         "k": "join",
-        "b": "Withdrawal shows what caffeine supplies, the first cup back shows its true strength, and the bargaining shows how fast habit returns. A drug everyone shares conceals both its power and its hold."
+        "b": "Withdrawal shows what caffeine supplies, the first cup back shows its true strength, and the bargaining shows how fast habit returns. A drug everyone shares conceals both its power and its hold.",
+        "w": [
+         {
+          "t": "The American psychiatric manual lists caffeine withdrawal as a diagnosable condition, with headache, fatigue and trouble concentrating. These symptoms are effects most daily drinkers never notice until they stop.",
+          "label": "DSM-5 caffeine withdrawal (2013)"
+         }
+        ]
        }
       ]
      },
@@ -277,7 +393,13 @@
         "l": "London's coffeehouses were open places where people of any class met to trade news, ideas and deals.",
         "b": "Lloyd's of London and the London Stock Exchange started in coffeehouses. Newton and Halley argued physics at the Grecian, and the *Tatler* magazine was organized by coffeehouse. Rulers feared them: Charles II tried to shut them, and the crowd that stormed the Bastille gathered in a Paris café.",
         "q": "You paid a penny for the coffee, but the information, in the form of newspapers, books, magazines, and conversation, was free.",
-        "p": "section 11"
+        "p": "section 11",
+        "w": [
+         {
+          "t": "The insurance market Lloyd's of London grew out of Edward Lloyd's coffee house in the late 1600s, where merchants and ship captains met to trade shipping news.",
+          "label": "Lloyd's of London"
+         }
+        ]
        },
        {
         "t": "Clear heads replaced the ale breakfast",
@@ -297,7 +419,13 @@
         "t": "A spotlight, not a lantern",
         "l": "Caffeine sharpens narrow, linear focus, which is good for work but probably not for creativity.",
         "b": "Psychologists speak of *spotlight* consciousness, a single beam good for reasoning, and *lantern* consciousness, a wide, wandering glow found in young children and people on psychedelics. Studies find caffeine makes people faster and more accurate at many tasks, though one paper's title sums it up as \"faster, but not smarter.\"",
-        "e": "In a 1930s study, chess players on caffeine beat those without it."
+        "e": "In a 1930s study, chess players on caffeine beat those without it.",
+        "w": [
+         {
+          "t": "The US Army developed a caffeinated chewing gum to keep soldiers alert on long missions, using caffeine as a deliberate tool for narrow, sustained attention.",
+          "label": "Military caffeine gum"
+         }
+        ]
        },
        {
         "t": "The perfect drug for capitalism",
@@ -321,12 +449,24 @@
         "l": "Caffeine lingers for many hours and cuts the deep sleep that stores memories, even when you fall asleep easily.",
         "b": "Sleep scientist Matthew Walker says a quarter of a noon coffee is still in your brain at midnight. An evening coffee can cut deep sleep by 15 to 20 percent, the same loss as aging many years. Poor sleep is linked to dementia, heart disease and depression. None of the sleep researchers Pollan interviewed used caffeine.",
         "q": "We use caffeine to make up for a sleep deficit that is largely the result of using caffeine.",
-        "p": "section 11"
+        "p": "section 11",
+        "w": [
+         {
+          "t": "Researchers found that a dose of caffeine taken six hours before bed still cut total sleep by more than an hour.",
+          "label": "Drake et al., Journal of Clinical Sleep Medicine (2013)"
+         }
+        ]
        },
        {
         "t": "Otherwise, coffee looks healthy",
         "l": "Centuries of hunting for caffeine's harms have mostly cleared it, and moderate coffee and tea are linked to lower disease risk.",
-        "b": "Regular coffee drinkers have lower rates of several cancers, type 2 diabetes, Parkinson's and dementia. Decaf seems to give similar benefits, which points to antioxidants rather than caffeine. Even Walker came to allow a moderate morning cup."
+        "b": "Regular coffee drinkers have lower rates of several cancers, type 2 diabetes, Parkinson's and dementia. Decaf seems to give similar benefits, which points to antioxidants rather than caffeine. Even Walker came to allow a moderate morning cup.",
+        "w": [
+         {
+          "t": "The World Health Organization's cancer agency had listed coffee as possibly carcinogenic in 1991. After reviewing the evidence in 2016, it removed coffee from that category.",
+          "label": "IARC coffee review (2016)"
+         }
+        ]
        },
        {
         "t": "No free lunch, only a loan",
@@ -343,14 +483,34 @@
       "l": "The West's sober caffeine habit rested on slavery, opium dealing and, still today, poorly paid farmers.",
       "b": "Sugar for English tea drove the Caribbean slave trade, and Brazil imported enslaved Africans for coffee. To pay China for tea, the British East India Company smuggled Indian opium into China and went to war when China objected. Today a coffee farmer gets about a dollar of the ten you pay for a pound, and climate change may make half the world's coffee land unusable by 2050.",
       "q": "So here was another moral cost of caffeine: in order for the English mind to be sharpened with tea, the Chinese mind had to be clouded with opium.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "Britain fought China to keep selling Indian opium there, and that opium trade helped pay for Britain's enormous tea imports.",
+        "label": "First Opium War (1839 to 1842)"
+       },
+       {
+        "t": "Before its revolution in 1791, the French colony that became Haiti grew a large share of the world's coffee on the labor of enslaved Africans.",
+        "label": "Saint-Domingue coffee plantations"
+       }
+      ]
      },
      {
       "t": "Culture dresses up a drug",
       "l": "The rich rituals and tasting language around coffee and tea exist because they change how we feel.",
       "b": "In China and Japan tea was a spiritual practice, ending in the Zen tea ceremony. In the West it became a commodity. Coffee and tea grew opposite reputations: coffee masculine and bohemian, tea refined and calm. Tasters list hundreds of flavors. But drug researcher Roland Griffiths shows that pairing a taste with a drug makes people like the taste. Soda makers say they add caffeine for flavor, yet most drinkers can't taste it. We are a lot like the bees.",
       "q": "The rococo structures of meaning we've erected atop those psychoactive molecules are just culture's way of dressing up our desire to change consciousness in the finery of metaphor and association.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "In the Ethiopian coffee ceremony, beans are roasted, ground and brewed in front of guests and served in several rounds, turning a stimulant into an act of hospitality.",
+        "label": "Ethiopian coffee ceremony"
+       },
+       {
+        "t": "The Specialty Coffee Association's flavor wheel gives tasters a detailed vocabulary for coffee, much like the language of wine tasting.",
+        "label": "Coffee Taster's Flavor Wheel"
+       }
+      ]
      },
      {
       "t": "A tool that refitted us for modern life",
@@ -403,7 +563,13 @@
       "l": "Pollan realized that mescaline made everything look the way it would if he knew he were about to die.",
       "b": "Imagining death weeks away, every apricot and gull cry would feel infinitely precious. That was exactly how things felt that afternoon. Living like that all the time would be exhausting, but the plant reminds us it is true.",
       "q": "How it would feel, I realized with a jolt, is exactly as it feels right now.",
-      "p": "section 13"
+      "p": "section 13",
+      "w": [
+       {
+        "t": "Jobs told graduates he asked himself each morning what he would do if today were the last day of his life, and said remembering death was his best tool for seeing what matters.",
+        "label": "Steve Jobs's Stanford commencement speech (2005)"
+       }
+      ]
      },
      {
       "t": "What you need was here all along",
@@ -472,7 +638,17 @@
        {
         "t": "Rigid stories become rewritable",
         "l": "In the altered state, beliefs like \"I can't get through a day without a drink\" lose their grip and can be replaced.",
-        "b": "Calabrese's explanation is that mescaline makes the mind flexible and open to suggestion, so new stories of rebirth can form. This resembles Western psychedelic therapy. Pollan admits Native Americans would find it reductive, and a young Navajo once told a white lawyer that whites always want to know everything, while \"we just experience it.\""
+        "b": "Calabrese's explanation is that mescaline makes the mind flexible and open to suggestion, so new stories of rebirth can form. This resembles Western psychedelic therapy. Pollan admits Native Americans would find it reductive, and a young Navajo once told a white lawyer that whites always want to know everything, while \"we just experience it.\"",
+        "w": [
+         {
+          "t": "In a small Johns Hopkins pilot study led by Matthew Johnson, long-term smokers given psilocybin alongside therapy mostly stayed off cigarettes six months later.",
+          "label": "Johns Hopkins psilocybin smoking study (2014)"
+         },
+         {
+          "t": "Bill Wilson, co-founder of Alcoholics Anonymous, took LSD in the 1950s and believed it could help alcoholics reach the spiritual turning point recovery needed.",
+          "label": "Bill Wilson and LSD"
+         }
+        ]
        },
        {
         "t": "The group holds the new story",
@@ -505,12 +681,24 @@
         "l": "A movement to legalize \"plant medicines\" for everyone angered the Native American Church by including peyote.",
         "b": "Decriminalize Nature persuaded several cities to make plant-medicine crimes the lowest police priority. It declared that peyote belongs to all humanity. Native members saw a threat to a dwindling sacrament they had fought a century to protect. As one put it, a person in Oakland now had more rights to peyote than she did on her reservation.",
         "q": "We are taught to be really protective of our medicine.",
-        "p": "section 13"
+        "p": "section 13",
+        "w": [
+         {
+          "t": "Colorado voters legalized several natural psychedelics but left peyote off the list, partly in response to concerns from Indigenous groups about the scarce cactus.",
+          "label": "Colorado Proposition 122 (2022)"
+         }
+        ]
        },
        {
         "t": "Taking a plant is not borrowing a ritual",
         "l": "Copying a ceremony leaves the original intact, but eating a scarce cactus actually takes it away from the people who depend on it.",
-        "b": "Commune hippies in the 1970s held their own peyote rituals until real Native Americans came and showed them what they had been getting wrong. Cultural borrowing can be argued either way. Peyote is different because it is finite, so every outsider who eats it continues a long line of things taken from Native Americans."
+        "b": "Commune hippies in the 1970s held their own peyote rituals until real Native Americans came and showed them what they had been getting wrong. Cultural borrowing can be argued either way. Peyote is different because it is finite, so every outsider who eats it continues a long line of things taken from Native Americans.",
+        "w": [
+         {
+          "t": "Mass-market smudge sticks led to heavy wild harvesting of white sage in California. Native groups protested that commercial demand was depleting a plant sacred to them.",
+          "label": "White sage overharvesting"
+         }
+        ]
        },
        {
         "t": "Not eating it is the respectful act",
@@ -535,7 +723,13 @@
       "k": "join",
       "b": "Peyotism's history, its all-seeing mirror, its moral rules, the group that holds a new story, the duty to leave it alone, and the return to the present all show that the healing comes from the plant together with its human container. Traditional users never take these plants casually. They use them with intention, under experienced elders, because the same power can get out of hand.",
       "q": "this medicine doesn't put anything inside of you. But if you invite it in, it helps to reveal what is already there",
-      "p": "section 13"
+      "p": "section 13",
+      "w": [
+       {
+        "t": "MAPS tested MDMA for PTSD only inside structured therapy sessions with trained guides. The context was treated as part of the treatment, not an add-on.",
+        "label": "MAPS MDMA-assisted therapy trials (2021)"
+       }
+      ]
      }
     ]
    },
@@ -550,35 +744,69 @@
      {
       "t": "Medicine or poison depends on use",
       "l": "The Greeks had one word for drugs that meant both cure and poison, and also scapegoat.",
-      "b": "The opiates that killed some fifty thousand Americans by overdose in 2019 also make surgery bearable and ease dying. The Greeks and Romans used the poppy as a symbol of both sweet sleep and death. Pollan thinks we have lost their ability to hold both ideas at once. The scapegoat meaning fits the drug war, which blamed society's problems on certain plants."
+      "b": "The opiates that killed some fifty thousand Americans by overdose in 2019 also make surgery bearable and ease dying. The Greeks and Romans used the poppy as a symbol of both sweet sleep and death. Pollan thinks we have lost their ability to hold both ideas at once. The scapegoat meaning fits the drug war, which blamed society's problems on certain plants.",
+      "w": [
+       {
+        "t": "Thalidomide caused severe birth defects when given to pregnant women around 1960. It was later approved to treat a complication of leprosy and the blood cancer multiple myeloma.",
+        "label": "Thalidomide"
+       }
+      ]
      },
      {
       "t": "Abuse is a bad relationship, not a broken law",
       "l": "Drug abuse means a substance, legal or not, has turned from an ally into an enemy in someone's life.",
       "b": "This framing covers caffeine, which most of us depend on, as well as opium, and it puts the focus on the person and the habit rather than on the legal label.",
       "q": "Drug abuse is certainly real, but it is less a matter of breaking the law than of falling into an unhealthy relationship with a substance",
-      "p": "section 7"
+      "p": "section 7",
+      "w": [
+       {
+        "t": "The American psychiatric manual placed gambling disorder alongside substance addictions. This acknowledges that addiction describes a harmful relationship, not a particular chemical.",
+        "label": "DSM-5 gambling disorder (2013)"
+       }
+      ]
      },
      {
       "t": "One word hides very different relationships",
       "l": "Lumping a sedative, a stimulant and a psychedelic under the single word \"drugs\" stops us thinking clearly about any of them.",
       "b": "Opium subtracts pain and worry. Caffeine sharpens focus and hides fatigue. Mescaline floods the senses with the present. Each calls for its own kind of care. The drug war's single category made those distinctions impossible to discuss.",
       "q": "The legal status of this or that molecule is one of the least interesting things about it.",
-      "p": "section 7"
+      "p": "section 7",
+      "w": [
+       {
+        "t": "The US law that created drug schedules put cannabis and psychedelics in Schedule I beside heroin, grouping very different substances under one label.",
+        "label": "Controlled Substances Act (1970)"
+       }
+      ]
      },
      {
       "t": "The plant matters, not only the molecule",
       "l": "For many users, the living plant and its ceremony carry meaning that a pure, refined chemical lacks.",
       "b": "Native Americans reject synthetic mescaline and San Pedro as substitutes for peyote. Pollan worries the opium poppy will fade into a mere ornament as cheaper synthetic opioids take over, and argues there is value in knowing a plant in all its aspects before that happens.",
       "q": "for them, the power was in the cactus, whether peyote or San Pedro, and specifically in the cactus as it manifested its power in ceremony.",
-      "p": "section 13"
+      "p": "section 13",
+      "w": [
+       {
+        "t": "The Supreme Court unanimously allowed a small church to use ayahuasca tea as a sacrament under religious freedom law, even though the tea contains a banned compound.",
+        "label": "Gonzales v. O Centro (2006)"
+       },
+       {
+        "t": "Bolivia left the main UN drug treaty and rejoined with an exception for chewing coca leaf. It argued the traditional leaf is not the same thing as refined cocaine.",
+        "label": "Bolivia coca leaf reservation (2013)"
+       }
+      ]
      },
      {
       "t": "Even everyday drugs can get a ritual",
       "l": "After his caffeine experiment, Pollan tried treating coffee like a psychedelic: rare, deliberate and taken with intention.",
       "b": "Saturday-only coffee kept its power and his sleep intact, until exceptions crept in. His fallback rule is to use caffeine when he truly needs it. The lesson from the tepee applies at the café counter too.",
       "q": "Use coffee, or tea, as a tool, in other words, rather than let coffee and tea use me.",
-      "p": "section 11"
+      "p": "section 11",
+      "w": [
+       {
+        "t": "The Japanese tea ceremony turns a cup of caffeinated matcha into a slow, deliberate practice of attention, with every gesture prescribed.",
+        "label": "Japanese tea ceremony (chanoyu)"
+       }
+      ]
      },
      {
       "t": "These plants hold up a mirror to us",

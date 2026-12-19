@@ -37,7 +37,13 @@
       "t": "Knowledge doubles every 17 years",
       "l": "Since Newton's time, technical knowledge has roughly doubled every 17 years, so each generation faces several times more than the last.",
       "b": "Libraries must double their holdings every 17 years just to keep their relative standing. Bell Labs staff doubled at about that rate too, despite hiring freezes. It is also said that about 90% of all the scientists who ever lived are alive today.\n\nIn practical terms, knowledge will have quadrupled 34 years after you leave school, around the peak of your career.",
-      "e": "If you have a child at 27, that child will face roughly three times as much knowledge in college as you did."
+      "e": "If you have a child at 27, that child will face roughly three times as much knowledge in college as you did.",
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "Hamming models knowledge production as growing exponentially and sets up the equation in which half of all knowledge was produced in the last 17 years. Solving it gives the growth rate behind the claim that knowledge doubles every 17 years.",
+       "alt": "Integral equation showing one half equals e to the minus 17b",
+       "p": "section 11"
+      }
      },
      {
       "t": "Half of what you learn goes stale",
@@ -91,7 +97,13 @@
         "t": "For decades processor clock speeds climbed steadily. Around the mid 2000s they flattened near a few gigahertz because of heat limits, and the industry jumped to a new curve: multicore chips.",
         "label": "End of the clock speed race (mid 2000s)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "An initial innovation grows along an S-curve and flattens. A second innovation then starts a fresh S-curve from that plateau.",
+       "alt": "Two stacked S-shaped growth curves labeled initial and second innovation",
+       "p": "section 12"
+      }
      },
      {
       "t": "Teach yourself each new field",
@@ -114,7 +126,13 @@
       "t": "Fundamentals last and generate the rest",
       "l": "You can recognize a fundamental because it has lasted a long time and the rest of the field can be derived from it.",
       "q": "One test is they have lasted a long time. Another test is from the fundamentals all the rest of the field can be derived by using the standard methods in the field.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "img": {
+       "src": "img/12.jpg",
+       "cap": "A direction field for the S-curve equation shows the same solution shape slid along the x-axis. A deep look at the basic equation reveals that there is really only one curve, and the starting conditions only decide where you look on it.",
+       "alt": "Slope marks with two identical shifted S-curves",
+       "p": "section 12"
+      }
      },
      {
       "t": "Check claims on the back of an envelope",
@@ -128,7 +146,13 @@
         "t": "At the Trinity atomic test, Enrico Fermi dropped scraps of paper as the blast wave passed and used how far they moved to estimate the yield. His estimate came out within the right order of magnitude.",
         "label": "Fermi at the Trinity test (1945)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/02.jpg",
+       "cap": "This quick calculation checks the claim that about 90% of all scientists who ever lived are alive now. It uses a 55-year lifetime and the 17-year doubling rate and gets 0.894, which is a classic back-of-the-envelope test of whether a claim makes sense.",
+       "alt": "Short derivation ending in 0.894",
+       "p": "section 11"
+      }
      },
      {
       "t": "Ask why the standard tool is used",
@@ -191,22 +215,46 @@
           "t": "The Johnson-Lindenstrauss lemma shows that high-dimensional data can be squashed with random projections while roughly preserving distances. This works partly because random directions in high dimensions are nearly orthogonal, and machine learning systems use the trick.",
           "label": "Johnson-Lindenstrauss lemma (1984)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/08.jpg",
+         "cap": "The law of cosines triangle is used to derive the angle between two lines. Applied in many dimensions, it shows that diagonals end up almost perpendicular to the coordinate axes.",
+         "alt": "Triangle with sides X, Y, C and angle theta",
+         "p": "section 19"
+        }
        },
        {
         "t": "A sphere can poke out of its box",
         "l": "Pack unit spheres in the corners of a cube and put a sphere in the middle touching them all, and by ten dimensions that middle sphere sticks out of the cube.",
         "b": "In two dimensions, four circles in a 4 by 4 square leave a small circle in the middle. As the dimensions grow, the middle sphere's radius grows too, and in ten dimensions it is larger than half the cube's side. It is round, it touches all 1,024 corner spheres from the inside, and it still reaches outside.",
         "q": "and in ten dimensions the inner sphere reaches outside the surrounding cube!",
-        "p": "Ch. 9"
+        "p": "Ch. 9",
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "Four unit circles fill a 4 by 4 square, and a small circle sits in the center touching them all. In higher dimensions this central sphere grows until, by ten dimensions, it sticks out of the box.",
+         "alt": "Square with four circles and a small central circle",
+         "p": "section 19"
+        }
        },
        {
         "t": "Rebuild intuition before you design",
         "k": "join",
         "l": "Since design happens in high dimensions, you must retrain your intuition until these strange facts feel inevitable.",
-        "b": "Volume at the surface tells you where to look for good designs. The many nearly perpendicular directions show how much room there is. The sphere outside the box warns you that pictures drawn in two dimensions mislead. Put together: compute, check, and think until you see why the results *must* be true.\n\nHamming also notes that distance itself can be measured in different ways. The ordinary straight-line distance suits physical problems. Counting differences, as in strings of bits, or taking the single largest difference often suits judgments and comparisons better."
+        "b": "Volume at the surface tells you where to look for good designs. The many nearly perpendicular directions show how much room there is. The sphere outside the box warns you that pictures drawn in two dimensions mislead. Put together: compute, check, and think until you see why the results *must* be true.\n\nHamming also notes that distance itself can be measured in different ways. The ordinary straight-line distance suits physical problems. Counting differences, as in strings of bits, or taking the single largest difference often suits judgments and comparisons better.",
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "Under the L1, or Hamming, distance a circle looks like a square standing on a point. Strange shapes like this help retrain intuition about how distance behaves in design spaces.",
+         "alt": "Diamond shape for |x|+|y|=1 on axes",
+         "p": "section 19"
+        }
        }
-      ]
+      ],
+      "img": {
+       "src": "img/07.jpg",
+       "cap": "Pythagoras's theorem is applied twice in a box to get the distance across three dimensions. Hamming uses this familiar step to begin extending distance into n-dimensional design spaces, where intuition breaks down.",
+       "alt": "Box with face diagonal d1 and space diagonal d2",
+       "p": "section 19"
+      }
      },
      {
       "t": "Fundamentals let one idea serve many fields",
@@ -521,7 +569,13 @@
           "t": "Audio CDs use Reed-Solomon codes, so a scratched disc usually still plays perfectly. The damaged data is still closer to the correct codeword than to any other.",
           "label": "Reed-Solomon codes on CDs"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "A three-dimensional cube whose corners are all the 3-bit messages. Corners one, two or three edges from 000 show how distance between code points is counted, which is the basis for spacing legal messages far apart.",
+         "alt": "Cube with corners labeled by 3-bit binary strings from 000 to 111",
+         "p": "section 22"
+        }
        },
        {
         "t": "Design codes for how humans err",
@@ -554,7 +608,13 @@
          }
         ]
        }
-      ]
+      ],
+      "img": {
+       "src": "img/11.jpg",
+       "cap": "This is the standard information system: a source is encoded, sent through a noisy channel, decoded and delivered to a sink. Clever encoding and decoding are what let unreliable channels deliver nearly perfect results.",
+       "alt": "Flow diagram from source through encode, noisy channel, decode to sink",
+       "p": "section 20"
+      }
      },
      {
       "t": "Machines move symbols, people supply meaning",
@@ -578,7 +638,13 @@
           "t": "The MAME emulator lets an ordinary PC behave like hundreds of different old arcade machines.",
           "label": "MAME emulator (1997)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/05.jpg",
+         "cap": "An interpreter loop reads each instruction and jumps to a matching subroutine, then returns and repeats. Because the subroutines define what each instruction means, this loop can make the computer behave like any other machine.",
+         "alt": "Loop diagram of an interpreter calling subroutines",
+         "p": "section 14"
+        }
        },
        {
         "t": "Languages must fit humans, not logic",
@@ -614,7 +680,13 @@
          }
         ]
        }
-      ]
+      ],
+      "img": {
+       "src": "img/04.jpg",
+       "cap": "This is the basic structure of a computer: a store, a control unit with its current address register, an ALU, and input and output. The machine simply fetches and obeys the next instruction, shuffling bits without any idea of what they mean.",
+       "alt": "Block diagram of store, control, ALU, CAR and I/O",
+       "p": "section 13"
+      }
      },
      {
       "t": "Decide for yourself whether machines think",
@@ -654,7 +726,13 @@
           "t": "In its second game against Lee Sedol, AlphaGo played move 37, which commentators and its own developers found startling. The move proved strong.",
           "label": "AlphaGo move 37 (2016)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/06.jpg",
+         "cap": "The figure shows two ways to prove that the base angles of an isosceles triangle are equal: the usual construction with a bisecting line, and the machine's construction-free proof. The program's elegant proof surprised its own authors.",
+         "alt": "Two isosceles triangles, one with a dashed bisector",
+         "p": "section 17"
+        }
        },
        {
         "t": "Maybe thinking is how, not what",
@@ -852,7 +930,13 @@
         "l": "Angry that a relay computer kept dropping his weekend jobs, Hamming asked why a machine that detects an error cannot locate and fix it.",
         "b": "He was prepared: he understood parity checks fundamentally and knew binary well when few did. He arranged bits in a rectangle with row and column checks, so two failed checks pinpoint the error. Riding to work, he improved it to a triangle, a cube, then higher dimensions. Finally he made the pattern of failed checks spell out the error's position in binary. It took three to six months of odd moments.",
         "q": "If the machine can locate there is an error, why can it not locate where it is, and then fix it by simply changing the bit to the opposite state?",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "img": {
+         "src": "img/13.jpg",
+         "cap": "Hamming's first error-correcting code places message bits in a rectangle with a parity check on every row and column. A single error makes one row check and one column check fail, and their crossing locates the bad bit so it can be fixed.",
+         "alt": "Grid of message bits with parity check bits along the right column and bottom row",
+         "p": "section 22"
+        }
        },
        {
         "t": "Change yourself, habit by habit",

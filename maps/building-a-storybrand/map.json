@@ -114,7 +114,13 @@
         "t": "When viewers watched a short animation of geometric shapes moving around a box, nearly all of them described it as a story with characters, goals and a bully.",
         "label": "Heider and Simmel experiment (1944)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/02.jpg",
+       "cap": "The first Hunger Games laid out on the StoryBrand grid shows how a story names what Katniss wants, what stands in her way, and the plan that helps her win.",
+       "alt": "Hunger Games plot mapped onto the StoryBrand grid",
+       "p": "section 11"
+      }
      },
      {
       "t": "Good stories cut whatever doesn't serve the plot",
@@ -136,7 +142,13 @@
         "t": "Luke Skywalker wants to escape his farm life and fight the Empire. Obi-Wan Kenobi arrives as the guide, gives him a plan and calls him to act, and the Death Star raises the stakes.",
         "label": "Star Wars (1977)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "The StoryBrand diagram traces the seven plot points as a path: a character has a problem, meets a guide who gives a plan, is called to action, and ends in success or avoids failure.",
+       "alt": "Line diagram of seven story plot points with icons",
+       "p": "section 11"
+      }
      },
      {
       "t": "Three questions keep an audience watching",
@@ -192,7 +204,13 @@
           "t": "For decades Volvo tied its whole brand to a single desire: safety. Individual models could add other features, but the umbrella message never changed.",
           "label": "Volvo and safety"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/05.jpg",
+         "cap": "One BrandScript for the overall brand branches into separate scripts for divisions and products, so the brand keeps one desire while other desires become subplots.",
+         "alt": "Hierarchy of BrandScripts from overall brand to divisions to products",
+         "p": "section 14"
+        }
        },
        {
         "t": "Tie the desire to survival",
@@ -213,7 +231,13 @@
         "t": "Domino's built its growth on one promise customers cared about: hot pizza at your door in 30 minutes or less.",
         "label": "Domino's 30-minute guarantee (1980s)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/06.jpg",
+       "cap": "The character module of the BrandScript asks one question: what does the customer want?",
+       "alt": "BrandScript character module asking what do they want",
+       "p": "section 14"
+      }
      },
      {
       "t": "Customers buy relief from inner frustration",
@@ -276,7 +300,13 @@
         "b": "The villain causes the external problem, the external problem stirs the internal frustration, and the whole situation is philosophically wrong. When one action resolves all three, audiences feel deep relief, which is why the climactic scene is the most important in a film.\n\nBrands should frame the \"Buy Now\" button as that action, the step that brings closure to the customer's story.",
         "e": "Tesla: the villain is gas-guzzling old technology. External: I need a car. Internal: I want to be an early adopter. Philosophical: my car ought to help save the environment."
        }
-      ]
+      ],
+      "img": {
+       "src": "img/07.jpg",
+       "cap": "The problem module asks for a villain plus the customer's internal, external and philosophical problems, the layers of conflict a brand addresses.",
+       "alt": "BrandScript problem module with villain, internal, external, philosophical fields",
+       "p": "section 15"
+      }
      },
      {
       "t": "Customers want a guide, not another hero",
@@ -315,9 +345,21 @@
         "t": "Trusted and respected at first meeting",
         "l": "Empathy answers \"Can I trust you?\" and authority answers \"Can I respect you?\", the two questions behind every first impression.",
         "k": "join",
-        "b": "Harvard researcher Amy Cuddy found people silently ask these two questions when meeting someone new. Avoiding the hero role keeps you trustworthy, empathy wins trust, authority wins respect. Like Yoda, the guide needs both: understanding of Luke's struggle and mastery of the Force."
+        "b": "Harvard researcher Amy Cuddy found people silently ask these two questions when meeting someone new. Avoiding the hero role keeps you trustworthy, empathy wins trust, authority wins respect. Like Yoda, the guide needs both: understanding of Luke's struggle and mastery of the Force.",
+        "img": {
+         "src": "img/08.jpg",
+         "cap": "The guide module has two fields, empathy and authority, the two qualities that make customers trust and respect a brand.",
+         "alt": "BrandScript guide module with empathy and authority fields",
+         "p": "section 16"
+        }
        }
-      ]
+      ],
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "In Star Wars mapped on the grid, Luke is the hero and Obi-Wan Kenobi is the guide who gives him a plan, the role a brand should play for its customers.",
+       "alt": "Star Wars plot mapped onto the StoryBrand grid with Obi-Wan as guide",
+       "p": "section 11"
+      }
      },
      {
       "t": "Customers trust a guide with a plan",
@@ -364,7 +406,13 @@
         "k": "join",
         "b": "Picture a customer at the edge of a rushing creek, hovering over \"Buy Now\", hearing a waterfall and wondering: what if it doesn't work? Process plans remove confusion, agreement plans remove fear, and a name makes the stones visible. Together they pave a sidewalk through the field."
        }
-      ]
+      ],
+      "img": {
+       "src": "img/09.jpg",
+       "cap": "The plan module splits into a process plan and an agreement plan, the two kinds of plans that make the path to purchase clear.",
+       "alt": "BrandScript plan module with process and agreement fields",
+       "p": "section 17"
+      }
      },
      {
       "t": "Customers act only when challenged",
@@ -413,7 +461,13 @@
           "t": "Spotify lets anyone listen free with ads while it keeps inviting them to upgrade to Premium. The free tier keeps the relationship going until the listener is ready to commit.",
           "label": "Spotify freemium model"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "The call to action section of the StoryBrand BrandScript has two parts, one for direct calls and one for transitional calls. Filling in both lets customers buy now or stay close until they are ready.",
+         "alt": "BrandScript worksheet titled And Calls Them to Action with blank lines under Direct and Transitional",
+         "p": "section 18"
+        }
        }
       ]
      },
@@ -462,7 +516,13 @@
         "l": "Name a handful of concrete bad outcomes so the offer matters, without becoming a fearmonger.",
         "k": "join",
         "b": "Loss aversion explains why stakes move people, the fear appeal shows how to use them, and the salt rule sets the dose. The script leaves room for only a few warnings and many more success points, on purpose. Miller notes almost no business leader overdoes fear; most leave the stakes out entirely.",
-        "e": "A kids' summer camp names what parents want to avoid: a long, boring summer, restless kids in the house, and regret about a wasted summer."
+        "e": "A kids' summer camp names what parents want to avoid: a long, boring summer, restless kids in the house, and regret about a wasted summer.",
+        "img": {
+         "src": "img/11.jpg",
+         "cap": "The failure section of the BrandScript leaves room for just three bullet points. That limit asks you to name a handful of concrete bad outcomes rather than pile on fear.",
+         "alt": "BrandScript worksheet titled That Helps Them Avoid Failure with three blank bullet lines",
+         "p": "section 19"
+        }
        }
       ]
      },
@@ -483,7 +543,13 @@
           "t": "Microsoft's early goal was not \"advance personal computing\" but \"a computer on every desk and in every home,\" an ending anyone could picture.",
           "label": "Microsoft's founding vision"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/12.jpg",
+         "cap": "Ryan Deiss's grid compares customers before and after your brand: what they have, how they feel, what an average day is like and their status. Answering each row turns a vague vision into a concrete happy ending.",
+         "alt": "Before and after grid comparing customers' possessions, feelings, average day and status",
+         "p": "section 20"
+        }
        },
        {
         "t": "Three endings people crave",
@@ -542,7 +608,13 @@
       "t": "A BrandScript: the customer's story on one page",
       "l": "Answering the seven parts yields a one-page script of simple, repeatable messages for every piece of marketing.",
       "k": "join",
-      "b": "Desire starts the story, problems create tension, the guide wins trust, the plan lowers risk, the call to action creates movement, stakes give urgency and success gives direction. Written together on one sheet, they become the source of every website line, pitch and email.\n\nMake one for the whole brand first, then for each division, product or customer group."
+      "b": "Desire starts the story, problems create tension, the guide wins trust, the plan lowers risk, the call to action creates movement, stakes give urgency and success gives direction. Written together on one sheet, they become the source of every website line, pitch and email.\n\nMake one for the whole brand first, then for each division, product or customer group.",
+      "img": {
+       "src": "img/04.jpg",
+       "cap": "The blank BrandScript template puts all seven parts of the customer's story, plus character transformation, on a single page.",
+       "alt": "One-page BrandScript template with seven story modules",
+       "p": "section 12"
+      }
      }
     ]
    },
@@ -565,7 +637,13 @@
        {
         "t": "Obvious, repeated buy buttons",
         "l": "Put the direct call to action top right and center, as the same bright button repeated down the page, with the transitional call beside it.",
-        "b": "Eyes move across a page in a Z pattern, and people scan rather than read. They need to see something many times before it registers."
+        "b": "Eyes move across a page in a Z pattern, and people scan rather than read. They need to see something many times before it registers.",
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "A website wireframe traces the Z pattern a visitor's eye follows, from the logo to a top right button, down through the central offer and across the page. Repeating the same Buy Now button along that path keeps the call to action in view.",
+         "alt": "Website wireframe with arrows tracing a Z-shaped eye path from logo to buttons",
+         "p": "section 23"
+        }
        },
        {
         "t": "Images of happy customers",
@@ -736,7 +814,13 @@
         "t": "Apple's campaign celebrated rebels and creative misfits. It invited buyers to see themselves as the kind of people who change things.",
         "label": "Apple \"Think Different\" (1997)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/13.jpg",
+       "cap": "The Character Transformation section of the BrandScript asks who the customer is now and who they want to become. You define the aspirational identity on the To line, and the From line is its opposite.",
+       "alt": "BrandScript worksheet titled Character Transformation with blank From and To lines",
+       "p": "section 21"
+      }
      },
      {
       "t": "The guide affirms the change",

@@ -68,19 +68,41 @@
         "b": "Max Weber contrasted 'traditional' workers, who worked only enough to live as they were used to, with the Puritan ethic that made work a duty in itself. Calvin's teaching on predestination made success at work a sign of grace.\n\nThat zeal drove rational, efficient business, and eventually capitalism no longer needed religious motives at all. The ethic stayed on as habit.",
         "q": "the work ethic prowls about our lives ‘like the ghost of dead religious beliefs’",
         "p": 26,
-        "e": "Weber's harvester, offered a higher rate, worked fewer hours for the same pay instead of earning more."
+        "e": "Weber's harvester, offered a higher rate, worked fewer hours for the same pay instead of earning more.",
+        "w": [
+         {
+          "t": "John Wesley's sermon told Methodists to 'gain all you can, save all you can, give all you can', treating diligent earning as a religious duty.",
+          "label": "Wesley's sermon 'The Use of Money' (1760)"
+         }
+        ]
        },
        {
         "t": "Factories drilled people into full-time jobs",
         "l": "Clocks, fines, surveillance and policy forced workers out of casual, self-limited labour.",
         "b": "Alongside moral teaching came blunt coercion: pay tied to hours, clock time, the assembly line, penalties for lateness, and the motto 'time is money'. In Britain, William Beveridge's labour exchanges deliberately refused casual work to anyone who would not go full-time.",
         "q": "In all these ways, by the division of labour; the supervision of labour; fines; bells and clocks; money incentives; preachings and schoolings; the suppression of fairs and sports, new labour habits were formed",
-        "p": 29
+        "p": 29,
+        "w": [
+         {
+          "t": "Willard Bundy's mechanical time recorder let employers stamp each worker's arrival and departure, making the clock rather than the worker the judge of a day's labour.",
+          "label": "Bundy time clock (1888)"
+         },
+         {
+          "t": "Josiah Wedgwood ran his pottery with a factory bell, set hours and fines for lateness and idleness, to break the irregular rhythms of craft potters.",
+          "label": "Wedgwood's Etruria works (1770s)"
+         }
+        ]
        },
        {
         "t": "Consumerism kept the work ethic alive",
         "l": "Wanting to spend replaced religion as the reason to keep working, so the discipline stayed the same.",
-        "b": "Daniel Bell thought consumer hedonism had replaced the bourgeois virtues of hard work. Frayne, following Marcuse, says the outcome is identical: whether driven by duty or by desire for goods, people stay disciplined wage earners. Pleasures that must be bought tie us more tightly to work."
+        "b": "Daniel Bell thought consumer hedonism had replaced the bourgeois virtues of hard work. Frayne, following Marcuse, says the outcome is identical: whether driven by duty or by desire for goods, people stay disciplined wage earners. Pleasures that must be bought tie us more tightly to work.",
+        "w": [
+         {
+          "t": "General Motors set up its own finance arm so ordinary workers could buy cars in instalments. Monthly payments tied the pleasure of owning things to staying in steady work.",
+          "label": "GMAC car loans (1919)"
+         }
+        ]
        },
        {
         "t": "Work-centredness is a historical accident",
@@ -98,7 +120,13 @@
        {
         "t": "Utopians imagined pleasant, shorter work",
         "l": "Fourier, Morris and More pictured work made playful or cut down and shared fairly.",
-        "b": "Charles Fourier called factories 'veritable graveyards' and dreamed of 'attractive labour' so enjoyable people would hardly need rest. William Morris went further and proposed simply doing less unpleasant toil, helped by machines. Thomas More's *Utopia* (1516) already reduced toil by making sturdier goods, cutting superfluous ones and sharing necessary work equally."
+        "b": "Charles Fourier called factories 'veritable graveyards' and dreamed of 'attractive labour' so enjoyable people would hardly need rest. William Morris went further and proposed simply doing less unpleasant toil, helped by machines. Thomas More's *Utopia* (1516) already reduced toil by making sturdier goods, cutting superfluous ones and sharing necessary work equally.",
+        "w": [
+         {
+          "t": "Marx's son-in-law argued that machines should let everyone work about three hours a day, and mocked workers for demanding the right to work instead.",
+          "label": "Paul Lafargue, The Right to Be Lazy (1880)"
+         }
+        ]
        },
        {
         "t": "Marx and Keynes saw time freed by machines",
@@ -116,7 +144,19 @@
         "k": "join",
         "b": "The utopians supplied the dream, Marx and Keynes the mechanism, and Marcuse the warning that the leftover toil is imposed, not needed. Put together, technology only opens a possibility. Who benefits, how savings in time are shared, and whether growth is allowed to swallow them are moral and political questions.",
         "q": "for the optimal development and satisfaction of individual needs and faculties with a minimum of toil and misery",
-        "p": 34
+        "p": 34,
+        "w": [
+         {
+          "t": "W. K. Kellogg moved his Battle Creek cereal plant to six-hour shifts in the Depression. The policy gradually wore away over the following decades and finally ended in 1985, showing shorter hours were a choice that could be made or unmade.",
+          "label": "Kellogg's six-hour day (1930)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Russell argued that modern production could let everyone work four hours a day, and that clinging to long hours was a moral habit, not a necessity.",
+        "label": "Bertrand Russell, In Praise of Idleness (1932)"
        }
       ]
      },
@@ -140,19 +180,41 @@
      {
       "t": "Saved time becomes unemployment or useless jobs",
       "l": "Without a plan for freed time, capitalism turns productivity gains into joblessness or invents new, often pointless work.",
-      "b": "Gorz shows two destinations for time saved by productivity:\n\n- **Unemployment**: fewer people are needed, so some lose work entirely while others are overworked. Arendt's phrase was a society of 'labourers without labour'.\n- **The treadmill**: the economy must keep expanding just to keep employment level, creating jobs in marketing disposable goods, administration and what David Graeber called 'bullshit jobs'.\n\nGorz also condemned a split where busy professionals buy free time by offloading chores onto a servant class."
+      "b": "Gorz shows two destinations for time saved by productivity:\n\n- **Unemployment**: fewer people are needed, so some lose work entirely while others are overworked. Arendt's phrase was a society of 'labourers without labour'.\n- **The treadmill**: the economy must keep expanding just to keep employment level, creating jobs in marketing disposable goods, administration and what David Graeber called 'bullshit jobs'.\n\nGorz also condemned a split where busy professionals buy free time by offloading chores onto a servant class.",
+      "w": [
+       {
+        "t": "Graeber's essay argued that rising productivity had produced a swelling of administrative jobs even their holders thought pointless. A YouGov poll in 2015 found more than a third of British workers said their job made no meaningful contribution to the world.",
+        "label": "David Graeber, 'On the Phenomenon of Bullshit Jobs' (2013)"
+       }
+      ]
      },
      {
       "t": "Jobs are scarce, insecure and poorer",
       "l": "Mass unemployment, working poverty, zero-hours contracts and underemployed graduates make jobs an unreliable source of security.",
       "b": "In 2013 the TUC estimated UK unemployment near 4.8 million, almost double the official figure. Millions in poverty live in households with a worker. Zero-hours contracts spread. Graduates fall into an 'opportunity trap' as higher education expands and work is deskilled. High demand for jobs also weakens workers' power to fight for better ones.",
       "q": "In the context of a work-centred society, unemployment represents a kind of no-man’s-land: a dead time, degraded by financial worries, social isolation and stigma.",
-      "p": 38
+      "p": 38,
+      "w": [
+       {
+        "t": "Reporting revealed that most of the retailer's staff were on zero-hours contracts, with no guaranteed hours or income from week to week.",
+        "label": "Sports Direct zero-hours contracts (2013)"
+       },
+       {
+        "t": "The court ruled Uber drivers were workers, not self-employed contractors, after years of disputes over pay and security in app-based work.",
+        "label": "UK Supreme Court, Uber v Aslam (2021)"
+       }
+      ]
      },
      {
       "t": "Growth to create jobs harms the planet",
       "l": "Endlessly expanding the economy to provide work is ecologically unsustainable.",
-      "b": "Ecologist Tim Jackson points to resource depletion, biodiversity loss, pollution, deforestation and climate change. Job creation through constant growth, the standard political answer, now carries unacceptable environmental costs."
+      "b": "Ecologist Tim Jackson points to resource depletion, biodiversity loss, pollution, deforestation and climate change. Job creation through constant growth, the standard political answer, now carries unacceptable environmental costs.",
+      "w": [
+       {
+        "t": "MIT researchers modelled the world economy and warned that unchecked growth in production and population would collide with finite resources.",
+        "label": "The Limits to Growth, Club of Rome (1972)"
+       }
+      ]
      },
      {
       "t": "Paid work often alienates",
@@ -170,33 +232,71 @@
        {
         "t": "Computers brought Taylorism into offices",
         "l": "The promised knowledge economy often used technology to monitor and standardise work, not to enrich it.",
-        "b": "Forecasters expected smart, humane post-industrial jobs. Instead, call centres became an 'electronic panopticon' with auto-diallers and productivity tracking. Amazon pickers race handheld timers. Richard Sennett found bakers who never touched dough, only clicked icons, and grew indifferent. Even high-status jobs get reduced to process manuals."
+        "b": "Forecasters expected smart, humane post-industrial jobs. Instead, call centres became an 'electronic panopticon' with auto-diallers and productivity tracking. Amazon pickers race handheld timers. Richard Sennett found bakers who never touched dough, only clicked icons, and grew indifferent. Even high-status jobs get reduced to process manuals.",
+        "w": [
+         {
+          "t": "Microsoft's tool scored workers' use of email, chat and documents. After a privacy backlash the company removed the ability to see data on named individuals.",
+          "label": "Microsoft 365 Productivity Score (2020)"
+         }
+        ]
        },
        {
         "t": "Selling your feelings: emotional labour",
         "l": "Service jobs demand managed smiles and moods, which strain and can hollow out the self.",
         "b": "Arlie Hochschild's study of flight attendants showed companies coaching and policing workers' emotions, a kind of emotional Taylorism. Constantly showing feelings you don't have causes fatigue and a sense of violation. Franco Berardi says communication put to work becomes 'a joyless fiction'.",
-        "e": "Brothel workers dreaded the gentle client who wanted a whole evening of pretend girlfriend affection more than any other."
+        "e": "Brothel workers dreaded the gentle client who wanted a whole evening of pretend girlfriend affection more than any other.",
+        "w": [
+         {
+          "t": "Hochschild studied Delta flight attendants trained to produce warmth on demand, and coined 'emotional labour' for the effort and toll of selling managed feelings.",
+          "label": "Arlie Hochschild, The Managed Heart (1983)"
+         },
+         {
+          "t": "Disney calls park staff 'cast members' who are 'on stage' in public areas, which frames every smile as part of a performance.",
+          "label": "Disney 'cast members'"
+         }
+        ]
        },
        {
         "t": "Companies want your whole self",
         "l": "Firms now ask workers to identify with the company, and even shelf stackers must show 'passion'.",
         "b": "Because output in modern work is hard to measure, workers are judged on character: commitment, enthusiasm, team spirit. Catherine Casey's study of 'Hephaestus' found staff performing loyalty, like a man carrying an empty briefcase or cars left in the weekend car park to be seen. The 'family' turned on those who didn't deliver.\n\nColin Cremin found the 'language of personality' spreading through job adverts, even for low-paid jobs.",
-        "e": "A B&M advert for shelf fillers asked for ambition and 'a passion for success'."
+        "e": "A B&M advert for shelf fillers asked for ambition and 'a passion for success'.",
+        "w": [
+         {
+          "t": "The online shoe retailer offered new hires a cash payment to quit after training, so that only those fully committed to the company culture would stay.",
+          "label": "Zappos 'The Offer'"
+         }
+        ]
        },
        {
         "t": "Fun at work is control in costume",
         "l": "Playful office cultures dress up dull, monitored work and command people to 'be themselves' on cue.",
         "b": "At the 'Sunray' call centre, the slogan was 'Focus, Fun, Fulfilment', with fancy dress and drinking games, while call monitoring carried on. Researchers saw it as a way to capture workers' sociability and distract from alienating tasks. The freedom on offer was to dye your hair, not to shape the work. Gorz adds that fun offices can make harmful work feel pleasant.",
         "q": "Every 3Fs activity we undertake is implemented in a controlled way and adherence is mandatory, although individualism and creativity are encouraged",
-        "p": 60
+        "p": 60,
+        "w": [
+         {
+          "t": "Google's offices became famous for slides, games rooms and free food, perks that also encourage employees to spend more of their lives at work.",
+          "label": "Google campus perks (2000s)"
+         }
+        ]
        },
        {
         "t": "Real autonomy means a say in what is made",
         "l": "Freedom inside a job is always fenced by company goals; true autonomy would let workers question what is produced and why.",
         "b": "Gorz called it 'autonomy within heteronomy' (freedom inside rules set by others). **Meaningful work** means working by your own standards of efficiency, beauty and usefulness, and having a say in the product's value to society.\n\nEven pleasant full-time jobs also lock people into one narrow **role**, silencing the rest of who they are, which is why so many of us split into a 'work me' and a 'home me'.",
         "q": "Capitalism calls on [workers] … to be the autonomous subjects of production, but it enjoins them also to confine their autonomy within pre-set limits and direct it towards preordained aims.",
-        "p": 64
+        "p": 64,
+        "w": [
+         {
+          "t": "Facing redundancies, Lucas Aerospace shop stewards drew up some 150 designs for socially useful products, such as medical equipment and alternative energy, instead of military goods.",
+          "label": "Lucas Plan (1976)"
+         },
+         {
+          "t": "Thousands of Google employees protested the company's work on a Pentagon drone imaging project, and Google declined to renew the contract.",
+          "label": "Google Project Maven protest (2018)"
+         }
+        ]
        },
        {
         "t": "Jobs can't hold the need for meaningful work",
@@ -225,19 +325,37 @@
         "b": "Under **neoliberalism** (the idea that markets, not states, should secure our futures), individuals must constantly make themselves employable. Colin Cremin calls the imagined future employer 'the boss of it all', always watching. Charity work and travel get rewritten as 'skills'. Unlike clocked exploitation, this self-policing never stops.",
         "q": "The modern man thinks everything ought to be done for the sake of something else, and never for its own sake.",
         "p": 75,
-        "e": "A twelve-year-old liked an anti-smoking programme because 'it will look good on my CV'."
+        "e": "A twelve-year-old liked an anti-smoking programme because 'it will look good on my CV'.",
+        "w": [
+         {
+          "t": "LinkedIn turned careers into permanent public profiles, encouraging people to list skills, endorsements and volunteering as assets for future employers.",
+          "label": "LinkedIn (2003)"
+         }
+        ]
        },
        {
         "t": "Education shrinks to job training",
         "l": "Schooling increasingly sorts and certifies future workers instead of opening minds.",
-        "b": "Bertrand Russell defended 'useless' knowledge because it makes life richer: apricots tasted sweeter to him once he knew their history. Erich Fromm contrasted anxious learning in the **having mode** (acquiring grades) with lively learning in the **being mode** (thinking for yourself). Student debt, likened to Faust's pact, ties young people to work before they can reflect."
+        "b": "Bertrand Russell defended 'useless' knowledge because it makes life richer: apricots tasted sweeter to him once he knew their history. Erich Fromm contrasted anxious learning in the **having mode** (acquiring grades) with lively learning in the **being mode** (thinking for yourself). Student debt, likened to Faust's pact, ties young people to work before they can reflect.",
+        "w": [
+         {
+          "t": "England's Teaching Excellence Framework rates universities partly on graduate employment outcomes, so courses are judged by how well they feed the job market.",
+          "label": "Teaching Excellence Framework (2017)"
+         }
+        ]
        },
        {
         "t": "Productivity gains went to consumption, not leisure",
         "l": "In the 1920s business chose to sell more goods rather than shorten hours, burying the dream of leisure under products.",
         "b": "Benjamin Hunnicutt shows US working hours fell for decades and shorter hours were on both parties' agendas until 1932. Business leaders saw free time as economic failure and adopted a 'gospel of consumption': create new wants instead of cutting work. A GM research director spoke of the 'organised creation of dissatisfaction'.",
         "q": "Productivity was valued, not because it reduced the burden of working, but because it allowed industry to progress to new frontiers of goods and services.",
-        "p": 84
+        "p": 84,
+        "w": [
+         {
+          "t": "Under Alfred Sloan, General Motors introduced yearly styling changes to make last year's car feel outdated, steering rising output into repeat buying.",
+          "label": "GM annual model change (1920s)"
+         }
+        ]
        },
        {
         "t": "The market encircles our needs",
@@ -252,6 +370,12 @@
         "b": "Recovery time, employability, job-focused schooling, the consumption gospel and market encirclement each claim a slice of non-work time. Together they leave a shrinking space for activities whose worth is not economic, and blur our sense of what makes an activity worthwhile at all.",
         "q": "When am I truly myself, that is, not a tool or the product of outside powers and influences, but rather the originator of my acts, thoughts, feelings, values?",
         "p": 82
+       }
+      ],
+      "w": [
+       {
+        "t": "France required larger firms to negotiate rules on staff not answering work emails and messages outside working hours.",
+        "label": "France's right to disconnect (2017)"
        }
       ]
      },
@@ -281,14 +405,34 @@
       "l": "Politicians and tabloids split people into hardworking strivers and lazy scroungers, hiding the structural causes of joblessness.",
       "b": "UK leaders after 2010 praised 'hardworking people' and mocked claimants. Imogen Tyler calls this the **culturalisation of poverty**: blaming poverty on bad attitudes so structural causes like job scarcity disappear. When graduate Cait Reilly challenged forced unpaid work at Poundland, she was branded a 'job snob'. Dissent gets reframed as personal pathology, and the 'could be worse' argument shames complaint.",
       "q": "leaving home in the dark hours of the morning, who looks up at the closed blinds of their next-door neighbour sleeping off a life on benefits?",
-      "p": 99
+      "p": 99,
+      "w": [
+       {
+        "t": "George Osborne told the Conservative conference about the shift worker leaving home early who sees a neighbour's blinds still down, 'sleeping off a life on benefits'.",
+        "label": "Osborne's 'closed blinds' speech (2012)"
+       },
+       {
+        "t": "The Channel 4 series about a Birmingham street where many residents claimed benefits was widely criticised for stoking contempt for the jobless.",
+        "label": "Benefits Street (2014)"
+       }
+      ]
      },
      {
       "t": "Workfare makes the ethic compulsory",
       "l": "Welfare rules punish non-work with sanctions, forced placements and harsh fitness tests.",
       "b": "From New Labour's 'welfare state rebuilt around work' to the Coalition's 'Get Britain Working', lone parents and disabled people were pushed toward jobs. Claimants must perform enthusiasm for job-hunting. The privatised Work Capability Assessment run by ATOS wrongly declared thousands 'fit for work'.",
       "q": "To refuse to go along with this performance and its mutual suspension of disbelief risks bringing the full weight of the institution down on the “customer”",
-      "p": 104
+      "p": 104,
+      "w": [
+       {
+        "t": "Graduate Cait Reilly challenged being made to work unpaid at Poundland or risk losing her jobseeker's allowance, and won part of her case in the Court of Appeal.",
+        "label": "Reilly v DWP, Poundland case (2013)"
+       },
+       {
+        "t": "Ken Loach's film follows a joiner recovering from a heart attack who is found fit for work and caught in the sanctions system.",
+        "label": "I, Daniel Blake (2016)"
+       }
+      ]
      },
      {
       "t": "Research treats a job as medicine",
@@ -303,7 +447,17 @@
       "l": "From workday struggles to beatniks, feminists and Autonomists, people have always rejected the idea that work is simply good.",
       "b": "Frayne lists nineteenth-century fights over the length of the working day, writers like Kerouac and Bukowski, Douglas Coupland's *Generation X* (which coined 'McJob'), feminists who refused liberation through wage work, the Italian Autonomists, and precarious workers in the Euro May Day movement. Gorz saw a 'non-class of non-workers' disillusioned with jobs, and Kate Soper an emerging 'alternative hedonism'.",
       "q": "Slavery to an assembly line is not a liberation from slavery to a kitchen sink",
-      "p": 115
+      "p": 115,
+      "w": [
+       {
+        "t": "Selma James, Silvia Federici and others argued that unpaid domestic labour was work, and demanded wages for it to expose how much work society hides.",
+        "label": "Wages for Housework campaign (1972)"
+       },
+       {
+        "t": "The Chicago strikes for an eight-hour day, which led to the Haymarket affair, are the origin of May Day as a workers' holiday.",
+        "label": "Eight-hour day strikes, Chicago (1886)"
+       }
+      ]
      },
      {
       "t": "Dissent survives but is silenced and scattered",
@@ -328,7 +482,17 @@
       "l": "At some moment work stopped looking like fate and started looking like a choice that could be questioned.",
       "b": "Bernard Lefkowitz called it a **breakpoint**: a personal crisis when habits and beliefs crack. In sociological terms it is the end of **reification**, Berger and Luckmann's word for forgetting that society is made by people and treating it as a natural thing. Interviewees spoke of waking up or taking life 'off autopilot'.\n\nSometimes a shock triggered it, like a death in the family. More often it was a slow 'dis-ease' growing in the gap between ideals and daily reality.",
       "q": "It’s kind of like the adult equivalent of realising that there is no Santa Claus.",
-      "p": 124
+      "p": 124,
+      "w": [
+       {
+        "t": "Young Chinese people popularised 'lying flat', openly declining the relentless overwork expected of them.",
+        "label": "Tang ping, China (2021)"
+       },
+       {
+        "t": "US quit rates hit record highs after the pandemic as many people reassessed whether their jobs were worth it.",
+        "label": "The Great Resignation (2021)"
+       }
+      ]
      },
      {
       "t": "Three routes to the breakpoint",
@@ -347,14 +511,26 @@
         "l": "A brief experience of free, varied, shared activity made ordinary work feel unbearable by contrast.",
         "b": "Matthew's university trip mixed walks, lectures, shared meals, poetry and pub games with professors as equals. Eleanor's environmental course and Ffion's slow family Christmas cooking played the same role. E. P. Thompson said utopias teach us to 'desire in a different way'. University itself often acts as one, raising expectations the job market then disappoints.",
         "q": "You just get a taste of what life could be like.",
-        "p": 143
+        "p": 143,
+        "w": [
+         {
+          "t": "Millions of British workers were paid to stay home, and many reported that months away from the job changed how they felt about going back.",
+          "label": "UK furlough scheme (2020)"
+         }
+        ]
        },
        {
         "t": "The broken body",
         "l": "For some, stepping back from work was self-preservation after stress and illness made carrying on impossible.",
         "b": "Marx described capital's 'were-wolf hunger' stealing time for sleep, air and meals. Today stress, depression and anxiety are a large share of work-related illness. Bruce, a former care worker, collapsed with pains and spasms and read it as his body's message.\n\nGorz's idea of **hygiene** as an art of living fits his self-care. But to be excused from work, illness must be medically labelled, so Bruce treated the disability assessment 'as a game' while refusing to see himself as permanently sick.",
         "q": "It was just like my whole body was saying to me ‘enough is enough’.",
-        "p": 149
+        "p": 149,
+        "w": [
+         {
+          "t": "The World Health Organization classed burnout as an occupational phenomenon caused by chronic, unmanaged workplace stress.",
+          "label": "WHO burnout in ICD-11 (2019)"
+         }
+        ]
        },
        {
         "t": "Each route reveals a self bigger than the role",
@@ -395,14 +571,26 @@
         "l": "Once you count goods in working time, many stop seeming worth it.",
         "b": "In Elio Petri's film, worker Lulù looks at his possessions and sees hours of labour: thirty for a table, ten for a clown painting. Juliet Schor's downshifters chose time over money. Cheryl contrasted 'outward' people who chase possessions with 'inward' people who value time, echoing Fromm's having and being.",
         "q": "It’s not that important that I would go and get a job I detest in order to have it.",
-        "p": 165
+        "p": 165,
+        "w": [
+         {
+          "t": "The book asks readers to work out their real hourly wage after work costs and then price purchases in hours of 'life energy'.",
+          "label": "Your Money or Your Life, Robin and Dominguez (1992)"
+         }
+        ]
        },
        {
         "t": "Shopping brings guilt, anxiety and letdown",
         "l": "Ethical worries, overwhelming choice and the quick fade of new things sour consumer pleasure.",
         "b": "Eleanor felt low in energy-wasting supermarkets; others shunned Primark or McDonald's. A Tesco stocked 188 kinds of shampoo, and Renata Salecl froze before a cheese counter. Many noticed that the thrill of a new thing fades fast and leaves only clutter.",
         "q": "There’s the expectation, which is the nice bit, and then there’s the point where you actually get it, and then often I think there’s the disappointment when it turns out to be not everything that you wanted.",
-        "p": 170
+        "p": 170,
+        "w": [
+         {
+          "t": "Iyengar and Lepper found shoppers offered 24 jams were less likely to buy than those offered 6, a finding Barry Schwartz built on in The Paradox of Choice (2004).",
+          "label": "The jam study (2000)"
+         }
+        ]
        },
        {
         "t": "Consuming less as self-control, not sacrifice",
@@ -410,7 +598,17 @@
         "k": "join",
         "b": "Counting costs in work hours and noticing shopping's letdowns combine into a positive stance. Finn Bowring argues shame is advertising's main tool, pushing us to judge ourselves through anonymous eyes. Choosing durable, useful things and refusing that shame felt empowering.",
         "q": "I’ve got a bathroom that works.",
-        "p": 171
+        "p": 171,
+        "w": [
+         {
+          "t": "The annual day invites people to buy nothing for 24 hours as a protest against consumerism.",
+          "label": "Buy Nothing Day, Adbusters (1992)"
+         },
+         {
+          "t": "Patagonia ran a Black Friday advert telling customers not to buy its jacket unless they really needed it.",
+          "label": "Patagonia 'Don't Buy This Jacket' (2011)"
+         }
+        ]
        }
       ]
      },
@@ -433,7 +631,17 @@
       "l": "Doing things for ourselves brings mastery, connection to our homes and pride, which money can't buy back.",
       "b": "Volunteers at a Greek sea turtle project, where money was useless, discovered their resourcefulness. Interviewees fixed bikes and PCs, built clever homemade gadgets, and gave homemade chilli oil instead of shop gifts. Gorz says outsourcing all chores makes a house feel like a hotel; Illich warned of life lived in 'permanent intensive care' of professional services. Capitalism sells the homemade look back to us as 'satisfactions at second remove'.",
       "q": "each person comes to be rooted in the sensory materiality of the world and to share that world with others",
-      "p": 184
+      "p": 184,
+      "w": [
+       {
+        "t": "Martine Postma started free meetups in Amsterdam where volunteers help people fix their own broken things. The idea has spread around the world.",
+        "label": "Repair Café (2009)"
+       },
+       {
+        "t": "A philosopher turned motorcycle mechanic argues that manual work gives a sense of competence and reality that office work often lacks.",
+        "label": "Matthew Crawford, Shop Class as Soulcraft (2009)"
+       }
+      ]
      },
      {
       "t": "Alternative hedonism: a different good life",
@@ -484,7 +692,13 @@
       "l": "Partners, like-minded groups and even books gave people the recognition they needed to hold their ground.",
       "b": "Eleanor moved to a rural community where she need not justify herself. Matthew helped Lucy see her troubles as social, using what C. Wright Mills called the **sociological imagination**. Others leaned on Thoreau, Kerouac or *How To Be Idle*. The Idlers' Alliance worked less as a movement than a refuge with a busy message board and cheerful meet-ups. Without such support, Rhys drifted back into a job.",
       "q": "Without it, you just lose a sense of where you’re going and then you just revert to guess what: working nine to five",
-      "p": 209
+      "p": 209,
+      "w": [
+       {
+        "t": "The 'antiwork' forum grew into one of Reddit's largest communities during the pandemic, giving disaffected workers a place to share stories and support.",
+        "label": "r/antiwork (2021)"
+       }
+      ]
      },
      {
       "t": "Individual refusal cannot carry the change",
@@ -515,7 +729,13 @@
      {
       "t": "Work-life balance is a depoliticised ruse",
       "l": "Balance campaigns made overwork a private problem of time management, not a question about work itself.",
-      "b": "The UK's 2000s work-life balance campaign gathered useful evidence on long hours, but Melissa Gregg calls it an 'ideological ruse'. Its stress and time-management workshops told individuals they alone were responsible. Framed as 'win-win' for employers, it hid conflicts of interest, never asked what work is for, and offered nothing to those forced into long hours by low pay."
+      "b": "The UK's 2000s work-life balance campaign gathered useful evidence on long hours, but Melissa Gregg calls it an 'ideological ruse'. Its stress and time-management workshops told individuals they alone were responsible. Framed as 'win-win' for employers, it hid conflicts of interest, never asked what work is for, and offered nothing to those forced into long hours by low pay.",
+      "w": [
+       {
+        "t": "Google's in-house mindfulness course taught staff to manage stress through meditation, treating workplace strain as something individuals should handle themselves.",
+        "label": "Google 'Search Inside Yourself' (2007)"
+       }
+      ]
      },
      {
       "t": "Gorz's politics of time",
@@ -529,19 +749,45 @@
         "l": "A society-wide cut in hours would spread jobs fairly, ending the split between the overworked and the jobless.",
         "b": "Instead of inventing pointless jobs, share necessary work, its leisure dividend and its wealth. Gorz also thought shorter hours would make workers more demanding about job quality and more creative. Real experiments exist: France's 35-hour week, German union deals, Gothenburg's six-hour trial, the UK Green Party's 35-hour policy, and the New Economics Foundation's case for 21 hours.",
         "q": "These savings are the work of society as a whole. The political task is to redistribute them on the scale of society as a whole so that each man and woman can benefit from them.",
-        "p": 39
+        "p": 39,
+        "w": [
+         {
+          "t": "France's Aubry laws cut the legal working week to 35 hours, explicitly to spread work and reduce unemployment.",
+          "label": "France's 35-hour week (2000)"
+         },
+         {
+          "t": "Germany's short-time work scheme let firms cut hours across the workforce instead of laying people off during the financial crisis.",
+          "label": "German Kurzarbeit (2008 to 2009)"
+         }
+        ]
        },
        {
         "t": "Decouple income from work",
         "l": "A universal Basic Income would guarantee everyone enough to live on, whether or not they have a job.",
         "b": "Since scarce, insecure jobs are unfit to distribute income, many propose a **Basic Income**: universal, unconditional, paid to each individual. People could still earn more through work, but no one would face destitution, and workers could bargain without fear. Frayne cautions it is no magic cure, and campaigns for decent pay and conditions must continue meanwhile.",
         "q": "A certain small income, sufficient for necessities, should be secured for all, whether they work or not",
-        "p": 225
+        "p": 225,
+        "w": [
+         {
+          "t": "Finland paid 2,000 unemployed people 560 euros a month, unconditionally, for two years, keeping the payment even if they found work.",
+          "label": "Finnish basic income experiment (2017 to 2018)"
+         },
+         {
+          "t": "Every Alaska resident receives a yearly dividend from the state's oil fund, regardless of employment.",
+          "label": "Alaska Permanent Fund Dividend (since 1982)"
+         }
+        ]
        },
        {
         "t": "Free time remakes cities and democracy",
         "l": "With more time, people could build shared workshops, informal production and active political lives.",
-        "b": "Gorz imagined a **multi-active society** where non-working time is more than rest or entertainment. Cities would offer shared workshops and open spaces for cooperation instead of privatised consumer zones. Democracy itself depends on people having time to study, organise and participate. As Kathi Weeks notes, this is no fixed blueprint but a way of freeing people to invent their own futures."
+        "b": "Gorz imagined a **multi-active society** where non-working time is more than rest or entertainment. Cities would offer shared workshops and open spaces for cooperation instead of privatised consumer zones. Democracy itself depends on people having time to study, organise and participate. As Kathi Weeks notes, this is no fixed blueprint but a way of freeing people to invent their own futures.",
+        "w": [
+         {
+          "t": "Community workshops where mostly retired men build, repair and socialise began in Australia and have spread to Britain and Ireland.",
+          "label": "Men's Sheds (1990s onward)"
+         }
+        ]
        },
        {
         "t": "A society of chosen time",
@@ -561,7 +807,13 @@
         "l": "Speak to the public, and show that ecology, health and gender equality all lead to the case for less work.",
         "b": "Critics should leave academic circles and show that work's problems have a common structural root. Many doorways exist: ecology (less production, more time for cycling and repairing), public health (a leading doctor urged a four-day week; Mark Fisher calls stress 'captured discontent'), and feminism (sharing paid and unpaid work). Frayne prefers a vocabulary of freedom over 'family values' and duty.",
         "q": "it may actually be mad to be sane.",
-        "p": 229
+        "p": 229,
+        "w": [
+         {
+          "t": "A large trial of a four-day week across dozens of British companies was promoted on grounds of wellbeing and productivity, and most firms kept it afterwards.",
+          "label": "UK four-day week pilot (2022)"
+         }
+        ]
        },
        {
         "t": "Learn from society's outsiders",
@@ -573,14 +825,26 @@
         "l": "Since language has been used to co-opt and shame dissent, critics need sharper words of their own.",
         "b": "Radical ideas like 'be yourself' get co-opted; resistance gets labelled deviance. Frayne suggests flipping the attack on a 'culture of entitlement' into a critique of the **culture of gratitude**, where people accept any work, paid or unpaid. Reinvent the word 'work' to cover more than jobs. The 'worthwhile ethic' makes a better banner than 'idling', since it is broad and insists refusers have morals.",
         "q": "how about we all get a little more entitled, and build a bold new critique of today’s culture of gratitude?",
-        "p": 233
+        "p": 233,
+        "w": [
+         {
+          "t": "The term spread on TikTok for simply doing what a job requires, and was quickly recast by critics as a kind of slacking, showing how words frame refusal.",
+          "label": "'Quiet quitting' (2022)"
+         }
+        ]
        },
        {
         "t": "Defend utopian imagination",
         "l": "Change needs people to imagine where they want to be, because crisis alone never produces an alternative.",
         "b": "Ruth Levitas defines utopia as the desire for a better way of living. 'Utopian' is usually an insult, but recent crises show breakdown alone changes nothing unless people believe alternatives are possible. Our sense of what is 'realistic' is itself socially shaped, and it is deluded to think things can comfortably go on as they are.",
         "q": "neutralising the hold of the present",
-        "p": 236
+        "p": 236,
+        "w": [
+         {
+          "t": "Srnicek and Williams argued that the left should demand full automation, a basic income and a shorter week instead of defending existing jobs.",
+          "label": "Inventing the Future (2015)"
+         }
+        ]
        },
        {
         "t": "Disaffection turned into a public project",

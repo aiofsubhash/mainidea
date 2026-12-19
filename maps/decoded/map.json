@@ -35,7 +35,13 @@
       "t": "The autopilot has vast capacity, the pilot very little",
       "l": "The autopilot takes in about 11 million bits a second, while conscious thought juggles only about seven items.",
       "b": "Working memory holds roughly 7 plus or minus 2 chunks, which is why long phone numbers are hard. The autopilot processes everything the senses pick up, even what we ignore: at a loud party we still hear our own name.\n\nThis matters because people spend about 1.5 seconds on a poster and 1 second on a banner ad. There is no time for the pilot to read. Whatever an ad communicates, it communicates to the autopilot.",
-      "e": "A pair of printed eyes stuck above an office honesty box made people pay more for their coffee, though nobody consciously noticed the eyes."
+      "e": "A pair of printed eyes stuck above an office honesty box made people pay more for their coffee, though nobody consciously noticed the eyes.",
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "A large autopilot circle handling 11,000,000 bits from the five senses sits under a tiny pilot circle handling 40 bits. It makes the huge gap in processing capacity easy to see.",
+       "alt": "Large autopilot circle fed by five senses beside a small pilot circle",
+       "p": "section 8"
+      }
      },
      {
       "t": "What fires together wires together",
@@ -59,7 +65,13 @@
         "t": "Researchers gave people the same wine labelled with different prices. People rated it as more pleasant when told it was expensive, and brain areas linked to pleasure responded more strongly.",
         "label": "Plassmann et al. wine price study (2008)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/04.jpg",
+       "cap": "Two identical grey squares look like different shades because one sits on black and the other on light grey. The background frame quietly changes how the figure in front of it is seen.",
+       "alt": "Two identical grey squares on black and light grey backgrounds",
+       "p": "section 8"
+      }
      },
      {
       "t": "Brands are frames around products",
@@ -73,7 +85,13 @@
         "t": "In blind tests, people's preferences between Coke and Pepsi were split. When they could see the Coca-Cola brand, more of them preferred Coke and their brain activity changed, even though the drink was identical.",
         "label": "McClure et al. Coke vs Pepsi study (2004)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "Starbucks frames coffee as a 'short holiday' and charges £3, while Wild Bean Cafe frames it as plain coffee at £1.50. The brand acts as a background that raises the perceived value of a similar product.",
+       "alt": "Starbucks and Wild Bean Cafe logos with frames labelled Short holiday £3 and Coffee £1.50",
+       "p": "section 8"
+      }
      },
      {
       "t": "People cannot report what the autopilot does",
@@ -89,15 +107,33 @@
         "t": "Coca-Cola changed its formula after large taste tests showed people preferred the sweeter recipe. The public backlash forced Coca-Cola to bring back the original within months.",
         "label": "New Coke (1985)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/07.jpg",
+       "cap": "Two banks look almost identical in explicit, stated image ratings but differ sharply in implicit ratings. Asking people directly misses the brand differences that the autopilot holds.",
+       "alt": "Line charts of explicit and implicit image profiles for Bank A and Bank B",
+       "p": "section 8"
+      }
      },
      {
       "t": "Brand value lives in an invisible frame",
       "l": "Put together, these facts mean that most of what a brand is worth sits in the autopilot, where it shapes experience but cannot be asked about directly.",
       "k": "join",
-      "b": "The autopilot's huge bandwidth means every signal counts. Associative learning explains how brands acquire meaning. Framing shows how that meaning changes the product experience. And because the frame is implicit, people cannot tell us about it. So the 'intangible' thing called brand equity is the measurable value of the frame at the moment of purchase, and managing it needs tools that reach the autopilot, not just questionnaires."
+      "b": "The autopilot's huge bandwidth means every signal counts. Associative learning explains how brands acquire meaning. Framing shows how that meaning changes the product experience. And because the frame is implicit, people cannot tell us about it. So the 'intangible' thing called brand equity is the measurable value of the frame at the moment of purchase, and managing it needs tools that reach the autopilot, not just questionnaires.",
+      "img": {
+       "src": "img/06.jpg",
+       "cap": "Take away the black and light grey frames and the two grey squares in the middle look exactly the same. In the same way, much of a brand's value lies in the frame and not in the product itself.",
+       "alt": "Grey squares shown with and without their framing backgrounds",
+       "p": "section 8"
+      }
      }
-    ]
+    ],
+    "img": {
+     "src": "img/02.jpg",
+     "cap": "This diagram sets the fast, implicit autopilot (System 1) beside the slow, explicit pilot (System 2), each with its traits, and shows inputs such as ads and packs passing through both to reach a decision.",
+     "alt": "Diagram comparing autopilot System 1 and pilot System 2 between input and decision",
+     "p": "section 8"
+    }
    },
    {
     "t": "A purchase is reward minus pain",
@@ -116,7 +152,13 @@
         "t": "De Beers' 'A Diamond Is Forever' line turned diamonds into a symbol of lasting love. That meaning helped make the diamond engagement ring a norm, without changing the stone at all.",
         "label": "De Beers 'A Diamond Is Forever' (1947)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/09.jpg",
+       "cap": "The Adidas Dynamic Pulse shower gel bottle borrows the look of a Castrol motor oil can, while a Dove bottle stands apart. The packaging adds implicit value without changing what the gel does.",
+       "alt": "Castrol oil can and Adidas shower gel with similar design next to a Dove bottle",
+       "p": "section 9"
+      }
      },
      {
       "t": "Perceived cost can drop without cutting price",
@@ -132,7 +174,13 @@
           "t": "Under Ron Johnson, J.C. Penney dropped its sales and coupons in favour of steady everyday prices. Sales fell sharply and the chain brought back promotions.",
           "label": "J.C. Penney 'Fair and Square' pricing (2012)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "The same 4.99 price is shown in different styles, from crossed-out discount tags to an elegant label. Each looks more or less expensive depending only on how it is presented.",
+         "alt": "Five 4.99 price tags in different styles ranked from low priced to expensive",
+         "p": "section 9"
+        }
        },
        {
         "t": "The first number sets the anchor",
@@ -182,7 +230,13 @@
         "t": "Adding a clearly inferior 'decoy' option made people more likely to choose the option it most resembled. This showed that choices depend on what else is on the menu.",
         "label": "Huber, Payne and Puto decoy effect (1982)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/11.jpg",
+       "cap": "Shares of Carling and Budweiser change sharply depending on whether a cheap own-label lager or a premium Kronenbourg is also on offer. People choose by comparing options, not by absolute value.",
+       "alt": "Four beers with prices and a table of choice percentages under different line-ups",
+       "p": "section 9"
+      }
      },
      {
       "t": "The occasion sets the value",
@@ -198,7 +252,13 @@
         "t": "Snickers framed itself as the fix for the moment you are cranky with hunger, not as a sweet treat.",
         "label": "Snickers 'You're not you when you're hungry' (2010)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/12.jpg",
+       "cap": "Frubes fromage frais tubes are shown in a child's lunch box with sandwiches, grapes and juice. The product gains value by fitting a specific occasion.",
+       "alt": "Lunch box with sandwiches, grapes, juice and Frubes yogurt tubes",
+       "p": "section 9"
+      }
      },
      {
       "t": "Four levers, all usable at once",
@@ -206,7 +266,13 @@
       "k": "join",
       "b": "Implicit signals lift the reward side. Presentation, anchoring and effort shrink the pain side. Relativity says every number is read against a frame, and occasions say the frame shifts with the situation. Together they replace the question 'brand or price?' with one aim: maximize net value in the specific comparison the shopper is actually making."
      }
-    ]
+    ],
+    "img": {
+     "src": "img/08.jpg",
+     "cap": "In the Stanford brain-imaging study, people saw a product, then its price, then decided whether to buy. This sequence let researchers track reward against the pain of paying.",
+     "alt": "Three panels of Godiva chocolate showing product, price $7, and yes or no decision",
+     "p": "section 9"
+    }
    },
    {
     "t": "Perception is built, not recorded",
@@ -217,7 +283,13 @@
       "t": "We mostly see in a blur",
       "l": "Only a thumbnail-sized spot of vision is sharp, so packs and ads are mostly judged by blurry shapes and colours.",
       "b": "The brain fills in gaps, as the blind-spot dot test shows. Peripheral vision decides where to look next. On a shelf no text can be read; colours, shapes and sizes do the work.\n\nBarden suggests blurring your own packs and ads. Does the brand still come through? Does a relaunch look any different? Strong ads, such as some for Dove and Garnier, convey brand and product in under 100 milliseconds.",
-      "e": "Blurred, Dettol and Tesco own-label wipes look almost identical, which helps the private label."
+      "e": "Blurred, Dettol and Tesco own-label wipes look almost identical, which helps the private label.",
+      "img": {
+       "src": "img/14.jpg",
+       "cap": "A street scene shown as we think we see it (sharp and colourful) beside what the eye actually delivers (a sharp centre fading into blur). Most of our visual input is blurry, so packs and ads are mostly judged by rough shapes and colours.",
+       "alt": "Sharp street market photo beside a mostly blurred version",
+       "p": "section 10"
+      }
      },
      {
       "t": "Recognition uses a few key cues plus context",
@@ -233,7 +305,13 @@
         "t": "Gap swapped its familiar blue box logo for a new design. After an online backlash it reverted within about a week.",
         "label": "Gap logo change (2010)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "A blue background with rising bubbles and the question 'Which Brand?' is instantly read as O2 even though no logo appears. It shows how the brain recognizes a brand from a few telling cues set in a familiar context.",
+       "alt": "Blue gradient with rising bubbles and the words Which Brand?",
+       "p": "section 8"
+      }
      },
      {
       "t": "Signals are recoded into meanings",
@@ -294,7 +372,13 @@
       "k": "join",
       "b": "Peripheral vision sets the channel, diagnostic cues and context decide recognition, recoding turns cues into meaning, attention lets in only what fits current goals, and fluency rewards the familiar. A design succeeds only if, blurred and glanced at, it still says what it is and what it stands for."
      }
-    ]
+    ],
+    "img": {
+     "src": "img/13.jpg",
+     "cap": "Most people judge the taller, curvier bottle A to hold more, yet both bottles hold the same amount. The brain builds its own judgement of volume from shape cues.",
+     "alt": "Silhouettes of a tall curvy bottle A and a shorter wider bottle B",
+     "p": "section 10"
+    }
    },
    {
     "t": "Change the setting, not the mind",

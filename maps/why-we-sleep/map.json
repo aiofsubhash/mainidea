@@ -39,28 +39,52 @@
         "t": "Your body clock runs slightly long",
         "l": "A clock deep in your brain runs on a cycle of about 24 hours and 15 minutes, and daylight resets it every morning.",
         "b": "In 1729 a French scientist put a plant in a dark box and saw its leaves still open and close on schedule: living things keep their own time. In 1938 Nathaniel Kleitman and an assistant lived 32 days in a Kentucky cave and found humans do too, but on a cycle a bit longer than a day.\n\nThe clock is the **suprachiasmatic nucleus**, about 20,000 neurons sitting just above where the optic nerves cross, so it can sample light from the eyes. Light is its main resetting signal, but food, exercise, temperature and regular social contact can help too. These signals are called *zeitgebers*, German for time givers.",
-        "e": "People with some forms of blindness keep a daily rhythm because mealtimes and routines reset their clock instead of light."
+        "e": "People with some forms of blindness keep a daily rhythm because mealtimes and routines reset their clock instead of light.",
+        "w": [
+         {
+          "t": "French caver Michel Siffre lived for about two months in an underground glacier cave with no daylight or clocks. His sleep and wake cycle drifted away from the outside day, which showed that the internal clock free-runs when sunlight can't reset it.",
+          "label": "Michel Siffre cave experiment (1962)"
+         }
+        ]
        },
        {
         "t": "Larks and owls are born, not made",
         "l": "Whether you naturally rise early or late is largely set by your genes, yet society treats late risers as lazy.",
         "b": "About 40 percent of people are morning types, 30 percent evening types, the rest in between. Owls cannot fall asleep early however hard they try, and their prefrontal cortex, the brain's planning center, stays sluggish in the early morning.\n\nWork schedules built for larks force owls into chronic sleep loss, raising their risk of depression, diabetes and heart disease. Walker suggests the mix made evolutionary sense: in a tribe sleeping together, staggered bedtimes meant the group was fully asleep for only about four hours instead of eight.",
         "q": "It is not their conscious fault, but rather their genetic fate.",
-        "p": "Sec. 12, ch. 2"
+        "p": "Sec. 12, ch. 2",
+        "w": [
+         {
+          "t": "Using genetic data from tens of thousands of its customers, 23andMe found a set of gene regions linked to whether people describe themselves as morning people, including several near known clock genes.",
+          "label": "23andMe morning person study (2016)"
+         }
+        ]
        },
        {
         "t": "Melatonin times sleep but doesn't make it",
         "l": "Melatonin is the hormone that tells your body it is night and time to start sleeping, but it does not create sleep itself.",
         "b": "At dusk the clock tells the pineal gland to release melatonin; dawn light shuts it off. Walker compares it to a race official firing the starting pistol: it decides when the race starts but doesn't run it.\n\nThat is why melatonin pills do little for healthy sleepers but can help with **jet lag**, where the clock still thinks it is daytime. The clock shifts only about an hour per day in a new time zone. Flying east is harder because it shortens your day, against a clock that naturally runs long.",
         "q": "Melatonin simply provides the official instruction to commence the event of sleep, but does not participate in the sleep race itself.",
-        "p": "Sec. 12, ch. 2"
+        "p": "Sec. 12, ch. 2",
+        "w": [
+         {
+          "t": "Melatonin is mostly recommended for jet lag and shifted body clocks, where taking it at the right hour moves the timing of sleep. It does little to knock out someone who is simply wide awake.",
+          "label": "Melatonin for jet lag"
+         }
+        ]
        },
        {
         "t": "Adenosine builds sleep pressure, caffeine masks it",
         "l": "Every waking hour a chemical called adenosine piles up in your brain and makes you sleepier, and caffeine works by blocking its signal.",
         "b": "Adenosine acts like a timer of how long you have been awake. After 12 to 16 hours the urge to sleep becomes strong. Sleep clears it out.\n\nCaffeine sits on adenosine's receptors and hides the signal, but adenosine keeps building behind it. When the liver clears the caffeine you get the crash. Caffeine lingers: half of it can still be active five to seven hours later, so an after-dinner coffee can wreck a night without you linking the two. Decaf still contains a fair share of caffeine.",
         "q": "Caffeine is not a food supplement. Rather, caffeine is the most widely used (and abused) psychoactive stimulant in the world.",
-        "p": "Sec. 12, ch. 2"
+        "p": "Sec. 12, ch. 2",
+        "w": [
+         {
+          "t": "The US Army developed and issued a caffeinated chewing gum so soldiers could hold off sleepiness on long missions. It shows caffeine being used to mask sleep pressure rather than remove it.",
+          "label": "Military caffeine gum (Stay Alert)"
+         }
+        ]
        },
        {
         "t": "Two separate systems that usually march together",
@@ -98,7 +122,13 @@
         "l": "During REM the brain is as active as when awake, sometimes more, while the body's muscles are switched off so you can't act out dreams.",
         "b": "Some brain areas are up to 30 percent more active in REM than in wakefulness. The thalamus opens again, but now it lets in emotions, motives and memories instead of outside sensations.\n\nSeconds before REM starts, a signal from the brainstem paralyzes the voluntary muscles. Breathing continues. The eye movements are linked to how the brain generates REM, not to watching dream scenes.",
         "q": "The brain paralyzes the body so the mind can dream safely.",
-        "p": "Sec. 14, ch. 3"
+        "p": "Sec. 14, ch. 3",
+        "w": [
+         {
+          "t": "French researcher Michel Jouvet damaged a small brainstem area in cats that normally switches off the muscles during REM. The sleeping cats then got up, stalked and pounced as if acting out their dreams.",
+          "label": "Michel Jouvet's cat experiments (1960s)"
+         }
+        ]
        },
        {
         "t": "Wake receives, NREM reflects, REM integrates",
@@ -118,21 +148,39 @@
         "t": "Sleep is as old as complex life",
         "l": "From worms to whales every species studied sleeps, so sleep is at least 500 million years old, with dreaming sleep added later.",
         "b": "Insects, fish, frogs, reptiles, birds and mammals all sleep. Even worms, which appeared around 500 million years ago, have sleep-like phases and sleep deeper after being kept awake. Bacteria have active and passive phases tied to day and night.\n\nNREM came first. Full REM is found clearly only in birds and mammals, suggesting it evolved to do jobs NREM could not. Sleep amounts vary wildly: elephants about four hours, brown bats nineteen, with no simple rule explaining why.",
-        "e": "Sharks were once thought never to sleep because they never close their eyes. They simply have no eyelids."
+        "e": "Sharks were once thought never to sleep because they never close their eyes. They simply have no eyelids.",
+        "w": [
+         {
+          "t": "Caltech researchers showed that the upside-down jellyfish Cassiopea, which has no brain at all, enters a sleep-like state at night. It pulses less, responds more slowly and gets sleepier after being kept awake.",
+          "label": "Cassiopea jellyfish sleep study (2017)"
+         }
+        ]
        },
        {
         "t": "Some animals sleep with half a brain",
         "l": "Dolphins and some birds let one half of the brain sleep while the other stays awake, rather than give up sleep.",
         "b": "Dolphins must keep swimming to breathe, so each brain half takes turns in deep NREM. Birds sleep with one eye open, and in a row the birds at each end keep their outer eye open to guard the flock.\n\nWalker's point: evolution went to the trouble of building half-brain sleep instead of simply removing the need for sleep. Humans show a faint version of this: on the first night in a hotel, one half of the brain sleeps a little lighter.",
         "q": "Both are possible, but sleep you must. Sleep is non-negotiable.",
-        "p": "Sec. 16, ch. 4"
+        "p": "Sec. 16, ch. 4",
+        "w": [
+         {
+          "t": "Scientists recorded the brain activity of great frigatebirds during flights lasting days over the ocean. The birds slept in flight, often with one hemisphere at a time, in short bursts that added up to far less sleep than they get on land.",
+          "label": "Frigatebird in-flight sleep study (2016)"
+         }
+        ]
        },
        {
         "t": "Lost sleep can never be fully paid back",
         "l": "After sleep deprivation the brain sleeps longer and harder, but it never recovers all that it lost.",
         "b": "On a recovery night people sleep ten or twelve hours, gorging first on deep NREM and, over the next nights, on REM. This **sleep rebound** shows both kinds are needed. But however long the recovery, the debt is never cleared, a fact Walker calls one of the most important lessons of the book.",
         "q": "That humans (and all other species) can never \"sleep back\" that which we have previously lost is one of the most important take-homes of this book",
-        "p": "Sec. 16, ch. 4"
+        "p": "Sec. 16, ch. 4",
+        "w": [
+         {
+          "t": "San Diego student Randy Gardner stayed awake for about 11 days for a science fair. Afterward he slept long and hard for a few nights but nowhere near long enough to make up every hour he had lost.",
+          "label": "Randy Gardner's record (1964)"
+         }
+        ]
        },
        {
         "t": "Humans traded long sleep for rich dream sleep",
@@ -144,7 +192,13 @@
         "l": "Humans are built for a long night of sleep and a short afternoon nap, and abandoning the nap appears to cost lives.",
         "b": "Hunter-gatherer groups sleep from a few hours after dusk to around dawn and often nap in the afternoon. Everyone has a built-in dip in alertness after lunch. The popular idea of a natural first and second sleep split by hours awake was a local European custom, not biology.\n\nWhen Greece moved away from siestas, a Harvard study of over 23,000 adults found those who stopped napping had a 37 percent higher risk of dying from heart disease over six years, over 60 percent for working men.",
         "q": "when we are cleaved from the innate practice of biphasic sleep, our lives are shortened.",
-        "p": "Sec. 16, ch. 4"
+        "p": "Sec. 16, ch. 4",
+        "w": [
+         {
+          "t": "A NASA study of long-haul airline pilots found that a short planned rest in the cockpit noticeably improved alertness and performance. The finding helped popularize the 'NASA nap'.",
+          "label": "NASA pilot nap study (1990s)"
+         }
+        ]
        },
        {
         "t": "A function too vital to evolve away",
@@ -251,14 +305,26 @@
         "l": "After about 16 hours awake the brain starts to fail, and short sleepers badly underestimate how impaired they are.",
         "b": "David Dinges had people press a button when a light appeared. Sleep loss caused **microsleeps**: seconds of total non-response. Four hours a night for six nights was as bad as a full night awake. Six hours a night for ten days was too. The decline never leveled off, and three nights of recovery sleep didn't restore people.\n\nWorst of all, people didn't feel how impaired they were, and over months they settle into a lower baseline as normal. A rare gene lets a tiny fraction of people manage on less; almost no one who claims to has it.",
         "q": "The recycle rate of a human being is around sixteen hours.",
-        "p": "Sec. 24, ch. 7"
+        "p": "Sec. 24, ch. 7",
+        "w": [
+         {
+          "t": "Investigators into the Alaska oil spill pointed to fatigue and excessive workload in the crew as factors when the tanker ran aground on a reef.",
+          "label": "Exxon Valdez grounding (1989)"
+         }
+        ]
        },
        {
         "t": "Drowsy driving is deadlier than drunk driving",
         "l": "Microsleeps at the wheel cause more crashes than alcohol and drugs combined, because a sleeping driver doesn't brake at all.",
         "b": "After 19 hours awake people perform as badly as someone at the legal alcohol limit. Sleeping under five hours triples crash risk; four hours or less raises it 11.5 times. Sleep loss and alcohol together are far worse than either: about 30 times more off-road errors in a simulator.\n\nA two-second microsleep can carry a car into oncoming traffic. Walker calls these crashes, not accidents, because they are predictable. Radio, open windows and slapping yourself don't work; the safe choice is to stop.",
         "q": "if you are drowsy while driving, please, please stop",
-        "p": "Sec. 24, ch. 7"
+        "p": "Sec. 24, ch. 7",
+        "w": [
+         {
+          "t": "A Walmart truck driver who had been awake for more than 24 hours crashed into comedian Tracy Morgan's limo van on the New Jersey Turnpike, killing one passenger. Federal investigators cited driver fatigue.",
+          "label": "Tracy Morgan crash (2014)"
+         }
+        ]
        },
        {
         "t": "Without sleep, emotions lose their brake",
@@ -272,7 +338,13 @@
         "l": "Deep sleep washes toxic amyloid out of the brain, and amyloid damages the region that makes deep sleep, creating a vicious circle.",
         "b": "Amyloid, the sticky protein of Alzheimer's, builds up first in the middle frontal lobe, the same place that generates deep sleep. Walker found more amyloid meant less deep sleep and worse overnight memory, making lost sleep the hidden link between amyloid and forgetting.\n\nMaiken Nedergaard found the **glymphatic system**, a cleaning network whose flow rises ten to twenty times during deep NREM as brain cells shrink to let fluid through. Mice kept awake built up amyloid at once. Short sleep across adult life raises Alzheimer's risk.",
         "q": "wakefulness is low-level brain damage, while sleep is neurological sanitation.",
-        "p": "Sec. 24, ch. 7"
+        "p": "Sec. 24, ch. 7",
+        "w": [
+         {
+          "t": "Maiken Nedergaard's lab showed that in sleeping mice the spaces between brain cells widen, so fluid flushes waste, including amyloid, out of the brain much faster than during waking.",
+          "label": "Glymphatic system mouse study (2013)"
+         }
+        ]
        },
        {
         "t": "A tired brain is impaired, volatile and dirty",
@@ -317,7 +389,13 @@
      {
       "t": "Short sleep disarms immunity against infection and cancer",
       "l": "Without enough sleep you catch more colds, respond weakly to vaccines and lose many of the cells that kill tumors.",
-      "b": "Given a cold virus, people averaging five hours of sleep got infected about half the time, versus 18 percent for those sleeping seven or more. People short of sleep before a flu shot made less than half the antibodies.\n\nOne night of four hours wiped out 70 percent of **natural killer cells**, which attack tumors. Night shift work is linked to several cancers, and the World Health Organization classifies it as a probable carcinogen. In mice, disrupted sleep made tumors grow faster and spread, partly by triggering chronic inflammation."
+      "b": "Given a cold virus, people averaging five hours of sleep got infected about half the time, versus 18 percent for those sleeping seven or more. People short of sleep before a flu shot made less than half the antibodies.\n\nOne night of four hours wiped out 70 percent of **natural killer cells**, which attack tumors. Night shift work is linked to several cancers, and the World Health Organization classifies it as a probable carcinogen. In mice, disrupted sleep made tumors grow faster and spread, partly by triggering chronic inflammation.",
+      "w": [
+       {
+        "t": "The World Health Organization's cancer agency classified shift work that disrupts the body clock as a probable human carcinogen.",
+        "label": "IARC night shift classification (2007)"
+       }
+      ]
      },
      {
       "t": "Short sleep rewrites your genes",
@@ -370,7 +448,13 @@
       "l": "REM favors far-fetched connections between memories, which is why we wake with solutions and why we say sleep on it.",
       "b": "Woken from REM, people solved 15 to 35 percent more anagrams, with answers that just popped out, and their minds jumped to distant word associations instead of obvious ones. After sleep rich in REM, people linked separate facts into chains (A beats B, B beats C, so A beats C) and three times as many spotted a hidden shortcut in a tedious number task: about 60 percent versus 20 percent.\n\nHistory offers examples: Mendeleev's periodic table, Otto Loewi's Nobel experiment, Paul McCartney's \"Yesterday\" and Keith Richards's \"Satisfaction\" riff all came from sleep.",
       "q": "In this way, REM-sleep dreaming is informational alchemy.",
-      "p": "Sec. 34, ch. 11"
+      "p": "Sec. 34, ch. 11",
+      "w": [
+       {
+        "t": "By his own later account, chemist August Kekulé hit on the ring shape of the benzene molecule after a dreamlike reverie of a snake seizing its own tail.",
+        "label": "Kekulé's benzene ring"
+       }
+      ]
      },
      {
       "t": "What you dream about matters",
@@ -403,14 +487,26 @@
         "t": "Narcolepsy is a broken sleep-wake switch",
         "l": "In narcolepsy the brain loses most cells that make orexin, the chemical that locks wakefulness on, so sleep and waking blur together.",
         "b": "A switch in the hypothalamus uses **orexin** to flip the brainstem into waking. Narcolepsy patients lose about 90 percent of orexin cells, so the switch flickers. Symptoms: crushing daytime sleep attacks, **sleep paralysis** (waking unable to move, which Walker thinks explains many alien abduction stories), and **cataplexy**, sudden collapse when REM's muscle paralysis is triggered by strong emotion while awake.\n\nPatients learn to avoid laughter and excitement. Treatments only partly help.",
-        "e": "A narcoleptic person may crumple to the floor on hearing a good joke, fully conscious but unable to move."
+        "e": "A narcoleptic person may crumple to the floor on hearing a good joke, fully conscious but unable to move.",
+        "w": [
+         {
+          "t": "After the swine flu pandemic, Finland and Sweden saw a jump in narcolepsy cases among children who had received the Pandemrix vaccine. Researchers suspect an immune attack on the brain's orexin cells.",
+          "label": "Pandemrix and narcolepsy (2009 to 2010)"
+         }
+        ]
        },
        {
         "t": "Fatal familial insomnia shows no sleep kills",
         "l": "A rare inherited disease destroys the thalamus so its sensory gate can't close, and patients stop sleeping entirely and die.",
         "b": "A rogue prion protein riddles the thalamus with holes. Michael Corke, a music teacher, lost all sleep in his forties, declined like late dementia and died at 42. No drug could make him sleep.\n\nIn animal studies, rats deprived of all sleep died in about 15 days, of infection from their own gut bacteria once their immune systems collapsed.",
         "q": "it has taught us a shocking lesson: a lack of sleep will kill a human being.",
-        "p": "Sec. 38, ch. 12"
+        "p": "Sec. 38, ch. 12",
+        "w": [
+         {
+          "t": "D. T. Max's nonfiction book follows an Italian family that lost member after member, across generations, to inherited fatal insomnia.",
+          "label": "The Family That Couldn't Sleep (2006)"
+         }
+        ]
        },
        {
         "t": "Each disorder breaks one link in the chain",
@@ -429,7 +525,13 @@
         "l": "Evening electric light, especially the blue light of LED screens, holds back melatonin and delays sleep by hours.",
         "b": "Even dim light can delay melatonin; a normal living room cuts its effect by about half. Blue LED light is twice as potent. Reading on an iPad before bed suppressed melatonin by over 50 percent, delayed it up to three hours, cut REM sleep and left people sleepier the next day, with effects lingering for days.\n\nFixes: dim lights in the evening, blackout curtains, and screen settings that reduce blue light.",
         "q": "Artificial light in modern societies thus tricks us into believing night is still day, and does so using a physiological lie.",
-        "p": "Sec. 40, ch. 13"
+        "p": "Sec. 40, ch. 13",
+        "w": [
+         {
+          "t": "Apple added Night Shift to iPhones. It warms the screen color in the evening to cut the blue light that most strongly signals daytime to the brain.",
+          "label": "Apple Night Shift (2016)"
+         }
+        ]
        },
        {
         "t": "Alcohol sedates you but steals your sleep",
@@ -462,7 +564,13 @@
       "l": "Prescription sleeping pills produce sedation rather than natural sleep and carry worrying risks, while a talking therapy called CBT-I works better and lasts.",
       "b": "Sleeping pills act on the same brain receptors as alcohol. Across 65 trials, people felt they slept better than on placebo, but recordings showed little real difference. Stopping often brings **rebound insomnia**. In animals one common drug weakened new memory connections. Daniel Kripke's large studies found users were several times more likely to die over two and a half years and more likely to develop cancer, though this doesn't prove the pills cause it.\n\n**Cognitive behavioral therapy for insomnia (CBT-I)** uses regular sleep times, leaving bed when awake, removing clocks, and at first even limiting time in bed to build sleep pressure. In 2016 the American College of Physicians made it the first-line treatment.",
       "q": "No past or current sleeping medications on the legal (or illegal) market induce natural sleep.",
-      "p": "Sec. 42, ch. 14"
+      "p": "Sec. 42, ch. 14",
+      "w": [
+       {
+        "t": "The US FDA halved the recommended starting dose of zolpidem (Ambien) for women because enough of the drug lingered the next morning to impair driving.",
+        "label": "FDA zolpidem dose change (2013)"
+       }
+      ]
      },
      {
       "t": "Real sleep must be protected, not chemically faked",
@@ -481,25 +589,53 @@
       "l": "Sleep loss makes employees less productive, less creative and less honest, costing countries about 2 percent of their economy.",
       "b": "A RAND report put the yearly cost of insufficient sleep at $411 billion in the US. Under-slept people choose easier tasks, produce fewer creative ideas, lie and blame others more, and slack off in teams. A sleep-deprived boss makes even rested staff disengage. An hour more sleep was linked to 4 to 5 percent higher wages.\n\nSome companies now offer nap rooms and flexible hours, and NASA found a 26-minute nap boosted performance 34 percent.",
       "q": "Sound sleep is clearly sound business.",
-      "p": "Sec. 44, ch. 15"
+      "p": "Sec. 44, ch. 15",
+      "w": [
+       {
+        "t": "Arianna Huffington collapsed from exhaustion at her desk and broke her cheekbone. She later became a prominent campaigner for sleep at work and wrote The Sleep Revolution.",
+        "label": "Arianna Huffington's collapse (2007)"
+       }
+      ]
      },
      {
       "t": "Early school start times harm teenagers",
       "l": "Starting school very early forces teens awake in the middle of their biological night, hurting grades, mental health and road safety.",
       "b": "Most US high schools start before 8:15 a.m.; for a teen, 5:15 a.m. feels like 3:15 a.m. to an adult, and it cuts the REM-rich morning hours. Young adults deprived of REM in a 1960s study showed paranoia and hallucinations within three days.\n\nWhen Edina, Minnesota, moved its start from 7:25 to 8:30, top students' SAT scores rose sharply. In Teton County, Wyoming, a later start cut teen car crashes by about 70 percent. Walker also warns that sleep deprivation, for example from childhood sleep apnea, can look exactly like ADHD and be treated with stimulants.",
       "q": "REM sleep is what stands between rationality and insanity.",
-      "p": "Sec. 44, ch. 15"
+      "p": "Sec. 44, ch. 15",
+      "w": [
+       {
+        "t": "Seattle pushed its high school start time later. A University of Washington study found students then got more sleep each night and had better attendance.",
+        "label": "Seattle later school start (2016)"
+       },
+       {
+        "t": "California became the first US state to bar most public high schools from starting before 8:30 a.m.",
+        "label": "California SB 328 (2019)"
+       }
+      ]
      },
      {
       "t": "Medicine runs on exhausted doctors",
       "l": "Doctor training still uses marathon shifts started by a cocaine-addicted surgeon, and they cause deadly errors.",
       "b": "William Halsted, who founded the Johns Hopkins surgical residency, could go days without sleep thanks to a secret cocaine habit, and built his punishing schedule around it. Residents on 30-hour shifts make 36 percent more serious errors and 460 percent more diagnostic mistakes in intensive care, and are far more likely to crash driving home.\n\nShorter shifts cut errors. Walker urges patients to ask how much their surgeon has slept.",
-      "e": "After 22 hours awake a doctor is as impaired as someone legally drunk, yet no one would accept treatment from a doctor swigging whiskey."
+      "e": "After 22 hours awake a doctor is as impaired as someone legally drunk, yet no one would accept treatment from a doctor swigging whiskey.",
+      "w": [
+       {
+        "t": "The death of 18-year-old Libby Zion in a New York hospital, under the care of overworked residents, led New York State to cap resident working hours. National limits followed later.",
+        "label": "Libby Zion case (1984)"
+       }
+      ]
      },
      {
       "t": "Sleep deprivation is still used as torture",
       "l": "Some governments use sleep deprivation in interrogation because it leaves no marks, though it produces false confessions and lasting harm.",
-      "b": "A sleep-deprived mind cannot recall accurately and becomes more likely to lie; one study found a night without sleep doubled or quadrupled false confessions. The harm, from depression and suicidal thoughts to heart risk, is hidden. Menachem Begin, later prime minister of Israel, described prisoners signing whatever they were told in exchange for the promise of uninterrupted sleep. US courts have called sleep a basic life necessity."
+      "b": "A sleep-deprived mind cannot recall accurately and becomes more likely to lie; one study found a night without sleep doubled or quadrupled false confessions. The harm, from depression and suicidal thoughts to heart risk, is hidden. Menachem Begin, later prime minister of Israel, described prisoners signing whatever they were told in exchange for the promise of uninterrupted sleep. US courts have called sleep a basic life necessity.",
+      "w": [
+       {
+        "t": "The US Senate Intelligence Committee's report on CIA interrogations documented detainees being kept awake for days at a time, sometimes standing or shackled.",
+        "label": "Senate CIA torture report (2014)"
+       }
+      ]
      },
      {
       "t": "Institutions must be redesigned around sleep",
@@ -528,7 +664,13 @@
       "t": "Treat sleepiness as biology, not laziness",
       "l": "Late-rising teens, night owls and the sleepy elderly are following their biology, and boasting about little sleep should embarrass us.",
       "b": "Walker attacks the motto \"I'll sleep when I'm dead\": adopt it and you will die sooner. Humans are the only species that deliberately deprives itself of sleep for no real gain. He wants sleep treated like other physical differences, with accommodations such as flexible work hours with a shared midday core so larks and owls can both work at their best.",
-      "e": "A workplace could require everyone present from noon to three, letting larks start early and owls finish late."
+      "e": "A workplace could require everyone present from noon to three, letting larks start early and owls finish late.",
+      "w": [
+       {
+        "t": "Prime Minister Margaret Thatcher was widely admired for claiming she got by on about four hours of sleep a night. It is a classic case of short sleep being treated as a badge of strength.",
+        "label": "Margaret Thatcher's sleep boast"
+       }
+      ]
      },
      {
       "t": "Teach sleep as we teach diet and exercise",
@@ -540,7 +682,17 @@
       "l": "Sleep trackers, smart lights and thermostats, and rewards from employers and insurers can make good sleep the easy default.",
       "b": "Walker argues against fighting technology: networked homes could cool each bedroom to its occupant's rhythm and dim blue light in the evening, then flood rooms with blue light in the morning. Seeing your own data, and predictions of future health, helps habits stick.\n\nAetna pays employees bonuses for strings of seven-hour nights; insurers could discount premiums for good sleep as they do for gym use. Hospitals could protect patients' sleep: sleep loss makes pain feel worse, and dim, quiet neonatal units helped premature babies gain weight and go home weeks sooner.",
       "q": "we will never put that technological genie back into its bottle, nor do we need to.",
-      "p": "Sec. 46, ch. 16"
+      "p": "Sec. 46, ch. 16",
+      "w": [
+       {
+        "t": "Health insurer Aetna, under CEO Mark Bertolini, paid employees a bonus for logging regular nights of at least seven hours of sleep on a tracker.",
+        "label": "Aetna sleep bonus (2016)"
+       },
+       {
+        "t": "Apple added a Bedtime feature to the iPhone Clock app that reminds users when to go to bed and wakes them at a consistent time.",
+        "label": "iPhone Bedtime (2016)"
+       }
+      ]
      },
      {
       "t": "A culture that defends sleep for everyone",

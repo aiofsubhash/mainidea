@@ -60,7 +60,13 @@
       "b": "Hertzfeld learned programming on the Apple II and found its code \"crazy, whimsical, and outrageous.\" It felt like something that could do anything if you were clever enough. Burrell Smith learned his craft repairing broken Apple IIs and studying Wozniak's tricks.",
       "q": "It was clearly the work of a passionate artist.",
       "p": "sec. 9, Introduction",
-      "e": "Asked on a press form which college he attended, Burrell, who never went, wrote \"Steve Wozniak University.\""
+      "e": "Asked on a press form which college he attended, Burrell, who never went, wrote \"Steve Wozniak University.\"",
+      "img": {
+       "src": "img/13.jpg",
+       "cap": "Steve Wozniak laughs as he plays an Apple IIe like a guitar. The photo captures the playful spirit of the Apple II's creator that the Mac team set out to recapture.",
+       "alt": "Steve Wozniak holding an Apple IIe like a guitar and laughing",
+       "p": "section 12"
+      }
      },
      {
       "t": "Build what you want yourselves",
@@ -102,7 +108,13 @@
       "k": "join",
       "b": "- The command line problem said who was left out.\n- The Apple II showed that a machine built with love can feel magic.\n- Building for themselves kept the team honest about what was good.\n- The price fight showed what happens when that promise meets a business plan.\n\nTogether they set the purpose that every other choice in the book serves."
      }
-    ]
+    ],
+    "img": {
+     "src": "img/08.jpg",
+     "cap": "A line drawing of a cyclist carrying a Mac, illustrating Jobs's description of personal computers as bicycles for the mind. It captures the team's goal of making computing a tool that would amplify ordinary people.",
+     "alt": "Line drawing of a cyclist with a computer and mouse",
+     "p": "section 12"
+    }
    },
    {
     "t": "Treat the computer as art",
@@ -122,7 +134,13 @@
       "t": "Artists sign their work",
       "l": "The team's signatures were molded inside every Mac case, like artists signing a painting.",
       "b": "In February 1982, about 35 team members signed a large sheet that was engraved into the tool that molded the plastic case. Customers needed a special tool to open the case, so almost nobody would see the names. That wasn't the point. Jobs also took the team to a Louis Comfort Tiffany exhibition, because Tiffany was an artist who learned to mass-produce his work.",
-      "e": "Later case redesigns slowly dropped the names until none were left."
+      "e": "Later case redesigns slowly dropped the names until none were left.",
+      "img": {
+       "src": "img/11.jpg",
+       "cap": "These are the signatures of the Macintosh team, including Steve Jobs, Andy Hertzfeld, Bill Atkinson and Burrell Smith, which were molded inside every Mac case. The team signed the machine the way artists sign a painting.",
+       "alt": "Collection of handwritten signatures from the Macintosh team",
+       "p": "section 12"
+      }
      },
      {
       "t": "Taste sets the bar",
@@ -140,12 +158,24 @@
           "t": "iPhone app icons use a rounded-square shape, and Apple later moved to smoother, continuously curved corners in both its hardware and its icons.",
           "label": "iOS app icons"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/03.jpg",
+         "cap": "Street signs with rounded corners, the kind of everyday object Jobs pointed to when he convinced Bill Atkinson that rounded rectangles belonged in QuickDraw.",
+         "alt": "Three stacked street signs with rounded corners",
+         "p": "section 12"
+        }
        },
        {
         "t": "Let the critic design it",
         "l": "When Jobs kept rejecting a calculator design, Chris Espinosa built a tool that let Jobs design it himself.",
-        "b": "Each version got new complaints: the background too dark, the lines too thick, the buttons too big. So Espinosa made the \"Steve Jobs Roll-Your-Own Calculator Construction Set,\" with menus for every visual setting. Jobs fiddled for ten minutes and settled on a design. It stayed the Mac calculator for many years."
+        "b": "Each version got new complaints: the background too dark, the lines too thick, the buttons too big. So Espinosa made the \"Steve Jobs Roll-Your-Own Calculator Construction Set,\" with menus for every visual setting. Jobs fiddled for ten minutes and settled on a design. It stayed the Mac calculator for many years.",
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "This is the Macintosh Calculator desk accessory, whose look Steve Jobs chose himself using Chris Espinosa's calculator construction set. His design remained the standard calculator for years.",
+         "alt": "Black and white Macintosh Calculator window with number buttons",
+         "p": "section 12"
+        }
        },
        {
         "t": "Model after model for one case",
@@ -156,7 +186,13 @@
           "t": "James Dyson says he built 5,127 prototypes of his bagless cyclone vacuum before he was satisfied with the design.",
           "label": "Dyson vacuum prototypes"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/04.jpg",
+         "cap": "The finished original Macintosh with keyboard and mouse. Its curved, compact case came out of months of plaster models revised to meet Jobs's demands about chamfers and bezels.",
+         "alt": "Original Macintosh computer with keyboard and mouse",
+         "p": "section 12"
+        }
        },
        {
         "t": "Details users feel but can't name",
@@ -273,7 +309,13 @@
          }
         ]
        }
-      ]
+      ],
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "The original Macintosh digital board, built around the 68000 processor. Burrell Smith's design for this board was the core the rest of the project grew around.",
+       "alt": "Original Macintosh digital circuit board",
+       "p": "section 12"
+      }
      },
      {
       "t": "Do it in software, not hardware",
@@ -291,7 +333,13 @@
         "t": "Google's Pixel phones produced top-ranked photos from ordinary camera sensors by combining several quick exposures in software with HDR+.",
         "label": "Google Pixel HDR+ (2016)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/07.jpg",
+       "cap": "Hertzfeld's handwritten 68000 assembly code for a super fast bouncing ball demo, with his estimate of how many balls the processor could animate per second. It shows the team using clever software rather than extra hardware to get graphics performance.",
+       "alt": "Handwritten notebook page of assembly code for a ball animation",
+       "p": "section 12"
+      }
      },
      {
       "t": "Live inside 128K",
@@ -303,7 +351,13 @@
         "t": "The Atari 2600 had only 128 bytes of RAM. Programmers squeezed whole games into a few kilobytes of cartridge ROM and timed their code to the TV beam line by line.",
         "label": "Atari 2600 (1977)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "A handwritten notebook page lays out how the Mac's 128K of memory would be divided among the system heap, application heap, stack, debugger and screen. It shows how every kilobyte had to be planned and fought for.",
+       "alt": "Handwritten graph-paper diagram dividing 128K of Mac memory into heaps and screen buffers",
+       "p": "section 2"
+      }
      },
      {
       "t": "No slots, by design",
@@ -344,7 +398,13 @@
       "l": "The Mac's interface took about five years of experiments, many of them dead ends, and Hertzfeld thinks it should keep evolving.",
       "b": "Early Lisa screens used a row of changing buttons along the bottom. Then came windows, a scroll bar on the left, a clipboard called \"the wastebasket\" and then \"the scrap,\" and menus attached to each window. Finally the menu bar moved to the top of the screen. The icon-based file manager arrived late, in 1982, built in secret in two weeks.",
       "q": "A user interface is never good enough…",
-      "p": "sec. 13, Busy Being Born"
+      "p": "sec. 13, Busy Being Born",
+      "img": {
+       "src": "img/06.jpg",
+       "cap": "An early Finder prototype with file names scattered across a panel and large command buttons. It is one of the many experimental interfaces tried long before the familiar Mac desktop emerged.",
+       "alt": "Early Macintosh Finder prototype screen",
+       "p": "section 12"
+      }
      },
      {
       "t": "Ideas came down a long chain",
@@ -374,7 +434,13 @@
         "t": "Usability expert Jakob Nielsen argued that testing with just five ordinary users reveals most of a design's problems. Designers can't see these problems in their own work.",
         "label": "Nielsen's five-user testing (2000)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/14.jpg",
+       "cap": "The early dialog button read \"Do It\", and in the system font a test user saw it as \"Dolt\" and felt insulted. Only watching a real user revealed the problem, and the team changed the label to \"OK\".",
+       "alt": "Close-up of a rounded dialog button labeled Do It",
+       "p": "section 13"
+      }
      },
      {
       "t": "Explaining it exposes the flaws",
@@ -404,7 +470,13 @@
         "t": "The first iPhone allowed no third-party apps. A year later Apple opened the App Store to outside developers, and their apps became central to the iPhone's success.",
         "label": "iPhone App Store (2008)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/09.jpg",
+       "cap": "An Apple poster titled \"Macintosh Software Team\" lists dozens of outside software companies and features Bill Gates, Mitch Kapor and Fred Gibbons. It shows how the Mac was launched with third-party developers already writing software for it.",
+       "alt": "Poster listing outside software companies, with Bill Gates, Mitch Kapor and Fred Gibbons standing below",
+       "p": "section 12"
+      }
      },
      {
       "t": "A shared language others could build on",
@@ -418,7 +490,13 @@
        }
       ]
      }
-    ]
+    ],
+    "img": {
+     "src": "img/02.jpg",
+     "cap": "A handwritten Toolbox and Finder schedule plans mock-ups of the window manager, menus and buttons before the final code is written. It shows the team's habit of building quick prototypes first and refining what worked.",
+     "alt": "Handwritten schedule listing Toolbox and Finder mock-ups with dates",
+     "p": "section 2"
+    }
    },
    {
     "t": "Jobs drove it by force of will",
@@ -513,7 +591,13 @@
           "t": "Google gave internet pioneer Vint Cerf the title Chief Internet Evangelist, and playful titles like evangelist spread through the tech industry.",
           "label": "Vint Cerf at Google (2005)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/12.jpg",
+         "cap": "Andy Hertzfeld sits on his car, which carries a \"MAC WIZ\" license plate, wearing an \"I'm user friendly\" shirt. The playful self-chosen identity matches the \"Software Wizard\" title he put on his business card.",
+         "alt": "Andy Hertzfeld sitting on a car with a MAC WIZ license plate",
+         "p": "section 12"
+        }
        },
        {
         "t": "Ninety hours a week and loving it",

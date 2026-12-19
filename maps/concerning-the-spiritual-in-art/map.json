@@ -377,7 +377,13 @@
             "t": "Johannes Itten, who taught at the Bauhaus, made warm against cool and light against dark two of his seven basic colour contrasts.",
             "label": "Johannes Itten, The Art of Color (1961)"
            }
-          ]
+          ],
+          "img": {
+           "src": "img/01.jpg",
+           "cap": "Kandinsky's diagram of the first pair of colour antitheses. Warm yellow and cold blue move toward or away from the viewer, and light white stands against dark black.",
+           "alt": "Diagram of yellow versus blue and white versus black with arrows showing their movements",
+           "p": "section 17"
+          }
          },
          {
           "t": "Yellow is earthly, blue is heavenly",
@@ -428,13 +434,25 @@
             "t": "Matisse flooded almost the whole of The Red Studio with one red. Furniture and walls dissolve into it, and the colour seems to hold the room's energy inside itself.",
             "label": "Matisse, The Red Studio (1911)"
            }
-          ]
+          ],
+          "img": {
+           "src": "img/02.jpg",
+           "cap": "Kandinsky's diagram of the second pair of antitheses. Red is marked 'motion within itself', with orange leaning outward from it and violet drawing inward.",
+           "alt": "Diagram of red against green and a row of colour circles from orange to violet",
+           "p": "section 17"
+          }
          },
          {
           "t": "A circle of colours between birth and death",
           "l": "The six colours form a ring of opposite pairs, set between white's silence of birth and black's silence of death.",
           "k": "join",
-          "b": "Put together, the pairs make a closed circle: yellow with blue, red with green, orange with violet. Kandinsky compares it to a serpent biting its tail, a symbol of eternity. White and black stand on either side as the two silences. The two contrasts give the ring its structure, and yellow, blue, green, red, white and black give it its voices. The result is a whole life of colour, from birth to death."
+          "b": "Put together, the pairs make a closed circle: yellow with blue, red with green, orange with violet. Kandinsky compares it to a serpent biting its tail, a symbol of eternity. White and black stand on either side as the two silences. The two contrasts give the ring its structure, and yellow, blue, green, red, white and black give it its voices. The result is a whole life of colour, from birth to death.",
+          "img": {
+           "src": "img/03.jpg",
+           "cap": "Kandinsky's Figure III sets the six colours in a ring of opposite pairs. White and black stand at either side as the poles of birth and death.",
+           "alt": "Ring of six labelled colour circles flanked by white and black circles",
+           "p": "section 17"
+          }
          }
         ]
        },
@@ -493,7 +511,13 @@
           "t": "Between about 1908 and 1912, Mondrian's paintings of trees move step by step from a recognisable red tree to a web of curved and straight lines. The series covers the whole range from object to near abstraction.",
           "label": "Mondrian's tree series"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/08.jpg",
+         "cap": "Kandinsky's Impression No. 4 'Moscow' still hints at buildings and figures while dissolving them into colour and line. It sits between the recognisable object and pure abstraction.",
+         "alt": "Kandinsky's Impression No. 4 Moscow, a semi-abstract cityscape",
+         "p": "section 17"
+        }
        },
        {
         "t": "The more abstract the form, the clearer it speaks",
@@ -507,7 +531,13 @@
           "t": "Hilma af Klint painted large abstract works from 1906 that were hardly shown for decades. Her 2018 Guggenheim retrospective became the most visited exhibition in the museum's history, a sign that the public had learned to read the language.",
           "label": "Hilma af Klint at the Guggenheim (2018)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "Kandinsky's 'Kleine Freuden' (1913) has almost entirely replaced objects with abstract forms. It shows the more direct pictorial language he expected viewers to learn.",
+         "alt": "Kandinsky's Kleine Freuden, a largely abstract painting",
+         "p": "section 18"
+        }
        }
       ],
       "w": [
@@ -549,7 +579,13 @@
       "t": "Parts exist to serve the whole",
       "l": "A composition has two levels, the overall design and the single forms, which are shaped to fit that design.",
       "b": "Single objects may mean little alone. They are shaped the way they are because the whole needs them that way. Cézanne's Bathing Women is built as a triangle, and he stretches and narrows the bodies to fit it for purely artistic reasons. Raphael's Holy Family also uses a triangle, but only to tidy the group, with no deeper purpose.",
-      "e": "In Cézanne's bathers, limbs taper toward the top because the whole picture is shaped like a triangle."
+      "e": "In Cézanne's bathers, limbs taper toward the top because the whole picture is shaped like a triangle.",
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "In Cézanne's Bathing Women the bodies are bent and stretched to fit the overall triangular design. This shows single forms shaped to serve the whole composition.",
+       "alt": "Cézanne painting of nude bathers framed by leaning trees",
+       "p": "section 17"
+      }
      },
      {
       "t": "Every form is as sensitive as smoke",
@@ -604,7 +640,13 @@
        {
         "t": "Melodic and symphonic composition",
         "l": "Simple pictures follow one obvious shape like a melody; complex ones weave many forms under a hidden main form like a symphony.",
-        "b": "A **melodic** composition rests on a clear form, often a triangle, with small variations that act like a musical pause. Cézanne and Hodler revived it. A **symphonic** composition gathers many forms under a principal form that may be hard to see, which gives it strong inner value. Old German masters, Persian and Japanese art and Russian icons used symphonic composition, though still grounded in rest and balance, like Gothic cathedrals."
+        "b": "A **melodic** composition rests on a clear form, often a triangle, with small variations that act like a musical pause. Cézanne and Hodler revived it. A **symphonic** composition gathers many forms under a principal form that may be hard to see, which gives it strong inner value. Old German masters, Persian and Japanese art and Russian icons used symphonic composition, though still grounded in rest and balance, like Gothic cathedrals.",
+        "img": {
+         "src": "img/04.jpg",
+         "cap": "Raphael's Canigiani Holy Family groups its figures into one clear triangular shape. It is an example of the simple, melodic kind of composition Kandinsky describes.",
+         "alt": "Raphael painting of the Holy Family arranged in a pyramid shape",
+         "p": "section 17"
+        }
        },
        {
         "t": "Impression, Improvisation, Composition",
@@ -616,7 +658,13 @@
           "t": "Kandinsky prepared his large Composition VII through many preparatory sketches and studies. It is the slowly matured kind of picture that his top category describes.",
           "label": "Kandinsky, Composition VII (1913)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/06.jpg",
+         "cap": "Kandinsky's Composition No. 2 (1910) belongs to the category he reserved for slowly matured, consciously designed works, as distinct from Impressions and Improvisations.",
+         "alt": "Black and white reproduction of Kandinsky's Composition No. 2",
+         "p": "section 18"
+        }
        },
        {
         "t": "Structure hidden beneath apparent chance",
@@ -629,7 +677,13 @@
           "t": "Pollock's drip paintings look random, but physicist Richard Taylor and colleagues reported in Nature that they contain fractal patterns, a hidden order beneath the chaos.",
           "label": "Taylor's study of Pollock in Nature (1999)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/07.jpg",
+         "cap": "Kandinsky's Improvisation No. 29 scatters loose shapes across the canvas. They seem random but are held together by an underlying order.",
+         "alt": "Kandinsky's Improvisation No. 29 with scattered abstract forms",
+         "p": "section 17"
+        }
        },
        {
         "t": "Painters will be proud to call their work constructive",

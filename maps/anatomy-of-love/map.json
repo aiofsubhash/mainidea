@@ -319,7 +319,13 @@
           "t": "Marilyn Monroe's film made the 'seven year itch' a household phrase. Divorce data point to an earlier peak.",
           "label": "The Seven Year Itch (1955)"
          }
-        ]
+        ],
+        "img": {
+         "src": "img/02.jpg",
+         "cap": "This chart collects the divorce peaks of 62 societies from 1947 to 1989. The most common peak falls in the fourth year of marriage, which is the three to four year itch.",
+         "alt": "Bar chart of divorce peaks across 62 societies, highest at four years",
+         "p": "section 25"
+        }
        },
        {
         "t": "Divorce strikes the young with few children",
@@ -341,9 +347,21 @@
         "k": "join",
         "b": "The peak at three to four years, the peak in prime reproductive ages and the peak among couples with one child point to one design. Bonds were built to last through raising a child, not necessarily a lifetime. Culture and economics set how often people act on this. They do not change its rhythm.",
         "q": "We are not puppets on a string of DNA.",
-        "p": "Section 11 (Ch. 5)"
+        "p": "Section 11 (Ch. 5)",
+        "img": {
+         "src": "img/04.jpg",
+         "cap": "This is Finland's divorce profile for 1987. As in earlier decades, divorces still peaked in the fourth year of marriage even though the divorce rate had risen, which hints at a built-in lifespan for the pair-bond.",
+         "alt": "Histogram of Finnish divorces in 1987 by years married, peaking at four years",
+         "p": "section 25"
+        }
        }
-      ]
+      ],
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "This chart shows divorce peaks for 79 countries between 2003 and 2012. Most cluster at three and four years of marriage, so the same pattern holds across very different cultures.",
+       "alt": "Bar chart of divorce peaks per country 2003 to 2012, tallest at three and four years",
+       "p": "section 25"
+      }
      },
      {
       "t": "Serial monogamy plus clandestine adultery",
@@ -417,7 +435,13 @@
       "k": "join",
       "b": "The ape ingredients plus climate pressure produced upright walking. Upright walking made fathers necessary. Seasonal pairing in other species showed bonds could be temporary, birth spacing set their length at about four years, and the benefits of switching made serial bonding pay. Culture lets many people marry for life. Underneath, the old pattern still pulls.",
       "q": "But we have whisperings within.",
-      "p": "Section 13 (Ch. 7)"
+      "p": "Section 13 (Ch. 7)",
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "John Gurche's reconstruction of an early upright ancestor, a mother holding her infant in a forest setting. Fisher argues these ancestors paired for about one infancy, then often parted and formed new pairs.",
+       "alt": "Illustration of an early hominin mother holding an infant",
+       "p": "section 13"
+      }
      }
     ]
    },

@@ -38,14 +38,26 @@
         "t": "In the Egyptian Book of the Dead, the dead person's heart is weighed against the feather of Ma'at to judge their life. The heart stood for the whole moral and thinking self, and the brain plays no part in the scene.",
         "label": "Weighing of the Heart, Book of the Dead"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "Case six of the Edwin Smith surgical papyrus describes a skull fracture that exposed the brain, shown here in the original script and in hieroglyphic transcription with the word for brain underlined. It is the oldest written record linking head wounds to the brain.",
+       "alt": "Edwin Smith papyrus text with hieroglyphic transliteration",
+       "p": 11
+      }
      },
      {
       "t": "Greek science began by leaving the gods out",
       "l": "In the sixth century BCE thinkers in the port city of Miletus started explaining nature by regular causes rather than divine whims.",
       "b": "Miletus was a trading crossroads where merchants had money for speculation, alphabetic writing had broken the monopoly of priest-scribes, and people openly debated how society should be run.\n\nThales said everything began from water. Creation myths about water were common, so what was new? He left the gods out, and he looked for one common element under all things. Gross defines science as public, critical, and built on the assumption that a limited set of rules governs the world.",
       "q": "science, or perhaps we should say formal, self-conscious science, is the assumption that the world can be understood by human reason",
-      "p": 8
+      "p": 8,
+      "img": {
+       "src": "img/02.jpg",
+       "cap": "A map of the eastern Mediterranean marks the centers of classical medicine and biology, including the port city of Miletus where Greek natural explanation began.",
+       "alt": "Map of ancient Mediterranean medical centers",
+       "p": 20
+      }
      },
      {
       "t": "Physicians put the mind in the brain",
@@ -166,7 +178,13 @@
         "k": "join",
         "b": "Alexandria supplied human structure, Galen supplied experiment, and the donkey joke showed how one authority's sneer could shut a line of inquiry for centuries. Then dissection stopped entirely."
        }
-      ]
+      ],
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "The oldest surviving drawing of the eyes and optic nerves comes from Ibn al-Haytham's Book of Optics. It is probably copied from a Greek original based on Galen's anatomy, showing how far ancient neuroanatomy had reached.",
+       "alt": "Arabic labeled diagram of the eyes, optic nerves and chiasm",
+       "p": 43
+      }
      },
      {
       "t": "The Middle Ages put the mind in empty cavities",
@@ -180,7 +198,13 @@
         "t": "Gregor Reisch's encyclopedia Margarita Philosophica includes a famous woodcut of a head with three linked chambers. It labels common sense and imagination at the front, reasoning in the middle and memory at the back.",
         "label": "Margarita Philosophica (1503)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/04.jpg",
+       "cap": "This 1503 woodcut places common sense and imagination, thought and judgment, and memory in three successive chambers of the brain. It is the medieval ventricular doctrine in a single picture.",
+       "alt": "Woodcut head showing three brain chambers labeled with mental faculties",
+       "p": 44
+      }
      },
      {
       "t": "The brain won, then doctrine froze it",
@@ -197,7 +221,13 @@
      {
       "t": "Early anatomy illustrated books, not bodies",
       "l": "When dissection returned in medieval Italy, a professor read Galen aloud while a servant cut, so the body was used to confirm the text.",
-      "b": "Dissection vanished from Europe and Islam for over a thousand years after Galen. It came back in 13th-century Italy, first for legal inquests, then for teaching. Students learned Galen through Arab writers like Avicenna, who never dissected, and nobody knew Galen's anatomy was mostly animal. The first European anatomy textbook, Mondino's of 1316, was a guide to Arab accounts of Galen.\n\nAccurate pictures of the body began instead in artists' workshops. Painters wanted true muscles, belonged to the same guild as physicians, and bought pigments where doctors bought drugs."
+      "b": "Dissection vanished from Europe and Islam for over a thousand years after Galen. It came back in 13th-century Italy, first for legal inquests, then for teaching. Students learned Galen through Arab writers like Avicenna, who never dissected, and nobody knew Galen's anatomy was mostly animal. The first European anatomy textbook, Mondino's of 1316, was a guide to Arab accounts of Galen.\n\nAccurate pictures of the body began instead in artists' workshops. Painters wanted true muscles, belonged to the same guild as physicians, and bought pigments where doctors bought drugs.",
+      "img": {
+       "src": "img/06.jpg",
+       "cap": "In this fifteenth century scene a professor reads from his chair while a menial does the actual cutting. The body served only to confirm the text.",
+       "alt": "Woodcut of a professor reading above a servant dissecting a corpse",
+       "p": 50
+      }
      },
      {
       "t": "Leonardo moved from copying to seeing",
@@ -284,7 +314,13 @@
         "t": "William Harvey's De Motu Cordis showed by measurement and experiment that blood circulates, pumped by the heart. It overturned Galen's view that blood is constantly made in the liver and used up.",
         "label": "Harvey's De Motu Cordis (1628)"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "On the title page of Vesalius's 1543 Fabrica, a crowd watches Vesalius himself dissect a body. The scene shows anatomy being rebuilt from direct observation.",
+       "alt": "Title page of Vesalius's Fabrica showing a public dissection",
+       "p": 47
+      }
      },
      {
       "t": "Authority falls one drawing at a time",
@@ -307,7 +343,13 @@
         "l": "Early microscopists saw tiny glands in the cortex, others saw only vessels, and the folds were explained as protection for those vessels.",
         "b": "Piccolomini first separated grey cortex from white matter in the 1500s. Malpighi's microscope showed little globules, probably artifacts since they were clearer in boiled tissue. A gland-like brain fitted Aristotle's cooling organ and the Hippocratic phlegm-maker. Ruysch called the cortex wholly vascular, and Bartholin explained the folds as guards for the vessels.",
         "q": "especially during full moon when the brain swells in the skull",
-        "p": 43
+        "p": 43,
+        "img": {
+         "src": "img/08.jpg",
+         "cap": "Malpighi drew the cortex as clusters of tiny glands with attached fibers. These were probably artifacts, but they show what early microscopists believed the cortex was made of.",
+         "alt": "Engraving of round gland-like cortical bodies with fibers",
+         "p": 53
+        }
        },
        {
         "t": "Haller declared the cortex insensitive",
@@ -325,20 +367,44 @@
         "l": "For centuries the cavities were drawn and labeled in detail while the cortex was sketched as a pile of intestines.",
         "b": "Willis's illustrations, drawn by the architect Christopher Wren, label the whole cortex with one letter. Even Vicq d'Azyr's 1786 atlas still shows intestine-like folds. One of the first accurate drawings of the cortex came from Gall and Spurzheim, the people who first gave it real jobs.",
         "q": "Perhaps it is necessary to believe a structure has important functions before one goes to the trouble to portray it accurately.",
-        "p": 62
+        "p": 62,
+        "img": {
+         "src": "img/07.jpg",
+         "cap": "Vesalius's horizontal brain section draws and labels the cavities in detail but sketches the cortex only roughly. It shows how little attention the outer layer received.",
+         "alt": "Vesalius drawing of a horizontal brain section",
+         "p": 51
+        }
        },
        {
         "t": "Neglect fed on itself",
         "l": "Believing the cortex unimportant, people neither tested it properly nor drew it well, which kept them believing it unimportant.",
         "k": "join",
-        "b": "Theories about glands and vessels gave it a humble role, Haller's crude tests seemed to prove it inert, and the poor drawings meant nobody even noticed its structure varied."
+        "b": "Theories about glands and vessels gave it a humble role, Haller's crude tests seemed to prove it inert, and the poor drawings meant nobody even noticed its structure varied.",
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "In Willis's view of the brain's underside, drawn by Christopher Wren, the cranial nerves and base are labeled in detail while the whole cortex gets a single vague label. Unimportant structures went undrawn, and undrawn structures stayed unimportant.",
+         "alt": "Ventral view of the brain from Willis's Cerebri Anatome",
+         "p": 55
+        }
        }
-      ]
+      ],
+      "img": {
+       "src": "img/10.jpg",
+       "cap": "Vieussens's 1685 drawing renders the cerebral folds as undifferentiated coils that look like intestines. This reflects the view of the cortex as mere covering.",
+       "alt": "Engraving of brain convolutions resembling intestines",
+       "p": 58
+      }
      },
      {
       "t": "Willis and Gennari glimpsed a working cortex",
       "l": "A few early workers gave the cortex roles in memory and will, or noticed it was not the same everywhere, and were largely ignored.",
-      "b": "Thomas Willis, whose 1664 book was the first monograph on the brain, said sense impressions ripple inward and leave their imprint as memories on the cortex, which also starts voluntary movement. He noted that animals with more complex folds seem cleverer. His cortical ideas fell out of favor.\n\nIn 1782 a medical student, Francesco Gennari, saw a white stripe in the cortex at the back of a frozen human brain, the first sign the cortex varies from place to place. He admitted he had no idea what it was for. We now know the stripe marks the primary visual cortex. He never published again and died a young, broke gambler."
+      "b": "Thomas Willis, whose 1664 book was the first monograph on the brain, said sense impressions ripple inward and leave their imprint as memories on the cortex, which also starts voluntary movement. He noted that animals with more complex folds seem cleverer. His cortical ideas fell out of favor.\n\nIn 1782 a medical student, Francesco Gennari, saw a white stripe in the cortex at the back of a frozen human brain, the first sign the cortex varies from place to place. He admitted he had no idea what it was for. We now know the stripe marks the primary visual cortex. He never published again and died a young, broke gambler.",
+      "img": {
+       "src": "img/11.jpg",
+       "cap": "Gennari's 1782 drawing marks a white stripe that appears only in the rear and middle cortex. It was the first sign that the cortex is not the same everywhere.",
+       "alt": "Brain section with arrows marking the stripe of Gennari",
+       "p": 62
+      }
      },
      {
       "t": "Gall had the right idea with the wrong evidence",
@@ -353,7 +419,13 @@
         "t": "Lorenzo and Orson Fowler turned skull reading into a popular business in the United States, selling readings and porcelain phrenology heads marked with faculties.",
         "label": "Fowler brothers' phrenology"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/12.jpg",
+       "cap": "A phrenological head divides the skull into numbered regions for faculties such as hope, language and combativeness. This was Gall's idea of separate cortical organs read from skull bumps.",
+       "alt": "Phrenology chart of numbered head regions with faculty list",
+       "p": 65
+      }
      },
      {
       "t": "Flourens's attack still crowned the cortex",
@@ -450,7 +522,13 @@
        {
         "t": "Schäfer removed the whole occipital lobe",
         "l": "Schäfer and Sanger Brown made the most complete occipital lesions yet and got permanently blind monkeys, with the angular gyrus irrelevant.",
-        "b": "Blindness was total only when the cut extended along the underside toward the temporal lobe. The rivals brought their monkeys to international meetings to be examined by committees. William James finally came down firmly for the occipital lobe, and the fight was over."
+        "b": "Blindness was total only when the cut extended along the underside toward the temporal lobe. The rivals brought their monkeys to international meetings to be examined by committees. William James finally came down firmly for the occipital lobe, and the fight was over.",
+        "img": {
+         "src": "img/13.jpg",
+         "cap": "Shaded areas mark the occipital lesions that Brown and Schäfer made in 1888. They took out all of the striate cortex and left the monkeys permanently blind.",
+         "alt": "Monkey brain outlines with occipital lesions shaded",
+         "p": 84
+        }
        },
        {
         "t": "Lesion size, not location, decided the quarrel",
@@ -464,7 +542,13 @@
       "t": "War wounds mapped the visual cortex",
       "l": "Small, clean bullet wounds in the Russo-Japanese War and World War I let doctors match each patch of lost vision to a patch of striate cortex.",
       "b": "By 1900 anatomy and clinic converged. Gratiolet traced the visual pathway to the back of the cortex, Flechsig found it ended in the region of Gennari's stripe, and Elliot Smith named it area striata. Henschen collected over 160 cases and placed vision in the calcarine cortex, but his wounds were too large and he got the center-periphery layout backwards.\n\nHigh-velocity bullets made small entry and exit wounds. The Japanese eye doctor Tatsuji Inouye produced the first good map, including the enlarged space given to central vision, and Gordon Holmes's simple diagram from World War I filled textbooks.",
-      "e": "A soldier with a narrow bullet track through the back of the head might lose one small patch of sight, which told doctors exactly which spot of cortex served which part of space."
+      "e": "A soldier with a narrow bullet track through the back of the head might lose one small patch of sight, which told doctors exactly which spot of cortex served which part of space.",
+      "img": {
+       "src": "img/14.jpg",
+       "cap": "A diagram pairs the walls of the calcarine fissure with a chart of the visual field, each patch of cortex matched by a shading pattern to a patch of vision. Wounds to particular parts of striate cortex were mapped onto the parts of vision they destroyed in this way.",
+       "alt": "Calcarine cortex drawing with shaded zones matched to a circular visual field chart",
+       "p": 89
+      }
      },
      {
       "t": "Single cells revealed what cortex wants",
