@@ -39,7 +39,13 @@
         "b": "Research by Ludwig and colleagues (2014) showed this. Eye-tracking studies measure only central vision, so \"nobody looked at that picture\" does not prove the picture did nothing. Designers who leave the edges of a page blank give the periphery nothing to work with.",
         "q": "Peripheral vision isn’t just dead space to be left blank.",
         "p": "sec. 9",
-        "e": "You scan a news page and a headline at the side pulls your eyes over before you knew you'd noticed it."
+        "e": "You scan a news page and a headline at the side pulls your eyes over before you knew you'd noticed it.",
+        "img": {
+         "src": "img/02.jpg",
+         "cap": "A restaurant homepage with food photos filling the left and right edges of the screen. The busy edges give peripheral vision something to notice, which guides where the eyes look next.",
+         "alt": "Restaurant website with food photos at the left and right edges",
+         "p": "section 9"
+        }
        },
        {
         "t": "The edge spots fear before the center",
@@ -49,7 +55,13 @@
        {
         "t": "The edge sees a blurry summary",
         "l": "Peripheral vision trades detail for a low-resolution gist, so complex detail out there simply turns to mush.",
-        "b": "Ruth Rosenholtz at MIT built a model of what the periphery \"sees\" (she calls the images *mongrels*). Run through it, the old Boston subway map lost its meaning at the edges, while the simpler winning redesign kept its gist even though it was less geographically exact."
+        "b": "Ruth Rosenholtz at MIT built a model of what the periphery \"sees\" (she calls the images *mongrels*). Run through it, the old Boston subway map lost its meaning at the edges, while the simpler winning redesign kept its gist even though it was less geographically exact.",
+        "img": {
+         "src": "img/03.jpg",
+         "cap": "A computer model of how the old Boston subway map looks while the eyes focus on one stop. Only the center stays sharp, and the detailed edges turn into a low-resolution blur.",
+         "alt": "Simulated view of a subway map, sharp in the center and blurred toward the edges",
+         "p": "section 9"
+        }
        },
        {
         "t": "Big screens need simpler edges, small screens can carry detail",
@@ -57,7 +69,13 @@
         "l": "Because the periphery steers the eyes but sees only blur, detail belongs where central vision falls, which flips the usual rule about small screens.",
         "b": "The edge picks targets, spots emotion and reads only gist. Put together: on a laptop most of the screen is peripheral, so logos and icons there should be simple. On a phone or watch nearly everything sits in central vision, so more detail is fine, the opposite of the common guideline.",
         "q": "The more of the visual field that’s in central vision, the more detail you can use, not less.",
-        "p": "sec. 9"
+        "p": "sec. 9",
+        "img": {
+         "src": "img/04.jpg",
+         "cap": "The same peripheral vision simulation run on the simpler redesigned subway map. Its clean lines stay readable at the edges, showing why designs that reach into the periphery should be kept simple.",
+         "alt": "Blurred simulation of a simplified subway map with lines still distinct at the edges",
+         "p": "section 9"
+        }
        }
       ]
      },
@@ -68,7 +86,13 @@
        {
         "t": "Visual complexity drives first appeal",
         "l": "Sites of low to medium visual complexity are judged most appealing at a glance.",
-        "b": "Reinecke's team flashed 450 websites for half a second. Complexity mattered most; people over 45 liked even simpler pages. For infographics, colorfulness mattered more, and men and women split (women liked color, less complexity and less text)."
+        "b": "Reinecke's team flashed 450 websites for half a second. Complexity mattered most; people over 45 liked even simpler pages. For infographics, colorfulness mattered more, and men and women split (women liked color, less complexity and less text).",
+        "w": [
+         {
+          "t": "Google launched with an almost empty homepage, a logo and a single search box, at a time when rival portals crammed their front pages with links, news and ads. The sparse page could be taken in at a glance.",
+          "label": "Google homepage (1998)"
+         }
+        ]
        },
        {
         "t": "Brightness beats brand preference",
@@ -79,13 +103,25 @@
         "t": "Curves and symmetry feel safer and easier",
         "l": "People like rounded shapes and symmetrical faces and layouts more than angular or lopsided ones.",
         "b": "Bar and Neta think sharp angles signal threat; brain scans show more visual activity for curves. The curve preference vanishes for negative objects like razor blades. Symmetrical faces look more attractive, possibly as a cue of less DNA damage before birth. Symmetrical objects may just be faster to process. Men prefer symmetry in almost everything; women mainly in faces and bodies.",
-        "e": "Most smartphones and many famous logos use rounded corners and swooshes."
+        "e": "Most smartphones and many famous logos use rounded corners and swooshes.",
+        "img": {
+         "src": "img/01.jpg",
+         "cap": "Paired watches, couches and abstract shapes from Bar and Neta's study, each in a sharp-edged and a curved version. People gave higher liking ratings to the curved versions.",
+         "alt": "Pairs of watches, sofas and abstract shapes shown in angular and curved versions",
+         "p": "section 9"
+        }
        },
        {
         "t": "The first glance sticks, so make appeal instant",
         "k": "join",
         "l": "A verdict formed in half a second colors later judgments of usability and trust, so a design must look appealing before anyone reads a word.",
-        "b": "Complexity, brightness, curves and symmetry are all read in a blink. Together they make the first impression, and that impression lingers: people who liked the glance go on to rate the site as easier to use and more trustworthy. Months of design work are judged by unconscious visual cues."
+        "b": "Complexity, brightness, curves and symmetry are all read in a blink. Together they make the first impression, and that impression lingers: people who liked the glance go on to rate the site as easier to use and more trustworthy. Months of design work are judged by unconscious visual cues.",
+        "w": [
+         {
+          "t": "Stanford's Persuasive Technology Lab asked thousands of people how they judged whether websites were credible. The most common thing they mentioned was the site's visual design, ahead of the actual content.",
+          "label": "Stanford Web Credibility study (2002)"
+         }
+        ]
        }
       ]
      },
@@ -99,19 +135,43 @@
         "l": "Because people rarely think hard, they will misread, misclick and forget, so designs must make errors easy to undo.",
         "b": "The bat and ball puzzle (answer five cents, not ten) and the widget puzzle (five minutes, not 100) show System 1's confident errors. Designers know their product too well to see this, so they should assume lots of mistakes and give clear feedback and easy recovery.",
         "q": "Most of the time, most people are in System 1 mode.",
-        "p": "sec. 10"
+        "p": "sec. 10",
+        "w": [
+         {
+          "t": "Gmail added a short delay that lets people cancel an email after hitting send. It assumes people will sometimes send too fast, with a missing attachment or the wrong recipient, and makes that mistake easy to reverse.",
+          "label": "Gmail Undo Send (2015)"
+         }
+        ]
        },
        {
         "t": "What feels easy feels true",
         "l": "Information that is repeated or paired with a related photo feels familiar, and the gut takes familiar as true.",
-        "b": "This is Stephen Colbert's **truthiness**. Hasher (1977) showed repeated false statements come to be believed. Frenda showed doctored news photos and half of 2,650 people \"remembered\" the fake events. Newman found a related photo made trivia claims seem truer. The chain: photo makes it easy, easy feels familiar, familiar feels true. Weinschenk's advice is to repeat key messages and assign a fact-checker for images."
+        "b": "This is Stephen Colbert's **truthiness**. Hasher (1977) showed repeated false statements come to be believed. Frenda showed doctored news photos and half of 2,650 people \"remembered\" the fake events. Newman found a related photo made trivia claims seem truer. The chain: photo makes it easy, easy feels familiar, familiar feels true. Weinschenk's advice is to repeat key messages and assign a fact-checker for images.",
+        "w": [
+         {
+          "t": "Hasher, Goldstein and Toppino had people rate trivia statements over several sessions. Statements that had appeared before were rated as more likely to be true than new ones, whether or not they were accurate. This became known as the illusory truth effect.",
+          "label": "Illusory truth study (1977)"
+         }
+        ]
        },
        {
         "t": "Hard-to-read text is learned better",
         "l": "A slightly awkward font makes people process material more deeply, so they remember more of it.",
         "b": "**Disfluency** is the feeling that something is hard, and it nudges people into System 2. Diemand-Yauman found 14 percent better recall with harder fonts, and high school classes scored higher when their worksheets switched fonts. But hard-to-read colors make statements less believable (Reber and Schwarz).",
         "q": "Apparently being easy to read isn’t the same thing as being easy to learn.",
-        "p": "sec. 12"
+        "p": "sec. 12",
+        "img": {
+         "src": "img/11.jpg",
+         "cap": "Sample text in the hard-to-read 12-point gray Comic Sans and Bodoni used in the disfluent condition. People who studied material in these fonts remembered more of it.",
+         "alt": "Alien species facts set in gray Comic Sans MS and Bodoni MT",
+         "p": "section 12"
+        },
+        "w": [
+         {
+          "t": "Researchers at RMIT University in Melbourne released a free font with gaps cut into its letters. They designed it to be slightly hard to read so that students would process their notes more deeply.",
+          "label": "Sans Forgetica font (2018)"
+         }
+        ]
        },
        {
         "t": "Ease for belief, effort for learning",
@@ -119,7 +179,13 @@
         "l": "Make things easy when you want them trusted, and add a little difficulty when you want people to think carefully or learn.",
         "b": "Errors, truthiness and disfluency all flow from one default. Ease keeps people in System 1, where mistakes happen and familiarity passes for truth. A deliberate bump, like a harder font or a tricky question, switches on System 2, which is worth it for surgery, flying or study."
        }
-      ]
+      ],
+      "img": {
+       "src": "img/06.jpg",
+       "cap": "A photo of a small boy with a sad face, which most people recognize instantly and without effort. That effortless reading is fast System 1 thinking, in contrast to slowly working out 17 x 24 in your head.",
+       "alt": "Sepia photo of a sad young boy",
+       "p": "section 10"
+      }
      },
      {
       "t": "Memory is rebuilt, not replayed",
@@ -128,20 +194,42 @@
        {
         "t": "Personal memories drift with each recall",
         "l": "Memories of your own experiences, even vivid shocking ones, change and pick up errors over time.",
-        "b": "In user tests a man disliked a site's colors and half an hour later praised them; a woman near tears over a wire transfer later sincerely called it easy. **Flashbulb memories** of 9/11 changed a lot in the first year, then stayed stable but still wrong for ten years (Hirst, 2015)."
+        "b": "In user tests a man disliked a site's colors and half an hour later praised them; a woman near tears over a wire transfer later sincerely called it easy. **Flashbulb memories** of 9/11 changed a lot in the first year, then stayed stable but still wrong for ten years (Hirst, 2015).",
+        "w": [
+         {
+          "t": "Ulric Neisser asked students the day after the Challenger explosion how they had heard the news, then asked them again years later. Many later accounts differed sharply from what the students had first written, yet they felt confident in the new versions.",
+          "label": "Neisser Challenger memory study (1986)"
+         },
+         {
+          "t": "NBC anchor Brian Williams was suspended after repeatedly telling a story about being in a helicopter hit by fire in Iraq in 2003, which had not happened to his aircraft. He later said he had conflated events over the years.",
+          "label": "Brian Williams helicopter story (2015)"
+         }
+        ]
        },
        {
         "t": "Repetition locks in facts and skills",
         "l": "Facts and physical skills are hard to set but, once repeated enough, become stable and hard to change.",
         "b": "**Semantic memory** holds facts, **procedural or muscle memory** holds skills like typing, and **sensory memory** briefly holds sights and sounds. Smell and taste go straight to the emotion center, so they trigger strong memories. Using a phone half asleep draws on all of these at once. A banking app that moves its menu icon around forces people to keep relearning.",
         "q": "If you’re designing anything for people to use, then you’re actually designing the retrieval of memory traces.",
-        "p": "sec. 10"
+        "p": "sec. 10",
+        "w": [
+         {
+          "t": "The Dvorak keyboard layout was designed in the 1930s to be more efficient, yet QWERTY remains standard. Once typists have drilled one layout into muscle memory, switching feels painfully slow.",
+          "label": "QWERTY vs Dvorak keyboards"
+         }
+        ]
        },
        {
         "t": "Keep things where memory expects them",
         "k": "join",
         "l": "Design around the most frequent tasks and follow standards, so people can rely on stable habits instead of their shifting recollections.",
-        "b": "Since personal recollections drift but repeated habits hold, the safe bet is consistency: same place, familiar icons, industry conventions, one less thing to encode. Music is a special case: familiar songs revive memories and moods quickly, even in people with dementia."
+        "b": "Since personal recollections drift but repeated habits hold, the safe bet is consistency: same place, familiar icons, industry conventions, one less thing to encode. Music is a special case: familiar songs revive memories and moods quickly, even in people with dementia.",
+        "w": [
+         {
+          "t": "Windows 8 removed the familiar Start button and Start menu. After widespread complaints, Microsoft restored the button in Windows 8.1 and brought the full menu back in Windows 10.",
+          "label": "Windows 8 Start button (2012)"
+         }
+        ]
        }
       ]
      },
@@ -165,12 +253,24 @@
        {
         "t": "Gut wins when attributes pile up",
         "l": "With four cars and twelve attributes, 68 percent of the feelings group found the best car versus 26 percent of the information group.",
-        "b": "Joseph Mikels (2011) found no difference on simple choices. On complex ones the feelings group was also more satisfied and more confident. There is a caveat: people over 70 lean on intuition too much, and their gut choices on complex issues were often worse."
+        "b": "Joseph Mikels (2011) found no difference on simple choices. On complex ones the feelings group was also more satisfied and more confident. There is a caveat: people over 70 lean on intuition too much, and their gut choices on complex issues were often worse.",
+        "img": {
+         "src": "img/07.jpg",
+         "cap": "This bar chart shows that in the complex condition, 68 percent of feeling-focused people chose the best car, compared with 26 percent of detail-focused people. In the simple condition, detail focus did slightly better.",
+         "alt": "Bar chart comparing detail-focus and feeling-focus for simple and complex choices",
+         "p": "section 11"
+        }
        },
        {
         "t": "Mulling ruins a feelings-based choice",
         "l": "Asking feeling-led deciders to deliberate makes their accuracy plummet, while fact-led deciders need a few quiet minutes.",
-        "b": "Information people who thought for three minutes caught up with the feelings group; distraction made them worse. So there are two good paths: facts plus time, or feelings plus a quick decision."
+        "b": "Information people who thought for three minutes caught up with the feelings group; distraction made them worse. So there are two good paths: facts plus time, or feelings plus a quick decision.",
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "Feeling-focused deciders who were told to deliberate dropped to about 26 percent correct. Detail-focused deciders improved when given time to deliberate.",
+         "alt": "Bar chart of distraction versus deliberation effects on decision accuracy",
+         "p": "section 11"
+        }
        },
        {
         "t": "Catch the golden moment, then stop informing",
@@ -178,7 +278,13 @@
         "l": "Give only the critical information, ask for the decision right away, and then move people off the page before more data starts them deliberating.",
         "b": "Gut choices are good but fragile to over-thinking. Most car sites ruin it: after photos and a family video win Jim over, they bury him in wheelbase and turning radius specs. Better to offer a short \"Yes, the X model is for me\" form and send him to next steps."
        }
-      ]
+      ],
+      "img": {
+       "src": "img/08.jpg",
+       "cap": "People who went with their feelings on a complex car choice rated themselves more satisfied and more confident than people who weighed the details.",
+       "alt": "Bar chart of satisfaction and confidence for detail-focus and feeling-focus groups",
+       "p": "section 11"
+      }
      },
      {
       "t": "Confidence, not importance, triggers decisions",
@@ -218,12 +324,28 @@
        {
         "t": "Stress recalls only past wins",
         "l": "Under stress people remember similar decisions that ended well and ignore ones that ended badly, and men lean risky while women lean safe.",
-        "b": "Mather and Lighthall (2012) reviewed the research. For immediate risky choices under stress, men pick the higher-gain option and women the safer one. In the book's example, Alex should not push his stressed wife for an immediate decision about moving near his ailing parents."
+        "b": "Mather and Lighthall (2012) reviewed the research. For immediate risky choices under stress, men pick the higher-gain option and women the safer one. In the book's example, Alex should not push his stressed wife for an immediate decision about moving near his ailing parents.",
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "A flowchart of decisions under stress. Only past decisions with positive outcomes carry weight, and on immediate decisions men lean toward the riskier option while women lean toward the safer one.",
+         "alt": "Flowchart of decision making under stress by past outcome, timing and gender",
+         "p": "section 11"
+        }
        },
        {
         "t": "Calendar landmarks open a fresh start",
         "l": "People commit to change at the new year, after holidays, and in ages ending in nine.",
-        "b": "Dai, Milkman and Riis call it the **Fresh Start effect**. Alter and Hershfield found more 29-, 39- and 49-year-olds on an affair site, more first marathons, and higher suicide rates in those years: people ask \"what am I doing with my life?\""
+        "b": "Dai, Milkman and Riis call it the **Fresh Start effect**. Alter and Hershfield found more 29-, 39- and 49-year-olds on an affair site, more first marathons, and higher suicide rates in those years: people ask \"what am I doing with my life?\"",
+        "w": [
+         {
+          "t": "Alcohol Change UK's campaign asks people to give up alcohol for January. It uses the new year as a natural moment when people are already open to change.",
+          "label": "Dry January campaign (2013 onward)"
+         },
+         {
+          "t": "Gyms see a well-known surge of new sign-ups every January, and chains run their biggest membership promotions around the new year.",
+          "label": "January gym rush"
+         }
+        ]
        },
        {
         "t": "Match the ask to the person's moment",
@@ -239,7 +361,17 @@
       "b": "Reed (2013) found preferred number of choices falls steadily with age from 18 to 90. Aaron Shapiro's **anticipatory design** goes further: research people well enough to make routine decisions for them, while letting them accept, change or cancel.",
       "e": "Your usual latte is already being made as your phone shows you are near the café.",
       "q": "Anticipatory design doesn’t mean you decide what people want.",
-      "p": "sec. 19"
+      "p": "sec. 19",
+      "w": [
+       {
+        "t": "When Steve Jobs returned to Apple, he cut a sprawling product line down to a simple grid of four computers: consumer and pro, desktop and portable.",
+        "label": "Apple product grid (1997)"
+       },
+       {
+        "t": "Trader Joe's stocks far fewer products than a typical supermarket, often only one or two versions of an item. This spares shoppers from comparing dozens of near-identical options.",
+        "label": "Trader Joe's limited selection"
+       }
+      ]
      },
      {
       "t": "Buying is shaped by feel, not just price",
@@ -249,7 +381,17 @@
        {
         "t": "Less tangible payment, more spending",
         "l": "Cash hurts most to hand over; cards, stored details, one-click and subscriptions each make spending feel less real, so people spend more.",
-        "b": "This is **payment transparency**. Weinschenk gives the seller's playbook (stored payment, defaults, yearly subscriptions) plainly."
+        "b": "This is **payment transparency**. Weinschenk gives the seller's playbook (stored payment, defaults, yearly subscriptions) plainly.",
+        "w": [
+         {
+          "t": "Amazon patented a way to buy with a single click using stored payment and shipping details. It removed nearly every felt step of paying.",
+          "label": "Amazon 1-Click (1999)"
+         },
+         {
+          "t": "Uber charges the stored card automatically when the ride ends, so riders never hand over money or even see a payment step in the car.",
+          "label": "Uber in-app payment"
+         }
+        ]
        },
        {
         "t": "Dissonance sells before and after a purchase",
@@ -259,7 +401,13 @@
        {
         "t": "The first number anchors the rest",
         "l": "Whatever number people see first skews their sense of later numbers, even unrelated ones.",
-        "b": "Tversky and Kahneman: people estimated 8x7x6...x1 far higher than 1x2x3...x8. A \"limit 10 per customer\" soup sign raised average purchases from three cans to seven. Listing the priciest plan first anchors high."
+        "b": "Tversky and Kahneman: people estimated 8x7x6...x1 far higher than 1x2x3...x8. A \"limit 10 per customer\" soup sign raised average purchases from three cans to seven. Listing the priciest plan first anchors high.",
+        "w": [
+         {
+          "t": "Under CEO Ron Johnson, JCPenney dropped inflated original prices and constant markdowns in favor of plain everyday prices. Sales fell sharply, because shoppers missed the high reference price that made the deal feel good, and the store brought sales back.",
+          "label": "JCPenney Fair and Square pricing (2012)"
+         }
+        ]
        },
        {
         "t": "Waiting builds excitement",
@@ -303,7 +451,23 @@
        {
         "t": "Familiar arcs are easy to follow",
         "l": "Stories that follow the classic dramatic arc or a known plot are easier to grasp and more gripping.",
-        "b": "Gustav Freytag's arc: exposition, rising action, climax, falling action, denouement. Joseph Campbell's hero's journey shapes Star Wars and many TED talks. The seven basic plots run from overcoming a monster to rebirth."
+        "b": "Gustav Freytag's arc: exposition, rising action, climax, falling action, denouement. Joseph Campbell's hero's journey shapes Star Wars and many TED talks. The seven basic plots run from overcoming a monster to rebirth.",
+        "img": {
+         "src": "img/13.jpg",
+         "cap": "Freytag's dramatic arc moves from exposition through rising action to a climax, then through falling action to the denouement. Stories built on this familiar shape are easier to follow and more gripping.",
+         "alt": "Triangle diagram of Freytag's dramatic story arc",
+         "p": "section 13"
+        },
+        "w": [
+         {
+          "t": "George Lucas has said he drew on Joseph Campbell's hero's journey, a pattern found in myths worldwide, when shaping Star Wars.",
+          "label": "Star Wars and the hero's journey (1977)"
+         },
+         {
+          "t": "Pixar storyboard artist Emma Coats shared the \"story spine\" template: \"Once upon a time... Every day... One day... Because of that... Until finally...\" It is a familiar arc that audiences follow easily.",
+          "label": "Pixar story spine (2011)"
+         }
+        ]
        },
        {
         "t": "Tension then empathy changes what people do",
@@ -311,7 +475,13 @@
         "l": "A story with a full arc releases cortisol then oxytocin, and the more released, the more people give.",
         "b": "Paul Zak's video of a father talking about his dying son Ben produced distress then empathy, and chemical levels predicted donations. A version without an arc, at the zoo, released nothing and lost attention. Tension holds people; the arc carries them to empathy and action.",
         "q": "The narrative (story) is changing behavior by changing brain chemistry.",
-        "p": "sec. 13"
+        "p": "sec. 13",
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "The attention circle shows how story tension releases cortisol and sustains attention. That attention leads to identification with the characters, then oxytocin and empathy.",
+         "alt": "Circular diagram: tension, cortisol, attention, identification, oxytocin, empathy",
+         "p": "section 13"
+        }
        }
       ]
      },
@@ -322,7 +492,13 @@
        {
         "t": "Match the message to the self-story",
         "l": "The same action sells better when the wording fits who the audience believes they are.",
-        "e": "For a charity run: \"Sign me up to help\" for helpers, \"I'm ready to run the 5K\" for fitness fans."
+        "e": "For a charity run: \"Sign me up to help\" for helpers, \"I'm ready to run the 5K\" for fitness fans.",
+        "w": [
+         {
+          "t": "Texas aimed its anti-litter campaign at young men who ignored polite pleas. It framed littering as an insult to Texan pride, using local sports and music stars, and the slogan became part of state identity.",
+          "label": "Don't Mess with Texas (1986)"
+         }
+        ]
        },
        {
         "t": "Nouns invite an identity",
@@ -332,20 +508,38 @@
        {
         "t": "Small steps crack an old self-story",
         "l": "A small action against your self-story creates a crack, and later steps widen it until a new story forms.",
-        "b": "Weinschenk swore she would never buy Apple; buying her kids iPods led to her own iPod, then an iPhone, a MacBook and more. Sellers can use a free trial, then a cheap short subscription, then a second product."
+        "b": "Weinschenk swore she would never buy Apple; buying her kids iPods led to her own iPod, then an iPhone, a MacBook and more. Sellers can use a free trial, then a cheap short subscription, then a second product.",
+        "w": [
+         {
+          "t": "Freedman and Fraser found that homeowners who first agreed to put up a tiny safe-driving sign were far more likely to later accept a large, ugly one on their lawn. The small act had changed how they saw themselves.",
+          "label": "Foot-in-the-door study (1966)"
+         }
+        ]
        },
        {
         "t": "Public commitment hardens the new story",
         "l": "Saying it publicly, through a share, survey, review or testimonial, strengthens the self-story more than a private act.",
         "b": "Even a survey only the company sees feels like a public stand. But paying for reviews backfires: people then think they spoke for the reward.",
         "q": "Rewards (extrinsic motivation) interfere with self-story change (intrinsic motivation).",
-        "p": "sec. 13"
+        "p": "sec. 13",
+        "w": [
+         {
+          "t": "Yale economists created a site where people make public goal contracts, name a referee and put money at stake if they fail.",
+          "label": "stickK.com (2008)"
+         }
+        ]
        },
        {
         "t": "Change the story, change the behavior",
         "k": "join",
         "l": "Hearing how others like you overcame the same problem can quietly replace a self-defeating story and change behavior for a year or more.",
-        "b": "Timothy Wilson's **story-prompting**: struggling first-year students spent 30 minutes seeing survey data and videos of older students whose grades rose. They earned better grades and dropped out less than controls. Fitting messages, identity nouns, small cracks and public commitments all work on the story; prompting a new one is the deepest lever. Weinschenk thinks letting people discover the parallel beats telling them."
+        "b": "Timothy Wilson's **story-prompting**: struggling first-year students spent 30 minutes seeing survey data and videos of older students whose grades rose. They earned better grades and dropped out less than controls. Fitting messages, identity nouns, small cracks and public commitments all work on the story; prompting a new one is the deepest lever. Weinschenk thinks letting people discover the parallel beats telling them.",
+        "w": [
+         {
+          "t": "Dan Savage and Terry Miller started a video campaign in which LGBT adults told struggling young people their own stories of how life got better. The aim was to replace a hopeless self-story with one that has a future.",
+          "label": "It Gets Better Project (2010)"
+         }
+        ]
        }
       ]
      },
@@ -357,7 +551,13 @@
        {
         "t": "Joy and surprise keep viewers watching ads",
         "l": "Surprise grabs attention best, joy holds it, and an emotional up-and-down keeps people from skipping.",
-        "b": "Thales Teixeira found people dislike ads in general and skip more when brand logos are prominent, so advertisers \"pulse\" logos subtly. Facial-expression tracking showed a peak-valley-peak pattern retained viewers best."
+        "b": "Thales Teixeira found people dislike ads in general and skip more when brand logos are prominent, so advertisers \"pulse\" logos subtly. Facial-expression tracking showed a peak-valley-peak pattern retained viewers best.",
+        "w": [
+         {
+          "t": "Commuters at London's Liverpool Street station were surprised when hundreds of people broke into a choreographed dance. The ad captured their delight, and the video spread widely online.",
+          "label": "T-Mobile Dance ad (2009)"
+         }
+        ]
        },
        {
         "t": "Surprise spreads, shock doesn't",
@@ -370,6 +570,18 @@
         "l": "Show people faces and bodies that display the feeling you want them to catch, built for surprise then joy, never shock.",
         "b": "Contagion makes emotion the carrier; joy and surprise are the strongest strains for attention; shock breaks the chain at the sharing step."
        }
+      ],
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "Nine versions of a model's pose and expression, each labeled with how much it changed clicks compared with a baseline image. The most excited, emotional faces did best, so the feeling on a face drives viewer response more than gaze direction alone.",
+       "alt": "Grid of nine photos of a woman with different expressions, each labeled with a click-rate percentage",
+       "p": "section 9"
+      },
+      "w": [
+       {
+        "t": "Facebook researchers reduced the positive or negative posts in users' feeds. Those users then wrote slightly more posts matching the mood they had been shown. The study drew heavy criticism over consent.",
+        "label": "Facebook emotional contagion study (2014)"
+       }
       ]
      },
      {
@@ -379,12 +591,24 @@
        {
         "t": "Synchrony and shared ties bond people",
         "l": "Doing the same thing at the same time, or merely sharing a birthday, makes people cooperate and adopt each other's goals.",
-        "b": "Singing or moving together releases **oxytocin**, the bonding chemical, and syncs heart rates. Wiltermuth and Heath found synchronous groups more cooperative even if they didn't enjoy it. Carr and Walton's \"working together\" puzzle group, who only got a tip supposedly from a peer, persisted longer and enjoyed it more."
+        "b": "Singing or moving together releases **oxytocin**, the bonding chemical, and syncs heart rates. Wiltermuth and Heath found synchronous groups more cooperative even if they didn't enjoy it. Carr and Walton's \"working together\" puzzle group, who only got a tip supposedly from a peer, persisted longer and enjoyed it more.",
+        "w": [
+         {
+          "t": "Historian William McNeill argued that marching drill and group dance bond people through moving in unison. He drew on his own experience of army drill.",
+          "label": "McNeill, Keeping Together in Time (1995)"
+         }
+        ]
        },
        {
         "t": "A nearby phone pulls people apart",
         "l": "A silent phone on the table lowers task performance and makes conversations feel less close and trusting.",
-        "b": "Phones train a conditioned response, like Pavlov's dogs, to buzzes and chirps that are short and unpredictable. Thornton found mere presence hurt thinking. Przybylski and Weinstein found a phone in view weakened closeness, trust and empathy, most in meaningful talks: the phone stands for everyone else."
+        "b": "Phones train a conditioned response, like Pavlov's dogs, to buzzes and chirps that are short and unpredictable. Thornton found mere presence hurt thinking. Przybylski and Weinstein found a phone in view weakened closeness, trust and empathy, most in meaningful talks: the phone stands for everyone else.",
+        "w": [
+         {
+          "t": "Researchers at the University of Texas at Austin found that people scored lower on memory and reasoning tests when their phone was on the desk, even face down and silent, than when it was in another room.",
+          "label": "\"Brain Drain\" smartphone study (2017)"
+         }
+        ]
        },
        {
         "t": "Design for being together",
@@ -397,13 +621,29 @@
      {
       "t": "People bond even with machines",
       "l": "Giving a machine a few human traits raises trust and empathy, but making it almost human turns people off.",
-      "b": "In a driving simulator, people whose self-driving car had a name (Iris) and a voice trusted it more, blamed it less for a crash and stayed calmer (Waytz, 2014). But Mori's **uncanny valley** warns that near-human robots feel creepy, largely from dead-looking eyes. People hate hurting a dinosaur toy robot, show the same brain empathy as for a person, and pour out secrets to BlabDroid, a cardboard box with a smile."
+      "b": "In a driving simulator, people whose self-driving car had a name (Iris) and a voice trusted it more, blamed it less for a crash and stayed calmer (Waytz, 2014). But Mori's **uncanny valley** warns that near-human robots feel creepy, largely from dead-looking eyes. People hate hurting a dinosaur toy robot, show the same brain empathy as for a person, and pour out secrets to BlabDroid, a cardboard box with a smile.",
+      "w": [
+       {
+        "t": "Many Roomba owners name their robot vacuums, and iRobot has reported customers asking for their own unit back after a repair instead of a replacement.",
+        "label": "Roomba owners naming robots"
+       },
+       {
+        "t": "The motion-captured, near-realistic characters of The Polar Express were widely described by critics as creepy or lifeless. It became a standard example of the uncanny valley.",
+        "label": "The Polar Express (2004)"
+       }
+      ]
      },
      {
       "t": "Stories, mastery and belonging beat rewards",
       "k": "join",
       "l": "What really moves people comes from inside, through stories, the wish to get better and the need to belong, not through points and prizes.",
-      "b": "Stories, self-stories, contagious emotion, connection and even bonds with machines all work from within. That is why **gamification** so often fails: most versions offer only competition and rewards, which can even crowd out the desire for mastery. Real mastery needs autonomy, feedback without praise, and the right amount of challenge."
+      "b": "Stories, self-stories, contagious emotion, connection and even bonds with machines all work from within. That is why **gamification** so often fails: most versions offer only competition and rewards, which can even crowd out the desire for mastery. Real mastery needs autonomy, feedback without praise, and the right amount of challenge.",
+      "w": [
+       {
+        "t": "Wikipedia was written by unpaid volunteers. They are motivated by the mission, their own expertise and the editing community, and it outgrew Microsoft's paid, professionally written Encarta, which closed in 2009.",
+        "label": "Wikipedia vs Encarta"
+       }
+      ]
      }
     ]
    },
@@ -441,12 +681,28 @@
        {
         "t": "Thumbs reach the middle, not the corners",
         "l": "People tap the center fastest and shift their grip or use two hands for edges, so the top-left menu is a poor spot.",
-        "b": "Hoober watched 1,333 people: one-handed thumb use only 49 percent of the time, plenty of cradling with one hand and tapping with the other. There's no \"ow\" zone; the thumb just doesn't reach."
+        "b": "Hoober watched 1,333 people: one-handed thumb use only 49 percent of the time, plenty of cradling with one hand and tapping with the other. There's no \"ow\" zone; the thumb just doesn't reach.",
+        "w": [
+         {
+          "t": "Apple added Reachability with the larger iPhone 6, letting users pull the top of the screen down within thumb range.",
+          "label": "iPhone Reachability (2014)"
+         },
+         {
+          "t": "Safari on iOS 15 moved the address bar to the bottom of the screen by default, where a thumb can reach it.",
+          "label": "Safari bottom address bar (2021)"
+         }
+        ]
        },
        {
         "t": "Size targets by viewing distance",
         "l": "What matters is how far the eye is from the screen, not the screen's resolution.",
-        "b": "Luke Wroblewski's rule of thumb: add half an inch (1.3 cm) of size for every foot (30 cm) of distance. A movie icon needs about 1 inch on a phone but 5.25 inches on a TV ten feet away."
+        "b": "Luke Wroblewski's rule of thumb: add half an inch (1.3 cm) of size for every foot (30 cm) of distance. A movie icon needs about 1 inch on a phone but 5.25 inches on a TV ten feet away.",
+        "w": [
+         {
+          "t": "Interfaces for TVs and game consoles use very large text and buttons because people sit about ten feet away. Designers call this the \"10-foot UI\", as seen in Windows Media Center and Apple TV.",
+          "label": "10-foot user interface"
+         }
+        ]
        },
        {
         "t": "Measure the body, not the pixels",
@@ -470,7 +726,13 @@
        {
         "t": "Online readers stop around 60 percent",
         "l": "Most visitors scroll through about 60 percent of an article, many leave in under 15 seconds, and sharing doesn't mean reading.",
-        "b": "Chartbeat's data on billions of visits; tweets cluster at 25 percent and at the end. Weinschenk proposes a strict definition: reading is at least five undistracted minutes, only turning pages. Everything else is skimming and scanning, a more external, visual activity."
+        "b": "Chartbeat's data on billions of visits; tweets cluster at 25 percent and at the end. Weinschenk proposes a strict definition: reading is at least five undistracted minutes, only turning pages. Everything else is skimming and scanning, a more external, visual activity.",
+        "w": [
+         {
+          "t": "As an April Fools' joke, NPR posted the headline \"Why Doesn't America Read Anymore?\" on Facebook. The article only told readers it was a test, and many people commented angrily on the headline without clicking.",
+          "label": "NPR April Fools' post (2014)"
+         }
+        ]
        },
        {
         "t": "Paper gives text a landscape",
@@ -480,13 +742,29 @@
        {
         "t": "Voices and faces outcommunicate text",
         "l": "A person talking, even over simple slides, carries emotion and meaning that text can't, because brains are built for faces and voices.",
-        "b": "Listeners' brains couple with speakers' brains, and the more they sync the more they understand (Stephens, 2010). The face area reads emotion, tone carries extra meaning, and gestures catch peripheral vision. Dogs even have similar voice areas."
+        "b": "Listeners' brains couple with speakers' brains, and the more they sync the more they understand (Stephens, 2010). The face area reads emotion, tone carries extra meaning, and gestures catch peripheral vision. Dogs even have similar voice areas.",
+        "w": [
+         {
+          "t": "Salman Khan's lessons pair a simple drawing tablet with his own voice explaining as he writes. The format helped make Khan Academy one of the most used learning sites.",
+          "label": "Khan Academy videos"
+         },
+         {
+          "t": "TED's short filmed talks spread ideas to millions who would never read the speakers' papers.",
+          "label": "TED Talks online (2006)"
+         }
+        ]
        },
        {
         "t": "Use less text and newer media",
         "k": "join",
         "l": "Since screen text is skimmed and poorly remembered, cut it, chunk it, and favor video, audio and interactive formats.",
-        "b": "Reading is a fragile learned skill, online habits stop early, screens lose paper's map, and voices carry more. Digital media still copies old forms (books to e-books, posters to infographics); sites like scaleofuniverse.com hint at what comes next."
+        "b": "Reading is a fragile learned skill, online habits stop early, screens lose paper's map, and voices carry more. Digital media still copies old forms (books to e-books, posters to infographics); sites like scaleofuniverse.com hint at what comes next.",
+        "img": {
+         "src": "img/12.jpg",
+         "cap": "Scaleofuniverse.com lets people explore objects of different sizes by scrolling and clicking. It is an example of an interactive format that replaces blocks of text.",
+         "alt": "Interactive scale-of-the-universe screen showing a matchstick, eggs and a shrew",
+         "p": "section 12"
+        }
        }
       ]
      },
@@ -502,12 +780,28 @@
        {
         "t": "Clothing, air and the brain become controls",
         "l": "Conductive thread in jeans, holographic headsets and brain-signal headsets let people act without touching a screen.",
-        "b": "Project Jacquard (Google and Levi's) weaves touch controls into fabric. HoloLens-style mixed reality lets a \"screen\" appear anywhere. NeuroSky headsets read brain signals; implants raise questions of brain hacking. People will switch between modes if each is seamless."
+        "b": "Project Jacquard (Google and Levi's) weaves touch controls into fabric. HoloLens-style mixed reality lets a \"screen\" appear anywhere. NeuroSky headsets read brain signals; implants raise questions of brain hacking. People will switch between modes if each is seamless.",
+        "w": [
+         {
+          "t": "Levi's and Google's Project Jacquard released a jacket with a touch-sensitive cuff woven with conductive thread. Brushing the cuff could skip songs or answer calls on a phone.",
+          "label": "Levi's Commuter Trucker Jacket with Jacquard (2017)"
+         }
+        ]
        },
        {
         "t": "Health devices move onto and into the body",
         "l": "Wearables monitor blood pressure, glucose and sun exposure, and millions already carry implants that report out and can be reprogrammed.",
-        "b": "Tiny wearable screens are hard to design well. Medical devices bring strict regulation and harsh contexts, like operating rooms where a printer sixty seconds away breaks the workflow."
+        "b": "Tiny wearable screens are hard to design well. Medical devices bring strict regulation and harsh contexts, like operating rooms where a printer sixty seconds away breaks the workflow.",
+        "w": [
+         {
+          "t": "Continuous glucose monitors like Dexcom's sit on the skin and send blood sugar readings to a phone every few minutes, replacing finger pricks for many people with diabetes.",
+          "label": "Dexcom continuous glucose monitor"
+         },
+         {
+          "t": "The Apple Watch Series 4 added an FDA-cleared ECG feature that records heart rhythm from the wrist.",
+          "label": "Apple Watch ECG (2018)"
+         }
+        ]
        },
        {
         "t": "Pick the right mode for each task",
@@ -522,7 +816,17 @@
       "l": "Feed data to the skin or tongue and the brain, without conscious effort, learns to turn it into sight, sound or even good decisions.",
       "b": "**Sensory substitution**: the BrainPort sends camera images to the tongue so blind people see shapes within about 15 minutes. David Eagleman's vest lets a deaf man feel words on his back. **Sensory addition**: wearers fed stock-market patterns learned to press buy or sell correctly without knowing what the data was. The conscious mind handles little data; the unconscious finds patterns in floods of it.",
       "q": "It’s probably better to feed the data directly to sense organs and let the brain do the analytics.",
-      "p": "sec. 19"
+      "p": "sec. 19",
+      "w": [
+       {
+        "t": "Artist Neil Harbisson, who sees no color, has an implanted antenna that converts colors into vibrations he hears through his skull. He describes it as a new sense.",
+        "label": "Neil Harbisson's antenna"
+       },
+       {
+        "t": "Researchers at the University of Osnabrück built a belt that vibrates on the side facing north. Wearers reported developing an intuitive sense of direction after weeks of use.",
+        "label": "feelSpace belt"
+       }
+      ]
      },
      {
       "t": "The body becomes the interface",
@@ -548,7 +852,13 @@
        {
         "t": "Some women see extra colors",
         "l": "Up to 12 percent of women may carry a fourth color cone, though few have learned to use it.",
-        "b": "Most people have three cones and see about a million colors. H. L. de Vries hinted in 1948 that mothers and daughters of color-blind men could have four, seeing up to 100 million. Living in a world built for three cones, most never learn to tell the extra shades apart; the painter Concetta Antico did."
+        "b": "Most people have three cones and see about a million colors. H. L. de Vries hinted in 1948 that mothers and daughters of color-blind men could have four, seeing up to 100 million. Living in a world built for three cones, most never learn to tell the extra shades apart; the painter Concetta Antico did.",
+        "w": [
+         {
+          "t": "Australian painter Concetta Antico was identified by researchers as having a fourth type of color cone. She describes seeing many more shades in everyday scenes than most people do.",
+          "label": "Concetta Antico, tetrachromat artist"
+         }
+        ]
        },
        {
         "t": "Match color and layout to who's looking",
@@ -565,7 +875,13 @@
        {
         "t": "Eyes and ears change first",
         "l": "After 40 near focus fades and blue grows hard to see, and nearly 100 million people over 65 have hearing problems.",
-        "b": "**Presbyopia** stabilizes around 65; let people enlarge text or use about 16-point type. Don't code meaning with blue or similar colors; keep contrast high. Caption audio and video and give volume control."
+        "b": "**Presbyopia** stabilizes around 65; let people enlarge text or use about 16-point type. Don't code meaning with blue or similar colors; keep contrast high. Caption audio and video and give volume control.",
+        "w": [
+         {
+          "t": "Apple's hearing aid feature for AirPods Pro 2 received FDA authorization for adults with mild to moderate hearing loss. It turns everyday earbuds into a hearing aid.",
+          "label": "AirPods Pro hearing aid feature (2024)"
+         }
+        ]
        },
        {
         "t": "Fine motor skill holds until the mid-60s",
@@ -602,7 +918,13 @@
        {
         "t": "The youngest users are toddlers",
         "l": "More than a third of babies swipe a touch screen before age one, and toddlers learn more when an activity makes them laugh.",
-        "b": "Kabali surveyed a low-income Philadelphia clinic. Esseily found laughing 18-month-olds learned a new action better. Design for two audiences, children and the parents who decide."
+        "b": "Kabali surveyed a low-income Philadelphia clinic. Esseily found laughing 18-month-olds learned a new action better. Design for two audiences, children and the parents who decide.",
+        "w": [
+         {
+          "t": "Google launched a separate YouTube app for young children, with big buttons, simple navigation and filtered content, because small children were already using the main app.",
+          "label": "YouTube Kids (2015)"
+         }
+        ]
        },
        {
         "t": "Don't assume your user is young",
@@ -615,7 +937,17 @@
      {
       "t": "Access is far from universal",
       "l": "Many people worldwide have basic phones but not smartphones, women often lack online access, and over 645 million have visual or hearing impairments.",
-      "b": "In Africa cell phones reached up to 89 percent of adults, skipping landlines, but smartphones top out around a third. The gender gap in online access averages 25 percent and reaches 45 percent in sub-Saharan Africa. Carousels, for example, are often unreadable by screen readers, so accessibility needs testing with real users and tools."
+      "b": "In Africa cell phones reached up to 89 percent of adults, skipping landlines, but smartphones top out around a third. The gender gap in online access averages 25 percent and reaches 45 percent in sub-Saharan Africa. Carousels, for example, are often unreadable by screen readers, so accessibility needs testing with real users and tools.",
+      "w": [
+       {
+        "t": "Kenya's mobile money service runs over basic phones using SMS and simple menus, with no smartphone needed. That design let it reach millions without bank accounts.",
+        "label": "M-Pesa (2007)"
+       },
+       {
+        "t": "Facebook released a stripped-down app built for cheap Android phones and slow networks in developing markets.",
+        "label": "Facebook Lite (2015)"
+       }
+      ]
      },
      {
       "t": "Test with your actual audience",
@@ -650,12 +982,28 @@
        {
         "t": "Step away so the mind can wander",
         "l": "The default network, active when you daydream, runs simulations and searches memory for alternatives, but only when you stop concentrating.",
-        "b": "Found by accident in brain-scan control conditions (Buckner, 2008). The two networks can't run together, so walk, shower or do dishes. Jerome Singer showed positive constructive daydreaming is normal and creative. Moderate noise (about 70 dB, coffee-shop level) and music you like also help."
+        "b": "Found by accident in brain-scan control conditions (Buckner, 2008). The two networks can't run together, so walk, shower or do dishes. Jerome Singer showed positive constructive daydreaming is normal and creative. Moderate noise (about 70 dB, coffee-shop level) and music you like also help.",
+        "w": [
+         {
+          "t": "Mathematician Henri Poincaré wrote that the key insight about Fuchsian functions struck him as he stepped onto a bus during a trip, at a moment when he was not working on the problem.",
+          "label": "Poincaré's bus insight"
+         }
+        ]
        },
        {
         "t": "Sleep sorts and links ideas",
         "l": "During sleep the brain replays the day, keeps what matters in REM sleep, and connects it with older knowledge.",
-        "b": "Matthew Wilson's sleeping rats re-ran mazes in their brain signals. Jeffrey Ellenbogen puts the creativity boost at 33 percent or more. State the problem an hour or two before bed and keep a pen nearby."
+        "b": "Matthew Wilson's sleeping rats re-ran mazes in their brain signals. Jeffrey Ellenbogen puts the creativity boost at 33 percent or more. State the problem an hour or two before bed and keep a pen nearby.",
+        "w": [
+         {
+          "t": "Wagner and colleagues gave people a number task with a hidden shortcut. Those who slept before trying again were much more likely to discover the shortcut than those who stayed awake.",
+          "label": "\"Sleep inspires insight\" study, Nature (2004)"
+         },
+         {
+          "t": "Paul McCartney has said the melody for \"Yesterday\" came to him in a dream, and he played it on a piano by his bed when he woke.",
+          "label": "Paul McCartney's \"Yesterday\""
+         }
+        ]
        },
        {
         "t": "The salience network delivers the aha",
@@ -673,12 +1021,32 @@
      {
       "t": "Some constraints free creativity",
       "l": "People list more white things to eat or drink than white things in general, because a tighter brief gives focus something to grip.",
-      "b": "The exercise comes from Keith Sawyer's *Zig Zag*. Too many constraints stifle, but too few leave the executive attention network with no clear target. Limit colors, sizes, style guides or time."
+      "b": "The exercise comes from Keith Sawyer's *Zig Zag*. Too many constraints stifle, but too few leave the executive attention network with no clear target. Limit colors, sizes, style guides or time.",
+      "w": [
+       {
+        "t": "Dr. Seuss wrote Green Eggs and Ham using only 50 different words, after a bet with his publisher Bennett Cerf.",
+        "label": "Green Eggs and Ham (1960)"
+       },
+       {
+        "t": "Twitter's original 140-character limit pushed users into a terse, inventive style that defined the platform.",
+        "label": "Twitter 140 characters (2006)"
+       }
+      ]
      },
      {
       "t": "Write ideas before sharing them",
       "l": "Brainwriting, where people write ideas and pass them along, beats talk-aloud brainstorming, especially with a trained facilitator who joins in.",
-      "b": "Isaksen and Gaulin's review: facilitated brainstorming groups averaged 126.5 unique ideas, facilitated brainwriting 208, individuals alone 58. Spoken first ideas anchor everyone else, and quiet people get drowned out. Even naming a target number of ideas lowered output."
+      "b": "Isaksen and Gaulin's review: facilitated brainstorming groups averaged 126.5 unique ideas, facilitated brainwriting 208, individuals alone 58. Spoken first ideas anchor everyone else, and quiet people get drowned out. Even naming a target number of ideas lowered output.",
+      "w": [
+       {
+        "t": "In the 6-3-5 method, six people each write three ideas in five minutes, then pass their sheets on to build on each other's ideas in silence.",
+        "label": "6-3-5 brainwriting (Bernd Rohrbach, 1968)"
+       },
+       {
+        "t": "Amazon meetings famously open with everyone silently reading a written six-page memo before any discussion starts.",
+        "label": "Amazon six-page memos"
+       }
+      ]
      },
      {
       "t": "Perfectionism stalls creative work",
@@ -706,7 +1074,13 @@
       "l": "The brain settles a decision up to seven seconds before a person knows it, so interviews tell you sincere stories, not causes.",
       "b": "Chun Siong Soon's scans predicted choices seconds early, even for abstract choices between word and math tasks. Combined with drifting memories, this means \"how do you decide?\" and \"which would you prefer?\" answers are unreliable. Observe use, and video-record sessions since your own memory drifts too.",
       "q": "People don’t actually know why they do what they do, or when they actually decided.",
-      "p": "sec. 11"
+      "p": "sec. 11",
+      "w": [
+       {
+        "t": "Coca-Cola's blind taste tests showed people preferred a sweeter new formula. But when New Coke replaced the original, public backlash forced the company to bring back Coca-Cola Classic within about three months.",
+        "label": "New Coke (1985)"
+       }
+      ]
      },
      {
       "t": "Measure bodies as tools improve",
@@ -716,14 +1090,34 @@
      {
       "t": "Data often overturns design lore",
       "l": "Received wisdom like \"nobody uses carousels\" or \"nobody scrolls\" falls apart when you count what people actually do.",
-      "b": "Counting swipes and taps, not just clicks, raised carousel interaction from 23 to 72 percent in Kyle Peatt's data. Chartbeat found 66 percent of time spent below the fold. Long videos become usable with skimmable \"video digests\". Vertical scrolling is fine; horizontal scrolling is not."
+      "b": "Counting swipes and taps, not just clicks, raised carousel interaction from 23 to 72 percent in Kyle Peatt's data. Chartbeat found 66 percent of time spent below the fold. Long videos become usable with skimmable \"video digests\". Vertical scrolling is fine; horizontal scrolling is not.",
+      "w": [
+       {
+        "t": "Dan Siroker's team tested combinations of splash page images and buttons for Barack Obama's campaign. A family photo with a \"Learn More\" button beat the staff favorites and raised email sign-ups.",
+        "label": "Obama campaign splash page test (2008)"
+       },
+       {
+        "t": "Google tested 41 shades of blue for its toolbar links instead of trusting a designer's pick. The episode was made famous when designer Doug Bowman left the company.",
+        "label": "Google's 41 shades of blue (2009)"
+       }
+      ]
      },
      {
       "t": "Influence needs a personal ethical line",
       "l": "These findings can be used to manipulate, so each designer must decide which levers are fair.",
       "b": "Homophone priming is the test case: reading \"bye\" near a \"Buy now\" button can nudge purchases, more so under heavy mental load, and nobody notices. Weinschenk, an expert witness in internet fraud cases, says showing a product in its best light is fine, while deceiving, confusing or harming people is not. Homophone priming falls in the middle, so she won't use it.",
       "q": "Trying to change behavior is trying to change behavior.",
-      "p": "sec. 12"
+      "p": "sec. 12",
+      "w": [
+       {
+        "t": "UX designer Harry Brignull coined the term \"dark patterns\" and began cataloging interfaces that trick users, such as hidden costs and hard-to-cancel subscriptions.",
+        "label": "Dark patterns (Harry Brignull, 2010)"
+       },
+       {
+        "t": "The US Federal Trade Commission sued Amazon, alleging it pushed people into Prime and made cancelling deliberately hard through a multi-step flow.",
+        "label": "FTC v. Amazon Prime (2023)"
+       }
+      ]
      },
      {
       "t": "Evidence over opinion, within an ethical line",

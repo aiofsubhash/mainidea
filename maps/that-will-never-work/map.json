@@ -34,7 +34,13 @@
       "t": "Origin stories are tidied myths",
       "l": "The tale of Reed's late fee sparking Netflix is emotionally true but not what happened. The early service even charged late fees.",
       "b": "Silicon Valley loves an origin story built on a single moment: Airbnb's air mattress, Uber's $800 ride. We like these stories because they fit a romantic idea of genius, like Newton's apple or Archimedes in the bath.\n\nThe real birth of most ideas is messier: many people, many arguments, many dead ends. Randolph later notes that a neat story is still useful for selling a company. It just isn't how ideas are made.",
-      "e": "Isaac Newton is remembered for the falling apple, not for the years of calculation that came after it."
+      "e": "Isaac Newton is remembered for the falling apple, not for the years of calculation that came after it.",
+      "w": [
+       {
+        "t": "eBay's early story said it was founded so Pierre Omidyar's fiancée could trade Pez dispensers. An early PR employee later admitted she made up that tale to interest reporters.",
+        "label": "eBay Pez dispenser legend"
+       }
+      ]
      },
      {
       "t": "Pitch daily and let ideas die",
@@ -53,13 +59,25 @@
         "l": "Custom products never get easier, so the target had to be something where selling twelve takes the same effort as selling one, and customers come back often.",
         "b": "Reed killed custom pet food because making a dozen is exactly twelve times the work of making one. He also wanted a product people buy again and again, so one customer brings many sales. Toothpaste wasn't frequent enough. Videotapes were.",
         "q": "You want something where the effort it takes to sell a dozen is identical to the effort it takes to sell just one.",
-        "p": "section 9"
+        "p": "section 9",
+        "w": [
+         {
+          "t": "Dollar Shave Club sold the same razor blades on a recurring schedule. Every new subscriber took the same effort to serve as the first, and each kept coming back for refills.",
+          "label": "Dollar Shave Club (2012)"
+         }
+        ]
        },
        {
         "t": "Sell what already exists, online",
         "l": "Like Amazon with books, they wanted a product that already existed and could simply be reached better through the internet.",
         "b": "Amazon had just gone public, proving that things once tied to physical stores could be sold online, and sold better. You don't have to write books to sell them. That framing pointed at video rental, an $8 billion a year business still done entirely in shops.",
-        "e": "Online shops for diapers and shoes were springing up for the same reason: anything that fit in a box looked like a target."
+        "e": "Online shops for diapers and shoes were springing up for the same reason: anything that fit in a box looked like a target.",
+        "w": [
+         {
+          "t": "Chewy sold ordinary pet food and supplies that customers already bought in stores, and made money by delivering those heavy, repeat purchases to the door.",
+          "label": "Chewy (2011)"
+         }
+        ]
        },
        {
         "t": "Constraints turn brainstorming into a search",
@@ -105,6 +123,12 @@
         "b": "Small size made shipping cheap, low prices made inventory affordable, and the lucky test gave them nerve. Together these meant they could get in early, own the biggest selection, and make waiting for the mail matter less when no store had the disc anyway.",
         "k": "join"
        }
+      ],
+      "w": [
+       {
+        "t": "People had imagined summoning a car on demand for a long time. Smartphones with GPS and app stores made Uber's version practical almost overnight.",
+        "label": "Uber and the iPhone (2009)"
+       }
       ]
      },
      {
@@ -113,7 +137,17 @@
       "k": "join",
       "b": "Debunking the myth clears the way. Daily pitching and Reed's rules narrowed the search. The failed VHS math showed exactly which numbers had to change, and DVD changed them. None of these steps felt like a breakthrough at the time. Randolph calls this a hard-won truth: distrust epiphanies.",
       "q": "The best ideas rarely come on a mountaintop in a flash of lightning.",
-      "p": "section 8"
+      "p": "section 8",
+      "w": [
+       {
+        "t": "Slack started as an internal chat tool for a team building an online game called Glitch. Only after the game failed did the founders see that the chat tool was the real product.",
+        "label": "Slack from Glitch (2013)"
+       },
+       {
+        "t": "YouTube began as a video dating site. Its founders found the bigger use only after watching what people actually uploaded.",
+        "label": "YouTube (2005)"
+       }
+      ]
      }
     ]
    },
@@ -127,7 +161,13 @@
       "l": "Detailed business plans go obsolete the moment the business starts, so Randolph barely wrote one.",
       "b": "Market-share forecasts and revenue projections look precise but are mostly guesses. Instead of polishing them, the team sketched the website by hand and aimed at launching.",
       "q": "The truth is that no business plan survives a collision with a real customer.",
-      "p": "section 10"
+      "p": "section 10",
+      "w": [
+       {
+        "t": "The Prussian general Helmuth von Moltke warned that no plan survives first contact with the enemy. Mike Tyson later put it as \"Everyone has a plan until they get punched in the mouth.\"",
+        "label": "Moltke and Tyson on plans"
+       }
+      ]
      },
      {
       "t": "Launch day turns planning into reacting",
@@ -146,14 +186,30 @@
         "l": "The servers crashed within fifteen minutes, again and again, because far more people came than expected.",
         "b": "They had two servers, no error page and no automated confirmation emails. Engineers made repeat runs to an electronics store for new computers. The team expected 15 to 20 orders and got 137, and ran out of boxes, tape, paper and ink.",
         "q": "It was popular. In fact, it was a bit too popular.",
-        "p": "section 15"
+        "p": "section 15",
+        "w": [
+         {
+          "t": "Pokémon Go's servers buckled for days after launch because far more players arrived than Niantic had planned for, and the game became a huge hit anyway.",
+          "label": "Pokémon Go launch (2016)"
+         },
+         {
+          "t": "Twitter showed its \"Fail Whale\" error page so often during rapid growth that the image became a symbol of demand outrunning the system.",
+          "label": "Twitter Fail Whale (2008)"
+         }
+        ]
        },
        {
         "t": "Scout what could go wrong",
         "l": "Like a mountaineer checking downstream before crossing a river, a founder thinks through disasters and how to respond.",
         "b": "Before wading a stream, Randolph walks downstream looking for branches to grab and loosens his pack's waist belt so he can shed it if he falls. Most dangers never come, but when one does, the prepared person is the one holding the mop.",
         "q": "when I’m at elevation, I’m always asking myself, “What is going to go wrong?”",
-        "p": "section 15"
+        "p": "section 15",
+        "w": [
+         {
+          "t": "Psychologist Gary Klein's \"premortem\" asks a team to imagine the project has already failed and list the reasons why, before any work starts.",
+          "label": "Premortem, Harvard Business Review (2007)"
+         }
+        ]
        },
        {
         "t": "Prepare, then expect to be surprised",
@@ -168,14 +224,26 @@
       "l": "The single CD in a card had set the budget, but real mailers grew heavy and costly once they had to work by the thousands.",
       "b": "Protective sleeves, labels and a return flap pushed most mailers to two ounces or more, blowing the 32-cent postage budget. One night Randolph raided his kids' craft bag and cut, folded and taped new mailer mock-ups for testing.",
       "q": "Go ahead and write up a plan, but don’t put too much faith in it. The only real way to find something out is to do it.",
-      "p": "section 16"
+      "p": "section 16",
+      "w": [
+       {
+        "t": "Tesla could build Model 3 prototypes, but mass production ran into what Elon Musk called \"production hell\" as the factory struggled to reach its weekly targets.",
+        "label": "Tesla Model 3 ramp (2017 to 2018)"
+       }
+      ]
      },
      {
       "t": "Test the idea, not the polish",
       "l": "A sloppy test of a good idea still wins, and a beautiful test of a bad idea still fails.",
       "b": "Netflix built its site so even small changes could be measured. Broken links or misspellings in a test didn't matter much, because customers who truly wanted something would fight past them, even phoning in orders.",
       "q": "If people want what you have, they will break down your door, leap over broken links, and beg you for more.",
-      "p": "section 20"
+      "p": "section 20",
+      "w": [
+       {
+        "t": "Before Dropbox worked well enough to release, Drew Houston posted a simple demo video. The flood of beta signups proved the demand without a finished product.",
+        "label": "Dropbox demo video (2007)"
+       }
+      ]
      },
      {
       "t": "Test everything at once",
@@ -185,17 +253,35 @@
        {
         "t": "Keep the discs, no late fees",
         "l": "Customers could keep a few DVDs at home as long as they liked, so a movie was always waiting.",
-        "b": "Most people don't plan what to watch days ahead. With discs sitting on the TV, you can pick by mood the moment you want one. Mail's slowness stopped mattering, which turned their worst weakness into a strength."
+        "b": "Most people don't plan what to watch days ahead. With discs sitting on the TV, you can pick by mood the moment you want one. Mail's slowness stopped mattering, which turned their worst weakness into a strength.",
+        "w": [
+         {
+          "t": "Blockbuster ran a big \"End of Late Fees\" campaign to fight back against subscription rivals. It drew legal complaints because customers who kept a movie too long were still charged.",
+          "label": "Blockbuster End of Late Fees (2005)"
+         }
+        ]
        },
        {
         "t": "A queue that refills itself",
         "l": "Customers kept a list of wanted movies, and each returned disc automatically triggered the next one.",
-        "b": "Once a watched DVD went into the mailbox, people forgot to come back and order. The list, named the Queue (with help pages called \"Queue Tips\"), removed that step."
+        "b": "Once a watched DVD went into the mailbox, people forgot to come back and order. The list, named the Queue (with help pages called \"Queue Tips\"), removed that step.",
+        "w": [
+         {
+          "t": "Amazon Subscribe & Save sends household items like detergent on a set schedule, so the next delivery happens without the customer reordering.",
+          "label": "Amazon Subscribe & Save (2007)"
+         }
+        ]
        },
        {
         "t": "A monthly subscription",
         "l": "Instead of paying per rental, customers paid one flat monthly fee, billed automatically unless they canceled.",
-        "b": "Randolph pushed for the \"negative option\": after the free month, keep billing unless the customer cancels. Reed thought it was unethical. Randolph argued that anyone who handed over a card for a free trial would probably be happy to stay, and on the first billing day they did."
+        "b": "Randolph pushed for the \"negative option\": after the free month, keep billing unless the customer cancels. Reed thought it was unethical. Randolph argued that anyone who handed over a card for a free trial would probably be happy to stay, and on the first billing day they did.",
+        "w": [
+         {
+          "t": "Adobe stopped selling boxed Creative Suite licenses and moved Photoshop and its other apps to a monthly Creative Cloud fee.",
+          "label": "Adobe Creative Cloud (2013)"
+         }
+        ]
        },
        {
         "t": "Customers voted with their credit cards",
@@ -218,7 +304,17 @@
       "t": "Data decides what opinion can't",
       "l": "Plans, polish and expert hunches lose to watching real customers act, so the test, not the argument, settles the question.",
       "k": "join",
-      "b": "Plans go stale, launches expose hidden problems, and scale breaks prototypes. Rough tests reveal what people want, bundled tests save time, and a careful second test can rescue a hunch the first data missed. In every case, reality had the last word."
+      "b": "Plans go stale, launches expose hidden problems, and scale breaks prototypes. Rough tests reveal what people want, bundled tests save time, and a careful second test can rescue a hunch the first data missed. In every case, reality had the last word.",
+      "w": [
+       {
+        "t": "Obama's 2008 campaign tested versions of its signup page. A plain \"Learn More\" button and a family photo beat the options staff had favored, including the videos.",
+        "label": "Obama campaign A/B test (2008)"
+       },
+       {
+        "t": "Google tested 41 shades of blue for its links instead of trusting a designer's pick, a story made famous when designer Douglas Bowman left over it.",
+        "label": "Google's 41 shades of blue"
+       }
+      ]
      }
     ]
    },
@@ -232,7 +328,13 @@
       "l": "The working name \"Kibble\" was a reminder that clever marketing is worthless if the product itself isn't loved.",
       "b": "Advice from board member Steve Kahn: pick a beta name so bad you'll be forced to replace it. Randolph chose Kibble from an old advertising saying. The final name, NetFlix, was chosen almost by exhaustion, despite fears it sounded like porn.",
       "q": "It doesn’t make a difference how good the ads are if the dogs don’t eat the dog food.",
-      "p": "section 14"
+      "p": "section 14",
+      "w": [
+       {
+        "t": "Microsoft manager Paul Maritz sent a memo titled \"Eating our own Dogfood\" urging staff to use the company's own products. The phrase became standard tech slang.",
+        "label": "Microsoft dogfooding memo (1988)"
+       }
+      ]
      },
      {
       "t": "Never leave a renter empty-handed",
@@ -250,14 +352,26 @@
         "t": "Renting isn't liking",
         "l": "Matching people by what they rented didn't work, because you might rent a film for your kids or hate it.",
         "b": "Amazon-style \"collaborative filtering\" groups customers who bought the same things. But a rental history only says what you took home, not whether you enjoyed it.",
-        "e": "If two people both rented Armageddon, one might have loved it and the other turned it off after twenty minutes."
+        "e": "If two people both rented Armageddon, one might have loved it and the other turned it off after twenty minutes.",
+        "w": [
+         {
+          "t": "YouTube changed its recommendations to reward watch time instead of clicks, because a click on a video did not mean the viewer actually wanted it.",
+          "label": "YouTube watch time shift (2012)"
+         }
+        ]
        },
        {
         "t": "Everyone's a critic",
         "l": "Asking customers to rate films with one to five stars gave the system what it needed: what people actually liked.",
         "b": "You can rate any movie you've ever seen, rented or not, and people love being asked their opinion. Ratings piled up fast. Hundreds of hours went into arguing over half-stars and where the widget should sit.",
         "q": "Everyone’s a critic.",
-        "p": "section 21"
+        "p": "section 21",
+        "w": [
+         {
+          "t": "Amazon let customers post star ratings and reviews, which gave shoppers and Amazon's systems a direct signal of what people actually liked.",
+          "label": "Amazon customer reviews (1995)"
+         }
+        ]
        },
        {
         "t": "Steer people to what's in stock",
@@ -272,6 +386,16 @@
         "q": "Actually, it felt better than human. It felt invisible.",
         "p": "section 21"
        }
+      ],
+      "w": [
+       {
+        "t": "Spotify's Discover Weekly gives each listener a personal playlist every Monday based on what they and similar listeners play, much like a record store clerk's picks.",
+        "label": "Spotify Discover Weekly (2015)"
+       },
+       {
+        "t": "Amazon's \"customers who bought this also bought\" recommendations used item-to-item matching to suggest products across its catalog.",
+        "label": "Amazon recommendations"
+       }
       ]
      },
      {
@@ -279,14 +403,26 @@
       "l": "Tom Dillon got next-day delivery nationwide with about sixty small hubs that sent returned discs straight back out to the next customer.",
       "b": "People watch what everyone else is watching, so a disc returned in one city is usually wanted by someone nearby the same day. Each hub opened the mail, scanned discs, and by afternoon printed labels to new customers. About ninety in a hundred discs went right back out, and only two or three returned to the main warehouse.",
       "q": "They weren’t warehouses; they were “reflection points.”",
-      "p": "section 25"
+      "p": "section 25",
+      "w": [
+       {
+        "t": "Amazon Prime promised unlimited two-day shipping for a yearly fee and built warehouse networks to make fast delivery feel routine.",
+        "label": "Amazon Prime (2005)"
+       }
+      ]
      },
      {
       "t": "Be ready to lose the disc",
       "l": "From early on they expected the internet to replace DVDs, and planned for movies to arrive without discs or mail.",
       "b": "Investor Alexandre Balkanski called the idea \"sheet\" because downloads would soon kill DVDs. He was right about the destination but wrong on timing. Studios feared piracy after Napster, broadband was slow, and computers weren't connected to TVs. By 2002 Randolph was working on streaming, though Microsoft and others saw Netflix as just a company using the post office.",
       "q": "But like most pioneers, Alexandre was too early.",
-      "p": "section 12"
+      "p": "section 12",
+      "w": [
+       {
+        "t": "Kodak engineer Steven Sasson built an early digital camera in 1975, but the company stayed tied to film, and digital photography later wrecked its core business.",
+        "label": "Kodak and the digital camera"
+       }
+      ]
      },
      {
       "t": "The business is matching, not shipping",
@@ -313,7 +449,13 @@
       "l": "Expanding to Canada would have added about 10 percent in revenue, but the same effort spent on the core business would pay off far more.",
       "b": "Canada looked easy: close, low postage, simple rules. But French translation, a different \"dollar\" and different envelopes would add hidden headaches. More importantly, any short-term gain would pull attention from what mattered. The name became shorthand for saying no to good-looking distractions.",
       "q": "Expanding to Canada would have been a short-term move, with short-term benefits. It would have diluted our focus.",
-      "p": "section 21"
+      "p": "section 21",
+      "w": [
+       {
+        "t": "Target opened more than a hundred Canadian stores at once, ran into empty shelves and losses, and pulled out entirely within about two years.",
+        "label": "Target Canada (2013 to 2015)"
+       }
+      ]
      },
      {
       "t": "Drop one-at-a-time rentals too",
@@ -327,7 +469,13 @@
       "l": "Old tests, features and plans pile up and slow a company down, so they regularly cut anything no longer pulling its weight.",
       "b": "Netflix had tested dozens of prices and plans. Once a test taught its lesson, keeping it alive only made every new feature harder to build. Every meeting started by listing things to stop doing. Some customers lost favorite deals, and the team accepted upsetting a thousand to get it right for ten thousand.",
       "q": "Most times, deciding what not to do is harder than deciding what to do.",
-      "p": "section 24"
+      "p": "section 24",
+      "w": [
+       {
+        "t": "Google announced rounds of \"spring cleaning\" that shut down products such as Google Labs so teams could focus on fewer, bigger efforts.",
+        "label": "Google spring cleaning (2011)"
+       }
+      ]
      },
      {
       "t": "The IPO that fell through helped",
@@ -339,7 +487,13 @@
       "l": "With venture money gone after the crash, Netflix laid off about 40 percent of its staff to reach profit on fewer subscribers.",
       "b": "Finance chief Barry McCarthy showed they needed 2 million subscribers to make a profit and would run out of cash first, so costs had to fall until 1 million was enough. Choosing who stayed was agonizing: skill, attitude, families, married couples. Afterward the leaner team of stars hit one million subscribers months early.",
       "q": "We were more efficient. More creative. More decisive.",
-      "p": "section 25"
+      "p": "section 25",
+      "w": [
+       {
+        "t": "When travel collapsed early in the pandemic, Airbnb laid off about a quarter of its staff and refocused on its core home-sharing business.",
+        "label": "Airbnb layoffs (May 2020)"
+       }
+      ]
      },
      {
       "t": "Focus is a kind of courage",
@@ -348,6 +502,12 @@
       "b": "Dropping sales, refusing Canada, ending single rentals, scraping old features, losing the portal and laying off friends were all the same move: give up part of the present to serve the future. Each time the remaining effort went further.",
       "q": "Sometimes, focus this intense looks like ruthlessness, and it is, a little bit. But it’s more than that. It’s something akin to courage.",
       "p": "section 21"
+     }
+    ],
+    "w": [
+     {
+      "t": "Returning to a struggling Apple, Steve Jobs cut a sprawling product line down to a simple grid of four computers: consumer and pro, desktop and portable.",
+      "label": "Apple product cuts (1997)"
      }
     ]
    },
@@ -361,7 +521,17 @@
       "l": "A culture comes from founders' daily choices, not mission statements, so spending showed what Netflix valued.",
       "b": "The first office was a former bank with green carpet, folding tables, scavenged dining chairs and beach chairs brought from home. Money went to computers, not perks. The message: it's about customers, and you work here for meaningful problems, not snacks.",
       "q": "Culture isn’t what you say. It’s what you do.",
-      "p": "section 14"
+      "p": "section 14",
+      "w": [
+       {
+        "t": "Enron listed \"Respect\" and \"Integrity\" among its official values while its executives ran a massive accounting fraud, which shows that stated values mean little.",
+        "label": "Enron's values statement"
+       },
+       {
+        "t": "Amazon's early desks made from cheap doors became a symbol of frugality because spending choices showed the value better than any slogan.",
+        "label": "Amazon door desks"
+       }
+      ]
      },
      {
       "t": "Say where, not how",
@@ -385,7 +555,19 @@
         "t": "Loosely coupled, tightly aligned",
         "l": "Everyone agrees on the goal and why it matters, then works independently on how to reach it.",
         "k": "join",
-        "b": "The backcountry shows that freedom of route works when the destination is shared. The hot tub shows that perks can't replace that trust. Put together, alignment on the goal plus freedom on the method is what good people actually want."
+        "b": "The backcountry shows that freedom of route works when the destination is shared. The hot tub shows that perks can't replace that trust. Put together, alignment on the goal plus freedom on the method is what good people actually want.",
+        "w": [
+         {
+          "t": "Military \"mission command\" gives officers the commander's intent and lets them choose their own actions as conditions change.",
+          "label": "Mission command doctrine"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "John F. Kennedy set the goal of landing a man on the Moon and returning him safely before the decade was out, and left NASA's engineers to work out how.",
+        "label": "Kennedy's Moon goal (1961)"
        }
       ]
      },
@@ -394,14 +576,26 @@
       "l": "Netflix expected loud, honest disagreement regardless of rank, then everyone backed the answer once it was clear.",
       "b": "Reed and Randolph argued so fiercely that colleagues looked like kids watching their parents fight. Weekly meetings opened with each leader saying what wasn't working. One analyst was let go in the layoffs not for lack of skill but because he couldn't let go when he lost an argument.",
       "q": "It didn’t matter who was right, all that mattered was that we got it right.",
-      "p": "section 24"
+      "p": "section 24",
+      "w": [
+       {
+        "t": "Amazon's leadership principle \"Have Backbone; Disagree and Commit\" asks employees to challenge decisions openly, then fully support the final call.",
+        "label": "Amazon leadership principles"
+       }
+      ]
      },
      {
       "t": "Freedom comes with responsibility",
       "l": "Staff could work where and when they liked, as long as results didn't slip.",
       "b": "A manager asked to fly to his girlfriend every Friday. Randolph said he didn't care where he worked, but he wouldn't lower expectations for the manager's team. The receptionist got no list of rules, just one goal, and became excellent at it.",
       "q": "his job description was a single sentence: Put the best face forward for the company .",
-      "p": "section 20"
+      "p": "section 20",
+      "w": [
+       {
+        "t": "Best Buy's Results-Only Work Environment let corporate staff work whenever and wherever they chose as long as they delivered results. The company ended it in 2013.",
+        "label": "Best Buy ROWE (mid-2000s)"
+       }
+      ]
      },
      {
       "t": "Scale culture without killing it",
@@ -444,28 +638,52 @@
       "l": "Begging for change on a city street, as a training exercise, taught Randolph that asking for money gets easier when you tell the simple truth.",
       "b": "Dropped in Hartford for three days with no money, he froze for hours before asking anyone. What finally worked was honesty: \"I'm really hungry.\" The worst part was being ignored. After that, asking an investor for $25,000 felt easy.",
       "q": "Panhandling is salesmanship at its purest. It’s the totally naked ask: money for nothing.",
-      "p": "section 12"
+      "p": "section 12",
+      "w": [
+       {
+        "t": "Musician Amanda Palmer, who once worked as a living statue collecting coins, raised over a million dollars from fans on Kickstarter and later gave the TED talk \"The Art of Asking.\"",
+        "label": "Amanda Palmer, The Art of Asking (2013)"
+       }
+      ]
      },
      {
       "t": "Other people's money tests the idea",
       "l": "Asking outsiders to invest separates polite enthusiasm from real belief, and forces you out of your own echo chamber.",
       "b": "Startup veterans say \"OPM\" (other people's money): risk your time, not your savings. Reed cut his own investment so others had to buy in. Randolph's mentor Steve Kahn and his mother each put in money, mostly out of love, and his mother's stake later bought her an apartment in Manhattan.",
       "q": "Convincing someone to part with their money tends to separate those who are blindly supportive (“I love that idea!”) from those who are supporting you with their eyes wide open.",
-      "p": "section 12"
+      "p": "section 12",
+      "w": [
+       {
+        "t": "Pebble's smartwatch raised over $10 million from backers on Kickstarter, which proved real demand after traditional investors had been lukewarm.",
+        "label": "Pebble on Kickstarter (2012)"
+       }
+      ]
      },
      {
       "t": "Give partners the magic glasses",
       "l": "Netflix solved its chicken-and-egg problem by getting Toshiba, then Sony, to pack free-rental coupons with DVD players.",
       "b": "Few people owned DVD players, and players sold slowly because there were few discs to play. A coupon helped both sides. Big electronics firms move slowly and avoid risk, but Toshiba's Steve Nickerson took the bet, and Sony followed once a rival did. Randolph calls Nickerson one of the most important people in Netflix's history.",
       "q": "Give them the magic glasses that will let them see your vision of the future.",
-      "p": "section 16"
+      "p": "section 16",
+      "w": [
+       {
+        "t": "Microsoft got its MS-DOS operating system shipped with the IBM PC, putting its software in front of millions of buyers through a giant partner.",
+        "label": "MS-DOS on the IBM PC (1981)"
+       }
+      ]
      },
      {
       "t": "No doesn't always mean no",
       "l": "Rejections from investors, Microsoft and Blockbuster were often about timing or blindness, and persistence outlasted them.",
       "b": "Fresh out of college, Randolph lost an ad agency job, wrote to every interviewer asking what he lacked, and was hired, since the agency had rejected everyone to test who would push back. In 2000 Blockbuster's CEO nearly laughed at a $50 million price for Netflix. Randolph's reply on the flight home: now they'd have to beat them. Years later Blockbuster was down to one store.",
       "q": "It pays to be the person who won’t take no for an answer, since in business, no doesn’t always mean no.",
-      "p": "section 25"
+      "p": "section 25",
+      "w": [
+       {
+        "t": "J.K. Rowling's first Harry Potter manuscript was turned down by many publishers before Bloomsbury accepted it.",
+        "label": "Harry Potter rejections (1997)"
+       }
+      ]
      },
      {
       "t": "The dream stops being yours alone",
@@ -488,7 +706,13 @@
       "l": "Screenwriter William Goldman's rule for Hollywood holds for startups: no one can tell in advance what will succeed.",
       "b": "Star-studded Heaven's Gate flopped. Cheap, scriptless The Blair Witch Project made over $250 million. Everyone, including Randolph and his wife, was wrong about Netflix in some way. This is freeing: if no one knows, any idea might be the one, so you must test it yourself and be willing to fail.",
       "q": "“Nobody Knows Anything” isn’t an indictment. It’s a reminder. An encouragement.",
-      "p": "section 21"
+      "p": "section 21",
+      "w": [
+       {
+        "t": "Decca Records auditioned the Beatles and passed on them, and an executive reportedly said guitar groups were on the way out.",
+        "label": "Decca and the Beatles (1962)"
+       }
+      ]
      },
      {
       "t": "Get out of the shower and start",
@@ -513,7 +737,13 @@
         "t": "Builder versus scaler",
         "l": "Randolph saw he was great at starting things, but Reed was better at the fast-growth stage ahead.",
         "b": "He rates himself in the 98th percentile as an entrepreneur and Reed in the 99.9th: bolder, more focused, and far more trusted by investors, which mattered most when money was the biggest need. Building a team and a culture is a different skill from growing rapidly.",
-        "e": "Their work split neatly: Randolph kept marketing, the website and content, Reed took finance, operations and engineering."
+        "e": "Their work split neatly: Randolph kept marketing, the website and content, Reed took finance, operations and engineering.",
+        "w": [
+         {
+          "t": "Google's founders Larry Page and Sergey Brin brought in Eric Schmidt as CEO to run the fast-growing company while they focused on product.",
+          "label": "Eric Schmidt at Google (2001)"
+         }
+        ]
        },
        {
         "t": "My title or their jobs",
@@ -557,7 +787,13 @@
        {
         "t": "It always takes longer",
         "l": "Turning a dream into reality is slow and full of obstacles, and loving the problem is what keeps you engaged.",
-        "b": "Netflix took years of changes, new strategies and plain luck before a version worked. Even Randolph admits the original idea really would not have worked. Someone attached to one solution would have quit at the first failed test."
+        "b": "Netflix took years of changes, new strategies and plain luck before a version worked. Even Randolph admits the original idea really would not have worked. Someone attached to one solution would have quit at the first failed test.",
+        "w": [
+         {
+          "t": "James Dyson built thousands of prototypes of his bagless vacuum over about five years before he had a design that worked.",
+          "label": "Dyson vacuum prototypes"
+         }
+        ]
        },
        {
         "t": "Your idea is the inciting event",
@@ -573,6 +809,12 @@
         "b": "Slow progress is normal, and every story needs its obstacles. That makes the founder both the hero and the author. The book's title, the line Lorraine and Reed both said, becomes an invitation to the reader to prove it wrong.",
         "q": "You’re both the protagonist and the writer of your movie.",
         "p": "section 26"
+       }
+      ],
+      "w": [
+       {
+        "t": "Kevin Systrom's check-in app Burbn wasn't catching on, so he dropped most of it and kept the photo sharing that users loved, which became Instagram.",
+        "label": "Instagram from Burbn (2010)"
        }
       ]
      }

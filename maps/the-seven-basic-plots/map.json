@@ -55,19 +55,41 @@
         "l": "However strong, the monster sees the world through tunnel vision, and the true hero beats it by seeing what it misses.",
         "b": "Because it sees only what its own desires show it, the monster overlooks something. David stays out of Goliath's reach with a sling. Perseus looks at Medusa only in his shield. Wells's Martians never reckon with earthly bacteria. The hero wins through clearer sight, not more muscle.",
         "q": "It is also, in some crucial respect which turns the day, blind.",
-        "p": "section 13"
+        "p": "section 13",
+        "w": [
+         {
+          "t": "The dragon Smaug is armoured in gems except for one bare patch on his breast. Bard learns of it and kills him with a single black arrow.",
+          "label": "The Hobbit (1937)"
+         },
+         {
+          "t": "The Empire's planners dismiss a small thermal exhaust port as no threat, and a single well-placed shot down it destroys the whole Death Star.",
+          "label": "Star Wars (1977)"
+         }
+        ]
        },
        {
         "t": "The thrilling escape from death",
         "l": "Just when all seems lost, the hero is freed in the nick of time, and the story's tension snaps into relief.",
         "b": "This moment appears in nearly every kind of story, from cartoons to Jonah inside the whale. Underneath it is the basic rhythm of all storytelling: phases of **constriction** (threat, imprisonment) alternate with phases of **release**, each swing larger, until the climax brings the worst constriction followed by the final liberation.",
-        "e": "Jack scrambles down the beanstalk with the giant thundering behind him and chops it down just in time."
+        "e": "Jack scrambles down the beanstalk with the giant thundering behind him and chops it down just in time.",
+        "w": [
+         {
+          "t": "Indiana Jones grabs the golden idol, sets off the temple's traps and outruns a giant rolling boulder, diving clear at the last second.",
+          "label": "Raiders of the Lost Ark (1981)"
+         }
+        ]
        },
        {
         "t": "The selfless hero wins treasure and kingdom",
         "l": "Killing the monster frees the community, and the hero's reward is a treasure, a princess and often a throne.",
         "k": "join",
         "b": "The monster's egotism, its blindness and the escape all point to one result. A hero who acts for others, and sees more clearly, overcomes the selfish power. His prize marks him as grown to full stature: David marries the king's daughter and later becomes king, Perseus wins Andromeda and Argos."
+       }
+      ],
+      "w": [
+       {
+        "t": "Luke Skywalker joins a desperate rebel attack on the Death Star, a planet-killing battle station, and destroys it before it can wipe out the rebel base.",
+        "label": "Star Wars (1977)"
        }
       ]
      },
@@ -91,7 +113,17 @@
        {
         "t": "The dark version: climbing for the ego",
         "l": "A heartless hero can copy the climb, but it ends in emptiness or destruction.",
-        "b": "Julien Sorel in Stendhal's Le Rouge et le Noir climbs to the edge of marrying a nobleman's daughter, then ends on the guillotine. Sammy Glick in What Makes Sammy Run? gets his studio and his princess and finds her in bed with a film star on their wedding night. Seeking the goal only for power gives the same outward pattern with nothing at its heart."
+        "b": "Julien Sorel in Stendhal's Le Rouge et le Noir climbs to the edge of marrying a nobleman's daughter, then ends on the guillotine. Sammy Glick in What Makes Sammy Run? gets his studio and his princess and finds her in bed with a film star on their wedding night. Seeking the goal only for power gives the same outward pattern with nothing at its heart.",
+        "w": [
+         {
+          "t": "Tony Montana rises from Cuban refugee to cocaine kingpin, grows paranoid and isolated, and dies in a hail of bullets in his own mansion.",
+          "label": "Scarface (1983)"
+         },
+         {
+          "t": "Charles Foster Kane builds a newspaper empire and a vast palace, Xanadu, but dies alone there murmuring the name of his childhood sled.",
+          "label": "Citizen Kane (1941)"
+         }
+        ]
        },
        {
         "t": "Becoming fully oneself",
@@ -100,6 +132,12 @@
         "b": "The hidden self, the crisis and the warning of the dark version combine into one lesson. The story traces a whole life of growing up, from unformed child to a whole adult united with their right partner. It ends with them ruling a kingdom, meaning a domain they can now govern wisely.",
         "q": "In the best and highest sense, they have become themselves.",
         "p": "section 15"
+       }
+      ],
+      "w": [
+       {
+        "t": "Jamal, an orphan from the Mumbai slums, wins the top prize on a TV quiz show and is finally united with Latika, the girl he has loved since childhood.",
+        "label": "Slumdog Millionaire (2008)"
        }
       ]
      },
@@ -124,13 +162,25 @@
         "l": "Reaching the goal brings a new, harder set of ordeals that must be won before the prize is secure.",
         "b": "Odysseus reaches Ithaca halfway through the poem, then must defeat the suitors. Aeneas reaches Italy at book six of twelve, then must fight Turnus. The final tests, often three, prove the hero is truly worthy.",
         "q": "the journey in a Quest only makes up half the story.",
-        "p": "section 17"
+        "p": "section 17",
+        "w": [
+         {
+          "t": "Indiana Jones finds the Ark of the Covenant, only to have it seized by Belloq and the Nazis. He must win it back through a new series of dangers.",
+          "label": "Raiders of the Lost Ark (1981)"
+         }
+        ]
        },
        {
         "t": "The real goal is renewed life",
         "l": "Every quest ends in the same place: a kingdom won, a princess united with the hero, and life secured for the future.",
         "k": "join",
         "b": "The urgent Call, the testing ordeals and the final fight all serve one ending. Strip away the treasures and the goal looks just like the other plots: union of hero and heroine and a new, secure base for life. Only at the end do we see that this was what the quest was about all along. Moby Dick is the dark version, a quest to destroy the great white whale, a symbol of life, which ends by destroying the hunter."
+       }
+      ],
+      "w": [
+       {
+        "t": "After his son is taken by divers, the timid clownfish Marlin crosses the ocean to Sydney to bring Nemo home.",
+        "label": "Finding Nemo (2003)"
        }
       ]
      },
@@ -143,12 +193,24 @@
         "t": "Limited minds fall into strange worlds",
         "l": "The hero is bored, naive or reckless, and is suddenly plunged, often with a bump, into somewhere utterly unfamiliar.",
         "b": "Unlike the Quest hero, they have no goal. The adventure just happens to them. The other world strips away their sense of what is normal, so they meet everything there like a puzzling dream.",
-        "e": "Robinson Crusoe ignores his father's advice to settle in a middle station of life, goes to sea and is shipwrecked."
+        "e": "Robinson Crusoe ignores his father's advice to settle in a middle station of life, goes to sea and is shipwrecked.",
+        "w": [
+         {
+          "t": "Chihiro starts the film as a sulky, whining ten-year-old upset about moving house, just before she stumbles into the spirit world.",
+          "label": "Spirited Away (2001)"
+         }
+        ]
        },
        {
         "t": "Did they learn anything?",
         "l": "The real question on return is whether the hero has been changed, or whether it was all just a dream.",
-        "b": "Alice and Dorothy wake up unchanged. Crusoe returns mature and self-reliant. Lucius in The Golden Ass, turned into a donkey, comes back as a devotee of the goddess Isis. The Ancient Mariner is saved the moment he blesses the water snakes, his first unselfish feeling for other living things."
+        "b": "Alice and Dorothy wake up unchanged. Crusoe returns mature and self-reliant. Lucius in The Golden Ass, turned into a donkey, comes back as a devotee of the goddess Isis. The Ancient Mariner is saved the moment he blesses the water snakes, his first unselfish feeling for other living things.",
+        "w": [
+         {
+          "t": "Dorothy wakes in Kansas, and the film leaves Oz looking like a dream. Her lesson is the line \"there's no place like home.\"",
+          "label": "The Wizard of Oz (1939 film)"
+         }
+        ]
        },
        {
         "t": "Unchanged heroes leave the girl behind",
@@ -162,6 +224,12 @@
         "b": "The fall, the question of change and the lost partner come together here. The heroes who come back whole are those who began selfish and blind and learned to see. Their win is over themselves, not an outside enemy. That makes this plot the bridge to Comedy and Rebirth.",
         "q": "The real victory of such Voyage and Return heroes is not over the forces of darkness outside them. It is over the same dark forces within themselves.",
         "p": "section 19"
+       }
+      ],
+      "w": [
+       {
+        "t": "Chihiro wanders into a spirit world where her parents are turned into pigs. Wonder turns to danger, and she must work in a bathhouse before she can escape home with them.",
+        "label": "Spirited Away (2001)"
        }
       ]
      },
@@ -178,12 +246,28 @@
         "b": "Aristotle called this moment **anagnorisis**, recognition. In Comedy it combines four things. Dark characters have a change of heart. Disguised or lost identities are revealed. Everyone finds their proper other half. Lost things and broken families are restored.",
         "q": "means the change from ignorance to knowledge",
         "p": "section 21",
-        "e": "In The Marriage of Figaro, a birthmark reveals that the old woman Figaro is contracted to marry is his long-lost mother."
+        "e": "In The Marriage of Figaro, a birthmark reveals that the old woman Figaro is contracted to marry is his long-lost mother.",
+        "w": [
+         {
+          "t": "Michael Dorsey, who has been passing as actress Dorothy Michaels, pulls off his wig on live television, and every confused relationship around him is suddenly cleared up.",
+          "label": "Tootsie (1982)"
+         }
+        ]
        },
        {
         "t": "One blind egotist darkens everyone",
         "l": "Usually a single dominant figure, a jealous husband or an unrelenting father, throws the whole household into shadow.",
-        "b": "Because one person is not right in himself, his disorder spreads to everyone below him. Either he comes to himself, like Count Almaviva begging his wife's forgiveness, or he is exposed and pushed off the stage, like Shylock or Malvolio. Sometimes the dark figure is the hero himself, as with Leontes in The Winter's Tale."
+        "b": "Because one person is not right in himself, his disorder spreads to everyone below him. Either he comes to himself, like Count Almaviva begging his wife's forgiveness, or he is exposed and pushed off the stage, like Shylock or Malvolio. Sometimes the dark figure is the hero himself, as with Leontes in The Winter's Tale.",
+        "w": [
+         {
+          "t": "Reverend Shaw Moore's grief-driven ban on dancing and rock music casts a shadow over the whole town until the young people win him round.",
+          "label": "Footloose (1984)"
+         },
+         {
+          "t": "Captain von Trapp runs his household with a whistle and military discipline, keeping his children joyless until Maria brings music back.",
+          "label": "The Sound of Music (1965)"
+         }
+        ]
        },
        {
         "t": "Renewal grows below the line",
@@ -210,20 +294,38 @@
         "b": "The hero is restless and finds a **focus** for his desire. Committing to it brings startling success. Then things quietly go wrong, and he commits further dark acts to secure his position. Forces close in, and he is destroyed, by others or by his own hand.",
         "q": "The dream ends in death.",
         "p": "section 6",
-        "e": "Macbeth hears the witches, kills Duncan, becomes king, murders Banquo, sees the ghost, orders Macduff's family killed, and dies at Macduff's hand."
+        "e": "Macbeth hears the witches, kills Duncan, becomes king, murders Banquo, sees the ghost, orders Macduff's family killed, and dies at Macduff's hand.",
+        "w": [
+         {
+          "t": "Chemistry teacher Walter White starts cooking meth to provide for his family, revels in his power as Heisenberg, loses control as enemies close in, and dies alone in a drug lab.",
+          "label": "Breaking Bad (2008 to 2013)"
+         }
+        ]
        },
        {
         "t": "The Call becomes a Temptation",
         "l": "Instead of a summons to do right, the tragic hero hears a lure that appeals to one hungry part of himself.",
         "b": "The tragic hero is a **divided self**. A light, respectable front hides a dark side, and part of him resists before the other part gives way, as Faustus hears his good and evil angels. Once committed, he overlooks the wider reality and sinks into fantasy, so the ground keeps giving way under him.",
         "q": "They are being tempted into stepping outside the bounds which circumscribe them.",
-        "p": "section 27"
+        "p": "section 27",
+        "w": [
+         {
+          "t": "Palpatine wins Anakin over by playing on his terror of losing Padme, promising dark powers that can stop death.",
+          "label": "Star Wars: Revenge of the Sith (2005)"
+         }
+        ]
        },
        {
         "t": "The tragic hero kills the light around him",
         "l": "On the way down he destroys a good old man, a rival who mirrors him, and above all an innocent young woman.",
         "b": "These victims are the good parts of himself he is rejecting: rightful authority, his honest twin, his capacity for love. A Temptress may drag him down with her. At the end he is cut off from everyone and utterly alone.",
-        "e": "Othello turns on Desdemona, the good angel of his life, and stabs her."
+        "e": "Othello turns on Desdemona, the good angel of his life, and stabs her.",
+        "w": [
+         {
+          "t": "Michael Corleone tightens his hold on power by ordering the death of his own brother Fredo, and ends the film alone.",
+          "label": "The Godfather Part II (1974)"
+         }
+        ]
        },
        {
         "t": "The hero's death sets the community free",
@@ -244,12 +346,24 @@
         "t": "Frozen in a state of living death",
         "l": "The dark power seems to recede, then returns and traps the hero or heroine in sleep, imprisonment or a hardened heart.",
         "b": "The trap can be literal, like the hundred-year sleep or the glass coffin, or inner, like Scrooge's meanness or Raskolnikov's isolation after his murders. For a long time it seems the darkness has won.",
-        "e": "Scrooge walks home through freezing fog to a cold room, already dead inside without knowing it."
+        "e": "Scrooge walks home through freezing fog to a cold room, already dead inside without knowing it.",
+        "w": [
+         {
+          "t": "Cynical weatherman Phil Connors is trapped in the same Groundhog Day over and over, and breaks free only after he changes inside and wins Rita's love.",
+          "label": "Groundhog Day (1993)"
+         }
+        ]
        },
        {
         "t": "A young woman or a child redeems",
         "l": "Release comes through a figure of love: a prince for a heroine, or a young woman or child for a hero.",
-        "b": "Gerda's tears free Kay. Tiny Tim softens Scrooge. Sonia brings Raskolnikov to repent. Little Eppie arrives at Silas Marner's fireside, and he first mistakes her golden hair for his stolen gold."
+        "b": "Gerda's tears free Kay. Tiny Tim softens Scrooge. Sonia brings Raskolnikov to repent. Little Eppie arrives at Silas Marner's fireside, and he first mistakes her golden hair for his stolen gold.",
+        "w": [
+         {
+          "t": "Grieving widower Carl Fredricksen shuts himself off from the world until Russell, an eager young scout, draws him back into caring for others.",
+          "label": "Up (2009)"
+         }
+        ]
        },
        {
         "t": "The spell can come from outside or within",
@@ -315,12 +429,32 @@
         "t": "The Dark Father and the Dark Mother",
         "l": "The tyrant uses power without love, and the witch hides her drive to control behind a show of care.",
         "b": "The Dark Father is the bully or tyrant: Minos, Squeers, the giant. The Dark Mother is the wicked stepmother or witch who offers gingerbread and wants to devour. She works by guile and seduction, appealing to the hero's appetites to keep him weak and dependent.",
-        "e": "Cinderella's stepmother takes the place of her dead, loving mother and keeps her in the ashes."
+        "e": "Cinderella's stepmother takes the place of her dead, loving mother and keeps her in the ashes.",
+        "w": [
+         {
+          "t": "Mother Gothel keeps Rapunzel locked in a tower, using a show of loving concern (\"Mother knows best\") to cover her need for the girl's magic hair.",
+          "label": "Tangled (2010)"
+         },
+         {
+          "t": "Nurse Ratched controls her psychiatric ward through calm, caring routine that crushes every patient's will.",
+          "label": "One Flew Over the Cuckoo's Nest (1975 film)"
+         }
+        ]
        },
        {
         "t": "Dark rivals, false lovers and the Tempter",
         "l": "Rivals compete for the same goal, false partners offer a counterfeit union, and the Tempter is the darkest of all.",
-        "b": "The Dark Rival is the hero's shadow-twin, like Moriarty to Holmes or Uriah Heep to Copperfield. The Dark Other Half is a seducer or temptress. The **Tempter**, such as Mephistopheles or Iago, pretends to serve the hero's interests while working to destroy him: egotism disguised as its opposite."
+        "b": "The Dark Rival is the hero's shadow-twin, like Moriarty to Holmes or Uriah Heep to Copperfield. The Dark Other Half is a seducer or temptress. The **Tempter**, such as Mephistopheles or Iago, pretends to serve the hero's interests while working to destroy him: egotism disguised as its opposite.",
+        "w": [
+         {
+          "t": "Prince Hans woos Anna into a sudden engagement, then reveals he only wanted Arendelle's throne. He is a textbook false lover.",
+          "label": "Frozen (2013)"
+         },
+         {
+          "t": "Gaston competes with the Beast for Belle and leads a mob against him, a dark rival chasing the same goal for vanity.",
+          "label": "Beauty and the Beast (1991)"
+         }
+        ]
        },
        {
         "t": "Slaying the dark father makes a light father",
@@ -371,13 +505,29 @@
        {
         "t": "The Wise Old Man and the Anima",
         "l": "A wise older man and a radiant woman stand for fully realised masculine and feminine, guiding the hero toward wholeness.",
-        "b": "Merlin, Gandalf, Prospero and Obi-Wan Kenobi see past appearances. Athene, Galadriel and Beatrice are the **anima**, Jung's term for the feminine soul-figure in a man's mind. A heroine's equivalent is the **animus**, the masculine figure who brings her to life, like Mr Rochester or Mr Knightley."
+        "b": "Merlin, Gandalf, Prospero and Obi-Wan Kenobi see past appearances. Athene, Galadriel and Beatrice are the **anima**, Jung's term for the feminine soul-figure in a man's mind. A heroine's equivalent is the **animus**, the masculine figure who brings her to life, like Mr Rochester or Mr Knightley.",
+        "w": [
+         {
+          "t": "Obi-Wan Kenobi introduces Luke to the Force and guides him even after death, while Princess Leia draws him into the larger cause.",
+          "label": "Star Wars (1977)"
+         },
+         {
+          "t": "Dumbledore guides Harry from the background across seven books but leaves him to face Voldemort himself.",
+          "label": "Harry Potter series (1997 to 2007)"
+         }
+        ]
        },
        {
         "t": "Helpful animals and tricksters",
         "l": "Magic animals and mischievous tricksters carry powers the hero has not yet made his own.",
         "b": "Dick Whittington's cat and Aladdin's genies stand for instinctive gifts the young hero relies on before he understands himself. They fade once he has absorbed them. The **Trickster**, like Puck or Ariel, jolts characters out of narrow awareness into wider sight.",
-        "e": "Lear's Fool sees the truth more clearly than anyone, and vanishes from the play just as Lear begins to see for himself."
+        "e": "Lear's Fool sees the truth more clearly than anyone, and vanishes from the play just as Lear begins to see for himself.",
+        "w": [
+         {
+          "t": "Jiminy Cricket is appointed Pinocchio's conscience, carrying the moral sense the puppet must develop before he can become a real boy.",
+          "label": "Pinocchio (1940)"
+         }
+        ]
        },
        {
         "t": "Every light figure is a face of the Self",
@@ -476,7 +626,17 @@
        {
         "t": "Pseudo-endings fake a resolution",
         "l": "Without a real climax, stories end in a sudden violent shock, a circle back to the start, or a hero heading nowhere.",
-        "b": "Proust's vast novel loops back to its own beginning, the self-portrait of a man who never grew up. Gatsby is shot in his pool. Camus's Outsider calmly kills a man and is admired for his detachment. These endings look like conclusions but resolve nothing."
+        "b": "Proust's vast novel loops back to its own beginning, the self-portrait of a man who never grew up. Gatsby is shot in his pool. Camus's Outsider calmly kills a man and is admired for his detachment. These endings look like conclusions but resolve nothing.",
+        "w": [
+         {
+          "t": "The final episode cuts abruptly to black in the middle of a family dinner, leaving Tony Soprano's fate unresolved.",
+          "label": "The Sopranos finale (2007)"
+         },
+         {
+          "t": "The two bikers are suddenly shot dead on the road by a passing truck driver, ending the film with a shock rather than a resolution.",
+          "label": "Easy Rider (1969)"
+         }
+        ]
        },
        {
         "t": "Godot is the Self that never arrives",
@@ -501,7 +661,13 @@
        {
         "t": "Each shock must top the last",
         "l": "Because sensation cannot resolve, fantasy must keep raising the dose, like a drug.",
-        "b": "The once-scandalous Fanny Hill and de Sade's Justine already show the pattern: build-up, shock, then nowhere further to go. Each new film or play of the 1960s and 1970s had to go one step further in nudity or gore."
+        "b": "The once-scandalous Fanny Hill and de Sade's Justine already show the pattern: build-up, shock, then nowhere further to go. Each new film or play of the 1960s and 1970s had to go one step further in nudity or gore.",
+        "w": [
+         {
+          "t": "The horror series became known for ever more elaborate and gruesome death traps with each sequel, as each film tried to outdo the gore of the last.",
+          "label": "Saw film series (2004 onward)"
+         }
+        ]
        },
        {
         "t": "Promised freedom shrinks to a prison of clichés",
@@ -517,13 +683,25 @@
       "t": "Rebellion against the One ends in surrender",
       "l": "A rare plot shows a lone hero rebelling against an all-powerful ruling force, until he is crushed into submission.",
       "b": "In the Book of Job, the power is God and entirely light. Job's self-righteousness is broken, he finally sees his place in a vast creation, and he is blessed. In Brave New World and Nineteen Eighty-Four, the power is a totalitarian state, a **dark Self**: a collective ego posing as wholeness. Winston Smith betrays Julia and ends up loving Big Brother. Booker notes that real people inside such regimes eventually did bring them down.",
-      "e": "Winston, faced with the rats in Room 101, shouts that they should do it to Julia instead."
+      "e": "Winston, faced with the rats in Room 101, shouts that they should do it to Julia instead.",
+      "w": [
+       {
+        "t": "Clerk Sam Lowry rebels against an all-controlling bureaucratic state and ends up strapped in a torture chair, escaping only into madness.",
+        "label": "Brazil (1985)"
+       }
+      ]
      },
      {
       "t": "Detective stories pin guilt on someone else",
       "l": "The modern Mystery plot shows a detached genius solving a crime, always committed by somebody other than the hero.",
       "b": "The detective story is new, from Hoffmann and Poe to Conan Doyle and Agatha Christie. The detective stands outside the drama, which is usually another plot in disguise. He shows off the mind's ordering power, and the guilty one is always someone else. That is why these puzzles feel flat once solved. The rare exception is The Mousetrap, where the detective is the killer.",
-      "e": "Holmes kills the deadly snake in The Speckled Band, saves the young heiress, then goes back to Baker Street unchanged."
+      "e": "Holmes kills the deadly snake in The Speckled Band, saves the young heiress, then goes back to Baker Street unchanged.",
+      "w": [
+       {
+        "t": "Lieutenant Columbo exposes a different murderer every episode and walks away the same rumpled, unchanged man.",
+        "label": "Columbo (1971 onward)"
+       }
+      ]
      },
      {
       "t": "The hidden test is facing our own darkness",
@@ -580,7 +758,13 @@
      {
       "t": "Lopsided minds get caught by weak functions",
       "l": "People rely on some kinds of awareness more than others, and are tripped up by the parts they neglect.",
-      "b": "Jung named four functions: sensation, thinking, feeling and intuition. The first two are masculine, the last two feminine. A brilliant thinker without feeling becomes the dry pedant, and a feeling type without discipline becomes chaotic. In men a dominant negative anima makes them weak and petulant. In women a dominant negative animus makes them combative."
+      "b": "Jung named four functions: sensation, thinking, feeling and intuition. The first two are masculine, the last two feminine. A brilliant thinker without feeling becomes the dry pedant, and a feeling type without discipline becomes chaotic. In men a dominant negative anima makes them weak and petulant. In women a dominant negative animus makes them combative.",
+      "w": [
+       {
+        "t": "The popular personality questionnaire is built on Jung's idea that each person leans on some mental functions, such as thinking or feeling, and neglects others.",
+        "label": "Myers-Briggs Type Indicator (1940s)"
+       }
+      ]
      },
      {
       "t": "Plots trace the two halves of life",
@@ -605,7 +789,17 @@
       "t": "History replays the tragic fantasy cycle",
       "l": "Ego-driven ventures in real life follow the same five stages as tragedy, from euphoric dream to collapse.",
       "b": "Many famous tragedies were based on real events because real fantasies unfold the same way. Nixon's Watergate cover-up, failed rebellions, the French, English and Russian revolutions (each ending in terror and a tyrant) and Hitler's career from 1933 to the Berlin bunker all run Anticipation, Dream, Frustration, Nightmare, Destruction.",
-      "e": "Napoleon's dream peaks between 1805 and 1812, turns to frustration in the snows of Russia, and ends in exile on St Helena."
+      "e": "Napoleon's dream peaks between 1805 and 1812, turns to frustration in the snows of Russia, and ends in exile on St Helena.",
+      "w": [
+       {
+        "t": "Investors poured money into internet start-ups in a euphoric boom, then the Nasdaq peaked in March 2000 and crashed, wiping out many of the companies.",
+        "label": "Dot-com bubble (1995 to 2001)"
+       },
+       {
+        "t": "Enron was celebrated as America's most innovative company, but hidden losses caught up with it and it collapsed into bankruptcy in 2001.",
+        "label": "Enron collapse (2001)"
+       }
+      ]
      },
      {
       "t": "Politics splits above and below the line",
@@ -619,14 +813,26 @@
        {
         "t": "We hunt outer monsters and outer goals",
         "l": "People climb Everest, chase celebrity, or cast whole nations as monsters, living out inner patterns in the outside world.",
-        "b": "Each side in a conflict tends to see the other as the monster: to Israelites Goliath was a monster and Samson a hero, and the Philistines would have seen it the other way round. After 9/11, the West saw bin Laden in his cave as a monster while much of the world saw America the same way. Rags to Riches celebrity often ends in drink, drugs and disillusion."
+        "b": "Each side in a conflict tends to see the other as the monster: to Israelites Goliath was a monster and Samson a hero, and the Philistines would have seen it the other way round. After 9/11, the West saw bin Laden in his cave as a monster while much of the world saw America the same way. Rags to Riches celebrity often ends in drink, drugs and disillusion.",
+        "w": [
+         {
+          "t": "President George W. Bush named Iraq, Iran and North Korea an \"axis of evil,\" casting whole nations as the monster to be overcome.",
+          "label": "State of the Union address (2002)"
+         }
+        ]
        },
        {
         "t": "The persona hides us and the crowd is blind",
         "l": "We wear a social mask over our egotism, and every group develops a ruling view that cannot see its own blind spots.",
         "b": "Comedy shows both sides at once: the self-deluding mask and what everyone else sees, as with Basil Fawlty or Jim Hacker in Yes, Minister. One egotist can blight a whole office or family. Every group's **ruling consciousness** shares unquestioned assumptions, like the flat earth that Galileo was forced to deny.",
         "q": "the majority is always wrong",
-        "p": "section 80"
+        "p": "section 80",
+        "w": [
+         {
+          "t": "Psychologist Irving Janis used the Kennedy team's failed invasion of Cuba as a key case of groupthink, where a tight group silenced its own doubts.",
+          "label": "Bay of Pigs invasion (1961)"
+         }
+        ]
        },
        {
         "t": "The patterns belong inside, not outside",
@@ -649,7 +855,13 @@
        {
         "t": "Many gods gave way to the One",
         "l": "Around 700 to 500 BC, China, India, Persia and Greece all began to see a single unity behind everything.",
-        "b": "Lao Tzu's Tao balances yin and yang. The Upanishads teach that the individual soul must merge with the world soul by escaping illusion. Heraclitus saw all things emerging from the One. The Jews held a single God early, but as their tribal god and with a strongly masculine stamp."
+        "b": "Lao Tzu's Tao balances yin and yang. The Upanishads teach that the individual soul must merge with the world soul by escaping illusion. Heraclitus saw all things emerging from the One. The Jews held a single God early, but as their tribal god and with a strongly masculine stamp.",
+        "w": [
+         {
+          "t": "Philosopher Karl Jaspers named this period the Axial Age, pointing to the Buddha, Confucius, Zoroastrian thought and the Greek philosophers arising at much the same time.",
+          "label": "Jaspers, The Origin and Goal of History (1949)"
+         }
+        ]
        },
        {
         "t": "Jesus as a picture of the whole Self",
@@ -672,7 +884,17 @@
        {
         "t": "Loki's gifts always carry a price",
         "l": "Each advance of technical consciousness has brought new comforts and new shadows, up to weapons that could end all life.",
-        "b": "Loki stands for ego-consciousness: endlessly inventive, strangely amoral. The industrial age, nuclear power and the despoiling of nature are his modern works. The photograph of the Earth rising over the Moon became a symbol of the Self that humanity now threatens."
+        "b": "Loki stands for ego-consciousness: endlessly inventive, strangely amoral. The industrial age, nuclear power and the despoiling of nature are his modern works. The photograph of the Earth rising over the Moon became a symbol of the Self that humanity now threatens.",
+        "w": [
+         {
+          "t": "Watching the first atomic test, J. Robert Oppenheimer later said, he recalled a line from the Bhagavad Gita: \"Now I am become Death, the destroyer of worlds.\"",
+          "label": "Trinity test (1945)"
+         },
+         {
+          "t": "Chemist Thomas Midgley gave the world leaded petrol and CFC refrigerants, both hailed as advances and both later found to do serious harm.",
+          "label": "Thomas Midgley's inventions (1920s)"
+         }
+        ]
        },
        {
         "t": "Modern eras swing between ego and Self",
@@ -688,7 +910,13 @@
         "t": "The old stories still strike the chord",
         "l": "Despite everything, the most loved stories of our time are still shaped by the ancient patterns.",
         "k": "join",
-        "b": "Loki's double-edged gifts, the swinging eras and an infantilised culture have not erased the archetypes. Harry Potter, computer games of dragons and princesses, and The Simpsons with its foolish father and wise mother all follow them. Peter Jackson's Lord of the Rings films drew vast audiences with Frodo destroying the ring of ego and Aragorn returning to claim his kingdom."
+        "b": "Loki's double-edged gifts, the swinging eras and an infantilised culture have not erased the archetypes. Harry Potter, computer games of dragons and princesses, and The Simpsons with its foolish father and wise mother all follow them. Peter Jackson's Lord of the Rings films drew vast audiences with Frodo destroying the ring of ego and Aragorn returning to claim his kingdom.",
+        "w": [
+         {
+          "t": "George Lucas has said he shaped Star Wars using Joseph Campbell's study of the hero myth, and it became one of the most loved stories of its era.",
+          "label": "Star Wars and Joseph Campbell (1977)"
+         }
+        ]
        }
       ]
      },
@@ -709,7 +937,13 @@
      {
       "t": "The ego sees only shadows on the wall",
       "l": "Like Plato's prisoners in the cave, the limited mind takes shadows for reality and mocks anyone who has seen the sun.",
-      "b": "In Plato's parable, one prisoner climbs out, sees the real world in sunlight, and returns to be laughed at. Jumping Mouse is laughed at by the other mice in the same way. The ego cannot easily grasp what lies beyond it, which is why the meaning of stories hides in plain sight."
+      "b": "In Plato's parable, one prisoner climbs out, sees the real world in sunlight, and returns to be laughed at. Jumping Mouse is laughed at by the other mice in the same way. The ego cannot easily grasp what lies beyond it, which is why the meaning of stories hides in plain sight.",
+      "w": [
+       {
+        "t": "Neo learns that the world he has always known is a computer simulation, and many who are still inside it resist being freed. The film is widely read as a retelling of Plato's cave.",
+        "label": "The Matrix (1999)"
+       }
+      ]
      },
      {
       "t": "The light needs the dark to show itself",

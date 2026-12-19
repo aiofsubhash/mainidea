@@ -39,7 +39,17 @@
       "b": "Mendeleev's periodic table, which predicted missing elements, is famous because theory-first discovery is so rare.\n\nDeep learning shows the usual pattern:\n- **Batch Normalization** made training up to 14 times faster. Its authors explained it with a theory (\"covariate shift\") that later turned out to be incomplete. The fuller explanation came years later.\n- **ULMFiT** introduced techniques like discriminative learning rates that came from intuition and experiment, with no theory beforehand.\n- **Geoffrey Hinton** drew ideas from physics, optimization and biology, but always pushed forward by experimenting.",
       "q": "Overwhelmingly, theory follows practice.",
       "p": 15,
-      "e": "Ian Goodfellow heard friends puzzle over how to make computers generate images. He went home, coded his idea overnight, and by morning generative adversarial networks worked."
+      "e": "Ian Goodfellow heard friends puzzle over how to make computers generate images. He went home, coded his idea overnight, and by morning generative adversarial networks worked.",
+      "w": [
+       {
+        "t": "Batch normalization was introduced in 2015 with the explanation that it reduced \"internal covariate shift.\" The technique worked at once, but a 2018 MIT paper argued that this explanation was largely wrong and proposed a different reason. Practice ran well ahead of the theory.",
+        "label": "Batch normalization (2015)"
+       },
+       {
+        "t": "Steam engines were pumping water out of mines for about a century before Sadi Carnot's 1824 analysis began the science of thermodynamics that explained how they worked.",
+        "label": "Newcomen engine and Carnot (1712, 1824)"
+       }
+      ]
      },
      {
       "t": "Theory without a target is a random walk",
@@ -66,7 +76,13 @@
       "l": "Like blacksmithing, a craft lives in the know-how of people who do it, not in the textbook science behind it.",
       "b": "Imagine blacksmiths acting the way deep learning culture sometimes does: treating metallurgy as a badge of honor and looking down on anyone weaker at it. Knowing how metals behave does little for you when someone hands you a hammer. What matters is the know-how a senior colleague could pass on in a day: which tool to use, what to watch for, how to grip.\n\nMetallurgy may help you reach the artisan level, but only when combined with lots of practice.",
       "q": "What makes you a good blacksmith are all the things a more senior colleague could explain to you in the course of a day.",
-      "p": 53
+      "p": 53,
+      "w": [
+       {
+        "t": "Modern medical residency, set up by William Halsted at Johns Hopkins, trains doctors mainly by having them treat patients under experienced surgeons rather than through more lectures.",
+        "label": "Johns Hopkins surgical residency (1890s)"
+       }
+      ]
      },
      {
       "t": "Spend most of your time doing",
@@ -99,17 +115,39 @@
        {
         "t": "Learn your editor as seriously as code",
         "l": "Moving quickly through code in a good editor is an essential skill that most courses never teach.",
-        "b": "Any major editor works: vim, emacs, VS Code, Sublime and so on. If you can't decide, pick VS Code. You can switch later, and almost every developer does. What every good developer agrees on is that learning your editor well is worth real effort."
+        "b": "Any major editor works: vim, emacs, VS Code, Sublime and so on. If you can't decide, pick VS Code. You can switch later, and almost every developer does. What every good developer agrees on is that learning your editor well is worth real effort.",
+        "w": [
+         {
+          "t": "Vim ships with vimtutor, a hands-on lesson inside the editor itself. It exists because fluent editing is a skill you have to practice on purpose.",
+          "label": "vimtutor"
+         },
+         {
+          "t": "MIT created a whole course on editors, the shell and Git because students were rarely taught these tools. Its name says it is the semester everyone skips.",
+          "label": "MIT Missing Semester (2020)"
+         }
+        ]
        },
        {
         "t": "Version control lets you travel in time",
         "l": "Git saves every version of your work, so you can go back or try new directions without fear of losing anything.",
-        "b": "Code is written in small steps, often by several people, and it is expensive to produce. Git turns a folder into a repository that can return to earlier states or branch into alternate timelines. GitHub adds sharing, collaboration and an off-site backup. Git's commands are awkward, and GitHub's own command line tool is gentler to learn."
+        "b": "Code is written in small steps, often by several people, and it is expensive to produce. Git turns a folder into a repository that can return to earlier states or branch into alternate timelines. GitHub adds sharing, collaboration and an off-site backup. Git's commands are awkward, and GitHub's own command line tool is gentler to learn.",
+        "w": [
+         {
+          "t": "Linus Torvalds wrote Git in 2005 to manage Linux kernel development. Its bisect command searches through past commits to find the exact change that introduced a bug.",
+          "label": "Git and git bisect (2005)"
+         }
+        ]
        },
        {
         "t": "Learn to drive the computer itself",
         "l": "You need to work the command line, the file system and remote cloud machines, which is the hardest leg because few resources teach it.",
-        "b": "For deep learning this includes starting a cloud virtual machine, connecting to it over ssh, moving data around, and eventually setting up a home machine. Start small by learning to move around the file system, then add commands over time. MIT's \"Missing Semester of Your CS Education\" is the standout resource."
+        "b": "For deep learning this includes starting a cloud virtual machine, connecting to it over ssh, moving data around, and eventually setting up a home machine. Start small by learning to move around the file system, then add commands over time. MIT's \"Missing Semester of Your CS Education\" is the standout resource.",
+        "w": [
+         {
+          "t": "MIT's Missing Semester gives full lectures to the shell, scripting, data wrangling and working on remote machines over SSH. It is one of the few free courses that teach exactly this leg.",
+          "label": "MIT Missing Semester (2020)"
+         }
+        ]
        },
        {
         "t": "A sturdy table, not one polished leg",
@@ -133,7 +171,13 @@
       "l": "The two practices that reliably turn beginners into great developers are reading other people's code and building your own small projects.",
       "b": "Videos, MOOCs and textbooks are side dishes, not the main course.\n\n- **Read:** small, well-maintained GitHub repositories, ideally 100 to 200 lines and certainly under 1000. At first it feels like drinking from a firehose, but within weeks it starts to make sense.\n- **Write:** mini-projects that take a few hours to a few weeks. Many impressive projects began as a few lines exploring an idea.\n\nThe quality of what you produce along the way doesn't matter, as long as you keep reading and writing.",
       "q": "The key to becoming a great developer is reading and writing a lot of code.",
-      "p": 29
+      "p": 29,
+      "w": [
+       {
+        "t": "Andrej Karpathy's minGPT and nanoGPT are deliberately small, readable GPT implementations. Many learners have studied them line by line to see how a real transformer is built.",
+        "label": "minGPT and nanoGPT (2020, 2022)"
+       }
+      ]
      },
      {
       "t": "The fast.ai loop removes the training wheels",
@@ -148,7 +192,17 @@
        {
         "t": "Rebuild it from a blank notebook",
         "l": "Recreate the training pipeline yourself, looking back at the original as little as you can.",
-        "b": "It's an open-book exercise. Peeking at the lecture is allowed but should be rare. Searching online and reading documentation are encouraged, because that is what programming on your own really feels like."
+        "b": "It's an open-book exercise. Peeking at the lecture is allowed but should be rare. Searching online and reading documentation are encouraged, because that is what programming on your own really feels like.",
+        "w": [
+         {
+          "t": "In his Neural Networks: Zero to Hero videos, Karpathy starts from an empty file and builds micrograd, a tiny autograd engine, to show that you understand backpropagation once you can rebuild it yourself.",
+          "label": "Karpathy, Zero to Hero (2022)"
+         },
+         {
+          "t": "Benjamin Franklin describes in his autobiography how he taught himself to write. He took notes on Spectator essays, set the originals aside, rewrote them from his notes, and then compared his versions with the originals.",
+          "label": "Franklin's Spectator exercise"
+         }
+        ]
        },
        {
         "t": "Carry the technique to new data",
@@ -192,7 +246,17 @@
       "l": "The real question in machine learning is whether a model trained on some data will work on data it hasn't seen, and how much to trust it.",
       "b": "Being able to answer this makes you competent. Understanding how the answer is reached makes you great. Getting it slightly wrong can have tragic consequences once a model is used in the real world.\n\nHe points to Rachel Thomas's post on building a good validation set (data held back to test the model) as the best place to start.",
       "q": "At the core of all machine learning lies the ability to generalize to unseen data.",
-      "p": 37
+      "p": 37,
+      "w": [
+       {
+        "t": "Google Flu Trends predicted flu levels from search queries. In the 2012 to 2013 season it badly overestimated flu, as a 2014 paper in Science documented, because the patterns it learned stopped holding.",
+        "label": "Google Flu Trends (2008 to 2015)"
+       },
+       {
+        "t": "Zillow closed its home-buying business in 2021 after its price forecasts failed in a shifting market, and the company took large losses.",
+        "label": "Zillow Offers shutdown (2021)"
+       }
+      ]
      },
      {
       "t": "Grow a solution like a plant",
@@ -202,20 +266,46 @@
        {
         "t": "A good validation split is the soil",
         "l": "Dividing data properly into training, validation and test sets is the first condition for a healthy project.",
-        "b": "The split has to mirror how the model will meet new data. Sometimes a random split is fine. Sometimes it must keep class proportions (stratified), and sometimes it must split by time.\n\nOn Kaggle, the aim is for your local scores to move in the same direction as the public leaderboard. To check, train at least two models and confirm the better one wins in both places. If they disagree, revisit the split."
+        "b": "The split has to mirror how the model will meet new data. Sometimes a random split is fine. Sometimes it must keep class proportions (stratified), and sometimes it must split by time.\n\nOn Kaggle, the aim is for your local scores to move in the same direction as the public leaderboard. To check, train at least two models and confirm the better one wins in both places. If they disagree, revisit the split.",
+        "w": [
+         {
+          "t": "In 2015 Baidu was banned from the ImageNet challenge for submitting to the test server far more often than the rules allowed. Doing so effectively tuned its models on held-out test data.",
+          "label": "Baidu ImageNet disqualification (2015)"
+         },
+         {
+          "t": "The Netflix Prize kept a hidden test set apart from the public leaderboard's quiz set. That way the winner was judged on data no team could have tuned against.",
+          "label": "Netflix Prize (2006 to 2009)"
+         }
+        ]
        },
        {
         "t": "Plant the simplest baseline",
         "l": "Start with the simplest thing that beats a dumb guess, so you learn what's possible and can catch bugs early.",
         "b": "A baseline shows what results to expect and teaches you about the problem. It also forces you to write the plumbing for loading data, labeling it and evaluating. Because the model is so simple, you know roughly what the answer should be, so a strange result points to a bug or a misunderstanding while there is still little code to search through.",
-        "e": "To predict car prices, split cars into those built before and after 2010 and predict each group's average price."
+        "e": "To predict car prices, split cars into those built before and after 2010 and predict each group's average price.",
+        "w": [
+         {
+          "t": "The Netflix Prize defined success as beating Netflix's existing Cinematch system by 10 percent. A known baseline made every team's progress measurable.",
+          "label": "Netflix Prize vs Cinematch (2006)"
+         },
+         {
+          "t": "scikit-learn includes DummyClassifier and DummyRegressor, which predict things like the most frequent class or the mean. Their purpose is to give you a trivial score to beat.",
+          "label": "scikit-learn Dummy estimators"
+         }
+        ]
        },
        {
         "t": "Grow in small, checked steps",
         "l": "Change one part at a time and rerun everything, moving from simple models toward complex ones.",
         "b": "If performance suddenly drops, the problem is in the few lines you just wrote. Early on, try different architectures and write diagnostic code rather than fiddling with hyperparameters. Try a random forest or a small fully connected network before a state-of-the-art model.\n\nBuild complex models in pieces. Attach the loss to a simple model first, then check that a batch of data passes through new layers with the right output shape and not all zeros.",
         "q": "The idea is to always move in small increments, using simpler models as a stepping stone to more complex ones.",
-        "p": 40
+        "p": 40,
+        "w": [
+         {
+          "t": "Karpathy's essay \"A Recipe for Training Neural Networks\" advises starting with a simple model, overfitting a single batch, and adding complexity one verified piece at a time.",
+          "label": "Karpathy's training recipe (2019)"
+         }
+        ]
        },
        {
         "t": "Iterate on a small slice of data",
@@ -227,7 +317,13 @@
         "l": "Pushing into the unknown is creative work, and your mind keeps solving the problem while you walk, cook or rest.",
         "b": "With experience you can reach a decent solution fast. Real insight, though, needs time spread across days, fed by reading about the problem. Beyond a certain point it can't be sped up.",
         "q": "Just like learning, it cannot be crammed.",
-        "p": 41
+        "p": 41,
+        "w": [
+         {
+          "t": "Henri Poincaré wrote in Science and Method about stepping onto a bus during an excursion and suddenly seeing the solution to a problem on Fuchsian functions. He had put the problem aside and was not thinking about it.",
+          "label": "Poincaré's bus insight (1908 account)"
+         }
+        ]
        },
        {
         "t": "Paranoid in the short run, sane in the long run",
@@ -261,7 +357,13 @@
        {
         "t": "Skim papers and blogs for the essence",
         "l": "Read research papers for their core idea and whether it could help, not to understand every paragraph.",
-        "b": "This skill comes from scanning many papers. If one is too hard, read related papers first and come back later, or ask about it on the forum. Blog posts are often a better entry point, and the best ones are as accurate as papers."
+        "b": "This skill comes from scanning many papers. If one is too hard, read related papers first and come back later, or ask about it on the forum. Blog posts are often a better entry point, and the best ones are as accurate as papers.",
+        "w": [
+         {
+          "t": "S. Keshav's short guide \"How to Read a Paper\" recommends a quick first pass over the title, abstract, headings and conclusions to judge whether a paper deserves a deeper read.",
+          "label": "Keshav, How to Read a Paper (2007)"
+         }
+        ]
        },
        {
         "t": "Explore widely before fine-tuning",
@@ -272,7 +374,13 @@
        {
         "t": "Combine models whose errors differ",
         "l": "Ensembling and cross-validation blend many models so their separate mistakes cancel out.",
-        "b": "If model A makes different errors from model B, averaging them fixes some of those errors, so diverse models help most. Cross-validation trains several models, each holding back a different slice of data, and combines them. It's hard to imagine a winning Kaggle entry without both."
+        "b": "If model A makes different errors from model B, averaging them fixes some of those errors, so diverse models help most. Cross-validation trains several models, each holding back a different slice of data, and combines them. It's hard to imagine a winning Kaggle entry without both.",
+        "w": [
+         {
+          "t": "The Netflix Prize was won by BellKor's Pragmatic Chaos, a merger of several teams that blended hundreds of different models. Their errors partly canceled out.",
+          "label": "Netflix Prize winners (2009)"
+         }
+        ]
        },
        {
         "t": "The guaranteed prize is what you learn",
@@ -293,30 +401,60 @@
         "l": "Don't spend your time researching hardware: use the cloud until you're sure, then buy the GPU with the most memory you can afford.",
         "b": "Every hour spent comparing parts to gain 2% speed or save $20 is an hour not spent on a lecture or experiment. If you are unsure deep learning is for you, use free cloud credits, Colab or Kaggle notebooks. These also teach useful skills like connecting to remote machines. If you are committed, a home machine is cheapest. A previous-generation GPU is fine.\n\nAfter a few projects you'll know what you need from watching your own resource usage.",
         "q": "It really doesn't matter what hardware you have. What matters is how you use it.",
-        "p": 49
+        "p": 49,
+        "w": [
+         {
+          "t": "Google Colab gives free GPU access in the browser, so beginners can train real models before spending anything on hardware.",
+          "label": "Google Colab"
+         }
+        ]
        },
        {
         "t": "Learn to keep the hardware busy",
         "l": "The skill worth having is finding bottlenecks so your GPU stays close to fully used.",
         "b": "Ask the useful questions. Are you rereading data from disk that could sit in memory? Reading in order or jumping around? Preprocessing once, or again for every example? Where is training waiting?",
-        "e": "A flashy car doesn't make you a good driver, and you needn't be a mechanic, but a good driver can push any car to its limits."
+        "e": "A flashy car doesn't make you a good driver, and you needn't be a mechanic, but a good driver can push any car to its limits.",
+        "w": [
+         {
+          "t": "PyTorch's DataLoader has a num_workers setting that loads data in parallel. Watching GPU utilization in nvidia-smi often shows the GPU sitting idle until data loading is sped up this way.",
+          "label": "PyTorch DataLoader and nvidia-smi"
+         }
+        ]
        },
        {
         "t": "Debug where the error happened",
         "l": "Jupyter notebooks can drop you straight to the line that failed, so you can inspect values and try fixes on the spot.",
-        "b": "Machine learning bugs are hard to diagnose. Jumping into the moment of failure to look at variables and test changes makes debugging much less painful."
+        "b": "Machine learning bugs are hard to diagnose. Jumping into the moment of failure to look at variables and test changes makes debugging much less painful.",
+        "w": [
+         {
+          "t": "Python's built-in breakpoint() function, added in Python 3.7, and pdb's post-mortem mode let you stop at a failing line and inspect variables right there.",
+          "label": "Python breakpoint() and pdb"
+         }
+        ]
        },
        {
         "t": "Time your code",
         "l": "Measuring how long code takes reveals surprising slowdowns, which matter when you process millions of examples.",
         "b": "In Jupyter, the %%timeit command makes this a habit. It matters most when building datasets and data loaders, because slow loading starves the GPU.",
-        "e": "Switching one operation from pandas to numpy made it nearly 2000 times faster."
+        "e": "Switching one operation from pandas to numpy made it nearly 2000 times faster.",
+        "w": [
+         {
+          "t": "IPython's %timeit magic runs a snippet many times and reports its typical runtime, which makes it easy to compare two ways of writing the same operation.",
+          "label": "IPython %timeit"
+         }
+        ]
        },
        {
         "t": "Push whatever you have to its limits",
         "l": "Skill with ordinary tools beats ownership of expensive ones.",
         "k": "join",
-        "b": "Choosing hardware sensibly saves time. Keeping it busy saves more. Fast debugging and timing remove the hidden costs that slow every experiment. The result is more experiments per day, which is what actually improves your work."
+        "b": "Choosing hardware sensibly saves time. Keeping it busy saves more. Fast debugging and timing remove the hidden costs that slow every experiment. The result is more experiments per day, which is what actually improves your work.",
+        "w": [
+         {
+          "t": "In Stanford's DAWNBench competition, a fast.ai team that included students posted top training-speed results on ImageNet and CIFAR-10. They used rented cloud machines and careful engineering, not exclusive hardware.",
+          "label": "fast.ai at DAWNBench (2018)"
+         }
+        ]
        }
       ]
      },
@@ -339,14 +477,26 @@
       "b": "Before writing hard code you load a lot into your head: what functions do, how tests fit together, a useful framework from a blog post. A quick text or a sports headline throws part of it away. Developers call this \"context switching\".\n\nThe best remedy is long, uninterrupted sessions, often called deep work. A session lasts one to two and a half hours. One a day brings fast progress, and two is likely the human maximum.",
       "q": "The moment you consider something other than your main activity, your mind switches contexts.",
       "p": 26,
-      "e": "Put the phone away and move the browser to another workspace for one session, and see how much more you get done."
+      "e": "Put the phone away and move the browser to another workspace for one session, and see how much more you get done.",
+      "w": [
+       {
+        "t": "Sophie Leroy's 2009 study introduced the term \"attention residue.\" She found that after people switch tasks, part of their attention stays on the old task and hurts performance on the new one.",
+        "label": "Leroy, attention residue (2009)"
+       }
+      ]
      },
      {
       "t": "Remove friction to move toward flow",
       "l": "Flow is total immersion in the work, and you get closer to it by cutting out small obstacles between what you intend and what happens.",
       "b": "This is why programmers learn editors they can use without touching the mouse, since reaching for it adds a delay. Planning ahead, using tiny toy datasets and knowing your tools also help.\n\nThe encouraging part is that flow is a scale, not a switch. Any small improvement to your process counts.",
       "q": "We are never fully in a state of flow, and, conversely, we are never completely not in it.",
-      "p": 31
+      "p": 31,
+      "w": [
+       {
+        "t": "Distraction-free writing apps such as iA Writer, and its Focus Mode, strip away menus and dim everything except the current sentence, so less stands between intention and work.",
+        "label": "iA Writer Focus Mode"
+       }
+      ]
      },
      {
       "t": "Social media is built to take your attention",
@@ -358,12 +508,28 @@
         "l": "Platforms use huge amounts of data and clever algorithms to show you whatever grabs you emotionally, whether or not it's good for you.",
         "b": "More time on the platform means more ads and more money for the company. Many of the mechanisms target psychological blind spots and borrow from slot machine design.",
         "q": "When we use social media, we are effectively pitting ourselves against supercomputers with unlimited access to data and we wage our well-being in the process.",
-        "p": 58
+        "p": 58,
+        "w": [
+         {
+          "t": "In 2021, Frances Haugen, a former Facebook employee, gave internal documents to journalists and testified to the US Senate. The documents showed the company knew its engagement-ranked feeds could amplify divisive content.",
+          "label": "Frances Haugen testimony (2021)"
+         }
+        ]
        },
        {
         "t": "Turn off the feed's tricks",
         "l": "Switch to a chronological timeline, kill notifications, and remove the app from your phone.",
-        "b": "With the algorithmic feed he spent 45 minutes or more a day scrolling, entertained and exhausted, learning nothing lasting. With a chronological feed, some days take five minutes. He also prunes whom he follows, keeps no Twitter tabs open while working, and doesn't know his own password, so he can't check on the go.\n\nHe quit Facebook entirely. Its feed is even more aggressive, and it gives you little control over what you see."
+        "b": "With the algorithmic feed he spent 45 minutes or more a day scrolling, entertained and exhausted, learning nothing lasting. With a chronological feed, some days take five minutes. He also prunes whom he follows, keeps no Twitter tabs open while working, and doesn't know his own password, so he can't check on the go.\n\nHe quit Facebook entirely. Its feed is even more aggressive, and it gives you little control over what you see.",
+        "w": [
+         {
+          "t": "In 2022 Instagram added a Following view that shows posts from accounts you follow in chronological order instead of the algorithmic feed.",
+          "label": "Instagram Following feed (2022)"
+         },
+         {
+          "t": "Apple's Screen Time, added in iOS 12, lets you set app limits and see how often notifications pull you back to your phone.",
+          "label": "iOS Screen Time (2018)"
+         }
+        ]
        },
        {
         "t": "Do creative work before you check",
@@ -403,7 +569,13 @@
         "l": "He did yoga every weekday as the first priority, and five minutes counted as success.",
         "b": "Running, swimming and occasional classes once or twice a week did little. What worked was daily practice at home, done before anything else, with no pressure on length. After 16 weeks without missing a day, his back pain was gone and he slept better.",
         "q": "it turns out that if you make it easy for yourself to succeed, you will.",
-        "p": 87
+        "p": 87,
+        "w": [
+         {
+          "t": "Stanford researcher BJ Fogg's Tiny Habits method suggests starting absurdly small, such as flossing a single tooth. Then the habit gets done even on bad days.",
+          "label": "BJ Fogg, Tiny Habits"
+         }
+        ]
        },
        {
         "t": "Eating less often sharpens the mind",
@@ -454,12 +626,24 @@
        {
         "t": "Explaining forces reflection",
         "l": "Writing for others makes you organize your thoughts, and you often discover things you'd otherwise miss.",
-        "b": "Each piece strengthens your personal network of ideas and practices the communication skills that pay off throughout a career."
+        "b": "Each piece strengthens your personal network of ideas and practices the communication skills that pay off throughout a career.",
+        "w": [
+         {
+          "t": "The Pragmatic Programmer popularized rubber duck debugging. Programmers explain their code line by line to a rubber duck and often find the bug in the middle of the explanation.",
+          "label": "Rubber duck debugging (1999)"
+         }
+        ]
        },
        {
         "t": "Readers make you write cleaner code",
         "l": "Code meant to be read by others becomes clearer, and clarity means fewer bugs.",
-        "b": "In deep learning, clean and concise code is a main defense against subtle bugs. Writing with readers in mind improves you almost without effort."
+        "b": "In deep learning, clean and concise code is a main defense against subtle bugs. Writing with readers in mind improves you almost without effort.",
+        "w": [
+         {
+          "t": "Eric Raymond named Linus's Law, \"given enough eyeballs, all bugs are shallow,\" to describe how open source code improves when many people read it.",
+          "label": "Linus's Law (1999)"
+         }
+        ]
        },
        {
         "t": "Helping others is human nature",
@@ -472,7 +656,17 @@
         "t": "Each post weaves a net of credibility",
         "l": "Everything you share sends your credibility outward and brings praise, ideas and opportunities back.",
         "k": "join",
-        "b": "Clear goals, reflection, better code and the pleasure of helping make you more capable. Each public piece also adds to a net that works in both directions. This is personal branding: hard for many to embrace, impossible to deny."
+        "b": "Clear goals, reflection, better code and the pleasure of helping make you more capable. Each public piece also adds to a net that works in both directions. This is personal branding: hard for many to embrace, impossible to deny.",
+        "w": [
+         {
+          "t": "Chris Olah's blog post \"Understanding LSTM Networks\" became a standard reference for anyone learning recurrent networks. It made him widely known in the field.",
+          "label": "Olah, Understanding LSTMs (2015)"
+         },
+         {
+          "t": "Andrej Karpathy's post \"The Unreasonable Effectiveness of Recurrent Neural Networks\" spread widely and showed many newcomers what character-level models could do.",
+          "label": "Karpathy's RNN post (2015)"
+         }
+        ]
        }
       ]
      },
@@ -485,7 +679,13 @@
         "l": "Being new lets you notice what's confusing and explain it in words other newcomers understand.",
         "b": "Some articles can only be written early. Osmulski wrote about the parts of PyTorch that felt unintuitive to him as a newcomer. It deepened his own understanding, and readers found it useful.",
         "q": "Being new to something gives you superpowers.",
-        "p": 63
+        "p": 63,
+        "w": [
+         {
+          "t": "In Elizabeth Newton's 1990 Stanford tapping study, people who tapped out well-known songs greatly overestimated how many listeners would recognize them. This is a classic demonstration of the curse of knowledge.",
+          "label": "Newton's tapping study (1990)"
+         }
+        ]
        },
        {
         "t": "The worst outcome is silence",
@@ -525,7 +725,17 @@
         "l": "A great mentor can be someone world-class who shares through books, courses or threads and never meets you.",
         "b": "Look for someone very good at what you care about who explains it clearly. Balance two needs: someone like you is easier to follow, while someone unlike you widens your ideas.\n\nBusy experts can't answer everyone, which is why many make materials that scale. If you do reach out, be extremely concise, and prefer public channels like forums so others benefit too.",
         "q": "The mentor doesn't need to know you or even be aware that you exist.",
-        "p": 72
+        "p": 72,
+        "w": [
+         {
+          "t": "Andrew Ng's online Machine Learning course reached millions of learners worldwide. Most of them never met him but learned the field from his lectures.",
+          "label": "Andrew Ng's ML course (2011)"
+         },
+         {
+          "t": "Stanford posted the lectures of CS231n, its convolutional networks course, online, and self-taught learners everywhere used them.",
+          "label": "Stanford CS231n"
+         }
+        ]
        },
        {
         "t": "Give value first to earn attention",
@@ -550,7 +760,13 @@
       "l": "Jobs increasingly come from people who've seen your shared work and know you exist, not from paper credentials.",
       "b": "Resumes have lost power, and for people without the expected degree or with names that don't sound \"white\", they never worked well. Interviews often test pedigree rather than job skills.\n\nInstead, meet people who influence hiring where they hang out: forums, social media, meetups and your blog. Showing your work and helping others demonstrates that you can do something non-trivial. If you're looking, say so openly in your bio, at the end of your posts, and to people you know.",
       "q": "There is only one name to this game and that is credibility.",
-      "p": 55
+      "p": 55,
+      "w": [
+       {
+        "t": "Chris Olah left university without a degree. He joined Google Brain largely on the strength of his public research and writing, and later helped found Anthropic.",
+        "label": "Chris Olah"
+       }
+      ]
      },
      {
       "t": "Learning, not likes, is the point",
@@ -580,14 +796,26 @@
       "l": "Your assumptions about what's needed are often wrong, and only acting shows you how things really are.",
       "b": "Osmulski thought programmers were mythical creatures and that he couldn't get hired without a degree. Sick with flu, he answered a job ad from a local Ruby on Rails company and got two offers on the spot. Employers cared about shipping code quickly and making sites look professional, not about what he had assumed mattered.\n\nStrong emotions are a sign you may not be seeing clearly. Before a tweet he fears looking stupid, so he asks what will most likely happen, which is that few people will notice.",
       "q": "if you want to live a different life tomorrow than you are living today, you have to put your beliefs to the test.",
-      "p": 32
+      "p": 32,
+      "w": [
+       {
+        "t": "Before building much of Dropbox, Drew Houston released a short demo video to test whether people wanted the product. The surge of beta signups answered the question.",
+        "label": "Dropbox demo video (2007)"
+       }
+      ]
      },
      {
       "t": "Persistence is what sets people apart",
       "l": "The people who succeed in this field are ordinary, and the one clear difference is how long they keep at it.",
       "b": "Eight years in, Osmulski still feels like a beginner. His code has bugs, and he applies his own advice imperfectly. Yet his results keep improving. He agrees with Jeremy Howard, who has met far more learners: the main factor is persistence. Combine it with community involvement, he says, and you can't be stopped.",
       "q": "The only apparent distinguishing factor is how persistent one is.",
-      "p": 77
+      "p": 77,
+      "w": [
+       {
+        "t": "Geoffrey Hinton, Yann LeCun and Yoshua Bengio kept working on neural networks through decades when the approach was out of favor. They shared the 2018 Turing Award once deep learning took off.",
+        "label": "Turing Award for deep learning (2018)"
+       }
+      ]
      },
      {
       "t": "Watch your results and change course",

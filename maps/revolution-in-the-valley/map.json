@@ -46,7 +46,13 @@
       "l": "Before graphical interfaces, you had to memorize cryptic typed commands, and each program worked differently.",
       "b": "There was no standard way to use software, so every new application meant learning a new set of commands. For most people it wasn't worth the effort. The Mac's bet was that pointing, clicking and seeing would let anyone use a computer.",
       "q": "Applications were usually controlled via a command line, where the user typed terse, cryptic commands that had to be memorized.",
-      "p": "sec. 9, Introduction"
+      "p": "sec. 9, Introduction",
+      "w": [
+       {
+        "t": "Using an IBM PC under MS-DOS meant facing a bare C:\\> prompt and typing exact commands like DIR or COPY with the right switches. A typo or a forgotten command name got you only an error message.",
+        "label": "MS-DOS (1981)"
+       }
+      ]
      },
      {
       "t": "Recapture the Apple II's spirit",
@@ -61,14 +67,34 @@
       "l": "The team were their own ideal customers, making the computer they most wanted to use.",
       "b": "They weren't designing for a market segment described in a report. They were designing for themselves, their friends and their relatives. Hertzfeld treats this as the root of the project's energy, and the 2011 afterword names it as a lasting Apple value.",
       "q": "Again, we were our own ideal customers, designing something that we wanted for ourselves more than anything else.",
-      "p": "sec. 9, Introduction"
+      "p": "sec. 9, Introduction",
+      "w": [
+       {
+        "t": "Linus Torvalds started Linux as a hobby kernel for his own PC because he wanted a Unix-like system he could run at home.",
+        "label": "Linux (1991)"
+       },
+       {
+        "t": "Slack began as the internal chat tool the game studio Tiny Speck built for itself while making the game Glitch. The team then turned it into a product.",
+        "label": "Slack (2013)"
+       }
+      ]
      },
      {
       "t": "Price is part of the promise",
       "l": "A computer for everyone had to be affordable, so raising the price to pay for marketing felt like a betrayal.",
       "b": "The target started at $500, rose to $1,000, then to $1,500 once the 68000 and 128K of memory were added. The Sony disk drive pushed it to $1,995. New CEO John Sculley then insisted on $2,495 to fund a bigger ad campaign and protect Apple II sales, and Jobs gave in.\n\nThe Mac sold fast at first and then slowed, partly because of the price. Hertzfeld says Apple kept overcharging for years, choosing high margins over a bigger market.",
       "q": "It was crucial that it be affordable to ordinary people. $2500 felt like a betrayal of everything we were trying to accomplish.",
-      "p": "sec. 14, Price Fight"
+      "p": "sec. 14, Price Fight",
+      "w": [
+       {
+        "t": "The Raspberry Pi launched at about $35 because its makers wanted every child to be able to afford a computer for learning to program. The low price was the mission, not a marketing tactic.",
+        "label": "Raspberry Pi (2012)"
+       },
+       {
+        "t": "One Laptop per Child organized its whole project around a target of a $100 laptop for children in poor countries, so cost was built into its goal.",
+        "label": "One Laptop per Child"
+       }
+      ]
      },
      {
       "t": "A machine you'd give your family",
@@ -108,7 +134,13 @@
         "l": "Jobs pointed at real-world objects to convince Bill Atkinson that rounded rectangles were worth building.",
         "b": "Atkinson had just made ovals draw blazingly fast. Jobs asked for rectangles with rounded corners, and Atkinson said it was too hard and not needed. Jobs walked him around the block pointing at every rounded sign and table. The next day Atkinson had them drawing almost as fast as plain rectangles, and they spread through menus and windows.",
         "q": "Rectangles with rounded corners are everywhere! Just look around this room!",
-        "p": "sec. 12, Round Rects Are Everywhere!"
+        "p": "sec. 12, Round Rects Are Everywhere!",
+        "w": [
+         {
+          "t": "iPhone app icons use a rounded-square shape, and Apple later moved to smoother, continuously curved corners in both its hardware and its icons.",
+          "label": "iOS app icons"
+         }
+        ]
        },
        {
         "t": "Let the critic design it",
@@ -118,13 +150,25 @@
        {
         "t": "Model after model for one case",
         "l": "The case went through plaster model after plaster model as Jobs demanded curves and details others could barely see.",
-        "b": "Jobs talked about wanting the classic look of a car that won't go out of style, \"more like a Porsche.\" He chose a tall shape with the screen above the disk drive to save desk space. Jerry Manock and Terry Oyama made a new plaster model roughly every month. By the fourth, Hertzfeld couldn't tell it from the third, but Jobs loved or hated details on each one."
+        "b": "Jobs talked about wanting the classic look of a car that won't go out of style, \"more like a Porsche.\" He chose a tall shape with the screen above the disk drive to save desk space. Jerry Manock and Terry Oyama made a new plaster model roughly every month. By the fourth, Hertzfeld couldn't tell it from the third, but Jobs loved or hated details on each one.",
+        "w": [
+         {
+          "t": "James Dyson says he built 5,127 prototypes of his bagless cyclone vacuum before he was satisfied with the design.",
+          "label": "Dyson vacuum prototypes"
+         }
+        ]
        },
        {
         "t": "Details users feel but can't name",
         "l": "Relentless attention to small visual details gave the Mac a polish people sensed without knowing why.",
         "k": "join",
-        "b": "Rounded corners, a calculator's proportions and the curve of a case are each tiny. Together they make a machine that feels considered. The round rect story shows the method (look at the real world), the calculator shows the stubbornness, and the case shows the patience."
+        "b": "Rounded corners, a calculator's proportions and the curve of a case are each tiny. Together they make a machine that feels considered. The round rect story shows the method (look at the real world), the calculator shows the stubbornness, and the case shows the patience.",
+        "w": [
+         {
+          "t": "On the original iPhone, a list bounced gently when you scrolled past its end. Most people couldn't name the effect, but it made the screen feel physical and responsive.",
+          "label": "iPhone rubber-band scrolling (2007)"
+         }
+        ]
        }
       ]
      },
@@ -137,27 +181,51 @@
         "l": "Asked how many lines of code he wrote that week, Bill Atkinson reported minus 2,000, because his rewrite had removed them.",
         "b": "Lisa managers began tracking programmers by lines of code written each week. Atkinson had just rewritten QuickDraw's region engine with a simpler method that ran almost six times faster and was 2,000 lines shorter. After a few weeks they stopped asking him for the form.",
         "q": "He thought his goal was to write as small and fast a program as possible, and the lines of code metric only encouraged writing sloppy, bloated, broken code.",
-        "p": "sec. 12, -2000 Lines of Code"
+        "p": "sec. 12, -2000 Lines of Code",
+        "w": [
+         {
+          "t": "Unix co-creator Ken Thompson is widely quoted as saying one of his most productive days was spent throwing away 1,000 lines of code.",
+          "label": "Ken Thompson quote"
+         }
+        ]
        },
        {
         "t": "Cut the impressive feature",
         "l": "Atkinson removed a dazzling text-recognition feature from MacPaint because it would have pulled the program away from its purpose.",
         "b": "He had written elaborate code that turned painted pixels back into editable letters. Everyone loved it. A few days later he removed it, worried people would treat MacPaint as a poor word processor instead of a great drawing program. Hertzfeld admits he couldn't have walked away from that much work himself.",
         "q": "He was afraid that if he left it in, people would actually use it a lot, and MacPaint would be regarded as an inadequate word processor instead of a great drawing program.",
-        "p": "sec. 13, MacPaint Evolution"
+        "p": "sec. 13, MacPaint Evolution",
+        "w": [
+         {
+          "t": "Instagram started as Burbn, a check-in app packed with features. The founders cut nearly everything except photo sharing with filters, and that stripped-down app took off.",
+          "label": "Burbn to Instagram (2010)"
+         }
+        ]
        },
        {
         "t": "Clarity beats clever tricks",
         "l": "Atkinson refused byte-saving hacks that made code harder to understand, and the others changed their fix to please him.",
         "b": "While squeezing the ROM, Hertzfeld and Larry Kenyon used a trick that saved a memory access but pushed an unknown value onto the stack. Atkinson objected that it added needless uncertainty. They switched to his slower, clearer way and left a comment in the source: \"We're Not Hackers!\"",
         "q": "Hey, that's not the right way to code. What are you guys, a bunch of hackers?",
-        "p": "sec. 14, We're Not Hackers!"
+        "p": "sec. 14, We're Not Hackers!",
+        "w": [
+         {
+          "t": "The Zen of Python, the language's guiding principles, includes the lines \"Readability counts\" and \"Simple is better than complex.\"",
+          "label": "The Zen of Python (PEP 20)"
+         }
+        ]
        },
        {
         "t": "Elegance means knowing what to cut",
         "l": "Great software came from removing what wasn't needed, whether lines, features or tricks.",
         "k": "join",
-        "b": "Deleting code proved progress isn't volume. Removing a feature protected a program's identity. Refusing a hack protected the code's future readers. Each is the same act of restraint."
+        "b": "Deleting code proved progress isn't volume. Removing a feature protected a program's identity. Refusing a hack protected the code's future readers. Each is the same act of restraint.",
+        "w": [
+         {
+          "t": "Antoine de Saint-Exupery wrote that perfection is reached not when there is nothing more to add, but when there is nothing left to take away. Designers and engineers quote the line constantly.",
+          "label": "Saint-Exupery on perfection"
+         }
+        ]
        }
       ]
      },
@@ -197,7 +265,13 @@
         "t": "Hardware that changes like software",
         "l": "Burrell's programmable chips let him redesign hardware almost as fast as programmers rewrite code.",
         "k": "join",
-        "b": "He built with PAL chips, small programmable logic parts that cut the chip count and could be changed quickly. That is what made five versions possible. The 68000 switch shows the payoff, and the five redesigns show the method."
+        "b": "He built with PAL chips, small programmable logic parts that cut the chip count and could be changed quickly. That is what made five versions possible. The 68000 switch shows the payoff, and the five redesigns show the method.",
+        "w": [
+         {
+          "t": "Xilinx introduced the first commercial FPGA, a chip whose logic can be rewired by loading a new configuration, so engineers can revise hardware without building new boards.",
+          "label": "Xilinx FPGA (1985)"
+         }
+        ]
        }
       ]
      },
@@ -207,26 +281,54 @@
       "b": "The mouse cursor, the sound and even an Apple II mouse card were done with almost no special hardware. The trick was to work during the **blanking intervals**, the brief moments when the screen isn't being drawn.",
       "q": "It did everything in software, which was more flexible anyway, during the vertical blanking interval to eliminate the possibility of flicker.",
       "p": "sec. 12, Shut Up!",
-      "e": "Told to produce great sound by Monday or lose the speaker amplifier, Hertzfeld and Burrell spent a weekend getting four voices of sound by keeping every calculation inside the chip's 16 registers, never touching main memory."
+      "e": "Told to produce great sound by Monday or lose the speaker amplifier, Hertzfeld and Burrell spent a weekend getting four voices of sound by keeping every calculation inside the chip's 16 registers, never touching main memory.",
+      "w": [
+       {
+        "t": "Steve Wozniak's Disk II controller for the Apple II used far fewer chips than competing designs, because software running on the main processor did the timing and encoding work.",
+        "label": "Apple Disk II controller (1978)"
+       },
+       {
+        "t": "Google's Pixel phones produced top-ranked photos from ordinary camera sensors by combining several quick exposures in software with HDR+.",
+        "label": "Google Pixel HDR+ (2016)"
+       }
+      ]
      },
      {
       "t": "Live inside 128K",
       "l": "With so little memory, every byte was fought for, and programs ran right at the edge of crashing.",
       "b": "The built-in software (the ROM) grew from 8K to 64K, and the team held code-shrinking marathons before each freeze. MacPaint used three screen-sized buffers and sometimes had only about 100 bytes free.\n\nTo find crashes, Steve Capps wrote \"The Monkey,\" which fed random clicks and keystrokes into programs all night. Hertzfeld saved his Puzzle game from being cut by rewriting it over a weekend in 600 bytes.",
-      "e": "The first entry in the Mac's system memory area was a flag called MonkeyLives, which let programs know the Monkey was testing them."
+      "e": "The first entry in the Mac's system memory area was a flag called MonkeyLives, which let programs know the Monkey was testing them.",
+      "w": [
+       {
+        "t": "The Atari 2600 had only 128 bytes of RAM. Programmers squeezed whole games into a few kilobytes of cartridge ROM and timed their code to the TV beam line by line.",
+        "label": "Atari 2600 (1977)"
+       }
+      ]
      },
      {
       "t": "No slots, by design",
       "l": "Jobs and Raskin both wanted a sealed Mac with no expansion slots, so every Mac would be identical and simple.",
       "b": "The Apple II's seven slots had spawned a whole industry, but Raskin thought slots made computers complex and fragmented. Burrell feared his hardware would age before the software shipped. He tried to sneak a slot in, calling it a \"diagnostic port,\" and got caught. He did quietly add a few wires that let skilled users upgrade the memory.\n\nHertzfeld later calls the sealed box a courageous but impractical choice, because computers were changing too fast.",
       "q": "they both felt the same way about hardware expandability: it was a bug instead of a feature.",
-      "p": "sec. 12, Diagnostic Port"
+      "p": "sec. 12, Diagnostic Port",
+      "w": [
+       {
+        "t": "The iPhone shipped as a sealed device with no memory card slot and no user-replaceable battery, which kept every unit uniform and simple to support.",
+        "label": "iPhone (2007)"
+       }
+      ]
      },
      {
       "t": "Ingenuity made a cheap machine fast",
       "l": "Clever design under hard limits let a low-cost Mac feel faster and richer than far more expensive machines.",
       "k": "join",
-      "b": "Burrell's lean board kept costs down, software tricks replaced extra chips, the memory squeeze forced tight programs, and the sealed box kept every Mac the same. The same pressure also produced shortcuts that later had to be undone, which the root's join returns to."
+      "b": "Burrell's lean board kept costs down, software tricks replaced extra chips, the memory squeeze forced tight programs, and the sealed box kept every Mac the same. The same pressure also produced shortcuts that later had to be undone, which the root's join returns to.",
+      "w": [
+       {
+        "t": "id Software's Doom ran fast, texture-mapped 3D-looking worlds on ordinary 386 and 486 PCs. Clever rendering tricks such as binary space partitioning stood in for dedicated graphics hardware.",
+        "label": "Doom (1993)"
+       }
+      ]
      }
     ]
    },
@@ -249,34 +351,72 @@
       "l": "The Mac built on graphical interfaces from Xerox PARC and earlier researchers, which made later arguments about copying murky.",
       "b": "Hertzfeld places the team in a chain running from Ivan Sutherland and Doug Engelbart in the 1960s through Alan Kay's group at Xerox PARC. Several key people came from Xerox. When Microsoft announced Windows in 1983 and Jobs accused Bill Gates of stealing, Gates answered with a famous comeback.",
       "q": "we both had this rich neighbor named Xerox and I broke into his house to steal the TV set only to find that you had already stolen it.",
-      "p": "sec. 14, A Rich Neighbor Named Xerox"
+      "p": "sec. 14, A Rich Neighbor Named Xerox",
+      "w": [
+       {
+        "t": "Douglas Engelbart's 1968 demonstration showed the mouse, windows and hypertext years before Xerox PARC or Apple built on those ideas.",
+        "label": "Mother of All Demos (1968)"
+       },
+       {
+        "t": "Apple sued Microsoft over Windows' look and feel, and Xerox later sued Apple. Both cases largely failed, partly because the ideas had passed through so many hands.",
+        "label": "Apple v. Microsoft (1988)"
+       }
+      ]
      },
      {
       "t": "Watch real users struggle",
       "l": "Watching ordinary people use the software revealed problems the experts could never see in themselves.",
       "b": "Larry Tesler ran user tests behind a one-way mirror. Some users kept clicking Cancel in confirmation boxes. One finally got angry: in the system font, the button \"Do It\" read as \"Dolt.\" The label became \"OK.\"\n\nA disk-copying bug that demanded 20 disk swaps only happened when beginners accidentally dropped an icon mid-drag. The experienced team never did that, so they couldn't reproduce it.",
       "q": "I'm not a dolt. Why is the software calling me a dolt?",
-      "p": "sec. 13, Do It"
+      "p": "sec. 13, Do It",
+      "w": [
+       {
+        "t": "Usability expert Jakob Nielsen argued that testing with just five ordinary users reveals most of a design's problems. Designers can't see these problems in their own work.",
+        "label": "Nielsen's five-user testing (2000)"
+       }
+      ]
      },
      {
       "t": "Explaining it exposes the flaws",
       "l": "When writer Caroline Rose couldn't understand how part of the system worked, that usually meant the design itself was wrong.",
       "b": "An earlier writer had filled the documentation with made-up guesses. Rose, a former programmer, kept asking questions until she understood every detail. Hertzfeld began fixing his code after her questions, and then imagining her questions as he wrote new code.",
       "q": "Before long I figured out that if Caroline had trouble understanding something, it probably meant the design was flawed.",
-      "p": "sec. 13, Inside Macintosh"
+      "p": "sec. 13, Inside Macintosh",
+      "w": [
+       {
+        "t": "Amazon teams write a mock press release and FAQ before building a product. If the idea can't be explained clearly to customers, it gets reworked.",
+        "label": "Amazon Working Backwards"
+       },
+       {
+        "t": "The Pragmatic Programmer popularized rubber duck debugging: explaining your code line by line to a rubber duck often reveals the bug.",
+        "label": "Rubber duck debugging (1999)"
+       }
+      ]
      },
      {
       "t": "Invite outside developers in",
       "l": "Unlike the Lisa, the Mac was built from the start for outside programmers to write software for it.",
       "b": "The Apple II's sales jumped more than tenfold after an outside company released VisiCalc, the first spreadsheet. So the Mac team wrote down its interface rules (the User Interface Guidelines), documented its toolbox in *Inside Macintosh*, and showed prototypes to Microsoft early. The risk was teaching strangers a new way to program, and possibly helping them copy it.",
       "q": "We wanted all the people who resonated with our Macintosh dream to be able to extend it with their own creativity",
-      "p": "sec. 13, Inside Macintosh"
+      "p": "sec. 13, Inside Macintosh",
+      "w": [
+       {
+        "t": "The first iPhone allowed no third-party apps. A year later Apple opened the App Store to outside developers, and their apps became central to the iPhone's success.",
+        "label": "iPhone App Store (2008)"
+       }
+      ]
      },
      {
       "t": "A shared language others could build on",
       "l": "Prototyping, testing and clear documentation turned the team's experiments into a consistent interface that thousands of outside programs could follow.",
       "k": "join",
-      "b": "Evolving prototypes found the design. Borrowed ideas gave it a starting point. User tests and a sharp writer caught what the experts missed. Opening it to developers meant every program would behave alike, which is what made the Mac easy to learn: learn one program and you know how to use the next."
+      "b": "Evolving prototypes found the design. Borrowed ideas gave it a starting point. User tests and a sharp writer caught what the experts missed. Opening it to developers meant every program would behave alike, which is what made the Mac easy to learn: learn one program and you know how to use the next.",
+      "w": [
+       {
+        "t": "Google published Material Design as a documented visual and interaction system, so thousands of Android app makers could build interfaces that felt consistent with each other.",
+        "label": "Google Material Design (2014)"
+       }
+      ]
      }
     ]
    },
@@ -297,7 +437,17 @@
       "l": "Jobs refused to let perfectionism become an excuse to never finish.",
       "b": "He bet the Lisa chief $5,000 that the Mac would reach market first. His sayings included \"It's not done until it ships\" and \"Real artists ship.\" A week before launch, the team asked for two more weeks. He said no. They worked through the weekend on chocolate-covered espresso beans and delivered the final disk to the factory at 6 a.m.",
       "q": "Just make it as good as you can. You better get back to work!",
-      "p": "sec. 14, Real Artists Ship"
+      "p": "sec. 14, Real Artists Ship",
+      "w": [
+       {
+        "t": "LinkedIn founder Reid Hoffman's advice that if you're not embarrassed by your first version, you launched too late, became a startup mantra against endless polishing.",
+        "label": "Reid Hoffman's launch advice"
+       },
+       {
+        "t": "Facebook offices were known for posters reading \"Done is better than perfect.\"",
+        "label": "Facebook posters"
+       }
+      ]
      },
      {
       "t": "Some edicts had to be disobeyed",
@@ -333,7 +483,13 @@
       "l": "Jobs urged the growing team to keep its rebel identity, and they flew a pirate flag over their building to prove it.",
       "b": "At a January 1983 retreat, Jobs said \"It's better to be a pirate than join the navy.\" When the team moved into Bandley 3, Steve Capps sewed a black flag, Susan Kare painted a skull with a rainbow Apple logo as the eye patch, and Capps nailed it to the roof. The Lisa team stole it once, and it flew for over a year.",
       "q": "Steve wanted us to preserve our original spirit even as we were growing more like the Navy every day.",
-      "p": "sec. 13, Pirate Flag"
+      "p": "sec. 13, Pirate Flag",
+      "w": [
+       {
+        "t": "IBM built its first PC with a small team in Boca Raton, Florida, deliberately separated from the company's usual bureaucracy and allowed to use outside parts.",
+        "label": "IBM PC (1981)"
+       }
+      ]
      },
      {
       "t": "Play is part of the work",
@@ -351,7 +507,13 @@
         "l": "Given any business card title he liked, Hertzfeld chose \"Software Wizard,\" and silly titles spread across Apple.",
         "b": "Burrell became \"Hardware Wizard,\" Bruce Horn \"Trailblazer,\" and one programmer simply \"Not Andy Hertzfeld.\" The point was to resist being placed on an org chart.",
         "q": "because you couldn't tell where it fit in the corporate hierarchy and because it seemed a suitable metaphor to reflect the practical magic of software innovation.",
-        "p": "sec. 12, Software Wizard"
+        "p": "sec. 12, Software Wizard",
+        "w": [
+         {
+          "t": "Google gave internet pioneer Vint Cerf the title Chief Internet Evangelist, and playful titles like evangelist spread through the tech industry.",
+          "label": "Vint Cerf at Google (2005)"
+         }
+        ]
        },
        {
         "t": "Ninety hours a week and loving it",
@@ -413,7 +575,13 @@
       "l": "When Mac sales slumped in 1984 and 1985, Apple's board sided with John Sculley and stripped Jobs of his role.",
       "b": "After a strong start, sales fell to under 20,000 a month against forecasts of 75,000. Nobody dared tell Jobs, who kept acting as if all was well. He clashed with Sculley and lobbied for Sculley's removal, and the board chose Sculley. On May 31, 1985, Jobs was removed from running the Mac division. At his empty mansion two days later, he told the old team it was \"much worse than you can imagine.\"",
       "q": "it was still inconceivable to me that the board could oust Steve Jobs, difficult as he could sometimes be, because he was clearly the heart and soul of the company.",
-      "p": "sec. 15, The End of an Era"
+      "p": "sec. 15, The End of an Era",
+      "w": [
+       {
+        "t": "OpenAI's board abruptly fired CEO Sam Altman. Days later, after pressure from staff and investors, he returned.",
+        "label": "OpenAI board crisis (2023)"
+       }
+      ]
      },
      {
       "t": "Small teams start, big ones carry on",
@@ -421,7 +589,17 @@
       "k": "join",
       "b": "The pirate identity and the culture of play were the team's strengths. Clashes with managers, growth and the slump show what scale demands. Jobs himself told Hertzfeld, \"The Mac team had to grow up, and so do you.\" Hertzfeld's answer was to leave and keep making things in small teams, including Switcher, the Mac's first way to run several programs at once.",
       "q": "I figured Apple would always need small teams and people like me to get the ball rolling on something new.",
-      "p": "sec. 15, Leave of Absence"
+      "p": "sec. 15, Leave of Absence",
+      "w": [
+       {
+        "t": "Lockheed's Skunk Works was a small, walled-off group that designed the P-80 jet fighter quickly. Its name became shorthand for a rebel team inside a big company.",
+        "label": "Lockheed Skunk Works (1943)"
+       },
+       {
+        "t": "Amazon's two-pizza team rule tries to keep groups small enough to feed with two pizzas, so a large company can keep moving like a small one.",
+        "label": "Amazon two-pizza teams"
+       }
+      ]
      }
     ]
    },
@@ -438,7 +616,13 @@
       "l": "The graphical interface the team pioneered became the way hundreds of millions of people use computers, mostly on non-Apple machines.",
       "b": "The Mac succeeded, though not as planned. Its ideas spread through Windows and beyond. Wozniak's foreword says every computer today is basically a Macintosh.",
       "q": "Today, twenty years later, the user interface that we pioneered is ubiquitous, and used by hundreds of millions of people on a daily basis, even though most experience it through non-Apple platforms.",
-      "p": "sec. 9, Introduction"
+      "p": "sec. 9, Introduction",
+      "w": [
+       {
+        "t": "Windows 95, with its desktop, icons, Start menu and mouse-driven windows, brought the graphical interface to the mainstream of non-Apple PCs.",
+        "label": "Windows 95 (1995)"
+       }
+      ]
      },
      {
       "t": "Computers are still too hard",
@@ -472,7 +656,17 @@
         "t": "Design for a future you can't see",
         "l": "Shortcuts that are smart under today's limits become debts when a product lives far longer than anyone expected.",
         "k": "join",
-        "b": "Both mistakes saved precious memory in 1984 and cost years later. Hertzfeld concludes they would have weighed the future more if they had known how long the Mac would last. He adds that the future only existed because they succeeded in the present."
+        "b": "Both mistakes saved precious memory in 1984 and cost years later. Hertzfeld concludes they would have weighed the future more if they had known how long the Mac would last. He adds that the future only existed because they succeeded in the present.",
+        "w": [
+         {
+          "t": "Programmers saved memory by storing years as two digits. Decades later, the Y2K problem forced worldwide fixes before the year 2000.",
+          "label": "Y2K bug"
+         },
+         {
+          "t": "IPv4's 32-bit addresses seemed plentiful in the early internet, but the central pool of addresses ran out in 2011, pushing the move to IPv6.",
+          "label": "IPv4 address exhaustion (2011)"
+         }
+        ]
        }
       ]
      },

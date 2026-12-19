@@ -63,7 +63,17 @@
       "t": "Extraordinary memory is a learnable method",
       "l": "If perfect recall isn't a gift and champions' brains are ordinary, then their feats come from technique that anyone can learn.",
       "k": "join",
-      "b": "The myth of photographic memory falls away. The brain scans show ordinary hardware put to unusual use. S shows what that use looks like when it comes naturally. Even the most celebrated savant may be a trained memorizer. Together these turn a mystery about gifted people into a question of method."
+      "b": "The myth of photographic memory falls away. The brain scans show ordinary hardware put to unusual use. S shows what that use looks like when it comes naturally. Even the most celebrated savant may be a trained memorizer. Together these turn a mystery about gifted people into a question of method.",
+      "w": [
+       {
+        "t": "Nelson Dellis took up memory training after his grandmother developed Alzheimer's and went on to win the USA Memory Championship several times. He credits technique and practice, not a special brain.",
+        "label": "Nelson Dellis, USA Memory Champion"
+       },
+       {
+        "t": "Akira Haraguchi recited pi to tens of thousands of digits by turning digits into syllables and the syllables into stories. It was a learned system, not innate recall.",
+        "label": "Akira Haraguchi's pi recitations"
+       }
+      ]
      }
     ]
    },
@@ -78,7 +88,13 @@
       "b": "In a 1970s study, people who saw 10,000 pictures one time recognized more than 80 percent of them. In a newer study with 2,500 images, they still picked the right one 90 percent of the time even when the alternative differed only in a small detail.",
       "q": "their biggest failing may be that we forget how rarely we forget.",
       "p": "Section 9 (ch. 2)",
-      "e": "After 30 pictures flashed by for half a second each, a high school class picked out every one, such as Muhammad Ali, when it was paired with one they had not seen."
+      "e": "After 30 pictures flashed by for half a second each, a high school class picked out every one, such as Muhammad Ali, when it was paired with one they had not seen.",
+      "w": [
+       {
+        "t": "Participants viewed about 2,500 object photos once each. Later they could still tell which one they had seen even when it was paired with a very similar version of the same object, such as the same object in a different state.",
+        "label": "Brady et al., PNAS (2008)"
+       }
+      ]
      },
      {
       "t": "Memory is a web of associations",
@@ -97,13 +113,25 @@
         "t": "We can't search memory in order",
         "l": "Because memory is not arranged in a line, a lost name has to be hunted down through cues until one of them leads back to it.",
         "b": "We can't browse our own memory like a list. We grope: 'her name starts with L, she's a painter, we met at that party', until one cue brings back the name. S could recite lists backwards only because he had laid each item at a fixed place along a route.",
-        "e": "Forgetting why you opened the fridge, then remembering once you are back at your desk."
+        "e": "Forgetting why you opened the fridge, then remembering once you are back at your desk.",
+        "w": [
+         {
+          "t": "People in a tip-of-the-tongue state often knew a missing word's first letter and number of syllables. They then homed in on the word through those partial cues rather than by scanning a list.",
+          "label": "Brown and McNeill tip-of-the-tongue study (1966)"
+         }
+        ]
        },
        {
         "t": "More hooks mean better recall",
         "l": "Anything tied into many existing memories is easier to pull back out.",
         "k": "join",
-        "b": "The baker effect shows that links make things stick. The tip-of-the-tongue hunt shows that links are the only way back in. So the way to remember something is to give it as many connections as possible to what you already know."
+        "b": "The baker effect shows that links make things stick. The tip-of-the-tongue hunt shows that links are the only way back in. So the way to remember something is to give it as many connections as possible to what you already know.",
+        "w": [
+         {
+          "t": "Some words were judged for their meaning and others only for their letters or sound. The words processed for meaning were remembered far better, because meaning ties a word to many existing memories.",
+          "label": "Craik and Tulving levels of processing (1975)"
+         }
+        ]
        }
       ]
      },
@@ -111,7 +139,13 @@
       "t": "Working memory holds about seven things",
       "l": "We can juggle only around seven items in mind at once, and only for a few seconds unless we keep repeating them.",
       "b": "Psychologist George Miller found in 1956 that this 'magical number seven, plus or minus two' limits how much we can think about at one time. **Working memory** is the brain's scratchpad. It filters what reaches long-term memory, which spares us from drowning in trivia. Most people keep digits alive by repeating them in an inner voice, which psychologists call the phonological loop.",
-      "e": "You can repeat the first words of the sentence you just read, but not those of the sentence before it."
+      "e": "You can repeat the first words of the sentence you just read, but not those of the sentence before it.",
+      "w": [
+       {
+        "t": "North American local phone numbers have seven digits, split into a group of three and a group of four. That is short enough to hold in mind while you dial.",
+        "label": "Seven-digit phone numbers"
+       }
+      ]
      },
      {
       "t": "Memory has separate systems",
@@ -122,20 +156,42 @@
         "t": "Conscious memory needs the hippocampus",
         "l": "Facts and life events become lasting memories only through the hippocampus, which EP and HM had lost.",
         "b": "Both men could hold a thought for a moment but never keep it. Psychologists split these conscious, or **declarative**, memories into **semantic** ones (facts, like 'breakfast is the first meal') and **episodic** ones (experiences, like 'I had eggs today'). The memories are stored in the outer brain, but the hippocampus is what makes them stick.",
-        "e": "HM kept the number 584 in mind with an elaborate sum for several minutes, and forgot it, and even that he had been asked, as soon as he was distracted."
+        "e": "HM kept the number 584 in mind with an elaborate sum for several minutes, and forgot it, and even that he had been asked, as soon as he was distracted.",
+        "w": [
+         {
+          "t": "The film's hero cannot form new memories. He relies on tattoos, notes and Polaroids to know facts he learned minutes earlier, a dramatized version of anterograde amnesia.",
+          "label": "Memento (2000)"
+         }
+        ]
        },
        {
         "t": "Skills and habits are remembered unconsciously",
         "l": "Even without conscious memory, people still learn skills, habits and likes.",
         "b": "HM got better each day at tracing a star in a mirror while insisting he had never tried it. EP read briefly flashed words better if he had seen them before, an effect called **priming**. EP walks the same route around his neighborhood three times a day without being able to draw it, and greets neighbors warmly without knowing who they are.",
         "q": "Indeed, most of who we are and how we think, the core material of our personalities, is bound up in implicit memories that are off-limits to the conscious brain.",
-        "p": "Section 11 (ch. 4)"
+        "p": "Section 11 (ch. 4)",
+        "w": [
+         {
+          "t": "British musician Clive Wearing lost the ability to form new memories after a brain infection in 1985. He could still play the piano and conduct a choir, skills stored outside conscious memory.",
+          "label": "Clive Wearing"
+         }
+        ]
        },
        {
         "t": "Memory is many skills, not one",
         "l": "Because memory is a set of separate systems, training one kind, like memory for digits, need not improve the others.",
         "k": "join",
-        "b": "Damage to the hippocampus wipes out new facts and leaves skills intact, which shows the systems are distinct. The same holds for training: Ericsson's student SF learned to remember about ten times more digits, but could still recall only about seven random consonants."
+        "b": "Damage to the hippocampus wipes out new facts and leaves skills intact, which shows the systems are distinct. The same holds for training: Ericsson's student SF learned to remember about ten times more digits, but could still recall only about seven random consonants.",
+        "w": [
+         {
+          "t": "A Nature study with over 11,000 participants, run with the BBC, found that people improved on the brain-training tasks they practiced but showed no transfer to untrained tasks.",
+          "label": "Owen et al. brain-training study (2010)"
+         },
+         {
+          "t": "The US Federal Trade Commission settled with Lumosity's maker over claims that its games would improve everyday performance broadly.",
+          "label": "FTC vs. Lumosity (2016)"
+         }
+        ]
        }
       ]
      },
@@ -143,14 +199,30 @@
       "t": "Memories fade, then settle and shift",
       "l": "We forget most new things quickly, and the memories that survive are firmed up and reshaped each time we recall them.",
       "b": "Hermann Ebbinghaus memorized nonsense syllables and found that more than half were gone within an hour, after which forgetting slowed to a crawl. Over time memories seem to migrate from the hippocampus into the outer brain. Revisiting them, and perhaps replaying them in sleep, makes them stable but also changes them, so old episodes come to feel like facts seen from outside.\n\nAmnesiacs usually lose recent memories first and keep old ones, a pattern called Ribot's Law. Infants remember almost nothing lasting, partly because they lack language and frameworks to anchor experience.",
-      "e": "Foer remembered his breakfast on the morning of 9/11 but not his breakfast yesterday."
+      "e": "Foer remembered his breakfast on the morning of 9/11 but not his breakfast yesterday.",
+      "w": [
+       {
+        "t": "Viewers watched film of a car crash. Those asked how fast the cars were going when they 'smashed' gave higher speeds, and later more often falsely recalled broken glass, than those asked about cars that 'hit'.",
+        "label": "Loftus and Palmer (1974)"
+       },
+       {
+        "t": "Students wrote down how they heard about the Challenger explosion the day after it happened. Years later many gave confidently different accounts.",
+        "label": "Neisser's Challenger study (1986)"
+       }
+      ]
      },
      {
       "t": "Brains keep the gist, not the words",
       "l": "Without training we remember what a conversation meant rather than what was said, as John Dean's Watergate testimony showed.",
       "b": "Dean was nicknamed 'the human tape recorder' for his detailed testimony. When the real White House tapes surfaced, psychologist Ulric Neisser found Dean got quotes and even many individual meetings wrong, yet got the overall picture right. The brain is costly to run and keeps what helps it predict, and exact wording rarely does.",
       "q": "our brains, in the most reductive sense, are fundamentally prediction and planning machines.",
-      "p": "Section 13 (ch. 6)"
+      "p": "Section 13 (ch. 6)",
+      "w": [
+       {
+        "t": "English students retold an unfamiliar Native American folk tale. Over repeated retellings it became shorter and more conventional: the gist survived while the details and wording shifted.",
+        "label": "Bartlett's 'War of the Ghosts' (1932)"
+       }
+      ]
      },
      {
       "t": "Hook what's hard onto what the brain does well",
@@ -158,7 +230,13 @@
       "k": "join",
       "b": "We are excellent with pictures and spaces, memory runs on connections, working memory is tiny, and we drop exact words. Put together, this points to a strategy: don't fight the brain's design, translate into its native language.",
       "q": "to take the kinds of memories our brains aren't good at holding on to and transform them into the kinds of memories our brains were built for.",
-      "p": "Section 12 (ch. 5)"
+      "p": "Section 12 (ch. 5)",
+      "w": [
+       {
+        "t": "Music students learn the treble clef lines E, G, B, D, F as 'Every Good Boy Does Fine', which turns arbitrary letters into a meaningful sentence.",
+        "label": "'Every Good Boy Does Fine'"
+       }
+      ]
      }
     ]
    },
@@ -186,25 +264,53 @@
         "b": "The handbook recommends images of great beauty or ugliness, smeared with blood or paint, or played for laughs. A 15th-century textbook author, Peter of Ravenna, apologized to the pious before admitting that images of beautiful women excite memory. A Puritan preacher later condemned the whole art for stirring 'carnal affections.'",
         "q": "When we see in everyday life things that are petty, ordinary, and banal, we generally fail to remember them, because the mind is not being stirred by anything novel or marvelous.",
         "p": "Section 12 (ch. 5)",
-        "e": "The obscene card scene in the book's first paragraph, which readers tend to remember."
+        "e": "The obscene card scene in the book's first paragraph, which readers tend to remember.",
+        "w": [
+         {
+          "t": "Melbourne's Metro Trains promoted rail safety with a cheerful song about cartoon characters dying in absurd ways. The grotesque humor made it one of the most widely shared public service ads ever.",
+          "label": "Dumb Ways to Die (2012)"
+         }
+        ]
        },
        {
         "t": "A unique image has no rivals",
         "l": "Ordinary items blur into every similar memory, while a strange one stands alone and is easy to find.",
         "b": "Last Wednesday's lunch probably isn't gone. It is filed among thousands of other lunches, with no special hook to pull it out. A talking wine bottle has no competitors.",
-        "e": "Six bottles of white wine become a chardonnay insulting the sauvignon blanc's soil while a gewurztraminer giggles."
+        "e": "Six bottles of white wine become a chardonnay insulting the sauvignon blanc's soil while a gewurztraminer giggles.",
+        "w": [
+         {
+          "t": "Hedwig von Restorff showed that an item that stands out from the rest of a list, such as a number among syllables, is remembered much better than the similar items around it.",
+          "label": "Von Restorff isolation effect (1933)"
+         }
+        ]
        },
        {
         "t": "Abstract words need concrete stand-ins",
         "l": "Things you can't picture get a sound-alike or symbol that you can picture.",
         "b": "The more abstract a word, the less memorable it is. The fix is a pun or a nearby concrete image. 'Sophia' becomes Sophia Loren rather than the capital of Bulgaria, and Reagan becomes a ray gun.",
-        "e": "To remember 'barometer', Ed suggested a thermometer-like column sitting in a bed of bar snacks."
+        "e": "To remember 'barometer', Ed suggested a thermometer-like column sitting in a bed of bar snacks.",
+        "w": [
+         {
+          "t": "Learners of Russian vocabulary linked each word to an English sound-alike and pictured the two interacting. They recalled far more words than learners using rote repetition.",
+          "label": "Atkinson and Raugh keyword method (1975)"
+         },
+         {
+          "t": "Ed Cooke co-founded this language app, whose users attach funny sound-alike images, called 'mems', to new vocabulary.",
+          "label": "Memrise (2010)"
+         }
+        ]
        },
        {
         "t": "Effort and novelty make memories durable",
         "l": "Building a strange image forces you to pay attention and creates a memory unlike any other, which is why it lasts.",
         "k": "join",
-        "b": "Shocking content grabs attention, uniqueness avoids competition, and concrete stand-ins make even abstract things picturable. Each forces the mind to dwell on the item, and dwelling is what lays down a strong memory."
+        "b": "Shocking content grabs attention, uniqueness avoids competition, and concrete stand-ins make even abstract things picturable. Each forces the mind to dwell on the item, and dwelling is what lays down a strong memory.",
+        "w": [
+         {
+          "t": "People remembered words better when they generated them themselves, for example filling in a missing letter, than when they simply read them.",
+          "label": "Slamecka and Graf generation effect (1978)"
+         }
+        ]
        }
       ]
      },
@@ -236,13 +342,29 @@
        {
         "t": "Many cultures found the same trick",
         "l": "Aboriginal Australians and Apache storytellers tied their stories to features of the land.",
-        "b": "Each hill, boulder and stream held part of a story, so map and myth became one. When Native Americans were driven off their land, they lost part of their mythology along with their homes."
+        "b": "Each hill, boulder and stream held part of a story, so map and myth became one. When Native Americans were driven off their land, they lost part of their mythology along with their homes.",
+        "w": [
+         {
+          "t": "Australian researcher Lynne Kelly argues that oral cultures stored knowledge in landscapes and monuments, possibly including Stonehenge. She tested the idea by building her own memory locations.",
+          "label": "Lynne Kelly, The Memory Code (2016)"
+         }
+        ]
        },
        {
         "t": "Spatial memory gives order to anything",
         "l": "Placing items along a familiar route borrows the brain's huge spatial memory to hold any list in sequence.",
         "k": "join",
         "b": "A familiar space supplies the structure, vivid images supply the content, and walking the route supplies the cues. You can't confuse the order of rooms in your house, so you can't confuse the order of the items you left in them."
+       }
+      ],
+      "w": [
+       {
+        "t": "The Jesuit missionary Matteo Ricci taught Chinese scholars to build memory palaces, as Jonathan Spence describes in The Memory Palace of Matteo Ricci (1984).",
+        "label": "Matteo Ricci in China"
+       },
+       {
+        "t": "The BBC series made the 'mind palace' famous by showing Sherlock retrieving facts by walking through imagined rooms.",
+        "label": "Sherlock, 'The Hounds of Baskerville' (2012)"
        }
       ]
      },
@@ -255,13 +377,25 @@
         "t": "The Major System turns digits into sounds",
         "l": "Each digit stands for a consonant sound, so a number becomes a word, and the word becomes an image.",
         "b": "The system dates from around 1648. You may add any vowels you like, so 32 (M, N) can be a man and 86 can be a fish. It works straight away, and it is how Tony Buzan's college professor memorized his class list.",
-        "e": "Foer used it at once to memorize his credit card and bank account numbers."
+        "e": "Foer used it at once to memorize his credit card and bank account numbers.",
+        "w": [
+         {
+          "t": "Harry Lorayne and basketball star Jerry Lucas taught the digit-to-consonant system to a mass audience in this bestselling paperback.",
+          "label": "The Memory Book (1974)"
+         }
+        ]
        },
        {
         "t": "PAO fuses three items into one scene",
         "l": "Each card or two-digit number is a person doing an action to an object, so three in a row merge into one bizarre image.",
         "b": "In PAO (person, action, object) you take the person from the first item, the action from the second and the object from the third. A deck of 52 cards shrinks to 18 images. These links are arbitrary and have to be learned beforehand.",
-        "e": "Foer's king of hearts was Michael Jackson moonwalking, so the four of spades, king of hearts and three of diamonds became Foer himself moonwalking with Einstein, the source of the book's title."
+        "e": "Foer's king of hearts was Michael Jackson moonwalking, so the four of spades, king of hearts and three of diamonds became Foer himself moonwalking with Einstein, the source of the book's title.",
+        "w": [
+         {
+          "t": "Eight-time World Memory Champion Dominic O'Brien turned each two-digit number into a person, using the letters of their initials, together with that person's typical action. Combining them packs several digits into one scene.",
+          "label": "The Dominic System"
+         }
+        ]
        },
        {
         "t": "Champions keep building bigger codes",
@@ -295,7 +429,13 @@
        {
         "t": "Feel the words to hold them",
         "l": "Some memorizers tie each line to an emotion or an action instead of a picture.",
-        "b": "Fifteen-year-old Corinna Draschl, who won the poem event at the world championship, imagines how the writer felt in each short section. Actors break their lines into 'beats' with a goal for each. People remember 'pick up a pen' better if they actually pick up a pen while learning it."
+        "b": "Fifteen-year-old Corinna Draschl, who won the poem event at the world championship, imagines how the writer felt in each short section. Actors break their lines into 'beats' with a goal for each. People remember 'pick up a pen' better if they actually pick up a pen while learning it.",
+        "w": [
+         {
+          "t": "Psychologists Helga and Tony Noice found that professional actors learn lines mainly by working out what each line means and what the character wants, not by rote repetition.",
+          "label": "Noice and Noice research on actors"
+         }
+        ]
        },
        {
         "t": "Words stick when given an image, symbol or feeling",
@@ -326,7 +466,13 @@
       "b": "Ericsson's student SF began able to remember seven digits read aloud. After 250 hours over two years he could remember about ten times as many. As a runner, he saw strings of digits as race times, which stored them directly in long-term memory.",
       "q": "In other words, when it comes to chunking, and to our memory more broadly, what we already know determines what we're able to learn.",
       "p": "Section 10 (ch. 3)",
-      "e": "SF heard 3,492 as '3 minutes 49.2 seconds, near world-record mile time.'"
+      "e": "SF heard 3,492 as '3 minutes 49.2 seconds, near world-record mile time.'",
+      "w": [
+       {
+        "t": "The string FBICIAUSA is nine hard letters, but someone who reads it as FBI, CIA, USA holds just three familiar chunks.",
+        "label": "Acronym chunking"
+       }
+      ]
      },
      {
       "t": "Experts see the world through memory",
@@ -347,7 +493,13 @@
        {
         "t": "Veteran officers read the scene",
         "l": "In simulations, experienced SWAT officers stopped a man with a bomb whom rookies let walk into a school.",
-        "b": "A veteran sees a nervous twitch and compares it with dozens of twitches seen before. The rookie sees a man walking up some steps."
+        "b": "A veteran sees a nervous twitch and compares it with dozens of twitches seen before. The rookie sees a man walking up some steps.",
+        "w": [
+         {
+          "t": "Psychologist Gary Klein described a fire lieutenant who ordered his crew out of a house on a vague feeling that something was wrong. The floor collapsed moments later. The 'hunch' came from years of pattern recognition.",
+          "label": "Gary Klein's firefighter study"
+         }
+        ]
        },
        {
         "t": "Memory is the essence of expertise",
@@ -388,32 +540,62 @@
         "l": "Trying to think like someone better than you, and checking where you fall short, drives improvement.",
         "b": "Benjamin Franklin rebuilt great essays from memory and compared his versions with the originals. The best predictor of chess skill is the time spent alone working through old master games, not games played.",
         "q": "Regular practice simply isn't enough. To improve, we must watch ourselves fail, and learn from our mistakes.",
-        "p": "Section 15 (ch. 8)"
+        "p": "Section 15 (ch. 8)",
+        "w": [
+         {
+          "t": "Benjamin Franklin rewrote essays from The Spectator from memory, then compared his versions with the originals to find and fix his faults.",
+          "label": "Franklin's Autobiography"
+         }
+        ]
        },
        {
         "t": "Treat practice as an experiment",
         "l": "Top memorizers form hypotheses about their weak spots, keep data and test fixes.",
         "b": "Foer kept a spreadsheet of every session. It showed he kept confusing two images that both involved 'riding'. Ed's advice was to focus on one standout detail of each image, or to make the images more distinct.",
-        "e": "Foer changed his seven of spades from a jockey on a racehorse to a tiny rider in a sombrero on a pony, and his times improved."
+        "e": "Foer changed his seven of spades from a jockey on a racehorse to a tiny rider in a sombrero on a pony, and his times improved.",
+        "w": [
+         {
+          "t": "Dave Brailsford's British Cycling team measured and tested many small changes, from bike setup to sleep, in a 'marginal gains' approach that preceded major Olympic success.",
+          "label": "British Cycling marginal gains"
+         }
+        ]
        },
        {
         "t": "How you practice matters more than how long",
         "l": "Years of experience predict skill only weakly; the quality of effortful, monitored practice is what counts.",
         "k": "join",
-        "b": "Pushing past comfort, fast feedback, studying masters and keeping data all serve one aim: never letting the skill slip back onto autopilot."
+        "b": "Pushing past comfort, fast feedback, studying masters and keeping data all serve one aim: never letting the skill slip back onto autopilot.",
+        "w": [
+         {
+          "t": "A review in the Annals of Internal Medicine found that doctors with more years in practice often scored no better, and sometimes worse, on quality measures than younger colleagues.",
+          "label": "Choudhry et al. review (2005)"
+         }
+        ]
        }
       ]
      },
      {
       "t": "Many limits exist only in our heads",
       "l": "Records keep falling in every field as training improves, and once a barrier breaks, others quickly follow.",
-      "b": "Roger Bannister ran the first four-minute mile in 1954. Six weeks later John Landy beat his time, and now every professional middle-distance runner is expected to do it. Olympic swimmers from the early 1900s wouldn't make a good high school team today. At the World Memory Championship, about half the records fall every year."
+      "b": "Roger Bannister ran the first four-minute mile in 1954. Six weeks later John Landy beat his time, and now every professional middle-distance runner is expected to do it. Olympic swimmers from the early 1900s wouldn't make a good high school team today. At the World Memory Championship, about half the records fall every year.",
+      "w": [
+       {
+        "t": "Eliud Kipchoge ran a marathon in under two hours in Vienna, a time long treated as beyond human reach.",
+        "label": "INEOS 1:59 Challenge (2019)"
+       }
+      ]
      },
      {
       "t": "Skill is memory you build on purpose",
       "l": "Expertise is stored patterns, and patterns grow through deliberate practice, so memory feats and expertise in general are made, not born.",
       "k": "join",
-      "b": "Chunking shows that knowledge expands what we can hold. Experts show that stored knowledge changes what we see. The plateau and deliberate practice show how that knowledge is built or neglected, and falling records show how far it can go. Ericsson urged Foer to think of memory as an instrument to practice, not a fixed trait like height."
+      "b": "Chunking shows that knowledge expands what we can hold. Experts show that stored knowledge changes what we see. The plateau and deliberate practice show how that knowledge is built or neglected, and falling records show how far it can go. Ericsson urged Foer to think of memory as an instrument to practice, not a fixed trait like height.",
+      "w": [
+       {
+        "t": "László Polgár set out to show that genius is made. He trained his three daughters in chess from early childhood, and Judit became a grandmaster at 15 in 1991.",
+        "label": "The Polgár sisters"
+       }
+      ]
      }
     ]
    },
@@ -431,7 +613,13 @@
        {
         "t": "Oral poems were encyclopedias",
         "l": "Epic poetry carried a culture's ethics, history and know-how, and professional memorizers kept sacred texts alive.",
-        "b": "Classicist Eric Havelock argued that oral poetry was the core of a citizen's education. India had priests who memorized the Vedas exactly. Pre-Islamic Arab poets had official memorizers, and Jewish oral law was held by hired 'reciters'. The Buddha's teachings passed by mouth for four centuries."
+        "b": "Classicist Eric Havelock argued that oral poetry was the core of a citizen's education. India had priests who memorized the Vedas exactly. Pre-Islamic Arab poets had official memorizers, and Jewish oral law was held by hired 'reciters'. The Buddha's teachings passed by mouth for four centuries.",
+        "w": [
+         {
+          "t": "The Vedas were passed down orally for many centuries through precise chanting methods. UNESCO recognizes the tradition of Vedic chanting as intangible heritage.",
+          "label": "Vedic chanting"
+         }
+        ]
        },
        {
         "t": "Homer's quirks were memory aids",
@@ -439,7 +627,13 @@
         "b": "That is why Achilles is 'swift-footed' even when sitting down. Parry recorded Balkan bards who said they sang 'word for word' yet varied each performance. Oral poems get worn smooth over many tellings, like pebbles in a stream. Rhyme, rhythm, concrete images and song make words stick.",
         "q": "Song is the ultimate structuring device for language.",
         "p": "Section 13 (ch. 6)",
-        "e": "Children learn the alphabet as a song rather than as 26 separate letters."
+        "e": "Children learn the alphabet as a song rather than as 26 separate letters.",
+        "w": [
+         {
+          "t": "Recorded by Milman Parry and Albert Lord in the 1930s, the Bosnian singer Avdo Međedović composed epics thousands of lines long from memory using stock formulas.",
+          "label": "Avdo Međedović"
+         }
+        ]
        },
        {
         "t": "A trained memory built character",
@@ -465,7 +659,13 @@
         "l": "In Plato's Phaedrus, Socrates warns that writing will make people forgetful and give them the look of wisdom without the substance.",
         "b": "In the myth he tells, the Egyptian king Thamus turns down the god Theuth's gift of writing. The irony is that we know Socrates' objection only because his students wrote it down.",
         "q": "What you have discovered is a recipe not for memory, but for reminding.",
-        "p": "Section 14 (ch. 7)"
+        "p": "Section 14 (ch. 7)",
+        "w": [
+         {
+          "t": "Nicholas Carr's Atlantic essay echoed Socrates, worrying that the web was eroding our capacity for deep reading and concentration.",
+          "label": "'Is Google Making Us Stupid?' (2008)"
+         }
+        ]
        },
        {
         "t": "Scrolls served those who already knew them",
@@ -478,7 +678,13 @@
        {
         "t": "Indexes made books searchable",
         "l": "Bound pages, chapters, concordances and indexes let readers find a passage without memorizing the whole book.",
-        "b": "The codex, with pages bound at the spine, replaced the scroll by about the year 400. A concordance (a full word index) of the Bible was compiled by 500 Parisian monks in the 13th century. Historian Ivan Illich speaks of a pre-index and post-index Middle Ages. Indexes let books be used the way the brain works, by jumping straight to what you need."
+        "b": "The codex, with pages bound at the spine, replaced the scroll by about the year 400. A concordance (a full word index) of the Bible was compiled by 500 Parisian monks in the 13th century. Historian Ivan Illich speaks of a pre-index and post-index Middle Ages. Indexes let books be used the way the brain works, by jumping straight to what you need.",
+        "w": [
+         {
+          "t": "Melvil Dewey's numbering scheme let any reader find a book on a library shelf by subject, without knowing the collection.",
+          "label": "Dewey Decimal Classification (1876)"
+         }
+        ]
        },
        {
         "t": "Being learned came to mean knowing where to look",
@@ -486,7 +692,13 @@
         "k": "join",
         "b": "Socrates' fear, the way scrolls depended on memory, and the arrival of indexes trace one arc: tools that once helped memory began to replace it. Scholars like Peter of Ravenna still aimed to be 'living concordances', with whole libraries filed in their heads.",
         "q": "Erudition evolved from possessing information internally to knowing how and where to find it in the labyrinthine world of external memory.",
-        "p": "Section 8 (ch. 1)"
+        "p": "Section 8 (ch. 1)",
+        "w": [
+         {
+          "t": "In a Science study, people who expected information to be saved on a computer remembered the facts less well, but remembered better where to find them.",
+          "label": "Sparrow et al., 'Google effects on memory' (2011)"
+         }
+        ]
        }
       ]
      },
@@ -495,7 +707,13 @@
       "l": "Once books were plentiful, people switched from reading a few texts over and over to reading many once and forgetting them.",
       "b": "Historian Robert Darnton describes the shift from **intensive** to **extensive** reading. In the first century after Gutenberg the number of books grew fourteenfold. Montaigne admitted he leafed through books rather than studying them. Foer remembers almost nothing of Wuthering Heights except a character named Heathcliff.",
       "q": "We read and read and read, and we forget and forget and forget.",
-      "p": "Section 14 (ch. 7)"
+      "p": "Section 14 (ch. 7)",
+      "w": [
+       {
+        "t": "Eye-tracking by the Nielsen Norman Group showed that web readers scan pages in an F-shaped pattern and read only a fraction of the words.",
+        "label": "F-shaped reading pattern (2006)"
+       }
+      ]
      },
      {
       "t": "The art faded into magic and hucksterism",
@@ -509,7 +727,13 @@
        {
         "t": "Salesmen sold it as a quick fix",
         "l": "19th-century 'memory doctors' like Alphonse Loisette sold memory tricks as secret systems, and Mark Twain fell for one.",
-        "b": "Loisette, born Marcus Dwight Larrowe and holding no degree, made students sign secrecy contracts and earned a fortune. A rival exposed his methods as borrowed or oversold. Twain endorsed him, later regretted it, and lost money on his own history memory game. Foer sees echoes in Tony Buzan's modern empire, with its trademarked Mind Maps and claims like 'the brain is a muscle', which Ed mocks."
+        "b": "Loisette, born Marcus Dwight Larrowe and holding no degree, made students sign secrecy contracts and earned a fortune. A rival exposed his methods as borrowed or oversold. Twain endorsed him, later regretted it, and lost money on his own history memory game. Foer sees echoes in Tony Buzan's modern empire, with its trademarked Mind Maps and claims like 'the brain is a muscle', which Ed mocks.",
+        "w": [
+         {
+          "t": "Kevin Trudeau sold his 'Mega Memory' course through late-night infomercials in the 1990s, a modern heir of the memory doctors.",
+          "label": "Mega Memory infomercials"
+         }
+        ]
        },
        {
         "t": "Promises to end forgetting mislead",
@@ -524,7 +748,13 @@
       "l": "Computer scientist Gordon Bell records nearly everything he sees and hears, pointing toward a future where machines remember for us.",
       "b": "Bell wears a camera that snaps what he sees, records his calls and scans every paper he reads. Searching for a house he once viewed online, he found it by locating the phone call he was on at the time. His motto is never to filter. Implants that link brains to computers already exist in early forms, which raises the question of why anyone should bother remembering.\n\nFoer suggests that outside memories may be best seen as extensions of ourselves. Even inside the head, many memories are reachable only with the right cue.",
       "q": "At least as far back as Socrates's diatribe against writing, our memories have always extended beyond our brains and into other storage containers.",
-      "p": "Section 14 (ch. 7)"
+      "p": "Section 14 (ch. 7)",
+      "w": [
+       {
+        "t": "This small clip-on camera automatically snapped photos every half minute so wearers could keep a visual record of their whole day.",
+        "label": "Narrative Clip (2013)"
+       }
+      ]
      },
      {
       "t": "We gained a vast memory and lost our own",
@@ -561,7 +791,13 @@
         "k": "join",
         "b": "The reformers were right about boring drills but wrong to throw out memory itself. Matthews shows that the art can be lively and that facts give understanding something to work on.",
         "q": "You can't learn without memorizing, and if done right, you can't memorize without learning.",
-        "p": "Section 16 (ch. 9)"
+        "p": "Section 16 (ch. 9)",
+        "w": [
+         {
+          "t": "Students who practiced recalling a passage remembered it much better a week later than students who spent the same time rereading it.",
+          "label": "Roediger and Karpicke testing effect (2006)"
+         }
+        ]
        }
       ]
      },
@@ -570,14 +806,26 @@
       "l": "New information sticks only if there is existing knowledge to attach it to.",
       "b": "Baseball fans who read an account of half an inning remembered the important plays. Casual fans remembered the weather. Visiting Shanghai with no knowledge of Chinese history, Foer found he couldn't take in what he saw, because nothing had anything to stick to.",
       "q": "Memory is like a spiderweb that catches new information. The more it catches, the bigger it grows. And the bigger it grows, the more it catches.",
-      "p": "Section 16 (ch. 9)"
+      "p": "Section 16 (ch. 9)",
+      "w": [
+       {
+        "t": "Weak readers who knew baseball understood and recalled a passage about a baseball game better than strong readers who didn't know the sport.",
+        "label": "Recht and Leslie baseball study (1988)"
+       }
+      ]
      },
      {
       "t": "Invention comes from inventory",
       "l": "New ideas come from recombining old ones, so a richer, well-organized memory feeds creativity.",
       "b": "The Latin root inventio gives us both 'inventory' and 'invention'. Medieval scholars used trained memory to compose prayers, sermons and poems, not just to store them. Buzan calls creativity 'future memory'. One study found that students who took notes as Mind Maps retained about 10 percent more.",
       "q": "Invention was a product of inventorying.",
-      "p": "Section 16 (ch. 9)"
+      "p": "Section 16 (ch. 9)",
+      "w": [
+       {
+        "t": "In his Stanford commencement speech, Steve Jobs said a calligraphy class he dropped in on at Reed College later shaped the Macintosh's typefaces.",
+        "label": "Jobs at Stanford (2005)"
+       }
+      ]
      },
      {
       "t": "New memories stretch time",
@@ -585,7 +833,13 @@
       "b": "Explorer Michel Siffre spent two months alone in a cave in 1962. When his team called him out on September 14, his journal said August 20. William James noted that years grow 'hollow' as life turns routine. Ed tries to live longer, subjectively, by filling his life with memorable landmarks.",
       "q": "Monotony collapses time; novelty unfolds it.",
       "p": "Section 11 (ch. 4)",
-      "e": "A week of travel in a new city feels longer in memory than a month at a desk."
+      "e": "A week of travel in a new city feels longer in memory than a month at a desk.",
+      "w": [
+       {
+        "t": "David Eagleman dropped volunteers into a net from a tall tower. They judged their fall to have lasted longer than it did, which he attributed to the denser memories laid down during a frightening, novel event.",
+        "label": "Eagleman free-fall experiment (2007)"
+       }
+      ]
      },
      {
       "t": "Without memory the self stops growing",
@@ -599,7 +853,13 @@
       "l": "S and Borges's fictional Funes show that a memory unable to drop trivia can't generalize or tell what matters.",
       "b": "S had to teach himself the 'art of forgetting' by telling himself that unwanted information was meaningless. Working memory exists partly to filter. Memory serves thinking by choosing, not by keeping everything.",
       "q": "To think … is to forget.",
-      "p": "Section 9 (ch. 2)"
+      "p": "Section 9 (ch. 2)",
+      "w": [
+       {
+        "t": "Jill Price, the first person described with highly superior autobiographical memory, recalls nearly every day of her life in detail and has called it a burden rather than a gift.",
+        "label": "Jill Price, HSAM (2006)"
+       }
+      ]
      },
      {
       "t": "What we remember shapes what we can do",
@@ -639,7 +899,17 @@
       "l": "Making an image forces you to dwell on something, so memory training is really training in attention.",
       "b": "We forget new names mostly because we are thinking about what to say next. The techniques force a mindfulness that is normally missing. Even S and Funes, for all their suffering, may have lived a richer world because they captured it.",
       "q": "Remembering can only happen if you decide to take notice.",
-      "p": "Section 19 (epilogue)"
+      "p": "Section 19 (epilogue)",
+      "w": [
+       {
+        "t": "About half of viewers counting basketball passes failed to notice a person in a gorilla suit walking through the scene. Without attention, nothing gets encoded.",
+        "label": "Invisible gorilla (Simons and Chabris, 1999)"
+       },
+       {
+        "t": "Most Americans could not pick out the correct design of a penny, despite handling thousands, because they had never paid attention to its details.",
+        "label": "Nickerson and Adams penny study (1979)"
+       }
+      ]
      },
      {
       "t": "Cultivating memory keeps us human",

@@ -49,7 +49,13 @@
         "l": "Grouping items into chunks, like the three blocks of a phone number, lets people hold far more than four loose pieces.",
         "b": "Recall stays near perfect with one to three items per category and drops steadily as categories grow. Broadbent found that people recall familiar sets like the Seven Dwarfs in clusters of two to four.",
         "e": "A 12-topic talk on running a small business becomes three groups: selling, marketing, and the business side of the business.",
-        "p": "Ch. 9"
+        "p": "Ch. 9",
+        "img": {
+         "src": "img/02.jpg",
+         "cap": "A chessboard in mid game. Expert players store the whole position as a single chunk, which lets them hold far more than a few loose pieces.",
+         "alt": "Chessboard with pieces in mid game",
+         "p": "section 18"
+        }
        },
        {
         "t": "Three or four chunks, revealed in steps",
@@ -59,7 +65,13 @@
         "q": "Progressive disclosure means providing only the information people need at the moment.",
         "p": "Ch. 1"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "A line chart showing that recall is near perfect for one to three items in a category and drops steadily as categories grow larger. It shows how little the mind can hold at once.",
+       "alt": "Line chart of percent of items remembered falling as items per category increase",
+       "p": "section 17"
+      }
      },
      {
       "t": "Ideas stick only when used and connected",
@@ -69,7 +81,13 @@
         "t": "Repetition and schemas build lasting memory",
         "l": "Repeating something strengthens the links between neurons, and fitting it into an existing mental framework makes it easy to store and find.",
         "b": "Memories are stored as patterns of connections between neurons. Repeat a pattern often enough and starting it triggers the rest. A *schema* is a bundle of knowledge stored as one unit, the way 'head' holds eyes, nose and hair. Experts pack whole chessboards into a single schema while beginners need dozens of small ones.",
-        "p": "Ch. 10"
+        "p": "Ch. 10",
+        "img": {
+         "src": "img/03.jpg",
+         "cap": "A close-up photo of a smiling face. Eyes, nose, mouth and hair are all stored as one schema called a head, and that makes the parts easier to remember.",
+         "alt": "Close-up portrait of a smiling man",
+         "p": "section 18"
+        }
        },
        {
         "t": "Memory rebuilds and forgets on purpose",
@@ -272,14 +290,26 @@
         "l": "Reading and listening use competing channels, so a slide full of words silences the speaker.",
         "b": "Half the brain's resources go to vision, which is exactly why visuals must be fewer, not more. Use slides for simple photos or diagrams that fit the message. Press the b key to blank the screen when telling a story. Plan the talk without slides first.",
         "q": "Know what to call slides with a lot of text on them? Your notes!",
-        "p": "Ch. 40"
+        "p": "Ch. 40",
+        "img": {
+         "src": "img/06.jpg",
+         "cap": "A slide crowded with bullet points about a target customer. A slide like this forces the audience to read, so they stop listening to the speaker.",
+         "alt": "Text-heavy slide titled What We Know About Our Target Customer",
+         "p": "section 51"
+        }
        },
        {
         "t": "Hard to read means hard to do",
         "l": "When text is hard to read, people judge the idea itself as harder, so any words on screen must be easy to read.",
         "b": "Instructions for an exercise printed in a fancy script font made people estimate it would take nearly twice as long. Serif versus sans serif makes no difference. Capitals are slow only because we rarely read them. A title gives a paragraph its meaning. Below about 30-point type there is probably too much text.\n\nColor matters too. Red next to blue strains the eyes. About 9 percent of men are color blind, so add a second cue beyond color. Colors carry meanings: to accountants, red means losing money.",
         "q": "If people have trouble reading the font, they will transfer that feeling of difficulty to the meaning of the presentation itself",
-        "p": "Ch. 46"
+        "p": "Ch. 46",
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "The same exercise instructions printed in a plain font and in a decorative script. People who read the script version judged the exercise harder and expected it to take about twice as long.",
+         "alt": "Exercise instructions shown in a simple font and in a hard-to-read script font",
+         "p": "section 57"
+        }
        },
        {
         "t": "You are the presentation, not the slides",
@@ -287,9 +317,21 @@
         "b": "Audiences that read left to right scan from the left, so stand to the left of the screen as they see it, using a handheld remote. If people only came to read slides, a report would have done.",
         "k": "join",
         "q": "If you are giving a presentation, then you are the critical part of the message, not your slides.",
-        "p": "Ch. 43"
+        "p": "Ch. 43",
+        "img": {
+         "src": "img/07.jpg",
+         "cap": "A presenter standing to the left of the screen, which is where an audience that reads left to right looks first. Setting up the stage this way makes the speaker the first thing people see.",
+         "alt": "Presenter standing left of a projection screen, gesturing toward the slide",
+         "p": "section 54"
+        }
        }
-      ]
+      ],
+      "img": {
+       "src": "img/08.jpg",
+       "cap": "Four brain diagrams showing that viewing, hearing, speaking and generating words each light up different regions. Reading and listening draw on separate processes that the brain cannot run at the same time.",
+       "alt": "Four brain illustrations highlighting areas for viewing, listening, speaking and generating words",
+       "p": "section 56"
+      }
      },
      {
       "t": "The room quietly sets the audience's state",
@@ -305,7 +347,13 @@
         "t": "People must see you, in good light",
         "l": "Dim lights put people to sleep, and poor sightlines hide the speaker, so keep the lights up and the seating clear.",
         "b": "Modern projectors don't need a dark room. Banquet layouts leave many seats facing away from the speaker. Tables of four to eight signal that the session will be interactive, and people engage most with those they face.",
-        "p": "Ch. 55"
+        "p": "Ch. 55",
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "A banquet rounds seating plan with the many seats that have poor sightlines to the speaker highlighted. It shows how a standard layout can hide the presenter from much of the audience.",
+         "alt": "Diagram of round tables with seats facing away from the front highlighted",
+         "p": "section 67"
+        }
        },
        {
         "t": "Discomfort beats any content",
@@ -318,7 +366,13 @@
         "l": "Check the room from the audience's chairs before they arrive, and fix what you can.",
         "b": "Send a layout diagram ahead of time, but don't trust it. More than half the time the room isn't set up as asked. The author once got a panel moved to a room for 250 instead of 100.",
         "k": "join",
-        "p": "Ch. 60"
+        "p": "Ch. 60",
+        "img": {
+         "src": "img/11.jpg",
+         "cap": "A modified banquet layout angles the tables toward the front so everyone can see the speaker. The author notes rooms rarely match the layout you request, so arriving early lets you make this kind of fix.",
+         "alt": "Diagram of two angled tables with chairs facing the front of the room",
+         "p": "section 67"
+        }
        }
       ]
      },
@@ -387,7 +441,13 @@
         "t": "Nature and music lift the mood",
         "l": "Pastoral scenes and music people love produce good feelings and even restore tired attention.",
         "b": "Denis Dutton argues we evolved to love landscapes with water, trees and a path. A walk in an arboretum restored people's focus more than a walk downtown. Music releases *dopamine*, a brain chemical tied to reward. Slides that are orderly yet original also look beautiful.",
-        "p": "Ch. 68"
+        "p": "Ch. 68",
+        "img": {
+         "src": "img/12.jpg",
+         "cap": "A painting of a river winding through trees at sunset, the kind of pastoral scene found on walls everywhere. Scenes like this reliably produce good feelings, which is why they can help set the mood.",
+         "alt": "Painting of a river and trees under a golden evening sky",
+         "p": "section 81"
+        }
        },
        {
         "t": "Scared people want the familiar",
@@ -435,7 +495,13 @@
         "t": "People obey authority figures",
         "l": "People defer to someone in charge far more than they expect, as Milgram's shock experiments showed.",
         "b": "Experts guessed 1 to 2 percent of participants would give the maximum shock on command. Two-thirds did.",
-        "p": "Ch. 72"
+        "p": "Ch. 72",
+        "img": {
+         "src": "img/13.jpg",
+         "cap": "The shock generator used in Milgram's obedience experiments, with its row of voltage switches. Participants kept pressing these switches because an authority figure told them to.",
+         "alt": "Milgram experiment shock generator with a row of switches and a dial",
+         "p": "section 86"
+        }
        },
        {
         "t": "Audiences judge you in a second",
@@ -467,7 +533,13 @@
         "t": "Posture signals confidence or nerves",
         "l": "Facing people directly, standing balanced with nothing in between and keeping the head straight read as confident. Leaning, tilting and fidgeting read as weak or nervous.",
         "b": "Posture also works in reverse. Taking a confident stance makes you feel more confident, so practice it backstage before you go on. Move toward people before an important point and stand still while making it.",
-        "p": "Ch. 75"
+        "p": "Ch. 75",
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "A presenter faces the camera full front with a balanced stance and open hands. Facing people directly like this reads as authority and confidence.",
+         "alt": "Smiling man in a suit facing forward with open hands",
+         "p": "section 89"
+        }
        },
        {
         "t": "Hand gestures say what you mean",
@@ -572,7 +644,13 @@
         "t": "Autonomy and mastery drive people",
         "l": "People want to do things their own way and to feel themselves getting better, which is why they volunteer expert work for free.",
         "b": "Let people pick their case study, form their own teams, sometimes work alone, and choose their call to action. Give exercises where they show themselves they've mastered something.",
-        "p": "Ch. 39"
+        "p": "Ch. 39",
+        "img": {
+         "src": "img/05.jpg",
+         "cap": "A curve showing mastery rising over time and flattening without ever reaching an endpoint. This endless approach is part of why mastery motivates people so strongly.",
+         "alt": "Asymptote curve of level of mastery over time",
+         "p": "section 44"
+        }
        },
        {
         "t": "Show progress, give quick wins, hand over choices",
@@ -591,7 +669,13 @@
         "t": "Unpredictable rewards work hardest",
         "l": "Rewarding a behavior some of the time, unpredictably, produces the most of it, as slot machines prove.",
         "b": "B. F. Skinner's *variable ratio schedule* rewards after an unpredictable number of actions. Reward speaking up with a smile, a nod or candy, but not every time. To stop a behavior, such as someone hogging questions, withdraw all attention.",
-        "p": "Ch. 29"
+        "p": "Ch. 29",
+        "img": {
+         "src": "img/04.jpg",
+         "cap": "A chart comparing four reinforcement schedules. The variable ratio schedule, where rewards come unpredictably, produces the steepest climb in responses.",
+         "alt": "Line chart of responses over time for variable ratio, fixed ratio, variable interval and fixed interval schedules",
+         "p": "section 39"
+        }
        },
        {
         "t": "Behavior can be shaped step by step",

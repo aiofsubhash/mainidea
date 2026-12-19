@@ -38,20 +38,38 @@
        {
         "t": "Four Horsemen cause most deaths",
         "l": "Heart disease, cancer, brain-destroying diseases like Alzheimer's, and type 2 diabetes with related metabolic problems will likely kill almost everyone reading this.",
-        "b": "Unless you do something very risky, like BASE jumping or texting while driving, one of these four will probably end your life. Attia calls them the Four Horsemen. Medicine has thrown huge resources at each one, with little success except against heart disease."
+        "b": "Unless you do something very risky, like BASE jumping or texting while driving, one of these four will probably end your life. Attia calls them the Four Horsemen. Medicine has thrown huge resources at each one, with little success except against heart disease.",
+        "w": [
+         {
+          "t": "Year after year the CDC's national mortality data list heart disease and cancer as the two leading causes of death in the US, with Alzheimer's disease and diabetes also in the top ten.",
+          "label": "CDC National Vital Statistics leading causes of death"
+         }
+        ]
        },
        {
         "t": "These diseases start decades before diagnosis",
         "l": "By the time a heart attack, tumor, or diabetes is diagnosed, the disease has usually been growing for years or decades.",
         "b": "A \"sudden\" heart attack has typically been building in the arteries for twenty years. Medicine still waits for a diagnosis before acting.\n\nType 2 diabetes shows how odd this is. A blood test value (HbA1c, an estimate of average blood sugar) of 6.5 percent means full treatment. At 6.4 percent you are told to watch and wait. But the disease is a spectrum, not an on and off switch. Smoking bans have saved more lung cancer lives than any late-stage treatment.",
         "q": "Type 2 diabetes is merely the last stop on the line.",
-        "p": "Ch. 1, section 8"
+        "p": "Ch. 1, section 8",
+        "w": [
+         {
+          "t": "Studies of families carrying inherited Alzheimer's mutations found that amyloid buildup and other brain changes begin about two decades before memory symptoms appear.",
+          "label": "Dominantly Inherited Alzheimer Network study (2012)"
+         }
+        ]
        },
        {
         "t": "Intervene before the eggs start falling",
         "k": "join",
         "l": "Since slow diseases start early and late treatment barely works, the only winning move is to step in early or prevent them entirely.",
         "b": "The Four Horsemen tell us *what* we are fighting. Their long hidden start tells us *when* to fight: years before any diagnosis. Together they turn the job from catching falling eggs into stopping the thrower on the roof."
+       }
+      ],
+      "w": [
+       {
+        "t": "In 1900 the top US killers were pneumonia and influenza, tuberculosis, and diarrheal infections. By the late twentieth century heart disease and cancer had taken over the top spots.",
+        "label": "CDC leading causes of death, 1900 vs today"
        }
       ]
      },
@@ -75,7 +93,13 @@
         "t": "Square the curve for bonus decades",
         "k": "join",
         "l": "The aim is to stay strong and sharp far longer, then decline only briefly at the very end.",
-        "b": "Healthspan's three vectors define what we are protecting. The Marginal Decade shows what happens if we don't. Together they set the objective: a curve that stays high into the eighties and nineties and then drops fast, turning the Marginal Decade into Bonus Decades.\n\nLifespan and healthspan are linked. Building fitness and strength lowers the risk of death more than any medication, so tactics aim at healthspan first and lifespan follows."
+        "b": "Healthspan's three vectors define what we are protecting. The Marginal Decade shows what happens if we don't. Together they set the objective: a curve that stays high into the eighties and nineties and then drops fast, turning the Marginal Decade into Bonus Decades.\n\nLifespan and healthspan are linked. Building fitness and strength lowers the risk of death more than any medication, so tactics aim at healthspan first and lifespan follows.",
+        "w": [
+         {
+          "t": "Stanford physician James Fries proposed that if the onset of chronic illness could be pushed later, sickness would be squeezed into a short period just before death. He called this the compression of morbidity.",
+          "label": "James Fries, NEJM (1980)"
+         }
+        ]
        }
       ]
      },
@@ -83,7 +107,13 @@
       "t": "Medicine 2.0 beat acute disease, not chronic",
       "l": "Modern science-based medicine conquered infections and injuries, but has made little headway against the slow killers.",
       "b": "Attia sees two eras so far. **Medicine 1.0**, from Hippocrates on, relied on observation and guesswork, like bloodletting. **Medicine 2.0** arrived with germ theory and the scientific method. It brought handwashing (Semmelweis was mocked for urging it), antibiotics, vaccines, and fast COVID vaccines.\n\nBut take away deaths from the top eight infectious diseases and death rates barely fell during the twentieth century. Cancer death rates have hardly moved since the War on Cancer began. Insurance pays generously for treatment and almost nothing for prevention.",
-      "e": "Insurance will cover surgery and rehab after an older woman breaks her hip, but not the exercise program that would have kept her from falling."
+      "e": "Insurance will cover surgery and rehab after an older woman breaks her hip, but not the exercise program that would have kept her from falling.",
+      "w": [
+       {
+        "t": "Penicillin, discovered by Alexander Fleming in 1928 and mass produced during World War II, turned many once deadly infections into easily cured ones. It is a classic triumph of acute-care medicine.",
+        "label": "Penicillin (1928, mass produced 1940s)"
+       }
+      ]
      },
      {
       "t": "Four shifts define Medicine 3.0",
@@ -92,12 +122,24 @@
        {
         "t": "Prevention comes before treatment",
         "l": "Noah built the ark before the rain, and Medicine 3.0 studies the weather instead of learning how to get dry.",
-        "b": "Medicine 2.0 works out how to get dry after the rain starts. Medicine 3.0 asks whether we need a better roof or a boat, long before the storm."
+        "b": "Medicine 2.0 works out how to get dry after the rain starts. Medicine 3.0 asks whether we need a better roof or a boat, long before the storm.",
+        "w": [
+         {
+          "t": "Starting in 1948, the Framingham study followed thousands of healthy residents of a Massachusetts town. It identified blood pressure, cholesterol and smoking as risk factors for heart disease long before people got sick.",
+          "label": "Framingham Heart Study (1948)"
+         }
+        ]
        },
        {
         "t": "Treat the person, not the average",
         "l": "Clinical trials report averages, but no patient is average, so evidence should inform each decision rather than dictate it.",
-        "b": "Trials mix many different people and report a single average result. Medicine 3.0 asks how a given patient is similar to, or different from, the people studied. Attia calls this **evidence-informed** rather than evidence-based medicine."
+        "b": "Trials mix many different people and report a single average result. Medicine 3.0 asks how a given patient is similar to, or different from, the people studied. Attia calls this **evidence-informed** rather than evidence-based medicine.",
+        "w": [
+         {
+          "t": "The FDA halved the recommended starting dose of the sleep drug zolpidem (Ambien) for women. Women cleared the drug more slowly and were more likely to be impaired the next morning, something the original average dose had hidden.",
+          "label": "FDA Ambien dosing change (2013)"
+         }
+        ]
        },
        {
         "t": "Weigh risk honestly, including doing nothing",
@@ -107,7 +149,13 @@
        {
         "t": "See decades ahead, not ten years",
         "l": "Chronic disease takes decades, so risk has to be judged over thirty or forty years, not the usual ten.",
-        "b": "The Titanic ignored ice warnings and had no radar. Modern ships see icebergs days away and make small early course corrections. Medicine's \"radar\" is weak: the longest drug trials run a few years and standard risk calculators look ten years out. A 40-year-old should care about her 30- or 40-year risk."
+        "b": "The Titanic ignored ice warnings and had no radar. Modern ships see icebergs days away and make small early course corrections. Medicine's \"radar\" is weak: the longest drug trials run a few years and standard risk calculators look ten years out. A 40-year-old should care about her 30- or 40-year risk.",
+        "w": [
+         {
+          "t": "The American Heart Association's PREVENT calculator estimates 30-year as well as 10-year cardiovascular risk, which gives younger adults a fuller picture of their long-range risk.",
+          "label": "AHA PREVENT risk calculator (2023)"
+         }
+        ]
        },
        {
         "t": "The patient becomes the captain",
@@ -133,7 +181,13 @@
        {
         "t": "Combine five kinds of evidence when trials can't reach",
         "l": "No trial can follow people for a lifetime, so Attia combines five weaker kinds of evidence that together point the way.",
-        "b": "The five sources:\n- studies of **centenarians**\n- **animal** lifespan studies, trusted more when a result holds from worms to monkeys\n- human studies of the **Horsemen** diseases\n- **molecular** insights into how cells age\n- **Mendelian randomization**, which uses random gene variants as a natural experiment to tell cause from coincidence\n\nFor example, raw data suggested low LDL cholesterol might cause cancer. Gene-based analysis showed it does not, while high LDL does cause heart disease."
+        "b": "The five sources:\n- studies of **centenarians**\n- **animal** lifespan studies, trusted more when a result holds from worms to monkeys\n- human studies of the **Horsemen** diseases\n- **molecular** insights into how cells age\n- **Mendelian randomization**, which uses random gene variants as a natural experiment to tell cause from coincidence\n\nFor example, raw data suggested low LDL cholesterol might cause cancer. Gene-based analysis showed it does not, while high LDL does cause heart disease.",
+        "w": [
+         {
+          "t": "No one could randomize people to smoke for decades. Epidemiologist Austin Bradford Hill instead set out criteria such as strength, consistency, dose response and biological plausibility for weighing many kinds of evidence together to judge that smoking causes lung cancer.",
+          "label": "Bradford Hill criteria (1965)"
+         }
+        ]
        },
        {
         "t": "Think in probabilities, not proof",
@@ -170,7 +224,13 @@
         "t": "Their habits don't explain them",
         "l": "Many centenarians smoked, drank, and skipped exercise, so their secret is not a lifestyle to copy.",
         "b": "In a study of nearly 500 Ashkenazi Jewish centenarians, they were no more health-conscious than anyone else. Many smoked and drank, and the men exercised less at 70 than their peers.",
-        "e": "Jeanne Calment, the oldest person ever verified, smoked until 117 and died at 122."
+        "e": "Jeanne Calment, the oldest person ever verified, smoked until 117 and died at 122.",
+        "w": [
+         {
+          "t": "Nir Barzilai's team compared Ashkenazi Jewish centenarians with people from the general population born around the same time. The long-lived group was no more likely to exercise, eat well or avoid smoking and drinking.",
+          "label": "Barzilai's Longevity Genes Project (2011)"
+         }
+        ]
        },
        {
         "t": "Their sick years are short",
@@ -195,6 +255,12 @@
         "q": "In the end, I think that the centenarians’ secret comes down to one word: resilience.",
         "p": "Ch. 4, section 12"
        }
+      ],
+      "w": [
+       {
+        "t": "Thomas Perls's long-running study of people aged 100 and over found that many of them delayed the onset of major age-related diseases until very late in life.",
+        "label": "New England Centenarian Study"
+       }
       ]
      },
      {
@@ -204,7 +270,13 @@
        {
         "t": "Rapamycin extended mammal lifespan",
         "l": "A molecule from Easter Island soil became the first drug shown to lengthen the lives of mammals.",
-        "b": "A Canadian expedition brought back soil from Easter Island (Rapa Nui) in 1964. Biochemist Suren Sehgal found an antifungal compound in it. When his lab closed he hid a jar of it in his home freezer, and later revived the work. The drug became a transplant medicine.\n\nIn 2009, three labs showed it extended mouse lifespan even when started late in life. Other labs repeated the result, unlike hyped supplements such as resveratrol. Testing it on healthy humans is blocked partly because regulators do not treat slowing aging as a legitimate goal. A large trial in pet dogs is under way."
+        "b": "A Canadian expedition brought back soil from Easter Island (Rapa Nui) in 1964. Biochemist Suren Sehgal found an antifungal compound in it. When his lab closed he hid a jar of it in his home freezer, and later revived the work. The drug became a transplant medicine.\n\nIn 2009, three labs showed it extended mouse lifespan even when started late in life. Other labs repeated the result, unlike hyped supplements such as resveratrol. Testing it on healthy humans is blocked partly because regulators do not treat slowing aging as a legitimate goal. A large trial in pet dogs is under way.",
+        "w": [
+         {
+          "t": "Researchers at the University of Washington run a placebo-controlled trial testing whether low-dose rapamycin can extend healthy life in middle-aged pet dogs.",
+          "label": "Dog Aging Project TRIAD trial"
+         }
+        ]
        },
        {
         "t": "mTOR balances growth against scarcity",
@@ -216,12 +288,24 @@
        {
         "t": "Scarcity switches on cleanup",
         "l": "When fuel runs low, sensors like AMPK build new mitochondria and trigger autophagy, the cell recycling its own junk.",
-        "b": "**AMPK** works like a car's low-fuel light. It fires during fasting and exercise, prompts new, efficient **mitochondria** (the cell's energy factories), and turns mTOR down.\n\n**Autophagy** means \"self-eating.\" The cell breaks down old proteins and clumps of damaged protein linked to Alzheimer's and Parkinson's, then reuses the parts. It declines with age."
+        "b": "**AMPK** works like a car's low-fuel light. It fires during fasting and exercise, prompts new, efficient **mitochondria** (the cell's energy factories), and turns mTOR down.\n\n**Autophagy** means \"self-eating.\" The cell breaks down old proteins and clumps of damaged protein linked to Alzheimer's and Parkinson's, then reuses the parts. It declines with age.",
+        "w": [
+         {
+          "t": "Yoshinori Ohsumi won the Nobel Prize in Physiology or Medicine for discovering, in starved yeast cells, the genes that drive autophagy, the cell's self-recycling process.",
+          "label": "Ohsumi Nobel Prize (2016)"
+         }
+        ]
        },
        {
         "t": "Eating less extends lab lives",
         "l": "Cutting calories by a quarter or so lengthens life in almost every lab animal, but it is not a practical human tactic.",
-        "b": "In the sixteenth century, Venetian Alvise Cornaro cured his own feasting-induced illness by eating very little and lived into his eighties. Since the 1930s, calorie restriction without malnutrition has lengthened life in rodents, worms, flies, dogs, and more.\n\nBut very lean animals die more easily from infection and cold, and few humans can sustain it. Its real value is what it taught us about the cell's pathways."
+        "b": "In the sixteenth century, Venetian Alvise Cornaro cured his own feasting-induced illness by eating very little and lived into his eighties. Since the 1930s, calorie restriction without malnutrition has lengthened life in rodents, worms, flies, dogs, and more.\n\nBut very lean animals die more easily from infection and cold, and few humans can sustain it. Its real value is what it taught us about the cell's pathways.",
+        "w": [
+         {
+          "t": "In this NIH-funded trial, healthy non-obese adults tried to cut calories by 25 percent for two years. On average they managed only about half that, which shows how hard sustained calorie restriction is for people.",
+          "label": "CALERIE trial"
+         }
+        ]
        },
        {
         "t": "Metabolism plays an outsize role in aging",
@@ -265,7 +349,13 @@
        {
         "t": "Thin is not the same as healthy",
         "l": "About a third of obese people are metabolically healthy, while many normal-weight people are not, and they may be the most at risk.",
-        "b": "**Metabolic syndrome** means having three of five markers: high blood pressure, high triglycerides, low HDL, a large waist, and high fasting glucose. About a third of people with it are not obese. In one large analysis, normal-weight but metabolically unhealthy people had more than triple the risk of death or heart events. A small fat tank, common in people of Asian descent, can make a thin person overflow early."
+        "b": "**Metabolic syndrome** means having three of five markers: high blood pressure, high triglycerides, low HDL, a large waist, and high fasting glucose. About a third of people with it are not obese. In one large analysis, normal-weight but metabolically unhealthy people had more than triple the risk of death or heart events. A small fat tank, common in people of Asian descent, can make a thin person overflow early.",
+        "w": [
+         {
+          "t": "Jimmy Bell's whole-body MRI scans at Imperial College London showed that many normal-weight people carried large amounts of hidden fat around their organs. He called them TOFI, thin outside, fat inside.",
+          "label": "TOFI MRI research, Imperial College London"
+         }
+        ]
        },
        {
         "t": "Insulin resistance begins in muscle",
@@ -302,19 +392,37 @@
         "t": "Plaque builds quietly from youth",
         "l": "Particles slip into artery walls, get damaged, and draw immune cells, starting plaques that many teenagers already have.",
         "b": "Stuck LDL becomes oxidized. Immune cells swallow it and turn into foam cells, which form fatty streaks and then plaque with a scar-like cap. Smoking and high blood pressure injure the artery lining and speed this up. Calcium shows up on scans only late, and unstable soft plaque is the bigger danger.\n\nUp to a third of 16- to 20-year-olds who died of other causes already had plaques. Half of major heart events in men happen before 65.",
-        "e": "At 36, Attia's calcium score was only 6, but that was higher than 75 to 90 percent of men his age, and he was told to do nothing."
+        "e": "At 36, Attia's calcium score was only 6, but that was higher than 75 to 90 percent of men his age, and he was told to do nothing.",
+        "w": [
+         {
+          "t": "Autopsies of young American soldiers killed in Korea, average age about 22, found visible coronary atherosclerosis in a large majority of them.",
+          "label": "Korean War autopsy study, JAMA (1953)"
+         }
+        ]
        },
        {
         "t": "Lp(a) is a hidden inherited killer",
         "l": "An inherited particle called Lp(a) causes many sudden, early heart attacks in people whose usual tests look fine, so everyone should test for it once.",
         "b": "Lp(a) is an LDL particle wrapped in an extra protein that collects damaged fats, gets stuck easily, and promotes clotting. Levels are largely genetic. An estimated 20 to 30 percent of Americans have risky levels. Diet and exercise barely move it, so the main defense is lowering total apoB.",
-        "e": "Journalist Anahad O'Connor, a lean, fit vegetarian in his thirties, had a calcium score of 125 because of high Lp(a)."
+        "e": "Journalist Anahad O'Connor, a lean, fit vegetarian in his thirties, had a calcium score of 125 because of high Lp(a).",
+        "w": [
+         {
+          "t": "Novartis's large Lp(a)HORIZON trial tests pelacarsen, a drug designed specifically to lower Lp(a), to see whether doing so prevents heart attacks and strokes in high-risk patients.",
+          "label": "Lp(a)HORIZON trial of pelacarsen"
+         }
+        ]
        },
        {
         "t": "Early lowering compounds over decades",
         "l": "Because risk tracks lifetime exposure to apoB, lowering it in your thirties prevents far more than waiting until you're older.",
         "b": "Standard guidelines look at ten-year risk, so a 45-year-old with high apoB goes untreated while a 75-year-old with low apoB gets treated. Over a thirty-year horizon, the number of people who need a statin to save one life falls from 33 to 130 down to under 7.\n\nLDL levels near those of newborns appear safe and would make heart disease rare. Attia combines diet with drugs (statins and others) to drive apoB down.",
-        "e": "We don't tell a young smoker to wait until 65 to quit, because smoking causes cancer; the same logic applies to apoB and heart disease."
+        "e": "We don't tell a young smoker to wait until 65 to quit, because smoking causes cancer; the same logic applies to apoB and heart disease.",
+        "w": [
+         {
+          "t": "People born with gene variants that disable PCSK9 have modestly lower LDL their whole lives, and they show dramatically lower rates of coronary heart disease than lifetime exposure differences in middle age alone would predict.",
+          "label": "PCSK9 variant study, Cohen and Hobbs, NEJM (2006)"
+         }
+        ]
        },
        {
         "t": "Get apoB as low as possible, as early as possible",
@@ -322,7 +430,13 @@
         "l": "Since apoB particles cause the disease, the cure is to remove the cause, early and hard.",
         "b": "Particles explain the cause. Early plaque shows the timeline. Lp(a) shows the hidden risks worth testing for. Compounding over decades shows why starting young pays off. Together: test apoB and Lp(a), control blood pressure, never smoke, fix metabolic health, and lower apoB aggressively and early.",
         "q": "The sooner you cut the head off the snake, the lower the risk that it will bite you.",
-        "p": "Ch. 7, section 15"
+        "p": "Ch. 7, section 15",
+        "w": [
+         {
+          "t": "Adding the PCSK9 inhibitor evolocumab to statins pushed LDL to very low levels and further reduced heart attacks and strokes. No floor was found below which lowering stopped helping.",
+          "label": "FOURIER trial (2017)"
+         }
+        ]
        }
       ]
      },
@@ -346,12 +460,28 @@
         "t": "Immunotherapy can make cures last",
         "l": "Teaching the immune system to see cancer as an enemy works in only some patients, but when it works the cure often lasts.",
         "b": "Steve Rosenberg saw a man whose stomach cancer vanished untreated and spent decades trying to harness that effect. The results include engineered T cells (CAR-T) and **checkpoint inhibitors**, which unmask cancer by blocking the brakes on immune cells.\n\nToday it may prevent only about 8 percent of cancer deaths. But 80 to 90 percent of complete responders stay disease-free fifteen years later.",
-        "e": "Attia's friend Michael, adopted and unaware of a genetic cancer syndrome, beat inoperable pancreatic cancer with a checkpoint inhibitor."
+        "e": "Attia's friend Michael, adopted and unaware of a genetic cancer syndrome, beat inoperable pancreatic cancer with a checkpoint inhibitor.",
+        "w": [
+         {
+          "t": "Former US president Jimmy Carter was treated for melanoma that had spread to his brain with radiation and the checkpoint inhibitor pembrolizumab. Months later he announced no sign of cancer remained.",
+          "label": "Jimmy Carter and Keytruda (2015)"
+         },
+         {
+          "t": "James Allison and Tasuku Honjo shared the Nobel Prize for discovering the immune checkpoints that these drugs release.",
+          "label": "Nobel Prize in Medicine (2018)"
+         }
+        ]
        },
        {
         "t": "Smaller tumors are far easier to beat",
         "l": "The same drugs work far better on early cancer, so aggressive, layered screening is our strongest weapon.",
-        "b": "After surgery for colon cancer that has not reached distant organs, 67 percent of patients are alive ten years later. With colon cancer that has spread, virtually none are, on the same drugs. Fewer cells means fewer resistant mutations.\n\nEvery test trades **sensitivity** (catching disease) against **specificity** (not raising false alarms). The fix is stacking tests and targeting them by risk. Attia urges a colonoscopy by 40, because polyps can be removed on the spot. He is cautiously hopeful about blood tests that detect tumor DNA."
+        "b": "After surgery for colon cancer that has not reached distant organs, 67 percent of patients are alive ten years later. With colon cancer that has spread, virtually none are, on the same drugs. Fewer cells means fewer resistant mutations.\n\nEvery test trades **sensitivity** (catching disease) against **specificity** (not raising false alarms). The fix is stacking tests and targeting them by risk. Attia urges a colonoscopy by 40, because polyps can be removed on the spot. He is cautiously hopeful about blood tests that detect tumor DNA.",
+        "w": [
+         {
+          "t": "After Pap smear screening spread in the US from the mid twentieth century, cervical cancer death rates fell sharply, largely because precancerous changes and early tumors were caught and removed.",
+          "label": "Pap smear screening"
+         }
+        ]
        },
        {
         "t": "Don't get cancer, and catch it early",
@@ -359,7 +489,13 @@
         "l": "Prevention through metabolic health and not smoking, plus aggressive early detection, could turn cancer into a manageable disease.",
         "b": "Spread explains why late treatment fails. Metabolism gives a prevention lever. Immunotherapy and stacked treatments give better weapons. Early detection makes every weapon work better. Attia sees cancer as the Horseman most driven by bad luck, which is why catching it early matters so much.",
         "q": "If the first rule of cancer is ‘Don’t get cancer,’ the second rule is ‘Catch it as soon as possible.’",
-        "p": "Ch. 8, section 16"
+        "p": "Ch. 8, section 16",
+        "w": [
+         {
+          "t": "A Swedish registry study of about 1.7 million women found that HPV vaccination was linked to a much lower rate of invasive cervical cancer, especially when given before age 17.",
+          "label": "Swedish HPV vaccine study, NEJM (2020)"
+         }
+        ]
        }
       ]
      },
@@ -372,7 +508,13 @@
        {
         "t": "Amyloid may not be the main cause",
         "l": "Drugs that clear amyloid plaques have failed for decades, and many people have plaques without dementia or dementia without plaques.",
-        "b": "Since the 1980s, research has assumed sticky amyloid plaques cause Alzheimer's. Yet more than a quarter of mentally normal people have large deposits, and about a third of people with dementia have none.\n\nThe first patient ever described, Auguste Deter, turned out to carry a rare gene causing early onset. Late-onset cases may work differently."
+        "b": "Since the 1980s, research has assumed sticky amyloid plaques cause Alzheimer's. Yet more than a quarter of mentally normal people have large deposits, and about a third of people with dementia have none.\n\nThe first patient ever described, Auguste Deter, turned out to carry a rare gene causing early onset. Late-onset cases may work differently.",
+        "w": [
+         {
+          "t": "Biogen's amyloid-clearing antibody aducanumab won a controversial FDA approval despite mixed evidence of clinical benefit, and Biogen discontinued it in 2024.",
+          "label": "Aduhelm (approved 2021)"
+         }
+        ]
        },
        {
         "t": "Starved neurons: blood flow and glucose",
@@ -383,12 +525,24 @@
         "t": "APOE e4 raises risk but isn't destiny",
         "l": "The e4 gene variant multiplies risk and makes other risks worse, but it signals odds, not fate.",
         "b": "One or two copies raise risk two- to twelvefold, worse for women. e4 impairs cholesterol and glucose handling in the brain and promotes inflammation. It was the original human version and may once have helped fight infection. Other genes, such as a Klotho variant, can offset it.",
-        "e": "Stephanie, 40, learned she had two copies of e4, which gave her roughly 25 years to act before symptoms would usually appear."
+        "e": "Stephanie, 40, learned she had two copies of e4, which gave her roughly 25 years to act before symptoms would usually appear.",
+        "w": [
+         {
+          "t": "While filming the series Limitless, actor Chris Hemsworth learned he carries two copies of APOE e4. He spoke publicly about using exercise, sleep and other habits to lower his risk.",
+          "label": "Chris Hemsworth, Limitless (2022)"
+         }
+        ]
        },
        {
         "t": "Reserve buys time",
         "l": "Brains and bodies with many backup pathways, built through varied challenges, resist symptoms for longer.",
-        "b": "Learning languages or instruments builds **cognitive reserve**, many parallel networks that cover for failing ones. **Movement reserve** does the same for Parkinson's. Varied, complex tasks help more than repetitive ones: dancing beats walking, and crosswords mostly make you better at crosswords."
+        "b": "Learning languages or instruments builds **cognitive reserve**, many parallel networks that cover for failing ones. **Movement reserve** does the same for Parkinson's. Varied, complex tasks help more than repetitive ones: dancing beats walking, and crosswords mostly make you better at crosswords.",
+        "w": [
+         {
+          "t": "David Snowdon's study of elderly Catholic sisters found some whose brains showed extensive Alzheimer's pathology at autopsy even though they had no dementia in life. This suggests cognitive reserve can mask the damage.",
+          "label": "The Nun Study"
+         }
+        ]
        },
        {
         "t": "What's good for heart and liver is good for the brain",
@@ -423,7 +577,13 @@
         "l": "People in the bottom quarter of aerobic fitness are about four times as likely to die as the top quarter, with no upper limit to the benefit.",
         "b": "**VO2 max** is the most oxygen your body can use during all-out effort. In a study of 120,000 people, below-average fitness doubled the risk of death compared with the top quarter. A study of 750,000 veterans found the same.\n\nThe data are observational, but the effect is huge, consistent, dose-dependent, and biologically plausible. Exercise also releases signaling molecules, including BDNF, which supports the brain's memory center.",
         "q": "Thus, poor cardiorespiratory fitness carries a greater relative risk of death than smoking.",
-        "p": "Ch. 11, section 20"
+        "p": "Ch. 11, section 20",
+        "w": [
+         {
+          "t": "Steven Blair's study of more than 10,000 men and 3,000 women at the Cooper Institute found that low treadmill fitness strongly predicted death from all causes, independent of other risk factors.",
+          "label": "Aerobics Center Longitudinal Study, JAMA (1989)"
+         }
+        ]
        },
        {
         "t": "Muscle and strength protect old age",
@@ -437,20 +597,38 @@
         "b": "**Zone 2** is the highest effort you can hold without lactate building up. Healthy mitochondria give **metabolic flexibility**, the ability to burn both fat and glucose. In one study, pro cyclists burned mostly fat at high output, while people with metabolic syndrome relied on glucose from the first pedal stroke.\n\nExercising muscle can pull glucose from the blood without insulin, bypassing insulin resistance. About three hours a week is a good minimum.",
         "e": "The talk test: you can speak in full sentences, but you don't really want to hold a conversation.",
         "q": "I think of zone 2 as akin to building a foundation for a house.",
-        "p": "Ch. 12, section 21"
+        "p": "Ch. 12, section 21",
+        "w": [
+         {
+          "t": "Physiologist Iñigo San Millán, who has coached Tour de France winner Tadej Pogačar, builds elite cyclists' training around large volumes of easy Zone 2 riding to develop mitochondrial capacity.",
+          "label": "Iñigo San Millán and Tadej Pogačar"
+         }
+        ]
        },
        {
         "t": "Keep your VO2 max as high as you can",
         "l": "Hard intervals raise your peak oxygen use, which declines about 10 percent a decade, so you need to bank extra now.",
         "b": "Attia aims for the elite range for one's age, then elite for people two decades younger. A woman of 50 who wants to hike at 80 needs a VO2 max far above average today.\n\nA classic workout is several rounds of four minutes very hard and four minutes easy, once a week. VO2 max stays trainable at any age.",
-        "e": "Robert Marchand raised his VO2 max after 100 and broke his own one-hour cycling record at 103."
+        "e": "Robert Marchand raised his VO2 max after 100 and broke his own one-hour cycling record at 103.",
+        "w": [
+         {
+          "t": "The Norwegian University of Science and Technology popularized the 4x4 interval workout: four minutes hard, three minutes easy, repeated four times. Its Generation 100 study tested this kind of training in Norwegians in their seventies.",
+          "label": "NTNU 4x4 intervals and Generation 100"
+         }
+        ]
        },
        {
         "t": "Strength means grip, carry, pull, and hinge",
         "l": "The strength that matters later in life is gripping, carrying, pulling, lowering with control, and bending at the hips.",
         "b": "We lose strength two to three times faster than muscle, and power faster still, as fast-twitch fibers wither. Heavy resistance work is the cure. Attia treats strength like retirement savings.\n\nHis foundations:\n- **grip**, which predicts survival\n- **eccentric control**, lowering slowly, as when walking downhill\n- **pulling** motions such as rows\n- **hip-hinging**, bending at the hips and not the spine\n\nHe also hikes with a weighted backpack (rucking), and does carries and dead hangs from a bar.",
         "q": "Carrying is our superpower as a species.",
-        "p": "Ch. 12, section 21"
+        "p": "Ch. 12, section 21",
+        "w": [
+         {
+          "t": "This study of nearly 140,000 adults across 17 countries found that weaker grip strength predicted higher risk of death and heart disease. Grip did better as a predictor than systolic blood pressure.",
+          "label": "PURE study, The Lancet (2015)"
+         }
+        ]
        },
        {
         "t": "Stability keeps you in the game",
@@ -491,7 +669,13 @@
         "b": "Fitness and muscle data show what is at stake. Zone 2, VO2 max, and strength are the engines. Stability keeps them running without injury. The **Centenarian Decathlon** ties them into a personal list: carrying groceries, getting up off the floor, lifting a suitcase overhead, playing with great-grandkids. Each task, worked backward through expected decline, sets today's training targets.",
         "e": "To lift a 30-pound great-grandchild at 80, you need to lift about 50 to 55 pounds safely today.",
         "q": "As Centenarian Decathletes, we are no longer training for a specific event, but to become a different sort of athlete altogether: an athlete of life.",
-        "p": "Ch. 11, section 20"
+        "p": "Ch. 11, section 20",
+        "w": [
+         {
+          "t": "Canadian athlete Olga Kotelko took up track and field in her late seventies and set many world masters records into her nineties, including events like the hammer throw and long jump.",
+          "label": "Olga Kotelko"
+         }
+        ]
        }
       ]
      },
@@ -504,13 +688,25 @@
         "l": "Most diet headlines come from studies that can't separate cause from coincidence, and even big trials struggle with who actually follows the diet.",
         "b": "Food-memory surveys are unreliable, effects are tiny, and healthy people make different choices, which is called **healthy user bias**. Red meat's link to colon cancer is a 17 percent increase. Smoking raises lung cancer risk ten to twenty-five times.\n\nIn mice, eating more looked healthy within one group only because the healthiest mice were hungriest. A gene-based study erased the apparent health benefit of moderate drinking. Trials struggle too. A huge \"low-fat\" trial compared two nearly identical diets. A Spanish trial, PREDIMED, did find fewer heart attacks and strokes with extra olive oil or nuts.",
         "q": "Nutritional epidemiology is a scandal … It should just go into the waste bin.",
-        "p": "Ch. 14, section 23 (quoting John Ioannidis)"
+        "p": "Ch. 14, section 23 (quoting John Ioannidis)",
+        "w": [
+         {
+          "t": "This huge trial assigned about 49,000 postmenopausal women to a low-fat diet or their usual diet. It found no significant drop in heart disease, and the women never got their fat intake as low as planned.",
+          "label": "Women's Health Initiative Dietary Trial (2006)"
+         }
+        ]
        },
        {
         "t": "Three levers cut calories",
         "l": "Every diet works by eating less overall, cutting certain foods, or eating only within a time window.",
         "b": "The **Standard American Diet** is cheap, plentiful, long-lasting, and delicious, and it overfeeds us. The levers are:\n- **calorie restriction**, counting everything\n- **dietary restriction**, cutting a food group\n- **time restriction**, eating within a window\n\nTwo long monkey studies disagreed on whether eating less extends life. The key difference was diet quality: one monkey chow was 28.5 percent sugar. If your food is good and you are metabolically healthy, simply not overeating may be enough.",
-        "e": "Eduardo, a construction worker with diabetes, mainly stopped drinking three or four liters of sports drink a day and cut starches; with a common diabetes drug, his blood sugar normalized within five months."
+        "e": "Eduardo, a construction worker with diabetes, mainly stopped drinking three or four liters of sports drink a day and cut starches; with a common diabetes drug, his blood sugar normalized within five months.",
+        "w": [
+         {
+          "t": "Weight Watchers' points system limits overall intake, the Atkins diet cuts out a food group (carbohydrates), and 16:8 time-restricted eating limits when you eat. These are the three levers in commercial form.",
+          "label": "Weight Watchers, Atkins, 16:8 eating"
+         }
+        ]
        },
        {
         "t": "Protein is the one macro not to skimp on",
@@ -520,12 +716,24 @@
        {
         "t": "Measure your own glucose response",
         "l": "A continuous glucose monitor shows how your body reacts to food, sleep, and stress, and simply watching it changes behavior.",
-        "b": "Wearers learn that rice and oatmeal spike more than expected. One bad night raises glucose the next day, stress raises it overnight, and eating carbs earlier or after exercise blunts spikes. Then the knowledge of being watched (the **Hawthorne effect**) keeps them away from the chip bag. Attia targets a low, steady average, and still checks lipids and body composition so glucose isn't the only measure."
+        "b": "Wearers learn that rice and oatmeal spike more than expected. One bad night raises glucose the next day, stress raises it overnight, and eating carbs earlier or after exercise blunts spikes. Then the knowledge of being watched (the **Hawthorne effect**) keeps them away from the chip bag. Attia targets a low, steady average, and still checks lipids and body composition so glucose isn't the only measure.",
+        "w": [
+         {
+          "t": "The FDA cleared Dexcom's Stelo as an over-the-counter continuous glucose monitor for people not on insulin. Glucose tracking moved from diabetes clinics to anyone curious about their own responses.",
+          "label": "Dexcom Stelo (2024)"
+         }
+        ]
        },
        {
         "t": "Favor olive oil and fish fats",
         "l": "Most fat should be monounsaturated, saturated fat should be tuned to your own lipid response, and omega-3s often need a boost.",
-        "b": "Big reviews find only small differences between fat types at the population level. Monounsaturated fat (olive oil, avocados, nuts) has the best evidence. Saturated fat sends apoB soaring in some people and not others, so Attia tracks each patient's response and checks omega-3 levels in red blood cells."
+        "b": "Big reviews find only small differences between fat types at the population level. Monounsaturated fat (olive oil, avocados, nuts) has the best evidence. Saturated fat sends apoB soaring in some people and not others, so Attia tracks each patient's response and checks omega-3 levels in red blood cells.",
+        "w": [
+         {
+          "t": "This Spanish trial found fewer cardiovascular events in people given a Mediterranean diet with extra virgin olive oil or nuts. It was retracted and republished in 2018 after randomization problems, and the conclusions were slightly softened.",
+          "label": "PREDIMED trial (2013, republished 2018)"
+         }
+        ]
        },
        {
         "t": "Fasting is a rescue tool, not a habit",
@@ -552,22 +760,46 @@
         "l": "Every animal sleeps despite the danger of being unconscious, which shows sleep must be essential.",
         "b": "As a resident, Attia drove after 60 hours awake, nodded off at traffic lights, and woke six hours later in a Baltimore park. He once opposed limits on residents' hours. A former Navy SEAL doctor changed his mind with one question.",
         "q": "If sleep is so unimportant, he asked, then why hasn’t evolution gotten rid of it?",
-        "p": "Ch. 16, section 25"
+        "p": "Ch. 16, section 25",
+        "w": [
+         {
+          "t": "Researchers recording frigatebirds' brain waves found they sleep in brief bursts while flying, sometimes with one half of the brain at a time. Even animals that can hardly stop find a way to sleep.",
+          "label": "Frigatebird sleep study, Nature Communications (2016)"
+         }
+        ]
        },
        {
         "t": "Bad sleep breaks metabolism and the heart",
         "l": "A few nights of short sleep make healthy young people as insulin resistant as diabetics, and chronic short sleep raises heart attack risk.",
-        "b": "Sleep loss raises the stress hormone cortisol and keeps fight-or-flight switched on. It lowers the fullness hormone and raises the hunger hormone, so people eat about 300 extra calories. A gene-based study linked under six hours to about 20 percent higher heart attack risk.\n\nOne bad night also cuts athletic performance and reaction time. We adapt and stop noticing how impaired we are."
+        "b": "Sleep loss raises the stress hormone cortisol and keeps fight-or-flight switched on. It lowers the fullness hormone and raises the hunger hormone, so people eat about 300 extra calories. A gene-based study linked under six hours to about 20 percent higher heart attack risk.\n\nOne bad night also cuts athletic performance and reaction time. We adapt and stop noticing how impaired we are.",
+        "w": [
+         {
+          "t": "A Swedish analysis found heart attacks rose in the days after the spring daylight saving shift, when people lose an hour of sleep.",
+          "label": "Daylight saving time study, NEJM (2008)"
+         }
+        ]
        },
        {
         "t": "Deep and REM sleep maintain the brain",
         "l": "Deep sleep files memories and washes away amyloid and tau, while dream sleep processes emotions and makes creative links.",
-        "b": "During deep sleep, fluid flushes between neurons like a street sweeper. Chronic short sleepers carry more Alzheimer's-linked proteins, and good sleep in midlife seems especially protective. **REM** (dream) sleep strips the sting from emotional memories.\n\nMany sleeping pills knock you out without producing quality sleep."
+        "b": "During deep sleep, fluid flushes between neurons like a street sweeper. Chronic short sleepers carry more Alzheimer's-linked proteins, and good sleep in midlife seems especially protective. **REM** (dream) sleep strips the sting from emotional memories.\n\nMany sleeping pills knock you out without producing quality sleep.",
+        "w": [
+         {
+          "t": "Maiken Nedergaard's lab showed in mice that the space between brain cells expands during sleep, which speeds the flushing of waste including amyloid beta.",
+          "label": "Glymphatic clearance study, Science (2013)"
+         }
+        ]
        },
        {
         "t": "Set up the conditions for sleep",
         "l": "Darkness, a cool room, no late alcohol or screens, a fixed wake time, and daytime exercise make good sleep likely.",
-        "b": "Practical rules:\n- avoid alcohol, especially in the evening\n- no food in the last three hours before bed\n- no stimulating screens or work email before bed\n- a dark room, kept cool\n- a fixed wake-up time and enough time in bed\n\nCaffeine blocks **sleep pressure**, the build-up of the urge to sleep, for hours. People differ in whether they are morning or night types. Screen for sleep apnea. For true insomnia, a form of talk therapy called CBT-I works better than pills."
+        "b": "Practical rules:\n- avoid alcohol, especially in the evening\n- no food in the last three hours before bed\n- no stimulating screens or work email before bed\n- a dark room, kept cool\n- a fixed wake-up time and enough time in bed\n\nCaffeine blocks **sleep pressure**, the build-up of the urge to sleep, for hours. People differ in whether they are morning or night types. Screen for sleep apnea. For true insomnia, a form of talk therapy called CBT-I works better than pills.",
+        "w": [
+         {
+          "t": "The American College of Physicians recommends cognitive behavioral therapy for insomnia, built on fixed wake times, stimulus control and better sleep habits, as the first treatment ahead of sleeping pills.",
+          "label": "ACP insomnia guideline (2016)"
+         }
+        ]
        },
        {
         "t": "Sleep multiplies every other tactic",
@@ -594,18 +826,40 @@
         "l": "Suicide, overdoses, and loneliness kill many people, and even short of that, unhappiness removes the point of living longer.",
         "b": "More than 100,000 Americans died of drug overdoses in one year. These, along with suicides and liver disease, are \"deaths of despair\" that have lowered life expectancy for middle-aged Americans. Living alone raises mortality, and older people spend more hours alone. Depression also saps the will to exercise or get screened.",
         "q": "Why would you want to live longer if you’re so unhappy?",
-        "p": "Ch. 3, section 10 (Esther Perel)"
+        "p": "Ch. 3, section 10 (Esther Perel)",
+        "w": [
+         {
+          "t": "Economists Anne Case and Angus Deaton showed that rising deaths from suicide, drug overdose and alcohol were pushing up mortality among middle-aged white Americans. They called these deaths of despair.",
+          "label": "Case and Deaton, deaths of despair (2015)"
+         },
+         {
+          "t": "The UK government appointed a minister for loneliness, treating social isolation as a public health problem.",
+          "label": "UK Minister for Loneliness (2018)"
+         }
+        ]
        },
        {
         "t": "Childhood trauma shapes adult behavior",
         "l": "Children adapt to abuse, neglect, or abandonment in ways that later turn into addiction, rage, and broken relationships.",
-        "b": "The **trauma tree** has roots in abuse, neglect, abandonment, blurred boundaries, and witnessing tragedy. Its branches are addictions (including work and perfectionism), codependency, survival habits like rage, and trouble forming bonds. Many small traumas can matter as much as one big one. Trauma differs from healthy adversity, and it passes down through generations.\n\nTherapist Terry Real taught Attia that men often hide depression as anger, and flip shame into feeling superior."
+        "b": "The **trauma tree** has roots in abuse, neglect, abandonment, blurred boundaries, and witnessing tragedy. Its branches are addictions (including work and perfectionism), codependency, survival habits like rage, and trouble forming bonds. Many small traumas can matter as much as one big one. Trauma differs from healthy adversity, and it passes down through generations.\n\nTherapist Terry Real taught Attia that men often hide depression as anger, and flip shame into feeling superior.",
+        "w": [
+         {
+          "t": "Kaiser Permanente and the CDC surveyed more than 17,000 adults and found that the more types of childhood abuse, neglect and household dysfunction they had experienced, the higher their rates of addiction, depression and chronic disease.",
+          "label": "Adverse Childhood Experiences Study (1998)"
+         }
+        ]
        },
        {
         "t": "Emotional skills can be learned",
         "l": "Like strength, emotional control is built with daily practice using concrete tools.",
         "b": "Attia uses **dialectical behavior therapy (DBT)**, a skills-based method backed by trials. It rests on mindfulness and four pillars: managing emotions, tolerating distress, dealing well with others, and self-management. Other tools:\n- **reframing:** seeing a situation through someone else's eyes\n- **opposite action:** doing the reverse of the urge, which shifts the mood\n- cold water on the face or slow breathing to calm the body\n- recording and reviewing harsh self-talk\n- weekly therapy\n\nMedication or carefully guided psychedelic sessions helped him, but only alongside the slow work of therapy.",
-        "e": "Swamped with work one Sunday, Attia made himself get in the van for a family trip to a creek, and his mood lifted."
+        "e": "Swamped with work one Sunday, Attia made himself get in the van for a family trip to a creek, and his mood lifted.",
+        "w": [
+         {
+          "t": "Psychologist Marsha Linehan developed dialectical behavior therapy, which teaches concrete, practiced skills for regulating emotions and tolerating distress. It is the kind of therapy Attia himself describes using.",
+          "label": "Dialectical Behavior Therapy (DBT)"
+         }
+        ]
        },
        {
         "t": "Believe you can change, then practice daily",
@@ -641,7 +895,13 @@
      {
       "t": "Eulogy virtues outweigh résumé virtues",
       "l": "What loved ones say at your funeral, how you treated them, matters more than any list of achievements.",
-      "b": "David Brooks separates **résumé virtues**, our degrees and jobs, from **eulogy virtues**, the kind of person we were. At a friend's funeral Attia noticed nobody mentioned her career. He realized he had collected only the first kind and set out to change that."
+      "b": "David Brooks separates **résumé virtues**, our degrees and jobs, from **eulogy virtues**, the kind of person we were. At a friend's funeral Attia noticed nobody mentioned her career. He realized he had collected only the first kind and set out to change that.",
+      "w": [
+       {
+        "t": "New York Times columnist David Brooks popularized the contrast between résumé virtues and eulogy virtues in his book The Road to Character.",
+        "label": "David Brooks, The Road to Character (2015)"
+       }
+      ]
      },
      {
       "t": "Staying young means looking forward",
@@ -654,7 +914,13 @@
       "t": "Outlive in both senses",
       "k": "join",
       "l": "Living longer and living better join up only when the added years are spent present, connected, and still growing.",
-      "b": "Letting go of fear frees attention for living. Eulogy virtues say what to live for: the people around you. Looking forward keeps the extra years young. Together they answer the question behind the whole book: *why* live longer, and for whom. The answer turns longevity from an escape from death into more life worth having."
+      "b": "Letting go of fear frees attention for living. Eulogy virtues say what to live for: the people around you. Looking forward keeps the extra years young. Together they answer the question behind the whole book: *why* live longer, and for whom. The answer turns longevity from an escape from death into more life worth having.",
+      "w": [
+       {
+        "t": "This study has followed hundreds of men since the late 1930s and found that the warmth of their relationships predicted healthy, happy aging better than wealth or cholesterol levels.",
+        "label": "Harvard Study of Adult Development"
+       }
+      ]
      }
     ]
    }

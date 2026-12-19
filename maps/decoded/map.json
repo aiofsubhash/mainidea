@@ -41,13 +41,25 @@
       "t": "What fires together wires together",
       "l": "The autopilot learns by noticing which signals keep showing up together, and slowly builds strong links between them.",
       "b": "This is associative learning. If coffee smell keeps coinciding with family gatherings, coffee comes to mean companionship. Like footpaths in snow, often-walked links become fast and easy.\n\nWith roughly 10,000 hours of experience, intuition forms. A cardiologist's 'gut feeling' about an ECG is really implicit knowledge. Shoppers are experts too: they have spent far more than 10,000 hours buying, using and watching ads. But experts cannot explain their intuition; 'it just feels right' is the only signal the autopilot sends up.",
-      "e": "After seeing O2's particular blue bubbles next to the logo again and again, people recognize an O2 ad with no logo at all."
+      "e": "After seeing O2's particular blue bubbles next to the logo again and again, people recognize an O2 ad with no logo at all.",
+      "w": [
+       {
+        "t": "Intel paired its five-note audio sting with every 'Intel Inside' ad and partner commercial from the 1990s on. Many people now think of Intel when they hear the jingle alone.",
+        "label": "Intel Inside campaign (1991)"
+       }
+      ]
      },
      {
       "t": "The background colours what we focus on",
       "l": "The autopilot supplies the frame and the pilot looks at the figure, and the frame quietly changes how the figure looks.",
       "b": "Kahneman used a classic illusion in his Nobel speech: two identical grey squares look different shades because their backgrounds differ. Even knowing this, we cannot stop seeing the difference. This framing effect is how the two systems combine into one experience.",
-      "e": "In skin cream tests, one city rated the same cream far higher. The only difference was a jar of a different shape, used because the normal one ran out."
+      "e": "In skin cream tests, one city rated the same cream far higher. The only difference was a jar of a different shape, used because the normal one ran out.",
+      "w": [
+       {
+        "t": "Researchers gave people the same wine labelled with different prices. People rated it as more pleasant when told it was expensive, and brain areas linked to pleasure responded more strongly.",
+        "label": "Plassmann et al. wine price study (2008)"
+       }
+      ]
      },
      {
       "t": "Brands are frames around products",
@@ -55,13 +67,29 @@
       "q": "Brands are frames: they implicitly influence the perceived value of products and product experience through framing.",
       "p": "Ch. 1",
       "b": "In blind tests branded products seem better than the same unbranded product. The VW Sharan and Ford Galaxy were built in the same factory, yet buyers paid about 2,000 euros more for the VW. Virgin Mobile scores higher on network quality than T-Mobile, whose network it uses.\n\nFrames matter most for intangibles such as telecoms, banking and data, where quality is hard to judge. And brain scans show strong brands cause 'cortical relief': for someone's number one brand, the reflective brain quiets and the choice is instant. Even the number two brand does not get this.",
-      "e": "Starbucks frames coffee as a short holiday between home and work, which is why people pay several times the cost of the coffee itself."
+      "e": "Starbucks frames coffee as a short holiday between home and work, which is why people pay several times the cost of the coffee itself.",
+      "w": [
+       {
+        "t": "In blind tests, people's preferences between Coke and Pepsi were split. When they could see the Coca-Cola brand, more of them preferred Coke and their brain activity changed, even though the drink was identical.",
+        "label": "McClure et al. Coke vs Pepsi study (2004)"
+       }
+      ]
      },
      {
       "t": "People cannot report what the autopilot does",
       "l": "Asked why they bought something, people give the pilot's reasons and miss the frame, so surveys underrate brands.",
       "b": "A GfK study of watch buyers found people citing materials and stopwatch functions, and almost never the brand, even above 350 euros. The answers are not false, just incomplete: the frame's influence is invisible from the inside.\n\nThe autopilot also holds implicit expectations and attitudes that can contradict stated ones. People say they like healthy food, but implicitly use the rule 'unhealthy = tasty', which is why low-fat burgers taste worse to the people eating them.",
-      "e": "Vanilla pudding dyed brown was described by tasters as chocolate."
+      "e": "Vanilla pudding dyed brown was described by tasters as chocolate.",
+      "w": [
+       {
+        "t": "Shoppers asked to pick the best of several identical pairs of stockings mostly picked the right-hand pair. They explained their choice by quality and never mentioned position.",
+        "label": "Nisbett and Wilson stockings study (1977)"
+       },
+       {
+        "t": "Coca-Cola changed its formula after large taste tests showed people preferred the sweeter recipe. The public backlash forced Coca-Cola to bring back the original within months.",
+        "label": "New Coke (1985)"
+       }
+      ]
      },
      {
       "t": "Brand value lives in an invisible frame",
@@ -82,7 +110,13 @@
       "t": "Implicit signals add value beyond function",
       "l": "Packaging, words, price and social cues can make a product worth more without changing what it does.",
       "b": "Every shower gel cleans and foams, so explicit value is hard to differentiate. Adidas Dynamic Pulse uses a motor-oil-like bottle, a firm grip and a click on opening to add 'refuel and kick-start' to the shower. Implicit value like this is also harder to copy.\n\n- **Price** signals quality: identical wine labelled $80 tasted better and lit up reward areas more than at $10. This only works in categories with a wide price range.\n- **Language**: 'Succulent Italian Seafood Filet' sold more and tasted better than the plain name; '75 per cent lean' beat '25 per cent fat' even while eating.\n- **Social context**: who drinks it and where it is sold.",
-      "e": "Voss water, indistinguishable from tap water in blind tests, sells at a premium as a table decoration that celebrities drink."
+      "e": "Voss water, indistinguishable from tap water in blind tests, sells at a premium as a table decoration that celebrities drink.",
+      "w": [
+       {
+        "t": "De Beers' 'A Diamond Is Forever' line turned diamonds into a symbol of lasting love. That meaning helped make the diamond engagement ring a norm, without changing the stone at all.",
+        "label": "De Beers 'A Diamond Is Forever' (1947)"
+       }
+      ]
      },
      {
       "t": "Perceived cost can drop without cutting price",
@@ -92,19 +126,41 @@
        {
         "t": "Presentation changes price pain",
         "l": "The same price feels cheaper next to a discount flash or crossed-out old price.",
-        "b": "A promotional flash can lift sales even when the price has gone up. Prices are also read like a sense: the farther apart a sale price sits from the old price, the bigger the discount looks. And by the Weber-Fechner law, the same 50 pounds matters hugely on shoes but barely on a car, so discounts must be big enough to be felt."
+        "b": "A promotional flash can lift sales even when the price has gone up. Prices are also read like a sense: the farther apart a sale price sits from the old price, the bigger the discount looks. And by the Weber-Fechner law, the same 50 pounds matters hugely on shoes but barely on a car, so discounts must be big enough to be felt.",
+        "w": [
+         {
+          "t": "Under Ron Johnson, J.C. Penney dropped its sales and coupons in favour of steady everyday prices. Sales fell sharply and the chain brought back promotions.",
+          "label": "J.C. Penney 'Fair and Square' pricing (2012)"
+         }
+        ]
        },
        {
         "t": "The first number sets the anchor",
         "l": "Later prices are judged against whatever number came first.",
         "b": "Steve Jobs showed $999 on screen before announcing the iPad at $499, and avoided comparing it with a laptop. A catalogue sold more at '$48, now $40' than at a bare $39.",
-        "e": "A promotion saying 'Buy 18 for your freezer' nearly doubled Snickers sales compared with 'buy some for your freezer'."
+        "e": "A promotion saying 'Buy 18 for your freezer' nearly doubled Snickers sales compared with 'buy some for your freezer'.",
+        "w": [
+         {
+          "t": "Participants watched a wheel land on a seemingly random number, then estimated the share of African countries in the UN. Their estimates were pulled toward the number they had just seen.",
+          "label": "Tversky and Kahneman wheel of fortune experiment (1974)"
+         }
+        ]
        },
        {
         "t": "Time and effort are costs too",
         "l": "Waiting and hassle count as pain, and they can be cut by changing how they feel or removing steps.",
         "b": "Waits feel shorter once service has started, when there is something useful to do, when a reason is given and when the end is certain. Effort is a behavioural cost.",
-        "e": "A shop replaced its forced 'Register' button with 'Continue' and made an extra 300 million dollars in a year."
+        "e": "A shop replaced its forced 'Register' button with 'Continue' and made an extra 300 million dollars in a year.",
+        "w": [
+         {
+          "t": "Amazon patented buying with a single click, which removed the checkout steps between wanting something and owning it.",
+          "label": "Amazon 1-Click (1999)"
+         },
+         {
+          "t": "Houston airport got complaints about baggage waits. It reportedly made passengers walk farther to the carousel, so they spent less time standing idle, and complaints dropped.",
+          "label": "Houston airport baggage claim"
+         }
+        ]
        },
        {
         "t": "Cost is a lever as large as value",
@@ -120,13 +176,29 @@
       "q": "We have no absolute idea how much we value any object, service or experience, even with excellent information. All we have is comparison between similar things.",
       "p": "Ch. 2",
       "b": "Sensory neurons respond only to differences, and valuation follows the same rule. Adding an option nobody picks can reshape choice. So can removing the reference altogether: Nespresso sells capsules through its own club, away from jars of coffee, so shoppers compare them with a café espresso and they look cheap.\n\nThis also means purchase intent should be measured with competitors and prices present, or people invent their own frame.",
-      "e": "The Economist offered web for $59, print for $125 and print plus web for $125. Nobody chose print only, but removing it flipped most buyers to the cheap web option."
+      "e": "The Economist offered web for $59, print for $125 and print plus web for $125. Nobody chose print only, but removing it flipped most buyers to the cheap web option.",
+      "w": [
+       {
+        "t": "Adding a clearly inferior 'decoy' option made people more likely to choose the option it most resembled. This showed that choices depend on what else is on the menu.",
+        "label": "Huber, Payne and Puto decoy effect (1982)"
+       }
+      ]
      },
      {
       "t": "The occasion sets the value",
       "l": "What something is worth depends on the situation the buyer is in, not just on who they are.",
       "b": "Marketing usually segments people by stable traits, but the same person wants different ice cream with kids on the go than as a dessert at Christmas. Memory itself is tied to context, so 'top of mind' changes with the occasion asked about.\n\nA number two brand can win by owning specific occasions. A hay-fever therapy with a shorter course won doctors by targeting patients who arrive just before the season.",
-      "e": "Frubes put fromage frais in a tube that needs no spoon and will not burst, a perfect fit for the lunch-box occasion."
+      "e": "Frubes put fromage frais in a tube that needs no spoon and will not burst, a perfect fit for the lunch-box occasion.",
+      "w": [
+       {
+        "t": "KitKat built its long-running slogan around the break occasion. That made the bar the snack for a pause, rather than chocolate in general.",
+        "label": "KitKat 'Have a break, have a KitKat'"
+       },
+       {
+        "t": "Snickers framed itself as the fix for the moment you are cranky with hunger, not as a sweet treat.",
+        "label": "Snickers 'You're not you when you're hungry' (2010)"
+       }
+      ]
      },
      {
       "t": "Four levers, all usable at once",
@@ -151,13 +223,29 @@
       "t": "Recognition uses a few key cues plus context",
       "l": "The brain stores no pictures; it recognizes things from their most telling features and the setting they appear in.",
       "b": "Products arrive as edges, lines and colours that the brain assembles. It matches only the most diagnostic cues, which is why we recognize a mangled Coca-Cola logo or a caricature. Context matters just as much: the same object reads as a hairdryer or a drill depending on what surrounds it.\n\nSo in a redesign the question is not how much you change but which cues. Change several diagnostic cues at once and recognition collapses.",
-      "e": "Tropicana's redesign swapped the orange with a straw for a glass and moved everything else; it lost 30 million euros in two months and was withdrawn."
+      "e": "Tropicana's redesign swapped the orange with a straw for a glass and moved everything else; it lost 30 million euros in two months and was withdrawn.",
+      "w": [
+       {
+        "t": "Coca-Cola's contour bottle was designed to be recognizable even by touch in the dark or when broken. It turned a shape into the brand's key cue.",
+        "label": "Coca-Cola contour bottle (1915)"
+       },
+       {
+        "t": "Gap swapped its familiar blue box logo for a new design. After an online backlash it reverted within about a week.",
+        "label": "Gap logo change (2010)"
+       }
+      ]
      },
      {
       "t": "Signals are recoded into meanings",
       "l": "After asking 'what is it?', the brain asks 'what does it stand for?', and buying decisions run on that meaning.",
       "b": "Barden calls this recoding, or X = Y: a rose becomes love, an SUV becomes status. Particular neurons fire for Halle Berry whether shown as a photo, in costume or as her written name. Meaning also depends on context: a diamond means robustness in a tool ad and brilliance on hair dye.\n\nAngular shapes read as strong and masculine, rounded ones as gentle. So the right test for a design is not 'do I like it?' but 'which concept does it trigger?', which can be measured with priming tests.",
-      "e": "Hasseröder spent 30 million euros making its bottle neck hexagonal; the angular shape fits its claim 'Because men know why'."
+      "e": "Hasseröder spent 30 million euros making its bottle neck hexagonal; the angular shape fits its claim 'Because men know why'.",
+      "w": [
+       {
+        "t": "Apple shipped the iPod with white earbuds when most were black. The white wires became a visible sign that someone owned an iPod and was part of that culture.",
+        "label": "iPod white earbuds (2001)"
+       }
+      ]
      },
      {
       "t": "Be new in signal, consistent in meaning",
@@ -165,18 +253,40 @@
       "q": "The way out of the dilemma between consistency and newness is to be consistent at the meaning level, but new at the signal level.",
       "p": "Ch. 3",
       "b": "Expected signals get switched off by the brain, so nothing new is learned without some novelty. Fully disruptive work gets noticed but rarely lasts. The best spot is MAYA, Most Advanced Yet Acceptable: moderately surprising, still familiar.",
-      "e": "Every Lynx ad finds a new way to show an ordinary guy attracting beautiful women."
+      "e": "Every Lynx ad finds a new way to show an ordinary guy attracting beautiful women.",
+      "w": [
+       {
+        "t": "For years each Absolut ad showed a new visual twist on the bottle shape with a two-word 'Absolut ...' headline. The message of a stylish, iconic vodka stayed the same.",
+        "label": "Absolut Vodka print campaign (1980s onward)"
+       }
+      ]
      },
      {
       "t": "Attention follows value and contrast",
       "l": "The autopilot sends our eyes toward whatever fits what we want right now, and to anything that sharply stands out.",
       "b": "The reward centre responds about 100 milliseconds after something appears, before we know what it is, and steers the eyes. Hungry people looked at the McDonald's sign; full people looked at shop windows. Wine drinkers were three times as likely to look at a wine poster.\n\nContrast also grabs the eye (a Q among Es pops out), but standing out sells nothing unless it fits a goal. Vanish's fluorescent pink both pops out and means strength.",
-      "e": "A French wool detergent swapped its pink pack for creamy white and lost buyers to a pink competitor."
+      "e": "A French wool detergent swapped its pink pack for creamy white and lost buyers to a pink competitor.",
+      "w": [
+       {
+        "t": "Viewers counting basketball passes often failed to notice a person in a gorilla suit walking through the scene. The active task filtered what they saw.",
+        "label": "Simons and Chabris invisible gorilla (1999)"
+       }
+      ]
      },
      {
       "t": "Easy to process feels more valuable",
       "l": "Whatever the brain processes smoothly, it values more, from familiar layouts to familiar faces.",
-      "b": "This is perceptual fluency.\n\n- A cake photo with the fork on the right lifted purchase intent 20 per cent among right-handers.\n- All-capital text is harder to read because it hides word shapes.\n- Linking TV visuals to the shelf makes the brand easier to process at the point of sale.\n- Faces are rewarding and we follow their gaze, so a model looking at the product guides attention to it. Faces subtly morphed with a familiar celebrity were trusted more, though nobody spotted the resemblance."
+      "b": "This is perceptual fluency.\n\n- A cake photo with the fork on the right lifted purchase intent 20 per cent among right-handers.\n- All-capital text is harder to read because it hides word shapes.\n- Linking TV visuals to the shelf makes the brand easier to process at the point of sale.\n- Faces are rewarding and we follow their gaze, so a model looking at the product guides attention to it. Faces subtly morphed with a familiar celebrity were trusted more, though nobody spotted the resemblance.",
+      "w": [
+       {
+        "t": "Shares of companies with easy-to-pronounce names and ticker codes tended to perform better shortly after listing than those with hard-to-pronounce ones.",
+        "label": "Alter and Oppenheimer stock name study (2006)"
+       },
+       {
+        "t": "Zajonc showed that simply seeing unfamiliar words or symbols more often made people like them more.",
+        "label": "Zajonc mere exposure effect (1968)"
+       }
+      ]
      },
      {
       "t": "Signals must carry meaning at a glance",
@@ -197,24 +307,52 @@
       "t": "Layout alone reshapes choices",
       "l": "In a school canteen, moving food around changed what students ate without changing the menu.",
       "b": "Brian Wansink put broccoli first in line (10 to 15 per cent more eaten), fruit in a nice bowl (sales more than doubled), an opaque lid on the ice cream freezer (ice cream choice fell from 30 to 14 per cent) and the salad bar by the till (sales nearly tripled). Students noticed nothing, and old habits returned when the changes were reversed. Even nutrition experts served 31 per cent more ice cream from larger bowls.",
-      "e": "Google moved bottled water to eye level and soda to the bottom of its fridges, and water drinking rose 47 per cent."
+      "e": "Google moved bottled water to eye level and soda to the bottom of its fridges, and water drinking rose 47 per cent.",
+      "w": [
+       {
+        "t": "England restricted where shops can place foods high in fat, sugar or salt, banning them from checkouts and store entrances. Placement alone is treated as a driver of what people buy.",
+        "label": "England HFSS placement rules (2022)"
+       }
+      ]
      },
      {
       "t": "Actions create attitudes",
       "l": "Once people do something, they come to like it, so getting trial changes minds afterwards.",
       "q": "Actions do not merely reveal preferences but rather create them.",
       "p": "Ch. 4",
-      "b": "Dan Ariely calls this self-herding: we take our own past actions as a guide to who we are. Students nudged into eating broccoli come to value it. So penetration and trial are routes to better brand attitudes, not just results of them."
+      "b": "Dan Ariely calls this self-herding: we take our own past actions as a guide to who we are. Students nudged into eating broccoli come to value it. So penetration and trial are routes to better brand attitudes, not just results of them.",
+      "w": [
+       {
+        "t": "People who assembled IKEA boxes or folded origami themselves valued their creations more than identical ones made by others.",
+        "label": "Norton, Mochon and Ariely IKEA effect (2012)"
+       },
+       {
+        "t": "Students paid just $1 to tell others a dull task was fun later rated the task as more enjoyable than students paid $20.",
+        "label": "Festinger and Carlsmith dissonance study (1959)"
+       }
+      ]
      },
      {
       "t": "Tangibility: no signal, no action",
       "l": "Shortcuts only fire when there is something concrete to perceive, so make rewards visible and, usually, costs invisible.",
-      "b": "Lego's in-store screen shows the finished model on top of the box; Tissot let passers-by try watches on virtually. A menu without the euro sign earned 5 euros more per table. Bank of America's 'Keep the Change' rounds purchases up into savings so the saving barely registers.\n\nSometimes the cost should be visible: gym members paying monthly go more often than those paying yearly, because each payment reminds them not to waste it."
+      "b": "Lego's in-store screen shows the finished model on top of the box; Tissot let passers-by try watches on virtually. A menu without the euro sign earned 5 euros more per table. Bank of America's 'Keep the Change' rounds purchases up into savings so the saving barely registers.\n\nSometimes the cost should be visible: gym members paying monthly go more often than those paying yearly, because each payment reminds them not to waste it.",
+      "w": [
+       {
+        "t": "MBA students bid much more for sports tickets when told they would pay by credit card than when told they would pay cash. The less tangible payment hurt less.",
+        "label": "Prelec and Simester credit card study (2001)"
+       }
+      ]
      },
      {
       "t": "Immediacy: now beats later",
       "l": "The autopilot heavily discounts anything distant, so bring rewards close and push costs into the future.",
-      "b": "People paid up to 60 per cent more for food physically in front of them. We prefer 100 pounds today over 120 next year, which is called hyperbolic discounting, and it is why credit cards boost spending.\n\nFiat offered half now, half in two years. The 'gym pact' made missing workouts cost money today. A German app, Wynshen, made in-store prize draws pay out instantly."
+      "b": "People paid up to 60 per cent more for food physically in front of them. We prefer 100 pounds today over 120 next year, which is called hyperbolic discounting, and it is why credit cards boost spending.\n\nFiat offered half now, half in two years. The 'gym pact' made missing workouts cost money today. A German app, Wynshen, made in-store prize draws pay out instantly.",
+      "w": [
+       {
+        "t": "Buy now, pay later services let shoppers take the product immediately and split the cost into later instalments. They put the reward now and the pain later.",
+        "label": "Klarna and Afterpay checkout financing"
+       }
+      ]
      },
      {
       "t": "Certainty: the bird in the hand",
@@ -224,29 +362,63 @@
        {
         "t": "Losses weigh about twice gains",
         "l": "We feel a loss roughly twice as strongly as an equal gain.",
-        "b": "An energy firm got little response by saying customers would save $200, and strong response by saying they would lose $200. Owned things feel worth more too: people asked twice as much to give up a mug they were given as others would pay. This makes switching brands hard."
+        "b": "An energy firm got little response by saying customers would save $200, and strong response by saying they would lose $200. Owned things feel worth more too: people asked twice as much to give up a mug they were given as others would pay. This makes switching brands hard.",
+        "w": [
+         {
+          "t": "Students given a coffee mug asked roughly twice as much to sell it as other students were willing to pay to buy one.",
+          "label": "Kahneman, Knetsch and Thaler mug experiment (1990)"
+         }
+        ]
        },
        {
         "t": "Scarcity makes things precious",
         "l": "Signals that something may run out make us want more of it.",
-        "e": "'12 per cent off, maximum 12 cans per person' lifted Campbell's soup sales to 7 cans per shopper, versus 3.3 with the discount alone."
+        "e": "'12 per cent off, maximum 12 cans per person' lifted Campbell's soup sales to 7 cans per shopper, versus 3.3 with the discount alone.",
+        "w": [
+         {
+          "t": "People rated identical cookies as more desirable when they came from a jar holding only two cookies than from a jar holding ten.",
+          "label": "Worchel cookie jar study (1975)"
+         }
+        ]
        },
        {
         "t": "Defaults are the safe choice",
         "l": "Most people stick with whatever is pre-set, because it feels safe and takes no effort.",
         "b": "Opt-out countries like Austria have far higher organ donor consent than opt-in countries like the UK. Flat-rate tariffs win even when they cost more, because they remove the risk of a nasty bill.",
-        "e": "New York taxi screens offering 20, 25 or 30 per cent tip buttons raised average tips from about 10 to 22 per cent."
+        "e": "New York taxi screens offering 20, 25 or 30 per cent tip buttons raised average tips from about 10 to 22 per cent.",
+        "w": [
+         {
+          "t": "Countries where citizens are organ donors unless they opt out have far higher consent rates than countries where people must opt in.",
+          "label": "Johnson and Goldstein organ donation study (2003)"
+         },
+         {
+          "t": "A US firm that automatically enrolled new employees in its 401(k) plan saw participation jump. Most stayed at the default contribution rate.",
+          "label": "Madrian and Shea 401(k) auto-enrolment study (2001)"
+         }
+        ]
        },
        {
         "t": "Others' choices reduce risk",
         "l": "We copy what similar people do, because it feels like the safe bet.",
-        "e": "Opower printed each household's energy use against its neighbours' on the bill, cutting use as much as a 20 per cent price rise would."
+        "e": "Opower printed each household's energy use against its neighbours' on the bill, cutting use as much as a 20 per cent price rise would.",
+        "w": [
+         {
+          "t": "Hotel cards saying most guests reused their towels got more towel reuse than cards appealing to protecting the environment.",
+          "label": "Goldstein, Cialdini and Griskevicius hotel towel study (2008)"
+         }
+        ]
        },
        {
         "t": "Safety outweighs best value",
         "l": "Often the job is not to offer the most value but to remove the risk of loss or disappointment.",
         "k": "join",
-        "b": "Loss aversion explains the fear of switching, scarcity raises the cost of waiting, defaults and social proof offer ready-made safe options. Together they say a persuasive interface should make the wanted choice feel like the secure one."
+        "b": "Loss aversion explains the fear of switching, scarcity raises the cost of waiting, defaults and social proof offer ready-made safe options. Together they say a persuasive interface should make the wanted choice feel like the secure one.",
+        "w": [
+         {
+          "t": "The long-standing saying 'Nobody ever got fired for buying IBM' captured why corporate buyers chose the safe, established vendor over cheaper or better rivals.",
+          "label": "'Nobody ever got fired for buying IBM'"
+         }
+        ]
        }
       ]
      },
@@ -260,7 +432,13 @@
       "l": "Cheap changes to how a choice is presented can move sales far more than their cost, by stacking tangibility, immediacy and certainty.",
       "k": "join",
       "b": "Layout shows the interface drives choice; actions then lock in attitudes; the three meta-principles explain why each tweak works; and their universality lets them scale.\n\nGroupon's page combines them: visible value and savings, a time limit and 'limited quantity', a hot 'Buy!' button and a count of buyers. Richard Thaler's 'Save More Tomorrow' takes pension contributions only from future pay rises, so saving never feels like losing money now. The question for marketers becomes how to turn passive touchpoints into active decision interfaces.",
-      "e": "A carwash card needing 10 stamps with 2 already stamped got twice the completions of an 8-stamp card, though both needed 8 washes."
+      "e": "A carwash card needing 10 stamps with 2 already stamped got twice the completions of an 8-stamp card, though both needed 8 washes.",
+      "w": [
+       {
+        "t": "The Obama campaign tested combinations of splash-page images and button labels. Choosing the best one, with a 'Learn More' button, substantially raised email sign-ups.",
+        "label": "Obama campaign website A/B test (2008)"
+       }
+      ]
      }
     ]
    },
@@ -279,7 +457,13 @@
       "l": "The job a customer needs done, not the product category, defines the market and the real competition.",
       "q": "People don't want to buy a quarter-inch drill, they want a quarter-inch hole!",
       "p": "Ch. 5",
-      "b": "Clayton Christensen's milkshake case: improving the shake for 'milkshake buyers' did nothing. Watching behaviour revealed two jobs: a long, filling morning commute snack (thick, thin straw) and a dessert for kids (needs to be quick). Averaging them served neither.\n\nThe brain groups products by goal: for a quick snack, a doughnut and an apple belong together. So the milkshake competes with bagels and bananas."
+      "b": "Clayton Christensen's milkshake case: improving the shake for 'milkshake buyers' did nothing. Watching behaviour revealed two jobs: a long, filling morning commute snack (thick, thin straw) and a dessert for kids (needs to be quick). Averaging them served neither.\n\nThe brain groups products by goal: for a quick snack, a doughnut and an apple belong together. So the milkshake competes with bagels and bananas.",
+      "w": [
+       {
+        "t": "Clayton Christensen's team found many fast-food milkshakes were bought by morning commuters who wanted something filling and slow to eat on a dull drive. Their real competitors were bagels and bananas, not other milkshakes.",
+        "label": "Christensen milkshake study"
+       }
+      ]
      },
      {
       "t": "Goals steer attention, often unconsciously",
@@ -297,7 +481,17 @@
       "l": "Value is judged on what we expect a product to achieve, and that expectation can partly come true.",
       "q": "Brands work just like placebos.",
       "p": "Ch. 5",
-      "b": "Brain reward peaks at peeling the foil off a yoghurt, before the first spoonful. Lynx buyers are not disappointed that no angels arrive, because the brand is linked to the goal of attracting girls. Bounty offers escape on a desert island in story form.\n\nExpectations change the body: placebo pills in aspirin packaging relieved headaches, a discounted energy drink worked less well. So beyond a basic quality level, expectation is as important as the product."
+      "b": "Brain reward peaks at peeling the foil off a yoghurt, before the first spoonful. Lynx buyers are not disappointed that no angels arrive, because the brand is linked to the goal of attracting girls. Bounty offers escape on a desert island in story form.\n\nExpectations change the body: placebo pills in aspirin packaging relieved headaches, a discounted energy drink worked less well. So beyond a basic quality level, expectation is as important as the product.",
+      "w": [
+       {
+        "t": "People who drank an energy drink bought at a discount solved fewer puzzles than those who paid full price for the same drink.",
+        "label": "Shiv, Carmon and Ariely SoBe study (2005)"
+       },
+       {
+        "t": "A placebo pill described as costing $2.50 gave more reported pain relief than the same pill described as costing 10 cents.",
+        "label": "Waber et al. placebo price study (2008)"
+       }
+      ]
      },
      {
       "t": "Goals work on two levels",
@@ -307,12 +501,28 @@
        {
         "t": "Explicit goals earn the right to play",
         "l": "The brand that owns the category's core goal is usually the market leader.",
-        "b": "In deodorants it is protection, in softeners softness. Mars' Balisto failed as 'healthy, natural, with chocolate' and became German market leader as 'chocolate with healthy, natural ingredients', because people buy chocolate for enjoyment first."
+        "b": "In deodorants it is protection, in softeners softness. Mars' Balisto failed as 'healthy, natural, with chocolate' and became German market leader as 'chocolate with healthy, natural ingredients', because people buy chocolate for enjoyment first.",
+        "w": [
+         {
+          "t": "Gillette has long claimed the category's core goal, the closest and most comfortable shave, and has been the leading razor brand for decades.",
+          "label": "Gillette 'The Best a Man Can Get' (1989)"
+         }
+        ]
        },
        {
         "t": "Implicit goals differentiate",
         "l": "Brands stand apart by serving a psychological goal that rivals do not own.",
-        "b": "All car brands claim reliability, but Toyota's ad where the driver spots a roadside trap links it to being wise and sensible. Dove's 'natural beauty' worked not through authenticity, which is not a goal, but by offering relief from constant self-optimizing. That relief fits body care, not hair care, where women want transformation."
+        "b": "All car brands claim reliability, but Toyota's ad where the driver spots a roadside trap links it to being wise and sensible. Dove's 'natural beauty' worked not through authenticity, which is not a goal, but by offering relief from constant self-optimizing. That relief fits body care, not hair care, where women want transformation.",
+        "w": [
+         {
+          "t": "Dove set itself apart in a crowded soap and beauty market by tying the brand to self-acceptance rather than to cleaning or glamour.",
+          "label": "Dove Campaign for Real Beauty (2004)"
+         },
+         {
+          "t": "Harley-Davidson sells motorcycles but brands itself on freedom and rebellion, a goal rival bike makers do not own in the same way.",
+          "label": "Harley-Davidson"
+         }
+        ]
        },
        {
         "t": "The goal map charts implicit motives",
@@ -323,7 +533,13 @@
           "t": "Approach or avoid",
           "l": "The deepest drives are promotion (go forward, gain) and prevention (protect, avoid loss).",
           "b": "A colour shampoo can promise brilliant colour (promotion) or no fading (prevention). Ads matching the buyer's focus persuade more.",
-          "e": "Metabo shows its drills as weapons: 'Concrete needs opponents, not victims.'"
+          "e": "Metabo shows its drills as weapons: 'Concrete needs opponents, not victims.'",
+          "w": [
+           {
+            "t": "Red Bull's 'gives you wings' promises gain and new possibilities. Listerine's germ-killing message is about protection from bad breath, a prevention goal.",
+            "label": "Red Bull vs Listerine messaging"
+           }
+          ]
          },
          {
           "t": "Security, autonomy, excitement",
@@ -387,7 +603,13 @@
       "t": "One goal per brand avoids dilution",
       "l": "Each extra goal a brand claims weakens its link to all the others.",
       "b": "Google owns search; Yahoo, being search plus portal, seems a weaker search engine. Concept tests reward long benefit lists, but distinct goals need distinct signals. Umbrella brands need sub-products with distinct but related goals.\n\nMüller's ad and its asymmetric snap-corner pot signalled excitement, but its plain blue pack signalled discipline, an internal 'own the shelf' aim.",
-      "e": "Coca-Cola's 'Group Hug' carried one security goal across posters and a vending machine that gave out Coke only when hugged."
+      "e": "Coca-Cola's 'Group Hug' carried one security goal across posters and a vending machine that gave out Coke only when hugged.",
+      "w": [
+       {
+        "t": "Volvo has stuck with safety as its defining promise for decades, from pioneering the three-point seat belt in 1959 onward. Safety became almost synonymous with the brand.",
+        "label": "Volvo and safety"
+       }
+      ]
      },
      {
       "t": "Borrowed memory makes judgement objective",
@@ -409,7 +631,13 @@
         "b": "Scientists call it the Just Noticeable Difference. In a camera test, moving up from 5 megapixels made no felt difference until 7.5. Many innovations fail by improving below this threshold.",
         "q": "We can accomplish innovation in saturated markets mainly by being different, and not by being better.",
         "p": "Ch. 6",
-        "e": "Coors Light's mountains turn blue when the beer is cold, making 'Rockies cold' refreshment visible."
+        "e": "Coors Light's mountains turn blue when the beer is cold, making 'Rockies cold' refreshment visible.",
+        "w": [
+         {
+          "t": "In the UK, Toblerone cut the bar's weight by widening the gaps between its peaks. Shoppers noticed the change immediately and a public backlash followed, the opposite of a hidden tweak.",
+          "label": "Toblerone gap change (2016)"
+         }
+        ]
        },
        {
         "t": "Build propositions up from the product",
@@ -419,13 +647,25 @@
        {
         "t": "The body thinks too",
         "l": "How we grip, open and use a product triggers meanings, because seeing an object makes the brain rehearse handling it.",
-        "b": "Seeing a cup, or even the word 'cup', activates motor areas; this is embodied cognition. A men's deodorant opened with a fine fingertip grip undermines 'power'.\n\nThe iPhone's flick (leafing a magazine), spin-scroll (a toy wheel) and tap (pointing, switching on) signal relaxation, play and surprise. The BlackBerry's thumb work signals control and work. Apple patented the gestures."
+        "b": "Seeing a cup, or even the word 'cup', activates motor areas; this is embodied cognition. A men's deodorant opened with a fine fingertip grip undermines 'power'.\n\nThe iPhone's flick (leafing a magazine), spin-scroll (a toy wheel) and tap (pointing, switching on) signal relaxation, play and surprise. The BlackBerry's thumb work signals control and work. Apple patented the gestures.",
+        "w": [
+         {
+          "t": "People holding a heavier clipboard judged a job candidate as more serious and important than people holding a light one.",
+          "label": "Ackerman, Nocera and Bargh clipboard study (2010)"
+         }
+        ]
        },
        {
         "t": "Experience is the only proof",
         "l": "For the autopilot a claim without something to see, touch or do is just a claim.",
         "k": "join",
-        "b": "Noticeable differences, sense-by-sense analysis and bodily handling all point the same way: credibility comes from the product experience itself. That lets marketers work top-down, designing signals for a goal, or bottom-up, finding the goals already baked into the product."
+        "b": "Noticeable differences, sense-by-sense analysis and bodily handling all point the same way: credibility comes from the product experience itself. That lets marketers work top-down, designing signals for a goal, or bottom-up, finding the goals already baked into the product.",
+        "w": [
+         {
+          "t": "Apple Stores let anyone pick up and use working devices with no pressure to buy. The products' claims became something people could feel for themselves.",
+          "label": "Apple Store launch (2001)"
+         }
+        ]
        }
       ]
      },
@@ -451,12 +691,24 @@
      {
       "t": "Measure the autopilot, not stated opinion",
       "l": "Use fast, implicit tests instead of asking people why they buy, since they cannot know.",
-      "b": "Barden recommends priming tests, blur tests, reaction-time measures and brain markers that capture spontaneous responses without the pilot interfering. Purchase intent should be tested with competitors and prices in view. Explicit and implicit brand profiles can differ sharply: two banks looked twice as similar in explicit ratings as in implicit ones."
+      "b": "Barden recommends priming tests, blur tests, reaction-time measures and brain markers that capture spontaneous responses without the pilot interfering. Purchase intent should be tested with competitors and prices in view. Explicit and implicit brand profiles can differ sharply: two banks looked twice as similar in explicit ratings as in implicit ones.",
+      "w": [
+       {
+        "t": "The Implicit Association Test measures how quickly people pair concepts. It reveals associations that people may not state or even know they hold.",
+        "label": "Implicit Association Test (1998)"
+       }
+      ]
      },
      {
       "t": "Make the brief one goal, many signals",
       "l": "Hold the goal fixed across touchpoints and markets, and let the signals vary freely.",
-      "b": "Consistency at the level of goals frees creativity at the level of signals. Local teams change signals only when they convey the shared goal better in their culture, which ends many centre-versus-local fights."
+      "b": "Consistency at the level of goals frees creativity at the level of signals. Local teams change signals only when they convey the shared goal better in their culture, which ends many centre-versus-local fights.",
+      "w": [
+       {
+        "t": "McDonald's launched one global campaign idea that ran across many countries and years. The songs, ads and local executions varied widely, but the idea stayed the same.",
+        "label": "McDonald's 'I'm Lovin' It' (2003)"
+       }
+      ]
      },
      {
       "t": "Out of marketing la-la land",

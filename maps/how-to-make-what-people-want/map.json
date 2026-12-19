@@ -23,7 +23,13 @@
     "k": "context",
     "l": "The method grew out of a teenage game-making lesson, a make-or-break week at Google, and more than a decade of working side by side with founders as investors.",
     "b": "At fifteen, Knapp spent a year building a castle adventure game. His friends shrugged and went off to shoot hoops. So he started bringing a new prototype to school every week until one, a maze game called Mealy Mouse, had everyone fighting for the keyboard, the math teacher included.\n\nLater he worked on Gmail and cofounded Google Meet, while JZ worked on Google Ads and YouTube. Since 2012 the two have run more than 300 sprints with startups, first at Google Ventures and then at their own fund, Character Capital, with Eli Blee-Goldman. Their earlier Design Sprint (from the book *Sprint*) was good at testing ideas. But founders needed help even earlier: choosing a direction and standing out. That gap produced the Foundation Sprint. They admit part of the motive is selfish, because their money is on the line.",
-    "e": "Mealy Mouse got loud, humiliating sound effects for mistakes, and that tweak is what finally made friends lean in."
+    "e": "Mealy Mouse got loud, humiliating sound effects for mistakes, and that tweak is what finally made friends lean in.",
+    "img": {
+     "src": "img/01.jpg",
+     "cap": "A screen from the mouse-and-cheese maze game the author made as a teenager. It was the first thing he built that clicked with his friends, and the method in the book traces back to that lesson.",
+     "alt": "Black and white maze game screen with a mouse, cheese and block walls",
+     "p": "section 5"
+    }
    },
    {
     "t": "Clicking is the question that decides everything",
@@ -48,7 +54,19 @@
       "l": "Most projects begin with months of meetings, decks and office politics, and then bet years of work on a hunch.",
       "b": "The authors list very human reasons. Cognitive biases trip us up. Group dynamics are hard. People fall in love with their first idea. Leaders can't tell vision from assumption, and nobody knows how to run fast experiments. Done this way, forming a strategy can take six months or more.",
       "q": "The old way is like assembling IKEA furniture by tossing parts, an Allen wrench, and a dozen squirrels into a broom closet, then hoping for the best.",
-      "p": "section 6"
+      "p": "section 6",
+      "img": {
+       "src": "img/07.jpg",
+       "cap": "The old way wanders for months through endless meetings, documents, arguments and cat herding. The Foundation Sprint gets to the same point in two days.",
+       "alt": "Sketch comparing a months-long messy timeline with a two-day sprint",
+       "p": "section 6"
+      },
+      "w": [
+       {
+        "t": "Quibi raised about $1.75 billion and launched with big-name shows built for short mobile viewing, then shut down roughly six months later. Years of money and work had been bet on an untested hunch about what people wanted.",
+        "label": "Quibi (2020)"
+       }
+      ]
      },
      {
       "t": "A simple promise, found on purpose",
@@ -57,9 +75,27 @@
       "b": "The three parts combine like this:\n\n- the click test defines the target,\n- the muddled basics show that teams rarely share that target,\n- the chaotic default process shows that the usual way of starting won't find it.\n\nThe promise must be simple or customers won't pay attention. Every winning team the authors worked with had one. The book claims to compress six months of strategy into about ten hours.",
       "q": "We'll solve your overflowing inbox problems better than Outlook, Hotmail, and Yahoo because we offer more storage and great search.",
       "p": "section 6",
-      "e": "Gmail's promise named a customer problem, the rivals and two reasons to switch, all in one sentence."
+      "e": "Gmail's promise named a customer problem, the rivals and two reasons to switch, all in one sentence.",
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "Gmail's promise written as a Founding Hypothesis: help tech enthusiasts with overflowing inboxes through high-capacity, searchable email. It shows a winning product built on one simple, compelling promise.",
+       "alt": "Gmail Founding Hypothesis card with filled-in blanks",
+       "p": "section 6"
+      },
+      "w": [
+       {
+        "t": "Apple introduced the iPod with one line, \"1,000 songs in your pocket.\" It named the benefit and set it against bulky CD players in a phrase anyone understood at once.",
+        "label": "iPod launch (2001)"
+       }
+      ]
      }
-    ]
+    ],
+    "img": {
+     "src": "img/02.jpg",
+     "cap": "Two LEGO bricks labeled Product and Customer snap together with a click. This is the book's image of a product that fits its customer.",
+     "alt": "Two blue LEGO bricks labeled product and customer clicking together",
+     "p": "section 6"
+    }
    },
    {
     "t": "Drop everything and sprint on what matters",
@@ -74,7 +110,13 @@
       "l": "After a year and a half of slide decks, three Googlers cleared one week, built a working video-call prototype, and it became Google Meet.",
       "b": "Knapp, Serge Lachapelle and Mikael Drugge had piled feature on feature, including a 3-D virtual conference room. Then the 2008 financial crisis made Google start closing Nordic offices. In January 2009 they gave themselves one week, said no to every meeting, logged out of email, and built only the core idea: the easiest multi-way video calls possible. Googlers started using it for real meetings, and it spread from there.",
       "q": "Not a proposal, not a slide deck. A prototype.",
-      "p": "section 10"
+      "p": "section 10",
+      "img": {
+       "src": "img/10.jpg",
+       "cap": "The author's calendar before Stockholm, with small focus blocks scattered between meetings. This is how the video-call project limped along for a year and a half.",
+       "alt": "Weekly calendar with scattered small focus blocks",
+       "p": "section 10"
+      }
      },
      {
       "t": "Focus compounds over unbroken days",
@@ -82,7 +124,23 @@
       "b": "Before Stockholm, Knapp's time on the project came in small islands between other duties. In Stockholm it was a continent. Better still, the time was higher quality. There was even room for silence, where people mostly thought and worked instead of talking.",
       "q": "In Stockholm, there were no context switches. Staying in context has a compounding benefit.",
       "p": "section 10",
-      "e": "In an hour-long call, the team spent half the time catching up on context and half wrapping up."
+      "e": "In an hour-long call, the team spent half the time catching up on context and half wrapping up.",
+      "img": {
+       "src": "img/12.jpg",
+       "cap": "A chart of focus climbing steadily over five uninterrupted days. It shows how depth builds when nothing breaks it up.",
+       "alt": "Line chart of focus rising over five days",
+       "p": "section 10"
+      },
+      "w": [
+       {
+        "t": "Paul Graham argued that one meeting in the middle of an afternoon can wreck a programmer's whole afternoon, because makers need long uninterrupted blocks to get into their work.",
+        "label": "Maker's Schedule, Manager's Schedule (2009)"
+       },
+       {
+        "t": "Bill Gates was known for taking Think Weeks, secluded weeks spent reading and thinking with no meetings, so his attention could build up over several days in a row.",
+        "label": "Bill Gates's Think Weeks"
+       }
+      ]
      },
      {
       "t": "Put the Decider in the room",
@@ -95,7 +153,13 @@
       "t": "Keep the team tiny and mixed",
       "l": "Use five people at most, including the Decider, chosen for contrasting viewpoints.",
       "b": "Competing perspectives lead to better decisions, but past five people the gains drop off fast.",
-      "e": "Instead of a CEO and four engineers, bring the CEO plus the heads of engineering, sales, product and marketing."
+      "e": "Instead of a CEO and four engineers, bring the CEO plus the heads of engineering, sales, product and marketing.",
+      "w": [
+       {
+        "t": "Jeff Bezos pushed the rule that a team should be small enough to be fed by two pizzas. The idea is that small teams communicate faster and avoid coordination overhead.",
+        "label": "Amazon's two-pizza teams"
+       }
+      ]
      },
      {
       "t": "Declare a good emergency",
@@ -116,20 +180,52 @@
         "l": "In open discussion, the first or loudest idea takes over and the group settles on it.",
         "b": "Brainstorms also shut out people who dislike pitching out loud or who think best in silence. Few people can talk and think well at the same time.",
         "q": "one idea jumps out, either because it's the first reasonable suggestion or because it's presented by the loudest voice, and then that idea dominates the discussion.",
-        "p": "section 20"
+        "p": "section 20",
+        "w": [
+         {
+          "t": "Diehl and Stroebe found that people brainstorming alone and then pooling their ideas produced more ideas than the same number of people brainstorming as a group. Part of the reason was that waiting your turn to speak blocks ideas.",
+          "label": "Diehl and Stroebe brainstorming study (1987)"
+         },
+         {
+          "t": "In Solomon Asch's experiments, many participants went along with a group's obviously wrong answer about line lengths, showing how strongly voices in the room pull people toward agreement.",
+          "label": "Asch conformity experiments (1950s)"
+         }
+        ]
        },
        {
         "t": "Note-and-Vote: silent ideas, silent votes",
         "l": "Everyone writes anonymous answers on sticky notes, posts them, and votes for favourites in silence before any debate.",
         "b": "The steps:\n\n- ask one question,\n- give five minutes of silent writing, one answer per note, no names,\n- put all the notes up,\n- spend five silent minutes reviewing and placing two or three votes,\n- hold a short debate only if the Decider is unsure.\n\nBecause the notes are anonymous, nobody has to flatter or offend a colleague. The method recurs through the whole sprint.",
         "q": "With a Note-and-Vote, you boost quality by tapping the power of working alone together.",
-        "p": "section 20"
+        "p": "section 20",
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "Anonymous sticky notes naming possible customers, with dot votes placed in silence. This is the Note-and-Vote step before the Decider chooses.",
+         "alt": "Sticky notes of customer ideas with blue voting dots",
+         "p": "section 18"
+        },
+        "w": [
+         {
+          "t": "Developed by Andre Delbecq and Andrew Van de Ven, this method has people write ideas silently, share them in turn, and rank them privately before discussion takes over.",
+          "label": "Nominal Group Technique (1970s)"
+         },
+         {
+          "t": "RAND's Delphi method gathered anonymous expert forecasts in several rounds, so no single prominent voice could sway the others.",
+          "label": "Delphi method, RAND (1950s)"
+         }
+        ]
        },
        {
         "t": "The Decider decides, not the votes",
         "l": "Votes inform the choice, but one person makes it, so the group never stalls hunting for agreement.",
         "q": "The Decider chooses one proposal. They do not have to follow the votes.",
-        "p": "section 18"
+        "p": "section 18",
+        "w": [
+         {
+          "t": "Bezos described \"disagree and commit\": once input is heard, a decision gets made and people back it even if they argued against it, so the group doesn't stall waiting for consensus.",
+          "label": "Amazon shareholder letter (2016)"
+         }
+        ]
        },
        {
         "t": "Faster, more honest choices that use everyone's thinking",
@@ -143,7 +239,13 @@
       "t": "Get started, not perfect",
       "l": "The goal is a rough draft you can test right away, because wrong choices will show up quickly once customers see prototypes.",
       "q": "You're more likely to arrive at a solution that clicks if you start fast and run lots of experiments, rather than spending forever refining your hunch in hopes of guessing your way to a perfect plan.",
-      "p": "section 12"
+      "p": "section 12",
+      "w": [
+       {
+        "t": "LinkedIn co-founder Reid Hoffman's well-known advice: \"If you are not embarrassed by the first version of your product, you've launched too late.\"",
+        "label": "Reid Hoffman on early launches"
+       }
+      ]
      },
      {
       "t": "Shared deep focus without politics",
@@ -151,7 +253,13 @@
       "l": "Together these turn a scattered group into a small team that makes quick, well-considered decisions inside a protected block of time.",
       "b": "Unbroken days give depth. The Decider and a tiny mixed team make decisions real. The good emergency protects the time. Working alone together keeps quality high. \"Get started, not perfect\" keeps things moving. People inside and outside the sprint tend to embrace it, because focus is inspiring."
      }
-    ]
+    ],
+    "img": {
+     "src": "img/11.jpg",
+     "cap": "In Stockholm the whole week became one solid block of focus. It shows what clearing the calendar for the most important challenge looks like.",
+     "alt": "Weekly calendar filled entirely with one focus block",
+     "p": "section 10"
+    }
    },
    {
     "t": "Know the basics before you build",
@@ -168,14 +276,26 @@
         "l": "Projects built around what the company wants, not what customers need, end up like the absurd toy in the movie Big.",
         "b": "In *Big*, an executive pitches a robot that turns into a skyscraper, full of market-share figures. Tom Hanks's character, a kid in a grown-up body, simply asks what is fun about playing with a building. Knapp's own 3-D conference room with fake woodgrain tables was one of these: cool to him, useless to customers.",
         "q": "A lot of projects out there are Skyscraper Robots. We focus on what we want rather than what we can do for our customers.",
-        "p": "section 16"
+        "p": "section 16",
+        "w": [
+         {
+          "t": "Juicero sold a costly Wi-Fi juice press. In 2017 Bloomberg showed that its juice packs could be squeezed by hand just as well, which exposed an elaborate machine that solved no real customer problem.",
+          "label": "Juicero (2016 to 2017)"
+         }
+        ]
        },
        {
         "t": "Treat customers as honored guests",
         "l": "Teams that respect and serve customers tend to win, while teams that see them as eyeballs and wallets struggle.",
         "b": "Knapp learned the word *customer* as a restaurant busboy. His job was to solve guests' problems before they happened. Even when self-focused teams make money, he says, they end up the least satisfied with their work.",
         "q": "A customer was a guest, and I was their host.",
-        "p": "section 16"
+        "p": "section 16",
+        "w": [
+         {
+          "t": "Zappos built its online shoe business on free shipping, a 365-day return policy and customer service reps who weren't rushed off calls. It treated buyers as people to delight rather than transactions to process.",
+          "label": "Zappos customer service"
+         }
+        ]
        },
        {
         "t": "Say it in plain words",
@@ -196,7 +316,13 @@
         "l": "A real customer and problem, stated plainly and checked against common sense, puts the whole team on the same page about who they are helping.",
         "b": "Avoiding the Skyscraper Robot keeps the focus outward. Treating customers as guests adds care. Plain words and the common sense test keep the definition honest. Changing the target later is fine. This first thread runs through everything that follows and keeps the work meaningful."
        }
-      ]
+      ],
+      "img": {
+       "src": "img/13.jpg",
+       "cap": "The Basics card with two empty boxes for Customer and Problem. These are the first things a team fills in during the Foundation Sprint.",
+       "alt": "Basics card with empty customer and problem boxes",
+       "p": "section 16"
+      }
      },
      {
       "t": "Take advantage of your advantages",
@@ -257,7 +383,13 @@
         "b": "Ask customers how they solve the problem today. If the answer involves no time or money, the problem probably isn't worth solving.",
         "q": "Breakthrough products are more likely to compete with substitutes than direct competitors.",
         "p": "section 26",
-        "e": "Phaidra didn't face other AIs. It faced plant engineers adjusting the controls by hand."
+        "e": "Phaidra didn't face other AIs. It faced plant engineers adjusting the controls by hand.",
+        "w": [
+         {
+          "t": "Before Dropbox, people moved files by emailing them to themselves or carrying USB drives. Those makeshift habits were the real rival Dropbox had to beat.",
+          "label": "Dropbox vs USB sticks (2008)"
+         }
+        ]
        },
        {
         "t": "Sometimes you compete with nothing",
@@ -271,7 +403,13 @@
         "l": "Compare yourself with the biggest, toughest alternative, not the easy ones.",
         "q": "To make your solution click, you'll have to stand out from the best.",
         "p": "section 26",
-        "e": "In 2015 Slack ignored small chat apps and picked a fight with email. Nine months later its users had grown from 500,000 to over 2 million."
+        "e": "In 2015 Slack ignored small chat apps and picked a fight with email. Nine months later its users had grown from 500,000 to over 2 million.",
+        "w": [
+         {
+          "t": "Avis openly compared itself with market leader Hertz in its \"We're number two. We try harder\" ads, rather than with smaller rental companies.",
+          "label": "Avis \"We Try Harder\" campaign (1962)"
+         }
+        ]
        },
        {
         "t": "Know what you must beat in customers' minds",
@@ -299,7 +437,13 @@
       "t": "Every change has a cost",
       "l": "Switching costs money, time, effort, risk or brainpower, so a new product has to stand out enough to be worth it.",
       "q": "When you create a new product or service, you're asking people to make a change, and every change has a cost.",
-      "p": "section 31"
+      "p": "section 31",
+      "w": [
+       {
+        "t": "Apple released an Android app called Move to iOS to transfer contacts, photos and messages. It was an attempt to shrink the effort and risk that kept Android users from switching.",
+        "label": "Move to iOS app (2015)"
+       }
+      ]
      },
      {
       "t": "Change how customers judge",
@@ -307,7 +451,13 @@
       "b": "In 2009 Google Meet couldn't beat Tandberg's video quality or Skype's huge network. So it ignored both and competed on \"just a browser\" and \"multi-way.\" Orbital Materials, which uses AI to invent molecules, first overwhelmed chemical companies with a dozen benefits. Then it narrowed down to quality and reliability, proved both in detail, and signed its first pilot customers.",
       "q": "The most successful products change how customers see the world.",
       "p": "section 33",
-      "e": "Nike couldn't outspend Converse, so it offered something new: a rookie's signature shoe plus a cut of revenue."
+      "e": "Nike couldn't outspend Converse, so it offered something new: a rookie's signature shoe plus a cut of revenue.",
+      "w": [
+       {
+        "t": "Rather than race Sony and Microsoft on graphics power, Nintendo's Wii offered motion controls and games for the whole family. That changed what many buyers judged a console by.",
+        "label": "Nintendo Wii (2006)"
+       }
+      ]
      },
      {
       "t": "Find differentiators you can deliver",
@@ -325,7 +475,13 @@
        {
         "t": "Try the classics first",
         "l": "Check the tried-and-true contrasts people grasp instantly, like fast vs slow, easy vs hard and free vs expensive.",
-        "b": "The full list: fast vs slow, easy vs difficult, free vs expensive, focused vs unfocused, simple vs complicated, integrated vs siloed, automatic vs manual, smart vs not so smart. Each person silently marks where the finished product could sit on each scale against rivals."
+        "b": "The full list: fast vs slow, easy vs difficult, free vs expensive, focused vs unfocused, simple vs complicated, integrated vs siloed, automatic vs manual, smart vs not so smart. Each person silently marks where the finished product could sit on each scale against rivals.",
+        "w": [
+         {
+          "t": "Domino's built its brand on a classic fast-vs-slow contrast with its promise of pizza in 30 minutes or it's free, which it dropped in 1993.",
+          "label": "Domino's 30-minute guarantee"
+         }
+        ]
        },
        {
         "t": "Invent your own good vs crummy scales",
@@ -412,7 +568,17 @@
       "l": "Most hits changed direction at least once, but changing course after a launch usually takes months or years that teams can't afford.",
       "b": "Slack began as a game called Glitch: two years to build, then two more before Slack launched. Nike spent seven years as Blue Ribbon Sports, importing Japanese running shoes. Most teams run out of conviction, cohesion, motivation or money first.",
       "q": "But what if you could pivot before you even began?",
-      "p": "section 42"
+      "p": "section 42",
+      "w": [
+       {
+        "t": "Slack grew out of Tiny Speck's online game Glitch, which shut down in 2012. The internal chat tool became Slack, launched in 2014, years after the original bet began.",
+        "label": "Glitch to Slack (2012 to 2014)"
+       },
+       {
+        "t": "Instagram began as Burbn, a cluttered check-in app, before the founders cut it down to photo sharing.",
+        "label": "Burbn to Instagram (2010)"
+       }
+      ]
      },
      {
       "t": "Seek alternatives to your first idea",
@@ -460,7 +626,13 @@
       "l": "Big decisions need dissent, even when the team happens to agree.",
       "b": "Knapp's father kept telling him that Abraham Lincoln brought his rivals into his cabinet and listened to them. At Google, Knapp began listing colleagues' views on a whiteboard before deciding. Most daily disagreements can stay polite. But the rare big decisions, which shape all the rest of the work, deserve a structured argument.",
       "q": "Sometimes I'd find one dissenting viewpoint that was so compelling I had to change my mind.",
-      "p": "section 47"
+      "p": "section 47",
+      "w": [
+       {
+        "t": "After the groupthink behind the Bay of Pigs, Kennedy's advisers during the Cuban Missile Crisis were encouraged to argue openly and weigh alternatives, which Irving Janis later held up as a model for avoiding groupthink.",
+        "label": "Cuban Missile Crisis ExComm (1962)"
+       }
+      ]
      },
      {
       "t": "Magic Lenses make viewpoints visible",
@@ -471,7 +643,17 @@
        {
         "t": "The classic team of rivals",
         "l": "Use four default lenses: a product visionary (customer), a pragmatic engineer, a growth-hungry marketer and a profit-minded finance expert.",
-        "b": "These four characters turn up on many teams. If you have the real people, each draws their own chart. If not, the charts stand in for them, which beats ignoring those views."
+        "b": "These four characters turn up on many teams. If you have the real people, each draws their own chart. If not, the charts stand in for them, which beats ignoring those views.",
+        "w": [
+         {
+          "t": "Doris Kearns Goodwin's book describes how Lincoln filled his cabinet with former political rivals, which put strongly clashing views in front of him.",
+          "label": "Team of Rivals (2005)"
+         },
+         {
+          "t": "Edward de Bono's method assigns distinct viewpoints, such as facts, risks and benefits, to be considered one at a time.",
+          "label": "Six Thinking Hats (1985)"
+         }
+        ]
        },
        {
         "t": "Custom lenses for your key risks",
@@ -492,7 +674,13 @@
         "l": "Drawing many viewpoints as simple charts frees the mind from juggling options and factors, so the best path shows up as a pattern.",
         "b": "The four classic lenses bring outside voices. Custom lenses target real risks. Zooming out turns many charts into one picture.",
         "q": "It strains the boundaries of our limited working memory.",
-        "p": "section 49"
+        "p": "section 49",
+        "w": [
+         {
+          "t": "George Miller's famous paper argued that people can hold only a handful of items in mind at once, which is why getting factors out onto paper helps.",
+          "label": "\"The Magical Number Seven\" (1956)"
+         }
+        ]
        }
       ]
      },
@@ -515,33 +703,73 @@
       "l": "Four common mental shortcuts push us to lock onto one option, and from the inside they feel like certainty.",
       "b": "The greatest hits:\n\n- **anchoring**: falling for the first option,\n- **self-serving**: favoring what boosts our ego,\n- **overconfidence**: ignoring risk,\n- **confirmation**: seeking only data that agrees with us.\n\nThey hunt together like a pack of wolves.",
       "q": "once we're under their sway, we don't feel biased, we feel conviction.",
-      "p": "section 57"
+      "p": "section 57",
+      "w": [
+       {
+        "t": "Kodak engineer Steve Sasson built an early digital camera in 1975, yet the company stayed committed to film for decades and filed for bankruptcy in 2012.",
+        "label": "Kodak and digital photography"
+       }
+      ]
      },
      {
       "t": "Be Einstein, not Le Verrier",
       "l": "Brilliant people get things wrong. What matters is admitting it and updating.",
       "b": "Urbain Le Verrier predicted Neptune from Newton's laws. Then he insisted for eighteen years that a planet, Vulcan, explained Mercury's odd orbit, and fell for all four biases. Einstein's relativity later explained the orbit. Einstein himself wrongly called the universe static, and when Hubble showed otherwise he called it his biggest blunder and changed his equations.",
       "q": "When Einstein was proven wrong, he acknowledged the error",
-      "p": "section 57"
+      "p": "section 57",
+      "w": [
+       {
+        "t": "Netflix announced it would split DVDs into a separate service called Qwikster, then reversed course within weeks and admitted the misstep publicly.",
+        "label": "Netflix Qwikster reversal (2011)"
+       },
+       {
+        "t": "Coca-Cola replaced its classic formula with New Coke, faced a backlash, and brought the original back within about three months.",
+        "label": "New Coke (1985)"
+       }
+      ]
      },
      {
       "t": "Call it a hypothesis, not a plan",
       "l": "A plan feels like a commitment with your reputation at stake, while a hypothesis is meant to be tested and revised.",
       "q": "A hypothesis is intended to be tested, proven wrong, and updated. It's a tool for learning.",
-      "p": "section 57"
+      "p": "section 57",
+      "w": [
+       {
+        "t": "Eric Ries urged founders to treat their core beliefs as \"leap-of-faith assumptions\" to test with experiments, not as a business plan to execute.",
+        "label": "The Lean Startup (2011)"
+       }
+      ]
      },
      {
       "t": "The Founding Hypothesis sentence",
       "l": "Fill in one sentence: for this customer with this problem, our approach will beat these rivals because of these differentiators.",
       "b": "It is a fill-in-the-blanks sentence that gathers every key decision from the sprint (the book shows its template as an image). Written plainly, it can be startling. Applied to the Skyscraper Robot, it exposes the absurdity. Genius Loci's showed they had to beat Apple and Google, though on a problem those giants weren't trying to solve.",
       "q": "When I saw it all in one place, it was like, Oh my god, we have to beat Apple AND Google!?",
-      "p": "section 59"
+      "p": "section 59",
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "The blank Founding Hypothesis template, with slots for customer, problem, approach, competitors and differentiation. It is the single fill-in sentence that sums up a team's strategy.",
+       "alt": "Blank Founding Hypothesis fill-in template",
+       "p": "section 6"
+      },
+      "w": [
+       {
+        "t": "Geoffrey Moore popularized a fill-in-the-blanks positioning statement: for a target customer with a need, our product provides a key benefit, unlike the main competitor.",
+        "label": "Crossing the Chasm positioning statement (1991)"
+       }
+      ]
      },
      {
       "t": "Each prediction becomes a test question",
       "l": "A scorecard asks of each blank: right customer, right problem, right approach, will people choose it over rivals, do they care about the differentiators, does it click?",
       "q": "Each prediction in the Founding Hypothesis lends itself to an existential, testable question about the project.",
-      "p": "section 59"
+      "p": "section 59",
+      "img": {
+       "src": "img/06.jpg",
+       "cap": "Each blank of the Founding Hypothesis is linked to the way it can fail: unclear market, not a real problem, long-shot approach, misjudged competition, and who cares. These are the predictions that tests have to check.",
+       "alt": "Founding Hypothesis template with arrows to failure labels",
+       "p": "section 6"
+      }
      },
      {
       "t": "Hidden predictions, dragged into the light",
@@ -562,7 +790,13 @@
       "l": "Ambitious projects take at least a year, which is far too long to wait to learn whether your guess was right.",
       "b": "Knapp's \"Laws of Project Motion\": ambitious projects take at least a year, or twice as long as planned, whichever is greater. At Microsoft, boxed software took over a year to give real data. At Google, three-month plans became a year. Even startups' minimum viable products (MVPs, stripped-down first versions) grow ambitious and take a year.",
       "q": "Ambitious projects take at least a year.",
-      "p": "section 63"
+      "p": "section 63",
+      "w": [
+       {
+        "t": "Duke Nukem Forever was announced in 1997 and didn't ship until 2011, a stark case of waiting far too long to learn how customers would respond.",
+        "label": "Duke Nukem Forever (1997 to 2011)"
+       }
+      ]
      },
      {
       "t": "The Design Sprint: a week to see the future",
@@ -591,7 +825,17 @@
         "t": "Prove the story first",
         "l": "Test how customers discover, understand and decide to try you, using a sales deck or marketing site, which is easier than building the product.",
         "q": "testing your product's story gives you a chance to assess many of the key questions on your scorecard",
-        "p": "section 63"
+        "p": "section 63",
+        "w": [
+         {
+          "t": "Before building the product, Joel Gascoigne put up a landing page describing Buffer and then a pricing page, to see whether people would click through and sign up.",
+          "label": "Buffer landing page test (2010)"
+         },
+         {
+          "t": "Dropbox posted a demo video explaining the product before it was widely available, and the response swelled its beta waiting list.",
+          "label": "Dropbox demo video (2008)"
+         }
+        ]
        },
        {
         "t": "Pit prototypes head-to-head",
@@ -599,13 +843,25 @@
         "b": "Steve Jobs had Apple prototype both a click-wheel phone and a touch-screen phone. The touch screen won.",
         "q": "The biggest advantage of Design Sprints over MVPs is that you can try multiple solutions at once.",
         "p": "section 63",
-        "e": "Slack tested a chatbot \"work game\" against a plain product tour. People found the chatbots confusing, but the tour made them want a demo."
+        "e": "Slack tested a chatbot \"work game\" against a plain product tour. People found the chatbots confusing, but the tour made them want a demo.",
+        "w": [
+         {
+          "t": "Obama's 2008 campaign tested several versions of its sign-up page side by side, varying images and button text, and kept the combination that drew the most sign-ups.",
+          "label": "Obama campaign splash page test (2008)"
+         }
+        ]
        },
        {
         "t": "Face the real competition",
         "l": "Test your prototype next to the top rival, substitute or status quo, and watch customers choose.",
         "q": "Every time, watching customers \"shop\" for the best choice adds a valuable dose of reality",
-        "p": "section 63"
+        "p": "section 63",
+        "w": [
+         {
+          "t": "Pepsi ran blind taste tests in public, putting its drink next to the market leader, Coca-Cola, and letting shoppers pick.",
+          "label": "Pepsi Challenge (1975)"
+         }
+        ]
        },
        {
         "t": "Each loop sharpens the hypothesis",
@@ -622,7 +878,13 @@
       "l": "Advice from customers helps a little, but unguarded reactions, like leaning in or asking to start now, show when it truly clicks.",
       "b": "For certainty, add a payment form or a demo sign-up to the prototype. Critics say one-on-one tests aren't the market. True, it's a simulation, but would you rather fly with a pilot trained on a hunch or in a simulator? A market is just a group of individuals. If five to fifteen of them react strongly, that is a real signal.",
       "q": "But reactions, that is, genuine unguarded moments when people respond to your product, are solid gold.",
-      "p": "section 63"
+      "p": "section 63",
+      "w": [
+       {
+        "t": "Rob Fitzpatrick's book warns that customers' compliments and opinions are unreliable. It advises looking for real commitments, like time, money or introductions.",
+        "label": "The Mom Test (2013)"
+       }
+      ]
      },
      {
       "t": "Many cheap tries instead of one costly bet",
@@ -630,7 +892,19 @@
       "l": "Tiny loops turn a stressful one-shot gamble into practice you can repeat until you master it.",
       "b": "Long loops explain why. The Design Sprint makes loops cheap. Phaidra shows a failed week turning into a win. Aiming and reading reactions make each loop count.\n\nAs a kid, Knapp kept dying at the coin-op Super Mario machine, with a crowd watching and a quarter per try. At home on his own Nintendo, failure cost nothing, so he played, learned and finally beat the boss.",
       "q": "There was no penalty for failure and no big audience.",
-      "p": "section 61"
+      "p": "section 61",
+      "w": [
+       {
+        "t": "James Dyson has said he built 5,127 prototypes of his bagless vacuum before getting it right, which turned one risky invention into years of repeated cheap tries.",
+        "label": "Dyson vacuum prototypes"
+       }
+      ]
+     }
+    ],
+    "w": [
+     {
+      "t": "Zappos founder Nick Swinmurn tested whether people would buy shoes online by posting photos of shoes from local stores, then buying them at full price when orders came in.",
+      "label": "Zappos early test (1999)"
      }
     ]
    },
@@ -647,14 +921,26 @@
       "l": "Day one sets the basics and differentiation, day two picks an approach, and about ten hours yield the Founding Hypothesis.",
       "b": "The checklist runs roughly 10 a.m. to 4 p.m. with breaks. Yellow sticky notes and black markers keep ideas anonymous. Most of the authors' sprints have been run over video.",
       "q": "This book compresses six months into ten hours.",
-      "p": "section 6"
+      "p": "section 6",
+      "img": {
+       "src": "img/08.jpg",
+       "cap": "Day 1 covers basics and differentiation and day 2 covers the approach, and together they produce the Founding Hypothesis.",
+       "alt": "Two-day Foundation Sprint diagram leading to Founding Hypothesis",
+       "p": "section 6"
+      }
      },
      {
       "t": "A month of loops turns novices into experts",
       "l": "Ideally a team runs one Foundation Sprint and then three Design Sprints over four weeks, getting several chances to click.",
       "b": "This is what Character Labs does with brand-new founders. Some see a click in the first Design Sprint. Others are still adjusting their differentiation at the end of the month, but all move much faster.",
       "q": "You enter week one as a novice; you exit week four as a wizard of differentiation.",
-      "p": "section 6"
+      "p": "section 6",
+      "img": {
+       "src": "img/09.jpg",
+       "cap": "A Foundation Sprint is followed by three Design Sprints that loop back to revise the hypothesis until it clicks and building begins.",
+       "alt": "Diagram of Foundation Sprint followed by three looping Design Sprints",
+       "p": "section 6"
+      }
      },
      {
       "t": "It works far beyond startups",
@@ -686,6 +972,12 @@
      }
     ]
    }
-  ]
+  ],
+  "img": {
+   "src": "img/04.jpg",
+   "cap": "Blue Bottle Coffee's promise in one sentence: artisan coffee and chic cafés, chosen over Starbucks because they are delicious and beautiful. It shows the kind of simple promise that made a startup click.",
+   "alt": "Blue Bottle Coffee Founding Hypothesis card",
+   "p": "section 6"
+  }
  }
 }

@@ -35,20 +35,38 @@
       "l": "As fields split up, each researcher faces thousands of other people's results with no time to grasp them, and links between fields stay shallow.",
       "b": "Specialization is needed for progress, Bush admits. But it means a scientist who reads diligently all month would struggle to recall much of it on demand. The effort to connect one discipline to another becomes superficial.",
       "q": "The investigator is staggered by the findings and conclusions of thousands of other workers",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "Annual Reviews publishes long review articles that summarize whole fields, because researchers cannot read all the primary papers outside their own narrow area.",
+        "label": "Annual Reviews journals (founded 1932)"
+       }
+      ]
      },
      {
       "t": "Great ideas vanish in the noise",
       "l": "Important discoveries can go unnoticed for decades because they never reach the few people able to build on them.",
       "q": "truly significant attainments become lost in the mass of the inconsequential",
       "p": 3,
-      "e": "Mendel worked out the laws of genetics, but his paper sat unread by the right people for a generation."
+      "e": "Mendel worked out the laws of genetics, but his paper sat unread by the right people for a generation.",
+      "w": [
+       {
+        "t": "Barbara McClintock described genes that jump around the genome in the late 1940s and early 1950s. Most geneticists paid little attention until molecular biology caught up, and she won the Nobel Prize in 1983.",
+        "label": "Barbara McClintock's transposons"
+       }
+      ]
      },
      {
       "t": "Our search tools are centuries old",
       "l": "The record keeps growing fast, yet we still hunt through it the way people did in the age of sailing ships.",
       "q": "the means we use for threading through the consequent maze to the momentarily important item is the same as was used in the days of square-rigged ships.",
-      "p": 3
+      "p": 3,
+      "w": [
+       {
+        "t": "Melvil Dewey's classification system from 1876 still decides where books sit on the shelves of many public and school libraries, giving each book a single fixed spot.",
+        "label": "Dewey Decimal Classification (1876)"
+       }
+      ]
      },
      {
       "t": "The trouble is using the record, not making it",
@@ -56,7 +74,13 @@
       "k": "join",
       "b": "Overwhelmed specialists, lost discoveries and ancient search methods all point to the same gap. Producing knowledge has raced ahead of our ability to find and use it. The fix has to be on the using side.",
       "q": "publication has been extended far beyond our present ability to make real use of the record",
-      "p": 3
+      "p": 3,
+      "w": [
+       {
+        "t": "Google framed its whole mission around access rather than creation: to organize the world's information and make it universally accessible and useful.",
+        "label": "Google's mission statement (1998)"
+       }
+      ]
      }
     ]
    },
@@ -69,14 +93,30 @@
       "l": "Leibniz and Babbage designed calculating machines that couldn't catch on, because building them cost more labor than they saved and they broke down.",
       "b": "Before mass production, every complex part had to be made by hand, and complexity meant unreliability. Anything Leibniz's machine could do, enough pencil and paper could do more cheaply.",
       "e": "Give a Pharaoh perfect plans for a car and building one would drain his kingdom, and it would still break down on its first trip to Giza.",
-      "p": 4
+      "p": 4,
+      "w": [
+       {
+        "t": "Babbage never finished his Difference Engine No. 2. London's Science Museum built one from his drawings in 1991, and it worked, which shows the design was sound and the obstacle was the cost and craft of his era.",
+        "label": "Science Museum's Difference Engine No. 2 (1991)"
+       },
+       {
+        "t": "AT&T's Picturephone video calling service flopped because it was expensive and few people had one. Video calls only became routine once cheap cameras and broadband arrived.",
+        "label": "AT&T Picturephone (1964)"
+       }
+      ]
      },
      {
       "t": "Mass production made intricate parts dependable",
       "l": "Interchangeable parts and better understanding turned delicate devices into cheap items that simply work.",
       "b": "The radio tube, a fragile web of metal in glass, would once have taken a master craftsman months. Now it is made by the hundred million and costs thirty cents.",
       "e": "An automatic telephone exchange has hundreds of thousands of electrical contacts and still runs reliably.",
-      "p": 4
+      "p": 4,
+      "w": [
+       {
+        "t": "Apple's M1 chip packs about 16 billion transistors, and millions of copies ship in ordinary laptops that are expected to just work.",
+        "label": "Apple M1 chip (2020)"
+       }
+      ]
      },
      {
       "t": "Something is bound to come of it",
@@ -98,28 +138,56 @@
       "l": "A tiny head-worn camera and instant dry photography would let a researcher snap anything worth keeping without stopping work.",
       "b": "Bush pictures a camera the size of a walnut on the forehead, triggered by a cord down the sleeve and aimed with a small square on one's glasses. **Dry photography** means pictures that need no wet chemical developing, so they are ready at once.",
       "e": "A scientist walking through a lab squeezes his fingers each time he sees something worth recording, and the picture is taken silently.",
-      "p": 5
+      "p": 5,
+      "w": [
+       {
+        "t": "Edwin Land's Polaroid camera produced a finished print within a minute, with no darkroom. That is close to the instant dry photography Bush wished for.",
+        "label": "Polaroid Land Camera (1948)"
+       },
+       {
+        "t": "Google Glass let wearers take a photo with a voice command, without stopping what their hands were doing.",
+        "label": "Google Glass (2013)"
+       }
+      ]
      },
      {
       "t": "Talk directly to the record",
       "l": "A machine that turns speech into key presses, joined to a shorthand typing machine, would give you a typewriter you just talk to.",
       "b": "The Vocoder picked up speech and moved keys. The stenotype typed a phonetic shorthand. Hooked together, they suggest dictation straight into text.\n\nBush adds that languages might even reshape themselves to suit such machines, which would make scientific jargon still harder for outsiders.",
       "q": "Combine these two elements, let the Vocoder run the stenotype, and the result is a machine which types when talked to.",
-      "p": 8
+      "p": 8,
+      "w": [
+       {
+        "t": "Dragon NaturallySpeaking was one of the first consumer programs that let people dictate continuous speech and see it typed out.",
+        "label": "Dragon NaturallySpeaking (1997)"
+       }
+      ]
      },
      {
       "t": "Shrink the library to a desk",
       "l": "Microfilm at a hundredfold reduction would fit huge libraries into tiny spaces and make copies cost pennies.",
       "b": "Shrinking each side of a page by 100 shrinks its bulk by 10,000. A million-volume library would fit at one end of a desk, and everything printed since movable type would fit in a moving van. A microfilm encyclopedia could be mailed for a cent.",
       "q": "The Encyclopoedia Britannica could be reduced to the volume of a matchbox.",
-      "p": 7
+      "p": 7,
+      "w": [
+       {
+        "t": "Amazon's Kindle put a large personal library on a device that fits in a coat pocket, and it can download new books in seconds.",
+        "label": "Amazon Kindle (2007)"
+       }
+      ]
      },
      {
       "t": "Maybe someday skip the senses",
       "l": "Nerves carry electrical signals much like a TV cable does, so Bush wonders whether people and records might one day connect directly, without keys, speech or eyes.",
       "b": "He notes that brain recordings already pick up electrical activity, crude as they are. He offers this as a suggestion, not a prediction, because guesses about unknown technology are far shakier than extending known trends.",
       "q": "prophecy based on extension of the known has substance, while prophecy founded on the unknown is only a doubly involved guess.",
-      "p": 18
+      "p": 18,
+      "w": [
+       {
+        "t": "Neuralink's first human patient, Noland Arbaugh, who is paralyzed, used a brain implant to move a computer cursor and play chess by thought alone.",
+        "label": "Neuralink first human implant (2024)"
+       }
+      ]
      },
      {
       "t": "A bigger record we still can't read",
@@ -147,20 +215,46 @@
       "l": "Future calculating machines will be electric, a hundred times faster, and will follow instructions on a card or film, picking and processing their own data.",
       "b": "Business calculators and punched-card machines already exist, but Bush calls them embryos for complex work. Physicists counting cosmic rays had already built tube circuits counting 100,000 pulses a second. Advanced machines for science will come first in small numbers, because there is no mass market for them.",
       "e": "Hollerith's punched-card machine, built for the census, now runs whole businesses.",
-      "p": 9
+      "p": 9,
+      "w": [
+       {
+        "t": "ENIAC was an all-electronic calculator that ran thousands of times faster than the electromechanical machines before it.",
+        "label": "ENIAC (1945)"
+       },
+       {
+        "t": "The Manchester Baby was the first computer to run a program held in its own electronic memory, so it carried out instructions it read for itself.",
+        "label": "Manchester Baby (1948)"
+       }
+      ]
      },
      {
       "t": "A mathematician chooses, not calculates",
       "l": "A mathematician's real skill is high-level reasoning and knowing which steps to take. The steps themselves should go to machines.",
       "b": "Bush compares this to driving: you trust the engine under the hood without turning the crankshaft yourself. Only then can mathematics be applied fully to chemistry, metallurgy and biology.",
       "q": "especially he is a man of intuitive judgment in the choice of the manipulative processes he employs.",
-      "p": 11
+      "p": 11,
+      "w": [
+       {
+        "t": "Appel and Haken proved the Four Color Theorem by reducing it to a large set of cases and letting a computer check them all. The human insight lay in choosing that reduction.",
+        "label": "Four Color Theorem proof (1976)"
+       }
+      ]
      },
      {
       "t": "Even logic can be cranked out",
       "l": "Relay circuits can turn premises into valid conclusions, and one day everyday arguments might be checked as easily as ringing up a sale.",
       "b": "Bush notes a snag. Mathematical notation grew haphazardly and is inconsistent, so a cleaner, machine-friendly notation must come before machines can rearrange equations by themselves.",
-      "p": 12
+      "p": 12,
+      "w": [
+       {
+        "t": "Claude Shannon's master's thesis showed that relay and switching circuits can carry out Boolean logic. That idea underlies all digital computing.",
+        "label": "Shannon's switching circuit thesis (1937)"
+       },
+       {
+        "t": "Newell, Shaw and Simon's Logic Theorist program proved theorems from Whitehead and Russell's Principia Mathematica by mechanical search.",
+        "label": "Logic Theorist (1956)"
+       }
+      ]
      },
      {
       "t": "Wherever thought runs in a groove, a machine fits",
@@ -198,7 +292,13 @@
       "t": "Indexes are artificial",
       "l": "Filing puts each item in one place, reached by clumsy rules, and after each find you have to climb out and start a new search.",
       "b": "Alphabetical and numerical filing forces you down from class to subclass. An item lives in only one spot unless you make copies. Bush blames this artificiality, more than slow adoption of machines, for our clumsiness at getting at the record.",
-      "p": 14
+      "p": 14,
+      "w": [
+       {
+        "t": "Gmail replaced folders with labels and search, so one email could sit under several labels and you could find it without remembering where you filed it.",
+        "label": "Gmail labels and search (2004)"
+       }
+      ]
      },
      {
       "t": "The mind leaps by association",
@@ -212,7 +312,13 @@
       "l": "Bush imagines a desk with screens, a keyboard and levers that stores all your books, records and letters on microfilm and shows any page in moments.",
       "b": "Most contents arrive as ready-made microfilm. Your own notes and photos are copied in by laying them on a glass plate and pulling a lever. You call up a book by tapping its code, flip pages one, ten or a hundred at a time with a lever, keep several items on separate screens, and write margin notes with a stylus.\n\nStorage is so compact that adding 5,000 pages a day would take centuries to fill it.",
       "q": "It is an enlarged intimate supplement to his memory.",
-      "p": 15
+      "p": 15,
+      "w": [
+       {
+        "t": "Douglas Engelbart, who credited Bush's essay as an inspiration, demonstrated a workstation with a mouse, linked documents and shared screens in what became known as the Mother of All Demos.",
+        "label": "Engelbart's NLS demo (1968)"
+       }
+      ]
      },
      {
       "t": "Trails tie any item to any other",
@@ -225,20 +331,42 @@
         "t": "Build a trail as you research",
         "l": "You link items as you go, add your own comments and branch into side trails, mapping your path through a maze of material.",
         "e": "Studying why the short Turkish bow beat the English longbow in the Crusades, a user links an encyclopedia entry to a history, then branches off into textbooks on elasticity and adds a page of his own analysis.",
-        "p": 16
+        "p": 16,
+        "w": [
+         {
+          "t": "Note apps such as Obsidian and Roam Research let users link notes as they write and see backlinks, so a research path builds up as a web of connected pages.",
+          "label": "Obsidian and Roam Research backlinks"
+         }
+        ]
        },
        {
         "t": "Trails last and travel",
         "l": "Years later the trail is still there, and you can copy it out and hand it to a friend to link into their own memex.",
         "e": "Chatting about how people resist useful innovations, the user recalls that Europeans never adopted the better Turkish bow, pulls up his old trail, and gives the friend a copy.",
         "q": "And his trails do not fade.",
-        "p": 17
+        "p": 17,
+        "w": [
+         {
+          "t": "A shared Spotify playlist is a personal path through a huge archive that a friend can save, follow and add to.",
+          "label": "Spotify shared playlists"
+         }
+        ]
        },
        {
         "t": "A trail is thinking made permanent and shareable",
         "l": "A trail captures the route of someone's reasoning, not just where it ended, in a form that others can pick up and extend.",
         "k": "join",
         "b": "Building trails records how you moved through the material. Because trails don't fade and can be copied, that route outlives your memory and can join someone else's web."
+       }
+      ],
+      "w": [
+       {
+        "t": "Tim Berners-Lee's World Wide Web let any page link to any other page on any computer, which made one-click association a global habit.",
+        "label": "World Wide Web (1989 to 1991)"
+       },
+       {
+        "t": "Apple's HyperCard let ordinary Mac users build stacks of cards joined by clickable links.",
+        "label": "HyperCard (1987)"
        }
       ]
      },
@@ -252,26 +380,50 @@
         "t": "Every profession gets its trails",
         "l": "Lawyers, patent attorneys, doctors, chemists and historians would each have trails running through their whole field's literature.",
         "e": "A puzzled doctor pulls up the trail from an earlier similar case and runs through matching case histories, with side links to the anatomy texts.",
-        "p": 17
+        "p": 17,
+        "w": [
+         {
+          "t": "Shepard's Citations, and later Westlaw's KeyCite, let lawyers follow every later case that cites a given ruling. In effect these are prebuilt trails through case law.",
+          "label": "Shepard's Citations and Westlaw KeyCite"
+         }
+        ]
        },
        {
         "t": "Encyclopedias come prewoven, trail blazers emerge",
         "l": "New encyclopedias would arrive with links built in, and a new kind of worker would enjoy laying useful trails through the common record.",
         "q": "There is a new profession of trail blazers, those who find delight in the task of establishing useful trails through the enormous mass of the common record.",
-        "p": 17
+        "p": 17,
+        "w": [
+         {
+          "t": "Wikipedia articles come densely linked to one another, and a large community of volunteer editors spends its time adding and maintaining those links.",
+          "label": "Wikipedia (2001)"
+         }
+        ]
        },
        {
         "t": "Students inherit the scaffolding",
         "l": "A master's legacy would include not only his results but the whole set of trails by which he reached them.",
         "q": "The inheritance from the master becomes, not only his additions to the world's record, but for his disciples the entire scaffolding by which they were erected.",
-        "p": 17
+        "p": 17,
+        "w": [
+         {
+          "t": "Sociologist Niklas Luhmann left behind a slip box of roughly 90,000 cross-referenced notes. Bielefeld University has digitized it so scholars can follow the links behind his books.",
+          "label": "Niklas Luhmann's Zettelkasten archive"
+         }
+        ]
        },
        {
         "t": "The freedom to forget",
         "l": "Trusting the machine to find things again lets people stop cramming their memory and enjoy thinking more.",
         "b": "Bush sees a civilization so complex that it overloads human memory. Mechanizing the record lets people forget what they don't need right now, confident they can retrieve it if it turns out to matter.",
         "q": "reacquire the privilege of forgetting the manifold things he does not need to have immediately at hand",
-        "p": 19
+        "p": 19,
+        "w": [
+         {
+          "t": "Sparrow, Liu and Wegner found that people who expected information to stay available on a computer were less likely to remember it, but better at remembering where to find it.",
+          "label": "Google effects on memory study, Science (2011)"
+         }
+        ]
        },
        {
         "t": "Wisdom from the race's experience, if we survive",

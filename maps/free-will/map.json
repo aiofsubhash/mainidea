@@ -36,7 +36,13 @@
       "l": "Your brain processes far more than you're aware of, and hidden processes steer your goals and feelings.",
       "b": "We notice our moods and impulses changing, but never the machinery that changes them. Other people sometimes read our motives from our face better than we can.\n\nHarris's notes describe the lab evidence. **Priming**: words or images flashed too briefly to notice still change people's goals and behavior. **Backward masking**: a quick image followed at once by a different pattern never reaches awareness, yet emotional words and fearful faces shown this way still stir the brain's emotion and reward centers. Psychologists describe two systems, an older unconscious one that is quick to react and a newer conscious one that is slow.",
       "q": "We are conscious of only a tiny fraction of the information that our brains process in each moment.",
-      "p": "Sec. 15"
+      "p": "Sec. 15",
+      "w": [
+       {
+        "t": "Some patients with damage to the visual cortex say they see nothing in part of their visual field, yet they can point to or avoid objects there well above chance. The brain handles visual information that never reaches awareness.",
+        "label": "Blindsight research (Lawrence Weiskrantz)"
+       }
+      ]
      },
      {
       "t": "Intentions appear in the mind, they don't start there",
@@ -71,7 +77,17 @@
         "k": "join",
         "b": "Each study pushes the same way, from a fraction of a second to many seconds ahead. Harris's notes add that people even *infer* when they decided: their reported moment of intention can be shifted by delaying feedback about their own movement. And Libet's hope that consciousness could at least veto an action fails, because the veto would also arise unconsciously.",
         "q": "Some moments before you are aware of what you will do next… your brain has already determined what you will do.",
-        "p": "Sec. 15"
+        "p": "Sec. 15",
+        "w": [
+         {
+          "t": "When split-brain patients acted on an instruction shown only to the right hemisphere, the speaking left hemisphere quickly invented a plausible reason for the action. Gazzaniga called this the 'interpreter': the explanation came after the act and was sincerely believed.",
+          "label": "Michael Gazzaniga's split-brain studies"
+         },
+         {
+          "t": "Participants chose the more attractive of two faces, and the photos were sometimes secretly swapped. Most did not notice, and they gave detailed reasons for a choice they had never made.",
+          "label": "Choice blindness study, Johansson and Hall (2005)"
+         }
+        ]
        }
       ]
      },
@@ -93,7 +109,13 @@
       "l": "An act done on purpose really differs from an accident, and freedom from coercion still matters, but neither proves free will.",
       "b": "A voluntary act comes with a felt intention to do it, and the brain shows the difference. Intentions also tell us a lot about a person: a man who enjoys killing children should be treated differently from a driver who hits a child by accident, because his intentions predict what he'll do next.\n\nLikewise, social and political freedom, being able to do what you intend, is as valuable as ever. But where intentions come from stays a complete mystery from the inside.",
       "q": "Having a gun to your head is still a problem worth rectifying, wherever intentions come from.",
-      "p": "Sec. 15"
+      "p": "Sec. 15",
+      "w": [
+       {
+        "t": "Parks drove to his in-laws' home and killed his mother-in-law while apparently asleep. He was acquitted, and the Supreme Court of Canada upheld the verdict, because the law separates acts done on purpose from acts done without any conscious will.",
+        "label": "Kenneth Parks sleepwalking case (Canada, 1987)"
+       }
+      ]
      },
      {
       "t": "You are the storm",
@@ -119,19 +141,37 @@
       "l": "If a choice follows from brain states that follow from genes, upbringing and circumstance, there is nothing left over to call free.",
       "b": "Take a man who shoots the president because of a pattern of brain activity, itself caused by bad genes, an unhappy childhood, lost sleep and maybe cosmic rays. Each link was produced by an earlier one. At no point does a free chooser step in.",
       "q": "Either our wills are determined by prior causes and we are not responsible for them, or they are the product of chance and we are not responsible for them.",
-      "p": "Sec. 14"
+      "p": "Sec. 14",
+      "w": [
+       {
+        "t": "Identical twins raised in different homes turned out strikingly alike in personality, interests and habits. Much of what feels like freely chosen character traces back to genes nobody picked.",
+        "label": "Minnesota Study of Twins Reared Apart (from 1979)"
+       }
+      ]
      },
      {
       "t": "Randomness gives ambush, not authorship",
       "l": "A random twitch in the brain isn't you choosing, and a mind run by chance wouldn't be a mind at all.",
       "b": "The biologist Martin Heisenberg noted that some brain events, like ion channels opening (tiny gates in nerve cells), happen at random, so behavior is partly \"self-generated\". Harris replies that this only means the events start in the brain. If his second coffee came from a random burst of chemicals, that would surprise even him, and he could take no credit for it.\n\nWorse, beliefs, desires and reasoning only exist where behavior follows patterns. Understanding anyone, yourself included, depends on thoughts staying on the rails of a shared reality.",
       "q": "You would live as one blown about by an internal wind.",
-      "p": "Sec. 17"
+      "p": "Sec. 17",
+      "w": [
+       {
+        "t": "People with this neurological condition watch one hand unbutton a shirt or grab objects against their wishes. Movement that comes from nowhere the person can claim feels like being ambushed, not like choosing.",
+        "label": "Alien hand syndrome"
+       }
+      ]
      },
      {
       "t": "Quantum physics adds no freedom",
       "l": "Even if the brain used quantum randomness, so would a fly's brain, and randomness still isn't choice.",
-      "b": "Quantum effects matter in evolution, where high-energy particles cause DNA mutations, but few neuroscientists think the brain is a quantum computer. And if it were, real independence from earlier events would make every act feel like something that just came over you."
+      "b": "Quantum effects matter in evolution, where high-energy particles cause DNA mutations, but few neuroscientists think the brain is a quantum computer. And if it were, real independence from earlier events would make every act feel like something that just came over you.",
+      "w": [
+       {
+        "t": "Roger Penrose and Stuart Hameroff proposed that quantum processes in neural microtubules underlie consciousness. Even if the theory were right, it would put physics into the brain without giving anyone control over the outcome.",
+        "label": "Penrose and Hameroff's Orch OR theory"
+       }
+      ]
      },
      {
       "t": "Free will can't even be described coherently",
@@ -179,7 +219,17 @@
       "l": "People can be fooled into feeling they caused things they didn't, which shows the feeling tracks nothing reliable.",
       "b": "In one experiment people believed they had guided a cursor to an image when someone else controlled it, as long as they heard the image's name just before it stopped. Hypnotized people carry out odd suggestions and then invent reasons for what they did. Harris goes further than these special cases.",
       "q": "There is no question that our attribution of agency can be gravely in error. I am arguing that it always is.",
-      "p": "Sec. 16"
+      "p": "Sec. 16",
+      "w": [
+       {
+        "t": "Facilitators who guided the hands of nonverbal people sincerely believed the clients were typing messages. In controlled tests during the 1990s, the messages reflected information only the facilitator had.",
+        "label": "Facilitated communication"
+       },
+       {
+        "t": "Players feel the planchette moving on its own, yet the motion comes from their own small, unnoticed muscle movements, known as the ideomotor effect.",
+        "label": "Ouija boards"
+       }
+      ]
      },
      {
       "t": "The puzzle lives in the feeling of agency",
@@ -200,7 +250,13 @@
       "l": "Try to catch yourself deciding what to think next, and you'll find the thought just arrives.",
       "b": "Harris says introspection is as hostile to free will as physics is. Acts of will arise on their own, whether caused, uncaused or partly random, and can't be traced to a starting point in awareness.",
       "q": "you no more decide the next thought you think than the next thought I write.",
-      "p": "Sec. 14"
+      "p": "Sec. 14",
+      "w": [
+       {
+        "t": "People told not to think about a white bear for five minutes kept thinking about it, and afterward thought about it even more. Thoughts arrive whether or not we want them.",
+        "label": "Daniel Wegner's white bear study (1987)"
+       }
+      ]
      },
      {
       "t": "Rabbit or elephant",
@@ -246,7 +302,13 @@
       "b": "Harris tells a story. Your life goes off track. Six months of self-help books, gym and school go nowhere. Then one morning you have a brilliant website idea, meet the fitness coach Tim Ferriss through a friend, and swap 20 pounds of fat for muscle. Effort clearly did it. But why could you make that effort now and not last year? Where did the idea come from? Any story you tell comes after the fact.",
       "q": "You are either lucky in this department or you aren’t, and you cannot make your own luck.",
       "p": "Sec. 18",
-      "e": "The New Year's resolution that finally sticks on your fifth try, for reasons you can't really name."
+      "e": "The New Year's resolution that finally sticks on your fifth try, for reasons you can't really name.",
+      "w": [
+       {
+        "t": "A large replication of Walter Mischel's marshmallow test found that a child's ability to wait was tied closely to family background and early circumstances. Self-control looked partly like something a child had been given.",
+        "label": "Marshmallow test replication, Watts, Duncan and Quan (2018)"
+       }
+      ]
      },
      {
       "t": "Every choice ends in a regress into darkness",
@@ -263,7 +325,13 @@
        {
         "t": "Self-control has unconscious roots",
         "l": "Overriding a short-term urge for a long-term goal is a real human ability, but it grows from causes you didn't pick.",
-        "b": "Many people locate freedom in doing what, on reflection, we think we should, like skipping dessert for health. People have this ability in different amounts, and other animals seem to lack it. It is still a capacity of the mind, and its strength in any moment comes from below awareness."
+        "b": "Many people locate freedom in doing what, on reflection, we think we should, like skipping dessert for health. People have this ability in different amounts, and other animals seem to lack it. It is still a capacity of the mind, and its strength in any moment comes from below awareness.",
+        "w": [
+         {
+          "t": "After an iron rod went through his frontal lobe, the railroad foreman was reported to be impulsive and unable to hold to his plans. Damage to brain tissue had changed the self-control he was known for.",
+          "label": "Phineas Gage (1848)"
+         }
+        ]
        },
        {
         "t": "Quitting and returning to martial arts",
@@ -273,7 +341,13 @@
        {
         "t": "Readers sorting into bins",
         "l": "Some readers will buy the book Harris mentions and some won't, and none of them chose which group they'd land in.",
-        "b": "Some will think the Miller book sounds interesting and buy it. Some will love it, some will drop it, some will shelve it and forget. Someone may buy it just to spite Harris. That decision can't be accounted for either. You do what you do, and saying you could have done otherwise means nothing."
+        "b": "Some will think the Miller book sounds interesting and buy it. Some will love it, some will drop it, some will shelve it and forget. Someone may buy it just to spite Harris. That decision can't be accounted for either. You do what you do, and saying you could have done otherwise means nothing.",
+        "w": [
+         {
+          "t": "Amazon patented shipping goods toward areas before customers had ordered them, based on predictions about who would buy. Purchases that feel spontaneous can be forecast in bulk.",
+          "label": "Amazon anticipatory shipping patent (2013)"
+         }
+        ]
        },
        {
         "t": "Feeling unpressured isn't being the source",
@@ -297,7 +371,17 @@
       "b": "Conscious thought works, choices have effects, and effort changes lives. But willpower comes as luck, deliberation ends in a regress, planning skills have hidden roots, and even reinterpretation arrives unbidden. So you can build a framework, like clearing all sweets from the house, that makes some decisions likelier. You just can't explain why you managed it today and not yesterday. You didn't pick your parents, your genes or your era, and every effort to improve uses tools handed down from earlier moments.",
       "q": "You can do what you decide to do, but you cannot decide what you will decide to do.",
       "p": "Sec. 18",
-      "e": "Throwing out the cookies works, but you can't say why tonight was the night you finally did it."
+      "e": "Throwing out the cookies works, but you can't say why tonight was the night you finally did it.",
+      "w": [
+       {
+        "t": "Users of this site put money at stake that goes to a cause they dislike if they miss a goal. It changes the inputs to future choices, but signing up still depends on a motivation the user didn't create.",
+        "label": "stickK commitment contracts (2008)"
+       },
+       {
+        "t": "Thaler and Benartzi's retirement plan had employees commit in advance to saving more from future raises. It sharply raised savings by working with inertia instead of relying on willpower.",
+        "label": "Save More Tomorrow program"
+       }
+      ]
      }
     ]
    },
@@ -320,17 +404,35 @@
        {
         "t": "Children can't intend as adults do",
         "l": "A four-year-old and a 12-year-old don't have fully grown brains, so we don't give them adult blame.",
-        "b": "We doubt a small child can truly kill on purpose, and a 12-year-old's intentions don't run as deep. Not all the responsibilities of personhood have been handed over yet."
+        "b": "We doubt a small child can truly kill on purpose, and a 12-year-old's intentions don't run as deep. Not all the responsibilities of personhood have been handed over yet.",
+        "w": [
+         {
+          "t": "The US Supreme Court barred the death penalty for crimes committed before age 18, citing young people's immaturity and lack of fully formed character.",
+          "label": "Roper v. Simmons (2005)"
+         }
+        ]
        },
        {
         "t": "A hard past softens blame",
         "l": "An abused man killing in a jealous rage seems less guilty than a cold killer.",
-        "b": "Case 3 is a crime of passion by someone who suffered at others' hands. His history and the trigger seem to reduce his guilt."
+        "b": "Case 3 is a crime of passion by someone who suffered at others' hands. His history and the trigger seem to reduce his guilt.",
+        "w": [
+         {
+          "t": "The Supreme Court ruled that a death row inmate's lawyers had failed him by not investigating and presenting his history of severe childhood abuse, which is treated as weighty mitigating evidence.",
+          "label": "Wiggins v. Smith (2003)"
+         }
+        ]
        },
        {
         "t": "A tumor turns a psychopath into a victim",
         "l": "The same thrill-killing feels unforgivable without a tumor and pitiable with one.",
-        "b": "Case 4 looks like a psychopath. Case 5 may feel exactly the same from the inside, yet once we know a physical cause exists we see the killer as a victim of his own biology."
+        "b": "Case 4 looks like a psychopath. Case 5 may feel exactly the same from the inside, yet once we know a physical cause exists we see the killer as a victim of his own biology.",
+        "w": [
+         {
+          "t": "A Virginia teacher suddenly developed pedophilic urges. They vanished when doctors removed an orbitofrontal tumor and came back when it regrew, which made the behavior look like a symptom.",
+          "label": "Burns and Swerdlow case report (2003)"
+         }
+        ]
        },
        {
         "t": "More knowledge erases the line between 4 and 5",
@@ -338,7 +440,13 @@
         "k": "join",
         "b": "Age, abuse and tumors each shift blame because they reveal a cause. But a normal brain is just as much a cause as a tumorous one. Harris says this is where intuitions must change: as causal knowledge grows, the gap between cases 4 and 5 shrinks.",
         "q": "How can we make sense of these gradations of moral responsibility when brains and their background influences are in every case, and to exactly the same degree, the real cause of a woman’s death?",
-        "p": "Sec. 20"
+        "p": "Sec. 20",
+        "w": [
+         {
+          "t": "Neuroscientist Kent Kiehl testified at Dugan's sentencing about brain scans showing psychopathy-related abnormalities. Courts are already weighing ordinary brain differences the way they once weighed only tumors.",
+          "label": "Brian Dugan sentencing hearing (2009)"
+         }
+        ]
        }
       ]
      },
@@ -354,7 +462,13 @@
       "l": "Swap places with a murderer atom for atom and you would be him, so being good is partly good fortune.",
       "b": "No one chooses his genes or his upbringing, yet these shape character. People on death row have some mix of bad genes, bad parents, bad environments and bad ideas. A soul doesn't change this: being born with the soul of a psychopath is profoundly unlucky. Harris can't take credit for not being Komisarjevsky.",
       "q": "if I were to trade places with one of these men, atom for atom, I would be him",
-      "p": "Sec. 14"
+      "p": "Sec. 14",
+      "w": [
+       {
+        "t": "Two drivers are equally careless, but only one hits a child, and only that one is judged a killer. Nagel used cases like this to show that luck shapes how we judge character.",
+        "label": "Thomas Nagel, 'Moral Luck' (1979)"
+       }
+      ]
      },
      {
       "t": "A cure for evil exposes revenge",
@@ -366,7 +480,13 @@
      {
       "t": "Revenge answers a real hunger",
       "l": "Vengeance can bring relief and its absence can torment people, which any new system of justice has to reckon with.",
-      "b": "Jared Diamond compared a New Guinea man who avenged his uncle and felt exquisite relief, with his own father-in-law, who handed his family's Holocaust murderer to police and spent 60 years tormented by regret. Harris admits retribution is tricky.\n\nStill, he doubts the father-in-law would have suffered the same way if an elephant or cholera had killed his family, or if the killer's brain had been ravaged by a virus. Knowing causes softens the urge. A sham retribution might even be useful if it made people behave better, but that is a question for social science."
+      "b": "Jared Diamond compared a New Guinea man who avenged his uncle and felt exquisite relief, with his own father-in-law, who handed his family's Holocaust murderer to police and spent 60 years tormented by regret. Harris admits retribution is tricky.\n\nStill, he doubts the father-in-law would have suffered the same way if an elephant or cholera had killed his family, or if the killer's brain had been ravaged by a virus. Knowing causes softens the urge. A sham retribution might even be useful if it made people behave better, but that is a question for social science.",
+      "w": [
+       {
+        "t": "The government arranged a closed-circuit broadcast of McVeigh's execution so that survivors and victims' families in Oklahoma City could watch. This showed how strongly victims can need to see punishment carried out.",
+        "label": "Timothy McVeigh execution broadcast (2001)"
+       }
+      ]
      },
      {
       "t": "Treat danger like weather, without hatred",
@@ -374,7 +494,13 @@
       "k": "join",
       "b": "Responsibility still means the act fit the person's mind, and planned harm still reveals a dangerous mind. But the five cases, moral luck and the cure for evil all show that deserved suffering rests on blindness to causes. So keep what works: judging guilt accurately, assessing risk, containment, deterrence and rehabilitation. Punish only where punishment actually prevents harm. That covers deliberate, sustained acts like kidnapping, not acts nobody can help, like sneezing. We fight epidemics and wild animals without pretending they have free will.",
       "q": "If we could incarcerate earthquakes and hurricanes for their crimes, we would build prisons for them as well.",
-      "p": "Sec. 20"
+      "p": "Sec. 20",
+      "w": [
+       {
+        "t": "Norway's high-security Halden Prison aims at rehabilitation, with ordinary-looking rooms and staff trained to work alongside inmates. Even mass murderer Anders Breivik received preventive detention that can be extended for as long as he remains dangerous.",
+        "label": "Halden Prison, Norway (opened 2010)"
+       }
+      ]
      }
     ]
    },
@@ -394,7 +520,13 @@
      {
       "t": "Compassion replaces hatred and entitlement",
       "l": "Seeing that everyone, criminals included, is shaped by luck makes forgiveness easier and pride harder.",
-      "b": "For Harris, losing the sense of free will increased his compassion and forgiveness and shrank his feeling that he had earned the fruits of his good luck. Once even the worst predators look unlucky to be who they are, you can still fear them, but hating them stops making sense."
+      "b": "For Harris, losing the sense of free will increased his compassion and forgiveness and shrank his feeling that he had earned the fruits of his good luck. Once even the worst predators look unlucky to be who they are, you can still fear them, but hating them stops making sense.",
+      "w": [
+       {
+        "t": "After a gunman killed five girls at an Amish schoolhouse in Pennsylvania, members of the community publicly forgave him and comforted his widow and family.",
+        "label": "Nickel Mines Amish school shooting (2006)"
+       }
+      ]
      },
      {
       "t": "No one is self-made",
@@ -402,19 +534,37 @@
       "b": "Harris says liberals tend to see the role of luck, while many conservatives make a religious fetish of individualism. But you must be lucky to be able to work at all, to be smart, healthy, and not bankrupted by a spouse's illness. Even the drive to struggle is inherited.",
       "q": "Laziness, like diligence, is a neurological condition.",
       "p": "Sec. 21",
-      "e": "The \"self-made\" founder still didn't choose to be born healthy, in a stable country, in a booming decade."
+      "e": "The \"self-made\" founder still didn't choose to be born healthy, in a stable country, in a booming decade.",
+      "w": [
+       {
+        "t": "Warren Buffett has often credited much of his success to winning the 'ovarian lottery', meaning he was born in the United States at a time when his particular skills were richly rewarded.",
+        "label": "Warren Buffett's 'ovarian lottery'"
+       }
+      ]
      },
      {
       "t": "Seeing causes lets you grab a string",
       "l": "Knowing what drives your moods lets you change the inputs, which can feel like more freedom, not less.",
       "b": "Losing free will made Harris feel freer. His fears and neuroses seemed less personal and permanent. You wouldn't judge yourself forever by one bout of indigestion, so why by years of past behavior? New skills, relationships and habits of attention can transform a life.\n\nIt is one thing to snap at your spouse because you're in a bad mood, another to see the mood comes from low blood sugar. That reveals you as a biochemical puppet, but also lets you pull one of your own strings.",
       "q": "A bite of food may be all that your personality requires.",
-      "p": "Sec. 19"
+      "p": "Sec. 19",
+      "w": [
+       {
+        "t": "Aaron Beck's cognitive therapy teaches patients to spot the automatic thoughts that trigger their low moods and then question them. Understanding the cause gives people something concrete to change.",
+        "label": "Cognitive behavioral therapy (Aaron Beck, 1960s)"
+       }
+      ]
      },
      {
       "t": "Demand change where change is possible",
       "l": "We can still hold people responsible exactly as far as doing so helps them and society.",
-      "b": "Conservatives are right to encourage hard work and discourage free riders. Holding people responsible is wise when it changes behavior for the better. The psychologist Daniel Wegner notes that talk of free choice is a handy shorthand: \"he chose to gamble away his savings\" means he wanted to, intended to, and did so moment after moment.\n\nHarris uses the same shorthand for himself (he orders beer because he prefers beer) without thinking there's any freedom in it. Where people can change, demand it. Where they can't, find another course."
+      "b": "Conservatives are right to encourage hard work and discourage free riders. Holding people responsible is wise when it changes behavior for the better. The psychologist Daniel Wegner notes that talk of free choice is a handy shorthand: \"he chose to gamble away his savings\" means he wanted to, intended to, and did so moment after moment.\n\nHarris uses the same shorthand for himself (he orders beer because he prefers beer) without thinking there's any freedom in it. Where people can change, demand it. Where they can't, find another course.",
+      "w": [
+       {
+        "t": "The first US drug court in Miami-Dade County sent offenders into supervised treatment instead of simply jailing them. It held them accountable in a form meant to actually change their behavior.",
+        "label": "Miami-Dade drug court (1989)"
+       }
+      ]
      },
      {
       "t": "Working with nature, the only material there is",

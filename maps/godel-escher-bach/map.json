@@ -35,7 +35,13 @@
       "t": "Formal systems are games with strings",
       "l": "A formal system hands you starting strings (axioms) and rules for making new ones (theorems), and you may do nothing outside the rules.",
       "b": "The MIU-system has three letters, M, I and U. It has one axiom, MI, and four rules. For example: if a string ends in I you may add U, and you may replace III by U. The puzzle is whether you can produce MU.\n\nThe key terms all appear here. A **string** is an ordered row of symbols. A **theorem** is any string you can produce. A **derivation** is the line-by-line record of how you produced one. The **Requirement of Formality** says you must never use anything except the rules.",
-      "e": "From MI, the doubling rule gives MII, then MIIII. The rule that turns III into U then gives MUI."
+      "e": "From MI, the doubling rule gives MII, then MIIII. The rule that turns III into U then gives MUI.",
+      "w": [
+       {
+        "t": "Lean is a proof assistant that checks mathematical proofs purely by mechanical rules on symbols. It accepts a proof only if every step follows from earlier lines by an allowed rule, whatever the symbols are meant to say.",
+        "label": "Lean theorem prover (2013)"
+       }
+      ]
      },
      {
       "t": "Thinking about a system beats working in it",
@@ -54,7 +60,17 @@
       "l": "The pq-system's strings behave exactly like sums of two numbers, so p comes to mean plus and q comes to mean equals.",
       "b": "In the pq-system, a run of hyphens stands for a number. A string such as --p---q----- is a theorem exactly when the first two runs of hyphens add up to the third.\n\nAn **interpretation** pairs each symbol with a word. It is *meaningful* when theorems come out true. Such meaning is *passive*: you may read strings through it, but you may not invent new theorems from it. Meanings can also double up. Read p as 'equals' and q as 'taken from', and every theorem is still true.",
       "q": "I claim that it is such perceptions of isomorphism which create meanings in the minds of people.",
-      "p": 58
+      "p": 58,
+      "w": [
+       {
+        "t": "Champollion matched the Greek text of the Rosetta Stone, part for part, against its hieroglyphic text. That correspondence turned unreadable marks into a readable language.",
+        "label": "Champollion and the Rosetta Stone (1822)"
+       },
+       {
+        "t": "Michael Ventris showed that the Linear B tablets lined up with an early form of Greek. Once the mapping held, the signs began to mean something.",
+        "label": "Decipherment of Linear B (1952)"
+       }
+      ]
      },
      {
       "t": "Consistency depends on the interpretation",
@@ -68,13 +84,25 @@
       "l": "Whether meaning is inside a message or supplied by whatever reads it depends on how universal the reading mechanism is.",
       "b": "A record seems to *contain* its music: a simple player reveals it. A jukebox button only *triggers* a song stored in the machine. DNA lies somewhere between, since it needs a cell's chemistry to unfold into an organism.\n\nHofstadter splits a message into three layers. The **frame message** says 'I am a message'. The **outer message** says how to decode it. The **inner message** is the content. A record of Bach launched into space would carry more of its own context than a record of Cage's random music, because intelligence latches onto patterns. If intelligence is a natural, universal phenomenon, some meaning can be called intrinsic.",
       "q": "meaning is part of an object to the extent that it acts upon intelligence in a predictable way.",
-      "p": 173
+      "p": 173,
+      "w": [
+       {
+        "t": "NASA's Golden Record carries sounds and images for an unknown alien finder. Its cover has engraved diagrams explaining how to play it, because its designers could not count on any reader sharing a human decoding mechanism.",
+        "label": "Voyager Golden Record (1977)"
+       }
+      ]
      },
      {
       "t": "Any rich enough system can mirror another",
       "k": "join",
       "l": "Since meaning is only a faithful mapping, a rich enough system, such as number theory, can mirror statements about strings, including statements about itself.",
-      "b": "Each part feeds the next step of the argument. Formal systems give us mindless rule-following. Stepping outside them shows that the most interesting facts about a system are reached from outside it. Figure and ground show that some of those facts cannot be captured by rules. The pq-system shows meaning arising from isomorphism, consistency shows meaning can shift, and decoding shows where meaning sits.\n\nPut together, they set up Gödel's move: if strings can mean things about numbers, then numbers can mean things about strings."
+      "b": "Each part feeds the next step of the argument. Formal systems give us mindless rule-following. Stepping outside them shows that the most interesting facts about a system are reached from outside it. Figure and ground show that some of those facts cannot be captured by rules. The pq-system shows meaning arising from isomorphism, consistency shows meaning can shift, and decoding shows where meaning sits.\n\nPut together, they set up Gödel's move: if strings can mean things about numbers, then numbers can mean things about strings.",
+      "w": [
+       {
+        "t": "Conway's Game of Life is rich enough to simulate any computer. The OTCA metapixel pattern even uses Life to simulate Life itself, with each giant cell built from many small ones.",
+        "label": "OTCA metapixel in Conway's Game of Life (2006)"
+       }
+      ]
      }
     ]
    },
@@ -89,12 +117,28 @@
       "t": "Bach's canon rises back to its start",
       "l": "One canon in the Musical Offering climbs through six key changes and arrives back in its starting key, an octave higher, so in principle it can rise forever.",
       "b": "In a **canon**, one melody is played against copies of itself. The copies may be delayed, shifted in pitch, turned upside down (**inversion**), played backwards (**crab canon**), or slowed down (**augmentation**). Every such copy preserves the original's information, so each is an isomorphism.\n\nThe 'Endlessly Rising Canon' (Canon per Tonos) modulates up one step each time through. Near the end of the book, Hofstadter shows that with Shepard tones, a trick in which high notes fade out as low ones fade in, the loop closes exactly on its starting pitch.",
-      "e": "Singing 'Row, Row, Row Your Boat' as a round is the simplest canon."
+      "e": "Singing 'Row, Row, Row Your Boat' as a round is the simplest canon.",
+      "w": [
+       {
+        "t": "Roger Shepard built a sequence of tones that seems to climb step by step without end, yet keeps returning to where it began. It is the audio cousin of Bach's endlessly rising canon.",
+        "label": "Shepard tone (1964)"
+       }
+      ]
      },
      {
       "t": "Escher draws loops you can see",
       "l": "In Escher's prints, monks climb stairs forever, two hands draw each other, and a gallery contains the picture that contains it.",
-      "b": "Hofstadter ranks Escher's loops by how tight they are. *Ascending and Descending* takes many steps to return to its start. *Waterfall* takes six, matching Bach's canon. *Drawing Hands* takes two. *Print Gallery* takes one: a young man looks at a picture that contains the town, the gallery, and himself.\n\nOther prints, such as *Metamorphosis* and *Day and Night*, place the same theme on different levels of reality, like visual canons."
+      "b": "Hofstadter ranks Escher's loops by how tight they are. *Ascending and Descending* takes many steps to return to its start. *Waterfall* takes six, matching Bach's canon. *Drawing Hands* takes two. *Print Gallery* takes one: a young man looks at a picture that contains the town, the gallery, and himself.\n\nOther prints, such as *Metamorphosis* and *Day and Night*, place the same theme on different levels of reality, like visual canons.",
+      "w": [
+       {
+        "t": "Lionel and Roger Penrose published an impossible staircase that loops back on itself. Escher drew on it for Ascending and Descending.",
+        "label": "Penrose stairs (1958)"
+       },
+       {
+        "t": "The puzzle game Monument Valley builds its levels from Escher-style impossible architecture. Paths that look like they climb can bring the player back to where they started.",
+        "label": "Monument Valley game (2014)"
+       }
+      ]
      },
      {
       "t": "Paradox comes from self-reference",
@@ -107,12 +151,28 @@
       "b": "**Recursion** means nesting: stories inside stories, phone calls put on hold for other calls. Computer scientists keep track of where they are with a **stack**. You *push* a task when you interrupt it and *pop* it when you return.\n\nHofstadter's grammar diagrams (Recursive Transition Networks) can call themselves while building sentences, yet they always finish, because at least one path avoids the self-call. The Fibonacci numbers are defined this way. The Genie's acronym GOD, 'GOD Over Djinn', has no such bottom and can never be fully expanded.",
       "q": "a recursive definition never defines something in terms of itself, but always in terms of simpler versions of itself.",
       "p": 135,
-      "e": "An executive on the phone puts caller A on hold to take B, then C, and returns to each in reverse order."
+      "e": "An executive on the phone puts caller A on hold to take B, then C, and returns to each in reverse order.",
+      "w": [
+       {
+        "t": "Merge sort splits a list in half, sorts each half the same way, and merges them. It terminates because a list of one item counts as already sorted.",
+        "label": "Merge sort (von Neumann, 1945)"
+       }
+      ]
      },
      {
       "t": "Nature is built recursively too",
       "l": "A real particle is a bare particle wrapped in an endless cloud of virtual particles, and some graphs are made entirely of copies of themselves.",
-      "b": "In quantum physics, an electron constantly emits and reabsorbs virtual photons, which briefly split into electron-positron pairs, and so on, nested without end. A **renormalized** particle is the sum of all this.\n\nHofstadter's own PhD work produced *Gplot*, a graph of the allowed energies of electrons in a crystal placed in a magnetic field. It is built from distorted copies of itself on every scale."
+      "b": "In quantum physics, an electron constantly emits and reabsorbs virtual photons, which briefly split into electron-positron pairs, and so on, nested without end. A **renormalized** particle is the sum of all this.\n\nHofstadter's own PhD work produced *Gplot*, a graph of the allowed energies of electrons in a crystal placed in a magnetic field. It is built from distorted copies of itself on every scale.",
+      "w": [
+       {
+        "t": "Benoit Mandelbrot showed that a coastline's measured length keeps growing as the ruler shrinks, because its wiggles contain smaller copies of wiggles.",
+        "label": "Mandelbrot, How Long Is the Coast of Britain? (1967)"
+       },
+       {
+        "t": "Each floret of Romanesco broccoli is a smaller cone made of still smaller cones, a visible case of a structure built from copies of itself.",
+        "label": "Romanesco broccoli"
+       }
+      ]
      },
      {
       "t": "Self-reference is a resource, not a bug",
@@ -147,7 +207,13 @@
       "b": "This is **Gödel numbering**. In the MIU-system, code M as 3, I as 1 and U as 0, so MIU becomes 310. Rules that move letters around become operations with powers of 10. TNT gets the same treatment with three-digit codes.\n\nThe effect is that a single TNT string can carry two meanings at once: a statement about numbers, and a statement about TNT itself. The metalanguage, the language used to talk *about* TNT, is now built into TNT.",
       "q": "Typographical rules for manipulating numerals are actually arithmetical rules for operating on numbers.",
       "p": 271,
-      "e": "Appending a 0 to the code 31 (for MI) is the same as multiplying by 10. It gives 310, the code for MIU."
+      "e": "Appending a 0 to the code 31 (for MI) is the same as multiplying by 10. It gives 310, the code for MIU.",
+      "w": [
+       {
+        "t": "In ASCII every character is a number. 'A' is 65 and 'a' is 97, so turning a letter into lowercase is the same as adding 32.",
+        "label": "ASCII character code (1963)"
+       }
+      ]
      },
      {
       "t": "G says: I am not a theorem",
@@ -186,7 +252,13 @@
         "t": "FlooP allows searches that may never end",
         "l": "FlooP adds loops with no ceiling, so it can ask questions whose answer might take forever, or never come.",
         "b": "Asking whether a number is a *difference* of two primes, which the Dialogue calls the **Tortoise property**, gives no upper limit on the primes involved. The search might never stop.\n\nThe same goes for 'wondrous' numbers. Halve a number if it is even, triple it and add 1 if it is odd, and ask whether you ever reach 1. Nobody knows a test for this that is guaranteed to finish. FlooP programs that halt on every input compute the **general recursive** functions.",
-        "e": "Starting from 15, the sequence climbs to 160 before falling to 1. Starting from 27, it goes much higher."
+        "e": "Starting from 15, the sequence climbs to 160 before falling to 1. Starting from 27, it goes much higher.",
+        "w": [
+         {
+          "t": "An online collaboration settled the fifth Busy Beaver number in 2024 by checking, machine by machine, which small Turing machines halt. Some cases needed custom proofs because simply running them could not settle the question.",
+          "label": "Busy Beaver BB(5) proof (2024)"
+         }
+        ]
        },
        {
         "t": "The diagonal trick finds what any list misses",
@@ -198,14 +270,26 @@
        {
         "t": "No program can spot every never-ending search",
         "l": "A test that sorted all FlooP programs into ones that halt and ones that run forever cannot exist.",
-        "b": "Such a 'termination tester' would be magical. To settle any number theory question, you would write a search program and simply ask whether it halts. Applying the diagonal trick to the programs that always halt produces a function no FlooP program can compute, a contradiction. So the tester is impossible. This is Turing's halting problem.\n\nThe parallel to theorem-testing is direct. It is the same reason no Zen master can have a decision procedure for Buddha-nature in folded strings."
+        "b": "Such a 'termination tester' would be magical. To settle any number theory question, you would write a search program and simply ask whether it halts. Applying the diagonal trick to the programs that always halt produces a function no FlooP program can compute, a contradiction. So the tester is impossible. This is Turing's halting problem.\n\nThe parallel to theorem-testing is direct. It is the same reason no Zen master can have a decision procedure for Buddha-nature in folded strings.",
+        "w": [
+         {
+          "t": "Fred Cohen proved that no program can correctly detect every possible computer virus. The proof rests on the same impossibility as the halting problem, which is why antivirus software relies on signatures and heuristics.",
+          "label": "Fred Cohen's virus detection result (1980s)"
+         }
+        ]
        },
        {
         "t": "No language outdoes FlooP",
         "l": "Every sensible attempt at a more powerful computer language turns out to have exactly FlooP's power, so a further 'GlooP' seems to be a myth.",
         "b": "The **Church-Turing Thesis** says that any calculation a human can do by a definite method, a machine can do. Hofstadter returns to it later in many versions, from cautious to bold. It cannot be proved. It is a claim about what minds can do.",
         "q": "What is human-computable is machine-computable.",
-        "p": 436
+        "p": 436,
+        "w": [
+         {
+          "t": "Researchers showed that the card game Magic: The Gathering can simulate a universal Turing machine. Even a game ends up with exactly the same computing power as ordinary programming languages, and no more.",
+          "label": "Magic: The Gathering is Turing complete (2019)"
+         }
+        ]
        },
        {
         "t": "Self-mirroring systems hold built-in chaos",
@@ -230,7 +314,13 @@
         "l": "Because neither G nor its negation can be proved, either one can be added as a new axiom, just as geometry split over the fifth postulate.",
         "b": "Adding not-G gives a consistent but strange system. It claims a proof of G exists, yet no ordinary number is that proof. To make sense of it, you imagine **supernatural numbers**: infinitely large integers that obey every theorem of TNT but have no numerals.\n\nWhich version is 'true'? As with geometry, it depends on what you need. Logicians generally bet on the standard version, but that is a choice, not a proof.",
         "q": "You fit your mathematics to the world, and not the other way around.",
-        "p": 451
+        "p": 451,
+        "w": [
+         {
+          "t": "Gödel and then Paul Cohen showed that the continuum hypothesis can be neither proved nor disproved from the standard axioms of set theory. Mathematicians can study set theory with it or without it.",
+          "label": "Independence of the continuum hypothesis (1940, 1963)"
+         }
+        ]
        },
        {
         "t": "Zen hits the same limit with words",
@@ -244,6 +334,16 @@
         "k": "join",
         "l": "Any well-defined, boxed-in system, whether formal or verbal, can be stepped outside of; but nobody can step outside everything at once.",
         "b": "The branching of number theory shows that formal truth is open-ended. Zen shows the same limit for words. Together they raise the question the rest of the book pursues: is a mind just another boxed system with its own blind spot, or something more? The rest of the book explores minds as systems of symbols with exactly this kind of limit."
+       }
+      ],
+      "w": [
+       {
+        "t": "Paris and Harrington found a natural statement about colorings of numbers that is true but cannot be proved in standard Peano arithmetic. It gave Gödel's abstract result a concrete mathematical face.",
+        "label": "Paris-Harrington theorem (1977)"
+       },
+       {
+        "t": "Kirby and Paris showed that Goodstein's theorem, which says certain fast-growing sequences always come back to zero, is true but unprovable in Peano arithmetic.",
+        "label": "Goodstein's theorem (Kirby and Paris, 1982)"
        }
       ]
      }
@@ -259,7 +359,17 @@
       "l": "Experts perceive big, meaningful units. A chess master sees whole configurations of pieces and literally does not see bad moves.",
       "b": "Adriaan de Groot found that masters could rebuild a real game position after a five-second glance. With pieces placed at random they did no better than novices. Their skill was perceiving **chunks**, not searching ahead further.\n\nComputers stack levels the same way: machine language, assembly language, compiler languages, operating systems. Each level hides the details below it. When something goes wrong, it matters which level you describe the error on.",
       "q": "his mode of perceiving the board is like a filter: he literally does not see bad moves when he looks at a chess situation",
-      "p": 292
+      "p": 292,
+      "w": [
+       {
+        "t": "Chase and Simon found that chess masters could rebuild real game positions after a brief look far better than novices could, but lost most of that edge on randomly placed pieces. Their advantage lay in recognizing meaningful chunks.",
+        "label": "Chase and Simon chess memory study (1973)"
+       },
+       {
+        "t": "George Miller argued that short-term memory holds only a handful of items, but that grouping information into larger chunks lets people hold far more.",
+        "label": "Miller, The Magical Number Seven (1956)"
+       }
+      ]
      },
      {
       "t": "Some levels are sealed off from others",
@@ -271,7 +381,13 @@
       "l": "In the Ant Fugue, Aunt Hillary the ant colony converses with the Anteater through trails, although every single ant is as dumb as can be.",
       "b": "The Anteater explains that ants form **teams**, teams form **signals** that carry ants of the right kinds to where they are needed, and signals form **symbols**, active patterns that trigger one another. The colony's **caste distribution**, which ants of which kinds are where, stores knowledge about the world.\n\nThe Anteater, a 'colony surgeon', reads the colony on the symbol level. In a grimly funny scene he eats ants that were part of the thought 'help yourself to any ants you like'.",
       "q": "Well, I never met an ant with a high-level point of view.",
-      "p": 332
+      "p": 332,
+      "w": [
+       {
+        "t": "Marco Dorigo modeled software on ants that lay and follow pheromone trails. Simple agents that know nothing about the whole problem collectively find short routes.",
+        "label": "Ant colony optimization (1992)"
+       }
+      ]
      },
      {
       "t": "Brains run active symbols",
@@ -286,7 +402,13 @@
       "l": "An epiphenomenon, such as a computer slowing down past 35 users, comes from the whole organization and sits in no single place.",
       "b": "Joking that the number 35 must be stored somewhere and could be changed to 60 misses the point. A sprinter's 9.3 seconds is not stored in his body. 'Two eyes live' in the game of Go is not among its rules. Your gullibility has no 'gullibility center' a surgeon could adjust.",
       "q": "It is a visible consequence of the overall system organization",
-      "p": 314
+      "p": 314,
+      "w": [
+       {
+        "t": "Sugiyama and colleagues had drivers circle a track at steady speed. A traffic jam formed and travelled backward around the ring, though no single driver caused it.",
+        "label": "Sugiyama traffic jam experiment (2008)"
+       }
+      ]
      },
      {
       "t": "Minds map onto each other roughly",
@@ -301,7 +423,13 @@
       "l": "If thinking lives on the symbol level, it might be lifted off neurons and run on other hardware, though some lower layers may have to be copied too.",
       "b": "Chunking builds the high level, and sealing-off lets it be studied on its own terms. The ant colony shows a mind made of mindless parts, and active symbols suggest how a brain does the same. Epiphenomena show why properties of the whole need not be located anywhere, and rough mappings between minds show the high level is what we share.\n\nOne consequence: perfectly rule-following hardware can support a mind that is confused, wrong or irrational. Neurons always add correctly, yet you can still be torn between two burgers.",
       "q": "meaning can exist on two or more different levels of a symbol-handling system, and along with meaning, rightness and wrongness can exist on all those levels.",
-      "p": 575
+      "p": 575,
+      "w": [
+       {
+        "t": "OpenWorm is an open science project that aims to simulate the roundworm C. elegans, including its 302 neurons, in software. It tests whether a nervous system's behavior can run on other hardware.",
+        "label": "OpenWorm project"
+       }
+      ]
      }
     ]
    },
@@ -324,7 +452,17 @@
       "t": "The Turing test judges by conversation",
       "l": "If a questioner typing to a hidden partner cannot tell a machine from a person, Turing says we should grant that the machine thinks.",
       "b": "Turing called it the imitation game. He answered nine objections, from 'thinking is a function of the soul' to Lady Lovelace's point that machines cannot originate anything, to an argument from ESP.\n\nPrograms like ELIZA, imitating a therapist, and PARRY, imitating a paranoid patient, fooled some people with canned replies. When PARRY talked to the therapist program, the result was gibberish. Hofstadter still thinks Turing's test, essentially unchanged, is sound.",
-      "e": "In Turing's sample dialogue, the machine pauses 30 seconds over a sum and then gets it wrong."
+      "e": "In Turing's sample dialogue, the machine pauses 30 seconds over a sum and then gets it wrong.",
+      "w": [
+       {
+        "t": "Joseph Weizenbaum's simple pattern-matching therapist program led some users to confide in it as if it understood them. The case showed how easily conversation alone can persuade people.",
+        "label": "ELIZA (1966)"
+       },
+       {
+        "t": "The Loebner Prize ran yearly Turing test contests in which judges chatted with hidden humans and programs.",
+        "label": "Loebner Prize (from 1991)"
+       }
+      ]
      },
      {
       "t": "Lucas's Gödel argument fails",
@@ -338,14 +476,34 @@
       "l": "Programs of the 1970s excel in narrow worlds, but cannot step back and recast a problem the way people do.",
       "b": "Terry Winograd's SHRDLU, shown in a Dialogue, understands English about a small world of toy blocks, with grammar, meaning and reasoning tightly interwoven. Samuel's checkers program beat its maker. Yet chess programs that search ahead still lose to masters who look ahead very little.\n\nThe hard part is choosing how to represent a problem. A dog that barks at a fence is stuck in the wrong problem space. A dog that runs away from the bone, to an open gate, has seen a better one. Tesler's Theorem: AI is whatever hasn't been done yet.",
       "q": "how do you choose a good internal representation for a problem?",
-      "p": 613
+      "p": 613,
+      "w": [
+       {
+        "t": "IBM's Deep Blue beat world champion Garry Kasparov at chess but could do nothing outside chess. It won through huge search rather than any ability to step back and recast a problem.",
+        "label": "Deep Blue vs Kasparov (1997)"
+       },
+       {
+        "t": "MYCIN gave expert-level advice on bacterial infections from hand-written rules but had no understanding beyond that narrow medical domain.",
+        "label": "MYCIN expert system (1970s)"
+       }
+      ]
      },
      {
       "t": "Intelligence runs on analogy and slippage",
       "l": "Real understanding means seeing what is similar, letting some features slip while holding others, as we do in 'almost' situations and visual puzzles.",
       "b": "In the Dialogue *Contrafactus*, a 'Subjunc-TV' replays a football play as it would have gone in other circumstances. Some changes feel natural, like the weather. Others feel absurd, like playing baseball instead. What we let slip reveals how we structure concepts in layers of constants and variables, inside nested **frames**.\n\nBongard problems, twelve boxes split into two classes by a hidden rule, need tentative descriptions, a network of related concepts, and a detector of sameness. Creative ideas come from finding shared **conceptual skeletons** and fusing concepts, as when the idea of a crab canon met the Dialogue form. Randomness, Hofstadter says, is already built into thought.",
       "q": "I believe that \"almost\" situations and unconsciously manufactured subjunctives represent some of the richest potential sources of insight into how human beings organize and categorize their perceptions of the world.",
-      "p": 639
+      "p": 639,
+      "w": [
+       {
+        "t": "Hofstadter and Melanie Mitchell's Copycat program solves letter-string analogies, such as what abc becomes if abd comes from it, by letting concepts slip under pressure.",
+        "label": "Copycat program (Hofstadter and Mitchell)"
+       },
+       {
+        "t": "Francois Chollet's ARC benchmark gives small visual grid puzzles, each needing a fresh abstraction. AI systems long found them hard even though people solve most of them easily.",
+        "label": "Abstraction and Reasoning Corpus (2019)"
+       }
+      ]
      },
      {
       "t": "Emotions would emerge, not be installed",
@@ -387,12 +545,28 @@
         "l": "A short program prints a copy of itself by holding a template of its own text and applying a quote-and-repeat operation to it.",
         "b": "Hofstadter's program ENIUQ is Quine's trick reversed: a phrase followed by its own quotation. The same text appears twice, once run as instructions and once handled as inert data.\n\nHe also asks what counts as a copy and what counts as the original. A program that prints itself backwards, or in another language, or as its own Gödel number, still seems a fair self-rep.",
         "q": "This is the secret of self-reproducing programs, and, as we shall see, of self-reproducing molecules.",
-        "p": 494
+        "p": 494,
+        "w": [
+         {
+          "t": "In his Turing Award lecture Ken Thompson walked through self-reproducing programs. He then showed how the same trick could hide a backdoor inside a compiler that reinserts itself.",
+          "label": "Ken Thompson, Reflections on Trusting Trust (1984)"
+         }
+        ]
        },
        {
         "t": "DNA is program, data and template",
         "l": "DNA codes for proteins, and some of those proteins copy and read DNA, so the genetic system both reads and rewrites its own instructions.",
-        "b": "DNA is copied into **messenger RNA**, which **ribosomes** read three letters (a **codon**) at a time, using **transfer RNA** to fetch amino acids. The resulting chain folds into a protein whose shape decides what it does.\n\nTo copy itself, DNA must code for the enzymes that unzip it and pair new strands with each half. Program, data, interpreter and processor are all mixed together and all copied at once. That goes deeper than any self-reproducing program people have written."
+        "b": "DNA is copied into **messenger RNA**, which **ribosomes** read three letters (a **codon**) at a time, using **transfer RNA** to fetch amino acids. The resulting chain folds into a protein whose shape decides what it does.\n\nTo copy itself, DNA must code for the enzymes that unzip it and pair new strands with each half. Program, data, interpreter and processor are all mixed together and all copied at once. That goes deeper than any self-reproducing program people have written.",
+        "w": [
+         {
+          "t": "DNA polymerase is a protein encoded in DNA whose job is to copy DNA. The instructions build the machine that duplicates the instructions.",
+          "label": "DNA polymerase"
+         },
+         {
+          "t": "The J. Craig Venter Institute chemically synthesized a bacterial genome and put it into a cell. The cell then read it and ran on it, showing the genome works as a program.",
+          "label": "Synthetic cell JCVI-syn1.0 (2010)"
+         }
+        ]
        },
        {
         "t": "Molecular biology mirrors Gödel",
@@ -405,7 +579,13 @@
         "t": "Self-reference and self-reproduction are one phenomenon",
         "k": "join",
         "l": "Both need a sufficiently strong support system and a code that lets something point back at itself.",
-        "b": "The self-printing program shows the trick in its barest form. DNA shows nature using it, tangled across many levels at once. The Central Dogmap shows that logic and biology share the trick. Hofstadter notes that 'sufficiently strong support system', what a self-rep needs, echoes 'sufficiently powerful formal system', what a self-ref needs. It is the same idea in two guises, and it is how minds reproduce themselves too."
+        "b": "The self-printing program shows the trick in its barest form. DNA shows nature using it, tangled across many levels at once. The Central Dogmap shows that logic and biology share the trick. Hofstadter notes that 'sufficiently strong support system', what a self-rep needs, echoes 'sufficiently powerful formal system', what a self-ref needs. It is the same idea in two guises, and it is how minds reproduce themselves too.",
+        "w": [
+         {
+          "t": "John von Neumann designed an abstract machine that holds a description of itself, builds a copy from it, and then copies the description into the offspring.",
+          "label": "Von Neumann's universal constructor (1940s)"
+         }
+        ]
        }
       ]
      },
@@ -414,7 +594,13 @@
       "l": "Among the brain's symbols, one stands for the whole organism, and it keeps track of what the other symbols are doing.",
       "b": "Hofstadter calls this large symbol the **self-subsystem**. It is so complex it acts like a sub-brain. Since all of our experience centers on one body, a brain without a symbol for itself would have a glaring hole.\n\nWe perceive ourselves only on the symbol level, never on the level of neurons, just as Achilles reads 'MU' and misses the HOLISM and REDUCTIONISM it is made of. In Hofstadter's view, consciousness is simply the property of a system whose symbols trigger one another in this way.",
       "q": "In any conscious system there are symbols which represent the brain state, and they are themselves part of the very brain state which they symbolize.",
-      "p": 334
+      "p": 334,
+      "w": [
+       {
+        "t": "Gordon Gallup marked chimpanzees' faces and found that, after getting used to mirrors, they touched the marks while looking at their reflections. This suggests they represent themselves.",
+        "label": "Gallup's mirror test (1970)"
+       }
+      ]
      },
      {
       "t": "Gödel hints that high levels explain",
@@ -437,7 +623,13 @@
         "b": "A marble rolling downhill does not choose. Neither does a program grinding out the digits of the square root of 2. Hofstadter imagines a robot in a maze whose symbols, including its self-symbol, help decide which way it turns. Because it cannot monitor all its own processes, its decisions emerge from a vortex where all its levels cross.\n\nWhether the system is deterministic underneath does not matter. What matters is whether we can identify with a high-level description of how it decides.",
         "q": "From this balance between self-knowledge and self-ignorance comes the feeling of free will.",
         "p": 708,
-        "e": "A writer revising a sentence knows only vaguely where the final wording came from."
+        "e": "A writer revising a sentence knows only vaguely where the final wording came from.",
+        "w": [
+         {
+          "t": "Benjamin Libet recorded brain activity building up before people reported being aware of deciding to move. Choices may start in processes the chooser cannot see.",
+          "label": "Libet's readiness potential experiment (1983)"
+         }
+        ]
        },
        {
         "t": "Self-knowledge can never be complete",

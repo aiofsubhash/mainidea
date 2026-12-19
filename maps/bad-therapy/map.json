@@ -39,14 +39,26 @@
       "b": "Shrier defines an intervention as advice or correction you would give only to someone with a deficiency. \"Get enough sleep\" is advice for everyone. Therapy is an intervention.\n\nHer rule of thumb: don't get an X-ray you don't need, and don't send a child to therapy unless she truly requires it.",
       "q": "When a sick patient submits to treatment, the risks are typically worth it. When a well patient does, the risks often outweigh the potential for further improvement.",
       "p": "Ch. 1 (section 10)",
-      "e": "Surgery is worth the infection risk for a gunshot wound, not for a scratch."
+      "e": "Surgery is worth the infection risk for a gunshot wound, not for a scratch.",
+      "w": [
+       {
+        "t": "In 2022 the US Preventive Services Task Force advised adults 60 and older not to start daily aspirin to prevent a first heart attack. For people who are not already sick, the bleeding risk outweighs the benefit.",
+        "label": "USPSTF aspirin guidance (2022)"
+       }
+      ]
      },
      {
       "t": "Therapy has a track record of harm",
       "l": "Studies show some popular therapies made people worse, and therapy harms up to a fifth of patients.",
       "b": "Examples Shrier cites:\n\n- **Psychological debriefing** after disasters made PTSD symptoms worse.\n- Police who got debriefing after a plane crash had more symptoms eighteen months later.\n- Grief counseling for normal loss often slows recovery.\n- **D.A.R.E.**, which used group-therapy techniques on teens, may have increased drug and alcohol use.\n\nTherapy can also turn a person's self-image around a diagnosis, encourage family estrangement and breed dependency. Patients made worse often still believe it helped, because they judge by how \"purged\" they feel rather than by how their lives are going.",
       "q": "Participating in group therapy to discuss a problem you didn’t already have? That may be sufficient to introduce it.",
-      "p": "Ch. 1 (section 10)"
+      "p": "Ch. 1 (section 10)",
+      "w": [
+       {
+        "t": "Troubled boys in this program got counseling, mentoring and other help, and were compared with matched boys who got none. Joan McCord's long-term follow-up found the treated boys later did worse on several measures, including crime and health.",
+        "label": "Cambridge-Somerville Youth Study"
+       }
+      ]
      },
      {
       "t": "Children can't push back on therapists",
@@ -68,7 +80,13 @@
       "k": "join",
       "b": "Together the parts set up a prediction. Every treatment carries risk, and that risk pays off only for the sick. Therapy has proven harms. Children can't defend themselves against it. Therapists neither track nor want to see the damage.\n\nSo mass therapy for well kids should produce iatrogenic effects on a scale never seen before. Shrier then introduces the rising generation as the test case.",
       "q": "Suffer a scratch, and you have nothing to gain from surgery, nothing but risk.",
-      "p": "Ch. 1 (section 10)"
+      "p": "Ch. 1 (section 10)",
+      "w": [
+       {
+        "t": "In 2012 the USPSTF recommended against routine PSA screening for prostate cancer. Screening healthy men turned up many slow cancers that would never have hurt them, and the biopsies and surgeries that followed caused real harm.",
+        "label": "PSA screening recommendation (2012)"
+       }
+      ]
      }
     ]
    },
@@ -82,28 +100,52 @@
      {
       "t": "The treatment-prevalence paradox",
       "l": "With most diseases, more treatment means fewer sick people, but depression and anxiety rose as treatment spread.",
-      "b": "Better breast cancer care cut deaths. Antibiotics cut maternal deaths. Yet a peer-reviewed paper titled \"More Treatment but No Less Depression\" found that in no Western country did wider treatment lower rates of major depression.\n\nMental health professionals quadrupled between 1946 and 1960, then quadrupled again from 1970 to 1995. Meanwhile adolescent mental health has declined since the 1950s and teen suicide rose sharply. Shrier concedes this is correlation, not proof, but calls it a clue that many of the helpers are not helping."
+      "b": "Better breast cancer care cut deaths. Antibiotics cut maternal deaths. Yet a peer-reviewed paper titled \"More Treatment but No Less Depression\" found that in no Western country did wider treatment lower rates of major depression.\n\nMental health professionals quadrupled between 1946 and 1960, then quadrupled again from 1970 to 1995. Meanwhile adolescent mental health has declined since the 1950s and teen suicide rose sharply. Shrier concedes this is correlation, not proof, but calls it a clue that many of the helpers are not helping.",
+      "w": [
+       {
+        "t": "The CDC's Youth Risk Behavior Survey found that the share of US high schoolers reporting persistent sadness or hopelessness rose from about 28% in 2011 to 42% in 2021. Youth access to mental health services expanded over the same years.",
+        "label": "CDC Youth Risk Behavior Survey"
+       }
+      ]
      },
      {
       "t": "Experts skipped the obvious fixes",
       "l": "Phones and lockdowns did real damage, but the mental health establishment mostly stayed silent about both.",
       "b": "No major psychological association called to keep smartphones out of schools or warned against a second year of lockdowns, even while they spoke out on policing, affirmative action and climate. Shrier's reading: any parent can take away a phone, but only an expert can diagnose.\n\nShe doubts phones explain everything, since the decline began decades before smartphones. Our failure to take phones away is itself a symptom: phones have become one more soothing accommodation, as a school head admitted when he said they \"keep them calm.\"",
       "q": "The most important thing they could have done to help improve kids’ mental health was something that didn’t require their expertise.",
-      "p": "Ch. 2 (section 11)"
+      "p": "Ch. 2 (section 11)",
+      "w": [
+       {
+        "t": "Jonathan Haidt's bestseller pinned much of the teen mental health decline on smartphones and pushed for phone-free schools. Many schools and states then adopted phone bans, a fix that requires no therapy at all.",
+        "label": "The Anxious Generation (2024)"
+       }
+      ]
      },
      {
       "t": "Climate anxiety is an adult projection",
       "l": "Young people in real distress rarely blame climate change; adults supply that explanation and then validate the fear.",
       "b": "Therapists like Karla Vermeulen say this generation faces unique stressors, above all climate change, and that a parent should never tell a child she is exaggerating. Shrier argues that \"embracing their despair\" breathes life into the monster under the bed.\n\nA psych nurse who treats thousands of Boston students says none has ever named climate change or racism as the cause of their distress. Their real troubles are exams, breakups and social humiliations. Shrier notes that kids in 1962 feared nuclear war and still went to school.",
       "q": "when young people are not in the throes of severe distress, they offer reasons that will seem rational to the adults around them and garner the sympathy and attention they want or need.",
-      "p": "Ch. 2 (section 11)"
+      "p": "Ch. 2 (section 11)",
+      "w": [
+       {
+        "t": "A widely covered survey of 10,000 young people in ten countries asked directly how worried they were about climate change, and most said very or extremely worried. Results like these show how adult-designed questions can put the climate frame in front of young people.",
+        "label": "Lancet Planetary Health youth climate survey (2021)"
+       }
+      ]
      },
      {
       "t": "A generation run by fear",
       "l": "Today's young people avoid adult milestones and doubt they can change their own lives.",
       "b": "Psychologist Jean Twenge told Shrier that Gen Z is less likely to date, drive, work or see friends in person, and is more pessimistic about \"everything.\"\n\nThe key shift is in **locus of control**, a person's sense of agency. With an *internal* locus you believe you can improve your situation. With an *external* one you credit luck or other people. The rising generation has moved sharply toward the external kind.",
       "q": "The generation standing at the very beginning of life’s journey also believes it can’t do anything to improve its lot.",
-      "p": "Ch. 2 (section 11)"
+      "p": "Ch. 2 (section 11)",
+      "w": [
+       {
+        "t": "Jean Twenge documented that teens in the 2010s were less likely than earlier generations to get a driver's license, date or hold a paid job. Their passage into adult milestones was delayed.",
+        "label": "Jean Twenge, iGen (2017)"
+       }
+      ]
      },
      {
       "t": "Therapists stand in for friends",
@@ -141,14 +183,26 @@
         "l": "Emotions respond to so many cues that they often misread the world.",
         "b": "Anger doesn't prove you were wronged. You can envy a friend for something you don't want. Chentsova Dutton says adults should teach kids to doubt their feelings and sometimes ignore them. A healthy emotional life involves a certain amount of daily repression.",
         "q": "feelings are responsive to so many cues, and because of that, so often are off.",
-        "p": "Ch. 3 (section 12)"
+        "p": "Ch. 3 (section 12)",
+        "w": [
+         {
+          "t": "Men who met a female interviewer on a swaying suspension bridge were more likely to call her afterward than men who met her on a sturdy bridge. They seem to have mistaken fear-driven arousal for attraction.",
+          "label": "Capilano Bridge study, Dutton and Aron (1974)"
+         }
+        ]
        },
        {
         "t": "Self-focus kills getting things done",
         "l": "People finish tasks better when they focus on the task, not on how they feel.",
         "b": "Psychologists distinguish **action orientation**, attention on the job ahead, from **state orientation**, attention on your own mood, readiness and aches. Action orientation makes success far more likely.\n\nA winning coach at halftime talks about the next play, not about how each player feels about his parents' divorce.",
         "q": "State orientation keeps you from being successful in anything,",
-        "p": "Ch. 3 (section 12)"
+        "p": "Ch. 3 (section 12)",
+        "w": [
+         {
+          "t": "Sian Beilock's experiments showed that skilled golfers putted worse when told to attend to the details of their own movements. Expert performance suffers when attention turns inward.",
+          "label": "Sian Beilock's choking research"
+         }
+        ]
        },
        {
         "t": "\"How are you feeling?\" breeds unhappiness",
@@ -165,14 +219,26 @@
       "l": "Going over past hurts again and again, including trauma, often deepens suffering instead of healing it.",
       "b": "**Rumination** is brooding on old injuries. Norwegian expert Leif Kennair says many standard therapy moves increase worry and rumination, when good therapy, like CBT, should train patients to stop. He adds that constantly talking about your pain is itself a symptom of depression.\n\nPhysician Richard Byng, who works with deeply abused ex-prisoners, says good trauma work often means *not* talking about it: acknowledge it lightly, then focus on the present.",
       "q": "And rumination is the major predictor for depression.",
-      "p": "Ch. 3 (section 12)"
+      "p": "Ch. 3 (section 12)",
+      "w": [
+       {
+        "t": "Susan Nolen-Hoeksema surveyed students before and after the 1989 Loma Prieta earthquake. Those with a habit of ruminating on their bad feelings were more depressed in the weeks that followed.",
+        "label": "Loma Prieta rumination study (1991)"
+       }
+      ]
      },
      {
       "t": "Chasing happiness, rewarding suffering",
       "l": "Making happiness the goal leaves kids less happy, and then their distress wins them sympathy and status.",
       "b": "Research finds that people who strongly want to be happy tend to be more depressed. Meanwhile, Chentsova Dutton says, feeling bad is socially rewarded, so kids amplify their signals of suffering.\n\nA Brooklyn senior told Shrier that kids now identify with their struggles rather than their strengths, and once peers validate a mental health crisis, \"they don't break out of that rut.\"",
       "q": "the desire to be happy serves as a vulnerability factor.",
-      "p": "Ch. 3 (section 12)"
+      "p": "Ch. 3 (section 12)",
+      "w": [
+       {
+        "t": "Iris Mauss and colleagues found that people who strongly valued happiness reported lower well-being. Participants nudged to value happiness felt worse after watching a happy film.",
+        "label": "Mauss et al., Emotion (2011)"
+       }
+      ]
      },
      {
       "t": "Accommodating fears makes them stronger",
@@ -180,14 +246,30 @@
       "b": "Treating fear of dogs as an emergency teaches that dogs are dangerous. The evidence-based approach, **exposure therapy** from CBT, does the opposite: repeated contact with the feared thing until it shrinks. Few therapists who claim to use CBT actually practice it.\n\nSchools and parents remove every friction: untimed tests, lighter homework, sound machines, sesame seeds picked off buns. Psychologist Camilo Ortiz says accommodation makes kids \"actually less capable.\"",
       "q": "We all need practice sitting with discomfort",
       "p": "Ch. 3 (section 12)",
-      "e": "A child made to sleep through snoring siblings and creaking floors eventually sleeps, and learns that she can."
+      "e": "A child made to sleep through snoring siblings and creaking floors eventually sleeps, and learns that she can.",
+      "w": [
+       {
+        "t": "Eli Lebowitz's SPACE program treats child anxiety by coaching parents to stop accommodating fears, without the child attending therapy. A 2019 trial found it about as effective as CBT delivered to the child.",
+        "label": "Yale SPACE program"
+       },
+       {
+        "t": "The LEAP trial found that infants fed peanut early were far less likely to develop peanut allergy than infants kept away from it. It is a physical parallel to the idea that avoidance strengthens the threat.",
+        "label": "LEAP peanut allergy study (2015)"
+       }
+      ]
      },
      {
       "t": "Constant watching adds stress",
       "l": "Being observed is itself a stressor, and today's kids are almost never unobserved.",
       "b": "Psychologist Peter Gray notes that when researchers want to add stress to an experiment, they add an observer. Kids now have recess monitors, bus monitors, adult-run activities and location apps.\n\nReal play, the kind that builds social skill, needs risk, negotiation and privacy from adults. Gray calls the current era a \"play deprivation experiment.\"",
       "q": "If you’re watched by somebody who seems to be assessing your performance, that’s a stress condition.",
-      "p": "Ch. 3 (section 12)"
+      "p": "Ch. 3 (section 12)",
+      "w": [
+       {
+        "t": "Location-sharing apps like Life360 let parents watch a teen's whereabouts, and even driving speed, in real time, so the child is effectively never unobserved.",
+        "label": "Life360 family tracking app"
+       }
+      ]
      },
      {
       "t": "Labels and pills shrink agency",
@@ -201,7 +283,13 @@
       "l": "Therapy can turn young adults against their parents and teach them they can't act without an authority's approval.",
       "b": "Psychologist Joshua Coleman says adult children who cut off parents often cite a therapist's verdict: narcissist, emotional abuser. The idea that all adult unhappiness traces to childhood makes parents the default culprits. Estrangement also strips away support and grandparents for the next generation.\n\n**Treatment dependency** is the other end. A lab director tells Shrier that top graduates are now afraid to design their own experiments and are forever \"working up to it.\"",
       "q": "I think that’s probably the simplest explanation of the problem: that we’re just teaching people that they’re not adequate humans.",
-      "p": "Ch. 3 (section 12)"
+      "p": "Ch. 3 (section 12)",
+      "w": [
+       {
+        "t": "Psychologist Joshua Coleman wrote about the rise of adult children cutting off parents. He notes that estranged children often cite therapy language and therapists' encouragement.",
+        "label": "Joshua Coleman, Rules of Estrangement (2021)"
+       }
+      ]
      },
      {
       "t": "Emotional hypochondriacs",
@@ -209,7 +297,13 @@
       "k": "join",
       "b": "Psychiatrist Arthur Barsky explains that hypochondriacs aren't imagining pain; they over-attend to normal sensations, and the attention makes symptoms worse. The hardest cases make their distress an \"organizing principle\" of life.\n\nEach step feeds this. Focusing on feelings and rumination amplify them. Rewarded suffering and diagnoses build an identity around them. Accommodation, monitoring and medication remove the practice that would have shrunk them. Estrangement and dependency cut kids off from their own strength.",
       "q": "The hypochondriac interprets his normal bodily sensations unrealistically, believing they are a sign of disease,",
-      "p": "Ch. 3 (section 12)"
+      "p": "Ch. 3 (section 12)",
+      "w": [
+       {
+        "t": "Psychologist Lucy Foulkes and Jack Andrews proposed the prevalence inflation hypothesis. Awareness campaigns may lead young people to read ordinary distress as disorder, which then makes them feel and act worse.",
+        "label": "Prevalence inflation hypothesis (2023)"
+       }
+      ]
      }
     ]
    },
@@ -225,7 +319,13 @@
       "l": "Daily emotional check-ins and social-emotional learning circles push kids to dwell on and broadcast their pain.",
       "b": "Teachers open the day asking if it's a \"bones\" or \"no bones\" day. **Social-emotional learning (SEL)**, a multibillion-dollar curriculum, asks kids to reflect on sad and scary moments, often in groups.\n\nIn one Salt Lake City class, a teacher asked what was making each child sad. A boy sobbed that his dad hated him, half the class cried, and the gloom lasted all day. A mom of three abused foster kids says such classroom prying undoes their real therapy.",
       "q": "they’re watering the weeds, instead of watering the flowers.",
-      "p": "Ch. 4 (section 14)"
+      "p": "Ch. 4 (section 14)",
+      "w": [
+       {
+        "t": "Yale's RULER program has students place their current feelings on a colored Mood Meter grid, often daily. The program is used in thousands of schools.",
+        "label": "RULER Mood Meter"
+       }
+      ]
      },
      {
       "t": "School counselors break therapy's ethics",
@@ -253,7 +353,13 @@
       "l": "School surveys quiz children about suicide, self-harm, sex and family failings, teaching them a dark picture of their world.",
       "b": "State and CDC surveys ask middle schoolers if they have planned their suicide, list self-harm methods and reasons, ask eight-year-old age brackets for first intercourse, and ask kids to rate how often their family yells.\n\nSuicide is contagious among teens; media rules exist to avoid repetition, method details and framing suicide as coping. Jordan Peterson points out that a casual question implies everyone does it. The surveys themselves end with crisis hotlines, as if their authors knew they cause distress.",
       "q": "These surveys simply present to all children the ontology of a darkly degraded world and convince them that they inhabit it.",
-      "p": "Ch. 7 (section 17)"
+      "p": "Ch. 7 (section 17)",
+      "w": [
+       {
+        "t": "The CDC's school-administered survey asks high schoolers whether they have seriously considered or planned suicide in the past year, alongside questions on sex and drug use.",
+        "label": "CDC Youth Risk Behavior Survey questions"
+       }
+      ]
      },
      {
       "t": "Empathy culture breeds cruelty",
@@ -282,7 +388,13 @@
       "l": "Most people who face even terrible events recover on their own without lasting damage.",
       "b": "Research by George Bonanno found that most people who witnessed 9/11 or lost loved ones in it showed steady healthy functioning, not PTSD. Even kids raised amid poverty, alcoholism or parental illness are usually resilient except in the most persistently dire conditions. Events are best called *potentially* traumatic.\n\nPast generations lived through wars and the Depression without teen suicide waves. Rob Henderson, raised in foster care, argues kids from rough backgrounds need *higher* expectations.",
       "q": "a stable trajectory of healthy functioning across time.",
-      "p": "Ch. 6 (section 16)"
+      "p": "Ch. 6 (section 16)",
+      "w": [
+       {
+        "t": "George Bonanno's team surveyed New Yorkers after the September 11 attacks and found that most showed few or no lasting PTSD symptoms. Resilience was the most common outcome.",
+        "label": "Bonanno's 9/11 resilience study (2006)"
+       }
+      ]
      },
      {
       "t": "ACE scores misapplied to individuals",
@@ -304,7 +416,13 @@
         "l": "Comparing people picked because they're ill with people picked because they're well proves nothing about causes.",
         "b": "Harvard psychiatrist Harrison Pope imagines time-traveling to test 19th-century patients diagnosed with \"masturbation-induced insanity.\" They would show real brain and hormone differences from healthy people, yet masturbation caused none of it.",
         "q": "We have merely shown that a group of people selected because they were ill, differ from a group of people selected because they were well.",
-        "p": "Ch. 6 (section 16)"
+        "p": "Ch. 6 (section 16)",
+        "w": [
+         {
+          "t": "In World War II, statistician Abraham Wald saw that the returning bombers being studied were the ones that survived. He argued that armor belonged where those planes showed no damage.",
+          "label": "Abraham Wald's bomber analysis"
+         }
+        ]
        },
        {
         "t": "Information bias",
@@ -316,12 +434,24 @@
        {
         "t": "Confounding variables",
         "l": "A hidden third factor, like genes, can cause both the trauma and the brain difference.",
-        "b": "Small hippocampi were blamed on trauma, yet studies of Vietnam veterans found that small hippocampi were a *risk factor* for developing PTSD, not its result. The arrow of cause may run backward."
+        "b": "Small hippocampi were blamed on trauma, yet studies of Vietnam veterans found that small hippocampi were a *risk factor* for developing PTSD, not its result. The arrow of cause may run backward.",
+        "w": [
+         {
+          "t": "Observational studies suggested hormone replacement therapy protected women's hearts, but the randomized Women's Health Initiative trial found no such benefit. The women who chose hormones had simply been healthier to begin with.",
+          "label": "Women's Health Initiative (2002)"
+         }
+        ]
        },
        {
         "t": "Prospective studies tell a different story",
         "l": "When researchers follow documented cases forward in time, trauma's predicted effects often vanish.",
-        "b": "Cathy Widom tracked 908 children with court-documented abuse against matched neighbors, using blinded interviewers decades later. Abused children were no more likely to abuse their own kids. Another forward study found abused children reported no more adult pain, though adults in pain were more likely to *recall* abuse."
+        "b": "Cathy Widom tracked 908 children with court-documented abuse against matched neighbors, using blinded interviewers decades later. Abused children were no more likely to abuse their own kids. Another forward study found abused children reported no more adult pain, though adults in pain were more likely to *recall* abuse.",
+        "w": [
+         {
+          "t": "A JAMA Psychiatry meta-analysis by Baldwin, Danese and colleagues found poor agreement between childhood maltreatment recorded at the time and maltreatment recalled in adulthood. The two methods largely identify different people.",
+          "label": "Baldwin et al. meta-analysis (2019)"
+         }
+        ]
        },
        {
         "t": "Retrospective trauma science proves nothing",
@@ -338,14 +468,30 @@
       "l": "Memories are reconstructed each time and can be reshaped by suggestion, especially in children.",
       "b": "Elizabeth Loftus showed that the word \"smashed\" makes witnesses remember faster cars and broken glass that wasn't there. She herself once \"remembered\" finding her drowned mother after a relative wrongly suggested it.\n\nKids hunting for trauma to please a therapist or teacher will supply it. In groups, \"memory poker\" pushes people to top each other's stories.",
       "q": "You can go in there and change it, but so can other people.",
-      "p": "Ch. 6 (section 16)"
+      "p": "Ch. 6 (section 16)",
+      "w": [
+       {
+        "t": "Elizabeth Loftus showed that asking how fast cars were going when they \"smashed\" rather than \"hit\" raised speed estimates, and led some viewers to recall broken glass that wasn't in the film.",
+        "label": "Loftus and Palmer car crash study (1974)"
+       },
+       {
+        "t": "Repeated, leading interviews of preschoolers produced bizarre abuse allegations in this case. After years of trials, no one was convicted.",
+        "label": "McMartin preschool trial (1980s)"
+       }
+      ]
      },
      {
       "t": "Trauma gurus diagnose everyone",
       "l": "Popular trauma writers offer symptom checklists so broad that almost anyone qualifies as damaged.",
       "b": "Gabor Maté says niceness, achievement or self-effacement can all signal hidden trauma, even inherited from ancestors. Instagram psychologist Nicole LePera lists symptoms of being \"parentified,\" including by immigrant parents, and promotes \"complex PTSD,\" a diagnosis the DSM rejected as too broad and poorly supported.\n\nLoftus's advice for spotting a quack: beware checklists that count both too much and too little as symptoms.",
       "q": "If you procrastinate, it’s not because you’re lazy. It’s because your body is in a threat state.",
-      "p": "Ch. 6 (section 16)"
+      "p": "Ch. 6 (section 16)",
+      "w": [
+       {
+        "t": "Gabor Maté's bestseller argues that trauma is nearly universal and lies behind most illness and addiction in modern society.",
+        "label": "Gabor Maté, The Myth of Normal (2022)"
+       }
+      ]
      },
      {
       "t": "An unfalsifiable story that excuses us",
@@ -400,14 +546,26 @@
        {
         "t": "ADHD traits aren't a disease",
         "l": "Being restless and distractible is common and inconvenient in class, but it doesn't meet the usual test of a disorder.",
-        "b": "Israeli psychologist Yaakov Ophir was told his four-year-old son Maayan had severe ADHD. Studying it, he concluded it fails the \"4Ds\" of abnormality: deviance (it's too common), distress, dysfunction in daily life, and danger.\n\nInstead of stimulants, which risk dependency and withdrawal, he and his wife used chores, discipline and structure. At ten, Maayan makes his own lunch and gets his sister to the bus."
+        "b": "Israeli psychologist Yaakov Ophir was told his four-year-old son Maayan had severe ADHD. Studying it, he concluded it fails the \"4Ds\" of abnormality: deviance (it's too common), distress, dysfunction in daily life, and danger.\n\nInstead of stimulants, which risk dependency and withdrawal, he and his wife used chores, discipline and structure. At ten, Maayan makes his own lunch and gets his sister to the bus.",
+        "w": [
+         {
+          "t": "A New England Journal of Medicine study found that children born in August, the youngest in their class in states with a September 1 cutoff, were diagnosed with ADHD more often than September-born classmates. Ordinary immaturity was being read as disorder.",
+          "label": "Layton et al., NEJM (2018)"
+         }
+        ]
        },
        {
         "t": "Bad feelings have jobs",
         "l": "Anxiety and depression evolved to protect us, so numbing them can remove useful signals.",
         "b": "Evolutionary psychiatrist Randolph Nesse calls anxiety a smoke alarm that helps us escape danger. Depression after a loss stops us from rash acts and may spur deep problem-solving. Only when the alarm blares with no fire is it a disorder.\n\nOne patient told psychiatrist Andy Thomson her antidepressant worked: her alcoholic husband was now tolerable. Medicating sadness can sap the will to change the situation causing it.",
         "q": "Arousal in the face of danger increases the chances of escape, and thus gives us an obvious selective advantage,",
-        "p": "Ch. 10 (section 20)"
+        "p": "Ch. 10 (section 20)",
+        "w": [
+         {
+          "t": "Psychiatrist Randolph Nesse argues from evolutionary medicine that anxiety and low mood are often useful defenses, like fever or pain, not defects.",
+          "label": "Randolph Nesse, Good Reasons for Bad Feelings (2019)"
+         }
+        ]
        },
        {
         "t": "Medicated teens miss learning to cope",
@@ -463,7 +621,13 @@
         "l": "Japan and Israel expect young children to navigate the world alone, and suffer less anxiety and depression.",
         "b": "Japanese kids ride buses and run errands young, and preschool playgrounds have hiding spots so children can play without adults. Israel expects eight-year-olds to get themselves to school. Teens hire their own driving instructors, and the army may reject a recruit whose mother drove him to report.\n\nAmerican college students tell Chentsova Dutton that by the time parents let them play outside, they were thirteen and no longer interested.",
         "q": "Sorry, but your son needs to hire me. He is my client,",
-        "p": "Ch. 11 (section 22)"
+        "p": "Ch. 11 (section 22)",
+        "w": [
+         {
+          "t": "This long-running Japanese TV show follows toddlers as young as two or three running errands alone through their neighborhoods. It reached a global audience on Netflix.",
+          "label": "Old Enough! (Hajimete no Otsukai), Netflix 2022"
+         }
+        ]
        },
        {
         "t": "Real choices, not fake ones",
@@ -477,7 +641,13 @@
         "l": "Some load and some failure make people sturdier, as long as the stakes aren't catastrophic.",
         "b": "In a long study of Oakland children in the Great Depression, middle-class kids who took jobs, wore hand-me-downs and did extra chores grew up more resilient and self-confident than those untouched by hardship.\n\nTaleb says nature loves small errors. But catastrophic ones are different, which is why social media, where a humiliation reaches millions, is too much.",
         "q": "If architects want to strengthen a decrepit arch, they increase the load which is laid upon it, for thereby the parts are joined more firmly together.",
-        "p": "Ch. 11 (section 22)"
+        "p": "Ch. 11 (section 22)",
+        "w": [
+         {
+          "t": "Mark Seery and colleagues found that people with some lifetime adversity reported better mental health than people with either none or a great deal.",
+          "label": "Seery et al., \"Whatever Does Not Kill Us\" (2010)"
+         }
+        ]
        },
        {
         "t": "Get out of the way",
@@ -485,7 +655,23 @@
         "k": "join",
         "b": "Other cultures show it works, real choices show what kind of freedom counts, and moderate hardship shows why. The common thread is that adults mostly need to *stop* interfering. Windows close: a nine-year-old who walks home alone feels triumph, while a twelve-year-old feels nothing.",
         "q": "You don’t give a child independence any more than you give a child confidence, however much it flatters us to think we do.",
-        "p": "Ch. 11 (section 22)"
+        "p": "Ch. 11 (section 22)",
+        "w": [
+         {
+          "t": "Lenore Skenazy let her 9-year-old son ride the New York subway home alone and wrote about it. Then she founded Free-Range Kids to fight the norms that stop parents from doing the same.",
+          "label": "Lenore Skenazy's subway column (2008)"
+         },
+         {
+          "t": "Utah passed the first US law saying that letting children walk to school or play outside unsupervised is not, by itself, neglect.",
+          "label": "Utah free-range parenting law (2018)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Schools using the Let Grow Project assign kids to do something new on their own, like cooking a meal or running an errand, as homework.",
+        "label": "Let Grow Project"
        }
       ]
      },
@@ -494,7 +680,13 @@
       "l": "Kids weather hardship better inside lasting relationships, especially extended family that connects them to the past.",
       "b": "Chentsova Dutton notes that societies with high depression combine individualism with high **relational mobility**, constant turnover in the people around you. American kids have scattered friends from separate activities. Immigrant cultures that build tight networks show better mental health.\n\nHarvard psychiatrist Harold Bursztajn, son of Holocaust survivors, sees young patients who know little of their families and feel unmoored. Shrier let her sons learn to drive with their rancher grandfather despite her fear.",
       "q": "I’m not just me. I go way back. People in my line have faced much worse and survived. I can, too.",
-      "p": "Ch. 11 (section 22)"
+      "p": "Ch. 11 (section 22)",
+      "w": [
+       {
+        "t": "This study has tracked the same men since 1938. It found that close relationships predicted health and happiness in old age better than wealth or fame.",
+        "label": "Harvard Study of Adult Development"
+       }
+      ]
      },
      {
       "t": "Take your feelings less seriously",
@@ -517,7 +709,13 @@
       "b": "This is the book's deepest claim. Removing the spoons clears the harm. Independence, family webs, a lighter grip on feelings and confident parents supply what grows in its place. Together they let childhood do its real job: risk, failure and heartbreak in small doses, building immunity before adulthood.\n\nWhen kids stumble, they mostly don't need a counselor. They need to hear \"shake it off\" and see in their parents' eyes faith that they'll be fine. Facing rejection for the first time as an adult means something went wrong.",
       "q": "That’s what a happy childhood is : experiencing all of the pains of adulthood, in smaller doses, so that they build up immunity to the poison of heartache and loss.",
       "p": "Ch. 12 (section 23)",
-      "e": "A father tosses his toddler in the air: real fear and thrill, with arms ready to catch."
+      "e": "A father tosses his toddler in the air: real fear and thrill, with arms ready to catch.",
+      "w": [
+       {
+        "t": "At The Land, an adventure playground in Wrexham, Wales, children build with scrap wood, light fires and climb with minimal adult interference, under playworkers who stay nearby.",
+        "label": "The Land adventure playground"
+       }
+      ]
      }
     ]
    }

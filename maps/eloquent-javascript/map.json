@@ -50,7 +50,13 @@
         "b": "Like pi in decimal digits, many fractions cannot be written exactly in binary. Whole numbers below about 9 quadrillion are safe. With fractions, expect tiny rounding errors.",
         "q": "treat fractional digital numbers as approximations, not as precise values.",
         "p": "Ch. 1",
-        "e": "Computing 0.1 + 0.2 gives a number very slightly off from 0.3."
+        "e": "Computing 0.1 + 0.2 gives a number very slightly off from 0.3.",
+        "w": [
+         {
+          "t": "The Patriot system counted time in tenths of a second, and 0.1 cannot be stored exactly in binary. After about 100 hours of running, the tiny error had grown to roughly a third of a second, and a battery failed to intercept an incoming Scud missile that killed 28 soldiers.",
+          "label": "Patriot missile failure, Dhahran (1991)"
+         }
+        ]
        },
        {
         "t": "Strings are sequences of character codes",
@@ -58,13 +64,33 @@
         "b": "Unicode gives a number to almost every character in every script. JavaScript's format, called UTF-16, splits rarer characters into two \"code units\". Simple operations like length then count units, not real characters. Newer tools such as the for/of loop handle real characters.",
         "q": "UTF-16 is generally considered a bad idea today.",
         "p": "Ch. 5",
-        "e": "A string holding two emoji, a horse and a shoe, reports a length of 4."
+        "e": "A string holding two emoji, a horse and a shoe, reports a length of 4.",
+        "w": [
+         {
+          "t": "MySQL's original \"utf8\" character set stored at most three bytes per character, so emoji and other characters outside the basic range could not be saved. The fix was a separate \"utf8mb4\" encoding.",
+          "label": "MySQL utf8 vs utf8mb4"
+         },
+         {
+          "t": "Java's String.length() also counts 16-bit units, so an emoji reports a length of 2, the same quirk the book describes in JavaScript.",
+          "label": "Java String.length()"
+         }
+        ]
        },
        {
         "t": "How data is stored shapes how it behaves",
         "l": "The way values are packed into bits leaks out as limits and quirks a programmer has to know about.",
         "k": "join",
-        "b": "Fixed 64-bit numbers explain why fractions are approximations. The 16-bit string units explain why emoji count double. Objects held as memory addresses explain why data must be flattened into JSON before it can be saved or sent."
+        "b": "Fixed 64-bit numbers explain why fractions are approximations. The 16-bit string units explain why emoji count double. Objects held as memory addresses explain why data must be flattened into JSON before it can be saved or sent.",
+        "w": [
+         {
+          "t": "YouTube stored view counts as a 32-bit signed integer. When the video approached 2,147,483,647 views, the company switched to 64-bit counters.",
+          "label": "Gangnam Style view counter (2014)"
+         },
+         {
+          "t": "Storing years as two digits saved memory for decades, then threatened to make software read 2000 as 1900.",
+          "label": "Y2K problem"
+         }
+        ]
        }
       ]
      },
@@ -86,14 +112,26 @@
      {
       "t": "Control flow bends the straight road",
       "l": "Programs normally run top to bottom, but if, else and loops let them branch and repeat.",
-      "b": "Conditional execution picks one path based on a true or false test. Loops (while, do, for) go back and repeat, usually with a counter binding tracking progress. break and continue jump out of or ahead in a loop. switch dispatches on a value but is easy to get wrong."
+      "b": "Conditional execution picks one path based on a true or false test. Loops (while, do, for) go back and repeat, usually with a counter binding tracking progress. break and continue jump out of or ahead in a loop. switch dispatches on a value but is easy to get wrong.",
+      "w": [
+       {
+        "t": "A duplicated \"goto fail;\" line in Apple's SSL code always jumped past the final signature check, so iOS and macOS accepted forged certificates.",
+        "label": "Apple goto fail bug (2014)"
+       }
+      ]
      },
      {
       "t": "JavaScript's looseness hides mistakes",
       "l": "JavaScript quietly converts mismatched values and ignores odd calls, which makes beginners' errors silent instead of loud.",
       "b": "This is called **type coercion**. \"5\" - 1 gives 4, \"5\" + 1 gives \"51\", and \"five\" * 2 gives NaN (not a number). Extra function arguments are ignored, and missing ones become undefined. The strict operators === and !== avoid surprise conversions. The same flexibility also allows techniques that rigid languages forbid.",
       "q": "JavaScript goes out of its way to accept almost any program you give it, even programs that do odd things.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "Gary Bernhardt's short comic talk shows JavaScript calmly producing nonsense results for expressions like adding an array to an object, with no error at all.",
+        "label": "\"Wat\" talk, CodeMash (2012)"
+       }
+      ]
      },
      {
       "t": "Small rules, endless combinations",
@@ -123,7 +161,13 @@
       "b": "**Lexical scoping** means a block can see bindings in the blocks around it, judged by where code is written. A function value holds both its code and that environment. This is called a **closure**, and it lets you manufacture specialized functions.",
       "q": "When called, the function body sees the environment in which it was created, not the environment in which it is called.",
       "p": "Ch. 3",
-      "e": "multiplier(2) returns a function that remembers factor = 2 and doubles whatever it is given."
+      "e": "multiplier(2) returns a function that remembers factor = 2 and doubles whatever it is given.",
+      "w": [
+       {
+        "t": "React's hooks rely on closures. Each render creates event handlers that remember that render's state, which leads to the well known \"stale closure\" bug when a handler holds an old value.",
+        "label": "React Hooks (2019)"
+       }
+      ]
      },
      {
       "t": "Recursion fits branching problems",
@@ -131,7 +175,17 @@
       "b": "Recursion can be slower than a plain loop, so for simple repetition a loop is often better. But when a search must try several paths, recursion expresses it cleanly. Each call explores one branch, and the call stack remembers where to come back to.",
       "q": "Some problems really are easier to solve with recursion than with loops.",
       "p": "Ch. 3",
-      "e": "Finding how to reach 13 from 1 by adding 5 or multiplying by 3: try (1 + 5) first, back off, then succeed with (1 * 3) + 5 + 5."
+      "e": "Finding how to reach 13 from 1 by adding 5 or multiplying by 3: try (1 + 5) first, back off, then succeed with (1 * 3) + 5 + 5.",
+      "w": [
+       {
+        "t": "Commands like rm -r or find walk a directory, then call the same procedure on every subdirectory inside it, and so on down the tree.",
+        "label": "Unix recursive file commands"
+       },
+       {
+        "t": "IBM's chess machine searched a tree of possible moves, where each move branches into replies and each reply branches again.",
+        "label": "Deep Blue vs Kasparov (1997)"
+       }
+      ]
      },
      {
       "t": "Higher-order functions abstract over actions",
@@ -144,7 +198,13 @@
         "t": "filter, map and reduce cover common array work",
         "l": "Three standard methods keep the items that pass a test, transform every item, or boil a whole list down to one value.",
         "b": "- **filter** builds a new array with only the elements a test function accepts.\n- **map** builds a new array by passing each element through a function.\n- **reduce** (also called fold) combines elements one by one into a single result, like a sum.\n\nNone of them change the original array.",
-        "e": "From a data set of 140 writing systems, filter the living ones, map them to their year of origin, and reduce to an average."
+        "e": "From a data set of 140 writing systems, filter the living ones, map them to their year of origin, and reduce to an average.",
+        "w": [
+         {
+          "t": "Google's paper by Jeffrey Dean and Sanjay Ghemawat scaled the map and reduce pattern to thousands of machines processing huge data sets.",
+          "label": "Google MapReduce paper (2004)"
+         }
+        ]
        },
        {
         "t": "Computations with gaps",
@@ -156,13 +216,29 @@
         "l": "Chaining small operations shows step by step what is computed, where one big loop would hide it.",
         "b": "A single loop can do the same job with fewer steps. But its intermediate results are not separate values, so pulling out a piece like average into its own function becomes hard.",
         "q": "Higher-order functions start to shine when you need to compose operations.",
-        "p": "Ch. 5"
+        "p": "Ch. 5",
+        "w": [
+         {
+          "t": "Doug McIlroy's pipes let users chain small programs, as in sort | uniq -c, so each step of the computation is visible on one line.",
+          "label": "Unix pipes (1973)"
+         },
+         {
+          "t": "jQuery made method chaining popular on the web, so code like $(\"p\").addClass(...).fadeIn() reads as a sequence of steps.",
+          "label": "jQuery chaining (2006)"
+         }
+        ]
        },
        {
         "t": "Readability at a small cost in speed",
         "l": "Abstract pipelines create extra arrays, which is usually affordable, but huge repeated workloads may justify the plainer loop.",
         "k": "join",
-        "b": "Patterns like filter, map and reduce, filled with small functions and chained together, give code that says what it does. The price is some extra work for the computer. That is a trade worth making in most places, and worth reconsidering only for big, hot loops."
+        "b": "Patterns like filter, map and reduce, filled with small functions and chained together, give code that says what it does. The price is some extra work for the computer. That is a trade worth making in most places, and worth reconsidering only for big, hot loops.",
+        "w": [
+         {
+          "t": "Java's Streams API made intermediate operations like filter and map lazy, so a chain can be written readably without building a new collection at every step.",
+          "label": "Java 8 Streams (2014)"
+         }
+        ]
        }
       ]
      },
@@ -202,7 +278,13 @@
       "l": "Each piece exposes a small public interface and hides the rest, so outside code never depends on internal details.",
       "b": "Public properties are the promised interface. Private ones are off limits. JavaScript didn't enforce privacy at the time, so programmers marked private properties with a leading underscore and documented the interface.",
       "q": "Separating interface from implementation is a great idea.",
-      "p": "Ch. 6"
+      "p": "Ch. 6",
+      "w": [
+       {
+        "t": "As Steve Yegge later described it, Jeff Bezos required every Amazon team to expose its data and functions only through service interfaces, with no back doors into another team's internals.",
+        "label": "Amazon API mandate (early 2000s)"
+       }
+      ]
      },
      {
       "t": "Prototypes share behavior across objects",
@@ -217,7 +299,17 @@
       "b": "String() calls toString on whatever it's given. A for/of loop works on anything that supports the **iterator interface**. **Symbols** are unique property names that let interfaces coexist without name clashes.",
       "q": "Polymorphic code can work with values of different shapes, as long as they support the interface it expects.",
       "p": "Ch. 6",
-      "e": "A Matrix class gains a Symbol.iterator method, and suddenly for/of can walk its cells."
+      "e": "A Matrix class gains a Symbol.iterator method, and suddenly for/of can walk its cells.",
+      "w": [
+       {
+        "t": "In Unix, files, terminals, devices and pipes all support the same read and write interface, so a tool like cat works with any of them.",
+        "label": "Unix \"everything is a file\""
+       },
+       {
+        "t": "Any keyboard, drive or phone that speaks the USB protocol works in any USB port, whoever made it.",
+        "label": "USB standard (1996)"
+       }
+      ]
      },
      {
       "t": "Modules make programs like LEGO, not mud",
@@ -230,21 +322,43 @@
         "l": "Real programs grow by adding features, and the work of keeping their structure only pays off later, so it gets skipped.",
         "b": "When everything can touch everything, you can't understand one piece without understanding the whole. Reusing any part elsewhere becomes harder than rewriting it.",
         "q": "Structuring, and preserving structure, is additional work.",
-        "p": "Ch. 10"
+        "p": "Ch. 10",
+        "w": [
+         {
+          "t": "Brian Foote and Joseph Yoder gave the name to the most common software architecture in practice: code that grew haphazardly under deadline pressure, with no clear structure.",
+          "label": "\"Big Ball of Mud\" paper (1997)"
+         }
+        ]
        },
        {
         "t": "Packages share code, at a price",
         "l": "NPM lets you install other people's tested code in seconds, but finding, trusting and maintaining dependencies takes effort too.",
         "b": "A **package** bundles modules with information about its own dependencies. **Semantic versioning** encodes in version numbers which updates might break old code. Licenses set the terms of use. JavaScript had two module systems side by side: CommonJS (require) and the built-in ES modules (import).",
         "q": "A large portion of those are rubbish, I should mention, but almost every useful, publicly available package can be found on there.",
-        "p": "Ch. 10"
+        "p": "Ch. 10",
+        "w": [
+         {
+          "t": "A developer unpublished an 11-line npm package for padding strings, and builds of major projects such as Babel and React broke worldwide.",
+          "label": "left-pad incident (2016)"
+         },
+         {
+          "t": "A popular npm package was handed to a new maintainer, who added code aimed at stealing from a Bitcoin wallet app that depended on it.",
+          "label": "event-stream compromise (2018)"
+         }
+        ]
        },
        {
         "t": "Design modules small, focused and composable",
         "l": "The best modules do one thing, take and return plain data, and avoid stateful objects with rituals of setup.",
         "b": "The ini package copies the familiar JSON interface (parse and stringify), so it is easy to remember. Modules that read files themselves can't run in a browser. Using the same data structures other people use makes combining packages easier.",
         "q": "if something can be done with a function, use a function.",
-        "p": "Ch. 10"
+        "p": "Ch. 10",
+        "w": [
+         {
+          "t": "Doug McIlroy summed up Unix design as writing programs that do one thing well, work together, and handle plain text streams.",
+          "label": "Unix philosophy (1978)"
+         }
+        ]
        },
        {
         "t": "Clear dependencies make reuse possible",
@@ -259,7 +373,13 @@
       "l": "Some parts of a system separate cleanly and others are so intertwined that forcing an interface between them just wastes effort.",
       "b": "In the platform game, the actors and rules are tightly linked, so the author skips encapsulation there. He does wrap the drawing code, because swapping a DOM display for a canvas display is a real need. A bad boundary shows itself as an interface that keeps growing and changing.",
       "q": "Trying to encapsulate something that isn't a suitable boundary is a sure way to waste a lot of energy.",
-      "p": "Ch. 16"
+      "p": "Ch. 16",
+      "w": [
+       {
+        "t": "Amazon's Prime Video team described merging a monitoring tool built from many separate distributed services back into a single process, which made it far cheaper to run.",
+        "label": "Prime Video monolith post (2023)"
+       }
+      ]
      },
      {
       "t": "Change stays local",
@@ -281,7 +401,13 @@
       "l": "A function that only computes a result from its inputs always gives the same answer, so it can be tested once and trusted everywhere.",
       "b": "A **pure function** has no side effects and doesn't read changing global state. You can replace any call with its result without changing what the program means.",
       "q": "Functions that create values are easier to combine in new ways than functions that directly perform side effects.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "A spreadsheet formula computes its value only from the cells it references, so the program can recalculate any cell at any time and get the same answer.",
+        "label": "Excel formulas"
+       }
+      ]
      },
      {
       "t": "Condense state to the minimum",
@@ -295,7 +421,17 @@
       "l": "If values never change, an operation always does the same thing from the same start, so you can think about it alone.",
       "b": "**Persistent** (immutable) data behaves like numbers and strings: it is what it is. JavaScript doesn't enforce this, so it takes discipline. Object.freeze exists, but the author mostly just asks people not to touch.",
       "q": "When objects change over time, that adds a whole new dimension of complexity to this kind of reasoning.",
-      "p": "Ch. 7"
+      "p": "Ch. 7",
+      "w": [
+       {
+        "t": "A Git commit is an immutable snapshot identified by a hash of its contents, so old versions never change underneath you.",
+        "label": "Git (2005)"
+       },
+       {
+        "t": "Rich Hickey built the language around persistent collections, where \"changing\" a map returns a new map and leaves the old one intact.",
+        "label": "Clojure (2007)"
+       }
+      ]
      },
      {
       "t": "One state, one channel for change",
@@ -303,14 +439,30 @@
       "b": "In the pixel editor, components never update each other directly. They dispatch **actions** to a central function that computes the next state, and every component then syncs to it. Immutable pictures make undo nearly free: just keep old versions in a list.",
       "q": "state changes should go through a single well-defined channel, not happen all over the place.",
       "p": "Ch. 19",
-      "e": "The color picker tool doesn't need to know the color field exists. It just dispatches a new color."
+      "e": "The color picker tool doesn't need to know the color field exists. It just dispatches a new color.",
+      "w": [
+       {
+        "t": "Redux keeps an application's whole state in one store that changes only when an action is dispatched through a reducer.",
+        "label": "Redux (2015)"
+       },
+       {
+        "t": "Every Elm program follows a model, update and view cycle, where the view is redrawn from a single model value.",
+        "label": "The Elm Architecture"
+       }
+      ]
      },
      {
       "t": "Side effects are still needed",
       "l": "Programs must eventually print, draw and save, so impurity is fine where it's useful.",
       "b": "There's no pure version of console.log, and some operations are faster with mutation. The goal is to use side effects deliberately, not to ban them.",
       "q": "there's no need to feel bad when writing functions that are not pure or to wage a holy war to purge them from your code.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "Haskell is purely functional, yet it can print and write files. It marks those actions with the IO type, so side effects stay visible and separate from pure code.",
+        "label": "Haskell's IO type"
+       }
+      ]
      },
      {
       "t": "Fixed values remove the dimension of time",
@@ -331,14 +483,26 @@
       "l": "Bugs come either from confused thinking or from slips when turning a clear thought into code, and the first kind is harder to fix.",
       "b": "If a program is crystallized thought, a confused idea produces a deeply wrong program. A typo produces a shallow one. Because JavaScript is loose, a bad value can travel through several functions before anything visibly breaks.",
       "q": "In reality, of course, we put them there ourselves.",
-      "p": "Ch. 8"
+      "p": "Ch. 8",
+      "w": [
+       {
+        "t": "One team's software produced thrust figures in pound-force seconds while another team's expected newton-seconds. The spacecraft was lost entering Mars orbit.",
+        "label": "Mars Climate Orbiter (1999)"
+       }
+      ]
      },
      {
       "t": "Let the computer catch what it can",
       "l": "Strict mode, type checking and automated tests turn the machine into a mistake-finder instead of a silent accomplice.",
       "b": "\"use strict\" turns some silent errors into loud ones, like forgetting let. Typed dialects such as TypeScript check types before running. **Automated tests** are small programs that check your program, so after every change you know in seconds whether something broke.",
       "q": "Writing tests is a bit more work than testing manually, but once you've done it, you gain a kind of superpower",
-      "p": "Ch. 8"
+      "p": "Ch. 8",
+      "w": [
+       {
+        "t": "Microsoft's TypeScript adds static types to JavaScript, so many typos and mismatched values are reported before the code ever runs.",
+        "label": "TypeScript (2012)"
+       }
+      ]
      },
      {
       "t": "Debug by theory, not random changes",
@@ -346,7 +510,13 @@
       "b": "Strategic console.log calls or browser breakpoints show what values actually flow through the program.",
       "q": "you must resist the urge to start making random changes to the code to see whether that makes it better.",
       "p": "Ch. 8",
-      "e": "Logging n in a number-to-string function shows 13, 1.3, 0.13, which reveals the missing Math.floor."
+      "e": "Logging n in a number-to-string function shows 13, 1.3, 0.13, which reveals the missing Math.floor.",
+      "w": [
+       {
+        "t": "git bisect binary-searches through a project's history. You mark commits good or bad until it pinpoints the change that introduced a bug.",
+        "label": "git bisect"
+       }
+      ]
      },
      {
       "t": "Exceptions jump to whoever can cope",
@@ -365,14 +535,26 @@
         "l": "Because almost any call can throw, code with several side effects can stop halfway, so finally blocks or fewer side effects are needed.",
         "b": "In the bad banking example, money leaves one account and then an exception hits before it reaches the other, so it vanishes. A **finally** block runs no matter what and can repair the damage. Computing new values instead of mutating avoids the problem entirely.",
         "q": "Writing programs that operate reliably even when exceptions pop up in unexpected places is hard.",
-        "p": "Ch. 8"
+        "p": "Ch. 8",
+        "w": [
+         {
+          "t": "Python's with statement and Java's try-with-resources guarantee that files and connections get closed even if an exception is thrown halfway through.",
+          "label": "Python with (2006), Java try-with-resources (2011)"
+         }
+        ]
        },
        {
         "t": "Catch only what you expect",
         "l": "A catch block that grabs every error can mistake your own typo for bad input and bury it.",
         "b": "JavaScript can't catch selectively by itself. Define your own error class, such as InputError, test for it with instanceof, and rethrow anything else. Never decide based on the error message text, which is meant for humans.",
         "q": "don't blanket-catch exceptions unless it is for the purpose of routing them somewhere",
-        "p": "Ch. 8"
+        "p": "Ch. 8",
+        "w": [
+         {
+          "t": "Python's style guide warns against a bare except clause, because it also swallows things like keyboard interrupts and hides programming errors.",
+          "label": "PEP 8 on bare except"
+         }
+        ]
        },
        {
         "t": "Invisible control flow needs care",
@@ -387,7 +569,13 @@
       "l": "A check that throws when a function is used wrongly exposes programmer mistakes the moment they happen.",
       "b": "Save assertions for mistakes that are easy to make. Checking every possible bad input just makes code noisy.",
       "q": "this will loudly blow up your program as soon as you misuse it.",
-      "p": "Ch. 8"
+      "p": "Ch. 8",
+      "w": [
+       {
+        "t": "Bertrand Meyer's Eiffel language builds preconditions and postconditions into functions, so a caller who breaks the contract triggers an immediate failure.",
+        "label": "Design by Contract in Eiffel"
+       }
+      ]
      },
      {
       "t": "Handle the world gently, expose your own bugs loudly",
@@ -395,7 +583,17 @@
       "k": "join",
       "b": "Knowing where bugs come from guides how to fight them. Tools catch the easy ones, theory-driven debugging finds the rest, and exceptions route failures to the right handler. Assertions and uncaught exceptions flag broken programs. Expected trouble, like bad input or a down network, gets a calm response.",
       "q": "For problems that are expected to happen during routine use, crashing with an unhandled exception is a terrible strategy.",
-      "p": "Ch. 8"
+      "p": "Ch. 8",
+      "w": [
+       {
+        "t": "Erlang systems let a faulty process crash right away and have a supervisor restart it, instead of letting it limp along in a bad state.",
+        "label": "Erlang \"let it crash\""
+       },
+       {
+        "t": "Jon Postel's advice for internet protocols: be conservative in what you send and liberal in what you accept from others.",
+        "label": "Robustness principle (TCP specs)"
+       }
+      ]
      }
     ]
    },
@@ -415,7 +613,13 @@
         "l": "Passing a function to be called later works, but any function that uses an asynchronous one must become asynchronous too.",
         "b": "Each new step means another nested function. Routing errors to the right callback is easy to forget, and the indentation grows.",
         "q": "asynchronicity is contagious",
-        "p": "Ch. 11"
+        "p": "Ch. 11",
+        "w": [
+         {
+          "t": "Bob Nystrom's essay describes asynchronous functions as a \"color\" that spreads to every function that calls them.",
+          "label": "\"What Color is Your Function?\" (2015)"
+         }
+        ]
        },
        {
         "t": "Promises turn future results into values",
@@ -429,7 +633,13 @@
         "l": "With async and await, code that waits can be written top to bottom as if it were synchronous.",
         "b": "An async function returns a promise and can pause at each await, then resume later. It is a special kind of **generator**, a function that can freeze and resume.",
         "q": "JavaScript allows you to write pseudo-synchronous code to describe asynchronous computation.",
-        "p": "Ch. 11"
+        "p": "Ch. 11",
+        "w": [
+         {
+          "t": "C# 5 introduced async and await, and the same keywords later came to JavaScript in ES2017.",
+          "label": "C# async/await (2012)"
+         }
+        ]
        },
        {
         "t": "Only one thing runs at a time",
@@ -442,7 +652,13 @@
         "t": "Gaps let state change underneath you",
         "l": "Between starting an await and finishing it, other code can run and change the bindings your statement relied on.",
         "b": "Building up a shared string with += across awaits loses data, because each statement reads the old value before its wait. Returning values and joining them afterward avoids it.",
-        "e": "Collecting chick counts from every crow nest returns only one line: the slowest nest overwrote all the others."
+        "e": "Collecting chick counts from every crow nest returns only one line: the slowest nest overwrote all the others.",
+        "w": [
+         {
+          "t": "If an operator edited treatment settings quickly, the machine's software could miss the change because another task had already read the old values. Patients received massive radiation overdoses.",
+          "label": "Therac-25 (1985 to 1987)"
+         }
+        ]
        },
        {
         "t": "Explicit waiting makes the gaps visible",
@@ -459,7 +675,17 @@
       "l": "Messages get lost or delayed, so network code must time out, retry and tolerate duplicates.",
       "b": "Using a whimsical network of crow nests that signal with light, the book adds layers. Requests time out and retry. Handlers stay harmless when a message is delivered twice. **Flooding** spreads gossip to every nest, and **routing** hops messages toward distant nests using a shared map of connections.",
       "q": "abstractions built on top of them can help, but you can't abstract away network failure.",
-      "p": "Ch. 11"
+      "p": "Ch. 11",
+      "w": [
+       {
+        "t": "The first item on Peter Deutsch's list of false assumptions engineers make about distributed systems is \"the network is reliable.\"",
+        "label": "Fallacies of distributed computing (Sun)"
+       },
+       {
+        "t": "Stripe's API accepts an idempotency key, so a client can safely retry a payment request after a timeout without charging the customer twice.",
+        "label": "Stripe idempotency keys"
+       }
+      ]
      },
      {
       "t": "The browser is a sandbox around a live document",
@@ -470,21 +696,39 @@
         "l": "The browser turns HTML into a tree of objects, the DOM, and changing that tree changes what you see instantly.",
         "b": "HTML tags nest like boxes. The **Document Object Model** gives each box an object with links to parents and children. Elements can be found by tag, id, class or CSS selector, then created, moved, styled and animated.",
         "q": "It acts as a live data structure: when it's modified, the page on the screen is updated to reflect the changes.",
-        "p": "Ch. 14"
+        "p": "Ch. 14",
+        "w": [
+         {
+          "t": "The Elements panel in Chrome DevTools shows the DOM tree, and editing a node there changes the page on screen at once.",
+          "label": "Chrome DevTools Elements panel"
+         }
+        ]
        },
        {
         "t": "Sandboxing protects visitors",
         "l": "Since you run code from strangers just by visiting pages, browsers sharply limit what that code can do.",
         "b": "Scripts can't read your files or, by default, send requests to other domains with your identity. That is what stops a mafia site from asking your bank to move money. The hard part is leaving enough room to be useful.",
         "q": "But you should imagine this particular kind of sandbox as having a cage of thick steel bars over it",
-        "p": "Ch. 13"
+        "p": "Ch. 13",
+        "w": [
+         {
+          "t": "After the Spectre CPU flaw showed that page scripts could read memory they shouldn't, browsers reduced timer precision and Chrome rolled out Site Isolation to keep each site in its own process.",
+          "label": "Spectre and Site Isolation (2018)"
+         }
+        ]
        },
        {
         "t": "The web grew without a plan",
         "l": "Browser makers added features on their own and fought over standards, leaving an inconsistent, sometimes awkward platform.",
         "b": "During the **browser wars**, each dominant browser invented its own features, and developers faced several incompatible webs. The DOM was designed to be language neutral, so it feels clumsy in JavaScript. Today's browsers behave far more uniformly.",
         "q": "the haphazard way in which the web was developed means that the resulting system is not exactly a shining example of internal consistency.",
-        "p": "Ch. 13"
+        "p": "Ch. 13",
+        "w": [
+         {
+          "t": "Netscape and Microsoft raced to add incompatible features, which is how sites ended up with \"best viewed in\" badges and scripts full of browser checks.",
+          "label": "First browser war (late 1990s)"
+         }
+        ]
        },
        {
         "t": "Wrap clumsy interfaces in your own helpers",
@@ -492,7 +736,13 @@
         "k": "join",
         "b": "A live tree, a strict sandbox and a messy history together make a powerful platform with odd corners. The book's small elt helper, which builds an element with its children in one call, shows the fix.",
         "q": "Since JavaScript allows us to create our own abstractions, it is possible to design improved ways to express the operations you are performing.",
-        "p": "Ch. 14"
+        "p": "Ch. 14",
+        "w": [
+         {
+          "t": "John Resig's library hid the DOM's verbose and inconsistent interfaces behind short helpers that worked the same in every browser.",
+          "label": "jQuery (2006)"
+         }
+        ]
        }
       ]
      },
@@ -508,7 +758,13 @@
       "l": "Plain elements, vector shapes and a pixel canvas each suit different drawing jobs.",
       "b": "HTML handles text and layout well. SVG draws crisp shapes that remain objects you can change and click. Canvas just paints pixels, which is cheap for huge numbers of shapes and for pixel effects but forgets what it drew. The platform game runs on both a DOM display and a canvas display.",
       "q": "There is no single best approach that works in all situations.",
-      "p": "Ch. 17"
+      "p": "Ch. 17",
+      "w": [
+       {
+        "t": "D3.js usually draws charts as SVG shapes that can be styled and clicked, while Figma renders its design canvas with WebGL for speed with huge numbers of objects.",
+        "label": "D3.js and Figma"
+       }
+      ]
      },
      {
       "t": "HTTP and Node take JavaScript to servers",
@@ -524,27 +780,55 @@
         "l": "Treating server data as named resources you GET and PUT, rather than as functions to call, lets you use HTTP's built-in features.",
         "b": "Instead of calling addUser, send a PUT to /users/larry. This makes caching and other HTTP features work naturally. The file server and the skill-sharing site follow this style.",
         "q": "The concepts used in HTTP, which are well designed, can provide a helpful set of principles to design your server interface around.",
-        "p": "Ch. 18"
+        "p": "Ch. 18",
+        "w": [
+         {
+          "t": "Roy Fielding's doctoral dissertation defined REST, describing the web as named resources acted on through a few standard methods.",
+          "label": "Fielding's REST dissertation (2000)"
+         }
+        ]
        },
        {
         "t": "Node was built for asynchronous input and output",
         "l": "Node runs JavaScript outside the browser, and its design leans on JavaScript's habit of not blocking while data moves.",
         "b": "JavaScript had no built-in input and output, so Node could add asynchronous file and network tools without clashing with older ones. Its modules include fs for files and http for servers. Streams move data piece by piece.",
         "q": "Node was initially conceived for the purpose of making asynchronous programming easy and convenient.",
-        "p": "Ch. 20"
+        "p": "Ch. 20",
+        "w": [
+         {
+          "t": "Ryan Dahl presented Node at JSConf EU as a way to build servers around non-blocking I/O, using Chrome's V8 engine.",
+          "label": "Node.js debut (2009)"
+         }
+        ]
        },
        {
         "t": "Accepting requests means guarding the door",
         "l": "Once a program listens to the network, carelessly handled input can expose far more than intended.",
         "b": "A naive file server would let a request for /../secret_file escape its folder. Resolving the path and checking that it stays inside the working directory closes that hole. Data arriving from outside must always be validated before it is trusted.",
         "q": "As soon as you set up a program to accept network requests, you have to start worrying about security.",
-        "p": "Ch. 20"
+        "p": "Ch. 20",
+        "w": [
+         {
+          "t": "Attackers got into Equifax through a known, unpatched flaw in the Apache Struts web framework and took personal data on well over a hundred million people.",
+          "label": "Equifax breach (2017)"
+         },
+         {
+          "t": "The comic about a student named Robert'); DROP TABLE Students;-- became the standard joke about trusting user input.",
+          "label": "xkcd \"Exploits of a Mom\""
+         }
+        ]
        },
        {
         "t": "Long polling fakes a live connection",
         "l": "Clients keep a request open and the server answers only when something changes, so every open page updates almost instantly.",
         "b": "Servers can't open connections to browsers, so the browser asks and the server waits. ETag and If-None-Match headers tell the server which version the client already has. Node handles thousands of waiting requests without a thread each.",
-        "e": "Iman submits a talk on Extreme Downhill Unicycling, and Fatma's waiting request returns with it right away."
+        "e": "Iman submits a talk on Extreme Downhill Unicycling, and Fatma's waiting request returns with it right away.",
+        "w": [
+         {
+          "t": "Long polling was widely used under the name \"Comet\" until the WebSocket protocol gave browsers a true two-way connection to the server.",
+          "label": "WebSocket, RFC 6455 (2011)"
+         }
+        ]
        },
        {
         "t": "Small servers from familiar pieces",
@@ -584,14 +868,26 @@
         "l": "JavaScript engines compile cheaply at first, then recompile busy code with clever assumptions based on how it has actually run.",
         "b": "This is **staged compilation**. Frequently run (\"hot\") code is watched, then optimized. That includes **inlining**, which pastes a called function's body in place to skip the call. If an assumption later fails, the engine **deoptimizes** and falls back to slower code.",
         "q": "The code is optimistically compiled with the assumption that, in the future, the same function is going to be called here.",
-        "p": "Ch. 22"
+        "p": "Ch. 22",
+        "w": [
+         {
+          "t": "Google's V8 engine, launched with Chrome, compiled JavaScript to machine code and helped start a race between browsers to optimize frequently run code.",
+          "label": "V8 and Chrome (2008)"
+         }
+        ]
        },
        {
         "t": "The fastest work is work you skip",
         "l": "Before tweaking details, look for work the program doesn't need to do at all.",
         "b": "In the force-directed graph layout, computing each pair of nodes once instead of twice, and ignoring tiny forces between distant unconnected nodes, gave big speedups with no visible loss.",
         "q": "The fastest way to do something is to avoid doing it, or at least part of it, at all.",
-        "p": "Ch. 22"
+        "p": "Ch. 22",
+        "w": [
+         {
+          "t": "With an HTTP 304 Not Modified reply, the server tells the browser its cached copy is still good, so the file isn't sent again at all.",
+          "label": "HTTP 304 Not Modified"
+         }
+        ]
        },
        {
         "t": "Measure, because intuition fails",
@@ -605,7 +901,13 @@
         "l": "Feeding a function the same shapes of values, and creating fewer temporary objects, lets the engine generate much faster code.",
         "b": "Engines guess object shapes from past runs. Giving nodes random extra properties made the layout 5 to 10 times slower. Doing vector math with plain numbers instead of new objects cut **garbage collection** work, the cleanup of memory no longer used.",
         "q": "if a piece of code needs to be fast, you can help by feeding it consistent types.",
-        "p": "Ch. 22"
+        "p": "Ch. 22",
+        "w": [
+         {
+          "t": "Mozilla's asm.js was a strict subset of JavaScript with fixed number types, which let engines compile it to code close to native speed.",
+          "label": "asm.js (2013)"
+         }
+        ]
        },
        {
         "t": "Speed is a targeted repair, not a style",
@@ -613,7 +915,13 @@
         "k": "join",
         "b": "Knowing how engines work, cutting needless work, measuring and feeding consistent types are tools for the rare loops that need them. Everywhere else, clarity wins.",
         "q": "Trying to optimize everything right away will only slow you down and leave you with a lot of needlessly overcomplicated code.",
-        "p": "Ch. 22"
+        "p": "Ch. 22",
+        "w": [
+         {
+          "t": "Donald Knuth wrote that \"premature optimization is the root of all evil\" while arguing that programmers should focus on the small critical part of their code.",
+          "label": "Knuth, \"Structured Programming with go to Statements\" (1974)"
+         }
+        ]
        }
       ]
      },
@@ -642,7 +950,13 @@
         "t": "A parser turns text into a syntax tree",
         "l": "The parser reads program text and builds a nested data structure that mirrors how expressions contain other expressions.",
         "b": "Egg has just three atoms: strings, numbers and words. Applications are written like do(...) or if(...). A recursive parser matches the recursive shape of the language, producing a **syntax tree** of value, word and apply nodes.",
-        "e": ">(x, 5) becomes an apply node whose operator is the word > and whose arguments are x and 5."
+        "e": ">(x, 5) becomes an apply node whose operator is the word > and whose arguments are x and 5.",
+        "w": [
+         {
+          "t": "Prettier parses your JavaScript into a syntax tree, throws away the original formatting, and prints the tree back out in a consistent style.",
+          "label": "Prettier code formatter"
+         }
+        ]
        },
        {
         "t": "An evaluator walks the tree to run it",
@@ -666,7 +980,13 @@
         "l": "A tiny language designed for one job can say that job's things more directly than a general language ever could.",
         "b": "This is a **domain-specific language**. Regular expressions are one example. The author imagines another for scripting a robotic dinosaur's behaviors.",
         "q": "Such a language can be more expressive than a general-purpose language because it is designed to describe exactly the things that need to be described in its domain, and nothing else.",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "w": [
+         {
+          "t": "SQL describes which rows to fetch, and regular expressions describe text patterns. Each says in one line what would take many lines in a general language.",
+          "label": "SQL and regular expressions"
+         }
+        ]
        },
        {
         "t": "A whole language in under 150 lines",
@@ -674,7 +994,17 @@
         "k": "join",
         "b": "Parser, evaluator, special forms and prototype scopes together make a real interpreter. It leans heavily on JavaScript underneath, and that shortcut is the point: building on existing layers gets things done.",
         "q": "And when it comes to getting something done, cheating is more effective than doing everything yourself.",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "w": [
+         {
+          "t": "Peter Norvig wrote a working Scheme interpreter in about a hundred lines of Python and explained every piece of it.",
+          "label": "Norvig's lis.py"
+         },
+         {
+          "t": "John McCarthy's paper defined Lisp's eval function in Lisp itself, in less than a page.",
+          "label": "McCarthy's Lisp paper (1960)"
+         }
+        ]
        }
       ]
      },

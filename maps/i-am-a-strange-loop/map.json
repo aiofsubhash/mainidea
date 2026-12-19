@@ -35,21 +35,43 @@
       "t": "We already rank souls in practice",
       "l": "What we eat, swat, protect or mourn shows a hidden ranking of which lives count more.",
       "b": "Nobody worries about which tomato they ate. Many people swat mosquitoes but carry moths outside. Societies accept killing in war and capital punishment, and people say someone with late Alzheimer's is \"all gone\". Hofstadter's own line moved over his life: after reading Roald Dahl's story \"Pig\" he gave up meat, slid back, settled on not eating mammals, and while writing this very chapter became fully vegetarian.",
-      "e": "Most people feel worse beheading a chicken than swatting a fly, without ever spelling out why."
+      "e": "Most people feel worse beheading a chicken than swatting a fly, without ever spelling out why.",
+      "w": [
+       {
+        "t": "After a government-commissioned review of the evidence on sentience, Britain extended the Animal Welfare (Sentience) Act to cover octopuses, crabs and lobsters but not insects. Parliament wrote an explicit ranking of which creatures' feelings count into law.",
+        "label": "UK Animal Welfare (Sentience) Act (2022)"
+       }
+      ]
      },
      {
       "t": "A soul grows slowly and can fade",
       "l": "A fertilized egg has almost no soul; one builds up over years of development and can shrink again with brain decay.",
       "b": "Hofstadter draws a \"souledness\" cone rising from zero at conception toward an adult level. He adds that the scale may not top out at the same value for everyone, though he flags that as dangerous moral ground. A young child's potential and its evolved cuteness still protect it strongly.",
       "q": "a human soul… comes slowly into being over the course of years of development.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "In the rouge test, a researcher secretly marks a child's face and puts the child in front of a mirror. Toddlers typically start touching the mark on themselves only around 18 to 24 months, a sign that a self-model is still assembling itself.",
+        "label": "Mirror rouge test in infants (Amsterdam, 1972)"
+       },
+       {
+        "t": "Ronald Reagan's handwritten letter announcing his Alzheimer's diagnosis described beginning 'the journey that will lead me into the sunset of my life,' a public account of a self expected to fade as the brain declined.",
+        "label": "Reagan's Alzheimer's letter (1994)"
+       }
+      ]
      },
      {
       "t": "The material doesn't decide it",
       "l": "We easily imagine a metal robot with an inner light, so what matters must be pattern, not the stuff it is made of.",
       "b": "Movie robots like C-3PO and R2-D2 feel like someone is home. A platoon of identical marching robots feels empty, and nobody grieves when they are blown up. The difference is not flesh versus metal.",
       "q": "we are easily able to imagine a thinking, feeling entity made of cold, rigid, unfleshlike stuff.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "In this episode a court hearing decides whether the android Data is a person with rights or Starfleet property. Viewers easily side with Data, though he is made of metal and circuits.",
+        "label": "Star Trek TNG, 'The Measure of a Man' (1989)"
+       }
+      ]
      },
      {
       "t": "A special kind of pattern sets the size",
@@ -85,7 +107,13 @@
         "l": "Just as temperature summarizes trillions of molecules, psychology summarizes neurons, and the summary is what makes the world understandable.",
         "b": "**Thinkodynamics** is Hofstadter's word for the large-scale level psychologists study: choices, errors, remindings. **Statistical mentalics** is the averaged behavior of neurons and synapses. The first can be explained by the second but can also bypass it. We are stuck at our size and must talk about wars and smiles, not particles.",
         "q": "Drastic simplification is what allows us to reduce situations to their bare bones, to discover abstract essences, to put our fingers on what matters",
-        "p": "Ch. 2"
+        "p": "Ch. 2",
+        "w": [
+         {
+          "t": "The ideal gas law relates pressure, volume and temperature without tracking a single molecule. Maxwell and Boltzmann later showed it emerges as a statistical summary of countless molecular collisions.",
+          "label": "Ideal gas law and kinetic theory"
+         }
+        ]
        },
        {
         "t": "Mental properties live in vast patterns",
@@ -93,7 +121,13 @@
         "k": "join",
         "b": "The heart analogy says look at architecture; the beer-can critique shows what goes wrong otherwise; thermodynamics shows the higher description is legitimate. Together: brains must be studied as many-level systems.",
         "q": "mental properties of the brain reside not on the level of a single tiny constituent but on the level of vast abstract patterns involving those constituents.",
-        "p": "Ch. 2"
+        "p": "Ch. 2",
+        "w": [
+         {
+          "t": "At college football games, thousands of fans each hold up one colored card, and together they form a giant picture or word. The image belongs to the arrangement, and no single card carries any of it.",
+          "label": "Stadium card stunts"
+         }
+        ]
        }
       ]
      },
@@ -103,14 +137,26 @@
       "b": "\"Because its neighbor didn't fall\" is true but useless. \"Because 641 is prime\" names an abstraction, not a physical force, yet it is the best explanation. The same goes for a neuron that never fires while Hofstadter listens to music: the reason is his taste, not its inputs.",
       "q": "In a word, 641 is the prime mover.",
       "p": "Ch. 3",
-      "e": "Honking at the car ahead in a huge traffic jam is silly; the cause is a ballgame letting out or a blizzard, not that car."
+      "e": "Honking at the car ahead in a huge traffic jam is silly; the cause is a ballgame letting out or a blizzard, not that car.",
+      "w": [
+       {
+        "t": "The Tacoma Narrows Bridge twisted itself apart in a moderate wind. The real explanation was aeroelastic flutter, a property of the bridge's overall shape, and no particular gust or air molecule is to blame.",
+        "label": "Tacoma Narrows Bridge collapse (1940)"
+       }
+      ]
      },
      {
       "t": "The bottom level is responsible but irrelevant",
       "l": "Molecules make everything happen, yet their exact details make no difference to what happens at the level we care about.",
       "b": "If the record needle had dropped a millisecond later, every air molecule's history would differ, but the music reaching young Douglas would be the same. A million coin flips give about half heads whatever the coin's shape or the planet.",
       "q": "although what happens on the lower level is responsible for what happens on the higher level, it is nonetheless irrelevant to the higher level.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "Java's promise of 'write once, run anywhere' meant the same program behaves identically on very different chips. Transistors do all the work, but their specific design makes no difference to what the program does.",
+        "label": "Java virtual machine (1995)"
+       }
+      ]
      },
      {
       "t": "The careenium has two true views",
@@ -129,7 +175,13 @@
         "l": "Speed time up and step back, and the big clumps interact by meaning while the marbles become a gray blur.",
         "b": "From this view one symbol reminds the system of another, and patterns form analogies. The simms still supply the energy, but their details matter no more than air molecules matter to a windmill.",
         "q": "we can visually eavesdrop on the logic of a thinking mind taking place in the patterned dance of the simmballs.",
-        "p": "Ch. 3"
+        "p": "Ch. 3",
+        "w": [
+         {
+          "t": "Each cell in Conway's Game of Life just follows simple on/off rules. Zoom out, though, and 'gliders' travel across the grid, collide and get eaten by other structures, and the natural description is in terms of these objects.",
+          "label": "Conway's Game of Life (1970)"
+         }
+        ]
        },
        {
         "t": "Who shoves whom depends on level",
@@ -203,14 +255,26 @@
        {
         "t": "Euclid shows primes never run out",
         "l": "Multiply all the primes together and add one, and no prime on your list divides the result, so the list cannot be complete.",
-        "b": "No amount of computer searching could guarantee primes go on forever; only reasoning can. Hofstadter compares following this proof to tasting chocolate."
+        "b": "No amount of computer searching could guarantee primes go on forever; only reasoning can. Hofstadter compares following this proof to tasting chocolate.",
+        "w": [
+         {
+          "t": "This volunteer computing project keeps finding ever larger primes, each confirming that the supply never runs out. Its largest find, announced in 2024, has over 41 million digits.",
+          "label": "Great Internet Mersenne Prime Search (GIMPS)"
+         }
+        ]
        },
        {
         "t": "Primes split by sums of squares",
         "l": "Primes one more than a multiple of 4 are sums of two squares, and those three more never are, a hidden link found by pattern-hunting.",
         "b": "Listing primes and looking at gaps reveals multiples of 4 everywhere. The guess is provable, and the two classes balance out exactly in the long run.",
         "q": "This is a glimpse of pure magic, the kind of magic that mathematicians live for.",
-        "p": "Ch. 9"
+        "p": "Ch. 9",
+        "w": [
+         {
+          "t": "Fermat stated this result in a letter to Mersenne dated December 25, which is why it is nicknamed his Christmas theorem. Euler supplied the first published proof about a century later.",
+          "label": "Fermat's Christmas theorem (1640)"
+         }
+        ]
        },
        {
         "t": "Principia tried to mechanize the Credo",
@@ -242,7 +306,13 @@
         "b": "A formula cannot literally contain its own enormous code number. Instead it contains a short recipe for computing it, the way an elephant's DNA fits in a matchbox. The philosopher W. V. O. Quine's linguistic trick shows how.",
         "e": "\"preceded by itself in quote marks yields a full sentence\" preceded by itself in quote marks yields a full sentence. This sentence talks about itself without ever saying \"this\".",
         "q": "The elephant’s DNA has been used to get a description of the entire elephant into the matchbox.",
-        "p": "Ch. 10"
+        "p": "Ch. 10",
+        "w": [
+         {
+          "t": "In his Turing Award lecture, Ken Thompson opened with quines, programs that print out their own source code. He then showed how such self-reference could hide a backdoor in a compiler.",
+          "label": "Ken Thompson, 'Reflections on Trusting Trust' (1984)"
+         }
+        ]
        },
        {
         "t": "The word \"I\" sneaks in",
@@ -251,6 +321,12 @@
         "b": "Coding makes theorems into numbers, prim numbers mirror provability, and the recipe trick lets one formula point at its own code. The result is a statement about numbers that is also a statement about itself.",
         "q": "this informal, almost sloppy-seeming use of the singular first-person pronoun affords us our first glimpse of the profound connection between Gödel’s austere mathematical strange loop and the very human notion of a conscious self.",
         "p": "Ch. 10"
+       }
+      ],
+      "w": [
+       {
+        "t": "ASCII gives every letter and symbol a number, so searching, sorting or spell-checking text becomes arithmetic on numbers inside a computer.",
+        "label": "ASCII character code (1963)"
        }
       ]
      },
@@ -273,7 +349,13 @@
         "l": "Numbers are a medium rich enough to copy any pattern, including the doing of math itself.",
         "b": "Like a TV camera that can point at anything, including its own screen, arithmetic can model any system. Self-reference in PM is no miracle, just a consequence of that richness.",
         "q": "no one before Gödel had realized that one of the domains that mathematics can model is the doing of mathematics itself.",
-        "p": "Ch. 11"
+        "p": "Ch. 11",
+        "w": [
+         {
+          "t": "A compact disc stores an orchestra's sound as a long string of numbers, which a player turns back into music. Numbers turned out rich enough to copy sound, and later photos and films too.",
+          "label": "Compact disc (1982)"
+         }
+        ]
        },
        {
         "t": "Hidden meanings are as real as surface ones",
@@ -303,14 +385,30 @@
         "l": "Any system rich enough to handle numbers can talk about itself, so adding axioms never plugs the hole.",
         "b": "Add KG as a new axiom and Gödel's recipe makes a fresh unprovable formula. The flaw is not carelessness; it is the price of expressive power.",
         "q": "As in judo, your opponent’s power is the source of their vulnerability.",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "w": [
+         {
+          "t": "Gödel and Paul Cohen together showed that the continuum hypothesis can be neither proved nor disproved from the standard axioms of set theory, a powerful system that still leaves the question open.",
+          "label": "Independence of the continuum hypothesis (1940, 1963)"
+         },
+         {
+          "t": "Paris and Harrington found a natural statement about combinatorics that is true but cannot be proved in ordinary Peano arithmetic. It showed that incompleteness goes beyond artificial self-referential formulas.",
+          "label": "Paris-Harrington theorem (1977)"
+         }
+        ]
        },
        {
         "t": "Truth outruns every machine",
         "l": "No machine can reliably sort prim from non-prim numbers, and truth itself can't even be defined inside the system.",
         "b": "The logician Alfred Tarski showed the boundary between true and false formulas has no description in number theory. Hofstadter finds this a beautiful kind of perversity.",
         "q": "Our collective quest for mathematical truth is shown to be a quest for something indescribably subtle and therefore, in a sense, sacred.",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "w": [
+         {
+          "t": "Turing proved that no program can decide, for every program and input, whether it will eventually stop. This is a machine-level version of the same limit.",
+          "label": "Turing's halting problem (1936)"
+         }
+        ]
        },
        {
         "t": "Brains, too, see only the top level",
@@ -337,14 +435,26 @@
         "t": "Feedback invites talk of goals",
         "l": "When a system steers itself toward some state, we naturally say it \"wants\" that state, and the hidden the feedback, the harder that is to resist.",
         "b": "A toilet's float valve \"tries\" to fill the tank. Talking in goals is just efficient shorthand for mechanics, but with subtle feedback it becomes indispensable.",
-        "e": "At San Francisco's Exploratorium, a red dot of light darts away from visitors' hands and seems to tease them, though it is only simple circuitry."
+        "e": "At San Francisco's Exploratorium, a red dot of light darts away from visitors' hands and seems to tease them, though it is only simple circuitry.",
+        "w": [
+         {
+          "t": "Studies of Roomba owners found that many named their robot vacuums and talked about them as if they had wants. The robot was simply steering by bump sensors and heading back to its dock.",
+          "label": "iRobot Roomba (2002)"
+         }
+        ]
        },
        {
         "t": "Video feedback creates new realities",
         "l": "A camera aimed at its own screen produces corridors, spiral galaxies and pulsing patterns that need brand-new names.",
         "b": "Hofstadter spent hours exploring this twice, thirty years apart. Blocking the lens briefly started a self-sustaining throb, a visible memory of his hand's motion. Like the Mandelbrot set, a very simple loop yields unforeseen complexity.",
         "q": "When loops are involved, circular justifications are the name of the game.",
-        "p": "Ch. 5"
+        "p": "Ch. 5",
+        "w": [
+         {
+          "t": "The swirling opening titles of Doctor Who were made by pointing a camera at a monitor showing its own output, a technique the BBC called 'howlaround'.",
+          "label": "Doctor Who title sequence (1963)"
+         }
+        ]
        },
        {
         "t": "A loop can hold a stable whorl",
@@ -352,7 +462,13 @@
         "k": "join",
         "b": "Goal-talk shows loops seem purposeful; video feedback shows they create robust emergent shapes. Put together, a loop can sustain an entity that looks self-driven. This is the main metaphor for the self.",
         "q": "It will not go away because it is forever refreshing itself, feeding on itself, giving rebirth to itself.",
-        "p": "Ch. 5"
+        "p": "Ch. 5",
+        "w": [
+         {
+          "t": "Jimi Hendrix held his guitar near the amplifier so the sound fed back on itself. He coaxed it into sustained, stable tones that seemed to take on a life of their own, famously in his Woodstock 'Star-Spangled Banner'.",
+          "label": "Jimi Hendrix at Woodstock (1969)"
+         }
+        ]
        }
       ]
      },
@@ -369,14 +485,30 @@
         "l": "A mosquito probably has no symbols at all, so its inner life is closer to a thermostat's than to ours.",
         "b": "It needs nothing like \"chair\" or \"dog\" to find blood. Hofstadter notes that people who claim a mosquito might be as conscious as they are still swat one without a thought.",
         "q": "I think you have to judge people’s opinions not by their words, but by their deeds.",
-        "p": "Ch. 6"
+        "p": "Ch. 6",
+        "w": [
+         {
+          "t": "Commercial mosquito traps lure mosquitoes simply by releasing carbon dioxide that mimics breath. The insects fly toward the plume whether or not anyone is there, a fixed reflex rather than a judgment.",
+          "label": "CO2 mosquito traps"
+         }
+        ]
        },
        {
         "t": "Dogs have a rudimentary self",
         "l": "A dog knows \"my tail\" and \"my dish\", a small model of itself in its world.",
         "b": "A dog has many categories (UPS truck, the vet, leash) and some sense of others' moods, but little memory of specific past events and no imagined futures.",
         "q": "a dog has some kind of rudimentary self-model, some kind of sense of itself.",
-        "p": "Ch. 6"
+        "p": "Ch. 6",
+        "w": [
+         {
+          "t": "Alexandra Horowitz found that dogs, which mostly ignore mirrors, spent extra time sniffing their own urine when it had been altered with another scent. This suggests they recognize themselves by smell.",
+          "label": "Horowitz's 'olfactory mirror' study (2017)"
+         },
+         {
+          "t": "Chaser the border collie learned the names of over 1,000 toys, evidence of a sizable stock of categories about objects in her own world.",
+          "label": "Chaser the border collie (2011)"
+         }
+        ]
        },
        {
         "t": "Human concepts nest without limit",
@@ -392,7 +524,19 @@
         "k": "join",
         "b": "Mosquitoes have no symbols to turn inward; dogs turn a few; humans turn an unlimited repertoire on themselves, producing a self-model of great depth and tangle.",
         "q": "the one thing that is always in its environment is… itself.",
-        "p": "Ch. 6"
+        "p": "Ch. 6",
+        "w": [
+         {
+          "t": "Gordon Gallup showed that chimpanzees given time with a mirror would touch marks on their own faces they could only see in the reflection. Their perception had turned onto themselves.",
+          "label": "Gallup's chimpanzee mirror test (1970)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "The duck-rabbit drawing sends the same lines to everyone's eyes, yet the mind locks onto either 'duck' or 'rabbit' and flips between them. Perception is the act of activating one concept.",
+        "label": "Jastrow's duck-rabbit (1899)"
        }
       ]
      },
@@ -402,7 +546,13 @@
       "b": "Labels like \"cute\", \"shy\" or \"funny\" stick. Missed shots tell us our skill; flopped puns change our humor. The psychoanalyst Karen Horney's \"idealized image\" shows the self-symbol is partly distorted. It also reaches forward (an \"episodic projectory\" of hopes and fears) and sideways (an \"episodic subjunctory\" of what-ifs).",
       "q": "I am building up my sense of who I am in others’ eyes.",
       "p": "Ch. 13",
-      "e": "At six, Douglas stood up in class and announced \"I can smile just like Hopalong Cassidy!\", then saw how it landed."
+      "e": "At six, Douglas stood up in class and announced \"I can smile just like Hopalong Cassidy!\", then saw how it landed.",
+      "w": [
+       {
+        "t": "Sociologist Charles Horton Cooley called this the 'looking-glass self': we form our self-image from how we imagine others see and judge us.",
+        "label": "Cooley's looking-glass self (1902)"
+       }
+      ]
      },
      {
       "t": "The marble that isn't there",
@@ -458,7 +608,13 @@
         "l": "Stanley, the robot that crossed the Nevada desert, has feedback but no memories, hopes or what-ifs about its own life.",
         "b": "An Intel executive said \"Stanley thinks\". Hofstadter calls that hype: its achievement resembles an ant following a scent trail. It would need to wonder whether a rival car would cut it off, and later feel relief.",
         "q": "Stanley’s feedback loop is not strange enough, not anywhere close.",
-        "p": "Ch. 13"
+        "p": "Ch. 13",
+        "w": [
+         {
+          "t": "Waymo's robotaxis drive paying passengers around Phoenix using constant sensor feedback. They have no memories of their own past or hopes about their future.",
+          "label": "Waymo One robotaxi service (2018)"
+         }
+        ]
        },
        {
         "t": "Selfhood needs a leap into symbols",
@@ -541,7 +697,13 @@
         "l": "We grow like little planets by absorbing others' habits, phrases, tunes and ideas until they become our core.",
         "b": "Hofstadter finds his sister's expressions on his own face and his favorite composers in his own piano pieces. Fictional people like Holden Caulfield shaped him as much as real ones.",
         "q": "We are all curious collages, weird little planetoids that grow by accreting other people’s habits and ideas",
-        "p": "Ch. 17"
+        "p": "Ch. 17",
+        "w": [
+         {
+          "t": "The young Bob Dylan absorbed Woody Guthrie's songs, voice and manner so thoroughly that they became the base of his own early style.",
+          "label": "Bob Dylan and Woody Guthrie (early 1960s)"
+         }
+        ]
        },
        {
         "t": "Chemistry decides how well another fits",
@@ -556,7 +718,13 @@
         "k": "join",
         "b": "Universality lets us host others, collage-building fills us with them, and chemistry decides how deeply. The result: a beloved's memories, in coarse copies, can be triggered in you. Hofstadter asks: what is the difference between real memories and borrowed ones? Very little.",
         "q": "It is clear from what you say that Carol will be thinking with your brain for quite some time to come.",
-        "p": "Ch. 17"
+        "p": "Ch. 17",
+        "w": [
+         {
+          "t": "WWJD bracelets reminded wearers to ask 'What would Jesus do?', deliberately running another being's outlook inside their own head to guide a choice.",
+          "label": "WWJD bracelets (1990s)"
+         }
+        ]
        }
       ]
      },
@@ -565,14 +733,30 @@
       "l": "Telepresence, novels and even a hammerhead shark show a self isn't pinned to a single spot.",
       "b": "Talking a friend through a typesetting fix by phone, Hofstadter felt he was at the Stanford terminal, not in Indiana. Reading Jane Austen puts you in a carriage. When his sister described eating their favorite falafel, he shared her pleasure.",
       "q": "We are simultaneously here and there all the time, even in our everyday lives.",
-      "p": "Ch. 18"
+      "p": "Ch. 18",
+      "w": [
+       {
+        "t": "Surgeons in New York removed the gallbladder of a patient in Strasbourg using remote-controlled robotic arms across the Atlantic. Their hands were in one city and their actions in another.",
+        "label": "Lindbergh Operation (2001)"
+       }
+      ]
      },
      {
       "t": "Copies show identity is blurry",
       "l": "In teleporter thought experiments that make copies, the question \"which one is me?\" has no sharp answer.",
       "b": "The philosopher Derek Parfit imagines a Teletransporter that destroys you on Earth and rebuilds you on Mars, then a version that leaves the original. He rejects the **Cartesian Ego**, an indivisible unit of self, in favor of degrees of psychological continuity. Slowly swapping Parfit's traits for Napoleon's leaves no instant when one becomes the other. Hofstadter's own answer: both copies are him, and \"I\" is a convention like the name of a train that splits and rejoins.",
       "q": "In extreme circumstances such as Episode II, the question “Which one of them am I?” has no valid answer.",
-      "p": "Ch. 21"
+      "p": "Ch. 21",
+      "w": [
+       {
+        "t": "In this episode a transporter accident created a second Will Riker who lived on separately for years. Neither one could be called the 'real' Riker.",
+        "label": "Star Trek TNG, 'Second Chances' (1993)"
+       },
+       {
+        "t": "Philosopher Derek Parfit used a teletransporter that leaves the original behind to argue that personal identity is not what matters.",
+        "label": "Derek Parfit, Reasons and Persons (1984)"
+       }
+      ]
      },
      {
       "t": "A soul outlives its body as a fading corona",
@@ -587,7 +771,13 @@
         "l": "Photos, scores, notebooks and videos hold small fragments of a person that come alive again in other brains.",
         "b": "When his grieving mother called his father's photo meaningless, Hofstadter pointed to Chopin's scores: flat marks that let millions feel what Chopin felt. He filled notebooks with Carol's sayings for the same reason.",
         "q": "The marks on those sheets of paper are no less than soul-shards",
-        "p": "Ch. 1"
+        "p": "Ch. 1",
+        "w": [
+         {
+          "t": "Anne Frank's diary, published by her father after her death, has let millions of readers carry a small living version of her voice and outlook.",
+          "label": "The Diary of Anne Frank (1947)"
+         }
+        ]
        },
        {
         "t": "The copy is coarse-grained",
@@ -626,7 +816,13 @@
       "l": "No single note carries music's emotion, so no primordial \"raw sensation\" needs to underlie experience either.",
       "b": "The skeptic wants **qualia**, basic felt sensations like seeing purple, as the building blocks. Hofstadter replies that even purple feels \"velvety\" because of memories. The philosopher Daniel Dennett's line sums it up: \"It ain't the meat, it's the motion.\"",
       "q": "What matters, therefore, is the pattern of organization, not the nature of the constituents.",
-      "p": "Ch. 20"
+      "p": "Ch. 20",
+      "w": [
+       {
+        "t": "'Happy Birthday' is instantly recognizable whether sung high or low, because transposing changes every single note but keeps the pattern of intervals.",
+        "label": "Recognizing a transposed melody"
+       }
+      ]
      },
      {
       "t": "Zombies make no sense",
@@ -655,7 +851,19 @@
         "k": "join",
         "b": "With no magic essence and only shades of feeling, the line between mosquito, turkey, dog, fetus and future thinking machine is something we must judge, not discover.",
         "q": "Semantics is not always just pedantic quibbling.",
-        "p": "Ch. 22"
+        "p": "Ch. 22",
+        "w": [
+         {
+          "t": "Google engineer Blake Lemoine claimed the chatbot LaMDA was sentient and deserved consideration as a person. Google disagreed and fired him, turning 'who or which' into a public dispute.",
+          "label": "Blake Lemoine and LaMDA (2022)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "David Chalmers built his case for an extra ingredient on the conceivability of a physically identical zombie twin. It is the best-known version of the view this idea rejects.",
+        "label": "David Chalmers, The Conscious Mind (1996)"
        }
       ]
      },
@@ -664,14 +872,26 @@
       "l": "The idea that your red might secretly be my blue only works by cutting experience off from physics, and it collapses when stretched.",
       "b": "Apply it to all of France, or to piano notes (very low notes shake your body, high ones don't), or to politics, or to baseball versus wrapping presents, and it sounds plainly silly. It also assumes we are sealed islands, like the Cartesian Ego.",
       "q": "The inverted-spectrum fairy tale is a feeble mixture of bravado and timidity.",
-      "p": "Ch. 23"
+      "p": "Ch. 23",
+      "w": [
+       {
+        "t": "People split over whether a photo showed a blue-and-black or white-and-gold dress. Researchers traced the difference to how brains assume the lighting, so the color disagreement had a physical explanation.",
+        "label": "'The dress' viral photo (2015)"
+       }
+      ]
      },
      {
       "t": "Our will is real but not free",
       "l": "Desires genuinely cause our actions, but they are votes inside the brain, steered through a maze set by the world.",
       "b": "Wanting another helping of noodles loses to wanting to stay slim when the second side has more votes. Hofstadter sees no room for, or sense in, \"free\" will; here he openly differs from Dennett.",
       "q": "Our will, quite the opposite of being free, is steady and stable, like an inner gyroscope",
-      "p": "Ch. 23"
+      "p": "Ch. 23",
+      "w": [
+       {
+        "t": "Benjamin Libet found that brain activity preparing a movement began before people reported deciding to move. It is a famous hint that decisions arise from processes we don't consciously steer.",
+        "label": "Libet's readiness potential experiment (1983)"
+       }
+      ]
      },
      {
       "t": "Perception twisting back is enough",

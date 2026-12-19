@@ -32,7 +32,13 @@
       "b": "The Edwin Smith papyrus, copied around 1700 BCE from a text about a thousand years older, coolly describes 48 injuries from the head down. Each case ends in one of three verdicts: I will treat it, I will try, or I will not treat it. It holds the first written word for brain, compares the exposed brain surface to the ripples on molten copper, and notes that the side of an injury relates to the side of the symptom.\n\nYet Egypt, like Mesopotamia, India and many other cultures, put thought and feeling in the heart. The translator Breasted overread the papyrus and credited it to the famous physician Imhotep, with no evidence at all.",
       "q": "Dead Pharaohs were prepared for their next life with everything but a brain.",
       "p": 7,
-      "e": "Embalmers pulled the brain out through the nose with an iron bar, but wrapped the heart carefully and kept it with the body."
+      "e": "Embalmers pulled the brain out through the nose with an iron bar, but wrapped the heart carefully and kept it with the body.",
+      "w": [
+       {
+        "t": "In the Egyptian Book of the Dead, the dead person's heart is weighed against the feather of Ma'at to judge their life. The heart stood for the whole moral and thinking self, and the brain plays no part in the scene.",
+        "label": "Weighing of the Heart, Book of the Dead"
+       }
+      ]
      },
      {
       "t": "Greek science began by leaving the gods out",
@@ -55,7 +61,13 @@
         "l": "A Hippocratic lecture mocked the idea that seizures come from the gods and said the brain is the organ of all thought and feeling.",
         "b": "The Hippocratic doctors of Cos did not dissect and knew little anatomy, but they rejected supernatural causes and wrote careful case histories. Their essay On the Sacred Disease blamed epilepsy on cold phlegm from the brain chilling the blood: excellent observation wrapped in made-up physiology.\n\nAside: the famous Hippocratic oath has nothing to do with them. It forbids surgery, suicide and abortion, none of which Greek doctors rejected, and probably came from a later sect.",
         "q": "It is specially the organ which enables us to think, see, and hear, and to distinguish the ugly and the beautiful, the bad and the good, pleasant and unpleasant",
-        "p": 13
+        "p": 13,
+        "w": [
+         {
+          "t": "At the Montreal Neurological Institute, Wilder Penfield treated epilepsy by surgically removing the patch of cortex where seizures started. He stimulated the exposed brain of awake patients to find that patch, which treats epilepsy as a fault in a specific piece of brain tissue.",
+          "label": "Penfield's Montreal procedure (1930s to 1950s)"
+         }
+        ]
        },
        {
         "t": "Clinic knew what, anatomy would learn how",
@@ -122,7 +134,13 @@
        {
         "t": "Alexandria cut open human bodies",
         "l": "Around 270 BCE, under absolute Greek kings, Herophilus and Erasistratus dissected human corpses and even living condemned prisoners.",
-        "b": "The Museum was a state-funded research institute with over 100 paid scholars. Greeks had always dreaded cutting up the dead. Alexandria differed because its rulers wanted scientific glory and answered to no one, Egypt had a long tradition of opening bodies for embalming, and Aristotle had taught that a corpse feels nothing.\n\nThey gave the first accurate descriptions of the human brain and its cavities. Systematic human vivisection for research never happened again until German and Japanese doctors did it in World War II."
+        "b": "The Museum was a state-funded research institute with over 100 paid scholars. Greeks had always dreaded cutting up the dead. Alexandria differed because its rulers wanted scientific glory and answered to no one, Egypt had a long tradition of opening bodies for embalming, and Aristotle had taught that a corpse feels nothing.\n\nThey gave the first accurate descriptions of the human brain and its cavities. Systematic human vivisection for research never happened again until German and Japanese doctors did it in World War II.",
+        "w": [
+         {
+          "t": "The US National Library of Medicine's Visible Human Project built its male dataset from the body of an executed Texas prisoner. The body was frozen and sliced into thin sections, an echo of anatomists relying on condemned people.",
+          "label": "Visible Human Project (1994)"
+         }
+        ]
        },
        {
         "t": "A joke about donkeys froze the cortex",
@@ -134,7 +152,13 @@
         "l": "Galen used gladiators' injuries and animal experiments to separate sensory from motor nerves and to show the brain, not the heart, runs the body.",
         "b": "His best-known demonstration: cutting the recurrent laryngeal nerve of a pig silences its squeal. He placed the soul in solid brain tissue, because damage reaching the cavities did not always kill. His detailed anatomy fits the ox much better than the human, a fact not noticed until recently. After his death in 199 CE, Greek science died too.",
         "q": "People preferred to believe than to discuss, critical faculty gave way to dogma",
-        "p": 29
+        "p": 29,
+        "w": [
+         {
+          "t": "Charles Bell and François Magendie showed that the back roots of spinal nerves carry sensation and the front roots carry movement. This sharpened Galen's split between sensory and motor nerves using animal experiments.",
+          "label": "Bell-Magendie law (1811 to 1822)"
+         }
+        ]
        },
        {
         "t": "The ancient peak, then a long silence",
@@ -150,7 +174,13 @@
       "b": "This was the cell doctrine. The front chamber held common sense, which merges the senses, plus imagination. The middle held reasoning and judgment. The back held memory. Later versions had ideas flow front to back like food being digested.\n\nIt came from mixing Galen's description of the cavities with Christian worry about an immaterial soul. Church fathers such as Nemesius thought brain tissue too earthy to touch the soul, so they put the mind's faculties in the empty spaces. Three cells may also have echoed the Trinity, and the hard back of the brain seemed a safe vault for memories.",
       "q": "First, we gather ideas into the cellular phantisca, in the second cell, we think them over, in the third, we lay down our thought, that is, we commit to memory.",
       "p": 35,
-      "e": "A Renaissance professor noted that people rub the back of the head when trying to remember, and took it as proof that memory lives in the rear chamber."
+      "e": "A Renaissance professor noted that people rub the back of the head when trying to remember, and took it as proof that memory lives in the rear chamber.",
+      "w": [
+       {
+        "t": "Gregor Reisch's encyclopedia Margarita Philosophica includes a famous woodcut of a head with three linked chambers. It labels common sense and imagination at the front, reasoning in the middle and memory at the back.",
+        "label": "Margarita Philosophica (1503)"
+       }
+      ]
      },
      {
       "t": "The brain won, then doctrine froze it",
@@ -183,14 +213,30 @@
        {
         "t": "Wax casts revealed the real cavities",
         "l": "Leonardo poured melted wax into the brain's cavities, a sculptor's trick, and for the first time saw their true shape.",
-        "b": "Nobody used the method again until Ruysch in the 1700s. His cast still mixed species: the blood-vessel net at the base belongs to the ox, the cavities look human. Finding that some nerves entered the middle of the brain, he moved common sense to the middle cavity, and over time he quietly gave up assigning functions to the cavities at all."
+        "b": "Nobody used the method again until Ruysch in the 1700s. His cast still mixed species: the blood-vessel net at the base belongs to the ox, the cavities look human. Finding that some nerves entered the middle of the brain, he moved common sense to the middle cavity, and over time he quietly gave up assigning functions to the cavities at all.",
+        "w": [
+         {
+          "t": "Gunther von Hagens's plastination replaces body fluids with polymers, so real organs and vessel networks can be displayed in their true shapes. It became famous through the Body Worlds exhibitions.",
+          "label": "Plastination and Body Worlds"
+         }
+        ]
        },
        {
         "t": "Pictures beat words in anatomy",
         "l": "Leonardo invented ways to show hidden structure, such as transparent overlays, cross sections and exploded views, and his cranial nerve drawings went beyond Galen.",
         "b": "No anatomical drawing matched their clarity for centuries. He was also unusual for constantly counting and measuring, for example counting the rings of the windpipe.",
         "q": "I advise you not to trouble with words unless you are speaking to a blind man.",
-        "p": 105
+        "p": 105,
+        "w": [
+         {
+          "t": "Frank Netter's painted anatomy plates use cutaways and layered views to show hidden structures. His atlas became a standard tool that medical students learn from alongside written texts.",
+          "label": "Netter's Atlas of Human Anatomy (1989)"
+         },
+         {
+          "t": "The first edition of Gray's Anatomy owed much of its success to Henry Vandyke Carter's clear, labeled drawings.",
+          "label": "Gray's Anatomy (1858)"
+         }
+        ]
        },
        {
         "t": "He dropped the heart as life's source",
@@ -202,7 +248,17 @@
        {
         "t": "He refused an upside-down image",
         "l": "Leonardo first compared the eye to a pinhole camera but could not accept that the image lands inverted, so he designed optics to flip it back.",
-        "b": "He drew about eight schemes in which the image is inverted twice inside the eye. The irony is sharp: a man who read his own mirror writing with ease thought the brain could not handle a reversed picture. A century later Kepler accepted the inverted image and left what happens after the retina to philosophers."
+        "b": "He drew about eight schemes in which the image is inverted twice inside the eye. The irony is sharp: a man who read his own mirror writing with ease thought the brain could not handle a reversed picture. A century later Kepler accepted the inverted image and left what happens after the retina to philosophers.",
+        "w": [
+         {
+          "t": "Johannes Kepler worked out that the eye's lens casts an inverted image on the retina. He left the brain to sort out the inversion, which is the conclusion Leonardo resisted.",
+          "label": "Kepler's theory of the retinal image (1604)"
+         },
+         {
+          "t": "George Stratton wore goggles that turned the world upside down for days and gradually adapted to them. The experiment suggests that what the brain does with the image matters more than which way up it lands.",
+          "label": "Stratton's inverting goggles (1896)"
+         }
+        ]
        },
        {
         "t": "His notebooks stayed hidden for centuries",
@@ -222,7 +278,13 @@
       "l": "In 1543 Vesalius dissected with his own hands, rebuilt anatomy from observation, and mocked the idea that mental faculties live in the brain's cavities.",
       "b": "His Fabrica is often paired with Copernicus as a start of the scientific revolution. His main argument against the cell doctrine: animals have cavities like ours yet were denied a reasoning soul.\n\nStill, tradition showed through. He drew the cavities in loving detail and the cortex roughly, and thought the folds only helped blood vessels feed deeper tissue.",
       "q": "Such are the inventions of those who never look into our maker's ingenuity in the building of the human body.",
-      "p": 38
+      "p": 38,
+      "w": [
+       {
+        "t": "William Harvey's De Motu Cordis showed by measurement and experiment that blood circulates, pumped by the heart. It overturned Galen's view that blood is constantly made in the liver and used up.",
+        "label": "Harvey's De Motu Cordis (1628)"
+       }
+      ]
      },
      {
       "t": "Authority falls one drawing at a time",
@@ -250,7 +312,13 @@
        {
         "t": "Haller declared the cortex insensitive",
         "l": "In the 1700s Haller poked, cut and burned the cortex of animals, got no pain response, and concluded it was inert and the same everywhere.",
-        "b": "Deeper structures made animals cry out or convulse, so Haller called them sensible and the cortex not. His student Zinn sliced a dog's cortex to pieces without a sign of pain. Haller's huge prestige and many students buried the few people who thought otherwise, and his view lasted well into the 1800s."
+        "b": "Deeper structures made animals cry out or convulse, so Haller called them sensible and the cortex not. His student Zinn sliced a dog's cortex to pieces without a sign of pain. Haller's huge prestige and many students buried the few people who thought otherwise, and his view lasted well into the 1800s.",
+        "w": [
+         {
+          "t": "Brain tissue has no pain receptors. Surgeons therefore operate on the cortex of awake patients, sometimes while they talk or play music, after numbing only the scalp. Haller was right about the missing pain but wrong to conclude the tissue was inert.",
+          "label": "Awake craniotomy"
+         }
+        ]
        },
        {
         "t": "Anatomists drew carefully only what mattered",
@@ -275,7 +343,17 @@
      {
       "t": "Gall had the right idea with the wrong evidence",
       "l": "Around 1800 Gall proposed that the cortex is a set of organs for separate mental faculties, then tried to read their size from bumps on the skull.",
-      "b": "Before phrenology Gall made real anatomical discoveries, such as that grey matter is working nerve tissue and that the brain folds to save space. His system listed about 35 faculties, all of them higher ones like color sense (meaning a talent for painting) and none sensory or motor. His data were skulls of lunatics, criminals and eminent men.\n\nPhrenology was hugely popular with writers like Balzac and George Eliot, banned from public lectures in Austria, and put on the Catholic Index. His lasting legacy: the mind divides into functions, those functions sit in distinct places, and the cortex is central."
+      "b": "Before phrenology Gall made real anatomical discoveries, such as that grey matter is working nerve tissue and that the brain folds to save space. His system listed about 35 faculties, all of them higher ones like color sense (meaning a talent for painting) and none sensory or motor. His data were skulls of lunatics, criminals and eminent men.\n\nPhrenology was hugely popular with writers like Balzac and George Eliot, banned from public lectures in Austria, and put on the Catholic Index. His lasting legacy: the mind divides into functions, those functions sit in distinct places, and the cortex is central.",
+      "w": [
+       {
+        "t": "Researchers at Oxford used MRI scans from thousands of people to test whether skull shape predicts traits the way phrenologists claimed. They found no meaningful link.",
+        "label": "Oxford MRI test of phrenology (2018)"
+       },
+       {
+        "t": "Lorenzo and Orson Fowler turned skull reading into a popular business in the United States, selling readings and porcelain phrenology heads marked with faculties.",
+        "label": "Fowler brothers' phrenology"
+       }
+      ]
      },
      {
       "t": "Flourens's attack still crowned the cortex",
@@ -291,7 +369,17 @@
         "l": "In 1861 Broca showed a man who could only say the syllable tan had damage in the left frontal lobe.",
         "b": "Localization was hotly debated in Paris; one professor even offered a cash prize for a patient with frontal damage but intact speech. Broca displayed Tan's brain the day after he died and followed with more cases. This was the first generally accepted link between a mental function and a brain place, and was hailed as Gall's vindication.",
         "q": "the starting point for every discovery in cerebral physiology in our century.",
-        "p": 57
+        "p": 57,
+        "w": [
+         {
+          "t": "Nina Dronkers and colleagues ran MRI scans on Tan's preserved brain. They found the damage reached deeper than the surface area Broca described.",
+          "label": "MRI of Broca's preserved brains (2007)"
+         },
+         {
+          "t": "After a gunshot wound to the left side of her brain, US Representative Gabrielle Giffords developed aphasia and had to relearn speech.",
+          "label": "Gabrielle Giffords (2011)"
+         }
+        ]
        },
        {
         "t": "Evolution demanded specialized parts",
@@ -303,7 +391,13 @@
        {
         "t": "Electric current moved a dog's paw",
         "l": "In 1870 Fritsch and Hitzig stimulated a dog's cortex with weak current and got specific movements from specific spots.",
-        "b": "This was the first direct proof that the cortex has motor functions, not just higher ones. It confirmed Jackson and set off a race to find sensory areas in the cortex as well."
+        "b": "This was the first direct proof that the cortex has motor functions, not just higher ones. It confirmed Jackson and set off a race to find sensory areas in the cortex as well.",
+        "w": [
+         {
+          "t": "Deep brain stimulation sends steady current through implanted electrodes to calm tremor in Parkinson's disease. It is the same principle of electricity acting on specific brain sites, turned into therapy.",
+          "label": "Deep brain stimulation for Parkinson's (FDA approved 2002)"
+         }
+        ]
        },
        {
         "t": "The cortex became a mosaic",
@@ -345,7 +439,13 @@
        {
         "t": "Munk named psychic blindness",
         "l": "Munk described dogs that could avoid obstacles but no longer recognized food, threats or their master, and called it psychic blindness.",
-        "b": "Nobody replicated it, but the term caught on because it fitted the associationist psychology of the time. William James spread it, Lissauer used it for the first human case, and Freud renamed it visual agnosia. Munk also described total cortical blindness after full occipital removal, and saw that one-sided damage in monkeys blinds half of each eye's field. He called Ferrier's work worthless."
+        "b": "Nobody replicated it, but the term caught on because it fitted the associationist psychology of the time. William James spread it, Lissauer used it for the first human case, and Freud renamed it visual agnosia. Munk also described total cortical blindness after full occipital removal, and saw that one-sided damage in monkeys blinds half of each eye's field. He called Ferrier's work worthless.",
+        "w": [
+         {
+          "t": "Oliver Sacks described Dr P., a musician who could see details but failed to recognize faces and objects, at one point reaching for his wife's head as if it were his hat.",
+          "label": "The Man Who Mistook His Wife for a Hat (1985)"
+         }
+        ]
        },
        {
         "t": "Schäfer removed the whole occipital lobe",
@@ -371,7 +471,13 @@
       "l": "Recording from single neurons showed that cells in visual cortex fire for edges and lines at particular angles.",
       "b": "Adolf Beck recorded visual brain responses in 1890 and was flooded with priority claims. Adrian then recorded single nerve cells, Hartline introduced the receptive field (the patch of space a cell responds to), and Kuffler found retinal cells tuned to a center against a surround.\n\nIn 1959 Hubel and Wiesel, after a month of failure with spots of light, noticed a cat cortex cell firing like a machine gun at the shadow of a glass slide's edge. They went on to find columns of cells sharing preferences and won a Nobel prize in 1981. A Freiburg group had recorded the same cells for years but missed orientation because their elaborate apparatus could not rotate the stimulus.",
       "q": "That was what the cell wanted, and it wanted it, moreover, in just one narrow range of orientations.",
-      "p": 82
+      "p": 82,
+      "w": [
+       {
+        "t": "When the AlexNet image-recognition network was trained, the filters in its first layer came to respond to oriented edges and color blobs. These look much like the edge-tuned cells found in visual cortex.",
+        "label": "AlexNet first-layer filters (2012)"
+       }
+      ]
      },
      {
       "t": "Seeing spreads far beyond striate cortex",
@@ -403,20 +509,42 @@
          {
           "t": "The syndrome split into vision and emotion",
           "l": "Later lesion work showed the visual part comes from inferior temporal cortex and the tameness and sexual changes from the amygdala.",
-          "b": "Lashley's students Blum and Chow, with Pribram, made bigger lesions and got the visual learning deficit. Chow and then Pribram and Mishkin narrowed it to the inferior temporal (IT) cortex, while Pribram and Bagshaw tied the emotional symptoms to the amygdala.\n\nIn 1966 Mishkin showed IT depends on striate input by cutting the connection with a clever three-part lesion across both hemispheres. Later work split IT into a back part for perception (TEO) and a front part for memory (TE), with the perirhinal cortex as a gateway to the hippocampus."
+          "b": "Lashley's students Blum and Chow, with Pribram, made bigger lesions and got the visual learning deficit. Chow and then Pribram and Mishkin narrowed it to the inferior temporal (IT) cortex, while Pribram and Bagshaw tied the emotional symptoms to the amygdala.\n\nIn 1966 Mishkin showed IT depends on striate input by cutting the connection with a clever three-part lesion across both hemispheres. Later work split IT into a back part for perception (TEO) and a front part for memory (TE), with the perirhinal cortex as a gateway to the hippocampus.",
+          "w": [
+           {
+            "t": "Patient S.M. has damage to both amygdalae from Urbach-Wiethe disease. Researchers report she shows almost no fear, even when handling snakes, while her vision and recognition are normal.",
+            "label": "Patient S.M."
+           }
+          ]
          },
          {
           "t": "Gross found cells tuned to hands and faces",
           "l": "Recording in IT cortex, Gross and colleagues found a neuron that fired best for the shape of a monkey's hand.",
           "b": "At MIT Teuber funded him and introduced him to George Gerstein, who insisted the cortex dissolves in anesthesia. Early tries with crude stimuli found little. At Harvard, after failing to drive one cell with light, someone waved a hand at the screen and it fired hard. Twelve hours of paper cutouts later, the best stimulus was the shadow of a monkey's hand. The ideas of grandmother cells (Lettvin) and gnostic units for faces (Konorski) were in the air.\n\nNo one tried to confirm the findings for over a decade, though they appeared in Science from a major university. Face cells became a hot field only after 1981.",
           "q": "we did not have the nerve to include this hand cell until Teuber urged us to do so.",
-          "p": 199
+          "p": 199,
+          "w": [
+           {
+            "t": "Rodrigo Quian Quiroga and colleagues recorded from the temporal lobes of epilepsy patients and found single neurons that fired for many different pictures of one person, such as Jennifer Aniston.",
+            "label": "The \"Jennifer Aniston neuron\" (2005)"
+           },
+           {
+            "t": "Nancy Kanwisher's team used fMRI to find a region in the human fusiform gyrus that responds much more to faces than to other objects.",
+            "label": "Fusiform face area (1997)"
+           }
+          ]
          },
          {
           "t": "A pathway for what things are",
           "l": "The lower temporal lobe turned out to be the brain's object recognizer, fed by striate cortex and linked to memory.",
           "k": "join",
-          "b": "The lesion syndrome showed recognition can be lost while seeing remains, fractionation pinned it to IT cortex, and single cells showed what IT represents: whole complex objects rather than edges."
+          "b": "The lesion syndrome showed recognition can be lost while seeing remains, fractionation pinned it to IT cortex, and single cells showed what IT represents: whole complex objects rather than edges.",
+          "w": [
+           {
+            "t": "Oliver Sacks wrote that he had lifelong face blindness (prosopagnosia) and often could not recognize people he knew well, despite normal eyesight.",
+            "label": "Oliver Sacks's prosopagnosia"
+           }
+          ]
          }
         ]
        },
@@ -438,20 +566,38 @@
           "t": "A pathway for where and how",
           "l": "Posterior parietal cortex is a visual area for locating things and guiding the hands and eyes toward them.",
           "k": "join",
-          "b": "Human war wounds showed the spatial deficit, monkey lesions slowly confirmed it, and recording settled that these cells are truly visual."
+          "b": "Human war wounds showed the spatial deficit, monkey lesions slowly confirmed it, and recording settled that these cells are truly visual.",
+          "w": [
+           {
+            "t": "Patient D.F. had damage to her object-recognition areas and could not say how a slot was tilted. Yet she could smoothly post a card through it, showing that vision for action works separately from vision for recognition.",
+            "label": "Milner and Goodale's patient D.F. (1991)"
+           }
+          ]
          }
         ]
        },
        {
         "t": "Two streams, held loosely",
         "l": "In 1982 Ungerleider and Mishkin grouped the visual areas into a lower stream for what things are and an upper stream for where they are.",
-        "b": "The ventral stream runs from striate cortex to inferior temporal cortex for objects; the dorsal stream runs to posterior parietal cortex for space. Its roots were the two lost 19th-century observations, confirmed in Mishkin's lab, and an earlier what-versus-where idea from Schneider and Trevarthen.\n\nGross warns against caricature:\n- the streams talk to each other all along their length\n- each has sub-streams, such as one for motion\n- processing is parallel as well as step by step\n- both continue into the frontal lobe and into separate memory routes\n- the dorsal stream also guides action, not just space"
+        "b": "The ventral stream runs from striate cortex to inferior temporal cortex for objects; the dorsal stream runs to posterior parietal cortex for space. Its roots were the two lost 19th-century observations, confirmed in Mishkin's lab, and an earlier what-versus-where idea from Schneider and Trevarthen.\n\nGross warns against caricature:\n- the streams talk to each other all along their length\n- each has sub-streams, such as one for motion\n- processing is parallel as well as step by step\n- both continue into the frontal lobe and into separate memory routes\n- the dorsal stream also guides action, not just space",
+        "w": [
+         {
+          "t": "David Milner and Melvyn Goodale reinterpreted the upper stream as being for guiding action (\"how\") rather than locating things (\"where\"). This shows the two-stream scheme kept being revised.",
+          "label": "Goodale and Milner's perception and action model (1992)"
+         }
+        ]
        },
        {
         "t": "Vision is a division of labor across the cortex",
         "l": "Seeing is not done in one place but by dozens of mapped areas organized into interacting streams for objects and for space.",
         "k": "join",
         "b": "The striate-only dogma fell once maps, lesions and single cells were combined. Temporal and parietal findings, both once lost, became the two halves of a single scheme."
+       }
+      ],
+      "w": [
+       {
+        "t": "Lawrence Weiskrantz studied patients with striate cortex damage who said they saw nothing in part of their visual field. When made to guess, they could still point to or discriminate objects there, so other pathways carry visual information.",
+        "label": "Blindsight studies (1970s)"
        }
       ]
      },
@@ -487,12 +633,24 @@
        {
         "t": "Little brains linked by fibers",
         "l": "Taking Malpighi's cortical globules as real, he called them little brains, independent units wired together by fibers, much like the later neuron doctrine.",
-        "b": "Each unit sent a fiber down through the white matter and nerves to some part of the body, and their combined activity produced sensation, thought and movement. Ironically the globules he built on were probably microscope artifacts."
+        "b": "Each unit sent a fiber down through the white matter and nerves to some part of the body, and their combined activity produced sensation, thought and movement. Ironically the globules he built on were probably microscope artifacts.",
+        "w": [
+         {
+          "t": "Santiago Ramón y Cajal argued that the nervous system is made of separate cells connected at contacts. He shared the Nobel Prize with Camillo Golgi, who still defended a continuous network.",
+          "label": "Neuron doctrine, Nobel Prize (1906)"
+         }
+        ]
        },
        {
         "t": "A body map and a master gland",
         "l": "He placed control of the feet at the top of the cortex, trunk in the middle and face at the bottom, and saw the pituitary as pouring the brain's influence into the blood.",
-        "b": "No one else suggested a body map in motor cortex until 1870, nor a pituitary role like this until the 20th century. He also described cerebrospinal fluid circulation, linked the midbrain colliculi to vision, said the corpus callosum lets the hemispheres communicate, and proposed that the striatum takes over movements once they become habits."
+        "b": "No one else suggested a body map in motor cortex until 1870, nor a pituitary role like this until the 20th century. He also described cerebrospinal fluid circulation, linked the midbrain colliculi to vision, said the corpus callosum lets the hemispheres communicate, and proposed that the striatum takes over movements once they become habits.",
+        "w": [
+         {
+          "t": "By stimulating the cortex of patients during surgery, Penfield mapped the body onto the motor and sensory strips. Legs and feet sit near the top, the trunk in the middle and the face lower down, matching the order Swedenborg guessed.",
+          "label": "Penfield's homunculus (1950)"
+         }
+        ]
        },
        {
         "t": "All of it came from reading",
@@ -528,7 +686,13 @@
        {
         "t": "Caton's brain currents seemed irrelevant",
         "l": "Richard Caton recorded electrical activity from animal brains in 1875, but English physiologists dismissed his weak currents as unimportant.",
-        "b": "When Beck published similar findings fifteen years later, their importance was recognized at once."
+        "b": "When Beck published similar findings fifteen years later, their importance was recognized at once.",
+        "w": [
+         {
+          "t": "Hans Berger published human brain wave recordings in 1929 and was largely doubted until Edgar Adrian confirmed the rhythms in 1934. After that the EEG became a standard tool.",
+          "label": "Berger's human EEG (1929)"
+         }
+        ]
        },
        {
         "t": "Strange monkeys lost in a louder fight",
@@ -541,7 +705,13 @@
         "t": "Neglect follows theory, not obscurity",
         "l": "What buried these findings was rarely a minor journal; it was that the reigning view had no place for them.",
         "k": "join",
-        "b": "Cortex was supposed to be non-sensory and non-motor, so motor and visual findings in cortex made no sense. Electrical signals had no theory to plug into. Odd symptoms got lost amid a bigger quarrel."
+        "b": "Cortex was supposed to be non-sensory and non-motor, so motor and visual findings in cortex made no sense. Electrical signals had no theory to plug into. Odd symptoms got lost amid a bigger quarrel.",
+        "w": [
+         {
+          "t": "Ignaz Semmelweis showed in Vienna that doctors washing their hands in chlorinated lime cut deaths from childbed fever. Colleagues largely rejected it because no germ theory yet explained why it worked.",
+          "label": "Semmelweis and handwashing (1847)"
+         }
+        ]
        }
       ]
      },
@@ -556,7 +726,13 @@
       "t": "Being right must meet being ready",
       "l": "A true idea about the brain survives only if its author can test it and the field has a framework that can use it.",
       "k": "join",
-      "b": "Swedenborg was right but had no practice and no audience. The lost observers had practice and published, but no framework to receive them. The lesson from the theorists: insight without data rarely takes root."
+      "b": "Swedenborg was right but had no practice and no audience. The lost observers had practice and published, but no framework to receive them. The lesson from the theorists: insight without data rarely takes root.",
+      "w": [
+       {
+        "t": "Alfred Wegener proposed continental drift in 1912, but most geologists rejected it because he had no mechanism. It was accepted only after seafloor spreading and plate tectonics supplied one in the 1960s.",
+        "label": "Wegener's continental drift (1912)"
+       }
+      ]
      }
     ]
    },
@@ -653,7 +829,17 @@
       "l": "People keep hunting for one trait that sets humans apart, from frontal lobe size to language to DNA, and each choice says as much about us as about nature.",
       "b": "Huxley himself picked language, and reviewers noted he was playing Owen's game. Others have offered brain asymmetry, sexual habits and DNA, but the gap with chimpanzees is only about 1.6 percent.",
       "q": "One basic human characteristic does seem to be the need to establish differences between ourselves and our closest relatives",
-      "p": 174
+      "p": 174,
+      "w": [
+       {
+        "t": "When Jane Goodall saw chimpanzees making tools to fish for termites, Louis Leakey replied that we must now redefine tool, redefine man, or accept chimpanzees as humans. Toolmaking had been the favored human-only trait.",
+        "label": "Goodall's tool-using chimps (1960)"
+       },
+       {
+        "t": "FOXP2 was widely publicized as a \"language gene\" after it was linked to a family with an inherited speech disorder. This made it a new candidate for what sets humans apart.",
+        "label": "FOXP2 (2001)"
+       }
+      ]
      },
      {
       "t": "Anatomy carries its era's stakes",
@@ -674,19 +860,45 @@
       "l": "Old ideas about the brain lasted until something better replaced them, no matter how many contrary observations piled up.",
       "b": "The cell doctrine outlived Galen's own evidence for 1200 years. The rind view survived Willis, du Petit and Swedenborg. Swedenborg's ideas made sense to readers only after 1870 had changed the picture.",
       "q": "better theories, not better facts, are required to overturn a theory",
-      "p": 171
+      "p": 171,
+      "w": [
+       {
+        "t": "Astronomers knew from 1859 that Mercury's orbit shifted slightly more than Newton's laws predicted, yet Newtonian gravity stood. The anomaly was resolved only when Einstein's general relativity offered a replacement.",
+        "label": "Mercury's orbit and general relativity (1915)"
+       }
+      ]
      },
      {
       "t": "Injured patients supply the key evidence",
       "l": "Again and again the decisive clues came from people with damaged brains, and those who lacked such evidence went wrong.",
-      "b": "Alcmaeon and the Hippocratic doctors, Galen's gladiators, Broca's Tan, Henschen's stroke cases, war wounds mapped by Inouye and Holmes, and Holmes's parietal veterans all moved the field. Aristotle, without patients, put the mind in the heart."
+      "b": "Alcmaeon and the Hippocratic doctors, Galen's gladiators, Broca's Tan, Henschen's stroke cases, war wounds mapped by Inouye and Holmes, and Holmes's parietal veterans all moved the field. Aristotle, without patients, put the mind in the heart.",
+      "w": [
+       {
+        "t": "After surgery removed much of both his medial temporal lobes to treat epilepsy, Henry Molaison could no longer form new long-term memories. Decades of study of him showed where memory formation depends on the brain.",
+        "label": "Patient H.M. (1953)"
+       },
+       {
+        "t": "Railroad foreman Phineas Gage survived an iron rod driven through his frontal lobe, and reports of his changed personality became a founding case for frontal lobe function.",
+        "label": "Phineas Gage (1848)"
+       }
+      ]
      },
      {
       "t": "Tools set the limits of discovery",
       "l": "What could be found depended on the instruments and techniques of the day, and poor ones produced confident errors.",
       "b": "Boiled tissue gave Malpighi false glands. Ferrier's unsterile surgery misled him until antiseptic methods arrived. Freiburg's rigid apparatus hid orientation tuning for years. Anesthesia hid the responses of higher visual cells. Wax casts, microelectrodes and clean bullet wounds each opened something new.",
       "q": "the cortex dissolves in anesthesia.",
-      "p": 197
+      "p": 197,
+      "w": [
+       {
+        "t": "Craig Bennett and colleagues scanned a dead salmon in an fMRI machine and, without proper statistical correction, found apparent brain activity. It showed how analysis tools can produce confident false findings.",
+        "label": "Dead salmon fMRI study (2009)"
+       },
+       {
+        "t": "Camillo Golgi's silver stain colored only a few whole neurons at random, which for the first time let Cajal trace individual cells.",
+        "label": "Golgi stain (1873)"
+       }
+      ]
      },
      {
       "t": "Theory, tools and clinic must move together",

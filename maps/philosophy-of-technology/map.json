@@ -38,7 +38,13 @@
       "t": "Capturing a phenomenon makes it controllable",
       "l": "Once science turns something into variables and conditions, that thing can be steered and supplied on demand.",
       "b": "Science pins a phenomenon down as dependent and independent variables. Once it is captured like this, it becomes available to be controlled and procured. The starting conditions are themselves chosen, not given.\n\nIf the world is seen as purposeless stuff made of one uniform material that can be rearranged forever, then technology follows almost automatically. The notes say this is very close to Heidegger.",
-      "e": "Once a crop's yield is expressed as a function of water, nitrogen and light, a farm can be run like a dial board."
+      "e": "Once a crop's yield is expressed as a function of water, nitrogen and light, a farm can be run like a dial board.",
+      "w": [
+       {
+        "t": "Once chemists understood how nitrogen could be pulled from the air under high pressure and temperature, the Haber-Bosch process turned fertilizer into something factories could supply on demand, no longer limited by manure or guano.",
+        "label": "Haber-Bosch process (1913)"
+       }
+      ]
      },
      {
       "t": "Endless power without a compass",
@@ -46,7 +52,13 @@
       "k": "join",
       "b": "Explanation without articulation tells us how to change things but not why. Capturing phenomena as variables makes everything changeable. The result is a technology that is pure determination to transform, with the question of value left to someone else.",
       "q": "Neither science nor technology has a theory of what is worthy and in need of a transformation.",
-      "p": 1
+      "p": 1,
+      "w": [
+       {
+        "t": "CRISPR made editing human embryos technically possible, and He Jiankui went ahead and announced gene-edited babies. Scientists widely condemned it, but the technique itself offered no answer to whether it should be done.",
+        "label": "He Jiankui CRISPR babies (2018)"
+       }
+      ]
      }
     ]
    },
@@ -59,21 +71,43 @@
       "t": "Things belong to a place, devices do not",
       "l": "A real thing ties us to a setting and to effort, while a device just hands us the result.",
       "b": "For Borgmann a **thing** cannot be separated from its world and from our engagement with it. A device replaces the thing with a commodity that floats free of any time or place.\n\nThe device's machinery can change completely, getting faster, easier and safer, while the end product stays the same.",
-      "e": "A hearth needs wood cut, a fire tended and a family gathered around it. A thermostat just delivers warmth to every room."
+      "e": "A hearth needs wood cut, a fire tended and a family gathered around it. A thermostat just delivers warmth to every room.",
+      "w": [
+       {
+        "t": "A pod machine delivers a cup of coffee at the push of a button. Grinding, measuring and brewing, and the skill and ritual that went with them, disappear into a sealed capsule.",
+        "label": "Keurig K-Cup coffee maker"
+       }
+      ]
      },
      {
       "t": "Availability means easy, everywhere, safe, instant",
       "l": "Technology's promise is to make goods available without burdens, which means removing any demand they make on us.",
       "b": "Making something available frees us from toil, but it also releases us from other people (Borgmann calls this social disburdenment and anonymity). Securing the commodity also implies domination over whatever supplies it.",
       "q": "To be made available is for something to be made easy, ubiquitous, safe, and instantaneous.",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "Uber lets a ride be summoned from a phone almost anywhere, with no phone call, no cash and no haggling, so every burden of getting a car is removed from the user.",
+        "label": "Uber (2009)"
+       },
+       {
+        "t": "Prime made fast free shipping the default, so ordering goods takes no more effort than a click.",
+        "label": "Amazon Prime (2005)"
+       }
+      ]
      },
      {
       "t": "Hidden machinery makes technology feel like magic",
       "l": "The more a device hides how it works, the more its results seem to come from nowhere.",
       "b": "As the end product grows more prominent, the means grow more hidden and unfamiliar. Means and ends come to seem totally separate.",
       "q": "The machinery of the device which makes available the commodity vanishes, means and ends are seen as completely separate and independent, and technology becomes magic.",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "Fluent answers appear in seconds, while the data centers, scraped text and human raters behind them stay invisible to the person typing.",
+        "label": "ChatGPT (2022)"
+       }
+      ]
      },
      {
       "t": "Consumption without context",
@@ -81,7 +115,13 @@
       "k": "join",
       "b": "Things lose their place, availability strips away effort and relationships, and hidden machinery makes it all feel like magic. What is left is the technological world as Borgmann sees it: many commodities, consumed with little effort and little risk of surprise.",
       "q": "Consumption is to use up an isolated commodity, without preparation, resonance, and consequence.",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "An endless, algorithmically chosen stream of short videos offers one isolated clip after another, with no setting, sequence or effort tying them together.",
+        "label": "TikTok For You feed"
+       }
+      ]
      }
     ]
    },
@@ -100,7 +140,13 @@
       "l": "On this view technology has no values of its own, works the same in any culture, and is judged only by efficiency.",
       "b": "Instrumentalism makes four claims. Technology can serve any end. It transfers across cultures with cost as the only issue. It rests on universal rational truths. And its standard is efficiency everywhere.\n\nSo any other goal, such as protecting the environment, shows up as a trade-off: a little less efficiency in exchange.",
       "q": "The technical sphere can be limited by non technical values but cannot be transformed by them.",
-      "p": 3
+      "p": 3,
+      "w": [
+       {
+        "t": "The familiar slogan \"Guns don't kill people, people kill people\" states the instrumentalist view directly: the tool is neutral and only its users carry values.",
+        "label": "\"Guns don't kill people\" slogan"
+       }
+      ]
      },
      {
       "t": "Substantivism: technology as a world-devouring destiny",
@@ -129,33 +175,63 @@
       "l": "Which tools a society adopts shapes what kind of people its members turn into, which then shapes their next choices.",
       "b": "Technical arrangements make up a world in which practices arise, and those practices structure how we perceive. There is no free use in the instrumental sense, because following one technological path makes the user into one kind of human with one set of values.",
       "q": "By choosing our technologies, we become what we are, which in turn influences future choices.",
-      "p": 4
+      "p": 4,
+      "w": [
+       {
+        "t": "Building a national highway network helped make American life car-dependent and suburban. That way of life then shaped what people wanted next: more roads, bigger cars, malls.",
+        "label": "US Interstate Highway Act (1956)"
+       }
+      ]
      },
      {
       "t": "Formal rationality turns objects into mere means",
       "l": "Calculating reason strips things down to the functions they can serve and ignores their own purpose.",
-      "b": "Formal rationality abstracts a few measurable properties from a whole and judges objects by what they can be made to do in an outside system. It looks *value-free* because it does not say what the ends should be.\n\nIt is also *value-laden*, because it overlooks the object's own **telos** (its inner aim or fulfilment). Objects are treated as frozen and ready to be manipulated from above, which serves whoever sets the goals."
+      "b": "Formal rationality abstracts a few measurable properties from a whole and judges objects by what they can be made to do in an outside system. It looks *value-free* because it does not say what the ends should be.\n\nIt is also *value-laden*, because it overlooks the object's own **telos** (its inner aim or fulfilment). Objects are treated as frozen and ready to be manipulated from above, which serves whoever sets the goals.",
+      "w": [
+       {
+        "t": "During the Vietnam War, Robert McNamara's Pentagon measured progress largely by enemy body counts. A calculable figure stood in for the war's actual purpose and meaning.",
+        "label": "Vietnam War body counts"
+       }
+      ]
      },
      {
       "t": "Interests harden into technical codes",
       "l": "When one group's interests win, they get written into the technical rules for how things are built.",
       "b": "Every technological system serves some participants' interests and ignores others. A social order privileges some interests, which then get codified twice: as rights in ethical demands, and as laws and **technical codes**.\n\nA technical code is an interest turned into a technically coherent solution. A classic example is breaking skilled work into simple steps for the sake of efficiency. An ethical demand can also sink below the surface into a technical code.",
       "q": "Ethics are realized not only in discourse and in action but also in artifacts.",
-      "p": 5
+      "p": 5,
+      "w": [
+       {
+        "t": "Kodak calibrated color film and photo printing using reference cards of white models. For decades, darker skin tones were rendered poorly as a matter of technical standard.",
+        "label": "Kodak Shirley cards"
+       }
+      ]
      },
      {
       "t": "Deskilling moves skill into capital",
       "l": "Machines that split complex work into simple tasks shift power from workers to owners without any open force.",
       "b": "Deskilling cuts labour costs, but it also takes workers' skills and turns them into an objective power owned by the capitalist. This is **hegemony**: rule that feels like common sense rather than force. Rationality now does the job religion and tradition once did.\n\nFreed from guilds, custom and community, the capitalist gains **operational autonomy**, the power to choose among ways of organizing work regardless of tradition or workers' wishes. Technical decisions keep reproducing that autonomy.",
       "q": "Thus the worker is subordinated to the conditions of work, but this is not coercive in nature, instead it is achieved through technology.",
-      "p": 6
+      "p": 6,
+      "w": [
+       {
+        "t": "Ford's moving assembly line broke car building into short repetitive tasks. Know-how that once belonged to skilled mechanics moved into the line itself.",
+        "label": "Ford Highland Park assembly line (1913)"
+       }
+      ]
      },
      {
       "t": "Bias lives in the configuration, not the parts",
       "l": "The building blocks of a machine may be neutral, but how they are combined and introduced reflects someone's interests.",
       "b": "Technologies are assembled from fairly neutral technical elements. Social criteria then select one arrangement out of many possible ones. The bias sits in the choice of time, place and manner of introduction.\n\nTechnology only looks neutral when we picture a machine as the sum of its abstract parts.",
       "q": "Technologies are “formally biased”, the bias originates not in their technical elements but in their specific configurations in a real world of concrete contingencies.",
-      "p": 7
+      "p": 7,
+      "w": [
+       {
+        "t": "Joy Buolamwini's Gender Shades study found commercial facial analysis systems far less accurate for darker-skinned women. The bias came from how the systems were trained and tested, not from any single component.",
+        "label": "Gender Shades study (2018)"
+       }
+      ]
      },
      {
       "t": "What the powerful shaped, others can reshape",
@@ -163,7 +239,17 @@
       "k": "join",
       "b": "If choosing tools makes us who we are, formal reason hides its bias, interests become codes, deskilling shows the code at work, and the bias lies in configurations, then technology is not destiny. It is a dependent variable.\n\nCritical theory calls for a new modernity with more democratic participation in technology. It aims at what Feenberg calls *secondary instrumentalization*, the level where artifacts meet social and cultural context. There it seeks redesigns that account for effects on users, workers and the environment.",
       "q": "Technology is a dependent variable in the social system, shaped to achieve the interests of the dominant social class, and can thus be reshaped to achieve new interests by a different group.",
-      "p": 5
+      "p": 5,
+      "w": [
+       {
+        "t": "Disability activists in Berkeley pushed for curb cuts, reshaping city sidewalks built with no thought for wheelchair users.",
+        "label": "Berkeley curb cuts (1970s)"
+       },
+       {
+        "t": "Linus Torvalds and volunteers built a free operating system, giving users an alternative to software controlled by corporations.",
+        "label": "Linux (1991)"
+       }
+      ]
      }
     ]
    },
@@ -236,14 +322,30 @@
       "l": "The essence of technology is a way of revealing that treats every being as stock waiting to be used.",
       "b": "**Gestell** (*enframing*, literally a rack or frame) is the historical stamp that makes us see everything as **Bestand**, standing reserve. Things become stockpiles of interchangeable energy and matter.\n\nThis way of revealing comes *before* modern science, not after it. It shows up as the drive to abolish distance, so that homogeneous space replaces rooted *place*. It shows up as the \"world picture\", where everything exists only as set before a viewing subject. And work is recast as mere function and performance.",
       "q": "The essence of technology is by no means technological.",
-      "p": 21
+      "p": 21,
+      "w": [
+       {
+        "t": "The dam turned a stretch of the Yangtze into a reservoir of stored power and displaced over a million people. The river shows up chiefly as an energy supply.",
+        "label": "Three Gorges Dam"
+       }
+      ]
      },
      {
       "t": "Humans become raw material too",
       "l": "In the end the technological system treats people themselves as resources to be steered, measured and normalized.",
       "b": "Cybernetics, the science of steering through feedback, erases the difference between machines, animals and humans, since information makes no distinctions. Humanity becomes its own object, as in genetics.\n\nFollowing Foucault, modern institutions such as factories, hospitals and barracks keep people under constant watch to produce \"normal\" people suited to the system. Old power was visible and its subjects hidden. Now power is invisible and its subjects are made completely visible.",
       "q": "Technology is no longer an instrument serving the ends of man; man has become the means for a technological end which is no longer foreseeable or under human control.",
-      "p": 18
+      "p": 18,
+      "w": [
+       {
+        "t": "Data harvested from millions of Facebook users was used to profile and target voters, treating people as a resource to be mined and steered.",
+        "label": "Cambridge Analytica scandal (2018)"
+       },
+       {
+        "t": "Warehouse workers have their pace tracked by scanners against productivity rates, measuring them like parts of the machinery.",
+        "label": "Amazon warehouse rate tracking"
+       }
+      ]
      },
      {
       "t": "Making once meant letting things come forth",
@@ -270,7 +372,13 @@
         "l": "A work of art creates a real place where things can meet, instead of the uniform grid of technological space.",
         "b": "Entities show up for no reason; they simply are. Because the technological world has no ultimate ground, things could be otherwise. Art embodies a place within an existing historical world and also opens a new one.",
         "q": "Art is about letting things be, as they are, independent of our projections.",
-        "p": 26
+        "p": 26,
+        "w": [
+         {
+          "t": "Maya Lin's black granite wall cut into the National Mall creates a place where visitors find names, touch them and meet each other in remembrance.",
+          "label": "Vietnam Veterans Memorial (1982)"
+         }
+        ]
        },
        {
         "t": "Shepherds of being, not beasts of prey",
@@ -278,7 +386,13 @@
         "k": "join",
         "b": "Openness frees us from the will to control. Art shows what letting be looks like in practice. Together they point to a different human role. Technological humanity acts like a predator whose devices are its fangs, denying its own mortality. The alternative is a humble, finite caretaker of what appears.",
         "q": "Human Dasein’s highest calling is to free entities and let them be, to be the “shepherd of being”.",
-        "p": 15
+        "p": 15,
+        "w": [
+         {
+          "t": "The world's first national park set land aside to be protected rather than used up.",
+          "label": "Yellowstone National Park (1872)"
+         }
+        ]
        }
       ]
      }
@@ -306,21 +420,39 @@
       "l": "What counts as skilled has been tied to men and machines, so women get the least technical jobs.",
       "b": "Labour process theory shows capitalists designing technology to control workers, but it misses gender. Craft guilds kept women out of skilled jobs from the industrial revolution on.\n\nWhen British typesetting moved from hot metal to computer photocomposition, male printers felt it as an attack on their masculinity. Unpaid housework and the sexual division of labour keep women away from control of technology at home and at work.",
       "q": "The association between technology and masculinity is what constitutes skilled work.",
-      "p": 28
+      "p": 28,
+      "w": [
+       {
+        "t": "The first programmers of ENIAC were women, but their work was treated as clerical. They were long left out of the story while the male engineers who built the hardware were celebrated.",
+        "label": "ENIAC programmers (1946)"
+       }
+      ]
      },
      {
       "t": "Social choices, not merit, decide which technology wins",
       "l": "Technologies are socially shaped, so the one that succeeds is not necessarily the best one.",
       "b": "The constructionist view rejects determinism. Many technical options exist, and social factors pick among them (*interpretative flexibility*).\n\n- The quieter, effective gas fridge lost to the electric one because General Electric had more clout.\n- The microwave began as a gadget for men next to stereos, then was reframed as a kitchen good for housewives.\n- The Pill was built around a standard 28-day cycle, as if all women's bodies were the same.\n- Typewriters were made in sewing machine factories with piano-style keys, which made typing \"women's work\".",
       "q": "Technological change is a contingent and heterogeneous process.",
-      "p": 29
+      "p": 29,
+      "w": [
+       {
+        "t": "Betamax was often considered technically comparable or better, yet VHS won through longer recording time, licensing deals and wider availability of rental tapes.",
+        "label": "VHS vs Betamax format war"
+       }
+      ]
      },
      {
       "t": "Cyberspace promises escape from the body",
       "l": "Cyberfeminism hoped digital networks would free women from gender, but this can excuse doing nothing.",
       "b": "Cyberfeminists saw digital tech as fluid, non-linear and parallel, which they linked to women's ways of working. They saw online identity as free of sex, age and race.\n\nThe notes push back. Fleeing the body is an old male fantasy of space as freedom. Real communities rest on resources and on unpaid care work, mostly done by women. And calling the medium inherently feminine is its own technological determinism.",
       "q": "If digital technology is inherently feminine, there is no need for social and political action; the status quo is therefore legitimated and maintained.",
-      "p": 32
+      "p": 32,
+      "w": [
+       {
+        "t": "John Perry Barlow's manifesto declared that cyberspace was a world where identities have no bodies, a hope that sexist harassment online later undercut.",
+        "label": "A Declaration of the Independence of Cyberspace (1996)"
+       }
+      ]
      },
      {
       "t": "Even objectivity was built by gentlemen witnesses",
@@ -334,7 +466,13 @@
       "l": "The cyborg, a human-machine hybrid, breaks categories like male and female, but it is also a child of militarism and capitalism.",
       "b": "The cyborg crosses lines between living and dead, human and machine, nature and culture. The OncoMouse, a patented cancer-research mouse, is one: life turned into private property.\n\nThe notes see the cyborg as two-faced. It is potentially liberating against fixed gender essences, yet it echoes the old male dream of escaping the body.",
       "q": "The Cyborg stands for hybridization, a denial of traditional gender categories and a defeat of essentialisms.",
-      "p": 34
+      "p": 34,
+      "w": [
+       {
+        "t": "Manfred Clynes and Nathan Kline coined the word \"cyborg\" in a paper about altering human bodies to survive in space, which ties it to Cold War space and military research.",
+        "label": "Clynes and Kline, \"Cyborgs and Space\" (1960)"
+       }
+      ]
      },
      {
       "t": "Technofeminism: gender and machines are made together",
@@ -342,7 +480,13 @@
       "k": "join",
       "b": "Each strand adds a piece. Liberal feminism exposes the masculine culture. Radical feminism shows the domination built in. The labour studies show skill is gendered. Constructionism shows outcomes are contingent. The critique of cyberfeminism warns against tech-based escape. Haraway reveals that objectivity is social, and the cyborg shows categories can break.\n\nJudy Wajcman's **technofeminism** joins them. Technology is a seamless network of artifacts, people, organizations and meanings. Gender is materialized in machines, and masculinity and femininity get their meaning through them.",
       "q": "Technology is both a source and consequence of gender relations.",
-      "p": 34
+      "p": 34,
+      "w": [
+       {
+        "t": "Standard crash test dummies were long based on an average male body, so car safety was designed around men while women's injury risks got less attention.",
+        "label": "Male-based crash test dummies"
+       }
+      ]
      }
     ]
    },
@@ -358,30 +502,60 @@
       "b": "A developer maps out how a system will be used and inscribes that plan into it. The plan sets roles for users and for the artifact. Non-human things become **actants** that shape how people move and behave.\n\nOnce a technical system is woven into social life it disappears from view, ready-to-hand.",
       "q": "The technology becomes an actant imposing its programmes of actions on users.",
       "p": 34,
-      "e": "A speed bump makes every driver slow down, whether or not anyone is watching."
+      "e": "A speed bump makes every driver slow down, whether or not anyone is watching.",
+      "w": [
+       {
+        "t": "A concrete bench in London was shaped so it is hard to sleep on, skate on or leave litter on, enforcing rules on its users with no guard present.",
+        "label": "Camden Bench (2012)"
+       }
+      ]
      },
      {
       "t": "No designer stands outside society",
       "l": "Designers are shaped by the same social context they are trying to design for, so they cannot see it from outside.",
-      "b": "Technology comes from *heterogeneous engineering*: building an environment in which the favored product looks viable, through economic, political and cultural pressures as much as technical ones. The notes ask how a designer can grasp all of this when she is made by it.\n\nDesign also does not end in the lab. Users and markets keep reshaping a product, as the microwave's journey shows."
+      "b": "Technology comes from *heterogeneous engineering*: building an environment in which the favored product looks viable, through economic, political and cultural pressures as much as technical ones. The notes ask how a designer can grasp all of this when she is made by it.\n\nDesign also does not end in the lab. Users and markets keep reshaping a product, as the microwave's journey shows.",
+      "w": [
+       {
+        "t": "Apple's Health app launched promising to track a broad range of health data but left out menstrual cycle tracking, a gap added in a later update after criticism.",
+        "label": "Apple Health app (2014)"
+       }
+      ]
      },
      {
       "t": "Whether it works depends on who judges",
       "l": "There is no neutral test of a technology, because each group measures success by its own background assumptions.",
-      "b": "Different groups bring different criteria, and every test rests on hidden assumptions. There is no independent fact apart from theory.\n\nAutomated machine tools show this. A design that copied skilled machinists' movements was dropped for numerical control, chosen to weaken unions. Yet management still needed skilled machinists to run the new tools."
+      "b": "Different groups bring different criteria, and every test rests on hidden assumptions. There is no independent fact apart from theory.\n\nAutomated machine tools show this. A design that copied skilled machinists' movements was dropped for numerical control, chosen to weaken unions. Yet management still needed skilled machinists to run the new tools.",
+      "w": [
+       {
+        "t": "To its makers and early adopters Google Glass was a working hands-free computer. To many people around wearers it was an intrusive camera, and the product failed with consumers.",
+        "label": "Google Glass (2013)"
+       }
+      ]
      },
      {
       "t": "Fixes fail when social relations stay put",
       "l": "Adding new technology rarely helps if the relationships around it, such as who does the housework, do not change.",
       "b": "The \"wired home\" focuses on heating, security and entertainment, which is a masculine picture of a house. Time-saving appliances have not lightened women's domestic load. Women who earn more mostly buy their way out with hired help and takeaways.\n\nThe possibilities of a technology lie in the social relations around it, not in the artifact alone.",
       "q": "Most design focuses on technological fixes, and not a change in the social relations between men and women.",
-      "p": 35
+      "p": 35,
+      "w": [
+       {
+        "t": "Handing low-cost laptops to children in poor countries often did not improve learning much where teacher training and school routines stayed the same.",
+        "label": "One Laptop per Child (2005)"
+       }
+      ]
      },
      {
       "t": "Bring the missing voices into design",
       "l": "Because politics is already inside technology, the fix is to let women and other excluded groups help decide what gets built.",
       "k": "join",
-      "b": "Scripts are inscribed by people who cannot step outside their context, judged by contested criteria, and too often aimed at fixes rather than relationships. The answer the notes reach for is participation: participatory design that counts the knowledge of women and other marginalized groups, and democratic say over research and design.\n\nThat also means asking about a product's material realities, such as the mining of coltan and sweatshop labour. And it means asking which interests drive innovation at all. Since technology already embodies values, it can be made to embody different ones."
+      "b": "Scripts are inscribed by people who cannot step outside their context, judged by contested criteria, and too often aimed at fixes rather than relationships. The answer the notes reach for is participation: participatory design that counts the knowledge of women and other marginalized groups, and democratic say over research and design.\n\nThat also means asking about a product's material realities, such as the mining of coltan and sweatshop labour. And it means asking which interests drive innovation at all. Since technology already embodies values, it can be made to embody different ones.",
+      "w": [
+       {
+        "t": "Microsoft designed this controller together with gamers with disabilities and accessibility organizations, so the people it was for shaped what got built.",
+        "label": "Xbox Adaptive Controller (2018)"
+       }
+      ]
      }
     ]
    }

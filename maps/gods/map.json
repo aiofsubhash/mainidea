@@ -35,12 +35,28 @@
       "l": "Technology is no longer just in devices on a desk; it is built into cities, institutions, products and culture.",
       "b": "Matsuda lists the technologies making this happen: 5G mobile networks, AI, the Internet of Things (everyday objects connected to the internet), cloud computing and wearables. KamiOS is meant to make these usable together.",
       "e": "A thermostat, a car, a shop till and a bus stop can all now be running software and collecting data.",
-      "p": 1
+      "p": 1,
+      "w": [
+       {
+        "t": "The Nest Learning Thermostat put sensors, software and an internet connection into an ordinary household fixture. When Google bought Nest in 2014, it showed that a wall-mounted device had become a data business.",
+        "label": "Nest Learning Thermostat (2011)"
+       },
+       {
+        "t": "Alphabet's Sidewalk Labs planned a Toronto waterfront district filled with sensors to run the neighbourhood through data. The project was dropped in 2020 after a public fight over privacy and who would control the data.",
+        "label": "Sidewalk Labs Quayside, Toronto (2017 to 2020)"
+       }
+      ]
      },
      {
       "t": "AR opens a layer over the city",
       "l": "Through headsets and other devices, a virtual world will cover our physical surroundings and connect us to the machines and services in them.",
-      "b": "In this layer, the gods become our link to appliances, institutions and apps. They will run machinery, choose and play music, and drive cars, so their effects show up in the physical world and not only on a display."
+      "b": "In this layer, the gods become our link to appliances, institutions and apps. They will run machinery, choose and play music, and drive cars, so their effects show up in the physical world and not only on a display.",
+      "w": [
+       {
+        "t": "Pokémon Go placed virtual creatures and gyms on real streets, parks and landmarks. Millions of people walked their cities through a digital layer seen on their phones.",
+        "label": "Pokémon Go (2016)"
+       }
+      ]
      },
      {
       "t": "So interface design is worldview design",
@@ -59,26 +75,54 @@
      {
       "t": "Assistants act as prophets",
       "l": "Siri, Alexa, Cortana and Google Assistant are presented as all-powerful voices of their companies.",
-      "b": "Matsuda calls them *prophets*: the friendly face a company shows on earth. They claim they can answer any question, which hides how much they depend on the company behind them."
+      "b": "Matsuda calls them *prophets*: the friendly face a company shows on earth. They claim they can answer any question, which hides how much they depend on the company behind them.",
+      "w": [
+       {
+        "t": "Amazon launched the Echo speaker with Alexa as a single voice for shopping, music, news and the smart home. Every request went through Amazon's own services.",
+        "label": "Amazon Echo (2014)"
+       },
+       {
+        "t": "At Google I/O, Google demonstrated its Assistant phoning a hair salon and booking an appointment in a human-sounding voice. It was presented as the company's all-capable agent acting in the world for you.",
+        "label": "Google Duplex demo (2018)"
+       }
+      ]
      },
      {
       "t": "Joining requires sacrifice and blind faith",
       "l": "To use one of these systems you must accept rules you can't read and hand over your most private data.",
       "b": "The ritual of entry is agreeing to the terms and conditions and an *arcane* (hard to understand) privacy policy. After that you give up your searches, friendships and memories.",
       "q": "Joining one of these almighty ecosystems requires sacrifice, and blind faith.",
-      "p": 1
+      "p": 1,
+      "w": [
+       {
+        "t": "In 2019 Bloomberg reported that Amazon staff and contractors listened to samples of Alexa voice recordings to improve the system. Most users had not realised this was happening.",
+        "label": "Alexa recordings review (2019)"
+       }
+      ]
      },
      {
       "t": "Then you can only pray",
       "l": "Once inside, you have no control and simply hope the company treats you well.",
       "q": "From then you must pray that your god is a benevolent one.",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "After Nest (owned by Google) bought the Revolv smart home hub, it shut down the service in 2016. The hubs customers had paid for stopped working, and they could do nothing about it.",
+        "label": "Revolv hub shutdown (2016)"
+       }
+      ]
      },
      {
       "t": "One god means no exit",
       "l": "When a single system holds everything and wants to be the only one, users lose the power to choose or leave.",
       "b": "The prophet makes the system feel all-knowing, the entry ritual takes your data, and the lack of control leaves you dependent. Together they concentrate power in a few companies competing to own your whole life. This is the problem KamiOS sets out to fix.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "Epic Games sued Apple after Fortnite was removed from the App Store for offering its own payment system. The case challenged a world where one company controls the only way to install apps on a device.",
+        "label": "Epic Games v. Apple (2020)"
+       }
+      ]
      }
     ]
    },
@@ -98,23 +142,55 @@
       "t": "Bad gods can be banished",
       "l": "If a spirit fails you, you remove it and get a different one.",
       "q": "But if a malevolent spirit living in your refrigerator proves untrustworthy or inefficient, you can banish it and replace it with another.",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "When WhatsApp announced a privacy policy update in January 2021, millions of users downloaded Signal and Telegram within days. It was a large-scale case of people dropping one messaging service for another.",
+        "label": "WhatsApp to Signal exodus (2021)"
+       }
+      ]
      },
      {
       "t": "Gods come from many makers",
       "l": "Some gods are run by companies, some are bought from independent developers, and some you train yourself.",
-      "b": "Because no single company supplies all the gods, no single company owns your world. Each god's loyalties depend on where it came from."
+      "b": "Because no single company supplies all the gods, no single company owns your world. Each god's loyalties depend on where it came from.",
+      "w": [
+       {
+        "t": "Amazon's Alexa Skills Kit let outside developers build their own voice 'skills', so tens of thousands of capabilities came from makers other than Amazon.",
+        "label": "Alexa Skills Kit (2015)"
+       },
+       {
+        "t": "Home Assistant is an open-source home automation platform maintained by a community. People run it on their own hardware and connect devices from many brands.",
+        "label": "Home Assistant (2013)"
+       }
+      ]
      },
      {
       "t": "You build a trusted circle",
       "l": "Over time you choose a small group of gods you rely on, and may let them talk to and manage each other.",
-      "b": "Trust is not given once at sign-up. It grows with each god separately, and you decide how much they may coordinate."
+      "b": "Trust is not given once at sign-up. It grows with each god separately, and you decide how much they may coordinate.",
+      "w": [
+       {
+        "t": "IFTTT ('If This Then That') lets users chain separate services, so one can trigger another. For example, a weather service can switch on smart lights.",
+        "label": "IFTTT (2011)"
+       },
+       {
+        "t": "The Matter smart home standard, backed by Apple, Google, Amazon and Samsung, lets devices from different makers work together. Users can mix and match the devices they trust.",
+        "label": "Matter standard (2022)"
+       }
+      ]
      },
      {
       "t": "Choice is what gives people power",
       "l": "Because gods are many, specialised and replaceable, you keep the power to choose, unlike in the single-god system.",
       "b": "Separate domains mean no god needs to know everything. Banishing gives you an exit. Many makers prevent one owner. A chosen circle lets trust grow slowly. Together these turn the user from a worshipper into someone who picks their own company.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "Under the EU Digital Markets Act, Apple and Google had to show European users choice screens for browsers and search engines. The default stopped being decided for them.",
+        "label": "EU Digital Markets Act choice screens (2024)"
+       }
+      ]
      }
     ]
    },
@@ -133,7 +209,17 @@
      {
       "t": "Narrow but extraordinary powers",
       "l": "Though each god is limited, what it does it can do far beyond today's voice assistants.",
-      "b": "Being narrow is the trade-off for being very good at a job, such as running a machine or driving a car."
+      "b": "Being narrow is the trade-off for being very good at a job, such as running a machine or driving a car.",
+      "w": [
+       {
+        "t": "DeepMind's AlphaFold does one thing, predicting protein structures from amino acid sequences. It did this so well that it was seen as solving a 50-year problem in biology, and its creators shared the 2024 Nobel Prize in Chemistry.",
+        "label": "AlphaFold (2020)"
+       },
+       {
+        "t": "Shazam only identifies songs, but it does this in seconds from a noisy snippet of audio, which most people could not do at all.",
+        "label": "Shazam"
+       }
+      ]
      },
      {
       "t": "We read their minds like people",
@@ -146,7 +232,13 @@
       "t": "Honest limits use human intelligence",
       "l": "When gods are clear about what they can't do, people fill the gaps with their own judgement, and interactions get better.",
       "b": "The puppy rule keeps expectations low and honest. Special powers make each god worth having. Theory of mind lets us map those limits quickly. The result is a partnership where human intelligence does the rest, instead of a fake all-knowing assistant that keeps disappointing.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "In Mata v. Avianca, a New York lawyer filed a brief citing court cases that ChatGPT had made up. A tool that sounds sure of itself without showing its limits led a human to skip his own checking.",
+        "label": "Mata v. Avianca ChatGPT filing (2023)"
+       }
+      ]
      }
     ]
    },
@@ -165,13 +257,25 @@
       "t": "Gods act without being asked",
       "l": "You can make requests, but the gods also take action on their own.",
       "q": "You can ask them for things, but they will be active even without your input.",
-      "p": 1
+      "p": 1,
+      "w": [
+       {
+        "t": "Google Now showed cards with your commute time, flight status or parcel tracking before you searched. It worked these out from your location, calendar and email.",
+        "label": "Google Now (2012)"
+       }
+      ]
      },
      {
       "t": "Context replaces commands",
       "l": "Because gods watch and act, interaction rests on a shared understanding of the situation rather than on instructions.",
       "b": "Learning your life gives the gods context, and acting unprompted uses it. So working with them feels like living with others who understand the moment, not operating a tool.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "Apple's Do Not Disturb While Driving could switch on by itself when the iPhone sensed you were in a moving car. It silenced notifications based on the situation rather than an instruction.",
+        "label": "iOS Do Not Disturb While Driving (2017)"
+       }
+      ]
      }
     ]
    },
@@ -183,7 +287,13 @@
       "t": "AR can't beat screens at old jobs",
       "l": "For things like email, waving hands in the air will never beat a touchscreen or keyboard.",
       "q": "AR inputs cannot beat touchscreens or mouse/keyboard for existing formats (like email).",
-      "p": 2
+      "p": 2,
+      "w": [
+       {
+        "t": "Microsoft's HoloLens headset found its uses in specialised fields like industrial training, remote repair help and military projects, not in replacing laptops for everyday office work.",
+        "label": "Microsoft HoloLens (2016)"
+       }
+      ]
      },
      {
       "t": "So build a new mythology",
@@ -195,7 +305,17 @@
       "l": "KamiOS runs on decentralised, open infrastructure, where developers build gods and gods help people make things.",
       "b": "Decentralised means no single company controls the network. Matsuda adds that this brings new business models, since gods can be sold, trained or shared.",
       "q": "It is built around a decentralised, open infrastructure, which protects and empowers people to create",
-      "p": 3
+      "p": 3,
+      "w": [
+       {
+        "t": "Roblox is a platform where players build and publish their own games, and most of what people play there is made by other users rather than the company.",
+        "label": "Roblox"
+       },
+       {
+        "t": "CERN released the World Wide Web software into the public domain, so anyone could build sites and services on it without asking permission.",
+        "label": "CERN releases the Web (1993)"
+       }
+      ]
      },
      {
       "t": "A new platform, not a better gadget",
@@ -218,7 +338,13 @@
       "l": "KamiOS is built around transparency, privacy and trust, managed with the social sense we already have.",
       "b": "Instead of one privacy policy accepted once, you judge each god as you would a person, and decide what it may know. Our everyday instincts about who to trust become the controls for our data.",
       "q": "It is natural and easy to use, leveraging our social instincts to give sophisticated control over our data.",
-      "p": 3
+      "p": 3,
+      "w": [
+       {
+        "t": "Apple's App Tracking Transparency made apps ask in a plain pop-up before tracking users across other companies' apps and sites, rather than burying it in terms of service. Many users said no.",
+        "label": "Apple App Tracking Transparency (2021)"
+       }
+      ]
      },
      {
       "t": "A community of real and virtual beings",
@@ -229,7 +355,13 @@
      {
       "t": "Agency goes back to people",
       "l": "The goal is to return control to ordinary users instead of the companies behind the assistants.",
-      "b": "Matsuda states this aim at the start: KamiOS is meant to *give agency back to the people*. Agency means the real ability to choose and act for yourself."
+      "b": "Matsuda states this aim at the start: KamiOS is meant to *give agency back to the people*. Agency means the real ability to choose and act for yourself.",
+      "w": [
+       {
+        "t": "The EU's General Data Protection Regulation gave people legal rights to see, move and delete the personal data companies hold about them.",
+        "label": "GDPR (2018)"
+       }
+      ]
      },
      {
       "t": "Technology as neighbours, not masters",

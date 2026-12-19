@@ -56,24 +56,48 @@
         "p": "Section 6 (ch. 1)",
         "k": "join"
        }
-      ]
+      ],
+      "img": {
+       "src": "img/01.jpg",
+       "cap": "A side view of a human head labels the old brain at the brain stem, the mid brain in the center, and the new brain in the outer folds. It shows where each of the three brains sits and how they divide the work.",
+       "alt": "Diagram of a head with old, mid and new brain regions labeled",
+       "p": "section 6"
+      }
      },
      {
       "t": "The unconscious handles nearly everything",
       "l": "Our senses take in about 11 million pieces of information a second and we consciously handle about 40, so the unconscious sorts the rest.",
       "b": "The unconscious, in Timothy Wilson's definition, is the set of mental processes we can't reach that still shape our judgments, feelings and actions. It sizes things up as good or bad, to approach or avoid.\n\nIt also keeps working on problems, which is why a solution pops up over lunch.",
       "q": "Our unconscious is a huge efficient shortcut tool, showing us what to pay attention to consciously.",
-      "p": "Section 6 (ch. 1)"
+      "p": "Section 6 (ch. 1)",
+      "w": [
+       {
+        "t": "Viewers asked to count basketball passes often fail to see a person in a gorilla suit walk through the scene. The unconscious filters out what it judges irrelevant, and we never notice it happened.",
+        "label": "Invisible gorilla study, Simons and Chabris (1999)"
+       }
+      ]
      },
      {
       "t": "Hidden cues steer what we do",
       "l": "Words we read moments earlier can change how we behave, and we deny any effect.",
-      "b": "In John Bargh's 1996 study, people unscrambled sentences full of rude, polite or neutral words, then had to interrupt an experimenter to say they were done. Over 60 percent of the rude group interrupted within 10 minutes, against under 20 percent of the polite group. Every participant said the word task had no influence."
+      "b": "In John Bargh's 1996 study, people unscrambled sentences full of rude, polite or neutral words, then had to interrupt an experimenter to say they were done. Over 60 percent of the rude group interrupted within 10 minutes, against under 20 percent of the polite group. Every participant said the word task had no influence.",
+      "w": [
+       {
+        "t": "In a university coffee room with an honesty box, people paid noticeably more in the weeks a picture of eyes hung above the price list than in the weeks it showed flowers. Nobody was actually watching.",
+        "label": "Newcastle honesty box eyes study (2006)"
+       }
+      ]
      },
      {
       "t": "The unconscious learns rules we can't state",
       "l": "People can master a complex pattern and get faster at a task without ever knowing a pattern exists.",
-      "b": "In Lewicki's 1988 study, an X jumped around four squares following hidden rules. People got steadily faster at pressing the right button but nobody could describe the rules. When the rules secretly changed, they slowed down and blamed lost rhythm or imaginary subliminal images."
+      "b": "In Lewicki's 1988 study, an X jumped around four squares following hidden rules. People got steadily faster at pressing the right button but nobody could describe the rules. When the rules secretly changed, they slowed down and blamed lost rhythm or imaginary subliminal images.",
+      "w": [
+       {
+        "t": "People shown letter strings built from a hidden grammar later sorted new strings as grammatical or not better than chance, yet they could not say what the rules were.",
+        "label": "Arthur Reber's artificial grammar experiments (1967)"
+       }
+      ]
      },
      {
       "t": "We invent reasons and misread our likes",
@@ -81,7 +105,23 @@
       "b": "Psychologists call the made-up explanation **confabulation**. Feelings start in the mid brain, so the new brain can hold one story about our feelings while the mid brain holds another.",
       "q": "We often don't know why we do the things we do. But we are quick to make up a reason that we actually believe, even though it's not true.",
       "p": "Section 6 (ch. 1)",
-      "e": "For years the author thought she loved family camping, but every time she packed she felt anxious and irritable. She actually disliked sleeping on the ground."
+      "e": "For years the author thought she loved family camping, but every time she packed she felt anxious and irritable. She actually disliked sleeping on the ground.",
+      "img": {
+       "src": "img/04.jpg",
+       "cap": "A shoe review page adds fit survey statistics above the reviews, noted as appealing to our image of ourselves as logical. Numbers like these give us a reasonable sounding story for a choice that was really made unconsciously.",
+       "alt": "Shoe review page with fit survey statistics at the top",
+       "p": "section 7"
+      },
+      "w": [
+       {
+        "t": "Shoppers asked to pick the best of identical stockings tended to choose the rightmost pair. They explained the choice by quality and texture and denied position had any effect.",
+        "label": "Nisbett and Wilson stocking study (1977)"
+       },
+       {
+        "t": "People chose the more attractive of two faces, then were secretly handed the other one. Most didn't notice and gave reasons for a choice they never made.",
+        "label": "Choice blindness study, Johansson and Hall (2005)"
+       }
+      ]
      },
      {
       "t": "Logic alone won't make anyone click",
@@ -100,7 +140,17 @@
       "l": "Because its job is your survival, the old brain perks up at the word \"you\".",
       "b": "Compare \"This software allows photos to be uploaded and organized\" with \"You can upload your photos quickly and organize them any way you want.\" The second wins, and not because of conscious reasoning. Many cultures frown on self-focus, but that is how attention works.",
       "q": "Your old brain is wired to keep you alive. It's all about survival. Therefore, nothing is more important to your old brain than you.",
-      "p": "Section 11 (ch. 6)"
+      "p": "Section 11 (ch. 6)",
+      "w": [
+       {
+        "t": "People who are ignoring one conversation in a noisy room still catch it when their own name is spoken. The brain keeps monitoring for anything about the self.",
+        "label": "Cocktail party effect, Moray (1959)"
+       },
+       {
+        "t": "YouTube's tagline \"Broadcast Yourself\" and TIME's 2006 Person of the Year, \"You\", both put the reader at the center of the message.",
+        "label": "YouTube slogan and TIME cover (2005 to 2006)"
+       }
+      ]
      },
      {
       "t": "Danger, food and sex hook the scanner",
@@ -114,11 +164,23 @@
        {
         "t": "Food must be shown up close",
         "l": "Pictures of food grab attention, but only if the food itself is big and obvious, not merely implied.",
-        "b": "A photo of diners in a restaurant suggests food but doesn't trigger the old brain. Luscious close-ups do, even on sites that sell something else."
+        "b": "A photo of diners in a restaurant suggests food but doesn't trigger the old brain. Luscious close-ups do, even on sites that sell something else.",
+        "w": [
+         {
+          "t": "Fast food menu boards show big, tightly cropped photos of burgers and fries filling the frame. They don't show diners in a restaurant with food somewhere in the scene.",
+          "label": "Fast food menu board photography"
+         }
+        ]
        },
        {
         "t": "A hint of sex is enough",
-        "l": "The faintest sexual cue, like a look in the eyes or a flash of skin, snags attention."
+        "l": "The faintest sexual cue, like a look in the eyes or a flash of skin, snags attention.",
+        "w": [
+         {
+          "t": "Carl's Jr. drew wide attention to a burger with a commercial of Paris Hilton washing a car. The sexual cue did the work and the product barely mattered.",
+          "label": "Carl's Jr. Paris Hilton ad (2005)"
+         }
+        ]
        },
        {
         "t": "Survival relevance decides what gets noticed",
@@ -131,20 +193,38 @@
      {
       "t": "Any change catches the eye",
       "l": "Because the old brain watches for change, anything that moves or swaps on a page pulls attention, for better or worse.",
-      "b": "That is why moving banner ads work, and why they annoy us: they help the advertiser and pull attention away from the rest of your page. Rotating photos or headlines can keep a page lively. But constant motion makes it hard to read anything else, and older visitors may find it irritating enough to leave."
+      "b": "That is why moving banner ads work, and why they annoy us: they help the advertiser and pull attention away from the rest of your page. Rotating photos or headlines can keep a page lively. But constant motion makes it hard to read anything else, and older visitors may find it irritating enough to leave.",
+      "w": [
+       {
+        "t": "Red notification badges on iPhone app icons, and browser tabs that update to show an unread count such as \"Inbox (3)\", pull your eye because something changed.",
+        "label": "iOS badges and Gmail tab counts"
+       }
+      ]
      },
      {
       "t": "Emotion writes events into memory",
       "l": "Anything that happens while we are emotionally stirred, in a good or bad way, gets stored more strongly.",
       "b": "You probably can't recall July 16, 2002, but you remember September 11, 2001 in detail. The amygdala tags emotional events, and the nearby **hippocampus** ties that feeling to memory.\n\nIn Phelps's study, people got a mild shock when they saw a blue square. Soon the square alone made their skin sweat slightly (a rise in **skin conductance response**) and lit up the amygdala.",
       "q": "When we are aroused, we forget less quickly, so that's kind of the same thing as remembering better.",
-      "p": "Section 14 (ch. 9)"
+      "p": "Section 14 (ch. 9)",
+      "w": [
+       {
+        "t": "Many people can say exactly where they were when they heard about JFK's assassination or the 9/11 attacks. Psychologists call these vivid, emotion-charged memories flashbulb memories.",
+        "label": "Flashbulb memories, Brown and Kulik (1977)"
+       }
+      ]
      },
      {
       "t": "Trip the survival alarm, and they notice and remember",
       "l": "A page earns attention by triggering the old brain's survival scanner, and the arousal makes the message stick.",
       "b": "Saying \"you\" makes it personal, danger, food and sex make it urgent, change makes it new, and emotion makes it memorable. Together they turn a glance into attention that lasts.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "Lyndon Johnson's campaign ad cut from a girl counting daisy petals to a nuclear explosion. It aired as a paid spot only once but became one of the most remembered political ads in US history.",
+        "label": "\"Daisy\" ad (1964)"
+       }
+      ]
      }
     ]
    },
@@ -173,7 +253,13 @@
      {
       "t": "We think and remember in pictures",
       "l": "Half the brain's processing goes to vision, and we remember pictures far better than words we hear or read.",
-      "b": "This is the **pictorial superiority effect**. People can recognize over 2,500 pictures with 90 percent accuracy, and some still recall pictures a year later. Without pictures we keep only about 10 percent of what we hear or read.\n\nEven reading ends in pictures: the brain turns letters into words, words into meaning, and meaning into images."
+      "b": "This is the **pictorial superiority effect**. People can recognize over 2,500 pictures with 90 percent accuracy, and some still recall pictures a year later. Without pictures we keep only about 10 percent of what we hear or read.\n\nEven reading ends in pictures: the brain turns letters into words, words into meaning, and meaning into images.",
+      "w": [
+       {
+        "t": "Participants shown 10,000 pictures over several days later recognized most of them, far better than people do with comparable lists of words.",
+        "label": "Lionel Standing's picture memory study (1973)"
+       }
+      ]
      },
      {
       "t": "The old brain ignores text",
@@ -183,7 +269,17 @@
       "t": "Pictures plus stories are almost irresistible",
       "l": "Put a real face next to a gripping story and a page gets attention, holds it, and gets remembered.",
       "b": "Stories hold attention and come in digestible chunks. They make us feel, and they turn into pictures in our heads. Real pictures go straight to the old brain and into lasting memory. Together they cover everything.\n\nThe LifeLock home page pairs a person's photo with \"this is my story\", and the story's first word is \"thieves\", adding danger to the mix.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "People gave more to Save the Children when shown a photo and short story of one girl, Rokia, than when shown statistics about millions of hungry children.",
+        "label": "Identifiable victim study, Small, Loewenstein and Slovic (2007)"
+       },
+       {
+        "t": "The blog pairs a street portrait with a few lines of the person's own story, a format that built an audience of millions.",
+        "label": "Humans of New York (2010)"
+       }
+      ]
      }
     ]
    },
@@ -199,7 +295,13 @@
        {
         "t": "More bystanders, less help",
         "l": "The more people are present, the less likely any one of them is to act, since each waits for the others.",
-        "b": "Latane and Darley started this research after the 1964 Kitty Genovese murder. Later reporting showed the story of 38 silent witnesses was exaggerated, but the findings held.\n\nA lone bystander helped a person faking a seizure 85 percent of the time, but with five present only 31 percent did. When smoke poured into a room, 75 percent of people alone reported it, but only 10 percent did when sitting with two calm actors."
+        "b": "Latane and Darley started this research after the 1964 Kitty Genovese murder. Later reporting showed the story of 38 silent witnesses was exaggerated, but the findings held.\n\nA lone bystander helped a person faking a seizure 85 percent of the time, but with five present only 31 percent did. When smoke poured into a room, 75 percent of people alone reported it, but only 10 percent did when sitting with two calm actors.",
+        "w": [
+         {
+          "t": "Students alone in a room filling with smoke usually went to report it. Students sitting with calm confederates who ignored the smoke mostly stayed put.",
+          "label": "Latané and Darley smoke-filled room study (1968)"
+         }
+        ]
        },
        {
         "t": "Bystanders slow help online too",
@@ -212,42 +314,114 @@
         "b": "Both studies show the same mechanism: when the right action is unclear, other people's behavior becomes the evidence.",
         "q": "People look to others to decide what they should do. This is especially true when they are uncertain about whether or what action to take.",
         "p": "Section 7 (ch. 2)",
-        "k": "join"
+        "k": "join",
+        "img": {
+         "src": "img/06.jpg",
+         "cap": "A video player displays nearly 400,000 views alongside its star rating. Showing how many others have already watched nudges an undecided visitor to follow the group.",
+         "alt": "Video player showing a high view count and star rating",
+         "p": "section 7"
+        },
+        "w": [
+         {
+          "t": "In a dark room, a still point of light seems to move, and how far is unclear. When people judged the movement in groups, their estimates converged on a shared group answer.",
+          "label": "Muzafer Sherif's autokinetic experiments (1935)"
+         }
+        ]
        }
-      ]
+      ],
+      "img": {
+       "src": "img/03.jpg",
+       "cap": "A list of cameras shows that 74 percent of customers buy the featured item and smaller shares buy the others. When we are unsure which to pick, seeing what most people chose steers us toward it.",
+       "alt": "Camera list showing percentage of customers who bought each model",
+       "p": "section 7"
+      }
      },
      {
       "t": "Ratings from strangers sway us",
       "l": "We trust reviews from total strangers and let them decide whether and what we buy, mostly without noticing.",
       "b": "In a store, polling 13 hours of strangers would be absurd. Online, reading ratings is the fast version. A one-star product doesn't even get a second look.\n\nPut ratings up front, since visitors may never reach a later screen. Show how many reviewers there are, because more reviewers mean stronger pull. Show what others bought, how many watched a video, or what people are doing right now.\n\nIn De Vries and Pruyn's study, recommendations lifted camera sales 20 percent and travel choices 10 percent, rising to 20 percent with the recommender's photo.",
-      "e": "Charts of how many reviewers rated a shoe for comfort also give the new brain a logical-looking excuse for a choice already made unconsciously."
+      "e": "Charts of how many reviewers rated a shoe for comfort also give the new brain a logical-looking excuse for a choice already made unconsciously.",
+      "img": {
+       "src": "img/02.jpg",
+       "cap": "A camera product page shows average star ratings and a most helpful review, with a note that reviews are the online version of polling strangers in a store. Ratings like these from people we have never met shape what we buy.",
+       "alt": "Customer ratings and reviews panel for a digital camera",
+       "p": "section 7"
+      },
+      "w": [
+       {
+        "t": "Amazon let anyone post reviews from its early days. Star ratings from strangers became a standard part of almost every shopping site after that.",
+        "label": "Amazon customer reviews (1995)"
+       },
+       {
+        "t": "Travelers pick hotels in faraway cities largely from rankings built on reviews by people they'll never meet.",
+        "label": "TripAdvisor (2000)"
+       }
+      ]
      },
      {
       "t": "Reviews hit harder with a face and story",
       "l": "A review moves us most when we know the writer and they tell a story, and least when it's a bare star rating.",
-      "b": "Weinschenk ranks reviews from most to least persuasive:\n\n- someone we know, telling a story\n- a stranger we can picture (name, persona, company), telling a story\n- an unknown person, but with a story\n- an unknown person giving only a rating\n\nIf a reader suspects fake reviews, a few mixed reviews from people who seem real usually quiet the doubt."
+      "b": "Weinschenk ranks reviews from most to least persuasive:\n\n- someone we know, telling a story\n- a stranger we can picture (name, persona, company), telling a story\n- an unknown person, but with a story\n- an unknown person giving only a rating\n\nIf a reader suspects fake reviews, a few mixed reviews from people who seem real usually quiet the doubt.",
+      "img": {
+       "src": "img/05.jpg",
+       "cap": "Stroller reviews pair personal stories with a short persona for each reviewer, such as a stay at home mom of twins. Knowing who wrote a review and hearing their story makes it far more persuasive than a bare rating.",
+       "alt": "Product reviews with reviewer stories and persona details",
+       "p": "section 7"
+      }
      },
      {
       "t": "People similar to us feel safe",
       "l": "We like and buy from people who look, dress and live like us, because the old brain reads similarity as safety.",
-      "b": "Similarity builds rapport and signals to the mid brain that this person can be trusted. So photos on a site should match the audience: young, hip people for a young audience, baby boomers for boomers. Sometimes it is better to show who the audience wants to be, as a beauty page for older women did with youthful faces.\n\nMany government sites in 2009 used no pictures of people at all, missing this entirely. Stories can do the same job: someone who sounds like me liked it, so I will too."
+      "b": "Similarity builds rapport and signals to the mid brain that this person can be trusted. So photos on a site should match the audience: young, hip people for a young audience, baby boomers for boomers. Sometimes it is better to show who the audience wants to be, as a beauty page for older women did with youthful faces.\n\nMany government sites in 2009 used no pictures of people at all, missing this entirely. Stories can do the same job: someone who sounds like me liked it, so I will too.",
+      "w": [
+       {
+        "t": "Dove replaced models with ordinary women of varied ages and body types, so viewers could see themselves in the ads.",
+        "label": "Dove Campaign for Real Beauty (2004)"
+       }
+      ]
      },
      {
       "t": "Attractive people win trust and votes",
       "l": "We judge attractive people to be smarter and more capable, and we listen to them more, even while denying it.",
       "b": "Efran and Patterson found attractive Canadian candidates got over 2.5 times as many votes, though 73 percent of voters said looks didn't matter. Gunes found people largely agree on which faces are attractive, based on facial proportions the unconscious reads instantly.",
-      "e": "The author's six-year-old would vote for the candidate with the best teeth, reasoning he must be responsible."
+      "e": "The author's six-year-old would vote for the candidate with the best teeth, reasoning he must be responsible.",
+      "w": [
+       {
+        "t": "People who saw two candidates' faces for about a second rated which looked more competent. Those snap judgments predicted the winners of most US Senate races.",
+        "label": "Todorov et al. study in Science (2005)"
+       }
+      ]
      },
      {
       "t": "Attraction rubs off on objects",
       "l": "When an attractive or famous person holds a product, their appeal bleeds onto the product.",
-      "b": "This is the logic of **product placement** in films and of celebrity endorsements. If a celebrity is out of reach, photos of attractive people do much of the same work. Add a sexual hint and you combine attention, attraction and association."
+      "b": "This is the logic of **product placement** in films and of celebrity endorsements. If a celebrity is out of reach, photos of attractive people do much of the same work. Add a sexual hint and you combine attention, attraction and association.",
+      "w": [
+       {
+        "t": "Nike's shoe built around Michael Jordan made a basketball sneaker into a status object people lined up for.",
+        "label": "Nike Air Jordan (1985)"
+       },
+       {
+        "t": "Nespresso used George Clooney in its ads for years, lending his glamour to a coffee capsule.",
+        "label": "Nespresso and George Clooney (2006 onward)"
+       }
+      ]
      },
      {
       "t": "Show people like us doing the thing",
       "l": "The old brain sizes up every person it sees, so a site persuades by showing relatable, appealing people already taking the action.",
       "b": "In a split second, the old brain decides whether to flee, eat or mate. Social validation tells us what is normal, reviews tell us what others concluded, and similarity and attractiveness tell us whom to believe. A page that shows people we'd trust doing what it wants us to do uses all of them at once.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "Hotel cards saying most guests who had stayed in this same room reused their towels got more reuse than cards making an environmental case.",
+        "label": "Hotel towel study, Goldstein, Cialdini and Griskevicius (2008)"
+       },
+       {
+        "t": "Opower mailed households reports comparing their energy use with similar neighbors, which nudged heavy users to cut back.",
+        "label": "Opower home energy reports (2008 onward)"
+       }
+      ]
      }
     ]
    },
@@ -266,31 +440,89 @@
         "t": "We repay more than we got",
         "l": "The debt lingers until paid, and we usually return something worth more than the original gift.",
         "b": "In Regan's study, people given a free soda by a stranger were twice as likely to buy his raffle tickets, which cost far more than the soda. Strangers who got Christmas cards from researchers kept sending cards back for years. A charity mailing with free address labels almost doubled donations, from 18 to 35 percent.",
-        "e": "The author once sent a business friend a holiday gift. Twenty years later they still swap gifts, including a box of cheese she doesn't need."
+        "e": "The author once sent a business friend a holiday gift. Twenty years later they still swap gifts, including a box of cheese she doesn't need.",
+        "w": [
+         {
+          "t": "Subjects who were given an unasked-for Coke by a fellow participant later bought more of his raffle tickets, often spending more than the Coke was worth.",
+          "label": "Dennis Regan's Coke study (1971)"
+         }
+        ]
        },
        {
         "t": "Only gifts with no strings count",
         "l": "A free offer you had to earn feels like a trade, not a gift, so it creates no debt.",
         "b": "Free shipping on orders over $75 is an even exchange: you spent more, they waived shipping. Zappos shipping free both ways, no conditions, feels like a real gift.",
-        "e": "Lands End once mailed the author a small ornament just to say thanks. Fifteen years later she still checks Lands End first."
+        "e": "Lands End once mailed the author a small ornament just to say thanks. Fifteen years later she still checks Lands End first.",
+        "img": {
+         "src": "img/07.jpg",
+         "cap": "A gift shop banner offers free shipping only on orders of 75 dollars or more. Because the visitor must spend to earn it, the offer feels like a trade rather than a gift and creates no debt.",
+         "alt": "Banner offering free shipping on orders over 75 dollars",
+         "p": "section 8"
+        }
        },
        {
         "t": "Useful information is a gift",
         "l": "Free guides, helpful recommendations or a donation made on your behalf all count as gifts that trigger repayment.",
-        "b": "In Gamberini's study, a site either demanded a form before showing its information (reward) or showed it first and asked afterward (reciprocity). The second approach got twice as many forms filled in. It's fine to ask for the return favor openly."
+        "b": "In Gamberini's study, a site either demanded a form before showing its information (reward) or showed it first and asked afterward (reciprocity). The second approach got twice as many forms filled in. It's fine to ask for the return favor openly.",
+        "img": {
+         "src": "img/09.jpg",
+         "cap": "A music retailer's page labels the anatomy of an acoustic guitar and explains tonewoods. Helpful information like this works as a gift that can trigger the urge to give back.",
+         "alt": "Labeled acoustic guitar diagram with explanatory text",
+         "p": "section 8"
+        },
+        "w": [
+         {
+          "t": "HubSpot built its business by giving away marketing ebooks, templates and a free website grading tool, then offering its paid software.",
+          "label": "HubSpot free content and Website Grader"
+         }
+        ]
        },
        {
         "t": "Give first, ask later",
         "l": "Lead with something genuinely free and useful, then ask, because the visitor now wants to even the score.",
         "b": "Debt is strong and lasting, it pays back extra, and only real gifts create it. So the order matters: a site should give before it asks for a purchase, signup or data.",
-        "k": "join"
+        "k": "join",
+        "img": {
+         "src": "img/10.jpg",
+         "cap": "A detailed guide on what to look for in an acoustic guitar ends with a link to shop for one. The site gives useful information first and then asks for the purchase right after.",
+         "alt": "Guitar buying guide followed by a Shop for Acoustic Guitar link",
+         "p": "section 8"
+        },
+        "w": [
+         {
+          "t": "Costco hands out free food samples in its aisles, and shoppers often buy the product they just tasted.",
+          "label": "Costco free samples"
+         },
+         {
+          "t": "Wikipedia gives its content away and only later shows donation banners reminding readers how much they use it.",
+          "label": "Wikipedia fundraising banners"
+         }
+        ]
+       }
+      ],
+      "img": {
+       "src": "img/08.jpg",
+       "cap": "The Coast Guard site offers free videos, screen savers and more to download with no strings attached. A free gift like this makes visitors feel they owe something back.",
+       "alt": "Coast Guard web page offering free downloads",
+       "p": "section 8"
+      },
+      "w": [
+       {
+        "t": "Hare Krishna members in airports pressed a flower into travelers' hands before asking for a donation. Many people gave even though they didn't want the flower.",
+        "label": "Hare Krishna airport flowers (1970s)"
        }
       ]
      },
      {
       "t": "Backing down is a gift too",
       "l": "Ask for something big, accept the no, then ask for what you really wanted, and the retreat feels like a favor to repay.",
-      "b": "This is **concession**, or \"rejection then retreat\". A parent asking the school board for $7,500 and then offering a $5,000 plan walks out with $5,000.\n\nIn Cialdini's study, only 17 percent agreed to chaperone troubled youth to the zoo. When first asked to counsel youth for two years (everyone refused), 50 percent then agreed, and 85 percent of them actually showed up. The first request must be large but still reasonable, and the retreat must seem fair."
+      "b": "This is **concession**, or \"rejection then retreat\". A parent asking the school board for $7,500 and then offering a $5,000 plan walks out with $5,000.\n\nIn Cialdini's study, only 17 percent agreed to chaperone troubled youth to the zoo. When first asked to counsel youth for two years (everyone refused), 50 percent then agreed, and 85 percent of them actually showed up. The first request must be large but still reasonable, and the retreat must seem fair.",
+      "w": [
+       {
+        "t": "Students who first refused to counsel juvenile offenders for two years were much more likely to agree to the smaller request that followed: chaperoning them on a day at the zoo.",
+        "label": "Cialdini's door-in-the-face study (1975)"
+       }
+      ]
      },
      {
       "t": "We act to fit our self-personas",
@@ -304,19 +536,41 @@
       "t": "Small yeses lead to big ones",
       "l": "Agreeing to a small request shifts our self-image a little, which makes a bigger related request easier to accept.",
       "b": "Freedman and Fraser asked Palo Alto homeowners to put a huge, ugly DRIVE CAREFULLY sign on their lawn. About 20 percent agreed. Among those who had earlier put a tiny Drive Carefully sticker in their car window, 76 percent agreed, and 46 percent among those who had signed an unrelated petition to keep California beautiful.\n\nOnline, a trivia game that donates clean water for each right answer turns a quiz fan into \"a person who donates aid\", ready for a real donation.",
-      "e": "A lifelong PC user bought an iPod, felt a small twinge, and a few years later bought a Mac without noticing the slide."
+      "e": "A lifelong PC user bought an iPod, felt a small twinge, and a few years later bought a Mac without noticing the slide.",
+      "w": [
+       {
+        "t": "Homeowners who first agreed to display a small safe-driving sign were far more likely to later accept a large, ugly \"Drive Carefully\" billboard in their yard.",
+        "label": "Freedman and Fraser foot-in-the-door study (1966)"
+       }
+      ]
      },
      {
       "t": "Written and public commitments stick",
       "l": "Writing a view down, or stating it to others, locks it in far more than holding it silently.",
-      "b": "In Deutsch and Gerard's line-length study, people who wrote their estimate on paper were five times less likely to switch to the group's wrong answer than people whose writing was instantly erased. Signing made no further difference.\n\nA post-purchase survey quietly gets a customer to state support. A public review commits them more, and a positive review makes them want to stay consistent with the company."
+      "b": "In Deutsch and Gerard's line-length study, people who wrote their estimate on paper were five times less likely to switch to the group's wrong answer than people whose writing was instantly erased. Signing made no further difference.\n\nA post-purchase survey quietly gets a customer to state support. A public review commits them more, and a positive review makes them want to stay consistent with the company.",
+      "w": [
+       {
+        "t": "The site lets users write down a goal, name a referee, and stake money on it, using public written commitment to keep them on track.",
+        "label": "stickK.com (2008)"
+       }
+      ]
      },
      {
       "t": "Chosen or hard-won commitment runs deepest",
       "l": "We commit most when we feel we chose freely, and going through difficulty for something deepens our loyalty.",
       "b": "A large reward gets action but not ownership, so commitment fades. A mild nudge works better, because we then explain our behavior as our own choice. Pain works too: the harder it was to get, the more committed we become.",
       "q": "You would think that these problems would erode my commitment to Apple, but it did just the opposite. It strengthened my commitment.",
-      "p": "Section 12 (ch. 7)"
+      "p": "Section 12 (ch. 7)",
+      "w": [
+       {
+        "t": "Women who went through an embarrassing initiation to join a discussion group rated its dull discussion more highly than those who joined easily.",
+        "label": "Aronson and Mills initiation study (1959)"
+       },
+       {
+        "t": "People valued storage boxes they had assembled themselves more than identical pre-built ones.",
+        "label": "IKEA effect, Norton, Mochon and Ariely (2011)"
+       }
+      ]
      },
      {
       "t": "Each small yes reshapes who we think we are",
@@ -340,27 +594,83 @@
        {
         "t": "Limited stock creates urgency",
         "l": "\"Only two left in your size\" makes us buy before it's gone.",
-        "e": "Long lines and waits for the first iPhone and some hybrid cars made people want them more, not less."
+        "e": "Long lines and waits for the first iPhone and some hybrid cars made people want them more, not less.",
+        "img": {
+         "src": "img/11.jpg",
+         "cap": "A shoe listing notes there is only one left in the shopper's size. Signaling limited stock like this pushes people to buy before it is gone.",
+         "alt": "Shoe product listing marked Only 1 left",
+         "p": "section 9"
+        },
+        "w": [
+         {
+          "t": "Booking.com shows messages like \"Only 1 room left at this price\" on hotel listings to push visitors to book right away.",
+          "label": "Booking.com scarcity messages"
+         }
+        ]
        },
        {
         "t": "Deadlines create urgency",
         "l": "\"For a limited time only\" or \"book now for this fare\" makes time itself scarce.",
-        "e": "A car dealer's end-of-month deal sold the author's friend a car that same afternoon, though she saw the tactic clearly."
+        "e": "A car dealer's end-of-month deal sold the author's friend a car that same afternoon, though she saw the tactic clearly.",
+        "img": {
+         "src": "img/12.jpg",
+         "cap": "A sales page urges \"Start TODAY! For a LIMITED TIME only $97.00\" above a big ORDER NOW link. The limited time window makes time itself the scarce thing.",
+         "alt": "Sales page with limited time offer text and an Order Now arrow",
+         "p": "section 9"
+        },
+        "w": [
+         {
+          "t": "Amazon's Lightning Deals show a countdown timer and a bar showing how much of the stock is claimed, putting both time and quantity pressure on the shopper.",
+          "label": "Amazon Lightning Deals"
+         }
+        ]
        },
        {
         "t": "Exclusive information feels truer",
         "l": "Information that costs money or needs membership seems more accurate than the free version.",
-        "b": "A paid newsletter may say the same things as a free one but feels more valuable. Obama's 2008 campaign offered registered supporters news, like the running mate pick, before the public."
+        "b": "A paid newsletter may say the same things as a free one but feels more valuable. Obama's 2008 campaign offered registered supporters news, like the running mate pick, before the public.",
+        "img": {
+         "src": "img/14.jpg",
+         "cap": "A campaign signup form promises \"Be the First to Know\" who the running mate will be. Information reserved for members feels more special and valuable than news everyone gets.",
+         "alt": "Sign-up form titled Be the First to Know with email and phone fields",
+         "p": "section 9"
+        }
        },
        {
         "t": "Pricey or banned means desirable",
-        "l": "We unconsciously treat expensive as better, and anything forbidden becomes the most wanted of all."
+        "l": "We unconsciously treat expensive as better, and anything forbidden becomes the most wanted of all.",
+        "w": [
+         {
+          "t": "People tasted the same wine labeled at different prices and said they enjoyed the \"expensive\" one more. Brain scans showed more activity in pleasure-related areas too.",
+          "label": "Plassmann et al. wine price study (2008)"
+         },
+         {
+          "t": "After Miami banned phosphate detergents, residents rated the now-forbidden detergents as more effective, and some drove to other counties to stock up.",
+          "label": "Miami phosphate detergent ban (early 1970s)"
+         }
+        ]
        },
        {
         "t": "Scarcity pushes us to act now",
         "l": "Making stock, time or access seem limited doesn't just raise value, it turns browsing into buying.",
         "b": "Each form of scarcity says the same thing to the old brain: wait, and you may lose your chance.",
-        "k": "join"
+        "k": "join",
+        "img": {
+         "src": "img/13.jpg",
+         "cap": "A car ad shouts \"ON Sale TODAY! TODAY ONLY\" and invites you to drive the SUV off the lot today. The one-day limit is meant to turn looking into buying on the spot.",
+         "alt": "White SUV under a banner reading On Sale Today, Today Only",
+         "p": "section 9"
+        }
+       }
+      ],
+      "w": [
+       {
+        "t": "People rated identical cookies as more desirable when they came from a jar holding two cookies than from a jar holding ten.",
+        "label": "Worchel cookie jar study (1975)"
+       },
+       {
+        "t": "Gmail launched as invitation-only, and invites were so coveted that people sold them on eBay.",
+        "label": "Gmail invite-only beta (2004)"
        }
       ]
      },
@@ -408,26 +718,60 @@
        {
         "t": "Framing as loss scares us off",
         "l": "\"A 90 percent chance of living\" persuades patients; \"a 10 percent chance of dying\" frightens them away, though they're the same.",
-        "b": "Damasio cites this from medical research: even a word choice can trigger fear of losing."
+        "b": "Damasio cites this from medical research: even a word choice can trigger fear of losing.",
+        "w": [
+         {
+          "t": "Facing a disease outbreak, most people chose a program described as saving 200 of 600 people but rejected the same program described as letting 400 die.",
+          "label": "Tversky and Kahneman's Asian disease problem (1981)"
+         }
+        ]
        },
        {
         "t": "Make having feel like owning",
         "l": "Once people feel something is theirs, a site can lean on their reluctance to give it up.",
         "b": "Possession, near-possession and the wording of a choice all switch on the same reluctance. Show the full thing first and describe it as something to keep.",
-        "k": "join"
+        "k": "join",
+        "w": [
+         {
+          "t": "A free month of Spotify Premium or Netflix lets people settle in with playlists and profiles, so cancelling feels like losing something they already have.",
+          "label": "Streaming free trials"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Students given a coffee mug demanded about twice as much to sell it as other students were willing to pay for the same mug.",
+        "label": "Endowment effect mug study, Kahneman, Knetsch and Thaler (1990)"
        }
       ]
      },
      {
       "t": "Fear of losing privacy and security cuts both ways",
       "l": "Worry about personal data or identity theft can stop people acting on a site, or move them to act if the site eases it.",
-      "b": "A friend who took a fun online IQ test gave a fake birthday when it asked personal questions. Many older people avoided buying online for fear of identity theft. Giving useful information before asking for data (from the reciprocity research) eases the fear. An identity protection service like LifeLock turns the same fear, told through stories, into its pitch."
+      "b": "A friend who took a fun online IQ test gave a fake birthday when it asked personal questions. Many older people avoided buying online for fear of identity theft. Giving useful information before asking for data (from the reciprocity research) eases the fear. An identity protection service like LifeLock turns the same fear, told through stories, into its pitch.",
+      "w": [
+       {
+        "t": "Checkout pages display trust seals and the browser padlock to calm fears about card theft at the moment of payment.",
+        "label": "Norton Secured seal and HTTPS padlock"
+       },
+       {
+        "t": "Apple turned privacy worry into a reason to buy, with ads and billboards built around the line \"Privacy. That's iPhone.\"",
+        "label": "Apple privacy campaign (2019)"
+       }
+      ]
      },
      {
       "t": "Design so acting means keeping, not losing",
       "l": "Since the brain guards against loss above all, the strongest pages frame the click as holding on to something and the hesitation as the risk.",
       "b": "Scarcity makes not acting feel like a lost chance. The early alarm system means loss is felt before it is thought. Our grip on what we have makes removing anything painful. And privacy fears show the lever works against a site too, unless the site removes that fear.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "Duolingo frames a daily lesson as protecting your streak, so skipping a day feels like losing what you built.",
+        "label": "Duolingo streaks"
+       }
+      ]
      }
     ]
    },
@@ -441,35 +785,87 @@
       "b": "Iyengar and Lepper set up a jam tasting in a grocery store. Twenty-four jams drew 60 percent of passersby and six drew 40 percent, but 30 percent of the six-jam tasters bought, against 3 percent of the 24-jam tasters. Per 100 shoppers that's 12 buyers against 2. People also focus on only one or two features of a product at a time.",
       "q": "Too many choices just makes us freeze and then we make no choice at all.",
       "p": "Section 10 (ch. 5)",
-      "e": "Faced with hundreds of near-identical hard drives, the author needed ten visits and three hours to buy one."
+      "e": "Faced with hundreds of near-identical hard drives, the author needed ten visits and three hours to buy one.",
+      "w": [
+       {
+        "t": "A tasting table with 24 jams drew more shoppers than one with 6, but far fewer of them bought any jam.",
+        "label": "Iyengar and Lepper jam study (2000)"
+       },
+       {
+        "t": "Studies of company retirement plans found that employees were less likely to sign up as the number of funds offered grew.",
+        "label": "401(k) fund choice research, Iyengar and colleagues (2004)"
+       }
+      ]
      },
      {
       "t": "Analyzing a choice spoils it",
       "l": "Choices made by gut feel hold up better over time than choices we pick apart with lists of reasons.",
-      "b": "In Wilson's study, people preferred one of four identical pairs of pantyhose (mostly the one on the right) and then claimed it was softer or stronger. Couples who listed why they liked their partner broke up sooner. People who analyzed art posters were less happy with them two weeks later.\n\nDijksterhuis and van Olden found people who were distracted by anagrams before picking a poster, so they decided unconsciously, were the most satisfied."
+      "b": "In Wilson's study, people preferred one of four identical pairs of pantyhose (mostly the one on the right) and then claimed it was softer or stronger. Couples who listed why they liked their partner broke up sooner. People who analyzed art posters were less happy with them two weeks later.\n\nDijksterhuis and van Olden found people who were distracted by anagrams before picking a poster, so they decided unconsciously, were the most satisfied.",
+      "w": [
+       {
+        "t": "Students who simply tasted jams ranked them much like Consumer Reports experts did. Students told to list their reasons first produced rankings that matched the experts far less.",
+        "label": "Wilson and Schooler jam study (1991)"
+       }
+      ]
      },
      {
       "t": "The mid brain wants it now",
       "l": "Imagining a reward right away lights up the brain's pleasure areas, which compete with the planning brain that is willing to wait.",
-      "b": "McClure's brain scans showed waiting for $40 later engaged the pre-frontal cortex, while $5 now engaged the mid brain's pleasure areas. Online shopping lacks the look and feel of a product in hand, so a site has to supply immediacy another way: \"order in the next 19 minutes, get it tomorrow\", or instant downloads like iTunes songs."
+      "b": "McClure's brain scans showed waiting for $40 later engaged the pre-frontal cortex, while $5 now engaged the mid brain's pleasure areas. Online shopping lacks the look and feel of a product in hand, so a site has to supply immediacy another way: \"order in the next 19 minutes, get it tomorrow\", or instant downloads like iTunes songs.",
+      "w": [
+       {
+        "t": "Children offered one marshmallow now or two if they waited often struggled and gave in. The pull of the immediate reward was hard to resist.",
+        "label": "Stanford marshmallow test, Walter Mischel (1970s)"
+       },
+       {
+        "t": "Amazon Prime sold fast delivery as a membership, tapping the wish to have a purchase now rather than later.",
+        "label": "Amazon Prime two-day shipping (2005)"
+       }
+      ]
      },
      {
       "t": "Contrast sets what a price feels like",
       "l": "The old brain judges by simple comparisons, so a $90 case seems steep next to a $10 one but cheap next to a $690 camera.",
-      "b": "That's why up-selling works only at the moment of the big purchase. Afterwards we comparison-shop accessories against each other, and later we add a logical reason, like protecting our investment."
+      "b": "That's why up-selling works only at the moment of the big purchase. Afterwards we comparison-shop accessories against each other, and later we add a logical reason, like protecting our investment.",
+      "w": [
+       {
+        "t": "Offering a print-only subscription at the same price as print plus web made the bundle look like a bargain, and most people chose it.",
+        "label": "Dan Ariely's Economist subscription example (2008)"
+       }
+      ]
      },
      {
       "t": "First on the list wins",
       "l": "People mostly pick whatever appears first, then explain it with reasons about features.",
       "b": "In Felfernig's study, a site recommended four tents compared on ten features. People picked the first-listed tent 200 times and the other three combined 60 times, then justified it as \"the most waterproof\". This is the **order effect**.",
       "q": "Make sure the first item is the one you'd like to sell the most.",
-      "p": "Section 10 (ch. 5)"
+      "p": "Section 10 (ch. 5)",
+      "w": [
+       {
+        "t": "Election research has found that candidates listed first on the ballot gain a small share of extra votes.",
+        "label": "Ballot order effect, Jon Krosnick's research"
+       },
+       {
+        "t": "The top Google search result gets a far larger share of clicks than the results below it.",
+        "label": "Google search result position"
+       }
+      ]
      },
      {
       "t": "Make the choice easy for the gut",
       "l": "Offer a few options, put the preferred one first, set useful contrasts, and promise it soon, because the gut decides and the mind explains.",
       "b": "Fewer options prevent freezing. Not pushing people to analyze keeps them happy afterwards. Immediacy wakes the mid brain, contrast feeds the old brain's quick judgments, and order quietly makes the pick.",
-      "k": "join"
+      "k": "join",
+      "w": [
+       {
+        "t": "On his return to Apple, Steve Jobs cut a sprawling product line down to a simple grid of four computers: consumer and pro, desktop and portable.",
+        "label": "Apple four-quadrant lineup (1997)"
+       },
+       {
+        "t": "In-N-Out has kept its short menu of a few burgers, fries and drinks for decades.",
+        "label": "In-N-Out Burger menu"
+       }
+      ]
      }
     ]
    },
@@ -482,7 +878,13 @@
      {
       "t": "Principles are strongest in combination",
       "l": "Each lever works alone, but pairing them, like scarcity with popularity or a story with danger, pulls much harder.",
-      "b": "Examples from across the book:\n\n- Few cookies left plus many people liking them.\n- An attractive person plus a hint of sex.\n- A story plus a photo plus danger, as on LifeLock.\n- A review that is social proof for readers and a public commitment for its writer."
+      "b": "Examples from across the book:\n\n- Few cookies left plus many people liking them.\n- An attractive person plus a hint of sex.\n- A story plus a photo plus danger, as on LifeLock.\n- A review that is social proof for readers and a public commitment for its writer.",
+      "w": [
+       {
+        "t": "Each Groupon deal ran for one day only and kicked in only once enough people bought it, stacking a deadline with a visible crowd of other buyers.",
+        "label": "Groupon daily deals (2008)"
+       }
+      ]
      },
      {
       "t": "We bend every technology toward talking",
@@ -493,7 +895,17 @@
        {
         "t": "Inventors miss the social use",
         "l": "Inventors judge new tech by present habits, so they rarely foresee how people will use it to connect.",
-        "b": "A Motorola engineer told the author his team shelved the cell phone for years, expecting to sell about ten, for heads of state to prevent world war. He never pictured people calling home to ask whether to pick up milk."
+        "b": "A Motorola engineer told the author his team shelved the cell phone for years, expecting to sell about ten, for heads of state to prevent world war. He never pictured people calling home to ask whether to pick up milk.",
+        "w": [
+         {
+          "t": "SMS was built into mobile networks mainly for service messages. Ordinary users turned it into one of the most popular ways to talk.",
+          "label": "Text messaging (1990s)"
+         },
+         {
+          "t": "Flickr began as a feature of an online game before its makers saw people mainly wanted to share photos with each other.",
+          "label": "Flickr (2004)"
+         }
+        ]
        },
        {
         "t": "Users pull tools into the home",
@@ -516,7 +928,13 @@
      {
       "t": "Ideas now spread person to person",
       "l": "Social sites let content pass virally from friend to friend, reaching mass audiences in hours.",
-      "e": "The author's son posted a funny video of himself after wisdom-tooth surgery. Within hours a stranger in the grocery store told her how funny it was."
+      "e": "The author's son posted a funny video of himself after wisdom-tooth surgery. Within hours a stranger in the grocery store told her how funny it was.",
+      "w": [
+       {
+        "t": "People filmed themselves dumping ice water on their heads and named friends to do it next, spreading the challenge worldwide in weeks and raising money for ALS research.",
+        "label": "ALS Ice Bucket Challenge (2014)"
+       }
+      ]
      },
      {
       "t": "Mass interpersonal persuasion",
@@ -539,14 +957,30 @@
         "t": "Each step needs its own nudge",
         "l": "A social site grows only if it plans what moves people from hearing, to trying, to creating and sharing.",
         "b": "The last step closes the loop: content people are proud of gets shared, which brings the next wave of discoverers.",
-        "k": "join"
+        "k": "join",
+        "w": [
+         {
+          "t": "Dropbox gave users extra free storage for each friend they referred. That moved existing users from simply using the service to recruiting others.",
+          "label": "Dropbox referral program (2008)"
+         },
+         {
+          "t": "LinkedIn's profile completeness bar nudged new members to keep adding to their profiles until they were fully involved.",
+          "label": "LinkedIn profile strength meter"
+         }
+        ]
        }
       ]
      },
      {
       "t": "Popular social apps run on old principles",
       "l": "The fastest-spreading Facebook apps use reciprocity, social validation and similarity to grow.",
-      "b": "Weiksner, Fogg and Liu analyzed apps like Poke and Superwall. If you poke me, I feel I should poke you back. That is reciprocity spreading an app."
+      "b": "Weiksner, Fogg and Liu analyzed apps like Poke and Superwall. If you poke me, I feel I should poke you back. That is reciprocity spreading an app.",
+      "w": [
+       {
+        "t": "FarmVille let players send free gifts to Facebook friends and ask neighbors for help. That built reciprocity loops that made it one of Facebook's biggest games.",
+        "label": "FarmVille (2009)"
+       }
+      ]
      },
      {
       "t": "The next big thing will be social",

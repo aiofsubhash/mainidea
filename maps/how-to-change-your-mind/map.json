@@ -39,7 +39,13 @@
       "b": "Habits spare us from thinking through every situation from scratch. The price is that we stop paying attention and live slightly in the future, anticipating and worrying. Travel, art and nature can briefly wake us up. Psychedelics may do the same.",
       "q": "The good thing is I’m seldom surprised. The bad thing is I’m seldom surprised.",
       "p": "Prologue, section 8",
-      "e": "In a foreign city you suddenly notice street signs, smells and faces that you would walk past at home."
+      "e": "In a foreign city you suddenly notice street signs, smells and faces that you would walk past at home.",
+      "w": [
+       {
+        "t": "Violinist Joshua Bell played Bach on a priceless Stradivarius in a Washington subway station at rush hour. Almost every commuter hurried past without stopping, too locked into routine to notice.",
+        "label": "Joshua Bell subway experiment (2007)"
+       }
+      ]
      },
      {
       "t": "Perception is a controlled guess",
@@ -47,14 +53,30 @@
       "b": "Neuroscientists describe the brain as a *prediction machine*. It takes in just enough sensory data to make a best guess and fills in the rest from memory. Pollan tested this with the hollow mask illusion: a sober brain insists a hollow face pops outward, because faces always do.",
       "q": "it is less a window on reality than the product of our imaginations, a kind of controlled hallucination",
       "p": "Ch. 5, section 13",
-      "e": "You see a fractal pattern of green dots and instantly read it as leaves on a tree."
+      "e": "You see a fractal pattern of green dots and instantly read it as leaves on a tree.",
+      "w": [
+       {
+        "t": "A photo of a striped dress split the internet between blue-and-black and white-and-gold. Viewers' brains made different guesses about the lighting and then 'saw' different colors.",
+        "label": "The Dress (2015)"
+       },
+       {
+        "t": "A hollow mask seen from behind still looks like a normal outward face. The brain's strong expectation of convex faces overrides the actual depth cues.",
+        "label": "Hollow-mask illusion"
+       }
+      ]
      },
      {
       "t": "The mind runs a reducing valve",
       "l": "Huxley proposed that ordinary awareness filters out most of reality so we can survive.",
       "b": "Aldous Huxley, borrowing from the philosopher Henri Bergson, called this filter a *reducing valve*. It lets through only the narrow band of experience that helps us get fed, liked and ahead. Psychedelics, he thought, open the valve wider.",
       "q": "a measly trickle of the kind of consciousness which will help us to stay alive",
-      "p": "Ch. 4, section 12"
+      "p": "Ch. 4, section 12",
+      "w": [
+       {
+        "t": "Viewers counting basketball passes often failed to notice a person in a gorilla suit walking through the scene. Attention filters out even striking things that don't fit the task.",
+        "label": "Invisible gorilla study, Simons and Chabris (1999)"
+       }
+      ]
      },
      {
       "t": "Children see with lantern consciousness",
@@ -105,7 +127,13 @@
       "b": "Stamets is a self-taught mycologist with patents, new species and wild theories. Some of the theories proved right, for example that fungal networks under a forest link trees and pass along nutrients and warnings. Pollan compares him to Alexander von Humboldt, who believed feeling and imagination are tools for knowing nature, not obstacles to it.",
       "q": "Instead of seeing nature as a collection of discrete objects, the Romantic scientists … saw a densely tangled web of subjects, each acting on the other",
       "p": "Ch. 2, section 10",
-      "e": "Stamets worked out that bees visit woodpiles to medicate themselves on a fungus that fights hive disease."
+      "e": "Stamets worked out that bees visit woodpiles to medicate themselves on a fungus that fights hive disease.",
+      "w": [
+       {
+        "t": "Jane Goodall gave the chimpanzees she studied names instead of numbers and described their personalities and emotions. Many scientists objected at the time, but her approach changed how primates are understood.",
+        "label": "Jane Goodall at Gombe (1960s)"
+       }
+      ]
      },
      {
       "t": "Fungus and human mind co-evolved",
@@ -162,7 +190,13 @@
         "b": "*Set* is your mindset and expectations. *Setting* is the room, the people and the music. Hubbard first grasped this, bringing flowers, pictures and music into cold hospital rooms. Leary later named it. A Toronto trial that blindfolded and restrained patients got bad trips and poor results. Freudian patients came back with Freudian insights, and Jungian patients with Jungian ones.",
         "q": "under LSD the fondest theories of the therapist are confirmed by his patient",
         "p": "Ch. 3, section 11",
-        "e": "Pollan's own mushroom trip in quiet woods was joyful, while one in a busy Manhattan park was spent worrying who could tell."
+        "e": "Pollan's own mushroom trip in quiet woods was joyful, while one in a busy Manhattan park was spent worrying who could tell.",
+        "w": [
+         {
+          "t": "In the Good Friday Experiment, divinity students were given psilocybin or a placebo during a church service. Many who got the drug in that religious setting reported profound mystical experiences.",
+          "label": "Marsh Chapel Good Friday Experiment (1962)"
+         }
+        ]
        },
        {
         "t": "The experience, not the chemical, heals",
@@ -184,7 +218,13 @@
         "l": "Timothy Leary abandoned careful science and set out to turn on a whole generation.",
         "b": "Leary's Harvard Psilocybin Project, launched in 1960, was more party than experiment. His Concord Prison results were later found to be exaggerated. Fired in 1963, he took up the guru role, preached \"turn on, tune in, drop out,\" and fused psychedelics with the counterculture. Elders like Hubbard, Huxley and Osmond wanted to turn on elites quietly. Leary wanted everyone, now.",
         "q": "it would probably be more accurate to say they were thrown over the laboratory wall",
-        "p": "Ch. 3, section 11"
+        "p": "Ch. 3, section 11",
+        "w": [
+         {
+          "t": "At the Human Be-In in San Francisco's Golden Gate Park, Leary urged a huge crowd to 'turn on, tune in, drop out.' He was no longer speaking as a researcher. He was a public evangelist for the drugs.",
+          "label": "Human Be-In (1967)"
+         }
+        ]
        },
        {
         "t": "An acid that dissolves every line",
@@ -198,7 +238,13 @@
         "l": "A moral panic ended nearly all research, and a generation of doctors never learned what had been found.",
         "b": "Lurid headlines, a chromosome-damage scare that was later refuted, and real emergency-room cases fed the panic. Sandoz withdrew LSD in 1966, the FDA halted dozens of programs, and the drugs were banned in 1970. Only Spring Grove in Maryland continued, until 1976. Psychiatrists trained in the 1990s had never heard of the old work.",
         "q": "Can you think of another area of science thought to be so dangerous and taboo that all research gets shut down for decades? It’s unprecedented in modern science.",
-        "p": "Ch. 1, section 9"
+        "p": "Ch. 1, section 9",
+        "w": [
+         {
+          "t": "The US Controlled Substances Act placed LSD and psilocybin in Schedule I, defined as having no accepted medical use. That made research legally and practically very hard for decades.",
+          "label": "Controlled Substances Act (1970)"
+         }
+        ]
        },
        {
         "t": "Powerful medicines need a container",
@@ -206,7 +252,23 @@
         "k": "join",
         "b": "Leary's do-it-yourself approach, the drugs' boundary-dissolving force and the panic that followed all teach the same lesson. Cultures with long psychedelic traditions surround them with ritual and a shaman. Each first-wave model was really an attempt to build such a vessel. The counterculture decided none was needed, and that proved a mistake.",
         "q": "the great lesson of the 1960s experiment with psychedelics: the importance of finding the proper context, or container, for these powerful chemicals and experiences",
-        "p": "Ch. 3, section 11"
+        "p": "Ch. 3, section 11",
+        "w": [
+         {
+          "t": "US federal law protects members of the Native American Church who use peyote within their religious ceremonies. The ritual setting is what is recognized and permitted.",
+          "label": "American Indian Religious Freedom Act Amendments (1994)"
+         },
+         {
+          "t": "The US Supreme Court ruled that a small church could keep using ayahuasca tea in its sacramental rituals despite federal drug law.",
+          "label": "Gonzales v. O Centro Espírita (2006)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Ken Kesey first took LSD as a paid volunteer in government-funded research at a California veterans hospital. He went on to throw public 'Acid Tests' that helped launch the psychedelic counterculture.",
+        "label": "Ken Kesey's Acid Tests (1965 to 1966)"
        }
       ]
      },
@@ -242,7 +304,13 @@
         "k": "join",
         "b": "The outsiders supplied the vision, Griffiths supplied the credibility, and the results supplied the proof. Together they let science study mystical states prospectively, which had never been possible. Religion scholar Huston Smith saw the irony that the most modern tool was undermining modern secularism.",
         "q": "It uses science, which modernity trusts, to undermine modernity’s secularism.",
-        "p": "Ch. 1, section 9"
+        "p": "Ch. 1, section 9",
+        "w": [
+         {
+          "t": "Andrew Newberg scanned the brains of Tibetan Buddhist meditators and Franciscan nuns at the height of prayer or meditation. He found changes in regions linked to the sense of where the self ends.",
+          "label": "Newberg's brain scans, 'Why God Won't Go Away' (2001)"
+         }
+        ]
        }
       ]
      },
@@ -252,7 +320,13 @@
       "k": "join",
       "b": "The early discoveries, the 1960s crash and the careful revival together reframe the danger. In clinical settings with screening and supervision, almost no serious adverse events have occurred among roughly a thousand modern volunteers. Real risks remain in uncontrolled use: panic, dangerous behavior, and psychosis in people predisposed to it. Bad trips are real. The history shows the container decides the outcome.",
       "q": "psychedelics are far more frightening to people than they are dangerous",
-      "p": "Prologue, section 8"
+      "p": "Prologue, section 8",
+      "w": [
+       {
+        "t": "A panel led by David Nutt scored 20 drugs on harm to users and others. Alcohol ranked most harmful overall, and magic mushrooms ranked least harmful.",
+        "label": "Nutt et al., The Lancet (2010)"
+       }
+      ]
      }
     ]
    },
@@ -301,7 +375,13 @@
         "l": "People insist the experience is beyond language, even as they struggle to describe it.",
         "b": "James called this *ineffability*. Bill Richards compares it to a caveman zapped into Manhattan and back, with no words for skyscrapers or phones.",
         "q": "We’ve got five crayons when we need fifty thousand different shades.",
-        "p": "Ch. 1, section 9"
+        "p": "Ch. 1, section 9",
+        "w": [
+         {
+          "t": "Wittgenstein closed his Tractatus with 'Whereof one cannot speak, thereof one must be silent,' and treated the mystical as something that shows itself but can't be said.",
+          "label": "Wittgenstein, Tractatus (1921)"
+         }
+        ]
        },
        {
         "t": "It arrives as revealed truth",
@@ -345,14 +425,26 @@
       "t": "They mimic serotonin at one receptor",
       "l": "Classic psychedelics look so much like serotonin that they unlock a particular receptor in the brain's outer layer.",
       "b": "LSD, psilocybin and DMT are *tryptamines*, cousins of the brain chemical serotonin. They act mainly on the *5-HT2A* receptor, which is abundant in the cortex. In 1998 Franz Vollenweider showed that blocking this receptor stops the psilocybin experience entirely. Knowing the lock still does not explain what we feel.",
-      "p": "Ch. 5, section 13"
+      "p": "Ch. 5, section 13",
+      "w": [
+       {
+        "t": "Franz Vollenweider's team gave volunteers ketanserin, a drug that blocks the 5-HT2A serotonin receptor, before psilocybin. The blocker largely prevented the psychedelic effects, pointing to that receptor as the key.",
+        "label": "Vollenweider ketanserin study (1998)"
+       }
+      ]
      },
      {
       "t": "Activity drops where the self lives",
       "l": "Psilocybin reduces activity in the default mode network, and the bigger the drop, the more the self dissolves.",
       "b": "Carhart-Harris expected the brain to light up and instead saw activity fall. The fall was concentrated in the *default mode network* (DMN), discovered in 2001, which is active when we daydream, reflect on ourselves, worry and imagine past and future. It acts like an orchestra conductor and builds the ego. Brains of expert meditators show the same quieting.",
       "q": "The mystical experience may just be what it feels like when you deactivate the brain’s default mode network.",
-      "p": "Ch. 5, section 13"
+      "p": "Ch. 5, section 13",
+      "w": [
+       {
+        "t": "Brain scans by Judson Brewer's group found that experienced meditators showed less default mode network activity than beginners. Without any drug, they turned down the same self-related network.",
+        "label": "Brewer et al., PNAS (2011)"
+       }
+      ]
      },
      {
       "t": "Distant brain regions start talking",
@@ -395,14 +487,26 @@
         "l": "Losing your self on the couch feels like dying and coming back, which takes the edge off the real thing.",
         "b": "Patients described cremation, becoming soil taken up by tree roots, or peering over the edge of an abyss and choosing to return. Many came back sure that something continues. Pollan notes this can be read in natural terms too: molecules really are taken up by roots.",
         "q": "A high-dose psychedelic experience is death practice",
-        "p": "Ch. 6, section 14"
+        "p": "Ch. 6, section 14",
+        "w": [
+         {
+          "t": "Stoic philosophers advised regularly imagining one's own death so it would lose its power to terrify. Buddhist maranasati meditation trains the same practice.",
+          "label": "Memento mori and maranasati"
+         }
+        ]
        },
        {
         "t": "Facing the fear shrinks it",
         "l": "Meeting their dread head-on let patients see that fear, unlike cancer, was something they could control.",
         "b": "Dinah Bazer found her fear as a black mass under her ribs, screamed at it to leave, and it never came back. Others met their cancer as a cloud of smoke. The flight instruction to go toward the monster became the cure.",
         "q": "The cancer is something completely out of my control, but the fear, I realized, is not.",
-        "p": "Ch. 6, section 14"
+        "p": "Ch. 6, section 14",
+        "w": [
+         {
+          "t": "Edna Foa's prolonged exposure therapy has PTSD patients deliberately revisit traumatic memories in a safe setting. Repeatedly facing the memory reduces the fear it carries.",
+          "label": "Prolonged exposure therapy for PTSD"
+         }
+        ]
        },
        {
         "t": "Losing self gains meaning",
@@ -427,7 +531,13 @@
       "b": "In Matthew Johnson's small Hopkins study, 80 percent of smokers were abstinent six months on, far better than standard treatments. The insights were often obvious \"duh moments\" (eat right, exercise), but on psilocybin they were *felt* and seen as vivid images, so they stuck. Like astronauts viewing Earth, people got distance on the story they were trapped in. Bill W., founder of Alcoholics Anonymous, owed his own sobriety to a drug-induced spiritual awakening.",
       "q": "Smoking became irrelevant, so I stopped.",
       "p": "Ch. 6, section 14",
-      "e": "One smoker now pictures herself as a hunched, coughing gargoyle whenever a craving hits."
+      "e": "One smoker now pictures herself as a hunched, coughing gargoyle whenever a craving hits.",
+      "w": [
+       {
+        "t": "In a randomized trial led by Michael Bogenschutz, people with alcohol use disorder who received psilocybin alongside therapy had fewer heavy drinking days than those given a placebo.",
+        "label": "Bogenschutz et al., JAMA Psychiatry (2022)"
+       }
+      ]
      },
      {
       "t": "Depression lifts as connection returns",
@@ -435,7 +545,13 @@
       "b": "In Imperial College's study of treatment-resistant depression, most of the twenty patients improved within a week. Psychologist Rosalind Watts found two themes. Depression felt like *disconnection*, a mental prison of rumination, and the session restored connection. Patients also regained access to painful emotions. Over half relapsed within months, suggesting treatment may need repeating.",
       "q": "It was like a holiday away from the prison of my brain.",
       "p": "Ch. 6, section 14",
-      "e": "A man abused as a child looked his father in the eye during the trip. His father was a military horse, and he burst out laughing."
+      "e": "A man abused as a child looked his father in the eye during the trip. His father was a military horse, and he burst out laughing.",
+      "w": [
+       {
+        "t": "In a large trial run by Compass Pathways, a single 25 mg dose of psilocybin cut depression scores more than a 1 mg dose at three weeks. The difference was no longer significant by twelve weeks, echoing the fading relief.",
+        "label": "Compass Pathways psilocybin trial, NEJM (2022)"
+       }
+      ]
      },
      {
       "t": "White-coat shamanism",
@@ -472,14 +588,30 @@
       "l": "Feeling part of something vast makes people kinder and less self-absorbed.",
       "b": "Psychologist Dacher Keltner argues that awe evolved to bind us to the group. In experiments, people who gazed up at tall trees were quicker to help a stranger who dropped pens. After awe, people drew smaller self-portraits. Psychedelics can deliver awe at full strength.",
       "q": "An experience of awe appears to be an excellent antidote for egotism.",
-      "p": "Ch. 6, section 14"
+      "p": "Ch. 6, section 14",
+      "w": [
+       {
+        "t": "Paul Piff's team had people look up at a grove of towering eucalyptus trees for one minute. Afterward they were more helpful, picking up more dropped pens for a stranger than people who had looked at a building.",
+        "label": "Piff et al., awe and prosocial behavior (2015)"
+       },
+       {
+        "t": "Many astronauts describe seeing Earth from space as a whole that shrinks personal concerns and borders. Writer Frank White named this the 'overview effect.'",
+        "label": "The overview effect (1987)"
+       }
+      ]
      },
      {
       "t": "Nature is full of subjects",
       "l": "With the ego quiet, plants and animals feel like beings with their own points of view.",
       "b": "On his first mushroom trip, Pollan felt hydrangea leaves gazing back at him benevolently, and saw his parents in two old trees. On ayahuasca he saw a vine slip through the steel cage that held him: a plant cannot be caged. The ego hoards subjectivity for itself. Ecology and coevolution say the same thing scientifically: every species is a subject acting on others.",
       "q": "Nature does in fact teem with subjectivities, call them spirits if you like, other than our own",
-      "p": "Ch. 2, section 10"
+      "p": "Ch. 2, section 10",
+      "w": [
+       {
+        "t": "Thomas Nagel argued that there is something it is like to be a bat, a point of view we can't reach just by studying its physiology.",
+        "label": "Nagel, 'What Is It Like to Be a Bat?' (1974)"
+       }
+      ]
      },
      {
       "t": "Widen your repertoire of conscious states",
@@ -505,7 +637,17 @@
         "l": "Medicine is the first step toward acceptance, but one reckless misstep could close the door again.",
         "b": "By 2017, former heads of the American Psychiatric Association and the National Institute of Mental Health were endorsing the research, and phase 3 trials were approved. They warned against anything resembling \"recreational use.\" Others imagine guided centers, psychedelic hospices and benefits for healthy people. Pollan favors a guide and a safe setting over simple legalization.",
         "q": "Don’t screw it up!",
-        "p": "Epilogue, section 15"
+        "p": "Epilogue, section 15",
+        "w": [
+         {
+          "t": "Oregon voters approved Measure 109, creating the first state program for licensed psilocybin service centers with trained facilitators. Colorado followed with Proposition 122 in 2022.",
+          "label": "Oregon Measure 109 (2020)"
+         },
+         {
+          "t": "The FDA declined to approve MDMA-assisted therapy for PTSD after an advisory panel raised concerns about trial conduct and data. The decision showed how missteps can slow the whole field.",
+          "label": "FDA rejects MDMA therapy (2024)"
+         }
+        ]
        },
        {
         "t": "Value neural diversity",
@@ -513,7 +655,13 @@
         "k": "join",
         "b": "Fading glow, integration and careful access each describe part of a practice. Visit other states, bring something back, and do it inside a sturdy container. Altered states can supply the variation that sends a life, or a culture, down a new path, much as the entropic brain and the depatterning theory suggest.",
         "q": "perhaps there is value in cultivating a greater amount of what I’ve come to think of as neural diversity",
-        "p": "Prologue, section 8"
+        "p": "Prologue, section 8",
+        "w": [
+         {
+          "t": "Sociologist Judy Singer helped popularize 'neurodiversity,' the idea that differently wired minds such as autistic ones are natural variations worth respecting, not just disorders to fix.",
+          "label": "Neurodiversity movement (late 1990s)"
+         }
+        ]
        }
       ]
      },

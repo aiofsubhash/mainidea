@@ -43,7 +43,13 @@
       "t": "Half of what you learn goes stale",
       "l": "About half of the technical knowledge you learn in school will be obsolete within about 15 years.",
       "b": "On top of all the new material, old material keeps dying. Fields either head in new directions or replace what you learned with something better. That is why so many good engineers get left behind in the long run.",
-      "e": "Hamming taught himself vacuum tubes because Bell Labs depended on them, then soon found himself computing for the transistor, which made that knowledge obsolete."
+      "e": "Hamming taught himself vacuum tubes because Bell Labs depended on them, then soon found himself computing for the transistor, which made that knowledge obsolete.",
+      "w": [
+       {
+        "t": "Adobe ended support for Flash at the end of 2020. Developers who had built careers on Flash animation and games had to retrain in HTML5 and JavaScript.",
+        "label": "Adobe Flash end of life (2020)"
+       }
+      ]
      },
      {
       "t": "Education is what and why, training is how",
@@ -65,7 +71,13 @@
       "b": "When planning your future, Hamming asks you to separate three questions:\n\n- **What is possible?** This is science.\n- **What is likely to happen?** This is engineering, with all its human factors.\n- **What is desirable?** This is ethics.\n\nWhere the likely future differs from the desirable one, you may see how to steer things toward the better outcome.",
       "q": "It is probable the future will be more limited by the slow evolution of the human animal and the corresponding human laws, social institutions, and organizations than it will be by the rapid evolution of technology.",
       "p": "Ch. 1",
-      "e": "Machine diagnosis could beat the average doctor, but when a machine errs, who do you sue? Legal problems, not engineering, keep a human doctor in the loop."
+      "e": "Machine diagnosis could beat the average doctor, but when a machine errs, who do you sue? Legal problems, not engineering, keep a human doctor in the loop.",
+      "w": [
+       {
+        "t": "Concorde could cross oceans at twice the speed of sound, but US rules banning supersonic civil flight over land, driven by sonic boom complaints, kept it to a few transatlantic routes. Regulation, not physics, limited its market.",
+        "label": "Concorde and the US overland supersonic ban (1973)"
+       }
+      ]
      },
      {
       "t": "Growth follows S-curves",
@@ -73,7 +85,13 @@
       "b": "Single-processor computers were nearing limits set by the size of molecules, the speed of light and the need to remove heat. The turn toward parallel machines was the sign of that saturation.\n\nA saying holds that short-term predictions are too optimistic and long-term ones too pessimistic, because compound growth is hard to grasp. Artificial intelligence is the striking exception, where the leaders' long-term promises kept failing.",
       "q": "Often a new innovation will set the growth of a field onto a new S curve which takes off from around the saturation level of the old one",
       "p": "Ch. 2",
-      "e": "Hamming doubled his computing load every 15 to 18 months for years. His boss kept saying it could not last, and Hamming kept doing it, riding the straight part of the curve."
+      "e": "Hamming doubled his computing load every 15 to 18 months for years. His boss kept saying it could not last, and Hamming kept doing it, riding the straight part of the curve.",
+      "w": [
+       {
+        "t": "For decades processor clock speeds climbed steadily. Around the mid 2000s they flattened near a few gigahertz because of heat limits, and the industry jumped to a new curve: multicore chips.",
+        "label": "End of the clock speed race (mid 2000s)"
+       }
+      ]
      },
      {
       "t": "Teach yourself each new field",
@@ -104,7 +122,13 @@
       "b": "A quick model shows you whether a claim is true or false. It also reveals the factors you were tempted to ignore, fixes the result in your memory and keeps your modeling skills sharp.\n\nHamming recommends doing this whenever you hear a numerical claim, especially in the press. Often no definite statement has been made at all, or the model contradicts what was said. At the Bell Labs physics lunch table he sometimes cleared up a misconception while it was still forming.",
       "q": "Very often you find what is being said is nonsense",
       "p": "Ch. 1",
-      "e": "Do 'knowledge doubles every 17 years' and '90% of scientists who ever lived are alive now' fit together? A short exponential model says yes, if a scientist's life lasts about 55 years."
+      "e": "Do 'knowledge doubles every 17 years' and '90% of scientists who ever lived are alive now' fit together? A short exponential model says yes, if a scientist's life lasts about 55 years.",
+      "w": [
+       {
+        "t": "At the Trinity atomic test, Enrico Fermi dropped scraps of paper as the blast wave passed and used how far they moved to estimate the yield. His estimate came out within the right order of magnitude.",
+        "label": "Fermi at the Trinity test (1945)"
+       }
+      ]
      },
      {
       "t": "Ask why the standard tool is used",
@@ -118,14 +142,30 @@
       "l": "When you decide something cannot be done, remember the exact reason, because circumstances change.",
       "b": "John Tukey suggested the idea of the fast Fourier transform to Hamming twice. The first time, Hamming's card-programmed machine could not handle it. Later he had a better computer but remembered only that it was 'one of Tukey's few bad ideas', not why. A book he had already published showed he knew everything needed to do it, and he missed it.",
       "q": "When you decide something is not possible, don’t say at a later date it is still impossible without first reviewing all the details of why you originally were right in saying it couldn’t be done.",
-      "p": "Ch. 16"
+      "p": "Ch. 16",
+      "w": [
+       {
+        "t": "Minsky and Papert's book Perceptrons showed the limits of single-layer neural networks, and interest faded. Multi-layer networks trained by backpropagation, and later cheap GPUs, removed those specific obstacles and the field revived.",
+        "label": "Perceptrons (1969) and the neural network revival"
+       },
+       {
+        "t": "Landing an orbital rocket booster for reuse was long considered impractical. SpaceX landed a Falcon 9 first stage in December 2015 once guidance, computing and engine control had caught up.",
+        "label": "Falcon 9 booster landing (2015)"
+       }
+      ]
      },
      {
       "t": "Fundamentals pay off in odd places",
       "l": "A firm grasp of one basic idea, like sampling, lets you solve problems in areas you know little about.",
       "b": "Three stories use only the sampling theorem:\n\n- Picking a step size for 28 differential equations: he reasoned that 7 to 10 samples per cycle of the highest frequency would do, then asked the designers what that frequency was.\n- Hearing that a contractor needed tiny time steps for a missile simulation, he said 70 to 100 samples should be enough. They had a number misplaced by a factor of 128.\n- A lab was shifting a high-frequency signal down before sampling it. Sampling cleverly would do the shift by itself. They removed a rack of equipment and everything ran better.",
       "q": "It is another example of why you need to know the fundamentals very well; the fancy parts then follow easily and you can do things that they never told you about.",
-      "p": "Ch. 14"
+      "p": "Ch. 14",
+      "w": [
+       {
+        "t": "The audio CD samples at 44.1 kHz, a little above twice the roughly 20 kHz limit of human hearing. That choice comes straight from the sampling theorem.",
+        "label": "Compact Disc sampling rate (1982)"
+       }
+      ]
      },
      {
       "t": "Your intuition fails in many dimensions",
@@ -145,7 +185,13 @@
         "l": "In many dimensions, two random directions are almost always nearly at right angles to each other.",
         "b": "The diagonal of a high-dimensional cube is almost perpendicular to every axis. Besides the n axes you know, there are vastly more other directions that are each almost perpendicular to them. Linear algebra in theory and in practice are quite different things.",
         "q": "n dimensions is indeed vast!",
-        "p": "Ch. 9"
+        "p": "Ch. 9",
+        "w": [
+         {
+          "t": "The Johnson-Lindenstrauss lemma shows that high-dimensional data can be squashed with random projections while roughly preserving distances. This works partly because random directions in high dimensions are nearly orthogonal, and machine learning systems use the trick.",
+          "label": "Johnson-Lindenstrauss lemma (1984)"
+         }
+        ]
        },
        {
         "t": "A sphere can poke out of its box",
@@ -168,7 +214,13 @@
       "l": "Deeply understood basics are what let you carry an idea from one field into another, which is where much of the value lies.",
       "b": "Knowing what is truly basic, checking claims quickly, knowing why tools work and why things were once impossible, and having a sound feel for design space all add up to the same power. You can recognize the same idea in a new disguise.\n\nHamming calls this *transfer of training*, and he found it rare. His students could integrate 1/x in his class but not in the dean's class across the hall. Applying mathematics, he argues, is largely spotting an analogy between a mathematical structure and a piece of reality, as when he saw that errors in bits add with the rule 1 + 1 = 0.",
       "q": "Transfer of training was a large part of my contribution to Bell Telephone Laboratories",
-      "p": "Ch. 22"
+      "p": "Ch. 22",
+      "w": [
+       {
+        "t": "In his master's thesis Claude Shannon showed that Boolean algebra, a branch of logic, could describe and simplify telephone relay circuits. That laid groundwork for digital circuit design.",
+        "label": "Shannon's switching circuits thesis (1937)"
+       }
+      ]
      }
     ]
    },
@@ -183,14 +235,26 @@
       "b": "Shannon measured information as *surprise*. That works for machines, but it does not match what people mean by information. A stream of random numbers is full of 'information' until you learn the formula that produced it, at which point it holds none.\n\nAlways ask how well a definition matches the original concept, and whether it was framed to get the desired result.",
       "q": "It has long been recognized the initial definitions determine what you find, much more than most people care to believe.",
       "p": "Ch. 13",
-      "e": "IQ tests are calibrated so scores come out normally distributed, and then intelligence is announced to be normally distributed."
+      "e": "IQ tests are calibrated so scores come out normally distributed, and then intelligence is announced to be normally distributed.",
+      "w": [
+       {
+        "t": "When the International Astronomical Union adopted a formal definition of 'planet', Pluto stopped being one. The object did not change, only the definition did.",
+        "label": "Pluto reclassified by the IAU (2006)"
+       }
+      ]
      },
      {
       "t": "The tool can create the effect",
       "l": "Assumptions built into a method, like linearity, can produce results that look like facts about nature.",
       "b": "Any linear theory using Fourier transforms must contain an uncertainty principle, so quantum mechanics' famous principle may partly reflect its assumed linearity. It is like wearing blue-tinted glasses and finding everything bluish.\n\nLikewise, a Fourier analysis showing stock prices are white noise only proves that *linear* predictors will fail. Nonlinear ones are untouched. And a body of data never pins down a unique theory, as the two different-looking early versions of quantum mechanics showed.",
       "q": "More than most people want to believe, what we see depends on how we approach the problem!",
-      "p": "Ch. 17"
+      "p": "Ch. 17",
+      "w": [
+       {
+        "t": "Researchers put a dead salmon in an fMRI scanner and, using common statistics without correcting for multiple comparisons, found apparent 'brain activity'. The method itself created the result.",
+        "label": "Dead salmon fMRI study (2009)"
+       }
+      ]
      },
      {
       "t": "Data is worse than advertised",
@@ -203,21 +267,39 @@
         "l": "New measurements of physical constants fall outside the old stated error bars far more often than they should.",
         "b": "Comparing two compilations of fundamental physical constants, Hamming found the new values were on average more than five times further off than the old claimed errors allowed. Measurements of Hubble's constant showed the same pattern. Economic data is worse: two countries' official figures for the same gold shipments can differ by a factor of two.",
         "q": "90% of the time, the next independent measurement will fall outside the previous 90% confidence limits!",
-        "p": "Ch. 27"
+        "p": "Ch. 27",
+        "w": [
+         {
+          "t": "Two well-established ways of measuring the neutron's lifetime, the 'beam' and 'bottle' methods, disagree by several seconds. That gap is far larger than their stated uncertainties allow.",
+          "label": "Neutron lifetime puzzle"
+         }
+        ]
        },
        {
         "t": "Experiments are tuned for low spread",
         "l": "Experimenters adjust their equipment until runs agree, then report that agreement as their accuracy.",
         "b": "Equipment never works at first. You fiddle until it gives consistent runs, which means you tune for low variance, not for correctness. The statistician then computes a tight error estimate from that tuned data, and the claimed reliability is far too high.",
         "q": "In simple words, you adjust for low variance; what else can you do?",
-        "p": "Ch. 27"
+        "p": "Ch. 27",
+        "w": [
+         {
+          "t": "In his 'Cargo Cult Science' talk, Feynman described how later measurements of the electron charge crept only slowly away from Millikan's too-low value. Experimenters looked harder for errors when their results disagreed with his.",
+          "label": "Feynman on Millikan's oil drop (1974)"
+         }
+        ]
        },
        {
         "t": "Small careful samples beat big sloppy ones",
         "l": "A small sample gathered with great care is cheaper and more accurate than a huge survey done poorly.",
         "b": "Humans cannot count or repeat things reliably, and nobody can gather a vast amount of data accurately. Phone companies, and later airlines, learned to split shared revenue using small, carefully chosen samples. Questionnaires add their own distortions: wording, order and who is watching all change the answers.",
         "q": "small samples carefully taken are better than large samples poorly done",
-        "p": "Ch. 27"
+        "p": "Ch. 27",
+        "w": [
+         {
+          "t": "The Literary Digest polled over two million people and predicted Landon would beat Roosevelt. Gallup used a far smaller, better-chosen sample and correctly called a Roosevelt win.",
+          "label": "Literary Digest poll (1936)"
+         }
+        ]
        },
        {
         "t": "Combining data can invent effects",
@@ -225,7 +307,13 @@
         "b": "Averages only mean something for groups that are alike. The average family has a fractional child, and no family does.",
         "q": "the combining of data can create effects not there in detail.",
         "p": "Ch. 19",
-        "e": "Berkeley admitted far more men than women to graduate school, yet no single department was biased. Women mostly applied to departments with few openings."
+        "e": "Berkeley admitted far more men than women to graduate school, yet no single department was biased. Women mostly applied to departments with few openings.",
+        "w": [
+         {
+          "t": "A study comparing kidney stone treatments found that one treatment did better for both small and large stones. Yet the other looked better when all patients were lumped together, because the two treatments got very different mixes of cases.",
+          "label": "Kidney stone treatment study (1986)"
+         }
+        ]
        },
        {
         "t": "Inspect data before you process it",
@@ -233,7 +321,23 @@
         "l": "Because data is rarely as good as claimed, check it for consistency and outliers before you analyze anything.",
         "b": "Error bars are too tight, experiments are tuned for agreement, big surveys are sloppy and merged groups mislead. So the only safe habit is to look hard at the data first.\n\nHamming learned this on an inventory study for Western Electric. He was assured the records were consistent, believed it, and late in the project found impossible withdrawals from empty stock. He had to clean the data and rerun everything.",
         "q": "No matter how sacred the data and urgent the answer, I have learned to pretest it for consistency and outliers at a minimum.",
-        "p": "Ch. 27"
+        "p": "Ch. 27",
+        "w": [
+         {
+          "t": "Anscombe built four data sets with nearly identical means, variances, correlations and regression lines that look completely different when plotted.",
+          "label": "Anscombe's quartet (1973)"
+         },
+         {
+          "t": "A widely cited Reinhart and Rogoff paper on government debt and growth was found by a graduate student to contain a spreadsheet error that had left out several countries.",
+          "label": "Reinhart-Rogoff spreadsheet error (2013)"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "In 2009 Greece's new government revealed that the budget deficit was far larger than previously reported, roughly double the earlier figure. That set off the Greek debt crisis.",
+        "label": "Greek deficit revision (2009)"
        }
       ]
      },
@@ -249,7 +353,13 @@
         "l": "Simulations are cheaper, faster, often more accurate than lab work, and can do experiments no lab can.",
         "b": "Hamming predicted in the 1950s that nine of ten experiments would move onto computers, and they did. The atomic bomb had no small-scale test, so computing was the only way.\n\nHe also warns of a risk. Galileo's revolution was to look at nature rather than books, and simulation is a return to looking in books. Occasionally you must still look at nature as it is.",
         "q": "A simulation is the answer to the question",
-        "p": "Ch. 18"
+        "p": "Ch. 18",
+        "w": [
+         {
+          "t": "After the US stopped nuclear test explosions in 1992, it turned to computer simulation through the Stockpile Stewardship Program to judge whether its weapons still work. That is an experiment no lab is allowed to run.",
+          "label": "Stockpile Stewardship Program (1990s)"
+         }
+        ]
        },
        {
         "t": "Only a field expert knows what's missing",
@@ -263,14 +373,26 @@
         "l": "If small changes barely affect the outcome, simulation is easy; if small changes can flip the outcome, it may be practically impossible.",
         "b": "The bomb was stable: small differences along the way did not change the result much. Weather is not, at least from day to day. Look at stability before you promise anything.\n\nSometimes instability itself is the clue. For a transistor equation whose solution shot off to infinity if he guessed slightly wrong, Hamming used each blow-up to tell him which way to correct, walking the crest of a sand dune piece by piece.",
         "q": "Be prudent in what you promise you can do via simulations!",
-        "p": "Ch. 18"
+        "p": "Ch. 18",
+        "w": [
+         {
+          "t": "Edward Lorenz restarted a weather simulation with numbers rounded to three decimal places and got a completely different forecast. The discovery became a founding example of chaos theory.",
+          "label": "Lorenz's weather model (1961)"
+         }
+        ]
        },
        {
         "t": "Garbage in need not mean garbage out",
         "l": "Where feedback corrects errors, rough inputs can still give accurate answers; where errors are exposed, they must be exact.",
         "b": "Two Nike test missiles broke up in flight and the starting conditions were unknown. Hamming guessed them, knowing the guidance system would pull any trajectory back on course. The hand computation revealed a forgotten energy transfer between pitch and yaw.\n\nThe bomb's crude pressure-density data still gave accurate results, because each shell moved up and down the curve and the local errors averaged out. H.S. Black's feedback amplifier works the same way: only one resistor needs to be precise. Good design protects you from needing many accurate parts.",
         "q": "if there is feedback in the problem for the numbers used, then they need not necessarily be accurately known.",
-        "p": "Ch. 20"
+        "p": "Ch. 20",
+        "w": [
+         {
+          "t": "Apollo missions did not need a perfect launch. Navigation updates and mid-course correction burns fed errors back and corrected the trajectory on the way to the Moon.",
+          "label": "Apollo mid-course corrections (1960s)"
+         }
+        ]
        },
        {
         "t": "Start simple to gain insight",
@@ -295,14 +417,26 @@
       "b": "People quickly optimize for whatever is scored.\n\n- If everyone starts rated at 95%, there is little to gain and much to lose, so cautious people rise and risk-takers vanish.\n- Counting lines of code rewards bloated software.\n- Quarterly profits produce short-term companies.\n- Scheduled inspections measure preparation for inspections, not readiness.\n\nHard, precise measures also crowd out soft but relevant ones: exams easily test training and neglect education.",
       "q": "the way you choose to measure things controls to a large extent what happens.",
       "p": "Ch. 29",
-      "e": "Grades are a communication channel. Using only A and B sends little information; using the whole range sends the most."
+      "e": "Grades are a communication channel. Using only A and B sends little information; using the whole range sends the most.",
+      "w": [
+       {
+        "t": "Aggressive cross-selling targets at Wells Fargo led employees to open millions of accounts customers never asked for. The scandal became public in 2016.",
+        "label": "Wells Fargo fake accounts scandal (2016)"
+       }
+      ]
      },
      {
       "t": "Randomness is a legitimate answer",
       "l": "Sometimes the right conclusion is that there is no pattern at all, only noise.",
       "b": "A Bell Labs psychologist built a box of switches that lit a red or green light, and had scientists in turn write theories of how to get green. The lights were wired to a random source. No one ever said there was no message. None of them was a statistician or information theorist, the people trained to ask whether what they see is really there.",
       "q": "you are seldom taught to replace a nice theory with nothing but randomness!",
-      "p": "Ch. 20"
+      "p": "Ch. 20",
+      "w": [
+       {
+        "t": "Users complained that the iPod's shuffle played songs in suspicious patterns, though it was truly random. Steve Jobs said Apple was making it less random to make it feel more random.",
+        "label": "iPod shuffle complaints (2005)"
+       }
+      ]
      },
      {
       "t": "Doubt your own beliefs, scientifically",
@@ -327,14 +461,26 @@
       "b": "Moving from hand to machine accounting meant changing the accounting system. Moving from hand to machine fabrication meant moving from screws and bolts to rivets and welding. Field maintenance must be designed in from the start, since in the long run it often dominates all other costs.",
       "q": "It has rarely proved practical to produce exactly the same product by machines as we produced by hand.",
       "p": "Ch. 2",
-      "e": "On a rolling Navy ship, robots that run on ceiling rails avoid the debris that falls to the deck."
+      "e": "On a rolling Navy ship, robots that run on ceiling rails avoid the debris that falls to the deck.",
+      "w": [
+       {
+        "t": "Instead of robots that walk aisles like human pickers, Kiva robots lift whole shelves and bring them to a stationary worker. Amazon bought the company in 2012.",
+        "label": "Kiva warehouse robots (Amazon, 2012)"
+       }
+      ]
      },
      {
       "t": "A tenfold change makes something new",
       "l": "When something gets ten times faster or cheaper, it stops being the old thing improved and becomes a new thing to study on its own terms.",
       "b": "Hamming was told endlessly that computers were just big, fast desk calculators. Those who believed it contributed nothing to computing. People made the same mistake treating digital filters as mere variants of analog ones. People like to feel comfortable in their minds, so they insist the new is like the old.",
       "q": "Typically a single order of magnitude change (a factor of ten) produces fundamentally new effects",
-      "p": "Ch. 15"
+      "p": "Ch. 15",
+      "w": [
+       {
+        "t": "AlexNet used consumer graphics cards to train a deep neural network far faster than CPUs allowed. It won the ImageNet contest by a wide margin and turned deep learning into a new field of practice.",
+        "label": "AlexNet on GPUs (2012)"
+       }
+      ]
      },
      {
       "t": "Build reliable systems from unreliable parts",
@@ -347,24 +493,52 @@
         "l": "Digital signals win because each relay station regenerates a clean pulse instead of amplifying the noise along with the signal.",
         "b": "A continuous phone signal crossing the country might be amplified by a factor of 10 to the 120th power, so every error got amplified too, and amplifiers had to be built with exquisite accuracy. A digital repeater just decides whether a pulse is there and sends a fresh one. Sending through space and storing through time are the same problem.",
         "q": "we actually use repeaters, not amplifiers",
-        "p": "Ch. 2"
+        "p": "Ch. 2",
+        "w": [
+         {
+          "t": "The first transatlantic fiber optic cable carried digital signals through undersea regenerators that rebuilt the pulses along the route. This allowed far more capacity than older analog cables.",
+          "label": "TAT-8 transatlantic cable (1988)"
+         }
+        ]
        },
        {
         "t": "Parity checks catch errors in the act",
         "l": "An extra bit that makes the count of 1s even reveals any single error immediately.",
-        "b": "Relay computers used a 2-out-of-5 code, in which exactly two of five relays should be up for each decimal digit. Hamming noticed the bigger benefit: errors were caught almost as they happened, which pointed maintenance people straight to the failing part instead of having them misadjust good ones."
+        "b": "Relay computers used a 2-out-of-5 code, in which exactly two of five relays should be up for each decimal digit. Hamming noticed the bigger benefit: errors were caught almost as they happened, which pointed maintenance people straight to the failing part instead of having them misadjust good ones.",
+        "w": [
+         {
+          "t": "The original IBM PC stored a parity bit with each byte of memory. When a bit flipped, the machine halted with a 'PARITY CHECK' message instead of silently computing wrong answers.",
+          "label": "IBM PC parity memory (1981)"
+         }
+        ]
        },
        {
         "t": "Codes are points spread apart",
         "l": "A code corrects errors if its legal messages sit far enough apart that a few flipped bits still land nearest the original.",
-        "b": "Think of every string of bits as a corner of a high-dimensional cube, with distance counted as the number of differing bits. If legal messages are at least 3 apart, any single error is closer to the true message than to any other, so it can be corrected. At distance 4 you also detect double errors, and at 5 you correct them."
+        "b": "Think of every string of bits as a corner of a high-dimensional cube, with distance counted as the number of differing bits. If legal messages are at least 3 apart, any single error is closer to the true message than to any other, so it can be corrected. At distance 4 you also detect double errors, and at 5 you correct them.",
+        "w": [
+         {
+          "t": "Audio CDs use Reed-Solomon codes, so a scratched disc usually still plays perfectly. The damaged data is still closer to the correct codeword than to any other.",
+          "label": "Reed-Solomon codes on CDs"
+         }
+        ]
        },
        {
         "t": "Design codes for how humans err",
         "l": "People swap adjacent digits and double the wrong one, so codes for human use must catch those mistakes, not just random noise.",
         "b": "Asked by AT&T how to code names made of letters, digits and spaces, Hamming pushed two colleagues until Ed Gilbert proposed a weighted sum checked modulo 37, a prime. It catches any single change and any swap of two symbols. Book ISBNs use the same idea with modulo 11, which is why some end in X.",
         "q": "Trivial? Yes! Effective against human errors (as contrasted with the earlier white noise)? Yes!",
-        "p": "Ch. 11"
+        "p": "Ch. 11",
+        "w": [
+         {
+          "t": "Credit card numbers end with a Luhn check digit that catches any single mistyped digit and most swaps of adjacent digits.",
+          "label": "Luhn algorithm on credit cards"
+         },
+         {
+          "t": "The ISBN-10 check digit uses weighted sums mod 11, chosen so that swapping two adjacent digits always changes the check value.",
+          "label": "ISBN-10 check digit"
+         }
+        ]
        },
        {
         "t": "Self-checking systems are easy to maintain",
@@ -372,7 +546,13 @@
         "l": "Error correction's greatest gift is not just right answers but equipment that tells you when and where it is failing.",
         "b": "Clean repeaters, parity checks, well-spaced code points and human-aware codes together make a machine that watches itself. In 1961 Hamming visited the first commercial electronic telephone office in Morris, Illinois, which used his codes heavily. The crew said no installation had ever gone in so easily: if a unit they had just set up developed a flaw while their backs were turned, it told them.",
         "q": "error correction not only gets the right answer when running, it can by proper design also contribute significantly to field installation and field maintenance",
-        "p": "Ch. 12"
+        "p": "Ch. 12",
+        "w": [
+         {
+          "t": "Servers with ECC memory fix single-bit errors and also log them. Administrators can then see which memory module is starting to fail and replace it before it causes a crash.",
+          "label": "ECC server memory error logs"
+         }
+        ]
        }
       ]
      },
@@ -388,14 +568,30 @@
         "l": "A small program that reads instructions and calls a routine for each one can turn a computer into any other computer.",
         "b": "Hamming made IBM's fixed-point, two-address 650 behave like a floating-point, three-address machine. The routine behind each instruction number gave that instruction its meaning. This is Turing's universal machine in practice, though it was not clearly understood until people had built several. Mathematics works the same way: symbols mean only what their use makes them mean.",
         "q": "Those subroutines define the meaning of the language",
-        "p": "Ch. 4"
+        "p": "Ch. 4",
+        "w": [
+         {
+          "t": "Java programs run on the Java Virtual Machine, a program that makes very different computers all act like the same machine. Sun advertised this as 'write once, run anywhere'.",
+          "label": "Java Virtual Machine (1995)"
+         },
+         {
+          "t": "The MAME emulator lets an ordinary PC behave like hundreds of different old arcade machines.",
+          "label": "MAME emulator (1997)"
+         }
+        ]
        },
        {
         "t": "Languages must fit humans, not logic",
         "l": "Programming languages succeed when they suit how people actually think and err, not when they are logically elegant.",
         "b": "FORTRAN won because it was just formula translation, what people already did in school. Logically designed rivals like Algol faded. APL has almost no redundancy, so changing one letter changes the meaning. Humans are unreliable and need redundancy: spoken language is about 60% redundant, written about 40%.",
         "q": "Thus you should judge a language by how well it fits the human animal as it is",
-        "p": "Ch. 4"
+        "p": "Ch. 4",
+        "w": [
+         {
+          "t": "Guido van Rossum designed Python around readability, with clear syntax and meaningful indentation. It became one of the most widely used languages, especially among people who are not professional programmers.",
+          "label": "Python (1991)"
+         }
+        ]
        },
        {
         "t": "Programming is closer to novel writing",
@@ -410,7 +606,13 @@
         "l": "The direction of progress is to lift languages ever closer to human thought until the person with the problem writes the program.",
         "b": "Since meaning is supplied by layers of interpreters, those layers can be built to fit people. Since programming is creative work, the best programmer is the one who understands the problem. Software history has been a steady move from absolute binary to symbolic names to FORTRAN to virtual machines, each step buffering the user from the hardware. Professionals resisted every step as 'sissy stuff', while Hamming's group got almost ten times as much done.",
         "q": "What is wanted in the long run, of course, is that the man with the problem does the actual writing of the code",
-        "p": "Ch. 4"
+        "p": "Ch. 4",
+        "w": [
+         {
+          "t": "VisiCalc, the first spreadsheet for personal computers, let accountants and business people build their own calculations without hiring a programmer. It helped sell the Apple II.",
+          "label": "VisiCalc (1979)"
+         }
+        ]
        }
       ]
      },
@@ -433,14 +635,26 @@
         "l": "Whenever a machine meets a test for learning or originality, people decide the test had a mechanical answer after all.",
         "b": "Art Samuel's checkers program tuned its own parameters by playing copies of itself, beat its maker and a state champion. A geometry program found an elegant, surprising proof that an isosceles triangle has equal base angles by comparing the triangle with itself reversed. Was a learning program put into the machine? Yes, but a geometry course tries to put one into you too.",
         "q": "the existence of the program automatically turns you against believing it is other than a rote process.",
-        "p": "Ch. 7"
+        "p": "Ch. 7",
+        "w": [
+         {
+          "t": "Chess was long held up as a test of machine intelligence. After IBM's Deep Blue beat Kasparov, many people dismissed its play as mere brute-force search.",
+          "label": "Deep Blue vs Kasparov (1997)"
+         }
+        ]
        },
        {
         "t": "Machines give psychological novelty",
         "l": "A working program never does anything logically new, but it constantly surprises the people who wrote it.",
         "b": "Can humans produce logical novelty either? Great discoveries usually trace back to the discoverer's past experiences. And once the axioms are set, all of mathematics is only psychologically novel. Psychological novelty is far from trivial.",
         "q": "Machines do not produce logical novelty when working properly, but they certainly produce psychological novelty",
-        "p": "Ch. 7"
+        "p": "Ch. 7",
+        "w": [
+         {
+          "t": "In its second game against Lee Sedol, AlphaGo played move 37, which commentators and its own developers found startling. The move proved strong.",
+          "label": "AlphaGo move 37 (2016)"
+         }
+        ]
        },
        {
         "t": "Maybe thinking is how, not what",
@@ -455,7 +669,13 @@
         "l": "The useful question is not whether machines can beat us but what humans and machines can do together.",
         "b": "Thinking as a matter of degree, our habit of dismissing whatever machines achieve, the value of surprise, and the focus on how rather than what all point the same way: stop arguing about rivalry and start combining strengths. People who say they would never trust a machine forget pacemakers, computer-stabilized planes and monitors that call the nurse.\n\nComputer music shows the partnership: any possible sound, instant feedback to composers, exact control for conductors. Hamming prefers to ask which of life's burdens machines can relieve.",
         "q": "It is the combination of man and machine which is important, and not the supposed conflict which arises from their all too human egos.",
-        "p": "Ch. 8"
+        "p": "Ch. 8",
+        "w": [
+         {
+          "t": "In a 2005 'freestyle' chess tournament open to any mix of humans and computers, the winners were two amateur players using several ordinary PCs. They beat grandmasters and strong machines.",
+          "label": "Freestyle chess tournament (2005)"
+         }
+        ]
        }
       ]
      },
@@ -464,7 +684,13 @@
       "l": "A general-purpose chip programmed for your job usually beats a custom chip built just for it.",
       "b": "Special chips flatter the ego but cost dearly to design and debug, and they lock you into your first design. With a common chip, other users find the bugs, write the manuals and push the maker for upgrades, and inventory is easy. Intel's first four-bit processor came from replacing custom chips for each customer with one programmable chip: computers enable the *mass production of a variable product*.",
       "q": "Hence beware of special-purpose chips! Though many times they are essential.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Busicom wanted a set of custom chips for its calculator. Intel instead built the 4004, a programmable general-purpose processor, which became the first commercial microprocessor.",
+        "label": "Intel 4004 (1971)"
+       }
+      ]
      },
      {
       "t": "Ask what the new power should do",
@@ -486,14 +712,26 @@
       "l": "Making each component better on its own will probably make the whole system worse.",
       "b": "A second differential analyzer arrived with greatly improved amplifiers and failed its first test. The better amplifiers pushed currents through inadequate grounding. Students cram to pass each course and lose the education the courses exist for. Math courses, each optimized alone, leave gaps such as induction, complex numbers and impossibility proofs.",
       "q": "If you optimize the components, you will probably ruin the system performance.",
-      "p": "Ch. 28"
+      "p": "Ch. 28",
+      "w": [
+       {
+        "t": "Braess's paradox shows that adding a new road to a network, which looks like an improvement, can make every driver's trip slower once each driver picks their own best route.",
+        "label": "Braess's paradox (1968)"
+       }
+      ]
      },
      {
       "t": "Design for change and overload",
       "l": "Systems will be modified in ways you cannot foresee and pushed beyond their specifications, so build in flexibility and graceful failure.",
       "b": "Hamming's second rule: prepare for changes so they can be made without harming the other parts. Even during the Nike field test there was a constant stream of field changes. His third rule concerns overload: a bridge designed exactly for its rated load collapses soonest when the load is exceeded.",
       "q": "The closer you meet specifications, the worse the performance will be when overloaded.",
-      "p": "Ch. 28"
+      "p": "Ch. 28",
+      "w": [
+       {
+        "t": "Programmers saved memory by storing years as two digits, never expecting their code to survive to 2000. Fixing it worldwide cost enormous sums.",
+        "label": "Y2K problem (1999)"
+       }
+      ]
      },
      {
       "t": "Solve the right problem, a little wrongly",
@@ -507,14 +745,30 @@
       "l": "Experts judge everything through their accepted assumptions, so big new ideas usually come from outsiders and are resisted.",
       "b": "Following Kuhn, normal science works inside a paradigm and ignores contradictions until a revolution. Continental drift was ridiculed for decades. Carbon dating came to archaeology from physics. Every impossibility proof rests on assumptions the expert rarely rechecks. Patent examiners 'knew' water could not be lifted more than 33 feet, until a man used standing waves to lift it to their roof.",
       "q": "If an expert says something can be done he is probably correct, but if he says it is impossible then consider getting another opinion.",
-      "p": "Ch. 26"
+      "p": "Ch. 26",
+      "w": [
+       {
+        "t": "Barry Marshall and Robin Warren argued that a bacterium, not stress, causes most stomach ulcers. Facing skepticism, Marshall drank a culture of the bacteria, and the pair later won the 2005 Nobel Prize.",
+        "label": "Marshall and H. pylori (1984)"
+       },
+       {
+        "t": "Alfred Wegener's continental drift was rejected by most geologists for decades, until plate tectonics vindicated it in the 1960s.",
+        "label": "Wegener's continental drift (1912)"
+       }
+      ]
      },
      {
       "t": "What made you succeed will hold you back",
       "l": "As fields change direction, the methods that brought success become obstacles, and today's pioneers become tomorrow's blockers.",
       "b": "Hamming's analytic-minded bosses saw computers as beneath real mathematicians. Programmers who fought symbolic assembly and FORTRAN mostly dropped out of the field. Einstein helped start quantum mechanics and then dragged against it. Even inventors often understand their inventions less clearly than their followers. Hamming chose to stay out of computer-purchasing decisions late in his career so as not to block the next generation.",
       "q": "What you did to become successful is likely to be counterproductive when applied at a later date.",
-      "p": "Ch. 26"
+      "p": "Ch. 26",
+      "w": [
+       {
+        "t": "A Kodak engineer built one of the first digital cameras in 1975, but the company's profitable film business made it slow to embrace digital. Kodak filed for bankruptcy in 2012.",
+        "label": "Kodak and the digital camera (1975 to 2012)"
+       }
+      ]
      },
      {
       "t": "Keep the larger view",
@@ -545,7 +799,13 @@
       "l": "When stuck, turn the problem around, and a handicap often becomes the key to a better result.",
       "b": "Bell Labs would never give Hamming the 'acre of programmers' an aircraft company would. So he asked why machines should not do the details of programming themselves, which led him to a frontier of computer science. When simulating differential equations on a digital machine, he realized he was proving digital could beat analog on its home ground, so he cleaned up the method, and 'Hamming's method' was widely used.\n\nHarsh reality pushes you to discoveries that comfort would not. People who work with the door open get less done but tend to work on the right problems.",
       "q": "When stuck, often inverting the problem and realizing the new formulation is better represents a significant step forward.",
-      "p": "Ch. 30"
+      "p": "Ch. 30",
+      "w": [
+       {
+        "t": "Abraham Wald saw that bombers returning damaged showed where planes could be hit and survive. So armor should go where the returning planes had no holes.",
+        "label": "Abraham Wald's bomber analysis (WWII)"
+       }
+      ]
      },
      {
       "t": "Drive compounds like interest",
@@ -600,7 +860,19 @@
         "l": "Creativity can be learned, because we are the sum of our habits and habits can be changed.",
         "b": "Emotional commitment, a saturated subconscious and well-hooked knowledge, all visible in the codes story, are habits rather than gifts. So the way to become more creative is to change yourself: know yourself, start with small reforms, and build up as dieters and quitters of smoking do. Know also when to drop a wrong problem, as Einstein never did with unified field theory.",
         "q": "We are, in a very real sense, the sum total of our habits, and nothing more",
-        "p": "Ch. 25"
+        "p": "Ch. 25",
+        "w": [
+         {
+          "t": "Benjamin Franklin listed 13 virtues and kept a chart, focusing on one virtue each week and marking his lapses, as a deliberate program to change his habits.",
+          "label": "Franklin's 13 virtues"
+         }
+        ]
+       }
+      ],
+      "w": [
+       {
+        "t": "Henri Poincaré wrote that after weeks of struggling with Fuchsian functions, the key idea came to him as he stepped onto a bus during a geological excursion, while he was thinking of something else.",
+        "label": "Poincaré's omnibus insight (1880s)"
        }
       ]
      },
@@ -609,7 +881,17 @@
       "l": "Good ideas do not win by themselves; you must present them clearly and make them easy for others to use and extend.",
       "b": "A scientist must master three forms: written papers, prepared talks and impromptu talks. Hamming was frightened of public speaking, so he volunteered for evening talks to IBM customers until he got good, studying every speaker's style and even practicing jokes on secretaries. An after-dinner speech needs three good jokes.\n\nDo not make yourself indispensable or hoard ideas. Others must adopt and extend your work for you to get credit. Tukey named the Hamming window after him; credit given by friends beats credit you claim.",
       "q": "many a good idea has had to be rediscovered because it was not well presented the first time",
-      "p": "Ch. 30"
+      "p": "Ch. 30",
+      "w": [
+       {
+        "t": "Gregor Mendel published his pea plant results on heredity in 1866, but they were largely ignored until rediscovered in 1900.",
+        "label": "Mendel's ignored paper (1866)"
+       },
+       {
+        "t": "Linus Torvalds posted his hobby kernel publicly and invited others to improve it, and Linux grew through outside contributions.",
+        "label": "Linux announcement (1991)"
+       }
+      ]
      },
      {
       "t": "Prepared people find the opportunities",
@@ -617,7 +899,13 @@
       "l": "Life offers many chances for great work, and preparation is what lets you see and take them.",
       "b": "Choosing important problems, inverting obstacles, steady drive, courage, immersion in a problem and the skill to share results are all forms of preparation. Hamming insists the codes were no miracle: many others were in the same situation, but he was the one trying to understand what lay beneath the surface. Anyone equally prepared, in his place, could have done it.",
       "q": "life presents you with many, many opportunities for doing great things (define them as you will) and the prepared person usually hits one or more successes",
-      "p": "Ch. 12"
+      "p": "Ch. 12",
+      "w": [
+       {
+        "t": "Alexander Fleming noticed that mold contaminating a bacterial culture had killed the bacteria around it. Instead of discarding the plate he investigated, leading to penicillin.",
+        "label": "Fleming and penicillin (1928)"
+       }
+      ]
      }
     ]
    },
@@ -634,7 +922,13 @@
       "l": "With a direction in mind your choices add up; without one they cancel out like a drunken sailor's random steps.",
       "b": "A sailor taking n random steps ends up only about the square root of n from the start. Give him a goal and the distance grows in proportion to n. Over a lifetime of choices that is a huge difference. The vision need not be accurate; going somewhere beats drifting, and there are many paths to greatness.",
       "q": "No vision, not much of a future.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "Kennedy's goal of landing a man on the Moon before the decade was out gave thousands of separate NASA efforts one direction. Apollo 11 landed in 1969.",
+        "label": "Kennedy's Moon goal (1961)"
+       }
+      ]
      },
      {
       "t": "Learn it yourself to lead",

@@ -34,6 +34,15 @@ MAX_SIDE = 900
 # ---------------------------------------------------------------- calling the model
 
 def call(client, ledger, slug, what, system, content, max_tokens=24000):
+    """One request; if the reply's JSON is broken, ask once more (the second try usually parses)."""
+    try:
+        return _call(client, ledger, slug, what, system, content, max_tokens)
+    except ValueError:
+        res, cost = _call(client, ledger, slug, what + " (retry)", system, content, max_tokens)
+        return res, cost
+
+
+def _call(client, ledger, slug, what, system, content, max_tokens):
     n_in = client.messages.count_tokens(model=MODEL[0], system=system, messages=[{"role": "user", "content": content}]).input_tokens
     worst = n_in * MODEL[1] / 1e6 + max_tokens * MODEL[2] / 1e6
     if not ledger.reserve(worst):

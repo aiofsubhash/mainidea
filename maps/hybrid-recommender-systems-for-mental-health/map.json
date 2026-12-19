@@ -34,7 +34,13 @@
       "t": "Too many options overwhelm people",
       "l": "A recommender cuts a huge library of resources down to the few that suit you.",
       "b": "The paper lists the benefits of recommenders for digital mental health: less **option overload**, better engagement with digital therapy, better use of personal data, and support for managing your own care.\n\nThe resources involved include self-help articles, therapy exercises, guided meditations, worksheets for cognitive behavioural therapy, and relaxation and mindfulness practices.",
-      "e": "Instead of scrolling through 300 meditations, an anxious user sees three short breathing exercises that people like them found calming."
+      "e": "Instead of scrolling through 300 meditations, an anxious user sees three short breathing exercises that people like them found calming.",
+      "w": [
+       {
+        "t": "In this field experiment, shoppers who saw a display of 24 jams were far less likely to buy than shoppers who saw only 6. A larger set of choices drew attention but made people less likely to pick anything.",
+        "label": "Iyengar and Lepper jam study (2000)"
+       }
+      ]
      },
      {
       "t": "Tailored tasks keep people engaged",
@@ -59,7 +65,13 @@
       "t": "A recommender as a scalable personal guide",
       "l": "Software that sorts resources for each person can carry tailored support to many people without needing more clinicians.",
       "k": "join",
-      "b": "Each part adds a reason:\n\n- Filtering a flood of options makes help usable.\n- Tailoring keeps people engaged.\n- Individual tuning is cheaper than redesigning treatments for groups.\n- Automatic suggestions work between or without therapist visits.\n\nTogether they make the recommender a guide that can grow to serve many people, which the paper says can improve decisions and outcomes and lower healthcare costs."
+      "b": "Each part adds a reason:\n\n- Filtering a flood of options makes help usable.\n- Tailoring keeps people engaged.\n- Individual tuning is cheaper than redesigning treatments for groups.\n- Automatic suggestions work between or without therapist visits.\n\nTogether they make the recommender a guide that can grow to serve many people, which the paper says can improve decisions and outcomes and lower healthcare costs.",
+      "w": [
+       {
+        "t": "Woebot is a chatbot that delivers bits of cognitive behavioural therapy through text conversations. A Stanford randomized trial with college students found it reduced depression symptoms with no human therapist in the loop.",
+        "label": "Woebot (2017)"
+       }
+      ]
      }
     ]
    },
@@ -77,30 +89,60 @@
         "b": "Users rate things, and the system treats those ratings as a rough sign of interest. It finds your \"neighbours\", people whose ratings look like yours, and weights their preferences to make suggestions.\n\nIt predicts well, but it has known weak points:\n- **Cold start**: new users and new items have no ratings yet.\n- **Sparsity**: most people rate only a few items, so data is thin.\n- **Scalability**: comparing everyone with everyone gets heavy as users grow.",
         "q": "before being recommended, a new item must have a high number of user ratings in collaborative filtering",
         "p": 936,
-        "e": "People whose mood logs resemble yours rated a morning walking exercise highly, so the app suggests it to you."
+        "e": "People whose mood logs resemble yours rated a morning walking exercise highly, so the app suggests it to you.",
+        "w": [
+         {
+          "t": "Amazon's \"customers who bought this also bought\" suggestions come from item-to-item collaborative filtering. The method links products through shared buyers rather than through any understanding of what the products are.",
+          "label": "Amazon item-to-item recommendations (2003)"
+         }
+        ]
        },
        {
         "t": "Content-based filtering: more of what suits you",
         "l": "This method describes each item by its features and recommends items whose features match what you have liked.",
         "b": "Here the system looks at the items themselves: topic, format, length, and so on. It compares them with your profile, often built from your browsing and engagement in the app.\n\nOne study built a system that links a health video on YouTube to trustworthy health education pages on MedlinePlus by matching their meaning. The problems in mental health are thin data and the need to keep the system updated so it stays relevant.",
         "q": "One challenge is the lack of data on mental health, which can limit the effectiveness of the recommendation system.",
-        "p": 936
+        "p": 936,
+        "w": [
+         {
+          "t": "Pandora's Music Genome Project has analysts tag each song with hundreds of musical attributes. A station then plays songs whose attributes match the seed you chose.",
+          "label": "Pandora Music Genome Project"
+         }
+        ]
        },
        {
         "t": "Knowledge-based filtering: what clinical rules advise",
         "l": "This method suggests activities based on medical records and clinical guidelines rather than on other users' tastes.",
-        "b": "Clinical knowledge is stored in an **ontology**, a structured map of concepts and how they relate, such as which symptoms point to which care steps. A **clinical decision support system** reads this map together with patient information and gives clinicians options and alerts.\n\nOne example is a monitoring system for patients with bipolar I disorder. Because it needs no ratings, this method can help where the others have no data yet."
+        "b": "Clinical knowledge is stored in an **ontology**, a structured map of concepts and how they relate, such as which symptoms point to which care steps. A **clinical decision support system** reads this map together with patient information and gives clinicians options and alerts.\n\nOne example is a monitoring system for patients with bipolar I disorder. Because it needs no ratings, this method can help where the others have no data yet.",
+        "w": [
+         {
+          "t": "MYCIN was an early expert system at Stanford. It recommended antibiotic treatments by applying hundreds of rules written with physicians, not by learning from other patients' preferences.",
+          "label": "MYCIN expert system (1970s)"
+         }
+        ]
        },
        {
         "t": "Demographic filtering: suggestions by who you are",
         "l": "This method recommends therapy tasks based on facts like age, gender and location.",
-        "b": "It is crude on its own, but it works from the first minute, before the user has rated anything. The paper notes elsewhere that demographics can also change how strongly people respond to personalization, so this information matters beyond simple matching."
+        "b": "It is crude on its own, but it works from the first minute, before the user has rated anything. The paper notes elsewhere that demographics can also change how strongly people respond to personalization, so this information matters beyond simple matching.",
+        "w": [
+         {
+          "t": "Advertisers on Facebook can choose who sees an ad by age, gender and location. This is suggestion by who you are rather than by what you have done.",
+          "label": "Facebook ad targeting"
+         }
+        ]
        },
        {
         "t": "Context-aware filtering: what fits right now",
         "l": "This method adjusts suggestions to your current mood, place and time of day.",
         "b": "The same person may need a calming exercise late at night and an activity plan on a Saturday morning. Context-aware versions of collaborative filtering, such as **factorization machines**, fold these circumstances into the prediction. In a cited study they beat simpler baseline methods by roughly 8 percent on prediction error.",
-        "e": "At 11 pm, with a logged low mood, the app offers a sleep wind-down instead of a social outing."
+        "e": "At 11 pm, with a logged low mood, the app offers a sleep wind-down instead of a social outing.",
+        "w": [
+         {
+          "t": "Spotify's daylist is a playlist that changes several times a day. It reflects what you tend to listen to at that particular time of day.",
+          "label": "Spotify daylist (2023)"
+         }
+        ]
        },
        {
         "t": "Every method's blind spot is another's strength",
@@ -119,20 +161,38 @@
         "l": "Each method's scores count in proportion to how well it performs, and the blend makes one final list.",
         "b": "One cited study ran baseline, content-based and collaborative models separately, kept the best two, and combined them with weights. This is a form of **ensemble learning**, where several models vote together.",
         "q": "This strategy assigns different weights to different recommendation techniques based on their performance and combines them to generate a final recommendation list",
-        "p": 937
+        "p": 937,
+        "w": [
+         {
+          "t": "The team that won the Netflix Prize blended the predictions of a very large number of different models. Each model was weighted so the combined score beat any single one.",
+          "label": "BellKor's Pragmatic Chaos, Netflix Prize (2009)"
+         }
+        ]
        },
        {
         "t": "Mixed: show several lists together",
         "l": "Results from different methods appear side by side in the app instead of being merged into one score.",
         "b": "The blending happens at the screen, not in the maths. The paper cites a book recommender built this way and deployed on a popular platform.",
-        "e": "A home screen shows \"Popular with people like you\" next to \"Based on what you've read\"."
+        "e": "A home screen shows \"Popular with people like you\" next to \"Based on what you've read\".",
+        "w": [
+         {
+          "t": "Netflix's home screen stacks separate rows such as \"Trending Now\" and \"Because you watched\". Each row comes from a different logic, and the rows are shown side by side rather than merged.",
+          "label": "Netflix home screen rows"
+         }
+        ]
        },
        {
         "t": "Cascade: one method filters, another ranks",
         "l": "A first method narrows the field, then a second method orders what is left.",
         "b": "This suits methods with different strengths, such as a broad but rough filter followed by a precise ranker. A close cousin, the **augmented** hybrid, feeds one method's output in as extra input to another. A cited system for online discussion groups passed the output of one algorithm into a second.",
         "q": "Cascade hybrids use one technique to pre-filter items and another technique to rank the filtered items",
-        "p": 938
+        "p": 938,
+        "w": [
+         {
+          "t": "Google engineers described YouTube's recommender as two stages. A candidate generation network narrows millions of videos to hundreds, then a separate ranking network orders those few.",
+          "label": "YouTube deep neural network recommender (2016)"
+         }
+        ]
        },
        {
         "t": "Strategies turn separate strengths into one service",
@@ -156,7 +216,13 @@
        {
         "t": "Fusing algorithms means finding the right balance",
         "l": "Algorithms built on different assumptions must be tuned so their outputs combine well.",
-        "b": "Tools include weighted averaging, **stacking** (training one model to combine others' predictions) and other ensemble methods. The hard part is finding the weights or rules that balance each algorithm's contribution."
+        "b": "Tools include weighted averaging, **stacking** (training one model to combine others' predictions) and other ensemble methods. The hard part is finding the weights or rules that balance each algorithm's contribution.",
+        "w": [
+         {
+          "t": "Netflix later said it never put the full Prize-winning blend into production. The extra accuracy did not justify the engineering effort of running so many combined models.",
+          "label": "Netflix on the Prize ensemble (2012)"
+         }
+        ]
        },
        {
         "t": "Choosing which methods to use",
@@ -168,7 +234,13 @@
         "l": "Even a hybrid struggles to make good suggestions for brand-new users or items.",
         "b": "Knowledge-based rules and asking users for feedback help, because they work without a rating history. But the first days of a new user remain the weakest point.",
         "q": "However, it is still difficult to ensure correct suggestions during the cold start phase",
-        "p": 941
+        "p": 941,
+        "w": [
+         {
+          "t": "New Spotify users are asked to pick a few artists they like before they get any recommendations. The service has to collect some signal by hand because it knows nothing about them yet.",
+          "label": "Spotify signup artist picker"
+         }
+        ]
        },
        {
         "t": "Blending well takes deliberate choices",
@@ -229,21 +301,39 @@
       "l": "Offline evaluation checks the system against historical records, with no live users involved.",
       "b": "The data is split into a training set the system learns from and a testing set it is graded on. It is cheap and repeatable. In one study it showed collaborative filtering beating a basic baseline at predicting how much users would gain from a new therapy task.",
       "q": "However, offline evaluation may not capture real-time user interactions and feedback.",
-      "p": 939
+      "p": 939,
+      "w": [
+       {
+        "t": "Researchers widely use the MovieLens datasets of real historical movie ratings to test recommender algorithms. They hide some ratings and check how well each algorithm predicts them.",
+        "label": "GroupLens MovieLens datasets"
+       }
+      ]
      },
      {
       "t": "Online tests watch real users",
       "l": "Online evaluation puts the system in front of real people and records how they respond.",
       "b": "Methods include **A/B testing**, where two groups see different versions, and **randomized controlled trials**. These reveal satisfaction, engagement and behaviour. The paper notes there is little published work on online evaluation of hybrid systems specifically.",
       "q": "However, it can be challenging to control external factors and account for user biases.",
-      "p": 940
+      "p": 940,
+      "w": [
+       {
+        "t": "Netflix has described live A/B tests that show different users different artwork for the same title. It then measures which images lead more people to watch.",
+        "label": "Netflix artwork personalization tests (2017)"
+       }
+      ]
      },
      {
       "t": "Accuracy metrics check whether hits are right",
       "l": "Accuracy metrics compare suggestions with what users actually wanted or did.",
       "b": "- **Precision**: what share of the suggestions were relevant.\n- **Recall**: what share of all relevant items were suggested.\n- **F1 score**: a balance of the two.\n- **Mean absolute error (MAE)**: how far predicted ratings land from real ones on average.\n\nEven these are not computed the same way everywhere.",
       "q": "The only statistic that all papers and libraries agree on is precision; other metrics may be interpreted differently",
-      "p": 940
+      "p": 940,
+      "w": [
+       {
+        "t": "The Netflix Prize judged entries by root mean squared error between predicted and actual star ratings. The grand prize required a 10 percent improvement over Netflix's own Cinematch system.",
+        "label": "Netflix Prize RMSE target (2006)"
+       }
+      ]
      },
      {
       "t": "Ranking metrics check whether good items come first",
@@ -256,7 +346,13 @@
       "l": "Surveys, ratings and comments show whether people felt the suggestions fit them.",
       "b": "These capture subjective experience: acceptance and perceived relevance. The paper says satisfaction should be tested before a system goes into real use, and cites work linking satisfaction to both accuracy and variety.",
       "q": "the most accurate and diverse recommendations are those that would result in the highest levels of consumer satisfaction",
-      "p": 940
+      "p": 940,
+      "w": [
+       {
+        "t": "Netflix replaced five-star ratings with a simple thumbs up or thumbs down. It made the change after finding that more people would give that quick judgement of whether a title suited them.",
+        "label": "Netflix thumbs ratings (2017)"
+       }
+      ]
      },
      {
       "t": "What counts is wellbeing, not just correct guesses",
@@ -264,7 +360,13 @@
       "k": "join",
       "b": "Offline tests give control, online tests give realism. Accuracy, ranking and satisfaction metrics each catch something the others miss. No single metric captures how a hybrid performs, so metrics must be chosen for the problem at hand.\n\nBehind all of them sit the outcomes that matter: does the person stay with treatment and feel better?",
       "q": "These metrics can be challenging to evaluate due to the subjective nature of user satisfaction and the complexity of measuring treatment adherence and clinical outcomes.",
-      "p": 939
+      "p": 939,
+      "w": [
+       {
+        "t": "YouTube switched its main target from clicks to watch time. Clicks rewarded misleading thumbnails rather than videos people actually valued, which shows how much the choice of goal shapes a recommender.",
+        "label": "YouTube shift to watch time (2012)"
+       }
+      ]
      }
     ]
    },
@@ -323,7 +425,13 @@
       "l": "Hybrids avoid showing everyone the same popular items and mix mainstream with alternative options.",
       "b": "**Homogeneity** is when a recommender keeps pushing the same narrow set of items. Different methods surface different things, so their blend widens the menu, which the paper links to engagement and satisfaction.",
       "q": "they strike a balance between mainstream and alternative interventions, catering to the unique needs and preferences of individuals seeking mental health support",
-      "p": 942
+      "p": 942,
+      "w": [
+       {
+        "t": "Spotify's Discover Weekly gives each user a weekly playlist of songs they have not played before. It pushes them beyond the familiar hits they already stream.",
+        "label": "Spotify Discover Weekly (2015)"
+       }
+      ]
      },
      {
       "t": "Suggestions that resonate keep people coming back",
@@ -338,7 +446,17 @@
         "t": "New data from wearables and social media",
         "l": "Data from wearables, social media, phone apps and health records could reveal mental states that ratings miss.",
         "b": "Going beyond clicks and ratings would give deeper insight into a person's condition, behaviour and preferences, making suggestions more precise and better suited to the moment.",
-        "e": "A wearable showing several nights of poor sleep could prompt the app to suggest a sleep routine before the user asks."
+        "e": "A wearable showing several nights of poor sleep could prompt the app to suggest a sleep routine before the user asks.",
+        "w": [
+         {
+          "t": "In this Stanford study with over 400,000 participants, the watch's pulse sensor flagged irregular heart rhythms that wearers often had not noticed themselves.",
+          "label": "Apple Heart Study (2019)"
+         },
+         {
+          "t": "Facebook began using pattern recognition on posts to spot users who might be at risk of suicide and route them toward help.",
+          "label": "Facebook suicide prevention AI (2017)"
+         }
+        ]
        },
        {
         "t": "AI and machine learning to sharpen suggestions",
@@ -348,7 +466,13 @@
        {
         "t": "Feedback loops that let users steer",
         "l": "Asking users for ratings, surveys and reviews lets the system reweight its methods and keep up as people change.",
-        "b": "Feedback can adjust the weights or ranking that decide how much each technique counts, adapt to shifting preferences, and improve the overall experience. It also helps with cold start."
+        "b": "Feedback can adjust the weights or ranking that decide how much each technique counts, adapt to shifting preferences, and improve the overall experience. It also helps with cold start.",
+        "w": [
+         {
+          "t": "Telling YouTube \"Not interested\" on a suggested video gives the system direct feedback. It uses that feedback to adjust what it recommends next.",
+          "label": "YouTube \"Not interested\" button"
+         }
+        ]
        },
        {
         "t": "Deeper insight, more responsive advice",
@@ -363,7 +487,17 @@
       "l": "The more personal mental health recommenders become, the more they must protect privacy, avoid bias and explain themselves.",
       "b": "Mental health data is highly sensitive, and recommenders can be biased, for example by treating demographic groups differently. The authors call for ethical principles built in from the start: privacy, transparency and fairness. **Explainable AI** means the system can say why it suggested something, so users can make informed choices about their own care.",
       "q": "Techniques such as explainable AI and algorithmic transparency can help users understand how recommendations are generated",
-      "p": 942
+      "p": 942,
+      "w": [
+       {
+        "t": "The US Federal Trade Commission ordered the online therapy company BetterHelp to pay 7.8 million dollars. The FTC said the company shared users' sensitive mental health information with advertisers such as Facebook.",
+        "label": "FTC and BetterHelp settlement (2023)"
+       },
+       {
+        "t": "A study in Science found that a widely used US hospital algorithm underestimated Black patients' health needs. It used past healthcare spending as a stand-in for illness.",
+        "label": "Obermeyer et al. algorithm bias study (2019)"
+       }
+      ]
      },
      {
       "t": "Better support for people in need, earned responsibly",

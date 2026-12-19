@@ -34,7 +34,13 @@
       "l": "Nobody can look at a chemical's shape and say what it will do to a body.",
       "b": "Scientists have learned a lot about the mechanisms of drugs: which pathways they use and which structures in the body they attach to. But the link between a molecule's structure and its effect follows no rules. All knowledge of it is empirical, meaning gathered by trying things and watching.\n\nThis is why rational \"drug design\" is impractical, and it sets hard limits on how much research can be planned.",
       "q": "Today we know how many medications work, but we still know nothing about why they work in such a way.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "The two mirror-image forms of the molecule carvone have the same atoms and bonds, yet one smells of spearmint and the other of caraway. A nearly identical shape can still produce a different effect in the body.",
+        "label": "Carvone mirror molecules"
+       }
+      ]
      },
      {
       "t": "Four roads lead to a new medicine",
@@ -45,17 +51,43 @@
         "l": "Ancient herbal knowledge gave us morphine, quinine and atropine, but the important old plants have now been studied.",
         "b": "Until about a century before the lecture, almost all medicines came from plants. Nameless early explorers learned which plants heal. Chemists like Sertürner, who isolated morphine from the opium poppy, went looking for the active ingredient behind a known effect. This worked brilliantly until the famous medicinal plants ran out.",
         "q": "Today this previously fertile source of new and valuable pharmaceuticals has been largely exhausted",
-        "p": "Ch. 1"
+        "p": "Ch. 1",
+        "w": [
+         {
+          "t": "Tu Youyou searched old Chinese herbal texts and extracted artemisinin from sweet wormwood as a malaria treatment, which won her the 2015 Nobel Prize. It shows how much folk plant knowledge has given, and also that a few old plants still had surprises left.",
+          "label": "Artemisinin and Tu Youyou (Nobel 2015)"
+         },
+         {
+          "t": "Willow bark had long been used against pain and fever. Its active compound led chemists at Bayer to aspirin in 1897.",
+          "label": "Aspirin from willow bark (1897)"
+         }
+        ]
        },
        {
         "t": "The body's own chemicals are a rich vein",
         "l": "Studying how organs work led to insulin, adrenaline, hormones, vitamins, penicillin and endorphins.",
-        "b": "Here too the chemist starts from a known effect and hunts down the substance behind it. Hofmann sees this as one of the most promising fields, partly because the body already recognizes such substances."
+        "b": "Here too the chemist starts from a known effect and hunts down the substance behind it. Hofmann sees this as one of the most promising fields, partly because the body already recognizes such substances.",
+        "w": [
+         {
+          "t": "Semaglutide, sold as Ozempic from 2017, copies the action of GLP-1, a hormone the gut releases after eating. Studying this hormone produced major diabetes and weight-loss drugs.",
+          "label": "Ozempic and the GLP-1 hormone (2017)"
+         }
+        ]
        },
        {
         "t": "Screening tests many molecules blindly",
         "l": "Chemists make new compounds and test them, either for anything at all or for one targeted effect.",
-        "b": "In broad screening the chemist's imagination is free, and success is pure chance; Librium was such a lucky hit. Targeted programs are more common. They only test for one kind of activity, so chemists tweak known structures. That improves existing medicines but rarely produces truly new ones."
+        "b": "In broad screening the chemist's imagination is free, and success is pure chance; Librium was such a lucky hit. Targeted programs are more common. They only test for one kind of activity, so chemists tweak known structures. That improves existing medicines but rarely produces truly new ones.",
+        "w": [
+         {
+          "t": "Paul Ehrlich's team made and tested hundreds of arsenic compounds until number 606, Salvarsan, worked against syphilis in 1909. It was one of the first targeted drug screens.",
+          "label": "Salvarsan, compound 606 (1909)"
+         },
+         {
+          "t": "A US National Cancer Institute program that screened thousands of plant extracts found that bark from the Pacific yew killed cancer cells. That extract became the chemotherapy drug Taxol.",
+          "label": "Taxol from the NCI plant screen (1960s)"
+         }
+        ]
        },
        {
         "t": "Animals mislead about humans",
@@ -63,7 +95,17 @@
         "b": "Stricter rules after the thalidomide disaster made animal testing so costly that fewer substances ever reach humans. Yet no amount of animal data can rule out surprises. Some surprises are good: an old tuberculosis drug turned out to be an antidepressant.",
         "q": "In addition to the unpredictability of a substance’s effects on a biological subject based on its chemical structure, there is the unpredictability of its effects on humans based on its activity in animal research.",
         "p": "Ch. 1",
-        "e": "Doctors noticed that lung patients on the tuberculosis drug Iproniazid became noticeably cheerful, and it became an antidepressant."
+        "e": "Doctors noticed that lung patients on the tuberculosis drug Iproniazid became noticeably cheerful, and it became an antidepressant.",
+        "w": [
+         {
+          "t": "In 2006 six healthy volunteers in a London trial of the antibody TGN1412 suffered severe, life-threatening immune reactions, even though the doses had seemed safe in animal tests.",
+          "label": "TGN1412 trial (2006)"
+         },
+         {
+          "t": "Standard animal testing failed to reveal that the sedative thalidomide causes severe birth defects in humans. Thousands of children were harmed before it was withdrawn in 1961.",
+          "label": "Thalidomide disaster (1950s to 1961)"
+         }
+        ]
        },
        {
         "t": "Every road starts from an observed fact",
@@ -78,7 +120,17 @@
       "l": "Hofmann's best medicines came from following odd observations that his official project did not ask for.",
       "b": "While purifying ergotoxine as raw material for another synthesis, Hofmann suspected it was not one substance. It turned out to be a mixture of several alkaloids, which explained thirty years of contradictory reports about it.\n\nHe then added hydrogen to these alkaloids only to make them more stable. Instead their whole effect changed. The result became Hydergine, used for the elderly, and Dihydergot, used for low blood pressure and migraine. Strictly targeted projects, he notes, usually forbid such detours.",
       "q": "We had planned the stabilization of ergotamine, we found a new medicine.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "Pfizer tested sildenafil as a heart drug for angina. Trial volunteers reported an unexpected side effect, and the company turned it into Viagra, approved in 1998.",
+        "label": "Viagra (1998)"
+       },
+       {
+        "t": "Minoxidil was developed to lower blood pressure. Patients taking it grew extra hair, so it was reformulated as the hair-loss treatment Rogaine.",
+        "label": "Minoxidil and Rogaine"
+       }
+      ]
      },
      {
       "t": "LSD was found while seeking a stimulant",
@@ -100,7 +152,13 @@
       "l": "LSD led to a migraine drug, and to the magic mushrooms, which led in turn to a leading heart drug.",
       "b": "LSD blocks serotonin, a body chemical involved in migraine. Colleagues altered the molecule to keep that action without the visions, which produced the migraine drug Deseril.\n\nBecause of LSD, a French mycologist sent Sandoz the Mexican magic mushroom. Hofmann isolated psilocybin and psilocin, partly through self-experiments, since animal tests showed nothing clear. To make psilocybin, a colleague prepared a rare building block, 4-hydroxyindole. Plugged into a beta blocker design, it produced Visken, a top drug for high blood pressure.",
       "q": "Without LSD, the magic mushrooms would never have ended up in our laboratory; without the work on the magic mushrooms, 4-hydroxyindole would not have become available, and Visiken would not exist.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "Penicillin's success sent researchers searching soil microbes for more antibiotics. Selman Waksman's lab found streptomycin in 1943, the first effective drug against tuberculosis.",
+        "label": "Streptomycin (1943)"
+       }
+      ]
      },
      {
       "t": "Luck favors the prepared observer",
@@ -108,7 +166,17 @@
       "k": "join",
       "b": "Because structure does not predict effect, planning has limits, and those same limits open the door to chance. Every road to a medicine rests on observation, the side paths with ergotoxine paid off because Hofmann noticed something off, and LSD and its chain of descendants came from attending to surprises.\n\nThe word serendipity comes from Horace Walpole's tale of three princes of Serendip (Sri Lanka), who kept finding things they were not looking for, by accident or by sagacity. Hofmann's point is that the sagacity matters as much as the accident.",
       "q": "In the realm of scientific observation, luck is granted only to those who are prepared.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "Raytheon engineer Percy Spencer noticed that a chocolate bar in his pocket melted while he worked near radar equipment. He saw what it meant, and the result was the microwave oven.",
+        "label": "Microwave oven, Percy Spencer (1945)"
+       },
+       {
+        "t": "DuPont chemist Roy Plunkett found that a gas cylinder had turned into a slippery white solid. Instead of throwing it away he investigated, and it became Teflon.",
+        "label": "Teflon, Roy Plunkett (1938)"
+       }
+      ]
      }
     ]
    },
@@ -122,7 +190,13 @@
       "l": "The fashionable claim that there is no truth comes from failing to separate the shared outer world from personal experience.",
       "b": "Hofmann calls \"everything is relative, it is all illusion\" a demoralizing worldview and a source of instability, fear and purposelessness. His answer is not to deny subjectivity but to locate it precisely, so that the objective part can be seen as firmly true.",
       "q": "It originates in a type of thinking that is incapable of differentiating between the subjective and the objective portions of the all-encompassing, true reality.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Physicist Alan Sokal got a cultural studies journal to publish a deliberately nonsensical article claiming physical reality is a social construct. He then revealed the hoax as a critique of this kind of relativism.",
+        "label": "Sokal affair (1996)"
+       }
+      ]
      },
      {
       "t": "The world sends only matter and energy",
@@ -137,21 +211,43 @@
       "b": "Our eyes catch a tiny slice of the electromagnetic spectrum, from X-rays to radio waves, and the mind paints that slice as color. Ears catch air vibrations in a narrow range and the brain makes them into sound. Taste, smell and touch work the same way. We cannot even know whether two people see the same red.",
       "q": "It is important to keep in mind that there are no colors in the external world.",
       "p": "Ch. 2",
-      "e": "A rose sends out waves of a certain length; the redness you see is made in your own head."
+      "e": "A rose sends out waves of a certain length; the redness you see is made in your own head.",
+      "w": [
+       {
+        "t": "A viral photo of a dress split millions of viewers: some saw it as blue and black, others as white and gold. The same light reached everyone's eyes, but different brains turned it into different colors.",
+        "label": "\"The Dress\" photo (2015)"
+       }
+      ]
      },
      {
       "t": "Each person lives in their own world",
       "l": "There is one shared outer world but as many experienced worlds as there are minds, and animals with other senses live in other realities.",
       "b": "Because our senses are tuned to human ranges, the world we see is tailored for humans. A creature with different antennae lives in a different reality. Among humans too, each person carries a private picture of the world made by their own receptors. There is no collective receiver.",
       "q": "There is only one sender. There is only one scientific reality, but there are as many subjective worldviews as there are receivers, in other words, individual human beings.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Thomas Nagel's famous essay argues that a bat's sonar-based experience is something humans cannot imagine from the inside.",
+        "label": "\"What Is It Like to Be a Bat?\" (1974)"
+       },
+       {
+        "t": "Bees see ultraviolet light, and many flowers carry ultraviolet patterns that guide bees to nectar. Those patterns are invisible to us.",
+        "label": "Ultraviolet nectar guides in flowers"
+       }
+      ]
      },
      {
       "t": "Consciousness cannot explain itself",
       "l": "Science can follow signals into the brain, but how they become experience is a gap no explanation crosses.",
       "b": "Nerve impulses are objective, measurable events. Then something becomes a felt picture, and that transition is the great gap in human knowledge. It is also the meeting point of sender and receiver. Any attempt to define consciousness is circular, since consciousness would be doing the defining. It can only be described by what it contains and can do.\n\nHofmann suggests each personal mind is a piece of a larger mental universe, just as each body is a piece of the material one, and that both are infinite.",
       "q": "Consciousness eludes any scientific explanation because it would, of course, be my consciousness explaining what consciousness is.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Philosopher David Chalmers named this gap \"the hard problem of consciousness.\" It asks why brain processing is accompanied by felt experience at all.",
+        "label": "Chalmers's \"hard problem\" (1995)"
+       }
+      ]
      },
      {
       "t": "Reality is a process, new each moment",
@@ -180,28 +276,56 @@
       "l": "The universe, the sun, the Earth and our bodies are all built from the same elements and particles.",
       "b": "Science replaced the four ancient elements with the periodic table, opened the atom into a nucleus and electrons, and split the nucleus into particles that finally dissolve into waves and energy. The same material runs through the whole cosmos, from distant galaxies to our own flesh.",
       "q": "Mystics also experience this scientific truth when they feel themselves to be physically unified with the universe.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Carl Sagan's TV series Cosmos popularized the idea that the elements in our bodies were forged inside stars, saying we are made of \"star-stuff.\"",
+        "label": "Carl Sagan's Cosmos (1980)"
+       },
+       {
+        "t": "The landmark B2FH paper by Burbidge, Burbidge, Fowler and Hoyle explained how stars build heavier elements such as carbon and oxygen.",
+        "label": "B2FH paper on stellar nucleosynthesis (1957)"
+       }
+      ]
      },
      {
       "t": "Plants, animals and people share one cell",
       "l": "Every higher organism starts as a single fertilized cell, and our cells match those of trees and animals in structure and chemistry.",
       "q": "Scientific research has established that not only do plants, animals, and humans have the same cell structure, to a large extent they also have the same chemical composition.",
       "p": "Ch. 3",
-      "b": "This, Hofmann says, is the scientific version of what St. Francis of Assisi saw when he spoke with trees and animals: the unity of all life."
+      "b": "This, Hofmann says, is the scientific version of what St. Francis of Assisi saw when he spoke with trees and animals: the unity of all life.",
+      "w": [
+       {
+        "t": "Botanist Matthias Schleiden and zoologist Theodor Schwann concluded that plants and animals alike are built from cells. This became the foundation of cell theory.",
+        "label": "Schleiden and Schwann's cell theory (1838 to 1839)"
+       }
+      ]
      },
      {
       "t": "We are beings made of sunlight",
       "l": "Plants store the sun's energy as food, our bodies release it, and even our thoughts run on it.",
       "b": "Green plants use sunlight to build food from carbon dioxide and water. Digestion reverses this, freeing the same energy to build and run our bodies, brains included. So the human mind is sunlight in its most refined form. Many myths say we are children of the sun or beings of light; Hofmann says this is also literally true.",
       "q": "Even the brain’s functions are nourished by the sun’s energy, and thus the human mind represents the most sublime energetic transformation of sunlight.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Melvin Calvin won the Nobel Prize in Chemistry for mapping how plants use the sun's energy to turn carbon dioxide into sugars, the food chain's starting point.",
+        "label": "Calvin cycle (Nobel 1961)"
+       }
+      ]
      },
      {
       "t": "Earth is a unique spaceship with laws",
       "l": "Photographs from space show a single blue planet, and living against its natural laws makes us sick.",
       "b": "Physics, chemistry and biology together show how rare and finely balanced our planet is. The ancient Greeks called creation *kosmos*, \"jewel\", and from space it still looks like one. Hofmann sees the looming environmental catastrophe as proof of what happens when we act against nature's laws.",
       "q": "Those who live in harmony with Nature and her rules will remain physically and spiritually healthy.",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Buckminster Fuller's book Operating Manual for Spaceship Earth argued that Earth is a closed vessel with limited resources that must be run by its own rules.",
+        "label": "Operating Manual for Spaceship Earth (1969)"
+       }
+      ]
      },
      {
       "t": "Schoolbook facts could found a new spirituality",
@@ -237,7 +361,13 @@
       "l": "As a child Hofmann often felt nature light up with meaning, an experience common in childhood and rare later on.",
       "b": "Children's \"I\" has not yet split off from the world, so moments of luminous belonging come easily: the \"paradise of childhood\". Adults grow an ego that brings separation, loneliness and insecurity, and their spontaneous visions become rare.",
       "q": "Such a visionary experience of a more profound and uplifting reality is in no way rare for children",
-      "p": "Ch. 2"
+      "p": "Ch. 2",
+      "w": [
+       {
+        "t": "Wordsworth's poem \"Ode: Intimations of Immortality\" describes how nature seemed \"apparelled in celestial light\" in childhood and how that glow fades with age.",
+        "label": "Wordsworth's Intimations Ode (1807)"
+       }
+      ]
      },
      {
       "t": "Knowledge can do what a vision does",
@@ -246,6 +376,16 @@
       "b": "The crisis showed that reason alone cannot cure. The tree showed that a felt fact of shared biology can. The child's easy vision shows the experience is natural to us. Hofmann concludes that, for him, the scientific knowledge was the trigger, standing in for the vision adults lose. Mystical experiences are known to heal many mental ailments, so insight into scientific truth can be therapy.",
       "q": "in my case I believe it was the knowledge and contemplation of the scientific truth concerning man’s shared creation with the tree that triggered the healing experience.",
       "p": "Ch. 2"
+     }
+    ],
+    "w": [
+     {
+      "t": "Roger Ulrich's study in Science found that surgery patients whose window looked out on trees recovered faster than those facing a brick wall.",
+      "label": "Ulrich's window view study (1984)"
+     },
+     {
+      "t": "Japan's forestry agency began promoting shinrin-yoku, or \"forest bathing,\" as a way to restore health through calm time among trees.",
+      "label": "Shinrin-yoku (1982)"
      }
     ]
    },
@@ -259,7 +399,17 @@
       "l": "Religions and philosophers from Aristotle to Aquinas to the moderns agree that happiness is the point of human life.",
       "b": "Their answers differ: heaven for Christians, sensual paradise in Islam, earthly pleasure for the Epicureans. But all promise happiness. Hofmann adds a simple test: nobody could agree that the purpose of life is to be unhappy.",
       "q": "He who denies himself happiness does not fulfill his reason for existence.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "The US Declaration of Independence names \"the pursuit of happiness\" as an unalienable right.",
+        "label": "Declaration of Independence (1776)"
+       },
+       {
+        "t": "Bhutan adopted Gross National Happiness as its guiding measure of progress instead of economic output alone.",
+        "label": "Bhutan's Gross National Happiness (1970s)"
+       }
+      ]
      },
      {
       "t": "We seek happiness's source, not happiness",
@@ -280,7 +430,17 @@
       "l": "The West seeks happiness in money, producing more rich people but hardly more happy ones, and more miserable poor ones.",
       "b": "Corporations accumulate money and power without responsibility for the common good, while the state carries responsibility but lacks economic power. Hofmann points to Huxley's utopian novel *Island*, where no one may earn more than three times the average.",
       "q": "Responsibility and power have drifted apart from one another with catastrophic consequences.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "Economist Richard Easterlin found that as countries grew richer over time, average reported happiness rose far less than income. This became known as the Easterlin paradox.",
+        "label": "Easterlin paradox (1974)"
+       },
+       {
+        "t": "Daniel Kahneman and Angus Deaton reported that day-to-day emotional wellbeing in the US stopped rising above roughly $75,000 a year in income.",
+        "label": "Kahneman and Deaton study (2010)"
+       }
+      ]
      },
      {
       "t": "By seeing, we can possess the whole world",
@@ -302,14 +462,30 @@
       "l": "Whatever people meditate on, the common root of their searching is the wish for happiness and meaning.",
       "b": "Meditation reflects on the contents of consciousness, which come in through the senses, so sensory perception comes first. Hofmann found his answer to why we meditate when, by chance, he was invited to open a congress titled \"The Search for Happiness and Meaning\". He calls this synchronicity: two unrelated events forming one meaningful whole.",
       "q": "It is the search for happiness and meaning.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "Jon Kabat-Zinn founded Mindfulness-Based Stress Reduction at the University of Massachusetts. It adapted Buddhist meditation into a secular program aimed at relieving suffering.",
+        "label": "MBSR, Jon Kabat-Zinn (1979)"
+       }
+      ]
      },
      {
       "t": "Entheogens need a sacred frame",
       "l": "Psychedelics greatly heighten perception, but their intensity can overwhelm, which is why ancient cultures used them only in ritual.",
       "b": "Yoga, fasting, breathing and isolation all aim at visionary experience. Entheogens are a particularly effective aid because they intensify sight and sound and widen awareness. The danger is that such heights and depths cannot be integrated into ordinary life. Within a religious, ceremonial framework, the experience can become a *unio mystica*, a mystical union with all the happiness it brings.",
       "q": "For this reason ancient cultures traditionally use entheogenic drugs in the context of a religious and ceremonial framework.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "The Native American Church uses peyote only within all-night ceremonies led by a ritual leader, a practice protected under US federal law.",
+        "label": "Native American Church peyote ceremonies"
+       },
+       {
+        "t": "The US Supreme Court ruled that the UDV church could keep using ayahuasca tea in its religious rituals.",
+        "label": "Gonzales v. O Centro Espirita (2006)"
+       }
+      ]
      },
      {
       "t": "Psychedelics may ease the great transition",
@@ -344,6 +520,12 @@
         "q": "Everyone dies alone, and no one reports back to our earthly world about whether dying is better under the effects of psychedelics.",
         "p": "Ch. 4"
        }
+      ],
+      "w": [
+       {
+        "t": "Johns Hopkins and NYU published parallel trials in which a single guided psilocybin session substantially reduced depression and anxiety in cancer patients.",
+        "label": "Johns Hopkins and NYU psilocybin trials (2016)"
+       }
       ]
      },
      {
@@ -351,14 +533,30 @@
       "l": "When LSD became a street drug in the United States, accidents followed and serious research was badly damaged.",
       "b": "LSD had been a valuable tool in psychiatry, brain research and psychotherapy. Swept into a wave of intoxicants, it became headline \"drug No. 1\". Hofmann insists the last word on its medical use has not been spoken.",
       "q": "Its misuse, in other words, the way it was used by the drug scene, bore no relationship to the actual effect and character of LSD.",
-      "p": "Ch. 1"
+      "p": "Ch. 1",
+      "w": [
+       {
+        "t": "Timothy Leary was dismissed from Harvard and then became a public champion of mass LSD use. The backlash helped turn psychedelics into a political target.",
+        "label": "Timothy Leary leaves Harvard (1963)"
+       },
+       {
+        "t": "The US Controlled Substances Act placed LSD and psilocybin in Schedule I, which brought most human research to a halt for decades.",
+        "label": "Controlled Substances Act (1970)"
+       }
+      ]
      },
      {
       "t": "Sacred substances deserve a modern Eleusis",
       "l": "Hofmann hoped psychedelics would be separated from the drug debate and offered in safe sacred settings, like the ancient Greek mysteries at Eleusis.",
       "b": "In a statement at age 101, quoted in Grey's afterword, he called LSD, psilocybin and mescaline sacred substances used for thousands of years in ritual, neither toxic nor addictive. He saw their value for self-awareness, therapy and research into the mind, and as catalysts of a needed change in consciousness.",
       "q": "It is my wish that a modern Eleusis will emerge, in which seeking humans can learn to have transcendent experiences with sacred substances in a safe setting.",
-      "p": "Grey afterword"
+      "p": "Grey afterword",
+      "w": [
+       {
+        "t": "Oregon voters approved Measure 109, which created licensed centers where adults can take psilocybin under trained supervision, outside the ordinary drug market.",
+        "label": "Oregon Measure 109 (2020)"
+       }
+      ]
      },
      {
       "t": "Once opened, the eyes can stay open",
@@ -366,7 +564,13 @@
       "k": "join",
       "b": "Meditation names the goal, ritual makes the intensity safe, the dying show what such experience can do, misuse shows what happens without a frame, and the Eleusis vision proposes a future home for it. What ties them together is that the visionary capacity belongs to the human mind, so one real opening can carry over. Then a flower's calyx, filled with the same life as its observer, outshines anything humans have made.",
       "q": "Whoever has been blessed once with a moment in which their eyes, both external and internal, were opened has the ability to become aware of the wonder of Creation in their everyday consciousness.",
-      "p": "Ch. 3"
+      "p": "Ch. 3",
+      "w": [
+       {
+        "t": "In Walter Pahnke's Good Friday Experiment, divinity students received psilocybin during a chapel service. A follow-up decades later by Rick Doblin found that many still described the experience as lastingly meaningful.",
+        "label": "Good Friday Experiment (1962)"
+       }
+      ]
      }
     ]
    },
@@ -390,7 +594,13 @@
       "l": "Losing the felt sense of belonging to living creation is, for Hofmann, the root cause of ecological devastation.",
       "b": "Hence he gives the highest importance to a change of consciousness, with psychedelics as one catalyst. Adults' ego grows into separation and loneliness; the remedy is to see again our integral place in creation.",
       "q": "Alienation from nature and the loss of the experience of being part of the living creation is the greatest tragedy of our materialistic era.",
-      "p": "Grey afterword"
+      "p": "Grey afterword",
+      "w": [
+       {
+        "t": "Richard Louv's book Last Child in the Woods coined \"nature-deficit disorder.\" It argues that children's growing separation from nature harms them and weakens care for the environment.",
+        "label": "Last Child in the Woods (2005)"
+       }
+      ]
      },
      {
       "t": "A true chemist becomes a mystic",
