@@ -49,6 +49,8 @@ vercel.json               hosting: Vercel runs build_all.py on every push and se
 
 Top level: `slug, title, author, year, kind, themes (1 to 2 from the list in shelf.py), source{label}, tree`.
 
+Papers: `kind: "paper"` puts a map under **Research papers** on the shelf (its own filter, a paper-style cover, rows by theme). Papers can also carry `venue` (journal, shown on the cover), `sub` (a subcategory row inside its theme, such as "Indian origins" or "AI and chatbots") and `source.url` / `source.license`. Only map papers that are legally free to read (open access, PubMed Central, author or institutional copies, public-domain government documents).
+
 Each node: `t` title (short), `l` one-line gist, `b` body (markdown, a few short paragraphs), `q` quote (exact, optional), `p` page or location of the quote, `e` the book's own example, `k` "join" or "context" (optional), `c` children. Added by enrichment: `img {src, cap, alt, p}` and `w [{t, label}]`.
 
 Every node gets a stable id on the page: its title lowercased, non-alphanumerics turned into "-", cut to 48 characters, de-duplicated with -2, -3 in pre-order. `shelf.walk_ids` and the page's JS must agree; links like `slug/#id` and saved reading progress (`localStorage["concept-branch-<slug>"]`) depend on it. **Renaming a node breaks links and progress to it.**

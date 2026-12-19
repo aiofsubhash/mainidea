@@ -1,0 +1,333 @@
+{
+ "slug": "cubesat-design-specification-rev14",
+ "title": "CubeSat Design Specification (1U to 12U), Rev. 14.1",
+ "author": "The CubeSat Program, Cal Poly SLO (Alicia Johnstone, revision author)",
+ "year": "2022",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Design and products"
+ ],
+ "source": {
+  "label": "CubeSat Design Specification Rev. 14.1, Cal Poly, February 2022. Printed page numbers, which match the PDF pages. The Appendix B dimension drawings are images and are paraphrased, not quoted.",
+  "url": "https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf",
+  "license": "free public document"
+ },
+ "tree": {
+  "t": "Fit the standard box and endanger no one",
+  "l": "CubeSats get cheap, frequent rides to orbit by fitting one standard shape and proving they cannot harm the rocket, its main cargo, or each other.",
+  "b": "A CubeSat almost never has a rocket to itself. It rides as a guest inside a spring-loaded box called a **dispenser**. The dispenser is bolted to a rocket (the **launch vehicle**) that is mostly carrying someone else's far more expensive satellite.\n\nThe specification lets many unrelated teams build satellites that all fit the same boxes and all behave safely. It asks for two promises: the satellite fits, and it is harmless. The rest of the document explains how each promise is kept and how it is proven.",
+  "q": "the purpose of the specifications described in this document is to help ensure the success and safety of the mission",
+  "p": 8,
+  "c": [
+   {
+    "t": "Born to make space cheap and frequent",
+    "l": "Two professors started CubeSats in 1999 to cut the cost and time of building satellites and to open space to more people.",
+    "k": "context",
+    "b": "Jordi Puig-Suari at Cal Poly San Luis Obispo and Bob Twiggs at Stanford's Space Systems Development Laboratory started the project. Cal Poly's first CubeSats, CP1 and CP2, were packed into early P-POD dispensers in 2006.\n\nThe specification has been revised again and again since 2005. Rev 14 (2020) took in the separate 6U spec, added 12U, added information on dispensers from many companies, and turned many hard requirements into guidelines. Rev 14.1 (2022) dropped the draft label and clarified a few sections.",
+    "q": "The intent of the CubeSat Project was to reduce cost and development time, increase accessibility to space, and sustain frequent launches.",
+    "p": 7
+   },
+   {
+    "t": "One unit size makes satellites interchangeable cargo",
+    "l": "Every CubeSat is built from the same 10 cm cube, so any compliant satellite can slide into any matching launcher box.",
+    "b": "The standard fixes the outside of the satellite and leaves the inside free. Size, weight, balance, the rails that touch the box, and the way neighbors push apart are all pinned down. The mission inside is up to you.",
+    "c": [
+     {
+      "t": "The U: a 10 cm cube of 2 kg",
+      "l": "The basic unit is a 10 cm cube weighing up to 2 kg, and larger CubeSats are multiples of it.",
+      "b": "The family runs 1U, 1.5U, 2U, 3U, 6U and 12U. Typical maximum masses scale with size: 2, 3, 4, 6, 12 and 24 kg.\n\nHeavier satellites can be approved case by case. The limit really depends on the dispenser and on how violently the particular rocket shakes.",
+      "q": "A 1U CubeSat is a 10 cm cube with a mass of up to 2 kg.",
+      "p": 7,
+      "e": "A 3U is roughly the size of a long loaf of bread and weighs about as much as a bowling ball."
+     },
+     {
+      "t": "Shape and balance are pinned down",
+      "l": "Exact dimensions, a shared coordinate system and a centered weight keep every satellite predictable inside the box.",
+      "b": "Drawings in Appendix B give every outside dimension. The origin of the axes sits at the satellite's geometric center, and the -Z face always goes into the dispenser first. Short standoffs on the end faces keep neighbors from touching.\n\nThe **center of gravity** (the balance point) must sit close to the middle. For a 1U it may drift no more than 2 cm along any axis. Longer satellites get more room along their length, up to 7 cm. Teams can check their dimensions with Cal Poly's inspection procedure, the CIFP."
+     },
+     {
+      "t": "The dispenser is the real interface",
+      "l": "The satellite never touches the rocket directly: it touches a dispenser, and that box is what it must be designed around.",
+      "b": "A dispenser might hold one big CubeSat that fills it, or several small ones stacked to fill its capacity. Many companies build them, including Cal Poly, ISIS, Tyvak, Planetary Systems, JAXA, Exolaunch and others.",
+      "q": "The CubeSat dispenser is designed to carry CubeSats, and serve as the interface between the CubeSat and LV.",
+      "p": 18,
+      "c": [
+       {
+        "t": "A spring and a plate push the stack out",
+        "l": "In every dispenser, a spring drives a pusher plate that shoves the CubeSats along guide rails and out into orbit.",
+        "q": "In both cases, the deployment force is provided by a spring driving the internal pusher plate.",
+        "p": 18,
+        "e": "Like a spring-loaded tube of candy that pops the pieces out one end when the lid opens."
+       },
+       {
+        "t": "Rails or tabs, never both",
+        "l": "Dispensers hold satellites either by sliding rails or by clamped tabs, and a CubeSat is built for one system only.",
+        "b": "The **rail** system came from Cal Poly's original P-POD. The satellite's four corner rails slide along matching rails in the box.\n\nThe **tab** system, from Planetary Systems Corporation, uses long flat tabs that the dispenser clamps tight. This gives a stiff, unchanging path for loads. This specification covers rails. Tab rules live on the company's website.",
+        "q": "Due to the mechanical differences in dispenser designs, CubeSats are not expected to be compatible with both types of dispenser.",
+        "p": 18
+       },
+       {
+        "t": "Special features cost launch chances",
+        "l": "Some dispensers offer extras like more room or a charging port, but designing around one narrows the rides you can take.",
+        "b": "The options include:\n\n- **Access ports**, holes to reach the satellite after it is loaded\n- **Extra mass** or a longer body\n- Protrusions beyond 6.5 mm\n- **Power or data ports**\n- **Gas purge**, flushing the box with clean gas during launch\n- The **\"tuna can\"**, a cylinder of extra space on the -Z face, usually only when the satellite does not share the box\n\nThe document lists which dispensers offer which extras.",
+        "q": "Keep in mind that designing a spacecraft to a specific feature that is not available in all dispensers will restrict the spacecraft's ability to qualify for launch opportunities.",
+        "p": 20
+       },
+       {
+        "t": "Design to the box family, not one box",
+        "l": "Picking a constraint system and sticking to the common features keeps a satellite flyable in many dispensers on many rockets.",
+        "k": "join",
+        "b": "The spring-and-plate mechanism is shared by all dispensers, so the real choice is rails or tabs. Every special feature beyond that is a bet on one box. A satellite that stays inside the common envelope of its family keeps the most doors open."
+       }
+      ]
+     },
+     {
+      "t": "Rails built to slide out cleanly",
+      "l": "The rails are the only parts that rub the dispenser, so they must be clear, smooth and hard enough never to snag or stick.",
+      "c": [
+       {
+        "t": "Nothing sticks out past 6.5 mm",
+        "l": "Parts on the sides may poke out at most 6.5 mm from the rail plane, and the rails themselves must stay clear.",
+        "b": "Each rail needs at least 8.5 mm of clear width before the first protruding part on a face. Antennas, panels and other **deployables** must be held down by the CubeSat itself, not by the dispenser walls. Most launch providers demand this."
+       },
+       {
+        "t": "Smooth, rounded and hard-coated rails",
+        "l": "Rails should be smooth, have rounded edges, and be hard anodized so metal never fuses to metal in the vacuum of space.",
+        "b": "In vacuum, two clean pieces of the same metal pressed together can bond, which is called **cold welding**. A satellite welded to its dispenser would never leave.\n\n**Hard anodizing** grows a tough oxide skin on aluminum that prevents this. Rails should also have surface roughness under 1.6 micrometers and edges rounded to at least 1 mm. The structure should be aluminum alloy such as 7075 or 6061.",
+        "q": "shall be hard anodized to prevent any cold welding within the dispenser.",
+        "p": 13
+       },
+       {
+        "t": "Rail ends meet neighbors squarely",
+        "l": "Rail ends need a flat contact patch for the next satellite, and most of each rail must touch the dispenser rails.",
+        "b": "The end of each rail must offer at least a 6.5 mm by 6.5 mm patch to press against a neighbor's rail. At least 75% of each rail's length should touch the dispenser rails, and up to 25% may be recessed. The contact-patch rule may be waived when a satellite rides alone."
+       },
+       {
+        "t": "A clean slide on every exit",
+        "l": "Clear rails, hard smooth surfaces and square ends together mean the satellite glides out the same way every time.",
+        "k": "join",
+        "b": "Protrusion limits stop snagging, anodized smooth rails stop sticking, and square ends pass the spring's push evenly down the stack. Ejection becomes a predictable mechanical event, not a gamble."
+       }
+      ]
+     },
+     {
+      "t": "Neighbors must push apart gently",
+      "l": "CubeSats sharing a box need a small spring or similar device to separate, and a stronger one is not better.",
+      "b": "A separation spring that is too strong can fight the dispenser's main spring and send satellites off unpredictably, even bumping into each other again. One that is too weak will not open a gap.\n\nThe guideline is a maximum force under 6.7 N with a stroke longer than 2.5 mm. It usually sits on the end of the standoffs on the -Z face and must not stick out past them when packed. A satellite riding alone needs none.",
+      "q": "The common assumption with separation springs is that \"stronger is better\". This is not always the case.",
+      "p": 13
+     },
+     {
+      "t": "Any compliant CubeSat is ordinary cargo",
+      "l": "Standard size, a known interface and a clean exit let a launch provider treat a CubeSat as a routine parcel, not a custom job.",
+      "k": "join",
+      "b": "The unit fixes size and mass, and the shape rules fix balance. Designing for the dispenser family fixes the interface, the rail rules make the slide out reliable, and gentle springs make the parting clean. Together they turn a one-off spacecraft into something that can be loaded, stacked and ejected by procedure. That is what makes cheap, frequent rides possible."
+     }
+    ]
+   },
+   {
+    "t": "Built to stay harmless until it is clear",
+    "l": "Until it is safely away from the rocket, a CubeSat must stay whole, stay clean, stay switched off and stay folded up.",
+    "c": [
+     {
+      "t": "Stay whole and stay clean",
+      "l": "Nothing may fall off, and the materials must not give off vapors, magnetism or trapped air that could harm other spacecraft.",
+      "b": "Materials must pass **outgassing** limits. In vacuum, plastics and glues release gases that can condense as a film on other satellites' lenses and sensors. Total mass lost must be at most 1%, and the condensable part at most 0.1%. NASA keeps a list of approved low-outgassing materials.\n\nAlso required:\n\n- Passive magnets may add no more than 0.5 gauss to Earth's field outside the satellite.\n- The design must let trapped air vent during the climb.\n- Hazardous materials, pyrotechnics and propulsion must follow the Air Force range safety manual.\n- Propulsion needs at least three locks against firing.",
+      "q": "All parts shall remain attached to the CubeSats during launch, ejection and operation.",
+      "p": 9
+     },
+     {
+      "t": "Dead from delivery to deployment",
+      "l": "The satellite's power must stay off from the moment it is handed to the rocket until it is pushed into orbit.",
+      "b": "\"Powered functions\" means everything that does something: the computer, radios, attitude control, and motors that release deployables. \"Power system\" means the batteries and solar cells.",
+      "q": "the CubeSat power system shall be at a power off state from the time of delivery to the LV through on-orbit deployment.",
+      "p": 14,
+      "c": [
+       {
+        "t": "A switch the box holds down",
+        "l": "A deployment switch is pressed by the dispenser walls while loaded, cutting power until the satellite slides free.",
+        "b": "At least one switch is required. While pressed, it must disconnect the batteries from everything they power. It should sit flush or below the surfaces that touch the box so it cannot damage anything.\n\nIf the switch ever flicks released and pressed again, say from a jolt, the satellite must reset completely. That way its countdown clocks cannot run early.",
+        "q": "If the CubeSat deployment switch toggles from the actuated state and back, the satellite shall reset to a pre-launch state, including reset of transmission and deployable timers.",
+        "p": 14,
+        "e": "Like a fridge light switch in reverse: the closed door keeps it off, and opening the door brings it to life."
+       },
+       {
+        "t": "A pin pulled before flight",
+        "l": "A Remove Before Flight pin cuts all power during ground handling and is pulled out before or after loading.",
+        "b": "The **RBF pin** may stick out no more than 6.5 mm. If the dispenser has access ports, the pin and any charging connectors go where they can be reached through them. If it has no ports, the pin must come out before loading. Designers should plan their power-up sequence for that case.",
+        "q": "Access to the CubeSat is not guaranteed during or after integration.",
+        "p": 14
+       },
+       {
+        "t": "Tiny allowed exceptions",
+        "l": "A small clock and battery-protection circuits may stay powered, because they pose almost no risk and prevent worse ones.",
+        "b": "A **real time clock** may run if it sits on its own isolated circuit, stays under 320 kHz and draws under 10 mA. Battery protection circuits must guard against unbalanced cells while charging and discharging. Unusual or uncertified cells need extra paperwork or testing.\n\nThe spec also suggests looking at airline rules for passenger batteries as a sanity check."
+       },
+       {
+        "t": "Life starts only at ejection",
+        "l": "Switch, pin and limited exceptions together guarantee the satellite wakes up only once it has left the dispenser.",
+        "k": "join",
+        "b": "The pin covers the ground and the switch covers the ride. The few allowed live circuits are too weak to matter. No single slip can turn the satellite on early."
+       }
+      ]
+     },
+     {
+      "t": "Three independent locks on every hazard",
+      "l": "Radio transmission and the release of antennas or panels each need at least three separate physical blocks.",
+      "b": "An **inhibit** is a physical device between a power source and a hazard, such as a switch or a relay. Three independent ones mean two can fail and the hazard still cannot happen.\n\nA software timer does not count, because it is not physical and can fail along with the computer. Some launch providers accept one or two inhibits for low-power radios. Three are still recommended, because they cut down the analysis and paperwork.",
+      "q": "A timer is not considered an independent inhibit.",
+      "p": 15
+     },
+     {
+      "t": "Wait before unfolding or speaking",
+      "l": "After ejection, deployables must wait at least 30 minutes and radios at least 45 minutes before acting.",
+      "b": "The satellite may power on right away. Holding back gives the rocket, its main payload and the other CubeSats time to drift apart. Nothing then unfolds into a neighbor, and no radio interferes with the rocket's systems.",
+      "q": "CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment.",
+      "p": 15
+     },
+     {
+      "t": "A satellite that cannot act until it is alone",
+      "l": "Physical integrity, enforced power-off, triple locks and a waiting period stack up so a CubeSat stays inert until it is far from everyone.",
+      "k": "join",
+      "b": "Each layer covers a different failure. Clean, firmly attached materials stop passive harm. Power-off stops anything electrical, and triple inhibits stop a single broken part from mattering. The delay protects against harm right after release. The rocket's owner never has to trust the CubeSat's software."
+     }
+    ]
+   },
+   {
+    "t": "Proven harmless by shaking and baking",
+    "l": "Teams must show, through tests set by the launch provider, that their satellite survives the ride and stays clean.",
+    "c": [
+     {
+      "t": "The launch provider sets the tests",
+      "l": "Test levels vary with each rocket, and only the launch provider's numbers are official.",
+      "b": "If the rocket is not yet known, teams can use general standards from NASA Goddard (GEVS) and the US Air Force (SMC-S-016) as stand-ins. These are not guaranteed to cover every rocket, and any level not issued by the launch provider counts as unofficial.",
+      "q": "The Launch Provider testing requirements will supersede testing environments from any other source.",
+      "p": 16
+     },
+     {
+      "t": "Four standard checks",
+      "l": "CubeSats are usually shaken, baked in vacuum, sometimes shock tested, and inspected for fit.",
+      "b": "- **Random vibration**: the satellite is shaken the way the rocket will shake it.\n- **Thermal vacuum bakeout**: it is heated in a vacuum chamber so its materials release their gases on the ground, not near other spacecraft.\n- **Shock**: sudden jolts, usually not required for CubeSats.\n- **Visual inspection**: critical dimensions are measured and the flight unit is fit-checked in the dispenser at least once, with a final check just before loading.",
+      "q": "Shock testing is typically not required for CubeSats.",
+      "p": 16
+     },
+     {
+      "t": "Two routes to flight approval",
+      "l": "A team either tests an identical twin at harsh levels or tests the flight satellite itself at somewhat milder levels.",
+      "c": [
+       {
+        "t": "Qualification: torture the twin",
+        "l": "An engineering unit identical to the flight model is tested at the harshest levels, and the real one gets gentler acceptance tests.",
+        "b": "This protects the flight hardware from wear but means building two satellites. Any change made to the flight model after qualification may require more testing."
+       },
+       {
+        "t": "Protoflight: test the real one, then freeze it",
+        "l": "The flight satellite itself is tested at in-between levels, and after that it may not be opened or changed.",
+        "b": "Taking it apart afterwards requires a formal waiver first. Some launch providers count any physical change as voiding earlier vibration tests. Even unfolding an antenna to check that it works counts.",
+        "q": "The flight CubeSat shall not be disassembled or modified after protoflight testing.",
+        "p": 17
+       },
+       {
+        "t": "Tested hardware is frozen hardware",
+        "l": "Whichever route you take, a test only counts for the exact configuration that was tested.",
+        "k": "join",
+        "b": "Qualification proves the design on a twin, and protoflight proves the actual object. In both cases, touching the hardware afterwards breaks the chain of evidence."
+       }
+      ]
+     },
+     {
+      "t": "Once loaded, no turning back",
+      "l": "After the satellite is in the dispenser the pair may be tested together, and pulling it out again is the launch provider's call.",
+      "b": "This final **acceptance** test checks that the satellite was loaded properly. If a failure shows up, the launch provider decides whether to unload it, based on safety. Any retesting caused by fixes is the developer's burden.",
+      "q": "The developer is responsible for any additional testing required due to corrective modifications to deintegrated dispensers and CubeSats.",
+      "p": 17
+     },
+     {
+      "t": "Evidence, not promises, earns a seat",
+      "l": "Official test levels, standard checks, frozen configurations and a final integrated test turn a team's safety claims into proof.",
+      "k": "join",
+      "b": "The launch provider defines what counts. The four checks cover shaking, outgassing and fit. The two routes, and the freeze after testing, make sure the tested object is the one that flies, and the acceptance test confirms it was loaded right. A rocket owner can accept many unknown teams' satellites because of this paper trail."
+     }
+    ]
+   },
+   {
+    "t": "Licensed and tidy once in orbit",
+    "l": "A CubeSat's duties continue in space: it needs legal permission to transmit and must not leave lasting junk.",
+    "c": [
+     {
+      "t": "Radios need licenses",
+      "l": "Operators must obtain and show proper licenses for every radio frequency they use.",
+      "b": "Amateur frequencies need coordination through the International Amateur Radio Union. Each country's rules apply, and the International Telecommunication Union explains which approvals a country requires.",
+      "q": "Operators shall obtain and provide documentation of proper licenses for use of radio frequencies.",
+      "p": 15
+     },
+     {
+      "t": "Leave no dangerous debris",
+      "l": "Mission design must follow NASA's orbital debris rules, and any piece falling back to Earth must carry little energy.",
+      "b": "Teams should be ready to hand over debris analysis on request. Free tools from NASA (DAS) and the European Space Agency can do the analysis.",
+      "q": "Any CubeSat component shall re-enter with energy less than 15 Joules.",
+      "p": 15
+     },
+     {
+      "t": "Cameras may need their own license",
+      "l": "US private operators of imaging satellites may need a remote sensing license from NOAA.",
+      "b": "Under US law, a private company or university group pointing a camera at Earth from orbit may count as running a remote sensing system, which needs separate approval."
+     },
+     {
+      "t": "Space stays shared after launch",
+      "l": "Licensing radios, limiting debris and clearing imaging rules extend the do-no-harm promise from the rocket to orbit itself.",
+      "k": "join",
+      "b": "Radio licenses protect other users of the airwaves, debris rules protect other satellites and people on the ground, and remote sensing licenses respect the law on watching the Earth. The CubeSat stays a good neighbor for its whole life, not just during the ride."
+     }
+    ]
+   },
+   {
+    "t": "Every developer guards everyone's ride",
+    "l": "One bad CubeSat could get them all thrown off rockets, so each team owes the community conservative, verified design.",
+    "k": "join",
+    "b": "The interchangeable shape, the harmless design, the proven tests and the clean operation all serve one shared asset: rocket owners' willingness to carry CubeSats at all. Each team's choices protect or spend that trust for everyone.",
+    "q": "As part of the CubeSat Community, all participants have an obligation to ensure safe operation of their systems",
+    "p": 8,
+    "c": [
+     {
+      "t": "One failure endangers the whole program",
+      "l": "If a CubeSat or its dispenser damages a rocket or its main payload, every future CubeSat launch is at risk.",
+      "q": "Failures of CubeSats, CubeSat dispensers, or interface hardware can damage the LV or a primary payload, putting the entire CubeSat Program in jeopardy.",
+      "p": 8,
+      "e": "One hitchhiker who wrecks a car makes every driver less willing to stop for the next one."
+     },
+     {
+      "t": "The rocket owner has the last word",
+      "l": "This spec is a conservative starting guide, and once a satellite is booked on a launch, the launch provider's rules win.",
+      "b": "Before a satellite is booked, the specification guides its design. After booking, only the launch provider's requirements officially apply. These are sometimes looser than the specification's.\n\nThe specification is written strictly on purpose, so that a compliant satellite will meet most or all launch providers' rules. It names four roles: the **developer** who builds the satellite, the **dispenser integrator** who loads it, the **dispenser manufacturer**, and the **launch provider** who gets it to orbit.",
+      "q": "Launch vehicle provider requirements supersede the requirements in this document.",
+      "p": 8
+     },
+     {
+      "t": "Shall, should, will, note",
+      "l": "Each rule uses one of four words that tell you whether it is mandatory, strongly advised, inevitable or just advice.",
+      "b": "- **Shall**: must be met and formally verified.\n- **Should**: a strong recommendation, often making another check easier.\n- **Will**: something that is going to happen anyway, so be ready for it.\n- **Note**: helpful advice.\n\nRev 14 deliberately moved many rules from \"shall\" to \"should\" or \"note\" so the document works more as a design tool.",
+      "q": "In many cases, failure to adhere to \"should\" statements will limit launch opportunities.",
+      "p": 9
+     },
+     {
+      "t": "Every deviation shrinks your options",
+      "l": "Each rule a team breaks or bends cuts the number of rockets and dispensers willing to take its satellite.",
+      "b": "Deviations are not forbidden. Launch providers can waive rules for a given mission. But each exception has to be negotiated, and every launch that refuses it is a ride lost.",
+      "q": "Developers should understand that each requirement deviation potentially reduces the chances of finding a suitable launch opportunity.",
+      "p": 9
+     },
+     {
+      "t": "Conservative compliance maximizes launch chances",
+      "l": "Meeting the strictest common rules keeps the most rockets and boxes open to you, which is the whole point of a standard.",
+      "k": "join",
+      "b": "Because a single failure threatens everyone, the rules are written cautiously. Because the launch provider decides in the end, the specification aims to satisfy the strictest of them. The graded wording shows where there is room to bend, and the cost of bending is fewer rides.\n\nThe bedrock idea is that safety and access are the same goal. A satellite built to harm no one under the toughest common rules is the one that can fly on almost anything."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Cal Poly standard",
+ "sub": "Start here"
+}

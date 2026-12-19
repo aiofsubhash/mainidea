@@ -1,0 +1,301 @@
+{
+ "slug": "formation-of-populations-south-central-asia",
+ "title": "The Formation of Human Populations in South and Central Asia",
+ "author": "Vagheesh M. Narasimhan, Nick Patterson, David Reich et al.",
+ "year": "2019",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Science 365, eaat7487 (2019). Numbers are the article's own printed pagination (\"N of 15\"); \"Summary\" is the one-page print summary that precedes it.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822619/",
+  "license": "free copy from the authors' lab"
+ },
+ "tree": {
+  "t": "South Asians were made by successive mixtures of moving peoples",
+  "l": "Most of today's South Asian ancestry comes from an Indus-region people who later mixed with southern hunter-gatherer groups and with herders arriving from the Eurasian Steppe, and those herders probably brought Indo-European languages.",
+  "b": "The team read the DNA of 523 people who lived over the last 8000 years in Iran, Central Asia, the Eurasian Steppe and northern Pakistan. They compared these genomes with hundreds of present-day groups.\n\nThe paper asks one big question: when farming, herding and new languages spread across this region, did people move too, or only ideas? The answer is that people moved, again and again, and mixed with the locals they met. For South Asia this produced a clear sequence of mixtures, and it runs remarkably parallel to what earlier studies found in Europe.",
+  "c": [
+   {
+    "t": "A regional mystery for lack of ancient DNA",
+    "l": "Archaeology showed farming, herding and new languages spreading across Central and South Asia, but no one knew whether people moved with them, because old genomes from the region were scarce.",
+    "k": "context",
+    "b": "Earlier work had shown that most present-day South Asians fall along a single genetic gradient. It could be modeled as a mix of two vanished groups: the **Ancestral North Indians** (ANI), closer to West Eurasians, and the **Ancestral South Indians** (ASI), much less so. But when and where those two groups formed was unknown.\n\nIn Europe, ancient DNA had already shown a massive migration from the Steppe around 3000 BCE, likely spreading Indo-European languages. Whether something similar happened in South Asia was open, mainly because almost no ancient DNA from the region existed. This study, built by geneticists and archaeologists from many countries, set out to fill that gap."
+   },
+   {
+    "t": "Ancient genomes can test stories about the past",
+    "l": "By sampling hundreds of old skeletons and modeling each person as a mix of a few deep ancestral groups, the team could check which historical scenarios actually fit.",
+    "c": [
+     {
+      "t": "A huge sample across 8000 years",
+      "l": "The study added DNA from 523 ancient people across three broad regions, enough to see patterns rather than single lucky finds.",
+      "b": "The new individuals came from three areas:\n- 182 from Iran and southern Central Asia, which the authors call **Turan** (today's Turkmenistan, Uzbekistan, Tajikistan, Afghanistan and Kyrgyzstan)\n- 209 from the Steppe and the northern forest zone, mostly Kazakhstan and Russia\n- 132 from northern Pakistan\n\nMerged with published data, the analysis covered 837 ancient people, plus present-day people from 246 South Asian groups. The team also produced 269 new radiocarbon dates on the bones themselves, so each person could be placed in time.",
+      "e": "It is the difference between guessing a city's history from one old letter and reading a whole archive of them."
+     },
+     {
+      "t": "Ancestry as a blend of a few deep sources",
+      "l": "Each ancient group was described as a mixture of seven very old populations, with estimated percentages from each.",
+      "b": "A tool called qpAdm tests whether a group's DNA fits as a mix of chosen source populations, and if so in what proportions. The seven sources were: early Anatolian farmers, early Iranian goat herders from the Zagros Mountains, western and eastern European hunter-gatherers, West Siberian hunter-gatherers, East Siberian hunter-gatherers, and present-day Andaman Islanders, used as a stand-in for an unsampled native South Asian lineage.\n\nA key word in the paper is **cline**: a gradient of groups that are all mixes of the same two ends, in varying amounts. Finding a cline is a sign that two populations met and blended over an area.",
+      "e": "Like describing paint colors as mixes of a few base pigments: once you know the bases, any shade becomes a recipe."
+     },
+     {
+      "t": "Outliers reveal contacts between places",
+      "l": "A few people buried at a site had ancestry very different from their neighbors, which exposes travel and contact that objects alone would miss.",
+      "q": "allowing us to detect outlier individuals whose ancestry differs from that of those living at the same time and place",
+      "p": 4,
+      "b": "Because sample sizes were large, the team could tell the usual local profile apart from the unusual individual. Those unusual people turned out to be some of the most informative in the study: they show who was arriving, from where, and when.",
+      "e": "A grave of someone born far away in a town cemetery is like a foreign stamp on an envelope: proof the town was connected to that place."
+     },
+     {
+      "t": "Chunk length dates a mixture",
+      "l": "After two populations mix, the stretches of DNA inherited from each get chopped shorter every generation, so their average length tells how long ago the mixing happened.",
+      "b": "When eggs and sperm form, chromosomes swap pieces, a process called recombination. Right after two groups mix, a child carries long unbroken blocks from each side. Each generation cuts them smaller. Measuring the blocks and knowing the human recombination rate gives a number of generations, converted to years at 28 years per generation.\n\nThe authors built a new method, **DATES**, that does this from the genome of a single ancient person, which older methods could not."
+     },
+     {
+      "t": "Genetics can rule out stories archaeology allows",
+      "l": "Put together, a big sample, clear ancestry recipes, telltale outliers and mixture dates let the team reject scenarios that look reasonable from artifacts and texts alone.",
+      "k": "join",
+      "q": "an example of how genetic data can rule out scenarios that are plausible on the basis of the archaeological and historical evidence alone",
+      "p": 7,
+      "b": "The sample gives resolution. The ancestry recipes give a common language for comparing groups. The outliers catch movement as it happened. The dates pin events in time. Together they turn \"who might have come from where\" into a test with a yes or no answer.",
+      "e": "If a suspected parent group carries a distinctive ingredient that its supposed descendants lack, it cannot be their parent, however good the historical case looks."
+     }
+    ]
+   },
+   {
+    "t": "Farming spread with moving, mixing people",
+    "l": "Across Iran and Central Asia, the spread of crops and herd animals came with real migrations in several directions, leaving genetic gradients behind.",
+    "c": [
+     {
+      "t": "Anatolian farmer ancestry fades west to east",
+      "l": "In the Copper and Bronze Ages, ancestry from early Anatolian farmers fell steadily from about 70% in Anatolia to about 31% in eastern Iran and about 7% in far eastern Turan.",
+      "q": "was accompanied by bidirectional spread of people and mixture with the local groups they encountered",
+      "p": 4,
+      "b": "This gradient, which the authors call the **Southwest Asian Cline**, sits on top of a base of ancestry from early Iranian herders. It formed as crop farming spread across the region, which suggests that people of Anatolian ancestry carried farming east, much as they carried it west into Europe.\n\nAt the far eastern end, people also carried some West Siberian hunter-gatherer ancestry, probably from local foragers who lived there before the farmers came."
+     },
+     {
+      "t": "Northern hunter-gatherers formed their own gradient",
+      "l": "Before farming, northern Eurasia held a west-to-east chain of foragers who were increasingly related to East Asians the farther east they lived.",
+      "b": "The chain ran from western European hunter-gatherers, to eastern European ones, to a newly described West Siberian group, to East Siberian foragers near Lake Baikal.\n\nAfter farming arrived, people along this northern chain mixed with people along a southern chain. That produced five later gradients: the European Cline, the Caucasus Cline (from which the Yamnaya herders formed), the Central Asian Cline, the Southwest Asian Cline and the Indus Periphery Cline."
+     },
+     {
+      "t": "The BMAC cities grew from local farmers",
+      "l": "The Bronze Age oasis cities of Central Asia were built mainly by descendants of the region's earlier farmers, and they were not a major source for South Asians.",
+      "b": "The **Bactria Margiana Archaeological Complex** (BMAC) was an urban culture in the desert oases of today's Turkmenistan, Uzbekistan and Afghanistan. Its people were roughly 60 to 65% Iranian farmer-related, 20 to 25% Anatolian farmer-related and about 10% West Siberian hunter-gatherer-related.\n\nThey also had a small share, 2 to 5%, of the native South Asian lineage, consistent with known trade with the Indus Valley Civilization. But the reverse flow did not show up: the BMAC's ratio of Anatolian to Iranian farmer ancestry is far too high for it to have fed South Asia, overturning an earlier suggestion based on only two samples."
+     },
+     {
+      "t": "Traffic ran both ways along the mountain corridor",
+      "l": "People moved north onto the Steppe from the Central Asian cities at the same time as Steppe people moved south.",
+      "b": "The **Inner Asian Mountain Corridor** is a highland route linking Southwest Asia and eastern Eurasia. Individuals in Kazakhstan from around 2800 to 2500 BCE and 1600 to 1500 BCE carry ancestry matching the BMAC, showing northward movement.\n\nAt one Sintashta-culture cemetery on the Steppe, several groups of genetically distinct contemporaries were buried side by side, marking it as a cosmopolitan place. The archaeological spread of goods and techniques along this corridor turns out to have come with people."
+     },
+     {
+      "t": "Central Asia was a crossroads long before the Steppe herders",
+      "l": "Farmers spreading east, northern foragers, local city-builders and two-way corridor traffic made Central Asia a busy mixing zone that any later migrants had to pass through.",
+      "k": "join",
+      "b": "The farmer gradient shows migration carried agriculture. The northern gradient supplied a second set of ancestries to mix with. The BMAC shows that big cities could grow from local stock while trading with South Asia. The corridor shows movement in both directions.\n\nTogether they set the stage: when Steppe ancestry later headed toward South Asia, it entered a region already full of mixing peoples, and the outliers there record its passage."
+     }
+    ]
+   },
+   {
+    "t": "An Indus Valley ancestry, seen from its edges",
+    "l": "A handful of people buried at Indus trading partners carry a distinctive mix that was probably typical of the Indus Valley Civilization itself.",
+    "c": [
+     {
+      "t": "Eleven outsiders in Iran and Turan",
+      "l": "Three people at the BMAC site of Gonur and eight at Shahr-i-Sokhta in eastern Iran had a mix unlike their neighbors: Iranian-related ancestry plus a large share of native South Asian ancestry.",
+      "b": "These individuals lived roughly between 3300 and 2000 BCE. They carried about 11 to 50% ancestry from the native South Asian lineage, with the rest from a blend of Iranian farmer-related and West Siberian hunter-gatherer-related ancestry. Unlike everyone around them, they had no detectable Anatolian farmer ancestry.\n\nThe authors call the gradient they form the **Indus Periphery Cline**. No DNA yet exists from skeletons buried inside the Indus cities, so this is the closest available view."
+     },
+     {
+      "t": "Six clues tie them to the Indus civilization",
+      "l": "Several independent hints suggest these outliers were migrants from the Indus world rather than random oddities.",
+      "b": "- Their lack of Anatolian ancestry places them farther east than anyone sampled in Iran.\n- All had raised native South Asian ancestry, and two carried a Y chromosome type found today mainly in southern India.\n- Both sites traded with the Indus, and every directly dated outlier lived during the mature Indus period.\n- Some at Shahr-i-Sokhta were buried with objects styled like those of Baluchistan in South Asia.\n- They fit as the main source for later people near the Indus headwaters and for present-day South Asians; no other ancient group does.\n- Their mixture is older than the Indus cities, as a long-settled Indus population's would be.\n\nThe authors stress this is circumstantial, not proof."
+     },
+     {
+      "t": "The oldest South Asian lineage",
+      "l": "The native South Asian ancestry belongs to a deep Asian branch that split off around the time the ancestors of East Asians, Andaman Islanders and Papuans separated.",
+      "b": "The authors call it **AASI** (Ancient Ancestral South Indians). No ancient DNA from these people exists yet, so present-day Andaman Islanders, who are distantly related, serve as the stand-in. A model of how lineages branched places AASI as one of several branches produced by a fast early spread of humans eastward across Asia."
+     },
+     {
+      "t": "The mix is older than the cities",
+      "l": "The Iranian-related and native South Asian ancestries in these outliers mixed around 5400 to 3700 BCE, a millennium or more before the Indus cities peaked.",
+      "b": "Using block lengths, the team dated the mixture to about 71 generations before the outliers lived. The mature Indus Valley Civilization flourished about 2600 to 1900 BCE. So these two strands had been blending in the region long before the great cities rose, which is what you would expect if this was the settled population of the Indus area."
+     },
+     {
+      "t": "Its Iranian-like part may be local",
+      "l": "The Iranian-related ancestry probably did not arrive with West Asian farmers, because those farmers carried Anatolian ancestry that the Indus people lack.",
+      "b": "Two explanations are possible. Iranian-related ancestry may have been native to Indus Valley hunter-gatherers, as it was to foragers in the northern Caucasus and on the Iranian plateau; finds from caves in northeastern Iran make this more plausible.\n\nOr it came with farmers moving in from the Iranian plateau, who founded early villages like Mehrgarh. But every ancient Iranian sampled after about 6000 BCE carries substantial Anatolian ancestry, and the Indus people carry almost none, which argues against large migrations from West Asia after that date."
+     },
+     {
+      "t": "The main ancestor of South Asians",
+      "l": "People of the Indus Periphery Cline make up the majority of the ancestry of present-day South Asians.",
+      "k": "join",
+      "q": "By sequencing 523 ancient humans, we show that the primary source of ancestry in modern South Asians is a prehistoric genetic gradient between people related to early hunter-gatherers of Iran and Southeast Asia.",
+      "p": 1,
+      "b": "The outliers define the profile. The six clues link it to the Indus. The AASI branch and the early mixture date explain what it is made of and how old it is. The missing Anatolian ancestry shows it was not imported by later West Asian farmers.\n\nThis also explains why South Asians share so much ancestry with early Iranians: it flowed into South Asia through these people, not the other way round."
+     }
+    ]
+   },
+   {
+    "t": "Steppe ancestry reached South Asia via Central Asia",
+    "l": "Descendants of the Yamnaya herders of the western Steppe, already mixed along the way, moved through Central Asia and into northern South Asia in the second millennium BCE.",
+    "c": [
+     {
+      "t": "Yamnaya descendants remade Eurasia",
+      "l": "From about 3000 BCE, ancestry from the Yamnaya herders spread from the Black Sea region across a vast area, eventually reaching the Atlantic and South Asia.",
+      "b": "The ancestry that reached Central and South Asia did not come from the first Yamnaya push east. It came from a later expansion by a group that was about two-thirds Yamnaya-related and one-third European farmer-related.\n\nThis group, labeled **Western_Steppe_MLBA** (Middle to Late Bronze Age), includes people of the Corded Ware, Srubnaya, Petrovka and Sintashta cultures. Its mix suggests it formed where Yamnaya herders met European farmers in Eastern Europe."
+     },
+     {
+      "t": "A Central Steppe blend was the carrier",
+      "l": "As these herders moved east into Kazakhstan, they picked up about 9% more local ancestry, forming the group that actually brought Steppe ancestry to South Asia.",
+      "b": "This blend, **Central_Steppe_MLBA**, is the Western Steppe profile plus a little ancestry from earlier Central Steppe herders who were mostly West Siberian hunter-gatherer-related. All good models of South Asian ancestry need this group or one very like it."
+     },
+     {
+      "t": "Steppe arrivals in Turan by 2100 BCE",
+      "l": "No Steppe ancestry shows up at the Central Asian cities before 2100 BCE, but from 2100 to 1700 BCE outliers carrying it appear at three BMAC sites.",
+      "b": "These outliers carry Yamnaya-derived ancestry in the same mixed form seen in Middle to Late Bronze Age Steppe groups. So by the turn of the second millennium BCE, the oasis communities were regularly meeting people of Steppe descent heading south."
+     },
+     {
+      "t": "Mixing in the Swat Valley, 1900 to 1500 BCE",
+      "l": "Skeletons from northern Pakistan show Steppe ancestry blending with local Indus-type ancestry, with the mixing dated to roughly 1900 to 1500 BCE.",
+      "b": "The team sampled 117 people from the Swat and Chitral districts, spanning 1400 BCE to 1700 CE. They form a new gradient, the **Steppe Cline**: one end is an Indus Periphery group, the other about 41% Central Steppe ancestry.\n\nMixture dates put the blending about 26 generations before these people lived. Two men also carried the R1a Y chromosome type linked to Central Steppe ancestry."
+     },
+     {
+      "t": "Later nomads cannot be the source",
+      "l": "Famous later invaders like the Scythians, Kushans, Sakas and Huns carried East Asian ancestry that South Asians mostly lack, so they did not bring the Steppe ancestry.",
+      "b": "By the end of the second millennium BCE, East Asian-related ancestry became common on the Steppe and was universal by the Iron Age. These later groups had real cultural and political impact on South Asia. But the two ancestral populations of South Asia have hardly any East Asian-related ancestry, so the Steppe ancestry must come from earlier, Bronze Age Central Asians."
+     },
+     {
+      "t": "A narrow arrival window, early second millennium BCE",
+      "l": "Steppe ancestry entered South Asia in the first half of the second millennium BCE and now makes up as much as 30% of some groups' ancestry.",
+      "k": "join",
+      "q": "Steppe ancestry then integrated further south in the first half of the second millennium BCE, contributing up to 30% of the ancestry of modern groups in South Asia.",
+      "p": "Summary",
+      "b": "The western origin fixes what the ancestry looks like. The Central Steppe blend names the carrier. The Turan outliers show it passing south after 2100 BCE. The Swat mixture dates show it arriving around 1900 to 1500 BCE. Ruling out later nomads closes off the alternatives. What is left is a tight window, right as the Indus cities were declining."
+     }
+    ]
+   },
+   {
+    "t": "Two ancestral groups formed as the Indus world declined",
+    "l": "The Ancestral North Indians and Ancestral South Indians, whose mixtures make up South Asians today, both took shape after 2000 BCE.",
+    "c": [
+     {
+      "t": "Three gradients followed each other",
+      "l": "South Asian ancestry since the Bronze Age fits three sources, combined in three successive two-way gradients.",
+      "b": "The three sources are the native AASI lineage, Indus Periphery people and the Central Steppe blend. They show up as:\n- the **Indus Periphery Cline** before 2000 BCE, with no Steppe ancestry\n- the **Steppe Cline** after 2000 BCE in the far north\n- the **Modern Indian Cline**, which covers 140 present-day groups\n\nIn each case, groups line up as mixes of just two populations, which were themselves mixed from the three deep sources."
+     },
+     {
+      "t": "The ASI: Indus people mixed southward",
+      "l": "The Ancestral South Indians formed when Indus Periphery people mixed with groups carrying more native South Asian ancestry, and some southern tribal groups today are their near-direct descendants.",
+      "q": "Thus, the ASI were not fully formed at the time of the IVC and instead must have continued to form through mixture after its decline",
+      "p": 10,
+      "b": "The ASI are at least 55% Indus Periphery ancestry. Several tribal groups in southern India have no Steppe ancestry at all and match the ASI's extreme position, so they effectively are ASI descendants.\n\nThis disproves an earlier idea that the ASI had no West Eurasian-related ancestry. In one such group, the Palliyar, the mixture dates to about 1700 to 400 BCE, after the Indus decline, as Indus material culture spread east."
+     },
+     {
+      "t": "Austroasiatic speakers hint at a late ASI",
+      "l": "Some speakers of Austroasiatic languages carry extra native ancestry, showing that groups with less Indus-type ancestry still lived in the peninsula in the third millennium BCE.",
+      "b": "The Juang, an Austroasiatic-speaking group in India, cannot be modeled as ASI plus Austroasiatic-related ancestry; they need additional AASI ancestry. Austroasiatic languages likely spread into South Asia in the third millennium BCE. So at that time the ASI mix was not yet everywhere, an independent sign that it formed later, in the Bronze Age."
+     },
+     {
+      "t": "The ANI: Steppe newcomers mixed with Indus people",
+      "l": "The Ancestral North Indians fit along the Steppe Cline, formed when Steppe arrivals mixed with Indus Periphery people after the Indus decline.",
+      "b": "The ANI are at least 70% Indus Periphery ancestry. The Modern Indian Cline crosses the Steppe Cline near the Kalash, the northwestern group with the most ANI ancestry, whose mixture is dated to about 110 generations ago, after the Indus period. Together with the Swat dates, this places ANI formation in the same post-Indus era as the ASI."
+     },
+     {
+      "t": "ANI and ASI mixtures shape South Asia today",
+      "l": "Neither ancestral group existed before about 2000 BCE, and the blending of the two produced the main genetic gradient of South Asia.",
+      "k": "join",
+      "q": "Mixtures of these two post-IVC groups, the ANI and ASI, drive the main gradient of genetic variation in South Asia today.",
+      "p": "Summary",
+      "b": "The three gradients give the frame. The ASI evidence and the Juang show the southern group forming late. The ANI evidence shows the northern group forming in the same era. So the Indus people did not vanish when their cities declined; their descendants moved, mixed north and south, and became the two halves of modern South Asian ancestry."
+     }
+    ]
+   },
+   {
+    "t": "Steppe migrants likely carried Indo-European languages",
+    "l": "The movement of Steppe-descended people into South Asia is the best explanation for how Indo-European languages like Sanskrit got there.",
+    "k": "join",
+    "b": "Each branch feeds this conclusion. The methods make it possible to test who moved where. The Central Asian crossroads shows migrations carried culture across the region. The Indus Periphery branch identifies the people already living in South Asia, and shows they carry no trace of West Asian farmers who might have brought the languages instead. The Steppe branch shows newcomers arriving in a narrow window, and the ANI and ASI branch shows them blending into one of South Asia's two founding groups.\n\nOn top of that, two lines of genetic evidence point directly to the Steppe, while competing explanations fail. The authors also offer a view on South Asia's other big language family, Dravidian.",
+    "c": [
+     {
+      "t": "Same Steppe profile, same language quirks",
+      "l": "Steppe ancestry in South Asia matches that of Bronze Age Eastern Europe, mirroring sound changes shared by Indo-Iranian and Balto-Slavic languages.",
+      "q": "tracking a movement of people that affected both regions and that likely spread the distinctive features shared between Indo-Iranian and Balto-Slavic languages",
+      "p": 1,
+      "b": "Indo-Iranian (including Sanskrit, Hindi and Persian) and Balto-Slavic (including Lithuanian and Russian) are far apart on the map, yet share particular innovations, the **satem** change and the **ruki** sound law, rules about how certain consonants shifted. A shared population, Western Steppe herders who formed in Eastern Europe, gives a natural genetic explanation for that shared linguistic history."
+     },
+     {
+      "t": "Priestly groups carry extra Steppe ancestry",
+      "l": "Brahmin and Bhumihar groups, traditional custodians of Sanskrit texts, tend to have more Steppe ancestry than their overall mix predicts.",
+      "q": "Because of strong endogamy, which kept groups generally isolated from neighbors for thousands of years … some of this population substructure persists in South Asia",
+      "p": 12,
+      "b": "Five of the six groups with the strongest Steppe excess were Brahmins or Bhumihars, though they were only 7 to 11% of groups analyzed. The authors caution that this is not a formal test: groups share ancestry, choices of which groups to include were not blinded, and who counts as Brahmin may have changed over time.\n\nTheir explanation: arrivals with more Steppe ancestry were more strongly tied to Indo-European culture, and **endogamy**, marrying only within one's group, preserved the pattern for millennia."
+     },
+     {
+      "t": "Mostly men brought it in",
+      "l": "In present-day South Asians, Steppe ancestry is overrepresented on the male-inherited Y chromosome, so it entered mainly through men.",
+      "q": "Thus, the introduction of lineages from Steppe pastoralists into the ancestors of present-day South Asians was mediated mostly by males.",
+      "p": 11,
+      "b": "Comparing the Y chromosome (passed father to son) with the rest of the genome shows which sex brought an ancestry. The bias varied by place: in the ancient Swat Valley the opposite held, with Steppe ancestry arriving largely through women. Overall the male bias points to unequal social relations between newcomers and locals, similar in direction to Iberia but less extreme."
+     },
+     {
+      "t": "Not from farmers of the Iranian plateau",
+      "l": "The rival idea, that Indo-European languages came with early farmers from West Asia, clashes with the missing Anatolian ancestry in Indus people.",
+      "q": "the absence of much Anatolian farmer-related ancestry in the Indus Periphery Cline suggests that it is unlikely that the Indo-European languages spoken in South Asia today originate from the spread of farming from West Asia",
+      "p": 11,
+      "b": "In societies without states, languages usually spread because people move. If farmers from West Asia had brought Indo-European speech, they should have left their Anatolian-related ancestry behind. They did not, so the paper counts this as evidence against an Iranian-plateau origin and for a Steppe origin."
+     },
+     {
+      "t": "Genes can move without pottery",
+      "l": "Steppe and South Asian artifacts look very different, but migrants often adopt local material culture while still changing the population.",
+      "q": "lack of material culture connections does not provide evidence against spread of genes",
+      "p": 11,
+      "b": "Some archaeologists see no link between the Central Steppe and South Asia in this period. The authors point to Europe's Beaker Complex: it began largely in western Europe, yet in Central Europe its skeletons carried about 50% Steppe ancestry. Newcomers can reshape a region's ancestry while taking up local styles.",
+      "e": "Immigrants who adopt their new country's food and clothing still change who its grandchildren descend from."
+     },
+     {
+      "t": "Dravidian may trace back to the Indus",
+      "l": "ASI ancestry tracks today's Dravidian languages closely, suggesting the ASI spoke an early Dravidian tongue, possibly inherited from Indus Valley people.",
+      "b": "One scenario: proto-Dravidian spread with the Indus-derived half of ASI ancestry. Support includes where Dravidian languages are spoken today (southern India and southwestern Pakistan) and a proposal that some Indus seal symbols record Dravidian words.\n\nThe alternative: it came from the other half of ASI ancestry, from the peninsular south and east. That fits reconstructed proto-Dravidian words for plants and animals unique to peninsular India."
+     },
+     {
+      "t": "Two subcontinents, one parallel story",
+      "l": "South Asia and Europe went through the same kind of history: farmers mixing with local foragers, then Steppe-descended newcomers mixing in, with modern gradients built from both.",
+      "k": "join",
+      "q": "We reveal a parallel series of events leading to the spread of Steppe ancestry to South Asia, thereby documenting movements of people that were likely conduits for the spread of Indo-European languages.",
+      "p": "Summary",
+      "b": "The shared Steppe profile and the priestly enrichment link the migrants to Indo-European speech. The male bias shows how they entered. The failed farming theory and the Beaker example clear away objections. The Dravidian question shows the same logic applied to the other family. All of it lines up with what already happened at Europe's end of the Steppe.",
+      "c": [
+       {
+        "t": "In both, farmers met foragers, then herders arrived",
+        "l": "Southwest Asian-related farmers mixed with local hunter-gatherers in both regions, then Steppe-descended people mixed in further.",
+        "b": "In South Asia this produced the Indus Periphery Cline, then the ANI. In Europe it produced the European Cline, then groups like the Beaker people. In both, today's main gradient comes from mixing populations that had Steppe ancestry with those that did not."
+       },
+       {
+        "t": "South Asia kept more of its earliest peoples",
+        "l": "Native hunter-gatherer ancestry reaches about 60% in some South Asians but only about 30% in Europeans.",
+        "q": "which could reflect stronger ecological or cultural barriers to the spread of people in South Asia than in Europe",
+        "p": 12,
+        "b": "Slower spread would have given established groups more time to adapt and to mix with incoming groups, rather than being largely replaced."
+       },
+       {
+        "t": "Less, later Steppe ancestry let other languages survive",
+        "l": "South Asia got a smaller share of Steppe ancestry, 500 to 1000 years later and with weaker male bias, which helps explain why so many South Asians still speak non-Indo-European languages.",
+        "b": "Here South Asia resembles Mediterranean Europe more than northern Europe: there too Steppe ancestry is lower, and many non-Indo-European languages were still spoken in classical times."
+       },
+       {
+        "t": "How much people moved set how much language changed",
+        "l": "At both ends of Eurasia, migrations of people, not just borrowed ideas, carried Indo-European languages, and the size of each migration shaped how completely those languages took over.",
+        "k": "join",
+        "b": "The shared sequence shows migration was the engine in both places. The surviving forager ancestry and the smaller, later Steppe influx show why South Asia ended up more mixed in both genes and languages. The authors expect more ancient DNA from South Asia and the Iranian world to add nuance to this model."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Science",
+ "sub": "Indian origins"
+}

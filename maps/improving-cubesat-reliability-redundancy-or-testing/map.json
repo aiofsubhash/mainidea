@@ -1,0 +1,237 @@
+{
+ "slug": "improving-cubesat-reliability-redundancy-or-testing",
+ "title": "Improving CubeSat Reliability: Subsystem Redundancy or Improved Testing?",
+ "author": "J. Bouwmeester, A. Menicucci, E.K.A. Gill",
+ "year": "2022",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Reliability Engineering and System Safety 220 (2022) 108288, open access. Page numbers are the printed article page numbers (PDF index minus one).",
+  "url": "https://repository.tudelft.nl/file/File_5887006b-0010-4bf3-bf7d-027a85912bfb",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "Test CubeSats harder rather than double their parts",
+  "l": "On a tight budget, a small satellite survives longer if the effort goes into testing it thoroughly instead of adding backup copies of each subsystem.",
+  "b": "A **CubeSat** is a small standardized satellite built from 10 cm cubes, often by universities. Big spacecraft usually guard against failure with **redundancy**: a second copy of each critical subsystem (computer, radio, power) that takes over if the first one dies.\n\nCubeSats have little room, money or staff. The authors ask what to do with a limited pot of resources: build full backup subsystems, or spend the same effort on a much longer and deeper test campaign? They build a statistical model from real failure data and simulate both options.",
+  "q": "Allocating resources to reduction of immaturity failures through improved testing is considered to be superior to allocating these resources to the implementation of subsystem redundancy.",
+  "p": 1,
+  "c": [
+   {
+    "t": "Lessons from Delft's own satellites",
+    "l": "The authors had tried building backup subsystems into their own CubeSats and found them hard to finish and test in time.",
+    "k": "context",
+    "b": "The CubeSat format was introduced in 1999 at California Polytechnic State University. At Delft University of Technology, the satellite Delfi-C3 carried a backup system for one payload that was not fully worked out by launch. Its successor Delfi-n3Xt aimed to have no single point of failure, duplicating the computer, radios and parts of the power system.\n\nThat goal was never fully reached, and there was too little time to test the switching logic between units. Earlier studies by others had urged more testing, but only qualitatively. Nobody had measured which option buys more reliability, so the authors set out to.",
+    "q": "Especially the non-identical redundancy was complex and time-consuming to implement.",
+    "p": 2
+   },
+   {
+    "t": "CubeSats tend to die young",
+    "l": "A large share of CubeSats fail within weeks or months, long before the year or more they were designed to work.",
+    "c": [
+     {
+      "t": "Many are never heard from",
+      "l": "A big fraction of CubeSats never send a single signal after launch, or die within the first year.",
+      "b": "Surveys of CubeSat missions show:\n\n- for a third of failed missions, no radio signal was ever received\n- a quarter of university satellites were **dead on arrival**\n- mission success rose from about 30% in 2005 to about 75% in 2018, then levelled off\n- satellites under 10 kg have a high early death rate compared with bigger small satellites\n\nTeams that build several satellites do clearly better than first-timers.",
+      "e": "A student team launches its first CubeSat, waits at the ground station for the first pass, and hears nothing at all."
+     },
+     {
+      "t": "Builders blame too little testing",
+      "l": "People who build CubeSats say most early failures could have been caught with more testing on the ground.",
+      "b": "In interviews with US CubeSat developers, 19 out of 27 anomalies were judged avoidable with more ground testing. Another survey found that whole-mission tests usually last only hours or weeks. On average, the fully assembled satellite is tested for about two months.\n\nOff-the-shelf parts also do not always meet their own specifications, which only testing reveals.",
+      "q": "student-led projects often fail because of lack of time/resources given to systems-level testing",
+      "p": 1
+     },
+     {
+      "t": "Failure data are scarce and messy",
+      "l": "Only a small, imperfect dataset records when CubeSats failed and why, so the authors must squeeze it carefully.",
+      "b": "The main source is a non-public database of 178 CubeSats with 71 failures, observed from 2003 to 2014. It records failure times and **censor times**, meaning satellites still working, switched off after success, or deorbited.\n\nWhich subsystem caused a failure is often a guess. 23 of the 71 failures have an unknown cause. Other public databases lack failure dates, and a NASA study could use only 21 of 390 CubeSats.",
+      "e": "An operator writes that the boot code was probably overwritten during a reset. That hypothesis gets the failure filed under the computer subsystem."
+     },
+     {
+      "t": "Early, preventable failures dominate",
+      "l": "Most CubeSat losses look like immature designs failing early, not hardware wearing out, and that clue drives the whole study.",
+      "k": "join",
+      "b": "The death statistics show when CubeSats fail: early. The builders' testimony suggests why: flaws a good test would have exposed. The thin data set limits how sharply any of this can be measured, so the authors must find a model that turns this pattern into numbers."
+     }
+    ]
+   },
+   {
+    "t": "Two kinds of failure, each with its own remedy",
+    "l": "The authors sort all satellite failures into immaturity failures and wear-out failures, because the two behave differently and respond to different fixes.",
+    "c": [
+     {
+      "t": "The bathtub curve does not fit",
+      "l": "The classic picture of failure (early deaths, then random ones, then old age) splits time into artificial phases and lacks real evidence.",
+      "b": "The **bathtub curve** says the failure rate starts high, drops to a flat level of random failures, then climbs as parts age. Cutting time into separate windows is unrealistic, and the jumps between windows make fitting hard.\n\nThe authors also doubt that failures are truly random. A recurring event, like a radiation hit or a software state, kills only satellites not designed to handle it. That is a design weakness, not bad luck.",
+      "q": "there is no such thing as random failure",
+      "p": 3
+     },
+     {
+      "t": "Immaturity failure: flaws testing could catch",
+      "l": "Immaturity failures come from design, production or analysis mistakes and become rarer over time, and analysis and testing can in principle remove them.",
+      "b": "The authors coin the term **immaturity failure**. It covers classic infant mortality and also longer-term failures whose rate keeps falling. The trigger can be environmental (particle radiation), built in (a particular software state) or caused by the operators (a new command).\n\nWhat these share is that extensive analysis and testing, on the ground and in orbit, followed by fixes, could prevent them.",
+      "e": "A battery that was never designed for the peak temperature it meets in orbit dies after one orbit."
+     },
+     {
+      "t": "Wear-out: the failure nobody escapes",
+      "l": "Wear-out failures come from slow damage and ageing and grow more likely with time, however good the design.",
+      "b": "Radiation dose, thermal cycling and internal ageing pile up until something gives. Solar cells that slowly degrade until the energy budget goes negative are a typical case. Because these failures cluster late and are spread out in time, a spare unit can help with them.",
+      "q": "Wear-out is thus inevitable on the long term irrespective of the maturity of the development.",
+      "p": 2
+     },
+     {
+      "t": "Testing targets immaturity, redundancy targets wear-out",
+      "l": "Since each strategy mainly fights one kind of failure, the trade comes down to which kind kills more CubeSats within their mission life.",
+      "k": "join",
+      "b": "The bathtub critique clears the way for a two-part model with no artificial phases. Immaturity failure is what testing reduces. Wear-out is where a backup unit helps most. Weighing the two strategies now means measuring how much each failure type contributes over time."
+     }
+    ]
+   },
+   {
+    "t": "Building a believable lifetime curve from little data",
+    "l": "The authors combine simple counting, competing models and borrowed evidence to get a realistic survival curve for CubeSats and their subsystems.",
+    "c": [
+     {
+      "t": "Start from the raw survival count",
+      "l": "First they simply track what fraction of satellites is still alive over time, using the failures and the satellites still flying.",
+      "b": "The **Kaplan-Meier estimator** recalculates the surviving fraction each time a failure happens. Satellites that are still working or were retired after success count as at risk until they drop out of view, instead of being ignored.\n\nThis gives a jagged, assumption-free curve. Smooth models are then fitted to it and judged against it.",
+      "e": "Like tracking a group of new phones: at each breakdown you note what share of the phones still in use keep working."
+     },
+     {
+      "t": "Every satellite faces both risks at once",
+      "l": "The best model treats immaturity and wear-out as two hazards every satellite runs in series, not as two separate groups of satellites.",
+      "b": "A **mixture** model splits the fleet into groups: some satellites die young, others die of old age. That leaves the early-failure group immune to wear-out, so the model can predict absurd survival. One earlier fit still had 86% of satellites alive after 100 years.\n\nA **product** model makes every satellite face both risks, like two links in a chain. The authors test 16 combinations. They settle on a **Lognormal** curve for immaturity (deaths bunched early) times a **Gompertz** curve for wear-out (deaths rising sharply with age)."
+     },
+     {
+      "t": "Judge models by realism, not just fit",
+      "l": "A model must match the data and also make physical sense, with wear-out peaking at a plausible age and almost no satellite living 50 years.",
+      "b": "The acceptance tests are:\n\n- a close fit to the survival count (adjusted R squared of at least 0.95)\n- the most likely wear-out age between 1 and 25 years\n- at most 0.1% of satellites still alive after 50 years\n- a ranking by **AIC**, a score that rewards fit but penalizes extra parameters\n\nOn the CubeSat data alone every model fails at least one test. There are too few failures after year one to pin down wear-out."
+     },
+     {
+      "t": "Borrow wear-out knowledge from small satellites",
+      "l": "Because CubeSats are a kind of small satellite, data from 152 small satellites with more late failures are used to inform the CubeSat estimate.",
+      "b": "**Bayesian inference** starts from a prior belief and updates it with new data. The authors take the result from the small-satellite database and soften it before using it as a prior for CubeSats. That way its 20 CubeSats do not count as if they were 152.\n\nThe outcome is a Lognormal-Gompertz product that passes every test. Changing the softening weight by 25% either way barely changes it."
+     },
+     {
+      "t": "Split the satellite curve into six subsystems",
+      "l": "The satellite curve is divided among six subsystems, each then adjusted by its own failure record.",
+      "b": "The six subsystems are attitude control, computer, radio, structure and deployment, power, and payload. A satellite dies if any one of them dies. So the authors first assume six identical subsystems whose combined curve matches the satellite curve, then let each subsystem's own failures pull its estimate away.\n\nFailures with an unknown cause are dropped rather than counted as survivals, which would overstate reliability. Multiplying the six results back together closely reproduces the whole-satellite curve."
+     },
+     {
+      "t": "A cloud of plausible curves",
+      "l": "The method yields not one curve but a spread of plausible ones, which lets the later simulation carry the uncertainty through.",
+      "k": "join",
+      "b": "The raw count anchors the curves in observation. The product model gives them the right shape. The realism tests keep them sensible, and borrowing from small satellites fills the gap in wear-out data. Splitting by subsystem then gives per-part curves that can be duplicated or improved. Because Bayesian inference gives a full range of parameter values, the simulation can draw many versions and show how confident the answer is."
+     }
+    ]
+   },
+   {
+    "t": "Backups are weaker than they look",
+    "l": "A spare subsystem does not fail independently of the original, so the model has to capture how the two are linked before comparing strategies.",
+    "c": [
+     {
+      "t": "A switched-off spare still ages",
+      "l": "CubeSats cannot power two units at once, yet the idle spare soaks up the same space environment from the day of launch.",
+      "b": "Power is scarce, so the authors assume **cold redundancy**: the spare stays off until the primary dies. Single events like radiation-induced glitches only hurt a unit that is on. Cumulative effects like thermal cycling, ionization and UV hit both units from deployment onward, so the spare may already be dead when it is called on.\n\nOf the classified failure causes, 13 were tied to time in orbit, 10 to time in operation and 7 were unclear."
+     },
+     {
+      "t": "An identical backup repeats the same flaw",
+      "l": "If the primary dies from a design mistake, an identical copy will likely die the same way at about the same time.",
+      "b": "Design flaws are a **common cause** failure: one root cause takes out both copies. Random production or assembly defects do not carry over to the twin. Of 30 known CubeSat failure causes, 12 would hit both copies, 6 would not and 12 were unknown.\n\nWear-out failures are spread out in time, so for those the spare is modelled as failing independently.",
+      "q": "it becomes very likely that an identical redundant unit also fails in approximately the same time span.",
+      "p": 12
+     },
+     {
+      "t": "Testing would prevent about half the failures",
+      "l": "Reviewing 30 real failures, the authors estimate that better testing would have saved about 16, and flying and iterating would have saved about 26.5.",
+      "b": "The proposed campaign is six months of system-level testing with fixes. It would include tests lasting several months, all environmental tests, and state-by-state tests guided by a structured analysis of how each part can fail (**FMECA**).\n\nThe stronger option, **iterative development**, launches a platform, learns from its flight and flies an improved version. Each failure was scored in steps of 0.25 for how likely each approach would have prevented it."
+     },
+     {
+      "t": "Simulating ten thousand satellites at a time",
+      "l": "A Monte Carlo simulation builds many virtual satellites from the subsystem curves and records when each one dies under each strategy.",
+      "b": "Fault trees cannot handle time well, and event trees or Markov chains grow huge. So the authors draw a new kind of diagram, a **reliability modelling flow** based on software activity charts.\n\nFor each virtual satellite, every subsystem gets random failure times. Spares follow the dependence rules, and failures prevented by testing become survivals. The satellite dies with its first dead subsystem. They run 100 simulations of 10,000 satellites, each with different plausible parameters. They suggest the method could serve other complex systems too."
+     },
+     {
+      "t": "A fair contest with the catches built in",
+      "l": "The simulation pits redundancy against testing while accounting for shared flaws, ageing spares and uncertain data.",
+      "k": "join",
+      "b": "The ageing-spare and shared-flaw rules cut redundancy down to its real value. The failure review gives testing and iteration a measured effect. The simulation runs both through the same virtual fleet, so neither strategy gets an unfair advantage."
+     }
+    ]
+   },
+   {
+    "t": "Testing wins for typical missions",
+    "l": "Over the one to five years most CubeSats are meant to fly, a well-tested single-string satellite beats an under-tested one with backups.",
+    "c": [
+     {
+      "t": "The survival numbers",
+      "l": "After five years, about 49% of plain satellites survive, 64% with backups, 71% with better testing, and 89% with iterative development.",
+      "b": "Mean simulated reliability:\n\n- no backups, normal testing: 0.60 at 1 year, 0.49 at 5 years\n- backups, normal testing: 0.73 and 0.64\n- no backups, improved testing: 0.79 and 0.71\n- backups plus improved testing: 0.85 and 0.79\n- iterative development, with or without backups: 0.93 and about 0.89 to 0.90"
+     },
+     {
+      "t": "Redundancy only catches up after a decade",
+      "l": "Comparing run by run, backups beat better testing only occasionally, and only for missions around ten years or longer.",
+      "b": "In a run-by-run comparison, improved testing comes out ahead in almost every simulation for short and medium missions. A satellite with backups stays more reliable than one without only after 10 to 15 years, beyond the useful life of most CubeSats.\n\nThe spread between runs widens over time, because wear-out is the least certain part of the model."
+     },
+     {
+      "t": "Both together beat either, at a price",
+      "l": "Adding backups on top of improved testing raises reliability further, but it costs resources most single-satellite projects lack.",
+      "b": "With the same improved testing, the redundant satellite clearly outperforms the non-redundant one. The question the paper asks, though, is where to put a fixed budget. For a unique single mission, paying for both is often not realistic."
+     },
+     {
+      "t": "CubeSat lifetimes fall where testing leads",
+      "l": "Most CubeSats are designed for one to five years, exactly the window where testing wins and redundancy's late advantage never arrives.",
+      "k": "join",
+      "b": "The survival numbers show testing ahead in the early years. The run-by-run comparison confirms that redundancy only wins after a decade. The combined case shows backups still add value when money allows. Matched against real design lifetimes of one month to five years, the practical verdict is clear."
+     }
+    ]
+   },
+   {
+    "t": "Mature the design first, duplicate only when needed",
+    "l": "CubeSat reliability comes mainly from removing design flaws, first by ground testing and then by flying and improving, with backups kept for special missions.",
+    "k": "join",
+    "b": "The evidence of early deaths, the split into immaturity and wear-out, the realistic curves, the honest model of backups and the simulation all point the same way. Most CubeSats die of immaturity, and immaturity is what testing and iteration cure. The paper turns this into concrete advice for different kinds of projects.",
+    "c": [
+     {
+      "t": "Single satellites: fund a long test campaign",
+      "l": "For a one-off CubeSat, the budget is best spent on months of system testing, which also saves room and money for the payload.",
+      "b": "Skipping redundancy frees volume for the instrument and lowers platform cost. The model also flatters redundancy. It assumes the satellite always detects a dead unit and switches to the spare correctly, and the authors' own experience shows that logic is hard to build and test.",
+      "q": "this study assumes a flawless failure detection, isolation and recovery mechanism which arbitrates between the redundant units of a subsystem which may be too optimistic in reality.",
+      "p": 16
+     },
+     {
+      "t": "Satellite series: orbit as the test bench",
+      "l": "When several satellites share a platform, flying one, learning from it and fixing the next gives the highest reliability of all.",
+      "b": "Iterative development extends ground testing into in-orbit testing and reaches about 93% survival at one year. With iteration, backups make little difference for missions up to three years.\n\nThis works only if each new version focuses on reliability fixes and keeps new features to a minimum, so it does not add fresh immaturity.",
+      "q": "Only for missions of 5 years or more, redundancy does pay off.",
+      "p": 14
+     },
+     {
+      "t": "One builder must own the whole platform",
+      "l": "Iteration needs a single team in control of every subsystem, which clashes with buying modules from different vendors.",
+      "b": "If subsystems come from many manufacturers, the team cannot make the required fixes. Swapping in a different supplier's part can bring new immaturity. Owning the whole platform also opens up tighter designs, such as merging core functions into one physical unit or using smart outer panels that cut wiring. Fewer parts could raise reliability further.",
+      "q": "The entire iterative platform development must therefore be under control of one party or consortium.",
+      "p": 17
+     },
+     {
+      "t": "Keep backups for long or harsh missions",
+      "l": "Redundant subsystems are worth their cost mainly for single satellites meant to last over ten years or to fly beyond low Earth orbit.",
+      "b": "Those missions live long enough, or in harsh enough places, for wear-out to dominate, which is where a spare earns its keep. Networks of many satellites can instead absorb individual losses, a kind of **swarm robustness**, without backups on each one."
+     },
+     {
+      "t": "Reliability comes from maturity, not duplication",
+      "l": "For nearly all CubeSats, the surest path to survival is removing design flaws early, not carrying a copy of a flawed design.",
+      "k": "join",
+      "b": "Single missions get there through deep ground testing. Satellite series get there through flight iteration, which requires one owner of the platform. Redundancy keeps its place only where missions outlast the reach of maturity: very long or very harsh ones. Each case applies the same principle, fixing immaturity before paying to duplicate it."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Reliability Engineering and System Safety",
+ "sub": "Why CubeSats fail"
+}

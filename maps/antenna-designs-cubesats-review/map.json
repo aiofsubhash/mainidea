@@ -1,0 +1,328 @@
+{
+ "slug": "antenna-designs-cubesats-review",
+ "title": "Antenna Designs for CubeSats: A Review",
+ "author": "Suhila Abulgasem, Faisel Tubbal, Raad Raad, Panagiotis Ioannis Theoharis, Sining Lu, Saeid Iranmanesh",
+ "year": "2021",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering"
+ ],
+ "source": {
+  "label": "IEEE Access, vol. 9, 2021 (printed journal page numbers 45289 to 45324)",
+  "url": "https://ieeexplore.ieee.org/document/9380228",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "A CubeSat antenna is a mission-chosen compromise",
+  "l": "On a shoebox-sized satellite, every antenna trades a strong signal against size, weight and risk, and the mission decides which trade is right.",
+  "b": "The authors review 48 antennas designed specifically for CubeSats: 18 patch, 5 slot, 4 dipole and monopole, 3 reflector, 3 reflectarray, 5 helical, 2 metasurface and 3 millimetre-wave designs.\n\nThey sort them three ways: by antenna type, by the design challenge each technique tackles, and by frequency band. All three views lead to the same answer. No antenna is best overall. The right one depends on what the satellite has to do and how much room it can give up.",
+  "q": "the choice of the antenna type would be dictated by many factors such as the operating frequency, the gain and bandwidth requirements of the mission and the available area on the CubeSat for antenna installation.",
+  "p": 45321,
+  "c": [
+   {
+    "t": "Small satellites made space affordable",
+    "l": "Big satellites cost tens of millions of dollars, so cheap cube-shaped satellites opened space to universities and small teams, and their antennas became a research field of their own.",
+    "k": "context",
+    "b": "For years the standard was the medium Earth orbit satellite: 500 to 1000 kg, about 8 kW of power, roughly four years to build and 50 to 100 million US dollars. Only big companies and governments could afford one.\n\nCubeSats are built from 10 cm cubes (1U, 2U, 3U and up), weigh 1 to 6 kg, run on about 2 W and use off-the-shelf parts. Tokyo Tech's CUTE-I flew in 2003 at 1 kg.\n\nThe same Wollongong group wrote the first CubeSat antenna review in 2015, on flat antennas. Later reviews (2017, 2018, 2019) grouped antennas by type, by mission or for deep space. This paper sets out to compare designs made only for CubeSats, side by side, by frequency band.",
+    "e": "Formosat-2, a 2004 Taiwanese satellite, used heavy horn antennas with precise pointing gear, something a 1 kg cube cannot carry."
+   },
+   {
+    "t": "The box squeezes every antenna",
+    "l": "A CubeSat's antenna must carry its whole conversation with Earth while fighting for room, weight and power inside a tiny tumbling box.",
+    "c": [
+     {
+      "t": "The antenna is the satellite's lifeline",
+      "l": "Every image sent down and every command sent up passes through the antenna, so if it fails the mission is deaf and mute.",
+      "b": "The Telemetry, Tracking and Communications (TTC) subsystem keeps a reliable link between the satellite and the ground station. Telemetry means status reports and science data going down. Commands come up. The antenna is the part that physically sends and catches the radio waves.",
+      "q": "A key component of the communication subsystem is the antenna.",
+      "p": 45290
+     },
+     {
+      "t": "Hard limits on size, weight and power",
+      "l": "A 1U CubeSat allows about 10 cm per side, 1.3 kg and 2 W, yet its antenna is still expected to send a strong, data-rich signal.",
+      "b": "Three numbers come up throughout the paper:\n\n- **Gain** (in dBi): how tightly the antenna focuses its energy in one direction, compared with an imaginary antenna that radiates equally everywhere. More gain means longer reach.\n- **Bandwidth**: the range of frequencies where the antenna works well. Wider bandwidth means more data per second.\n- **Reflection coefficient** (S11, in dB): how much power bounces back into the radio instead of leaving. The more negative, the better; minus 10 dB is the usual pass mark.\n\nHigh gain and wide bandwidth usually need size, which is exactly what a CubeSat lacks."
+     },
+     {
+      "t": "Antennas compete with solar cells for the surface",
+      "l": "The outside of a CubeSat is its only power source, so every patch of surface an antenna covers is sunlight the batteries never get.",
+      "b": "Solar energy collected is proportional to the area covered by solar cells. A flat antenna that fills a whole 100 mm face takes that face away from power generation, which is why the authors keep scoring designs on how much room they leave for solar cells."
+     },
+     {
+      "t": "Anything that unfolds can fail",
+      "l": "Long wires, dishes and panels must be folded for launch and opened in orbit, and if the mechanism jams the satellite may never talk again.",
+      "q": "Also, there is a risk that the antenna might not deploy, which contributes to the likelihood of mission failure.",
+      "p": 45317,
+      "b": "Deployment adds cost and complexity on top of the risk. The authors repeatedly list a complex deployment mechanism as a design's main drawback, even when its gain is excellent."
+     },
+     {
+      "t": "The satellite turns, and the link must survive",
+      "l": "CubeSats rotate and manoeuvre, so an antenna fixed on one face can point away from Earth and lose contact.",
+      "b": "Several reviewed designs are criticised for sitting on only one face with a fixed beam. Two fixes recur: steer the beam electronically, or use circular polarization so orientation matters less.",
+      "e": "A slot antenna on one face of a 2U CubeSat works well until the satellite rolls and that face looks out into empty space."
+     },
+     {
+      "t": "Every square centimetre and moving part has a price",
+      "l": "Because the link is vital but space, mass, power and reliability are scarce, any gain in performance has to be paid for out of one of those budgets.",
+      "k": "join",
+      "b": "The lifeline role sets the demand. The size, weight and power limits set the budget. Solar cells compete for the same surface. Deployment turns extra size into risk. Tumbling adds a pointing problem. Together they frame every design in the paper as a negotiation, not a free choice."
+     }
+    ]
+   },
+   {
+    "t": "Antenna families range from flat to unfolding",
+    "l": "The reviewed antennas line up from flat, safe and modest to large, deployable and powerful.",
+    "c": [
+     {
+      "t": "Flat patches and slots are the safe default",
+      "l": "Printed flat antennas are cheap, thin and need no unfolding, which is why they dominate CubeSat designs.",
+      "b": "Patch and slot antennas are etched like circuit boards. They are easy to make, have a low profile, integrate with radio circuits and take less surface than deployable types. The 18 patch designs reviewed give 4.8 to 30.5 dBi in the S, C and X bands.",
+      "c": [
+       {
+        "t": "Patch arrays add gain and steer the beam",
+        "l": "Grouping many small patches and feeding them with shifted timing raises gain and lets the beam swing without moving the satellite.",
+        "b": "One design puts nine 2 by 2 sub-arrays on a single 1U face. Feeding the sub-arrays at 0, 90, 180 and 270 degree phase shifts steers the beam, keeping the ground link during manoeuvres. A 4 by 4 X-band array reached about 20 dBi with 86.5% aperture efficiency.",
+        "e": "Like a stadium wave: no one runs, but staggered timing makes the wave travel in a chosen direction."
+       },
+       {
+        "t": "Slots need help to be useful",
+        "l": "A bare slot antenna sends weak, single-orientation signals, so designers add cavities or special surfaces behind it.",
+        "b": "Slot antennas are metal plates with holes cut in them. Few were proposed for CubeSats because they give linear polarization and low directivity. Fixes include a metasurface layer above the slot (9.71 dBi, but 10.5 mm tall) or using part of the CubeSat body as a reflecting cavity (8.62 dBi from a 36 mm square antenna)."
+       },
+       {
+        "t": "Flat antennas trade gain for safety",
+        "l": "Flat designs avoid deployment risk and save space, but without help they stay at modest gains suited to nearby links.",
+        "k": "join",
+        "b": "Arrays push patches toward higher gain and steering; cavities rescue slots. The one patch design that hit 30.5 dBi did it by becoming a large deployable membrane for a 6U CubeSat, which gives up the very safety that makes flat antennas attractive."
+       }
+      ]
+     },
+     {
+      "t": "Wire antennas cover low bands but must unfold",
+      "l": "Dipoles, monopoles, Yagi-Uda and helical antennas reach the long-wavelength VHF and UHF bands, but they grow long and must deploy in orbit.",
+      "b": "Antenna size scales with wavelength, and VHF and UHF wavelengths are metres long. The reviewed dipoles and monopoles give only about 2 to 5 dBi; one deployable dipole is 980 mm long. A Yagi-Uda (a row of rod elements, like a rooftop TV aerial) reaches 11.8 dBi but extends to 1.2 m. A deployable helix gave 13 dBi at 400 MHz but measures 1.37 m.",
+      "e": "A coiled helix stowed in half a CubeSat unit springs out to more than a metre, like a jack-in-the-box."
+     },
+     {
+      "t": "Reflectors and reflectarrays bring huge gain",
+      "l": "Dishes and flat reflecting panels reach 28 to almost 49 dBi, enough to talk across the solar system, but only if they unfold.",
+      "b": "A reflectarray is a flat panel covered with thousands of tiny elements. Each one shifts the reflected wave slightly, so the flat surface focuses like a curved dish.\n\nExamples: a 1 m mesh dish packed into 3U of a 12U CubeSat gives 48.7 dBic at Ka-band. The MarCO reflectarray, built for the first CubeSat mission to Mars, folds three panels flat against the side and uses about 4% of payload volume, giving 29.2 dBi at X-band. A 1.5 m by 1.5 m reflectarray of 4340 crossed dipoles stows in 4U and reaches 39.6 dB."
+     },
+     {
+      "t": "Horns and metasurfaces are the newcomers",
+      "l": "Horns give clean, strong beams but are bulky, while metasurfaces shape waves with patterned flat surfaces thinner than a coin.",
+      "b": "Horns are standard on big satellites but hard to fit on a CubeSat. One fix is a lightweight Vivaldi-fed conical horn that folds and deploys itself, giving 10 to 17.5 dBi from 2 to 13 GHz.\n\nA metasurface is a surface patterned with structures smaller than the wavelength, so the pattern itself steers and shapes the wave. One all-metal design gives 24.4 dB at Ka-band; a 525-micron-thick silicon and gallium arsenide design makes three separate beams at 94 GHz from one aperture."
+     },
+     {
+      "t": "Big gain needs a big aperture, so it must unfold",
+      "l": "Because gain grows with the size of the antenna's opening, the only way to strong links from a small box is to pack a large surface and open it in space.",
+      "k": "join",
+      "q": "The antenna gain is proportional to the aperture size, making the integration of high-gain antennas such as reflectarrays, patch arrays and reflectors on CubeSats a challenging task.",
+      "p": 45314,
+      "b": "Flat antennas stay small and safe; wire, dish and reflectarray designs grow large only by deploying. The community has learned to fold panels, use collapsible substrates, etch patches on membranes, or inflate a reflector (one inflatable 1 m dish gives about 25 dBi). These push gains past 30 dBi, but hinges, rough surfaces and imperfect flatness can still spoil the radio performance."
+     }
+    ]
+   },
+   {
+    "t": "Each design challenge has its own toolbox",
+    "l": "Designers attack high gain, wide bandwidth, small size and circular polarization with specific tricks, each suited to some antenna types.",
+    "b": "The paper's challenge list is high gain, wide bandwidth, multiple bands, small size and low mass, and circular polarization. It maps each technique to the antenna types it suits (its Table 10).",
+    "c": [
+     {
+      "t": "Cavities turn wasted backward energy forward",
+      "l": "A metal box or reflecting layer behind the antenna catches the energy it would send backward and throws it toward Earth.",
+      "b": "Every antenna leaks some radiation behind it, the back lobe. A cavity behind the antenna, or a metasurface forming a resonant cavity with the ground plane, suppresses that leak and smooths the pattern. Gain rises, and less energy hits the satellite's own electronics. Reported results span 4 to 15 dBi. The cost is a taller, heavier antenna.",
+      "e": "A torch with a reflector behind the bulb throws a much brighter beam than a bare bulb."
+     },
+     {
+      "t": "Widen bandwidth by adding resonances",
+      "l": "An antenna works best near its natural frequencies, so giving it two neighbouring ones makes the usable band wider.",
+      "c": [
+       {
+        "t": "Shorting pins stretch and shrink at once",
+        "l": "Metal pins linking the patch to the ground make the patch behave electrically larger, lowering its frequency and widening its band.",
+        "b": "Pins at the patch edge lower the first resonance and increase the effective electrical length, so the same frequency fits a smaller patch. The authors' own F-shaped patch uses three pins and two arms of different lengths to reach 45.75% bandwidth. The catch: spacing between pins and feed is touchy, and pins make the antenna less robust."
+       },
+       {
+        "t": "Stacked patches couple two resonances",
+        "l": "Feeding a patch through a slot in a ground plane and adding a second patch on top creates two linked resonances and a broad band.",
+        "b": "Aperture coupling, introduced by D. Pozar in 1985, separates the feed line from the radiating patch with a ground plane. A parasitic patch stacked above couples with the fed one. One S-band design reached 32.6% bandwidth this way. The price is extra layers, size and complexity."
+       },
+       {
+        "t": "Reflectarrays need tightly packed elements",
+        "l": "Spacing reflectarray elements closer than half a wavelength keeps their gain steady over a wider band.",
+        "b": "Every CubeSat reflectarray reviewed uses this subwavelength spacing. But tight packing makes fabrication tolerances strict, and small errors shrink the phase range and degrade gain."
+       },
+       {
+        "t": "More resonances, more layers",
+        "l": "Wider bandwidth comes from layering or crowding resonant parts, which buys data rate with complexity.",
+        "k": "join",
+        "b": "Pins, stacked patches and dense reflectarray grids each add resonances or control them more finely. Each pays in fragility, thickness or manufacturing precision. Quadrifilar helices (four twisted arms) also widen bandwidth, but with a tall profile."
+       }
+      ]
+     },
+     {
+      "t": "Shrink by making parts share jobs",
+      "l": "Size and mass fall when the antenna shares surface with solar cells, folds its conductors, or serves two radios at once.",
+      "c": [
+       {
+        "t": "Put the antenna on top of the solar cells",
+        "l": "A see-through antenna, made of glass or a fine metal mesh, can sit over solar cells so the same surface makes power and talks to Earth.",
+        "q": "The most important factor to consider, is maintaining the optical transparency of the antennas above 90% to ensure that the efficiency of the solar cells is kept on high levels.",
+        "p": 45316,
+        "b": "Two routes exist: optically transparent substrates with meshed patches, or slots tucked between solar cells or behind the panel. One mesh patch on quartz reaches 90% transparency, roughly halving the area used, but becomes poorly transparent below 2.4 GHz.",
+        "e": "Like a window screen: thin enough wires let the sun through while still conducting."
+       },
+       {
+        "t": "Solar cells quietly steal gain",
+        "l": "Solar cells conduct electricity a little, so an antenna placed over them loses some of its strength.",
+        "q": "We see that the use of solar cells influences the antenna's performance.",
+        "p": 45293,
+        "b": "Practical solar cells have a conductivity of about 1000 S/m, which cuts gain by 2 to 3 dBi between 1 and 10 GHz. One C-band design fell from 8 to 5.9 dBi when placed above the cells, and its reflection coefficient worsened from minus 21.5 to minus 17 dB."
+       },
+       {
+        "t": "Fold the conductor to shorten it",
+        "l": "Bending a long conductor back and forth, or shaping it as a fractal, fits the needed electrical length into a smaller footprint.",
+        "b": "Meandering works like a coiled inductor, so the shape sets performance; its limit is that simple models don't allow changing the spacing freely. A Koch snowflake fractal patch reached 28.7% bandwidth in 60 by 26.3 mm, though with an omnidirectional pattern and only 4.39 dBi."
+       },
+       {
+        "t": "One antenna, two jobs",
+        "l": "A filter circuit lets a single antenna send on one band and receive on another, so the satellite carries fewer antennas.",
+        "b": "A diplexer splits signals by frequency with filters, so one monopole can receive at 146 MHz and transmit at 438 MHz. Alternatively, a wire loaded with an LC circuit acts as a filter and works on two bands. The design must isolate the paths well and lose little power. Fewer antennas also means less interference with onboard electronics."
+       },
+       {
+        "t": "Mesh makes a dish light enough to pack",
+        "l": "Replacing a solid dish with a fine metal mesh cuts weight and lets a metre-wide reflector fold into a few litres.",
+        "b": "The mesh approximates the parabolic surface. At high frequencies such as Ka-band, mesh density, supporting ribs, surface accuracy and heat distortion all become critical and must be simulated."
+       },
+       {
+        "t": "Every part does double duty",
+        "l": "The shrinking tricks all work by letting one surface, conductor or antenna serve more than one purpose.",
+        "k": "join",
+        "b": "Transparency shares surface with power, at a gain cost the solar cells impose. Folding shares length with compactness. Diplexers share one antenna between two radios. Mesh lets a big aperture share a small stowage volume."
+       }
+      ]
+     },
+     {
+      "t": "Circular polarization survives a turning satellite",
+      "l": "A radio wave whose orientation spins as it travels is caught no matter how the satellite is rolled.",
+      "c": [
+       {
+        "t": "Why spin the wave",
+        "l": "A wave that oscillates in one fixed direction fades when the receiving antenna is turned, but a spinning wave does not care.",
+        "b": "Polarization is the direction in which the wave's electric field swings. If sender and receiver disagree, the signal weakens. Circular polarization makes links insensitive to antenna misalignment, and it cancels Faraday rotation, the twisting of a wave's orientation as it passes through the charged upper atmosphere.",
+        "e": "A vertical-slot letterbox only takes letters held upright, but a round hole takes them at any angle."
+       },
+       {
+        "t": "Two waves a quarter turn apart",
+        "l": "Exciting two equal, perpendicular waves with a quarter-cycle delay between them adds up to a spinning wave.",
+        "b": "Two popular methods:\n\n- **Corner truncation**: cutting corners off a square patch so it naturally produces the two delayed modes.\n- **Sequential feeding**: in arrays, feeding each patch 90 degrees later than the last, often with a Wilkinson power divider.\n\nPurity is measured by the axial ratio, which should stay below 3 dB. Long feed lines in sequential networks lose power and lower efficiency."
+       },
+       {
+        "t": "Polarizers built into horns",
+        "l": "Dish antennas get circular polarization from their horn feed, ideally with the polarizing structure built into the horn itself.",
+        "b": "The usual part, an orthomode transducer, needs a dual input that may exceed the CubeSat's volume. One W-band design instead carved circular cavities into the horn, giving circular polarization in a shorter feed. A good feed also sets how cleanly the dish illuminates its edges."
+       },
+       {
+        "t": "Spin-tolerant links without pointing gear",
+        "l": "Circular polarization lets a tumbling CubeSat keep its link without the heavy pointing mechanisms big satellites use.",
+        "k": "join",
+        "b": "The why (misalignment and Faraday rotation) explains the need; quarter-turn feeding achieves it on patches and arrays; built-in polarizers achieve it on dishes. The authors call circular polarization a stringent requirement for reliable CubeSat links."
+       }
+      ]
+     },
+     {
+      "t": "Every trick pays in another currency",
+      "l": "Each technique fixes one weakness by spending height, layers, risk, gain or efficiency somewhere else.",
+      "k": "join",
+      "b": "Cavities raise gain but add height and weight. Stacking widens bandwidth but adds layers. Transparency saves area but solar cells steal gain. Sequential feeding gives circular polarization but loses power in feed lines. So the toolbox does not remove the squeeze; it lets designers choose where to feel it."
+     }
+    ]
+   },
+   {
+    "t": "Frequency band and mission set the shortlist",
+    "l": "Once you know the frequency band and the job, only a few antenna families still make sense.",
+    "c": [
+     {
+      "t": "Most designs crowd into the free S-band",
+      "l": "Most proposed CubeSat antennas are flat patches at 2.4 to 2.5 GHz, because that band needs no licence and flat antennas are cheap.",
+      "q": "the 2.4-2.5 GHz band is the unlicensed Industrial, Scientific and Medical (ISM) band",
+      "p": 45317,
+      "b": "Eighteen S-band designs are listed, giving 4 to 30.5 dBi and bandwidths from 1.65% to 45.75%. Most need no deployment. Unlicensed means the user doesn't need a government permit, the same band Wi-Fi uses."
+     },
+     {
+      "t": "Low bands mean long wires and weak gain",
+      "l": "At VHF and UHF, nearly every design must deploy, and most give low gain over a narrow band.",
+      "b": "All VHF designs deploy and none can steer. Of ten UHF designs, only a slot wrapped around the satellite between solar cells avoids deployment. The Yagi-Uda is the strongest UHF option; a monopole has the best matching but low gain."
+     },
+     {
+      "t": "Deep space needs X and Ka-band dishes",
+      "l": "Talking from beyond Earth orbit needs gains above about 24 dBi, which only reflectors, reflectarrays and some metasurfaces deliver.",
+      "b": "The flat and wire antennas used in low Earth orbit top out around 6 dBi, far too little. The first Ka-band reflector proposed for deep space CubeSats, a 0.5 m mesh dish on a 6U, gives 42.8 dBi, but its complex deployment risks the whole mission. The authors call Ka- and X-band reflectors, reflectarrays and metasurfaces the most promising deep space options."
+     },
+     {
+      "t": "Weather and ice sensing runs at millimetre waves",
+      "l": "For sensing the atmosphere, CubeSats carry small horns and dishes at very high frequencies rather than communication antennas.",
+      "b": "TEMPEST flew five CubeSats with radiometers at 91 to 183 GHz, spaced 5 to 10 minutes apart to watch clouds turn into rain. IceCube used 883 GHz, the first time this frequency was used in low Earth orbit, and produced the first global map of cloud ice. CalSat used five horns at 47 to 309 GHz to calibrate telescopes on the ground.",
+      "e": "Like a time-lapse camera: five satellites in a row photograph the same storm five minutes apart."
+     },
+     {
+      "t": "Nearby links favour modest flat antennas",
+      "l": "Talking to ground stations or other CubeSats needs only low to medium gain, so patches, slots, dipoles and helices do the job.",
+      "b": "The paper's application chart shows these are the most popular choices for ground and intersatellite links. High-speed data downlinks are the exception: they need high-gain reflectors or reflectarrays. Only one patch was found for GPS."
+     },
+     {
+      "t": "Choose the band, then the family follows",
+      "l": "The frequency and the distance a mission needs to cover narrow the antenna choice almost automatically.",
+      "k": "join",
+      "b": "S and C bands point to flat antennas, and their low cost and no-deployment simplicity make them the most popular. UHF and VHF force long deployable wires. Deep space forces X and Ka-band dishes or reflectarrays. Remote sensing pulls frequencies up to millimetre waves. Nearby links are happy with modest gain."
+     }
+    ]
+   },
+   {
+    "t": "The antenna becomes a mission-defining part",
+    "l": "As CubeSats aim at mega constellations and deep space, the antenna turns from an add-on into something designed alongside the whole satellite.",
+    "k": "join",
+    "q": "Finally, the antenna will be a critical design aspect of future CubeSat missions.",
+    "p": 45321,
+    "b": "The squeeze, the families, the toolbox and the band-by-mission map all point here. Future uses (5G hybrid satellite-ground networks, an Internet of Space Things, low-orbit IoT, remote sensing, interplanetary exploration) need CubeSats that work in large cooperating swarms and travel far. Doing that from a small, light box means rethinking the antenna itself.",
+    "c": [
+     {
+      "t": "Climb to millimetre waves for steerable beams",
+      "l": "Higher frequencies let small antennas make several beams and steer them, adding abilities CubeSats currently lack.",
+      "b": "The W-band holographic metasurface shows the direction: multiple beams from one flat aperture. Built on silicon with substrate integrated waveguides (wave channels made of rows of metal posts inside a circuit board), such antennas could share a chip with amplifiers and mixers."
+     },
+     {
+      "t": "All-metal metasurfaces for deep space",
+      "l": "Metasurfaces made only of metal have no insulating material to lose energy or degrade, so they suit the harsh environment far from Earth.",
+      "q": "The absence of the dielectric material makes the antenna immune to dielectric losses, hence it can survive the harsh deep space environment.",
+      "p": 45321,
+      "b": "By patterning how the surface reacts to the wave, designers can control both the shape of the aperture field and the polarization."
+     },
+     {
+      "t": "Reconfigurable reflectarrays for mega constellations",
+      "l": "Reflectarrays whose elements can be electronically retuned could steer high-gain beams between thousands of satellites and the ground.",
+      "b": "Switching elements with PIN diodes, varactor diodes, liquid crystals or graphene would allow electronic beam scanning. Reflectarrays can also reuse frequencies with different polarizations to carry more data. The drawback is narrow gain bandwidth, possibly below 4%, which tightly coupled reflectarrays might fix."
+     },
+     {
+      "t": "Design the antenna with the satellite",
+      "l": "Antennas should be modelled and optimised together with the satellite's structure from the start, and 3D printing can make them cheaper and faster to prototype.",
+      "e": "One all-metal metasurface was already made by metal additive manufacturing and CNC milling."
+     },
+     {
+      "t": "Respect the radio rules",
+      "l": "Some proposed antennas ignore who is allowed to use which frequencies, and future designs must follow ITU and FCC rules to avoid interference.",
+      "b": "The International Telecommunication Union and the US Federal Communications Commission allocate frequency bands and limit radiation patterns. A clever antenna on the wrong band is unusable."
+     },
+     {
+      "t": "Small satellites, far-reaching links",
+      "l": "The next CubeSats will rely on antennas that steer, survive deep space and share the spectrum, designed as a core part of the mission.",
+      "k": "join",
+      "b": "Millimetre waves bring steering in a small package. All-metal metasurfaces bring durability. Reconfigurable reflectarrays bring agile high gain for swarms. Co-design and 3D printing make them buildable. Regulation keeps them legal. Together these move the old compromise to a new place rather than abolishing it."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "IEEE Access",
+ "sub": "Subsystems"
+}

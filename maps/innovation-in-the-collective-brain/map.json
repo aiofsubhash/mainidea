@@ -1,0 +1,331 @@
+{
+ "slug": "innovation-in-the-collective-brain",
+ "title": "Innovation in the Collective Brain",
+ "author": "Michael Muthukrishna and Joseph Henrich",
+ "year": "2016",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Author manuscript PDF; page numbers are the printed page numbers, which match the PDF pages",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4780534/",
+  "license": "author manuscript"
+ },
+ "tree": {
+  "t": "Innovation emerges from collective brains, not lone geniuses",
+  "l": "New ideas come from many people linked together, sharing and copying, the way a thought comes from many neurons rather than one.",
+  "b": "We usually picture invention as the work of a gifted few whose products trickle down to everyone else. The authors argue the opposite. Societies and social networks work like a **collective brain**. Each person is one 'neuron', and innovation is what the whole network produces.\n\nPeople copy selectively and with good accuracy, often without noticing. That lets complex, well-designed tools and practices build up with no designer, the same way natural selection builds complex bodies. No single person could reinvent this accumulated culture in a lifetime, and the people who use it don't need to understand why it works.",
+  "q": "just as thoughts are an emergent property of neurons firing in our neural networks, innovations arise as an emergent consequence of our species’ psychology applied within our societies and social networks.",
+  "p": 3,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Nearly every culture credits its key tools to a heroic inventor, and the authors set out to replace that story.",
+    "k": "context",
+    "b": "Myths credit fire to Crow among Australian Aboriginals, to Mātariśvan in India and to Prometheus in Greece. Western schoolchildren learn that Edison made the lightbulb, Gutenberg the printing press and Newton calculus. Even Steven Pinker describes complex ideas as the product of one person straining their brain.\n\nMuthukrishna and Henrich draw on dual inheritance theory, also called gene-culture coevolution. It is the idea that genes and culture evolved together and shaped each other. They also build on Henrich's book *The Secret of Our Success*.",
+    "q": "some person knuckles down, racks his brain, musters his ingenuity, and composes or writes or paints or invents something",
+    "p": 3
+   },
+   {
+    "t": "Human brains evolved to absorb culture",
+    "l": "Our large brains grew mainly to soak up useful know-how from others, not to invent everything from scratch.",
+    "c": [
+     {
+      "t": "Big brains were paid for with know-how",
+      "l": "Brain tissue is costly, and humans could only afford big brains by learning better ways to get and cook food.",
+      "b": "Human brains tripled in size over a few million years and are now about 3.5 times the size of a chimpanzee's. Brains burn a lot of energy, so something had to pay for them. Humans shrank their gut, which is also expensive tissue. A smaller gut only works with richer food, and that came from better hunting tools, knowing where to find tubers and honey, and above all cooking.\n\nNone of these skills is wired in at birth. Our dependence on learned techniques is the clue to why our brains got so big.",
+      "e": "Cooking unlocks more calories from the same food, yet nobody is born knowing how to cook, as many students living alone for the first time find out."
+     },
+     {
+      "t": "Brains grew to store adaptive knowledge",
+      "l": "The Cultural Brain Hypothesis says the main pressure for bigger brains was locally useful knowledge, like where to find food and how to make tools.",
+      "b": "**Adaptive knowledge** means information that helps you survive where you live: finding and processing food, avoiding predators, making tools, locating water.\n\nBrains and knowledge grow together. A bigger brain holds more knowledge, and more knowledge pays for a bigger brain. Knowledge supports bigger groups. In bigger groups, copying others becomes cheaper than working things out alone, so social learning wins. Learners then need a longer childhood to absorb it all. This explains why brain size, group size, childhood length and number of cultural traits all rise together across species. The link between brain size and group size, often taken as evidence for a 'social brain', turns out to be a byproduct.",
+      "q": "the primary selection pressure for large brains across many taxa was adaptive knowledge",
+      "p": 5
+     },
+     {
+      "t": "Runaway culture needed special conditions",
+      "l": "The Cumulative Cultural Brain Hypothesis lists the conditions that let human culture and brains take off together.",
+      "b": "Under the right conditions, brains and culture feed each other in a self-reinforcing spiral. The model names five prerequisites:\n\n- **High transmission fidelity**: people must copy accurately, around 86% in lab studies, or gains leak away.\n- **Smart ancestors**: good individual learners first had to build a body of knowledge worth copying.\n- **Sociality**: many people to learn from, so learners can choose the best.\n- **Low reproductive skew**: pair-bonding or shared child-rearing gave a youngster access to many adults, not just mom.\n- **Rich environments**: ecologies where knowledge pays off enough to fund costly brains.",
+      "q": "transmission fidelity is necessary, but not sufficient for the evolution of cultural brains.",
+      "p": 7,
+      "e": "Norway rats pass on food preferences with up to 95% accuracy, yet they have no accumulating culture, so accuracy alone isn't enough."
+     },
+     {
+      "t": "We copy selectively, using built-in biases",
+      "l": "Humans have instincts that steer us toward copying the most useful ideas from the most useful people.",
+      "b": "The value of a cultural trait is hard to see directly, so we rely on cues:\n\n- **Conformist bias**: copy what most people do.\n- **Success and prestige biases**: copy people who seem skilled or respected.\n- **Credibility checks**: trust people whose actions match their words, called Credibility Enhancing Displays.\n- **Personal relevance**: learn from people similar to you.\n- **Content biases**: pay extra attention to dangerous animals, edible plants, fire and gossip.\n\nA collective brain is many such learners linked together, each applying these filters."
+     },
+     {
+      "t": "A brain built for culture fails alone",
+      "l": "Because our brains are designed to learn from others, a single person cut off from accumulated know-how is surprisingly helpless.",
+      "k": "join",
+      "b": "The costly brain, the drive to store knowledge, the conditions for runaway culture and the copying biases all point one way. The human brain is a receiver tuned to a cultural signal. On its own it is limited, which is why it only makes sense as a node in something larger.",
+      "e": "Henrich's 'Lost European Explorer Files' collect cases of big-brained explorers who starved in places where local people lived well using inherited know-how."
+     }
+    ]
+   },
+   {
+    "t": "Many cultural brains form a collective brain",
+    "l": "Linked learners, organized by norms and group identities, make up a social network that stores and spreads culture like a brain.",
+    "c": [
+     {
+      "t": "Norms and group identity glue us together",
+      "l": "We evolved instincts to learn group rules and to sort people into groups those rules apply to.",
+      "b": "**Norm-psychology** lets us infer shared rules of behavior: when, where and to whom they apply, how they are enforced and what happens when they are broken. **Ethnic-psychology** lets us tell ingroup from outgroup, and groups often overlap (Spanish and Catholic) or nest (American and New Yorker).\n\nVery little triggers it. In 'minimal group' experiments, people sorted by trivial things like art preference still favor their own group. Together these two psychologies tell us which groups we belong to and how to behave in them.",
+      "e": "Being randomly labeled an 'overestimator' in a lab is enough to make people favor other overestimators."
+     },
+     {
+      "t": "Families and institutions structure the network",
+      "l": "Cultural evolution builds layers of social structure, from family to nation, that shape who learns from whom.",
+      "b": "Once norms existed, cultural evolution could select useful ones. Marriage norms reduce doubt about fatherhood and tie families together through in-laws, which grows into kinship systems and communities.\n\nThe family is the most basic unit. Families sit inside bands, villages, clans, chiefdoms, states and unions like the EU. Cutting across these are sexes, friendships, religions, castes, guilds and professions, each with its own norms and specialized knowledge. Over time some norms get written into laws and constitutions, which 'hardens' them."
+     },
+     {
+      "t": "Networks vary in shape and openness",
+      "l": "Collective brains differ in size, connectedness and how open their members are to outsiders and odd ideas.",
+      "b": "A study of 78 primate groups across 24 species found that more tolerant species, including ours, have flatter, less centralized networks, which in principle pass information more efficiently.\n\nHuman societies differ too. Some are more xenophobic, which can block ideas from outsiders. Some are **tight**, with strong norms and little tolerance for deviance, and others **loose**, with weak norms and high tolerance. These differences change how much variety a culture produces."
+     },
+     {
+      "t": "Not all collective brains innovate equally",
+      "l": "Because collective brains differ in size, links and psychology, some generate far more innovation than others.",
+      "k": "join",
+      "b": "Norms and identity decide who counts as a fellow learner. Families and institutions lay out the routes along which knowledge moves. Network shape and openness decide how fast and how widely it travels. Put together, the collective brain is not a fixed thing but a variable one, and that variation is what the rest of the paper uses to explain differences in innovation."
+     }
+    ]
+   },
+   {
+    "t": "Innovation has three main sources",
+    "l": "New things arise from lucky accidents, from combining existing ideas and from small improvements, all of which depend on the network.",
+    "c": [
+     {
+      "t": "Serendipity favors the prepared mind",
+      "l": "Many breakthroughs were accidents, but only someone already steeped in the right culture could recognize them.",
+      "b": "Accidental innovations can come from mistakes made while learning alone or from errors when copying others. The list of accidental inventions is long: Teflon, Velcro, x-rays, penicillin, safety glass, microwave ovens, Post-It notes, vulcanized rubber, artificial sweeteners.\n\nThe accident is only half of it. Fleming noticed mould killing his bacteria. Percy Spencer noticed radar melting a chocolate bar in his pocket. Charles Goodyear saw that rubber touching a hot stove charred into something tougher instead of melting. Many others must have spilled rubber on a stove. Goodyear knew why tougher rubber mattered.",
+      "q": "With the right exposure, one person’s mistake is another’s serendipitous discovery.",
+      "p": 14,
+      "e": "Roy Plunkett found Teflon when a gas bottle lost pressure without losing weight, and he cut it open to see why."
+     },
+     {
+      "t": "Recombination joins previously separate ideas",
+      "l": "Big ideas often come from putting together ideas that had never met, which is why several people often discover the same thing at once.",
+      "b": "Recombination looks like lone genius but is its opposite. Darwin and Wallace both found natural selection. Scheele, Priestley and Lavoisier all found oxygen. Newton and Leibniz both found calculus. These are a few cases out of hundreds.\n\nIf innovation is recombination, this is expected. People exposed to the same ingredients reach the same result independently. Darwin and Wallace had both read Malthus and Chambers' *Vestiges* and both travelled widely among islands.",
+      "q": "new ideas are born at the nexus where previously isolated ideas meet",
+      "p": 14
+     },
+     {
+      "t": "Famous inventors were often popularizers",
+      "l": "Most celebrated inventions were the last small step in a long chain of improvements by many people.",
+      "b": "At least 22 people invented incandescent lightbulbs before Edison and Swan made theirs a commercial success. Gutenberg's main contribution was spreading printing techniques that already existed. The steam engine, automobile, telephone and airplane all grew gradually, with accidents and fights over who was first along the way.",
+      "q": "These “inventors” stand on a mountain of similar inventions.",
+      "p": 15,
+      "e": "James Watt gets credit for the steam engine, yet historian Joseph Needham said no single man, and no single civilization, fathered it."
+     },
+     {
+      "t": "Data back the recombination view",
+      "l": "Technology family trees, creativity research and experiments all show innovation as mixing and refining what already exists.",
+      "b": "- **Phylogenetic analyses**, borrowed from biology's family-tree methods, break radios and bicycles into parts and trace how those parts recombined into today's designs.\n- **Psychology**: people with multicultural experience score as more creative.\n- **Experiments**: given several models to copy, people mostly copy the best one but also mix in tricks from the next best, and do better than people with fewer models."
+     },
+     {
+      "t": "Geniuses are meeting points for ideas",
+      "l": "A 'genius' is best seen as a person sitting where many streams of ideas happen to cross.",
+      "k": "join",
+      "b": "Accidents need a mind primed by culture to notice them. Recombination needs exposure to many separate ideas. Incremental improvement needs a long chain of earlier work. In all three, the individual matters as a junction in the network, not as a source from nothing.\n\nOur habit of crediting one Great Man may itself come from our success bias: we look for prestigious people to learn from, even dead ones.",
+      "e": "Einstein worked in a patent office judging devices for synchronizing clocks, ideas that later turned up in his thought experiments, and he kept a wide circle of scientific friends."
+     }
+    ]
+   },
+   {
+    "t": "Three levers set the pace of innovation",
+    "l": "How fast a society innovates depends on how many people connect, how accurately they copy and how much they vary.",
+    "c": [
+     {
+      "t": "Copying is lossy, so more models help",
+      "l": "Most learners end up a bit worse than the person they copy, so a group needs enough skilled people to keep a skill from fading.",
+      "b": "Henrich's 2004 model starts from a simple fact: when you copy the best person around, you usually fall a little short. Learners spread out around a level below the model, with a few landing above.\n\nThe more models you can see, the better the odds that one of them sits in that rare top tail. Over generations a population settles at the skill level its number of accessible models can sustain. The model has two more knobs: the gap between model and average learner (fidelity) and the spread of learners' results (variance).",
+      "e": "In a village of five potters a fine glaze may die with its best maker, while in a town of five hundred someone will usually carry it on."
+     },
+     {
+      "t": "Sociality: bigger, denser networks invent more",
+      "l": "Larger and better-connected populations keep more complex culture and invent faster.",
+      "b": "Among Oceanic islands, population size and contact between islands predict how many tools people had and how complex they were. Denser cities produce more inventions. Patents, inventors and research spending rise faster than city population, so doubling a city more than doubles its output, as recombination predicts.\n\nThree separate lab studies agree. With more models, skill builds up over generations. Starting a group with experts but cutting their access to models made skill decay faster and settle lower. With literacy, broadcasting and the Internet linking more people, technology adoption and surgical innovation are both speeding up."
+     },
+     {
+      "t": "Transmission fidelity: copying more accurately",
+      "l": "Anything that helps people copy skills and ideas faithfully lets culture build up instead of leaking away.",
+      "b": "Fidelity rises with:\n\n- models who teach or make themselves easy to watch\n- access to many models showing variations\n- a long childhood with flexible brains, plus learned helpers like mind-reading skills, memory tricks or maths that makes programming easier\n- content that simplifies into easy-to-remember steps\n- better media: speech, then writing, then the printing press, television and the Internet"
+     },
+     {
+      "t": "Transmission variance: room to deviate",
+      "l": "Variety in how people copy and think produces mostly errors but also the rare lucky breakthrough.",
+      "b": "Like genetic mutation, variation is mostly harmful. But because people choose whom to copy, the rare good mistake spreads and pays for the rest. Variance is shaped by a culture's tolerance for deviance and by laws that reward risk or soften failure.",
+      "q": "more variance usually results in more deleterious mistakes (there are more ways to break something than to make it work)",
+      "p": 20,
+      "c": [
+       {
+        "t": "Loose, individualist cultures innovate more radically",
+        "l": "Societies that tolerate odd behavior and value independence produce more and more original innovations.",
+        "b": "Across 68 countries, a wider spread in values and beliefs goes with more innovation. Tight cultures lean toward small, incremental innovation. Individualism, less fear of uncertainty and younger managers all predict more original patents, measured by citations. These traits can arise for unrelated reasons: one study ties interdependence in parts of China to rice farming."
+       },
+       {
+        "t": "Overconfidence helps the group",
+        "l": "People who overrate their chances start bold ventures, and the few wins can outweigh the many failures.",
+        "b": "Overconfident people start more businesses and take on bigger projects. Most entrepreneurs fail, but a few large successes can make overconfidence pay for individuals. Even when it doesn't, a dose of it across a population can make the whole society more innovative."
+       },
+       {
+        "t": "Patents need a delicate balance",
+        "l": "Patents reward inventors, but too much protection blocks the copying and combining that new inventions depend on.",
+        "b": "Market incentives matter: the number of new drugs in a category tracks how many people of the right age will need them. Patents add incentive, but history, human gene patents and pharmaceutical data from 92 countries suggest protection is often too strong. There seems to be an optimal level, beyond which innovation is stifled.",
+        "q": "successful patent law is a delicate balance between rewarding innovations without stifling new innovations which incrementally build or recombine other innovations",
+        "p": 21
+       },
+       {
+        "t": "Safety nets make failure affordable",
+        "l": "When failure is less ruinous, more people take risks and build wider social ties beyond family.",
+        "b": "Evidence comes from England's Old Poor Law, forgiving bankruptcy laws in 15 countries, French unemployment insurance and, in the US, food stamps, children's health insurance and health cover not tied to a job. There is an optimum, since paying for these programs raises taxes, and higher corporate taxes can dampen entrepreneurship."
+       },
+       {
+        "t": "Variety pays when its price is right",
+        "l": "A society innovates most when its culture produces bold deviations and its rules make those bets worth taking.",
+        "k": "join",
+        "b": "Loose, individualist cultures and overconfident people supply the raw variation. Patent law sets how much a successful deviation earns, and safety nets set how much a failed one costs. Variance only helps when the rare winners are rewarded and copied while the many losers are survivable."
+       }
+      ]
+     },
+     {
+      "t": "The levers interlock, as language shows",
+      "l": "Sociality, fidelity and variance affect each other, and bigger language communities have evolved more efficient languages.",
+      "b": "The three levers aren't independent. Many models matter little for an easy task that almost everyone copies perfectly. And the forces that give big populations complex tools also polish the tools of transmission, like language.",
+      "q": "languages with more speakers are more efficient",
+      "p": 1,
+      "c": [
+       {
+        "t": "Efficient languages make predictable words short",
+        "l": "A well-tuned language uses short words for things you could guess anyway and saves long words for surprises.",
+        "b": "**Information** here means unpredictability. In 'It is raining so I should carry my ___', 'umbrella' carries little information because you saw it coming, while 'shotgun' carries a lot. An efficient language matches word length to information. In the lab, artificial languages passed between generations reshape themselves to be easier to learn.",
+        "e": "Everyday words like 'the' or 'go' are tiny, while rare, surprising words tend to be long."
+       },
+       {
+        "t": "More speakers, better-tuned words",
+        "l": "Across 11 European languages, those with more speakers match word length to information more closely.",
+        "b": "Using Google data on the 25,000 most common words in each language, the authors correlated speaker numbers with how closely word length tracks information content. The correlation was very strong, about 0.83. Because these languages are related, they controlled for their family tree and still found a solid link, about 0.66. Spanish, French and English sit near the top. Czech and Swedish sit near the bottom."
+       },
+       {
+        "t": "Bigger communities polish their language",
+        "l": "A larger network of speakers sharpens the very language it uses to pass ideas along.",
+        "k": "join",
+        "b": "The efficiency measure gives a way to score a language, and the speaker data show that score rising with community size. So sociality doesn't only supply more models; it also improves transmission fidelity by honing the medium itself, the way myelin speeds up well-used nerve pathways as a brain matures."
+       }
+      ]
+     },
+     {
+      "t": "Culture tunes its own transmission machinery",
+      "l": "As knowledge piles up, societies evolve more teaching, more specialization and longer learning years to keep up.",
+      "k": "join",
+      "b": "Lossy copying explains why the levers matter. Sociality supplies models, fidelity keeps what is learned, variance adds new options, and language shows the levers shaping one another. Together they imply that cultural evolution tunes the very channels it flows through.\n\nThis solves a real problem: as culture grows more complex, each generation has more to learn. Large-scale societies with complex technology teach more than small-scale ones. Division of labor and outsourcing are growing. The learning period keeps stretching through later first children and longer schooling.",
+      "e": "American adults now keep growing their vocabulary all their lives, while earlier generations mostly stopped in their mid-twenties."
+     }
+    ]
+   },
+   {
+    "t": "Collective brains make individuals smarter",
+    "l": "The network doesn't just produce inventions; it also shapes the minds of the people in it, raising what we call intelligence.",
+    "k": "join",
+    "b": "This is where the parts meet. Cultural brains are built to absorb what the network holds. Collective brains differ in what they hold and how well they pass it on. Innovation arises at the crossings of ideas. The three levers decide how rich the flow is. So the 'smart individual' who seems to drive innovation is largely a product of the same network.\n\nIf only Newton and Leibniz found calculus among millions, do individual abilities count for nothing? The authors' answer is that those abilities are themselves grown by the collective brain.",
+    "c": [
+     {
+      "t": "IQ measures cultural competence",
+      "l": "IQ tests measure how much of a society's stock of tools, tricks and ways of thinking a person has absorbed, not a pure inborn power.",
+      "b": "The authors list what seems established about IQ: it predicts school and job success in WEIRD societies (Western, educated, industrialized, rich, democratic), splits into crystallized knowledge and fluid problem-solving, is heritable, responds to education, has risen sharply over time, is lower with marriage among close kin, has brain correlates, and differs by sex and population. A collective brain view makes sense of all of these.",
+      "q": "Our smarts are substantially culturally acquired in ways that alter both our brains and biology, and cannot be measured independent of culture.",
+      "p": 27,
+      "c": [
+       {
+        "t": "IQ barely predicts creativity",
+        "l": "Intelligence scores correlate only weakly with creativity, so exposure to many ideas matters more.",
+        "b": "IQ and creativity correlate at about 0.20, and IQ is at best a necessary condition for creativity, not a sufficient one. Of the three levers, exposure to many ideas is the essential one. High fidelity alone gives only small improvements, and high variance alone gives lots of mostly bad ideas. Fittingly, multicultural people are more creative, and among personality traits only openness to experience predicts creativity."
+       },
+       {
+        "t": "Schooling raises IQ",
+        "l": "Natural experiments show that extra years of school push IQ scores up, and without school IQ doesn't rise with age.",
+        "b": "When Norway raised compulsory schooling from 7 to 9 years, IQ rose about 3.7 points per extra year. Among the Tsimane, forager-farmers in Bolivia, children in villages with schools gained IQ steadily with age, while children without schools showed no gain at all. That suggests that for most of history IQ did not climb with age.",
+        "q": "IQ increases with age not because of maturation, but because of the influences of a particular WEIRD cultural institution: formal schooling.",
+        "p": 28
+       },
+       {
+        "t": "The Flynn effect tracks cultural complexity",
+        "l": "Rising IQ scores over the past century reflect a richer shared culture, not smarter genes.",
+        "b": "Taken literally, the Flynn effect would make our great-grandparents barely functional. Read as a measure of cultural complexity, it makes sense. Gains are largest in recently modernized nations, even on Raven's test, once billed as 'culture-free'. Differences in the effect should track population size, connectedness, schooling and new styles of thinking such as analytic versus holistic."
+       },
+       {
+        "t": "Kinship and heritability findings, reread",
+        "l": "Patterns usually blamed on genes may instead reflect how much knowledge people can reach.",
+        "b": "IQ is most stable across generations when children have the same chance as their parents to absorb knowledge, which is likeliest among the well-off. That fits lower heritability among poorer families. Lower IQ where people marry close kin or co-ethnics may reflect knowledge loss when wide, non-kin ties shrink, more than inbreeding. Higher IQ with intermarriage may reflect meeting new ideas, cultural recombination, more than 'hybrid vigor'. Brain correlates are expected: any experience changes the brain."
+       },
+       {
+        "t": "Causation runs from sociality to IQ",
+        "l": "Bigger, better-connected societies raise IQ, rather than high IQ creating developed societies.",
+        "b": "National IQ differences correlate with economic development, and some have argued IQ causes development. The authors argue the reverse. Sociality raises cultural complexity, which equips minds with physical, mental and linguistic tools, which are recombined into new innovations that raise IQ further.\n\nThey don't deny genetic or nutritional differences between individuals, only that these are hard to separate from access to models and ideas. Raw processing power isn't the answer either: on working memory and speed tests, chimpanzees beat us."
+       },
+       {
+        "t": "There is no culture-free intelligence",
+        "l": "For a species this dependent on learned knowledge, intelligence can't be separated from the culture that built it.",
+        "k": "join",
+        "b": "The weak IQ to creativity link, the schooling effects, the Flynn effect, the reread kinship findings and the reversed causal arrow all say the same thing. What IQ captures is access to a population's accumulated know-how. It is useful as a measure of fitting into a WEIRD world, not as a universal gauge of an inborn abstract ability. Sex and group differences in IQ follow the division of cultural know-how."
+       }
+      ]
+     },
+     {
+      "t": "Culture shapes culture, opening and closing thought spaces",
+      "l": "The ideas a person or society already has make some new ideas easy to reach and others nearly unthinkable.",
+      "b": "That culture affects culture at the level of whole societies is obvious: better language and the printing press change how fast ideas spread. Less obvious is how ideas interact inside individual heads to open or close what the authors call **thought spaces**, the range of ideas that feel possible. They call this neglected topic culture-culture coevolution.",
+      "c": [
+       {
+        "t": "Existing tools can blind as well as enable",
+        "l": "What your group already knows can stop you seeing a solution even when it is placed in front of you.",
+        "b": "Wild chimpanzees were given honey hidden in logs with holes drilled in them. Those from communities that use dipping sticks quickly made sticks and got the honey. Those from communities without that tool failed. Even when researchers left a ready-made stick in the hole, these chimps ignored or threw it away.",
+        "q": "If your collective brain only possesses hammers, everything looks like a hammer and all problems look like nails.",
+        "p": 32
+       },
+       {
+        "t": "Learned skills make other skills easier",
+        "l": "Acquiring one technique can make related techniques feel natural or easier to learn.",
+        "b": "Socratic questioning improves critical thinking in general. The method of loci, pinning items to places in an imagined space, boosts memory scores. Learning how Darwin's thinking developed improves understanding of evolution. Some links are less direct: cultures differ in analytic versus holistic thinking, which has been tied to things as far apart as judging brands and designing cities.",
+        "e": "Growing up where cars drive on the left can make it feel natural to pass people on the left in a corridor, which causes chaos at airports."
+       },
+       {
+        "t": "Each invention opens a family of inventions",
+        "l": "One basic discovery unlocks a whole range of later technologies that can't exist without it.",
+        "b": "The wheel, invented only in Eurasia and long after farming, led to wheelbarrows, pulleys and mills, all absent elsewhere. Stored elastic energy gave bows, spring traps and string instruments, all absent in Australia, where it was never discovered. Compressed air gave blowguns, flutes and horns, then bellows, metalworking and hydraulics.\n\nTechnologies also help us understand the principles behind them: thermodynamics is easier to grasp when you have a steam engine in front of you."
+       },
+       {
+        "t": "Our newest machine becomes our self-image",
+        "l": "People tend to describe the human body and mind using the most advanced technology of their time.",
+        "b": "In the 17th century, age of clockwork and Pascal's calculator, Descartes described the body as a machine run by a soul. Hobbes went further. By the 19th century, after the steam engine, the body was a steam engine, which is where 'blowing off steam' comes from. Today the mind is a computer with memory, storage, input and output.",
+        "q": "For what is the ‘heart’ but a ‘spring’; and the ‘nerves’ but so many ‘strings’; and the ‘joints’ but so many ‘wheels,’",
+        "p": 33
+       },
+       {
+        "t": "Toward a science of history",
+        "l": "Studying how ideas enable and block each other could turn history into a testable science.",
+        "k": "join",
+        "b": "Blinding tools, skills that unlock skills, invention families and machine metaphors show ideas constantly steering one another. The authors propose three ways to study this:\n\n- experiments, starting from educational psychology, on how learning one thing changes learning another\n- cross-cultural comparisons of how some beliefs and practices shape others\n- large historical text collections like Google Ngrams and history databases, to trace how one idea made the next possible\n\nThis also shows why culture and cognitive ability can't be pulled apart."
+       }
+      ]
+     },
+     {
+      "t": "Smarts require being social",
+      "l": "Being well connected beats raw brainpower, because the abilities that make you capable in your world come from other people.",
+      "k": "join",
+      "b": "IQ turns out to measure how much of a society's know-how you hold. The ideas you hold decide which new ideas you can even reach. So individual differences in ability are real but are themselves products of the collective brain. The authors conclude that it is better to be social than to have raw smarts. Focusing on genius and IQ as the source of innovation misses the network processes that explain differences both within and between groups.",
+      "q": "smarts as they apply to success in your local environment, require you to be social.",
+      "p": 31
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Philosophical Transactions of the Royal Society B",
+ "sub": "Culture and human nature"
+}

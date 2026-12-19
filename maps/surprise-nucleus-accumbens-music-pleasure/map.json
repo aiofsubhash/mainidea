@@ -1,0 +1,258 @@
+{
+ "slug": "surprise-nucleus-accumbens-music-pleasure",
+ "title": "Surprise-Related Activation in the Nucleus Accumbens Interacts with Music-Induced Pleasantness",
+ "author": "Ofir Shany, Neomi Singer, Benjamin Paul Gold, Nori Jacoby, Ricardo Tarrasch, Talma Hendler, Roni Granot",
+ "year": "2019",
+ "kind": "paper",
+ "themes": [
+  "Story, art and craft",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Journal article text (Social Cognitive and Affective Neuroscience). No page numbers appear, so quotes cite the paper's section names.",
+  "url": "https://doi.org/10.1093/scan/nsz019",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "Musical surprises reward listeners who enjoy the music",
+  "l": "Unexpected moments in music switch on the brain's reward hub, but mostly in people who find that music pleasant.",
+  "b": "Music is only a stream of sounds with no obvious practical payoff, yet people love it. A popular explanation is that the brain constantly predicts what comes next, and that confirmed and broken predictions both feed the brain's reward system.\n\nThis study scanned people listening to three long piano pieces and marked the surprising moments ahead of time. Surprises stirred feelings and activated hearing, attention and reward areas in everyone. The key finding was that the **nucleus accumbens**, a central reward hub, responded more strongly to surprises in listeners who found the piece pleasant than in listeners who did not.",
+  "q": "surprise-related activation in the NAcc was more pronounced among individuals who experienced greater music-induced pleasantness.",
+  "p": "Abstract",
+  "e": "Two friends hear the same unexpected chord change. The one who loves the song feels a lift, the other barely notices, and their reward hubs differ in the same way.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Theories had long tied musical pleasure to expectation, but nobody had linked real musical surprises, the reward hub and personal enjoyment in one study.",
+    "k": "context",
+    "b": "The idea goes back to Leonard Meyer (1956) and David Huron (2006), and fits the newer view of the brain as a prediction machine.\n\nEarlier experiments had two gaps:\n- Surprise studies used short, artificial sequences that ended on one jarring chord, which cannot capture the range of feelings a whole piece creates.\n- Pleasure studies used real music and found reward activity, but never measured surprise directly. Studies of 'chills' pointed to unexpected passages without marking surprise in advance.\n\nThis paper reanalyses a dataset first collected by Singer and colleagues (2016) to close those gaps.",
+    "q": "How can music, merely a stream of sounds, be enjoyable for so many people?",
+    "p": "Abstract"
+   },
+   {
+    "t": "Broken predictions can carry reward",
+    "l": "The theory: the brain bets on what music will do next, and its reward system scores each surprise as better or worse than expected.",
+    "c": [
+     {
+      "t": "Music trains constant predictions",
+      "l": "While listening, the brain keeps guessing which sound comes next and when, then checks the guess.",
+      "b": "These guesses are mostly unconscious. They come from years of hearing a musical culture and from patterns picked up within the piece itself. When the guess is wrong, that is a musical surprise, also called an expectancy violation.",
+      "q": "the constant establishment of predictions regarding the 'what' and 'when' of future auditory events and their subsequent fulfillment or violation",
+      "p": "Introduction",
+      "e": "You hum along to a new pop song and can 'feel' where the chorus should land."
+     },
+     {
+      "t": "Prediction errors teach, and reward tracks them",
+      "l": "A surprise is useful news, and the brain's reward system marks whether it turned out better or worse than expected.",
+      "b": "In **predictive coding**, a mismatch between guess and reality is a *prediction error*. It helps the organism update its picture of the world and act better next time.\n\nJudging whether an outcome beat or missed expectations is called a *reward prediction error*. The **mesolimbic system**, a dopamine-driven circuit deep in the brain, handles this. Models of musical feeling propose that the endless cycles of expectation and surprise in a piece keep this same circuit busy."
+     },
+     {
+      "t": "The accumbens links surprise to value",
+      "l": "The nucleus accumbens is thought to turn musical prediction errors into pleasure, working with hearing areas of the cortex.",
+      "b": "The **nucleus accumbens** (NAcc) is a small region in the ventral striatum that blends feeling, thinking and motivation. It is a main node of the reward system.\n\nIts conversations with cortical areas that process sound and musical structure, such as the **superior temporal gyrus** (STG, home of the auditory cortex), are thought to be where musical expectations meet the feeling of reward. Earlier work found that NAcc activity and its links to auditory cortex predicted how much money people would pay for unfamiliar songs."
+     },
+     {
+      "t": "A testable chain from surprise to pleasure",
+      "l": "If the theory holds, surprises should shift feelings, activate reward areas, and do so more in people who enjoy the music.",
+      "k": "join",
+      "b": "Predictions explain where surprises come from. The reward system explains why a surprise could feel good or bad. The NAcc and its link to auditory cortex name the place where the two should meet.\n\nThis gives four hypotheses: surprises change felt emotion; surprises activate thinking, sensory and reward regions; NAcc surprise responses are stronger in high-pleasure listeners; and those listeners show tighter NAcc to auditory cortex coupling at surprises."
+     }
+    ]
+   },
+   {
+    "t": "Catching surprises inside real music",
+    "l": "The team marked surprises in long, natural pieces in advance, scanned people listening, then sorted listeners by how much they enjoyed each piece.",
+    "c": [
+     {
+      "t": "Three long, varied piano pieces",
+      "l": "Listeners heard full piano works by Glass, Mussorgsky and Ligeti instead of short lab-made sequences.",
+      "b": "The pieces were Philip Glass's 'The Hours' (light film music, about 7 minutes), Mussorgsky's 'Night on Bald Mountain' (Russian romantic music, about 11 minutes) and two parts of Ligeti's 'Musica Ricercata' (20th century art music).\n\nGlass and Ligeti are simple in pitch and harmony, so surprises should stand out clearly. Mussorgsky is complex but had earlier been rated highly surprising. Their length gave many surprising and unsurprising moments to compare within the same music. Forty healthy volunteers took part."
+     },
+     {
+      "t": "Musicians crowd-sourced the surprises",
+      "l": "Twenty trained musicians marked surprising moments, and a moment's surprise score was simply how many of them flagged it.",
+      "b": "The judges did not take part in the main experiment. They marked each surprise's onset and wrote which musical feature caused it. Events flagged by more judges counted as more surprising.\n\nIn Glass and Mussorgsky, a median split sorted surprises into **high** and **low** surprise. Ligeti had too few surprises for a split, so it had a single surprise level.",
+      "e": "If 19 of 20 musicians flag a sudden key change, it counts as a big surprise. If only 2 flag it, it is a small one."
+     },
+     {
+      "t": "Unsurprising beats as the fair control",
+      "l": "The comparison moments were starts of bars nobody flagged, so they were equally noticeable but not surprising.",
+      "b": "A surprise might light up the brain simply because it is a strong, attention-grabbing sound. Bar beginnings usually fall on strong beats or stressed notes, so they control for that kind of salience without involving surprise.",
+      "q": "We reasoned that such events would provide a fair control for salience, as they typically coincide with musical events such as strong beats or emphasized notes",
+      "p": "Methods"
+     },
+     {
+      "t": "Listen in the scanner, rate afterwards",
+      "l": "People simply listened during brain scanning, then heard the music again outside while moving sliders for pleasantness and arousal.",
+      "b": "Scanning used **fMRI**, which tracks blood flow as a stand-in for brain activity. Listeners lay still with eyes closed and just experienced the music.\n\nRatings came in a separate session, because labelling your feelings while listening can change the brain's response. **Valence** means how pleasant a moment feels, **arousal** means how stirred up or energized. The team measured second-by-second rises and drops in each, one to four seconds after every marked event."
+     },
+     {
+      "t": "Listeners split by how pleasant they found it",
+      "l": "A clustering method sorted people into high-pleasure and low-pleasure groups for each piece, based on their pleasantness ratings.",
+      "b": "The method, called K-means clustering, finds natural groupings in data. Pleasantness ratings split listeners cleanly. Arousal ratings did not, and both groups felt similarly aroused.\n\nThe groups matched on age, gender and musical training. Liking and other emotions differed as expected. The low-pleasure group knew Mussorgsky slightly better, so that analysis was rerun with familiarity factored out, and the result held."
+     },
+     {
+      "t": "Same music, different pleasure, measurable surprise",
+      "l": "Because everyone heard identical surprises but enjoyed them differently, the design could test whether enjoyment shapes the brain's surprise response.",
+      "k": "join",
+      "b": "Natural pieces supply real surprises. The musicians' votes fix their timing and size in advance. Bar-start controls rule out mere loudness or emphasis. Separate rating avoids disturbing the scan. And the pleasure split uses the natural fact that people differ in how rewarding the same music feels, which lets surprise responses be compared across listeners."
+     }
+    ]
+   },
+   {
+    "t": "Surprises jolt how listeners feel",
+    "l": "At surprising moments, people felt more stirred up, and their pleasure moved up or down more than at ordinary moments.",
+    "c": [
+     {
+      "t": "Arousal rises at every surprise",
+      "l": "In all three pieces, surprises brought a quick jump in felt energy, strongest for the biggest surprises.",
+      "b": "This fits earlier work with both artificial and real music. An unexpected event signals that something important may be happening, which redirects attention and bodily resources. That shift goes along with higher arousal. Drops in arousal showed no link to surprise."
+     },
+     {
+      "t": "Pleasure swings both ways",
+      "l": "Surprises raised pleasantness in all three pieces, and in Mussorgsky and Ligeti they also brought sharper drops.",
+      "b": "Past studies disagreed: some linked surprises to pleasurable chills, others to reduced pleasantness, probably because they used very different music. Here both happened. The big surprises drove most of the rises, and in Mussorgsky the big surprises also drove more drops than small or absent surprises."
+     },
+     {
+      "t": "Surprise grabs attention and carries feeling",
+      "l": "A surprise is both an alarm that wakes you up and a moment that is judged good or bad.",
+      "k": "join",
+      "b": "Rising arousal shows surprises are salient alerts. Swings in pleasure, in either direction, show they carry hedonic weight, meaning they matter for pleasure. That value may come from judging whether the outcome beat expectations, and from how well the surprise fits with what came before.",
+      "q": "This finding is congruent with the idea that unexpected events per se are infused with hedonic value.",
+      "p": "Discussion"
+     }
+    ]
+   },
+   {
+    "t": "A shared brain network handles surprises",
+    "l": "Across all three very different pieces, surprises activated hearing, attention and reward areas more than ordinary moments did.",
+    "c": [
+     {
+      "t": "Auditory cortex checks sound against templates",
+      "l": "Hearing areas on both sides compare incoming sound with stored patterns, which is how they notice when music breaks the pattern.",
+      "b": "The superior temporal gyrus holds the main and secondary auditory cortices. They act as a working memory for sound, matching what arrives against what has been heard, which supports building expectations while listening. Here they seem to track how likely each sound was."
+     },
+     {
+      "t": "Anterior insula flags what matters",
+      "l": "The right anterior insula spots important events and points attention toward them.",
+      "b": "The insula is a fold of cortex tucked inside the brain. Its front part detects salient stimuli and helps switch other networks toward them. The part activated here is also involved in noticing errors, reward, musical memory and judgments of beauty, all of which fit the prediction view of music."
+     },
+     {
+      "t": "Ventral striatum gives surprises a value",
+      "l": "Parts of the ventral striatum react to unexpected events and tag them as good or bad.",
+      "b": "The active parts were the ventral putamen and ventromedial caudate, both deep reward-related structures. They help trigger a reorienting reaction to surprises and assign positive or negative value. Earlier studies found dopamine release in these regions during pleasurable music."
+     },
+     {
+      "t": "Detect, attend, then evaluate",
+      "l": "The three areas may work as a sequence: notice the improbable sound, turn attention to it, and judge what it means for reward.",
+      "k": "join",
+      "b": "Auditory cortex supplies the mismatch, the insula directs mental and emotional resources toward it, and the ventral striatum ties it to motivation, which may produce the felt shifts in arousal and pleasure. The authors say more work is needed to pull these steps apart from overall pleasure.",
+      "q": "surprises constitute auditory 'alerting signals' with inherent salience",
+      "p": "Conclusions"
+     }
+    ]
+   },
+   {
+    "t": "The reward response depends on the listener",
+    "l": "Everyone's hearing areas reacted to surprises alike, but the reward hub reacted strongly only in people who found the piece pleasant.",
+    "c": [
+     {
+      "t": "High-pleasure listeners' accumbens fires at surprises",
+      "l": "In people who enjoyed the music, the nucleus accumbens responded more to surprises than to ordinary moments, while in others it did not.",
+      "b": "The NAcc was examined as a small sphere around coordinates taken from a large review of music and emotion.\n\nFor high-pleasure listeners, big surprises beat both small surprises and controls in Glass, and surprises beat controls in Ligeti. Mussorgsky showed the same trend, just short of the strict statistical bar. Low-pleasure listeners showed no reliable difference between surprise levels in any piece. The interaction between group and surprise was significant in Glass and Mussorgsky but not Ligeti."
+     },
+     {
+      "t": "Pleasure gap shows up mainly at surprises",
+      "l": "Comparing the two groups directly, the high-pleasure group's accumbens responded more to big surprises, but not to ordinary moments.",
+      "b": "The group difference for big surprises was strong in Mussorgsky and appeared in Ligeti at a looser threshold. Glass showed no direct group difference. Crucially, the groups never differed at unsurprising control moments, so the gap is tied to surprise, not to generally higher reward activity. This hypothesis was only partly supported."
+     },
+     {
+      "t": "Hearing areas respond the same in both groups",
+      "l": "In the auditory cortex, surprises produced similar activity whether listeners enjoyed the music or not.",
+      "b": "The same group-by-surprise test run in the right superior temporal gyrus found nothing in any piece. So the pleasure groups heard and processed the surprises alike, and the difference lies in reward, not perception.",
+      "q": "This suggests that the groups did not differ in terms of perceptual processing",
+      "p": "Discussion"
+     },
+     {
+      "t": "Reward and hearing areas sync at surprises",
+      "l": "In the most pleasant piece, high-pleasure listeners showed tighter coupling between accumbens and auditory cortex at surprises.",
+      "b": "This used a **psychophysiological interaction** analysis, which asks whether two regions become more in step during a particular kind of moment. For Glass, the piece rated most pleasant, the surprise-specific coupling was clearly larger in the high-pleasure group. Mussorgsky and Ligeti showed no significant difference.\n\nWhole-brain maps suggested the group difference was fairly specific to auditory cortex. An exploratory look also found stronger surprise-related coupling with the ventromedial prefrontal cortex, a region that weighs value."
+     },
+     {
+      "t": "Everyone perceives surprise, enjoyers reward it",
+      "l": "The sensory registering of a surprise is shared, but whether it becomes rewarding depends on whether that person is enjoying the music.",
+      "k": "join",
+      "b": "The accumbens tracks surprise only in high-pleasure listeners, the group gap appears at surprises and not elsewhere, auditory cortex shows no gap at all, and reward-hearing coupling rises in enjoyers. Together these put individual pleasure in the motivational processing of surprises, not in hearing them."
+     }
+    ]
+   },
+   {
+    "t": "The evidence has clear limits",
+    "l": "The authors flag four reasons to treat the findings with care.",
+    "c": [
+     {
+      "t": "Only a few Western art pieces",
+      "l": "Three piano works from 19th and 20th century Western art music may not represent other genres or cultures.",
+      "b": "The links found here need testing with other kinds of music before they can be called general."
+     },
+     {
+      "t": "Musicians judged surprise, not the listeners",
+      "l": "Surprise was marked by trained musicians, while the scanned listeners never reported what surprised them.",
+      "b": "So it is unclear how well the marked events matched each listener's own sense of surprise, or how personal differences in surprise shaped brain activity. Future work could collect listeners' own surprise ratings or use computer models of musical structure.",
+      "q": "it remains unclear whether such subjective level of surprise actually corresponded with the surprising degree of the experimental events",
+      "p": "Limitations"
+     },
+     {
+      "t": "Ratings came on a second hearing",
+      "l": "Feelings were rated while hearing each piece again, when surprises were a bit less surprising.",
+      "b": "Familiarity from the first hearing may have softened the measured emotional reactions, though probably only slightly."
+     },
+     {
+      "t": "Pleasure groups were not random",
+      "l": "People sorted themselves into groups by their own ratings, so some unmeasured difference could explain the results.",
+      "b": "The groups matched on age, gender and musical training, but non-random grouping always leaves room for hidden differences."
+     },
+     {
+      "t": "A promising link, not yet a general law",
+      "l": "The findings support the surprise-to-pleasure link, but need more genres, listener-reported surprise and stronger designs to generalize.",
+      "k": "join",
+      "b": "Narrow music limits reach, outside judges blur what counts as surprise, repeated listening dulls ratings, and self-sorted groups weaken causal claims. Each limit points to a concrete next study rather than undoing the main pattern."
+     }
+    ]
+   },
+   {
+    "t": "Surprise is where music gains its value",
+    "l": "Moments that break expectation are the points where the brain attaches personal pleasure to music.",
+    "k": "join",
+    "b": "The theory predicted a chain from surprise to reward. The method made it testable in real music. Felt emotion showed surprises matter, the shared network showed everyone registers them, and the listener-dependent reward response showed where pleasure enters. The limits keep the claim modest. Put together, the study backs the idea that surprises are where hedonic value gets attached to music.",
+    "c": [
+     {
+      "t": "Sensory and reward errors take separate paths",
+      "l": "A surprise sends one error signal to hearing areas and another, about value, to the deep reward system.",
+      "b": "Cortex and deeper structures seem to split the work: perceiving music in the cortex, feeling it in subcortical regions. This matches predictive coding models in which a novel stimulus produces both a sensory prediction error and a motivational one, each with its own job. The study's pattern, same auditory response but different reward response, fits that split."
+     },
+     {
+      "t": "Learned expectations, not memories, drive reward",
+      "l": "Because the music was fairly unfamiliar, the reward responses point to surprises in the music's structure rather than to personal memories.",
+      "b": "Some earlier studies let people pick their own favourite music, so reward activity might have come from anticipating a loved passage or from autobiographical memories. Here the music was relatively unfamiliar and the reward response was tied to specific structural surprises.\n\nThat supports the role of *implicit expectations*: unconscious rules absorbed through statistical learning, from a lifetime of exposure to a musical culture or from patterns within a piece."
+     },
+     {
+      "t": "Surprises mark moments of reward-hearing coupling",
+      "l": "The tie between accumbens and auditory cortex at surprises seems to be where new sounds pick up reward value.",
+      "b": "Other work found this connection strengthens when people value new music and weakens in people with **specific musical anhedonia**, who enjoy other rewards but not music. Finding it boosted at surprises in enjoyers suggests surprises are the precise moments where this connection does its work.",
+      "q": "Together, these findings suggest that surprises are points in which focal differences that emerge in NAcc–STG connectivity are important correlates of the hedonic reaction to music.",
+      "p": "Discussion"
+     },
+     {
+      "t": "Music pleases through its own twists",
+      "l": "Pleasure can come from the music's internal structure breaking learned rules, judged as rewarding by a listener who is enjoying it.",
+      "k": "join",
+      "b": "Separate sensory and reward routes explain why all listeners notice a surprise while only some value it. Learned expectations explain where the surprise comes from, without needing personal memories. Reward-hearing coupling at surprises shows the moment value is attached. The answer to how mere sound can please: by setting up expectations and then bending them, inside a listener whose reward system is engaged."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Social Cognitive and Affective Neuroscience",
+ "sub": "Music"
+}

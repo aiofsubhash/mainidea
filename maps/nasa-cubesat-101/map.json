@@ -1,0 +1,449 @@
+{
+ "slug": "nasa-cubesat-101",
+ "title": "CubeSat 101: Basic Concepts and Processes for First-Time CubeSat Developers",
+ "author": "NASA CubeSat Launch Initiative (written by Cal Poly's PolySat program)",
+ "year": "2017",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "NASA CubeSat Launch Initiative guide, revision dated October 2017 (printed page numbers, which equal the PDF index minus 8)",
+  "url": "https://www.nasa.gov/wp-content/uploads/2017/03/nasa_csli_cubesat_101_508.pdf",
+  "license": "public domain US gov"
+ },
+ "tree": {
+  "t": "Standard boxes open space to newcomers who earn trust",
+  "l": "A CubeSat lets a school or small team reach orbit cheaply, but only if the team follows shared standards and proves, step by step, that its satellite is safe, legal and on time.",
+  "b": "The guide walks a first-time team from idea to orbit. Its message is two-sided. On one side, a tiny standardized satellite has made space affordable for universities, high schools and even primary schools.\n\nOn the other side, that cheap ride exists only because the CubeSat travels as a guest on someone else's rocket, under rules written by the rocket owner, safety officials and federal regulators. Almost every chapter is about one thing: producing the evidence that lets all of those people say yes.",
+  "q": "This lowered barrier to entry has greatly increased access to space, leading to an exponential growth in the popularity of CubeSats since their inception.",
+  "p": 2,
+  "c": [
+   {
+    "t": "From a university project to a NASA program",
+    "k": "context",
+    "l": "CubeSats began in 1999 as a way to give university scientists affordable access to space, and NASA now offers free rides to qualifying teams.",
+    "b": "Jordi Puig-Suari of Cal Poly and Bob Twiggs of Stanford's Space Systems Development Laboratory created the standard. Since then, government agencies, companies and schools of every level have built CubeSats.\n\nNASA's CubeSat Launch Initiative (CSLI) pays for the launch in exchange for a report on what the CubeSat found. Cal Poly wrote this guide for CSLI, aimed at first-timers, especially at educational institutions.",
+    "q": "Thanks to CubeSats, many major universities now have a space program.",
+    "p": 1
+   },
+   {
+    "t": "Standardization makes space cheap",
+    "l": "Every CubeSat follows the same size and shape rules, so parts, carriers and launches can be shared and mass-produced.",
+    "q": "The very specific standards for CubeSats help reduce costs.",
+    "p": 4,
+    "c": [
+     {
+      "t": "The 1U cube is the unit of everything",
+      "l": "A CubeSat is built from 10 cm cubes of about 1 to 1.33 kg each, combined into sizes like 3U, 6U and 12U.",
+      "b": "Any satellite under 300 kg counts as a small satellite, but a CubeSat must also meet strict limits on shape, size and weight. Those limits let companies sell off-the-shelf parts that fit everyone's satellite.\n\nThe 6U arrived in 2014. It is basically two 3Us side by side.",
+      "e": "A 3U CubeSat measures 10 by 10 by 34 cm, roughly the size of a loaf of bread."
+     },
+     {
+      "t": "The dispenser is a safe box with a door",
+      "l": "A dispenser bolts to the rocket, protects the CubeSats during launch, and opens on command to push them into orbit.",
+      "b": "The first one was Cal Poly's P-POD. It holds any mix adding up to 3U, for example three 1Us or one 3U. When the rocket sends an electrical signal, the door opens and a spring ejects the satellites.\n\nToday several companies sell 3U and 6U dispensers built on the same idea. Whoever pays for the launch usually picks the dispenser, but the guide urges teams to study the options before designing."
+     },
+     {
+      "t": "Satellites hitch rides on spare capacity",
+      "l": "CubeSats ride along on rockets going to the right orbit anyway, or get carried to the space station and released from there.",
+      "b": "Any rocket can carry CubeSats if it has extra performance to spare, is headed to the orbit you need, and can have dispensers fitted.\n\nCubeSats can also go up as cargo on a space station resupply flight and be deployed by astronauts. In 2014 a cosmonaut even released the Peruvian Chasqui 1 by tossing it by hand during a spacewalk, though that is extremely rare."
+     },
+     {
+      "t": "Cheap missions can afford to take risks",
+      "l": "Low cost lets CubeSats try risky science and new technology that an expensive mission could never gamble on.",
+      "b": "About half of CSLI missions do science, most often space weather and Earth science. About two thirds test or demonstrate technology such as communications, propulsion, navigation and radiation tolerance. Some do both.\n\nThis makes CubeSats useful as test drives. A lab building a $100 million satellite can first fly a new component on a CubeSat to lower the risk to its big mission.",
+      "q": "The low cost of development for a CubeSat allows for conducting higher risk activities that would not be possible on large-scale NASA missions.",
+      "p": 3
+     },
+     {
+      "t": "A cheap, standard ride for small ideas",
+      "k": "join",
+      "l": "A fixed size, a common carrier and a spare seat on someone else's rocket together turn space from a national project into a school project.",
+      "b": "- The 1U standard makes parts and carriers interchangeable.\n- The dispenser lets any rocket take CubeSats with little fuss.\n- Ridesharing removes the cost of a rocket of your own.\n- The resulting low price makes bold experiments acceptable."
+     }
+    ]
+   },
+   {
+    "t": "You are a passenger on someone else's rocket",
+    "l": "A CubeSat is a secondary payload, so it must add no risk to the main mission and must fit around its schedule.",
+    "c": [
+     {
+      "t": "Add no risk to the primary payload",
+      "l": "The rules exist so the small satellite can never endanger the rocket or the expensive main satellite it rides with.",
+      "b": "The CubeSat Design Specification bans pyrotechnics and discourages anything else that might worry a launch provider. A propulsion system, for example, can make the provider or the main payload nervous, and some providers simply refuse such CubeSats. NASA may still select you, but finding a willing rocket can take longer.",
+      "q": "to ensure that the CubeSats and dispensers will contribute no added risk to the primary payload.",
+      "p": 40
+     },
+     {
+      "t": "The rocket will not wait for you",
+      "l": "Only the main mission can move the launch date, and a CubeSat that is late simply gets left behind.",
+      "b": "Rockets usually want the finished CubeSat 4 weeks to 6 months before launch. The loaded dispenser goes onto the rocket 2 weeks to 4 months ahead. Launch dates still slip on the main mission's account, and same-day cancellations for weather are common.",
+      "q": "If your CubeSat is not delivered in time, the LV will definitely leave without your CubeSat onboard.",
+      "p": 28
+     },
+     {
+      "t": "Flexibility is what gets you a seat",
+      "l": "The fewer demands you make about orbit and launch date, the sooner NASA can match you with a rocket.",
+      "b": "Being selected does not mean being launched soon. NASA has to find a rocket going where your mission needs to go. A team that insists on one exact orbit or date may wait years. A team that can accept many orbits gets the first match."
+     },
+     {
+      "t": "Every launch model gives you the same job",
+      "l": "Whether the ride is NASA's, military, commercial or from the space station, your team does the same three things.",
+      "b": "The guide lists five mission models: rockets bought by NASA, Defense Department rideshares (ORS), National Reconnaissance Office rideshares, commercial launches booked through a broker, and deployment from the space station through NanoRacks.\n\nThe organization charts differ, but the team always attends regular check-in calls with a mission integrator, submits the required documents, and passes a readiness review or equivalent check. For CSLI CubeSats, NASA writes the orbital debris report in every model."
+     },
+     {
+      "t": "Be the easiest passenger to carry",
+      "k": "join",
+      "l": "A CubeSat that is harmless, punctual and undemanding is the one that actually gets launched.",
+      "b": "Adding no risk keeps the rocket owner willing. Delivering on time keeps you on board. Staying flexible gets you matched sooner. Because every mission model asks the same things, these habits carry from one ride to the next."
+     }
+    ]
+   },
+   {
+    "t": "Earn the seat before you build",
+    "l": "To get a free NASA ride, a team must show that its mission serves NASA, is fully funded, and can really be finished.",
+    "c": [
+     {
+      "t": "NASA pays the ride, you pay the rest",
+      "l": "CSLI covers the launch, up to about $300,000, but building, testing, the ground station and travel are all on the team.",
+      "c": [
+       {
+        "t": "Count every cost, then add reserve",
+        "l": "A real budget covers materials, labor, environmental testing and travel, plus at least 10% for surprises.",
+        "b": "There is no standard price tag. Cost depends mostly on how complex the mission is, how experienced the team is, how long the project runs, and whether special hardware is needed.\n\nStart by pricing components from online suppliers. Then add the ground station, vibration and vacuum testing, and travel, which teams often forget. At least one team member has to travel to a review and to hand over the satellite."
+       },
+       {
+        "t": "Money comes from sponsors with a job to do",
+        "l": "Most funding comes from organizations that need a mission done which a CubeSat happens to fit.",
+        "b": "Groups like the National Science Foundation and NASA's Earth Science Technology Office post calls for proposals each year. Universities may fund a project as a point of pride, and every U.S. state has a NASA Space Grant Consortium.\n\nCrowdfunding works sometimes: LightSail-2 raised over $1.24 million, and KickSat had over 300 backers. But a popular crowdfunding idea is not necessarily a good CSLI idea. Agencies also pay teams to fly technology demonstrations, which suits new teams with few resources."
+       },
+       {
+        "t": "Never accept a launch you can't meet",
+        "l": "Running out of money after selection wastes NASA's spending, can bump other CubeSats, and may force you to repay launch costs.",
+        "b": "Once you are assigned to a launch, NASA starts spending on your behalf. If you can't finish, that spending may not transfer to a replacement, and other CubeSats on the same launch could lose their seats. The agreement you sign with NASA (a CRADA) requires you to reimburse integration and launch costs if you don't deliver on time.",
+        "q": "Therefore, do not accept a launch opportunity until you are confident you can deliver your CubeSat on time.",
+        "p": 12
+       },
+       {
+        "t": "A budget that reaches the finish line",
+        "k": "join",
+        "l": "Funding counts only when it covers every cost to delivery, which is why selectors treat it as proof you will finish.",
+        "b": "Counting costs honestly shows how much you need. Sponsors supply it. The penalty for falling short explains why the proposal must show the money is already secured."
+       }
+      ]
+     },
+     {
+      "t": "Serve a goal in NASA's plan",
+      "l": "The mission must clearly support at least one goal in the NASA Strategic Plan, and the closer the fit, the better its chances.",
+      "b": "CSLI asks for proposals each August, due in November. Teams pick focus areas: science, technology or education. Picking more than one means each is judged on its own, so a strong science plan with a weak education plan can score badly. The guide advises choosing conservatively."
+     },
+     {
+      "t": "Outsiders judge merit and feasibility",
+      "l": "Before proposing, the team gathers independent reviewers to judge whether the mission is worth flying and whether the team can deliver it.",
+      "b": "The **merit review** asks whether the science, technology or education is good, and why it needs a flight. The **feasibility review** asks whether the plan is technically sound and whether the team can finish on time and on budget.\n\nReviewers must come from outside the team. CSLI also wants to see how the team fixed the problems the reviewers raised.",
+      "q": "Keep in mind that you are not just trying to check a box; you want honest, valuable, and useful feedback",
+      "p": 14
+     },
+     {
+      "t": "Follow the call to the letter",
+      "l": "A proposal missing anything the announcement asks for is dropped for that year and has to wait for the next round.",
+      "b": "After selection, NASA and the team sign a legal agreement covering liability, risk and data sharing. The guide strongly advises having a legal expert, usually the university's legal department, review it."
+     },
+     {
+      "t": "Selection is a ranked queue",
+      "l": "CSLI ranks the qualifying proposals, then NASA fits them onto suitable launches in order of priority.",
+      "b": "The ranked list comes out 12 to 16 weeks after the deadline. Ranking high gives you first claim on the first launch that matches your needs. Once matched, the CubeSat gets an ELaNa (Educational Launch of Nanosatellites) mission number. Waiting for a match can take from 1 to 36 months."
+     },
+     {
+      "t": "Prove you will finish before anyone spends on you",
+      "k": "join",
+      "l": "Selection rewards teams that show, before building, that their mission matters and that they have the money and skill to complete it.",
+      "b": "Secured funding, fit with NASA's goals, outside reviews and a complete proposal all answer the same question NASA has before it spends launch money: will this team actually deliver something worthwhile? The ranked queue then turns that confidence into a launch slot."
+     }
+    ]
+   },
+   {
+    "t": "One rulebook, many authorities",
+    "l": "A CubeSat's rules come from the rocket, the dispenser, launch-site safety and federal law, plus separate licenses to transmit and to take pictures.",
+    "c": [
+     {
+      "t": "Design to public guides until your rules arrive",
+      "l": "Your exact rules come only after you are assigned a launch, so early design starts from public documents.",
+      "b": "The **CubeSat Design Specification** (CDS) defines a standard CubeSat but is not the official requirement set. NASA's **LSP-REQ-317.01** sets rules for CubeSats on NASA-bought rockets. Each dispenser maker publishes its own specs. Knowing them all early makes it easier to adapt once the real rules arrive."
+     },
+     {
+      "t": "The ICD is the official rulebook",
+      "l": "After you are assigned a launch, an Interface Control Document collects every requirement your CubeSat must provably meet.",
+      "b": "There are usually two: one between the CubeSat and the dispenser, and one between the dispenser and the rocket. The CubeSat one pulls in the rocket's needs, the CDS, safety rules and anything else that applies. It also sets the exact vibration, shock, vacuum and acoustic levels your satellite must be tested to. Miss any requirement and you may not fly.",
+      "q": "This ICD is, essentially, the official rulebook for your CubeSat.",
+      "p": 19
+     },
+     {
+      "t": "The mission integrator is your guide",
+      "l": "An integrator coordinates schedules, paperwork and checks between your team and the launch provider, and helps first-timers through.",
+      "b": "Coordination starts about 18 months before launch with a kickoff phone call. The integrator gives you a delivery schedule and document templates, writes the ICD, holds regular status calls, and checks that each requirement is met on time. In the industry, mission integration and mission coordination mean the same thing."
+     },
+     {
+      "t": "Range safety protects people on the ground",
+      "l": "Anything launched from a U.S. site must meet rules that protect people and property on the land, sea and air around it.",
+      "b": "Federal sites in Florida and California follow Air Force safety manuals, and Wallops in Virginia has its own. Most of these rules end up inside the ICD. Federal law also covers radio use, orbital debris, reentry risk and Earth observation."
+     },
+     {
+      "t": "Licenses to talk and to look",
+      "l": "Nearly every CubeSat needs a radio license, and any CubeSat that carries a camera may need a separate remote sensing license.",
+      "c": [
+       {
+        "t": "Who operates decides the radio license",
+        "l": "The type of radio license depends on who runs the satellite and for what purpose.",
+        "b": "- **Amateur**: for radio hobbyists only. Very few CubeSats qualify, because any government grant or company involvement disqualifies you. Transmissions must be open and unencrypted.\n- **Experimental**: the usual license for university and CSLI CubeSats. The satellite must not interfere with other systems and must be able to stop transmitting on demand. Missions under six months use a short temporary form.\n- **Commercial**: for business operations, not covered by the guide.\n- **Government**: satellites run by federal agencies go through the NTIA, not the FCC.\n\nThe FCC needs at least 90 days to issue a license."
+       },
+       {
+        "t": "Volunteers assign amateur frequencies",
+        "l": "Satellites using amateur radio bands must get a frequency from the IARU, a volunteer group that meets only now and then.",
+        "b": "The International Amateur Radio Union keeps track of which amateur frequencies are free so transmissions don't clash. Because its reviews are periodic, a rejected application can cost months. The guide says to apply right after being assigned a launch, ideally with someone experienced checking the request first. The FCC wants the IARU's letter before it processes your license."
+       },
+       {
+        "t": "Any camera may need NOAA's approval",
+        "l": "A non-government CubeSat with any imager must ask NOAA, which alone decides whether a remote sensing license is needed.",
+        "b": "The process starts with a one-page contact form. Imaging only Earth takes about 120 days. Imaging anything else, like other CubeSats, needs an extra waiver that adds time, and changing an application restarts it. The FCC won't finish your radio license until it sees NOAA's decision. After launch, the license brings audits and inspections of the ground station.",
+        "q": "Operators and owners should always assume a license is needed.",
+        "p": 41
+       },
+       {
+        "t": "No license, no launch",
+        "l": "A license still missing when the CubeSat goes into its dispenser keeps it on the ground, so applications must be complete and filed early.",
+        "b": "The guide says to file within 30 days of being assigned a launch. On one early CSLI flight, a CubeSat was already on the rocket without its FCC license, and the integrator was preparing to disable its release mechanism. The license arrived just in time. Otherwise the team would have lost both the mission and the satellite.",
+        "q": "If your licenses are not finalized before your CubeSat is integrated into its dispenser, your CubeSat will not fly on that mission.",
+        "p": 52
+       },
+       {
+        "t": "Permission is part of the design",
+        "k": "join",
+        "l": "Radio and imaging rules shape the hardware itself, so licensing has to start alongside design, not after it.",
+        "b": "Who operates the satellite fixes the license type. Frequency coordination and NOAA's review are slow. Missing paperwork grounds the satellite. And a system built against the rules can't be fixed during licensing. So the information has to be gathered while designing.",
+        "q": "Early, but incomplete license submissions do not confer any benefits.",
+        "p": 50
+       }
+      ]
+     },
+     {
+      "t": "Many rules become one checklist",
+      "k": "join",
+      "l": "Every authority's demands end up as checkable items, so the team's job becomes proving each one.",
+      "b": "Public guides shape the early design. The ICD gathers rocket, dispenser and safety rules into one list. The integrator tracks progress against it. Licenses run alongside as separate permissions. What could feel like a maze of agencies turns into a finite list of things to show."
+     }
+    ]
+   },
+   {
+    "t": "Build it to survive and to be proven",
+    "l": "A CubeSat must survive a violent launch and the vacuum of space, and the team must produce evidence of that which others can check.",
+    "c": [
+     {
+      "t": "Design choices that prevent grief",
+      "l": "Simple, standard, proven choices avoid the mistakes that have cost earlier teams time and stress.",
+      "c": [
+       {
+        "t": "Stay inside the envelope",
+        "l": "The CubeSat must fit the standard dimensions exactly, or it won't go into the dispenser.",
+        "b": "Aim for the ideal dimension, not the edge of the allowed range, and leave the rest to manufacturing. Parts may stick out up to 6.5 mm. Some dispensers allow a bit more, but that is risky. Check dimensions often, at least before and after testing.",
+        "e": "Imagine shipping your satellite across the country and learning on delivery day that it is a fraction of a millimeter too wide to slide in."
+       },
+       {
+        "t": "Use parts that have flown",
+        "l": "Batteries, antennas and pointing systems that have flown before lower the risk and reassure the launch provider.",
+        "b": "The pointing system (ADCS, attitude determination and control) keeps the satellite facing the right way, for example its solar panels toward the Sun. For batteries, a UL listing shows they passed an industry safety test. An unlisted, homemade or modified battery means extra testing to prove it is safe."
+       },
+       {
+        "t": "Hold deployables down twice",
+        "l": "Folded antennas and solar panels are tied down with line that a heated resistor melts, and using two lines guards against early release.",
+        "b": "This method is called a burn wire. A fishing line holds the part, and at release time current runs through a resistor until the line melts. The weak point is that the line sometimes slips during vibration testing or launch, which launch providers hate. A second burn wire makes that much less likely."
+       },
+       {
+        "t": "Design for the repair you'll need",
+        "l": "Something almost always breaks in testing, so put important components near the outside where fixes won't force a retest.",
+        "b": "Taking panels off to reach the inside usually means repeating certain tests. If key parts are easy to reach from outside, a repair can be quick and may not need a retest."
+       },
+       {
+        "t": "Pick materials that burn up and stay clean",
+        "l": "Metals that melt easily burn up on reentry, and low-outgassing materials may spare you a vacuum bake.",
+        "b": "Aluminum and steel burn up when the satellite falls back. Tantalum, titanium or tungsten might survive and hit someone, which can force you to buy insurance.\n\n**Outgassing** is material slowly turning to vapor in a vacuum. The vapor can settle on sensitive parts, your own or the main payload's."
+       },
+       {
+        "t": "A boring design flies sooner",
+        "k": "join",
+        "l": "Standard sizes, proven parts, backup restraints, easy access and safe materials all cut the setbacks that delay a launch.",
+        "b": "Each tip comes from real mishaps. Together they make the satellite easier to build, test, repair and approve, which keeps it on the rocket."
+       }
+      ]
+     },
+     {
+      "t": "Build more than one satellite",
+      "l": "Building several units at once is cheaper than building a second one later, and each unit gets its own job.",
+      "b": "- An **engineering test unit** is a practice copy for fit checks and trial tests.\n- A **FlatSat** spreads all the electronics on a flat board, without the frame, for troubleshooting.\n- **Two flight units** let you fly the better one, since no two turn out identical.\n\nLaunches change and rockets sometimes fail, so a spare also protects the mission."
+     },
+     {
+      "t": "Test like you fly",
+      "l": "Test parts small and early, adding pieces one at a time, because what works alone can fail once connected.",
+      "b": "This is **development testing**: the team's own testing, with no paperwork owed. Use development kits and breadboards (experimental test boards) before making circuit boards. Then test each board's functions before connecting it to others. Shake and heat subsystems on their own before assembling everything, which catches problems early.\n\nThermal vacuum cycling, which repeatedly heats and cools the satellite in a vacuum, is also usually voluntary. It shows whether solder joints and batteries will survive the temperature swings of orbit."
+     },
+     {
+      "t": "Verification tests freeze the satellite",
+      "l": "Formal tests prove the CubeSat meets the rulebook, and touching it afterward means doing them again.",
+      "c": [
+       {
+        "t": "A day in the life proves the timers",
+        "l": "A rehearsal of release from the dispenser shows the CubeSat stays silent and folded for as long as the rules require.",
+        "b": "Inside the dispenser, **separation switches** are pressed down and cut power. A **Remove Before Flight pin** does the same on the ground. Each of these is an **inhibit**, a physical break between power and anything hazardous. A timer doesn't count as one.\n\nThe test pulls the pin with the switches pressed, then releases the switches as if ejected and times the first transmission and the antenna release. It must use the final flight software, and no code may change afterward.",
+        "e": "A typical example: antennas unfold 30 minutes after release and the radio beacon starts at 45 minutes."
+       },
+       {
+        "t": "Shake it like the rocket will",
+        "l": "Vibration testing, and sometimes shock testing, shows the CubeSat survives the bumpy ride to orbit.",
+        "b": "The ICD sets how hard and how long to shake. Teams show the satellite is intact through inspection and by comparing its response before and after, and show it never powered on or transmitted. After this, no panels come off and no screws turn. Teams without their own equipment can rent a lab, sometimes sharing the setup with other CubeSats on the same launch."
+       },
+       {
+        "t": "Bake out what would contaminate",
+        "l": "Heating the CubeSat in a vacuum drives off gases on the ground, so they can't coat the main payload's sensitive parts during launch.",
+        "b": "Almost every mission requires this bakeout, at temperatures, vacuum levels and durations set by the ICD. The report needs temperature and vacuum logs and photos of where the sensors were placed.",
+        "q": "Cycle testing is completely different from bakeout testing and cannot be performed in place of your bakeout.",
+        "p": 63
+       },
+       {
+        "t": "Stop at any anomaly",
+        "l": "Damage, rattles, surprise transmissions or unexpected power-on must be reported to the integrator before testing continues.",
+        "b": "An anomaly is anything that could affect meeting the requirements or the schedule, including problems with the test equipment. Teams should also send test procedures for review first. A missing step found afterward can mean retesting the flight hardware."
+       },
+       {
+        "t": "Evidence you can't quietly undo",
+        "k": "join",
+        "l": "Because the tested satellite must be the one that flies, every result has to hold until launch.",
+        "b": "The software test locks the code. Shaking and baking lock the hardware. Reporting anomalies and getting procedures approved keep the evidence honest. That is why the order matters: software test first, then environmental tests, then hands off."
+       }
+      ]
+     },
+     {
+      "t": "Keep records that outlast the team",
+      "l": "Photos and notes at every step have saved missions and stop knowledge from walking out the door when students graduate.",
+      "b": "Teams are encouraged to photograph assembly at regular intervals and document successes and failures. Student teams lose seniors before projects end, and without records the next group keeps reinventing the wheel.",
+      "q": "One of the most common problems CubeSat teams have had is losing knowledge and expertise when team members move on and are replaced by new personnel.",
+      "p": 24
+     },
+     {
+      "t": "Paperwork that proves flight readiness",
+      "l": "A set of documents shows the integrator that the CubeSat is safe for the rocket, other payloads, people and orbit.",
+      "b": "The first documents are due about 10 months before delivery and the test reports come last. Design changes mean updating and resubmitting, so the integrator must hear about every change.",
+      "c": [
+       {
+        "t": "Leave no lasting debris",
+        "l": "An orbital debris report shows the CubeSat won't threaten other spacecraft, will fall from orbit in reasonable time, and won't survive reentry in dangerous pieces.",
+        "b": "For CSLI CubeSats, NASA writes this report from the team's mission description and list of every part's mass, shape and material. Other teams can use NASA's free Debris Assessment Software. Without an approved report there are no licenses and no flight.",
+        "q": "your CubeSat won't pose an unacceptable hazard to other orbiting spacecraft, will deorbit in a reasonable amount of time",
+        "p": 54
+       },
+       {
+        "t": "Show every hazard is blocked",
+        "l": "Electrical, battery, radio and safety reports show that power and transmissions stay off until release and that batteries are protected.",
+        "b": "- The **transmitter survey** describes the radio so the rocket provider can check it won't interfere.\n- The **battery report** gives the UL number, cell layout and protection circuits.\n- The **electrical report** diagrams the power system and its inhibits.\n- The **launch safety package** lists every hazard to the rocket, the dispenser, other CubeSats and the people handling it, and how each is controlled. It is due at least 45 days before arrival at the launch site."
+       },
+       {
+        "t": "No trapped air that could burst",
+        "l": "A venting analysis shows air inside the CubeSat can escape fast enough as the rocket climbs into vacuum.",
+        "b": "Outside pressure drops quickly during ascent. A sealed pocket of air could burst through the structure and endanger the rocket and other payloads. Simple diagrams and math show where air vents out, or else extra tests show the structure can take the pressure change."
+       },
+       {
+        "t": "Keep mass and balance inside the numbers",
+        "l": "The rocket provider builds its calculations on your mass estimates, so the finished CubeSat must land within the promised range.",
+        "b": "The report gives total mass, center of gravity and how mass is spread around each axis. Early estimates should carry large but reasonable margins, because designs change. A final mass out of range creates an unknown risk to the rocket and can get the CubeSat removed from the launch."
+       },
+       {
+        "t": "Sign it and stand behind it",
+        "l": "The project leader signs a letter promising full compliance, then the team presents its evidence in person at a readiness review.",
+        "b": "The compliance letter states the CubeSat meets the whole ICD and carries nothing forbidden, such as pressure vessels, propulsion or explosives. The Mission Readiness Review is a half-day presentation that can't be done by phone, so at least one person must travel. A draft goes to the integrator two weeks ahead so errors get caught."
+       },
+       {
+        "t": "Trust built from checkable evidence",
+        "k": "join",
+        "l": "Each document answers one specific fear a stranger might have, and together they let NASA approve the flight.",
+        "b": "Debris, hazards, air pressure and mass each map to a risk to orbit, people, the rocket or its calculations. The signed letter and the in-person review put the team's name behind all of it."
+       }
+      ]
+     },
+     {
+      "t": "Design, test and document as one argument",
+      "k": "join",
+      "l": "The design makes the satellite safe, the tests show it, and the records and paperwork let people who never saw it believe it.",
+      "b": "Good design choices make the tests easier to pass. Extra units let you experiment without risking the flight one. Development tests catch flaws early, and verification tests produce the formal evidence. Records keep that evidence intact, and the deliverables hand it to the people who decide."
+     }
+    ]
+   },
+   {
+    "t": "Let go, then find your satellite",
+    "l": "After delivery, the team gives up its CubeSat for good and must be ready to locate and talk to it from the ground.",
+    "c": [
+     {
+      "t": "Delivery day is goodbye",
+      "l": "The team helps load the CubeSat into its dispenser over two days, then never touches it again.",
+      "b": "On day one, the integrator measures the CubeSat, loads it and seals the dispenser. On day two, the whole package gets a final vibration test. Special needs, ground equipment and hazards such as lasers must be declared at the start of the mission.\n\nMounting the dispenser on the rocket is for essential staff only. Teams may watch the launch at their own expense, but should plan extra days for delays.",
+      "q": "After integration to the dispenser is complete, you won't have access to the CubeSat again.",
+      "p": 26
+     },
+     {
+      "t": "Build the ground station early",
+      "l": "A radio and antenna on the ground, tested long before launch, are the only way to find, command and hear the satellite.",
+      "b": "Most teams use off-the-shelf amateur radio gear, and local ham radio clubs are often keen to help. Practice by tracking existing satellites, such as active CubeSats near 437 MHz or NOAA weather satellites near 140 MHz. That experience shapes the satellite's software and commands.\n\nWhen something fails, troubleshoot step by step: antenna pointing, cables, radio tuning and signal levels.",
+      "q": "Launching with an inadequate ground station is a mission killer.",
+      "p": 22
+     },
+     {
+      "t": "Which new dot is yours?",
+      "l": "Right after launch, teams use orbit data and help from volunteers to work out which of the new objects is their satellite.",
+      "b": "The launch provider gives position and speed data. The military's Joint Space Operations Center turns these into **two-line elements** (TLEs), a standard format that tracking software uses to predict where a satellite is. Rough TLEs take days and improve over weeks. GPS receivers help sort satellites out.\n\nAmateur trackers worldwide gather in a CubeSat chat channel during launches, and many first contacts come from them.",
+      "q": "It's not uncommon for it to take several weeks to confidently identify all of the satellites from a launch.",
+      "p": 30
+     },
+     {
+      "t": "Readiness on the ground decides success in orbit",
+      "k": "join",
+      "l": "Once the satellite is out of reach, the team's only tools are the ground station and the practice it did beforehand.",
+      "b": "Handover ends all hands-on fixes. A tested ground station and tracking practice turn the first weeks, often the most exciting and hardest part of a mission that can last up to 20 years, into contact rather than silence."
+     }
+    ]
+   },
+   {
+    "t": "Start early, pad everything, ask for help",
+    "k": "join",
+    "l": "Across every phase, what gets a newcomer to orbit is starting early, building in margin, and leaning on people who have done it before.",
+    "b": "Cheap standard hardware makes the trip possible. Behaving as a good passenger keeps the seat. Proving the mission is worth it wins the seat. Meeting the rulebook, surviving the tests and documenting it all earns approval. A ready ground station makes the flight count. The same three habits run through all of it.",
+    "c": [
+     {
+      "t": "Start everything early",
+      "l": "Licenses, ground stations and design work all take longer than teams expect, so the guide pushes each one to the front.",
+      "b": "A CubeSat can be built in 9 months but usually takes 18 to 24, and launch can follow months or years later. The guide's timeline overlaps phases. Licensing, ground station work and document writing run alongside building, not after it."
+     },
+     {
+      "t": "Pad every estimate with margin",
+      "l": "Extra time, money and mass allowance absorb the setbacks every new team runs into.",
+      "b": "In engineering, **margin** means anything extra that gives peace of mind. The guide asks for it everywhere: at least 10% budget reserve, padded build schedules, generous early mass estimates, spare flight units and extra travel days for launch delays."
+     },
+     {
+      "t": "Ask the people who already did it",
+      "l": "CubeSat builders, ham radio operators and integrators openly share what they learned, so no team has to work alone.",
+      "b": "Most developers happily share their successes and failures online and at conferences. Teams can form partnerships to pool money and skills. Ham radio volunteers help build ground stations and find satellites after launch. Experienced hands can check license requests before they go in.",
+      "q": "A problem that may seem impossible to you might be old hat to someone who's been working in this field for a while.",
+      "p": 15
+     },
+     {
+      "t": "How a school puts a satellite in orbit",
+      "k": "join",
+      "l": "A team that is early, padded and well advised lets every approver along the chain say yes, and that is how a small team ends up with a satellite in space.",
+      "b": "Starting early leaves room for slow approvals. Margin absorbs the failures that testing always finds. The community supplies the experience a first-time team lacks. Together they turn a long chain of other people's permissions into a launch."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "NASA guide",
+ "sub": "Start here"
+}

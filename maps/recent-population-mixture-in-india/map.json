@@ -1,0 +1,258 @@
+{
+ "slug": "recent-population-mixture-in-india",
+ "title": "Genetic Evidence for Recent Population Mixture in India",
+ "author": "Priya Moorjani, Kumarasamy Thangaraj, Nick Patterson, Mark Lipson, Po-Ru Loh, Periyasamy Govindaraj, Bonnie Berger, David Reich and Lalji Singh",
+ "year": "2013",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "The American Journal of Human Genetics 93, 1 to 17 (2013). Page numbers are the printed journal pages, which match the PDF pages.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769933/",
+  "license": "free copy from the authors' lab"
+ },
+ "tree": {
+  "t": "India's peoples mixed, then sealed themselves off",
+  "l": "Most groups in India come from two very different ancestral peoples who mixed between about 1,900 and 4,200 years ago, and after that, marrying only inside your own group made mixing rare.",
+  "b": "The paper takes a known fact, that Indians are a blend of two old populations, and asks the missing question: **when** did the blending happen?\n\nBy reading a genetic clock in 73 groups, the authors date the mixing to a window a few thousand years ago, well after farming reached India. Then something changed. Groups that had once mixed freely, even remote tribes, stopped mixing, and many have stayed closed for thousands of years. The authors call this a *demographic transformation*: a shift in who had children with whom.",
+  "q": "India experienced a demographic transformation several thousand years ago, from a region in which major population mixture was common to one in which mixture even between closely related groups became rare",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "k": "context",
+    "l": "Earlier studies had already shown that Indians descend from two ancestral groups, but nobody knew when those groups met.",
+    "b": "Clues first came from Y chromosomes (passed father to son) and mitochondrial DNA (passed mother to child). A 2009 whole-genome study by several of the same authors confirmed the picture and named the two sources ANI and ASI.\n\nThis follow-up was a joint effort between Harvard and the Broad Institute in the US and the Centre for Cellular and Molecular Biology in Hyderabad. It gathered the largest sample of Indian genetic variation so far: 571 people from 73 ethnic and language groups, aiming to put a date on the mixture."
+   },
+   {
+    "t": "Two distant ancestries make up most Indians",
+    "l": "Nearly every Indian group is a blend of the same two very different ancestral peoples, just in different proportions.",
+    "c": [
+     {
+      "t": "ANI: kin to West Eurasians",
+      "l": "One ancestral group, the Ancestral North Indians, was related to people of Central Asia, the Middle East, the Caucasus and Europe.",
+      "b": "ANI stands for Ancestral North Indians. No pure ANI population survives, so they are studied through their relatives. Among living groups, people from the Caucasus, such as Georgians, share the most genetic history with them, so the authors use Georgians as their stand-in.",
+      "e": "Comparing a mixed family with distant cousins in another country can show which side of the family the cousins match."
+     },
+     {
+      "t": "ASI: kin to no one outside India",
+      "l": "The other ancestral group, the Ancestral South Indians, has no close relatives anywhere else in the world.",
+      "b": "ASI stands for Ancestral South Indians. Their nearest known relatives are the Onge of the Andaman Islands, and even that link is ancient and distant. The Onge have been a small population for tens of thousands of years, so their genes have drifted far from the original ASI. That makes them a poor stand-in, a problem the methods had to work around.",
+      "q": "Ancestral South Indians (ASI) not closely related to groups outside the subcontinent.",
+      "p": 1
+     },
+     {
+      "t": "Farming and language hint at two peoples",
+      "l": "Archaeology and the history of languages also point to two very different populations meeting in India.",
+      "b": "- **Farming:** the earliest farming in the region, at Mehrgarh in today's Pakistan about 8,000 to 9,000 years ago, used wheat and barley first grown in West Asia. Farming in the south began much later, about 4,600 years ago, and relied on native crops like mungbean, horsegram and local millets.\n- **Language:** Indo-European languages such as Sanskrit and Hindi, mostly spoken in the north, belong to the same family as most European languages. Dravidian languages such as Tamil and Telugu, mostly in the south, have no close relatives outside South Asia.\n- **Contact:** the Rig Veda, the oldest Hindu text, already contains Dravidian borrowed words, a sign the two language groups had long lived side by side."
+     },
+     {
+      "t": "Each group sits on a north-south slope",
+      "l": "Indian groups line up along a gradient, from mostly ASI to mostly ANI, and their place on it tracks caste and language.",
+      "b": "When the genomes are plotted against West Eurasians, almost all Indo-European and Dravidian speakers fall along one line, called the **Indian cline**. Position on the line reflects how much ANI ancestry a group carries.\n\nANI ancestry runs from about 17% in the Paniya to about 71% in the Pathan. Traditionally lower-caste, Dravidian-speaking and tribal groups tend to sit lower; traditionally upper-caste and Indo-European groups sit higher. Austro-Asiatic and Tibeto-Burman speakers fall off the line because they have other ancestries, so the study sets them aside and focuses on 45 groups on the cline."
+     },
+     {
+      "t": "One recipe in many proportions",
+      "k": "join",
+      "l": "Because nearly every group is a different mix of the same two ingredients, the key open question is when the mixing happened.",
+      "b": "The northern ancestry, the southern ancestry, the evidence from crops and words, and the cline all point the same way: two peoples met and blended. What none of them gives is a date, and a date is what turns a fact about genes into a fact about history."
+     }
+    ]
+   },
+   {
+    "t": "Mixing leaves a ticking clock in DNA",
+    "l": "When two populations mix, the pattern of their DNA in the children's descendants changes at a steady rate, so it can be read like a clock.",
+    "c": [
+     {
+      "t": "Mixing glues ancestry into long blocks",
+      "l": "Right after two groups mix, each child carries long unbroken stretches of chromosome from one ancestor or the other.",
+      "b": "If one ancestral group often had one version of a gene and the other group a different version, then after mixing, the versions sitting near each other on a chromosome tend to travel together. Geneticists call this *linkage disequilibrium*, or LD: a statistical link between nearby genetic markers. Mixing creates a special kind, **admixture LD**."
+     },
+     {
+      "t": "Each generation cuts the blocks shorter",
+      "l": "Every generation, the shuffling of chromosomes chops the ancestral blocks into smaller pieces, at a predictable pace.",
+      "b": "When parents pass on chromosomes, they swap segments between their two copies, a process called *recombination*. Each round breaks the long ancestral blocks into shorter ones. So the link between markers fades with distance along the chromosome, and it fades faster the more generations have passed.\n\nThe authors measure how the link drops off with distance and fit an exponential curve. The steepness of that curve gives the number of generations since mixing.",
+      "q": "The LD decays at a constant rate as recombination breaks down the contiguous chromosomal blocks",
+      "p": 5,
+      "e": "Like a deck that starts sorted by suit: each shuffle breaks up the runs a bit more, so how scrambled the deck is tells you roughly how many shuffles it has had."
+     },
+     {
+      "t": "No pure ancestors needed",
+      "l": "The methods work even though no unmixed ANI or ASI people are alive to compare against.",
+      "b": "To spot admixture LD you need to know which markers differ between the two ancestral groups. With no living ASI, the authors use two tools:\n\n- **rolloff** weights markers using a statistical summary (principal components) of many mixed Indian groups plus Europeans, which reveals which markers separate ANI from ASI.\n- **ALDER** needs only one outside reference group, using the mixed group itself as the second reference, and it also predicts how strong the signal should be.\n\nThey also adjusted rolloff so that groups with a history of very small founding populations, common in India, do not get biased dates."
+     },
+     {
+      "t": "A large, cleaned sample, checked by simulation",
+      "l": "The team filtered the data carefully and tested the methods on fake populations with known histories before trusting them.",
+      "b": "They removed duplicates, relatives, people whose ancestry did not match the rest of their group, and groups with extra ancestries. Dates were only estimated for groups with more than five people, since measuring LD needs enough samples.\n\nSimulations built to resemble Indian groups returned the right dates, and earlier work showed the approach stays accurate with imperfect stand-in ancestors, small errors in the genetic map, and founder events, for mixtures up to 500 generations old."
+     },
+     {
+      "t": "A clock that dates mixing, not ancestry",
+      "k": "join",
+      "l": "Together these tools turn the fading of ancestral blocks into a date in generations, then into years at 29 years per generation.",
+      "b": "The blocks created by mixing, the steady cutting of those blocks, the stand-in ancestors and the careful checks combine into a reliable clock. It measures when two ancestries came together in a person's family tree, not when anyone arrived anywhere."
+     }
+    ]
+   },
+   {
+    "t": "Mixing happened 1,900 to 4,200 years ago",
+    "l": "The clock places the main ANI and ASI mixing in nearly every group within a window of a few thousand years ago.",
+    "c": [
+     {
+      "t": "Dates span 64 to 144 generations",
+      "l": "Group by group, the mixing dates range from about 1,900 years ago to about 4,200 years ago.",
+      "b": "At 29 years per generation, the youngest date is the Dharkar, a nomadic group in Uttar Pradesh, at about 1,856 years. The oldest is the Vysya, a middle caste in Andhra Pradesh, at about 4,176 years. All of this is long after farming began in South Asia, some 8,000 to 9,000 years ago."
+     },
+     {
+      "t": "Even isolated tribes mixed",
+      "l": "Tribal groups one might expect to have stayed apart turn out to have mixed just as recently as everyone else.",
+      "q": "nearly all groups experienced major mixture in the last few thousand years, including tribal groups like the Bhil, Chamar, and Kallar",
+      "p": 5
+     },
+     {
+      "t": "Northern Indo-European speakers mixed later",
+      "l": "Groups speaking Indo-European languages in the north show younger mixing dates than Dravidian speakers in the south.",
+      "b": "On average, Indo-European speakers date to about 72 generations and Dravidian speakers to about 108. The gap of roughly 35 generations is far too large to be chance. So the history of mixing is tied to geography and to how languages spread.",
+      "q": "This shows that at least some of the history of population mixture in India is related to the spread of languages in the subcontinent.",
+      "p": 8
+     },
+     {
+      "t": "A second northern wave would explain it",
+      "l": "The younger northern dates may come from a later extra dose of West Eurasian-related ancestry on top of an earlier mix.",
+      "b": "If an original ANI and ASI mix reached all Indians, and later some northern groups received more gene flow from people with lots of West Eurasian ancestry, three things would follow: younger average dates, curves that do not fit a single clean decay, and more ANI ancestry in the north. All three are seen.\n\nThe idea makes a testable prediction: some northern genomes should hold long pure-ANI stretches mixed among older patchwork stretches. Testing it needs a method for reading ancestry at each point of the genome, which did not yet exist."
+     },
+     {
+      "t": "Mixing was recent and nearly universal",
+      "k": "join",
+      "l": "High caste and low, tribe and town, north and south, almost every group on the cline was shaped by mixing in the last few thousand years.",
+      "b": "The date range, the tribal results and the north-south difference add up to one picture: this was not a slow trickle in a few places but a major event that touched almost everyone, with some northern groups getting a second helping.",
+      "q": "The most remarkable aspect of the ANI-ASI mixture is how pervasive it was, in the sense that it has left its mark on nearly every group in India.",
+      "p": 9
+     }
+    ]
+   },
+   {
+    "t": "For some groups, all the mixing is that recent",
+    "l": "In at least some groups, the recent mixture accounts for all their ANI ancestry, with no hidden older layer.",
+    "c": [
+     {
+      "t": "A date might be an average",
+      "l": "If mixing happened in several waves, the clock gives a blend of their dates, and a very old wave would be almost invisible.",
+      "b": "The basic method assumes mixing happened all at once. If it was spread out, the date is an average. Worse, if groups were already mixed more than 10,000 years ago, the blocks from that event would now be too short to detect, and the measured date would only reflect the last round of mixing between already-mixed groups. The authors set out to rule this out."
+     },
+     {
+      "t": "Upper castes show layered histories",
+      "l": "Many traditionally middle- and upper-caste groups carry signs of more than one wave of ANI ancestry.",
+      "b": "For several groups, including the Kashmiri Pandit, Kshatriya, Sindhi and Pathan, a curve with two decay rates fits better than a single one, a hint of two pulses of mixing. The authors treat this test as suggestive, since noise can hide or mimic extra waves. Their other tests agree: tribal and traditionally lower-caste groups more often fit one simple mix, while higher castes show ANI ancestry from slightly different sources.",
+      "q": "Middle- and upper-caste groups tend to have evidence of more complex histories",
+      "p": 7
+     },
+     {
+      "t": "Testing for one shared pair of ancestors",
+      "l": "A statistical test finds sets of Indian groups whose ancestry all comes from exactly the same two source populations.",
+      "b": "The authors compare how allele frequencies (how common each gene version is) differ among Indian groups and among 38 non-Indian groups. If a set of Indian groups all draw on the same two ancestors in different amounts, these comparisons should all be proportional, a pattern called **rank 1**. They started with sets of three groups and kept adding groups until the pattern broke, which happened after six.\n\nOne surprise: the Onge fit as a sister of ASI for some sets but not others, suggesting ASI ancestry itself varied across India. That fits the finding that the closest matches to Andamanese maternal DNA are rare lineages found in India."
+     },
+     {
+      "t": "The signal's strength matches one wave",
+      "l": "In two clean sets of groups, the measured strength of the mixing signal equals what a single recent wave would produce.",
+      "b": "ALDER predicts how strong the admixture LD should be if all the ANI ancestry came from one recent event. If part came from an older wave, the observed signal would be weaker than predicted.\n\nThe test used an Indo-European set (Bhil, Jain, Lodi, Tharu) and a Dravidian set (Adi-Dravidar, Kuruchiyan, Madiga, Malai Kuravar, Narikkuravar). Observed and expected strengths matched. At most 0 to 19% of ANI ancestry in the Indo-European set, and 0 to 16% in the Dravidian set, could come from an older hidden wave."
+     },
+     {
+      "t": "Unmixed ANI and ASI still lived in India then",
+      "k": "join",
+      "l": "Since some groups got all their ANI ancestry so recently, separate unmixed ANI and ASI populations must have existed until a few thousand years ago.",
+      "b": "The worry about averages, the layered upper castes, the shared-ancestor test and the signal-strength test together narrow the story. For the simplest groups, there is no sign of earlier mixing, so the two ancestral peoples were still distinct within the last few thousand years. Today, by contrast, every group in mainland India is mixed.",
+      "q": "We have further shown that groups with unmixed ANI and ASI ancestry were plausibly living in India until this time.",
+      "p": 8
+     }
+    ]
+   },
+   {
+    "t": "A mixing date is not a migration date",
+    "l": "The study dates when the two peoples blended, which says little directly about when either arrived.",
+    "c": [
+     {
+      "t": "Mixing can only come after arriving",
+      "l": "Two groups must already be in the same place before they can mix, so a mixing date only sets the latest possible arrival.",
+      "b": "A genetic date for mixture is a floor: migration happened at that time or earlier, possibly much earlier. What the date does reliably mark is a period of major demographic change."
+     },
+     {
+      "t": "Three arrival stories stay open",
+      "l": "The West Eurasian-related ancestry could have come before farming, with farming, or with Indo-European languages.",
+      "b": "- **Before farming:** maternal DNA lineages shared with West Eurasians split 30,000 to 40,000 years ago.\n- **With farming:** West Asian farmers may have moved in from 8,000 to 9,000 years ago, as farmers did in Europe, possibly continuing into the Indus civilization.\n- **With Indo-European languages:** a migration 3,000 to 4,000 years ago. The difficulty is that India was already densely farmed, so the newcomers would have had to be extremely numerous to supply about half of all ancestry.\n\nThe stories are not mutually exclusive, and the mixing dates alone cannot choose among them."
+     },
+     {
+      "t": "No recent tie to West Eurasians found",
+      "l": "A search for West Eurasian groups closely related to the ANI found no shared ancestry within the last 12,500 years.",
+      "b": "So the recent mixing need not mean recent arrivals from outside. More sampling and better methods might still find such a link.",
+      "q": "this does not imply migration from West Eurasia into India during this time.",
+      "p": 9
+     },
+     {
+      "t": "Neighbors can stay apart for millennia",
+      "l": "ANI and ASI may have lived near each other in South Asia for a long time before mixing, as happened in Europe.",
+      "q": "Neolithic farmers originating in Western Asia migrated to Europe about 7,500 years BP but did not mix with local hunter gatherers until thousands of years later",
+      "p": 9,
+      "e": "Two villages in the same valley can trade for generations while marrying only their own, until something changes and they merge."
+     },
+     {
+      "t": "Ancient bones could settle it",
+      "l": "DNA from ancient skeletons could show directly where ANI and ASI lived before they mixed.",
+      "b": "Ancient DNA has already rewritten Europe's history. In India the obstacle is the climate, since heat and humidity destroy DNA.",
+      "q": "such studies need to overcome the challenge of a tropical environment not conducive to DNA preservation",
+      "p": 9
+     },
+     {
+      "t": "The dates mark change, not arrivals",
+      "k": "join",
+      "l": "What the genetic clock really pins down is a time when Indian society reorganized who married whom.",
+      "b": "Mixing only follows arrival, several arrival stories remain possible, no recent outside link shows up, and long coexistence without mixing is known elsewhere. So the firm result is about social history inside India: a window when separate peoples blended, after which blending stopped."
+     }
+    ]
+   },
+   {
+    "t": "From mixing freely to marrying within",
+    "k": "join",
+    "l": "India went from a place where very different peoples mixed widely to one where even close neighbors stopped having children together.",
+    "b": "This is where every part of the argument lands. The two ancestries, the DNA clock, the recent and near-universal dates, and the proof that some groups were unmixed until then all show a burst of mixing a few thousand years ago. What came after was **endogamy**: marrying only within one's own group. The genetic record of mixing is striking precisely because these same groups later closed themselves off so firmly.",
+    "c": [
+     {
+      "t": "Mixing came amid upheaval",
+      "l": "The mixing window lines up with a time of deep change across the subcontinent.",
+      "b": "Between about 1,900 and 4,200 years ago:\n\n- the cities of the Indus civilization declined and emptied,\n- population grew denser along the middle and lower Ganges,\n- burial customs shifted,\n- Indo-European languages and Vedic religion likely first appeared in the subcontinent."
+     },
+     {
+      "t": "The oldest texts know no caste",
+      "l": "The earliest parts of the Rig Veda never mention caste and suggest people moved between groups.",
+      "b": "The Rig Veda was composed in layers over time. Its older sections accept people with non-Indo-European names as kings, chieftains and poets, a sign that group lines were still open.",
+      "q": "The older parts do not mention the caste system at all, and in fact suggest that there was substantial social movement across groups",
+      "p": 9
+     },
+     {
+      "t": "Caste rules appear later in writing",
+      "l": "The four classes show up only in a late part of the Rig Veda, and bans on intermarriage only in texts centuries later.",
+      "b": "- The four-class system (*varna*: Brahmanas, Ksatriyas, Vaisyas, Sudras) appears only in book 10, a later appendix to the Rig Veda.\n- The system of endogamous groups tied to specific jobs and roles (*jati*) is not in the Rig Veda at all.\n- The law code of Manu, written centuries later, forbade marriage between castes."
+     },
+     {
+      "t": "Endogamy held for thousands of years",
+      "l": "Once groups closed, many stayed closed, with almost no genes coming in from neighbors for millennia.",
+      "b": "Genetic analysis suggests the Vysya of Andhra Pradesh have taken in almost no genes from neighboring groups for about 3,000 years. Mixing even between closely related groups became rare.",
+      "e": "A group that has married only within itself for 3,000 years is like a sealed jar: what was inside at the start is what you find today."
+     },
+     {
+      "t": "Caste walls rose on a mixed foundation",
+      "k": "join",
+      "l": "The genes and the ancient texts tell the same story: the groups that later sealed themselves off by caste were born from recent, widespread mixing.",
+      "b": "The timing of the upheaval, the caste-free early texts, the later caste laws and the long genetic isolation fit together. Mixing was common, then social rules hardened, then the genome froze the result in place. The texts confirm the genetic findings and give them a human setting.",
+      "q": "The shift from widespread mixture to strict endogamy that we document is mirrored in ancient Indian texts.",
+      "p": 9
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "American Journal of Human Genetics",
+ "sub": "Indian origins"
+}

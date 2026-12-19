@@ -1,0 +1,293 @@
+{
+ "slug": "first-one-hundred-cubesats",
+ "title": "The First One Hundred CubeSats: A Statistical Look",
+ "author": "Michael Swartwout",
+ "year": "2013",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Journal of Small Satellites (JoSS), Vol. 2, No. 2, 2013; page numbers are the printed journal pages 213 to 233",
+  "url": "https://jossonline.com/storage/2014/12/0202-The-First-One-Hundred-Cubesats.pdf",
+  "license": "open access"
+ },
+ "tree": {
+  "t": "The launch box, not the satellite, made CubeSats",
+  "l": "The data from the first hundred CubeSats shows that the real breakthrough was a standard container that lets tiny satellites ride cheaply on big rockets, and that what still holds them back, mostly at universities, is a fixable gap in testing.",
+  "b": "A **CubeSat** is a very small satellite built in 10 cm cube units. People argued about whether they were toys or a revolution, but nobody had counted what actually happened to them in orbit.\n\nSwartwout builds the first full database of these missions and reads it two ways. First, the thing that made the boom possible is the **P-POD**, the spring-loaded box that holds the satellites on the rocket. Second, CubeSats split into two groups: capable industry missions that mostly work, and student missions that fail almost half the time, usually because the whole spacecraft was never tested as one working system before launch.",
+  "q": "the P-POD launch container, not the CubeSat specification, is the true enabling technology for this class of mission.",
+  "p": 213,
+  "c": [
+   {
+    "t": "Strong opinions, almost no data",
+    "l": "By 2012 people either hyped or dismissed CubeSats, but no one had studied how the whole class actually performed.",
+    "k": "context",
+    "b": "The CubeSat standard was created in 1999 by Bob Twiggs and Jordi Puig-Suari, and the first ones flew in 2003. Ten years later industry professionals still often called them too small to matter, even as NASA became the main broker for their launches.\n\nThere were Wikipedia lists and surveys of small satellites, but no comprehensive study. Swartwout writes as someone who has been both a student project manager and a faculty advisor on satellite projects, so he knows the student side from the inside.",
+    "q": "While opinions are diverse, data is scarce.",
+    "p": 214
+   },
+   {
+    "t": "The container is the real invention",
+    "l": "The P-POD box separates the satellite from the rocket, so tiny spacecraft can fly without each one being a special engineering job for the launch team.",
+    "c": [
+     {
+      "t": "Cubes of 10 centimetres, three to a box",
+      "l": "One CubeSat unit, called 1U, is about a 10 cm cube, and a standard P-POD carries three units in total.",
+      "b": "The P-POD is roughly 13 by 16 by 40 cm and holds one to three small spacecraft totalling under 5 kg. So a launch might carry three 1U satellites, one 1U plus one 2U, or a single 3U. Much attention went to how small and standardized the satellites were, but Swartwout argues the box deserves the credit.",
+      "e": "Like shipping containers: what mattered was not the goods inside but that every port could handle the same box."
+     },
+     {
+      "t": "To the rocket, the box is a black box",
+      "l": "Because every P-POD looks the same to the rocket, the big pre-launch checks do not change no matter what satellites are inside.",
+      "b": "Launching anything normally means long analyses of how it shakes with the rocket, how it is wired, and how it separates. With a P-POD, those analyses are about the box, not its contents. That **decoupling** means the satellite team and the rocket team can each do their own development and testing with little back and forth, which cuts both cost and delay.",
+      "q": "Major pre-launch analyses such as coupled loads, electrical wiring, and separation sequences are the same, regardless of the characteristics of the CubeSats that will fly.",
+      "p": 215
+     },
+     {
+      "t": "One middleman for many builders",
+      "l": "Specialist integrators like Cal Poly, the Toronto lab SFL and ISIS deal with the rocket on behalf of all the CubeSat teams.",
+      "b": "Instead of dozens of small groups each negotiating with a launch provider, a single integrator gathers the satellites, checks them and talks to the rocket. This puts one more layer of separation between the satellite builders and the launch, which keeps costs and schedule slips down."
+     },
+     {
+      "t": "Define the class by its launcher",
+      "l": "The study counts any satellite that fits a standard small ejector as CubeSat-class, whatever its exact shape or mass.",
+      "b": "Besides the P-POD there are similar boxes from Japan's space agency (J-POD, S-POD), the Toronto lab (T-POD, X-POD), the US military (SSPL), NASA (NLAS) and the company ISIS. Their insides differ, so a P-POD CubeSat would not fit an SSPL, but the satellites are alike enough to study together. The tiny Opal picosats of 2000 are included as the direct ancestors of the standard.",
+      "q": "the critical feature of the CubeSat standard is the container, not the spacecraft.",
+      "p": 214
+     },
+     {
+      "t": "Simple box, fast spread across rockets",
+      "l": "Because one qualification covers almost any payload, the P-POD was approved for nearly every US rocket quickly, which opened the door to routine rides.",
+      "k": "join",
+      "b": "The standard size gives the satellites a shape to design to; the black-box treatment removes the rocket's need to care what is inside; the integrators remove the paperwork burden; and defining the class by its box shows that the interface is the common thread. Together these turned launch from a custom negotiation into a slot you could book.",
+      "q": "the speed with which P-PODs have been qualified for nearly every U.S. rocket can be traced back to the simplicity of the design",
+      "p": 224
+     }
+    ]
+   },
+   {
+    "t": "An honest scorecard for every mission",
+    "l": "Swartwout builds a database of all CubeSat-class missions and sets clear rules for what each one was for and whether it worked.",
+    "c": [
+     {
+      "t": "Only missions with a real launch slot",
+      "l": "The database draws on space websites, conference papers and project pages, and includes only missions with an official launch manifest.",
+      "b": "Sources include Gunter's Space Page, a radio amateur's operations log, the Encyclopedia Astronautica, and proceedings from small-satellite conferences and CubeSat workshops. Some values such as launch mass and how long a mission ran are approximations, and some judgments are the author's own."
+     },
+     {
+      "t": "Four kinds of mission",
+      "l": "Each mission is labelled as testing new technology, doing science, providing communications, or simply training students.",
+      "b": "- **T-class**: flight-tests a part that is new to the whole satellite industry.\n- **S-class**: produces science data, including Earth observation.\n- **C-class**: provides communications, often amateur radio.\n- **E-class**: none of the above; mainly trains students. If a mission claimed science but its instrument could not be tied to measurable goals, it was counted as E-class.",
+      "q": "Colloquially, E-class spacecraft are sometimes called BeepSats, indicating that they serve no on-orbit function other than beeping back telemetry.",
+      "p": 215
+     },
+     {
+      "t": "Sixty days or it failed",
+      "l": "A mission counts as failed if its team says so, if there is no evidence it met its goals, or if it ran for under 60 days.",
+      "b": "This rule applies even to training missions: a BeepSat must also work for 60 days to count as a success. The author admits it takes some nerve to judge other people's missions and invites debate on where the line belongs, but he insists a learning experience is not the same as a working satellite.",
+      "q": "A student-built mission that fails to operate as intended on-orbit can be a great learning/training experience, but it cannot be called a mission success.",
+      "p": 215
+     },
+     {
+      "t": "Leave out the promised future",
+      "l": "Missions planned for 2013 are left out of the analysis because their launch dates were too uncertain.",
+      "b": "The 2013 manifest held more missions than the six previous years combined and could double the number of CubeSats in orbit. But three quarters of them were scheduled for the last two months of the year, after the paper was written, so they are only revisited in the predictions."
+     },
+     {
+      "t": "Objective numbers to answer the skeptics",
+      "l": "Clear rules turn a debate about toys versus tools into something you can measure.",
+      "k": "join",
+      "b": "Trusted sources, a strict definition of a real mission, a hard success threshold, and leaving out guesses about the future all aim at one thing: a scorecard the space industry cannot wave away.",
+      "q": "Without objective measurements of success and failure, CubeSats will continue to be dismissed",
+      "p": 215
+     }
+    ]
+   },
+   {
+    "t": "From precursors to a flood",
+    "l": "CubeSats went from a handful of risky early flights to over a hundred missions, carried in growing batches by government-backed launches.",
+    "c": [
+     {
+      "t": "A hundred missions in nine years",
+      "l": "By the end of 2012, 112 CubeSat-class missions from nearly 80 organizations in 24 countries had flown on 29 rockets.",
+      "b": "Swartwout treats 2005 as the start of the CubeSat era, since earlier flights were precursors. From then, 99 missions flew in eight years. The start was rough: 9 of the first 13 failed, only 8 of the first 36 survived launch and worked, and a single Dnepr rocket failure in 2006 destroyed 14 at once. He credits the persistence of early adopters and launch providers.",
+      "q": "it is somewhat miraculous that there have been 100 CubeSat missions, when 9 of the first 13 failed to achieve their mission",
+      "p": 220
+     },
+     {
+      "t": "Always hitchhikers, now in crowds",
+      "l": "Every CubeSat so far rode as a secondary payload on spare rocket capacity, and the batches are getting bigger.",
+      "b": "Most launches carried five to nine CubeSats. Only two had carried ten or more, but three such high-capacity launches were set for 2013, NASA was putting 3 to 16 P-PODs on most government launches, and Europe's 50-satellite QB50 mission was planned for 2015. Swartwout expects more scrutiny of radio licences, space debris and integration, and fears that one collision or interference incident could end these mass launches.",
+      "q": "Regrettably, some sort of incident related these high capacity launches is foreseen, either in terms of operational conflicts or minor collision.",
+      "p": 217
+     },
+     {
+      "t": "Nations launch their own",
+      "l": "Each country mostly launches satellites it built itself, with India and Russia the main options for outsiders.",
+      "b": "The US only launched US-made CubeSats, partly because of its export rules (ITAR), yet still launched the most. Japan's rockets carried only Japanese CubeSats, Europe's Vega only European ones. Russia had built no CubeSats but was the second biggest launcher, and both Russia and India sold rides to international customers. Most P-POD use was in the US, with copies of the design used elsewhere."
+     },
+     {
+      "t": "Government agencies drove the student boom",
+      "l": "Oddly, university CubeSats grew mainly because defense, science and space agencies adopted the standard and opened launches to them.",
+      "b": "Four steps stand out:\n\n- US defense groups like the Aerospace Corporation had early successes and adopted the P-POD.\n- The National Science Foundation started a CubeSat space-weather grant in 2008.\n- Europe picked student CubeSats for the first flight of its Vega rocket.\n- NASA created **ELaNa**, putting P-PODs on nearly every launch it buys to low orbit, with more than 60 missions selected.\n\nEach adopter made it easier for the next.",
+      "q": "the growth in university-led missions (and thus CubeSats), paradoxically, is attributable to government agencies",
+      "p": 228
+     },
+     {
+      "t": "Big agencies turned a toy into a pipeline",
+      "l": "Steady growth, bigger batches and agency programs together created a routine supply of launches that CubeSats can now count on.",
+      "k": "join",
+      "b": "The raw growth shows demand; the batching shows rockets can absorb many at once; national habits show who can get a ride; and the agencies supplied the actual seats. The result, especially through NASA's ELaNa, is a program ready to fill almost any spare US launch capacity.",
+      "q": "in amazing testimony to the speed with which NASA and the U.S. DoD have embraced the P-POD.",
+      "p": 226
+     }
+    ]
+   },
+   {
+    "t": "Two kinds of CubeSat",
+    "l": "Most student CubeSats are small 1U training satellites, while industry builds bigger 3U ones with real jobs, and the bigger size is a large part of why.",
+    "c": [
+     {
+      "t": "Three units are worth far more than three",
+      "l": "A 3U CubeSat has more than three times the power, communication and pointing ability of a 1U, because small satellites run out of space before they run out of weight.",
+      "b": "Connectors and mechanisms come in fixed sizes, so a 3U has more usable room and space to fold out solar panels and antennas. The very first 3U, QuakeSat, was also the first successful science CubeSat. Of 30 3U spacecraft, 28 had real missions, compared with 33 of 76 1Us.",
+      "q": "1U spacecraft are volume-constrained more than they are mass-constrained.",
+      "p": 219
+     },
+     {
+      "t": "Different budgets, different choices",
+      "l": "For companies, staff costs dwarf hardware and launch, so a 3U costs about the same as a 1U; for a university, a 3U can cost three times as much.",
+      "b": "This is why industry almost always goes for the biggest box: the extra capability is nearly free. Universities, paying mostly for parts and launch, had good reason to stay small, until agency sponsors changed the money.",
+      "q": "for a professional mission, the costs of launch and of spacecraft hardware are small compared to personnel expenses",
+      "p": 224
+     },
+     {
+      "t": "Universities moving toward real missions",
+      "l": "Student CubeSats are increasingly doing real science and technology work, because launch programs now pick missions for their usefulness.",
+      "b": "In 2012, nearly half of university 1U missions (6 of 14) had real goals, versus 28% before. Over the last four years, real university missions outnumbered BeepSats 23 to 15. Swartwout credits NASA's ELaNa and Europe's Vega selection, which favour missions with scientific or engineering return, and newer agency-sponsored university 3Us with different budgets and expectations."
+     },
+     {
+      "t": "Real missions fill the biggest box",
+      "l": "As CubeSats shift from training toward real work, they will grow into the largest size the launcher allows, 3U now and 6U soon.",
+      "k": "join",
+      "b": "Size gives capability, company budgets make the big box cheap, and selection programs now reward usefulness. Together they push every serious mission, student or professional, toward the largest container available. Swartwout expects industry to adopt 6U dispensers in large numbers the moment they fly."
+     }
+    ]
+   },
+   {
+    "t": "Measure satellites by volume, not mass",
+    "l": "For satellites under 100 kg, the usual weight classes mislead; the space they take up and the launch adapter they use say far more.",
+    "c": [
+     {
+      "t": "Mass no longer drives cost",
+      "l": "For tiny satellites, launch costs come from integration, safety and paperwork, not from how much they weigh.",
+      "b": "Engineers name small satellites by weight: 100 kg for microsats, 10 kg for nanosats, 1 kg for picosats. But a 10 kg satellite may cost no less to fly as a secondary payload than a 50 kg one. In the author's experience, US launch providers barely notice a 5 or 10 kg change, but strongly resist any change to the satellite's outer envelope or interface.",
+      "q": "In the author's opinion, mass is the wrong discriminator for missions whose mass is below 100 kg, including CubeSats.",
+      "p": 229
+     },
+     {
+      "t": "Weight classes split one family",
+      "l": "Under the weight labels, a 1U CubeSat is a picosat and a 3U is a nanosat, even though they share the same box, rules and parts.",
+      "b": "That is why the paper avoids the words nanosat and picosat altogether. The labels draw a boundary through the middle of a group that is, in every practical sense, one class."
+     },
+     {
+      "t": "Volume predicts what a satellite can do",
+      "l": "How much room a satellite has decides whether it fits a ride-along slot and how big its solar arrays, sensors and antennas can be.",
+      "b": "Swartwout proposes classifying small spacecraft by their launch adapter: does it fit a P-POD, use a mid-size ring adapter like ESPA or Lightband, or need its own custom interface? Knowing that tells you a great deal about its capabilities.",
+      "q": "volume is a strong predictor of the mission and capabilities of a spacecraft.",
+      "p": 229
+     },
+     {
+      "t": "The interface is the true size",
+      "l": "Cost, family and capability all point the same way: classify small satellites by the box they launch in.",
+      "k": "join",
+      "b": "Mass fails to track cost, it cuts one family in two, and volume tracks capability. This is the paper's container argument applied to naming: the launch interface is what really defines a small satellite."
+     }
+    ]
+   },
+   {
+    "t": "The coming wave will strain everything",
+    "l": "Swartwout expects 2013 and 2014 to bring record numbers of CubeSats, record numbers of failures, and new trouble for regulators.",
+    "c": [
+     {
+      "t": "Failures will keep pace with growth",
+      "l": "He predicts 10 to 25 of the roughly 80 CubeSats launched in 2013 will fail, closer to 25, because many new schools are joining.",
+      "b": "Failures had stayed at about three a year since 2006; more launches just diluted them. With so many first-time university teams on mass launches, there is less professional oversight to catch the old mistakes. At a near 50% student failure rate, ELaNa alone could see a dozen failures in 2013. He thinks the program is robust enough to survive, but worries about how it looks to skeptics."
+     },
+     {
+      "t": "Regulators are not ready",
+      "l": "Licensing and radio coordination bodies have never handled so many satellites switching on at once, so some problems will slip through.",
+      "b": "Over 150 new CubeSats in 2013 and 2014 will swamp the amateur radio coordinators (IARU), the US radio regulator (FCC) and the imaging licensing office (NOAA). Expect unlicensed broadcasts, interference, and a few missions hurt by releasing a dozen satellites at nearly the same moment, more likely through tracking mix-ups than collisions.",
+      "q": "no one has had to manage so many missions coming online in such short times.",
+      "p": 230
+     },
+     {
+      "t": "Better pointing opens new missions",
+      "l": "On the bright side, he expects steady gains in pointing control and communications, and many more science and technology missions once 6U boxes fly.",
+      "b": "Pointing control means aiming the satellite accurately, which is needed for cameras, sensors and high-speed links. As it improves, whole new kinds of missions become possible. He also notes cheap CubeSats can use short-lived low orbits other satellites avoid, as eight did on the 2010 SpaceX Dragon flight."
+     },
+     {
+      "t": "Growing pains of a technology that works",
+      "l": "The next wave will be messy and failure-prone, but it shows a class of spacecraft maturing, and the study should be redone in late 2014.",
+      "k": "join",
+      "b": "More failures and regulatory strain are the cost of scale; better capability is its reward. Swartwout calls for revisiting the study once the 160 CubeSats of 2013 and 2014 are up, and for better data on power, data rates and pointing to track technical progress."
+     }
+    ]
+   },
+   {
+    "t": "Close the testing gap, and CubeSats are tools",
+    "l": "Most CubeSat failures, especially at universities, come from never testing the whole assembled spacecraft as it will run in orbit, which can be fixed.",
+    "k": "join",
+    "b": "The container made launch cheap and routine; the scorecard measured what happened; agencies supplied the rides; bigger boxes made missions real; and predictions show the stakes rising. What separates a toy from a tool is the last mile: whether the assembled satellite actually works together. Here the data points at one clear, correctable weakness.",
+    "q": "the failure-rate problem is solvable, given that most failures can be traced back to insufficient system-level functional testing on the ground.",
+    "p": 229,
+    "c": [
+     {
+      "t": "Students fail far more than industry",
+      "l": "More than 40% of CubeSats that reached orbit missed their goals, and almost all of those failures were university projects.",
+      "b": "Of 34 failures, 27 were university-led. Some student losses were bad luck on a single rocket crash, and universities often ride on brand-new rockets, which adds risk. Industry may also hide some failures, since companies say less about their goals. Still, the gap in orbit is stark.",
+      "q": "Nearly half of all university-led CubeSat missions that reach orbit fail to achieve mission success, while less than 20% of industry-led CubeSats have mission failure. There is a clear split in capabilities.",
+      "p": 226
+     },
+     {
+      "t": "A third are never heard from",
+      "l": "One third of all failed CubeSats never made contact with the ground after launch.",
+      "b": "Silence could mean many things: dead power, a broken radio, software stuck, radiation damage, or something shaken loose at launch. The author strongly suspects, though he cannot prove it, that many of these are the same kind of mistake seen in the failures that were diagnosed."
+     },
+     {
+      "t": "The parts work, the connections fail",
+      "l": "Almost half of failures trace to bad setup or connections between the radio, the power system and the main computer.",
+      "b": "Radio problems account for 27%, power for 14%, processor for 6%. Typical cases: batteries or solar panels not properly connected to the power line, too little power to run the transmitter strongly enough to reach the ground, and computer errors the satellite could not recover from. These are **functional integration** failures: the spacecraft was never run in its flight state before launch, so easy mistakes went unnoticed. Swartwout estimates up to two thirds of failures are of this kind."
+     },
+     {
+      "t": "The myth that it works first time",
+      "l": "Student teams assume that if the design and each part are good, the assembled satellite will just work, so they skip whole-system tests.",
+      "b": "Of 30 no-contact or integration failures, 24 were university missions. Off-the-record talks with project leads point to two causes: the belief that design and part-level work are the hard steps, and a schedule so tight that even teams who worry about integration must rush into shake and vacuum testing and ship the satellite.",
+      "q": "In the experience of the author, system-level integration and test is the schedule driver and the biggest obstacle to mission success",
+      "p": 222
+     },
+     {
+      "t": "Physics is rarely the killer",
+      "l": "Only 2 of 112 missions failed for mechanical reasons, and only a handful from heat or radiation.",
+      "b": "CubeSats do die young, under 200 days on average, and poor thermal design and careless use of off-the-shelf electronics surely shorten their lives. But the record says teams spend their worry in the wrong place.",
+      "q": "the flight history indicates that more time needs to be devoted to system-level functional testing rather than mechanical, thermal, and radiation issues.",
+      "p": 223
+     },
+     {
+      "t": "Rehearse life in orbit before launch",
+      "l": "Teams should build the schedule around early assembly and run the finished satellite through a full simulated day in space.",
+      "k": "join",
+      "b": "Failures cluster at universities, many are silent, the diagnosed ones are connection errors, the cause is a false belief plus a squeezed schedule, and the hardware itself rarely breaks. So the cure is a whole-system rehearsal. That means showing the satellite can start up correctly, manage its power, and recover gracefully when it resets, and moving the design schedule earlier so there is time to find and fix what the rehearsal reveals. Naming the test is easy; making room for it in time and budget is the real work.",
+      "q": "it is thought that a day in the life operational demonstration is just as essential as vibration testing to certify a CubeSat for flight.",
+      "p": 229,
+      "e": "Like a theatre company that has rehearsed every scene separately but never run the whole play once: the problems show up in the transitions, on opening night."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Journal of Small Satellites",
+ "sub": "Start here"
+}

@@ -1,0 +1,237 @@
+{
+ "slug": "ancient-harappan-genome-rakhigarhi",
+ "title": "An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers",
+ "author": "Vasant Shinde, Vagheesh M. Narasimhan, Nadin Rohland, Niraj Rai, David Reich and colleagues",
+ "year": "2019",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Cell 179, 729–735 (2019). Page numbers are the printed journal pages (729 to 735, methods e1 to e6); the graphical abstract has no printed page.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6800651/",
+  "license": "open access"
+ },
+ "tree": {
+  "t": "South Asian farming grew from local foragers",
+  "l": "The first ancient genome from the Indus Valley Civilization shows its people came from deep local roots, not from farmers who migrated in from Iran or herders from the Steppe.",
+  "b": "The authors sequenced DNA from a woman buried at Rakhigarhi, a big Indus Valley city, around 2800 to 2300 BCE. Her ancestry was a mix of an Iranian-related lineage and an ancient South Asian hunter-gatherer lineage.\n\nTwo things were missing: Steppe herder ancestry, which most South Asians carry today, and the Anatolian farmer ancestry that every sampled Iranian crop farmer had. Her Iranian-related lineage also split off before farming began anywhere in Iran. So farming in South Asia was probably taken up by local hunter-gatherers, not brought by a wave of migrant farmers from the west.",
+  "q": "the advent of farming was not mediated directly by descendants of the world’s first farmers who lived in the fertile crescent.",
+  "p": 733,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The Indus Valley Civilization was one of the first great urban societies, but until this study nobody had read the DNA of its people.",
+    "k": "context",
+    "b": "The mature Indus Valley Civilization, also called the Harappan Civilization, flourished from about 2600 to 1900 BCE across what is now Pakistan and northwest India. It had planned towns, drains, granaries and standard weights.\n\nRakhigarhi, in Haryana, is one of its largest sites. An Indian archaeology team from Deccan College excavated its cemetery, a lab in Lucknow sampled the bones, and Harvard's ancient DNA lab did the analysis.",
+    "q": "one of the first large-scale urban societies of the ancient world",
+    "p": 729
+   },
+   {
+    "t": "One fragile genome can still be trusted",
+    "l": "Even though only one skeleton gave usable DNA, and that DNA was partly contaminated, the authors could isolate a reliable ancient signal.",
+    "c": [
+     {
+      "t": "Only one of 61 skeletons worked",
+      "l": "Hot, humid conditions destroy DNA, so of 61 people sampled from the cemetery, just one gave enough genuine ancient DNA.",
+      "b": "The team ground bone powder from 61 skeletons in clean rooms and built 252 DNA libraries. Only individual I6113, from the dense petrous bone of the inner ear, gave enough. Even for her they made 109 libraries and threw out 41 weak ones, merging the remaining 68.",
+      "e": "It is like trying to rebuild a book from 61 water-damaged copies and finding only one with readable pages."
+     },
+     {
+      "t": "Contamination was spotted and filtered out",
+      "l": "Some modern human DNA had crept in, so the authors kept only DNA fragments carrying the chemical damage that marks real ancient molecules.",
+      "b": "Old DNA breaks into short pieces, and at the ends one letter (C) tends to read as another (T). Modern contamination lacks this damage.\n\nAt first the sample looked like a mix of male and female DNA, a sign of contamination. Longer fragments showed less damage, so they were the suspects. Keeping only damaged fragments left about 31,760 genetic markers and a clean female signal, matching what the skeleton showed."
+     },
+     {
+      "t": "Dated by burial goods, not radiocarbon",
+      "l": "The bones held too little collagen to radiocarbon date, so the burial was dated by its typical Harappan grave goods and the site's history.",
+      "b": "Five attempts to date her bones failed. But people only lived at Rakhigarhi in the Harappan period, the grave held classic Harappan red pottery and was laid north to south like other Indus burials, and charcoal from the town dates to 2800 to 2300 BCE, the height of the civilization."
+     },
+     {
+      "t": "A thin but clean signal from the IVC",
+      "l": "Together, the strict filtering and secure dating mean the data, though sparse, really do come from a person of the mature Indus Valley Civilization.",
+      "k": "join",
+      "b": "Rarity of survival explains why there is just one genome. Damage filtering removes modern DNA. Context dating ties her to the civilization's peak. What remains is small but trustworthy enough to place her among other ancient people."
+     }
+    ]
+   },
+   {
+    "t": "She sits on the IVC ancestry gradient",
+    "l": "Her DNA is a blend of Iranian-related and ancient South Asian hunter-gatherer ancestry, the same blend seen in 11 unusual people found at sites outside the Indus Valley.",
+    "c": [
+     {
+      "t": "A two-part ancestral mix",
+      "l": "Statistical models fit her best as about three quarters Iranian-related ancestry and one quarter ancestry from ancient South Asian hunter-gatherers.",
+      "b": "The tool qpAdm tests whether a person can be explained as a mix of reference groups. For the hunter-gatherer side the authors use Andamanese Islanders as a stand-in, since they likely descend from the same very old South Asian population.\n\nA fitting reference is not literally the source. It only means the true source and the reference come from the same ancestral population, possibly thousands of years earlier."
+     },
+     {
+      "t": "Her maternal line points to South Asia",
+      "l": "Her mitochondrial DNA, passed from mother to child, belongs to a branch found today almost only in South Asia.",
+      "b": "The branch, called U2b2, is missing from about 400 ancient Central Asians whose mitochondrial DNA has been read."
+     },
+     {
+      "t": "She matches 11 outliers abroad",
+      "l": "Her ancestry fits a gradient already seen in 11 genetic outliers buried at Gonur in Turkmenistan and Shahr-i-Sokhta in eastern Iran, towns that traded with the Indus.",
+      "b": "These 11 people made up only a quarter of those sampled at the two sites, and stood apart from their neighbors. They had been named the Indus Periphery Cline. A cline is a gradient, here running from more Iranian-related to more hunter-gatherer ancestry.\n\nI6113 fits as part of the same group, and she is clearly different both from the main populations of those towns and from any South Asians living today. The authors rename the 12 together the IVC Cline."
+     },
+     {
+      "t": "Gene flow ran out of South Asia",
+      "l": "Several clues show the 11 outliers carried Indus ancestry abroad, rather than Rakhigarhi receiving migrants from Central Asia.",
+      "c": [
+       {
+        "t": "The profile was rare abroad",
+        "l": "Only 11 of 44 people at Gonur and Shahr-i-Sokhta had this ancestry, so finding it in the one Rakhigarhi woman tested suggests it was common in the Indus.",
+        "q": "it would be surprising to see this ancestry profile in the one individual we analyzed from Rakhigarhi if it was a migrant from regions where this ancestry profile was rare.",
+        "p": 732
+       },
+       {
+        "t": "Objects tie outliers to Baluchistan",
+        "l": "The three Shahr-i-Sokhta burials with goods linked to Baluchistan in South Asia were all genetic outliers on the cline.",
+        "e": "Finding someone buried with distinctly foreign pottery and foreign DNA together points to a person who came from that foreign place."
+       },
+       {
+        "t": "South Asian hunter-gatherer ancestry traveled",
+        "l": "The outliers carry ancestry from South Asian hunter-gatherers that is absent in their local neighbors and in Copper Age Turkmenistan and Uzbekistan.",
+        "b": "That ancestry had to come from South Asia. Nothing in the models needs flow in the other direction."
+       },
+       {
+        "t": "The outliers were Indus migrants",
+        "l": "The 11 people were most likely migrants from the Indus Valley Civilization living in foreign towns, and their profile was widespread back home.",
+        "k": "join",
+        "b": "Rarity abroad, matching grave goods and the presence of distinctly South Asian ancestry all point the same way. This lets the authors use the better-preserved outliers as stand-ins for the Indus population in finer analyses."
+       }
+      ]
+     },
+     {
+      "t": "Iranian-related ancestry reached the far east",
+      "l": "Rakhigarhi lies at the eastern edge of the civilization, yet she falls at the more Iranian-related end of the gradient.",
+      "b": "So Iranian-related ancestry was not only a feature of people on the western fringes near Iran. It ran right across the civilization."
+     },
+     {
+      "t": "A widespread IVC ancestry that fed South Asia",
+      "l": "The Indus people shared a distinctive ancestry that became the largest single source of ancestry for South Asians today.",
+      "k": "join",
+      "b": "The two-part mix gives the recipe. The maternal line and the outliers abroad show it belonged to South Asia. Its reach to Rakhigarhi shows it spanned the civilization. Later populations across South Asia were built mostly on this foundation."
+     }
+    ]
+   },
+   {
+    "t": "Two ancestries are missing",
+    "l": "Unlike most South Asians today, she had essentially no ancestry from Steppe herders and none from the early farmers of Anatolia.",
+    "c": [
+     {
+      "t": "No Steppe herder ancestry",
+      "l": "Her group lacked the Steppe pastoralist ancestry that is common in northwest South Asia today, so it must have arrived later.",
+      "b": "Modern South Asians are best modeled as mixes that include ancestry from Bronze Age herders of the Central Asian steppe. The IVC Cline does not fit that model; it is significantly short of Steppe ancestry. That ancestry spread into South Asia around 2000 to 1500 BCE, after the Indus cities peaked."
+     },
+     {
+      "t": "No Anatolian farmer ancestry",
+      "l": "Every sampled crop farmer from ancient Iran carried ancestry from the first farmers of Anatolia, but the IVC people had almost none.",
+      "b": "Anatolian farmer ancestry is the genetic signature of 7th millennium BCE farmers in what is now Turkey. Iranian farmers picked it up: about 59 percent at Hajji Firuz around 6000 BCE and 30 percent at Tepe Hissar around 4000 BCE.\n\nIf Iranian farmers had moved east and founded Indus farming, their descendants should carry it. They do not. The small amount in South Asians today can be explained entirely by later Steppe arrivals who carried it in mixed form."
+     },
+     {
+      "t": "Later inflows from two directions",
+      "l": "Since Indus times, the Rakhigarhi area received more Steppe ancestry from the northwest and more southern Indian tribal ancestry from the southeast.",
+      "b": "She has less ancestry related to southern Indian tribal groups than people in the region today, which is how the authors infer the second inflow."
+     },
+     {
+      "t": "Her profile no longer exists",
+      "l": "Nobody alive in South Asia or Iran today has her particular mix, which also confirms the DNA is genuinely ancient and not modern contamination.",
+      "q": "The genetic profile that we document in this individual, with large proportions of Iranian-related ancestry but no evidence of Steppe pastoralist-related ancestry, is no longer found in modern populations of South Asia or Iran",
+      "p": 732
+     },
+     {
+      "t": "Modern South Asian ancestry formed after the IVC",
+      "l": "Today's genetic mix in South Asia was built later, by adding Steppe and other ancestry onto the older Indus foundation.",
+      "k": "join",
+      "b": "The missing Steppe ancestry dates its arrival after the IVC. The missing Anatolian ancestry rules out descent from Iranian crop farmers. Inflows from both sides and the vanished profile show how much the population changed in the last four thousand years."
+     }
+    ]
+   },
+   {
+    "t": "The Iranian-related branch split before farming",
+    "l": "The Iranian-related ancestry in the Indus people branched off from the ancestors of known ancient Iranians before farming existed in Iran.",
+    "c": [
+     {
+      "t": "Every possible family tree was tested",
+      "l": "The authors tried all 120 ways of arranging five ancient groups into a family tree and kept only those the data could not reject.",
+      "b": "The five were a hunter-gatherer from Belt Cave (10,000 BCE), goat herders from Ganj Dareh (8000 BCE), farmers from Hajji Firuz (6000 BCE) and Tepe Hissar (4000 BCE), and the best-preserved member of the IVC Cline.\n\nKnown extra mixtures, like Anatolian ancestry in the Iranian farmers, were modeled out as nuisances. Models had to keep all mismatches under a standard threshold and score within 4 points of the best model on a fit measure called AIC."
+     },
+     {
+      "t": "The Indus branch split off first",
+      "l": "In every model that fit consistently, the Indus Iranian-related lineage separated before the Iranian lineages split from each other.",
+      "b": "A tree of five groups can have different shapes. One shape, where they fall into two clusters, failed everywhere. The surviving models put the Indus lineage as the outermost branch, with the Iranian groups closer to one another."
+     },
+     {
+      "t": "Dated samples cap the split time",
+      "l": "Because the Indus branch split before the Belt Cave and Ganj Dareh lineages, it must have split before 10,000 or at least 8000 BCE.",
+      "b": "A dated sample only shows a lineage existed by then, so it gives a minimum age for any split above it. Crop farming in the Zagros began around 7000 to 6000 BCE, well after these dates. Even ignoring the low-quality Belt Cave sample, the split predates the first herders there.",
+      "q": "The Belt Cave individual dates to 10,000 BCE, definitively before the advent of farming anywhere in Iran",
+      "p": 732
+     },
+     {
+      "t": "A second method agrees",
+      "l": "Subtracting out the known mixtures and running simple symmetry tests gave the same tree in about 94 percent of the cases that resolved.",
+      "b": "First the authors proved on simulated data that this subtraction trick recovers the true tree even when groups are half mixed. Then, on real data, they repeated it 1000 times to allow for uncertainty. Of the runs that gave a tree, 465 and 29 gave two shapes, and both put the Indus branch first."
+     },
+     {
+      "t": "The result survives changed assumptions",
+      "l": "Changing how the nuisance mixtures were arranged, or letting every group mix freely, did not move the Indus branch from its early split.",
+      "b": "In two marginal models a different group splits first, but even then the Indus lineage still separated before the Belt Cave, Ganj Dareh and Tepe Hissar lineages did.",
+      "q": "which is the only inference we need for our main conclusions.",
+      "p": "e5"
+     },
+     {
+      "t": "Separate foragers, not migrating farmers",
+      "l": "The Indus and Iranian populations descend from different hunter-gatherer groups who each began farming, not from one farming people spreading east.",
+      "k": "join",
+      "b": "Exhaustive tree testing and a separate method both place the Indus branch first. Dated samples push that split before farming. Robustness checks show it is not an artifact. Together with the missing Anatolian ancestry, this rules out a large eastward migration of western Iranian farmers or herders.",
+      "q": "sampled ancient genomes from the Iranian plateau and IVC descend from different groups of hunter-gatherers who began farming without being connected by substantial movement of people.",
+      "p": 729
+     }
+    ]
+   },
+   {
+    "t": "Foragers took up farming where they lived",
+    "l": "Farming reached South Asia mainly as a way of life adopted by local hunter-gatherers, not carried in by the descendants of the world's first farmers.",
+    "k": "join",
+    "b": "A trustworthy genome placed the woman on a widespread Indus ancestry gradient. That gradient lacked Steppe and Anatolian farmer ancestry, and its Iranian-related part split off before farming. Put together, farming in South Asia began among people already living in the region or nearby, at a place not yet sampled.",
+    "c": [
+     {
+      "t": "The same pattern as Europe's origins",
+      "l": "In both Europe and South Asia, farming's earliest steps came from local hunter-gatherers adopting it, not from Fertile Crescent farmers moving in.",
+      "b": "For Europe, hunter-gatherers in eastern Anatolia started farming without large movements of people. In South Asia the equivalent foragers lived somewhere still unsampled."
+     },
+     {
+      "t": "Later migrations could still matter",
+      "l": "An early farming population might have expanded within South Asia and replaced others, as Western Anatolian farmers later did across Europe.",
+      "b": "Farming reached Europe after 6500 BCE through a huge spread of Western Anatolian farmers, who themselves descended from local hunter-gatherers. Something similar may have happened inside South Asia. Only DNA from just before and after the farming transition can tell.",
+      "q": "This does not mean that movements of people were unimportant in the introduction of farming economies at a later date",
+      "p": 733
+     },
+     {
+      "t": "Indo-European languages came via the Steppe",
+      "l": "Since no Anatolian or Iranian farmer migration reached the Indus, Indo-European languages more likely arrived later with Steppe herders through Central Asia.",
+      "b": "The Anatolian hypothesis says these languages spread with farmers from Anatolia across Iran. Languages in societies without states usually spread with large movements of people, and no such movement shows up. The Steppe route fits: South Asian Steppe ancestry matches Bronze Age Eastern Europe, which explains shared features of Balto-Slavic and Indo-Iranian languages.",
+      "q": "a natural route for Indo-European languages to have spread into South Asia is from Eastern Europe via Central Asia in the first half of the 2nd millennium BCE",
+      "p": 734
+     },
+     {
+      "t": "One person cannot describe a civilization",
+      "l": "The Indus cities were cosmopolitan, so one genome, or even 12, shows a common profile but not the full range of who lived there.",
+      "b": "The authors call for ancient DNA from many more people across the Indus range to map how ancestry was distributed and how the population was structured."
+     },
+     {
+      "t": "A local origin, with open questions",
+      "l": "South Asia's farming story now starts with local roots, while the exact source foragers, later expansions and full Indus diversity still wait on more DNA.",
+      "k": "join",
+      "b": "The European parallel shows the pattern is not unique. Possible later expansions and the Steppe language route show migration still shaped what came after. The limits of a single sample mark exactly where the next studies should dig."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Cell",
+ "sub": "Indian origins"
+}

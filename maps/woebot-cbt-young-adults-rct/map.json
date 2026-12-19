@@ -1,0 +1,341 @@
+{
+ "slug": "woebot-cbt-young-adults-rct",
+ "title": "Delivering Cognitive Behavior Therapy to Young Adults With Symptoms of Depression and Anxiety Using a Fully Automated Conversational Agent (Woebot): A Randomized Controlled Trial",
+ "author": "Kathleen Kara Fitzpatrick, Alison Darcy, Molly Vierhile",
+ "year": "2017",
+ "kind": "paper",
+ "themes": [
+  "Mental health and therapy",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "JMIR Mental Health article text. It has no page numbers, so citations give the section heading (Abstract, Introduction, Methods, Results, Discussion, Conclusions).",
+  "url": "https://doi.org/10.2196/mental.7785",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "A chatbot that mirrors therapy can deliver CBT",
+  "l": "A simple text chatbot that copies how a good therapist behaves, not just what a therapist teaches, kept students engaged and eased their depression in two weeks.",
+  "b": "The authors built Woebot, a fully automated chatbot that teaches **cognitive behavior therapy** (CBT), a well-tested talking therapy that helps people notice and change unhelpful thinking. They tested it on college students who said they felt anxious or depressed.\n\nThe bet was that conversation can carry the parts of therapy that apps usually lose: warmth, check-ins, someone following up. The results are early and the trial was small, but they point that way.",
+  "q": "this study nonetheless demonstrates that a text-based conversational agent designed to mirror therapeutic process has the potential to offer an alternative and engaging method of delivering CBT",
+  "p": "Conclusions",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A small 2017 Stanford-approved trial of a commercial chatbot, presented as the first randomized test of a text-only therapy bot.",
+    "k": "context",
+    "b": "Recruitment ran from January 31 to February 20, 2017, through a flyer on social media aimed at a US university community. Stanford School of Medicine's ethics board approved the study.\n\nThe bot was run by its developer, Woebot Labs, and usage data came from the Life Ninja Project, while the university collected the outcome data. The authors describe it as, to their knowledge, the first randomized trial of a **nonembodied** therapy bot, meaning one with no animated face, only text."
+   },
+   {
+    "t": "Help exists, but people don't use it",
+    "l": "Young adults suffer a lot from anxiety and depression, and both clinics and digital tools fail to reach or hold most of them.",
+    "c": [
+     {
+      "t": "Mental illness strikes early and often",
+      "l": "Most mental health problems start before age 24, and over half of college students report anxiety or depression bad enough to disrupt their lives.",
+      "b": "Up to 74% of mental health diagnoses first appear before 24. More than half of college students reported symptoms in the past year so severe they struggled to function, and the problems seem to be growing in both how common and how serious they are.",
+      "e": "A student who stops going to lectures for weeks because getting out of bed feels impossible."
+     },
+     {
+      "t": "Stigma, not cost, keeps students away",
+      "l": "Campus counseling is often free, yet up to 75% of students who need it don't go, mostly because of shame about seeking help.",
+      "b": "Since free or cheap services are common on campuses, the authors argue that price and availability are not the main barriers. The main one is **stigma**: the fear of being seen as someone with a mental illness. Online and mobile tools have long been valued because people can use them privately.",
+      "q": "Like non-college populations, stigma is considered the primary barrier to accessing psychological health services.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Digital CBT works, but people quit",
+      "l": "Online CBT programs can work about as well as a therapist, yet many users drop out partway through.",
+      "b": "Internet treatments for anxiety and depression have research support, with results comparable to face-to-face CBT, and about 70% of patients say they'd like apps to track and manage their mental health. But adoption and sticking with them are poor: one review found a median completion rate of only 56%.",
+      "e": "Downloading a meditation app with good intentions and forgetting it exists by the second week."
+     },
+     {
+      "t": "Apps lose the human side of therapy",
+      "l": "People may quit digital programs because nobody is there to check on them, encourage them or hold them to their plans.",
+      "b": "Therapy has **process factors**, things that help apart from the lessons themselves: feeling understood, being expected back next week, having someone notice your progress. Accountability, for instance, is strong in a therapist's office and weak in a self-help app.",
+      "q": "A hypothesized reason for this lack of adherence is the loss of the human interactional quality that in-person CBT retains.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Conversation could carry the missing process",
+      "l": "A chatbot can both teach CBT and act a bit like a therapist, which might fix the dropout problem that ordinary apps have.",
+      "k": "join",
+      "b": "The high need and the stigma barrier say a private digital tool is worth having. The dropout problem and the lost human touch say ordinary apps aren't enough. Together they point to conversation: people already talk to agents like Siri and Alexa in social, emotional ways, so a chatbot might restore some of what apps drop.",
+      "q": "conversational interfaces may be better positioned than visually oriented mobile apps to deliver structured, manualized therapies because in addition to delivering therapeutic content, they can mirror therapeutic process.",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Woebot builds CBT into daily chats",
+    "l": "Woebot is a messenger bot that checks in on your mood every day and teaches CBT through short, friendly conversations.",
+    "c": [
+     {
+      "t": "Each chat starts with mood",
+      "l": "Every conversation opens by asking what's going on and how you feel, with answers given as words or emoji.",
+      "b": "Typical openers were \"What's going on in your world right now?\" and \"How are you feeling?\". This mood tracking also gave the bot material for later tailoring and weekly summaries. Sessions lasted from about 90 seconds to 10 minutes.",
+      "e": "Tapping a tired-face emoji on a Monday morning before the bot moves on."
+     },
+     {
+      "t": "CBT lessons come as videos and word games",
+      "l": "After the check-in, the bot teaches core CBT ideas through short videos or little games about thinking traps.",
+      "b": "The content was adapted from well-known CBT self-help books. A big part focused on **cognitive distortions**: habitual errors in thinking, such as assuming the worst or seeing things as all-or-nothing, which CBT teaches people to spot and question."
+     },
+     {
+      "t": "A scripted tree, honest about its limits",
+      "l": "Woebot mostly follows a fixed branching script with suggested replies, and it told users up front that it is not a real person.",
+      "b": "Technically the bot is a **decision tree**: a map of conversation branches. It offers suggested answers but also accepts free typing, with bits of language processing at certain points to choose the next branch. The tree was the same for everyone during the study. Weekly mood graphs were made using pattern detection over time.\n\nOn day one it explained that a psychologist was monitoring, but not in real time, and that it was no replacement for therapy.",
+      "q": "while the bot may seem like a person, it is closer to a “choose your own adventure self-help book” and therefore not fully capable of understanding what the needs of the user may be.",
+      "p": "Methods"
+     },
+     {
+      "t": "Features copied from how therapists act",
+      "l": "Beyond lessons, the bot was designed to imitate therapy's process: warmth, tailoring, goals, follow-up, encouragement and reflection.",
+      "b": "The design was modeled on how clinicians make decisions and on the rhythm of ordinary social talk. The bot also met 15 of 16 published evidence-based recommendations for mental health apps, which had never been tested in a chat format.",
+      "c": [
+       {
+        "t": "Replies that match your mood",
+        "l": "The bot answers with sympathy when you feel bad and with cheer when you feel good.",
+        "q": "I’m so sorry you’re feeling lonely. I guess we all feel a little lonely sometimes",
+        "p": "Methods",
+        "e": "Saying you had a great day and getting back \"Yay, always good to hear that!\""
+       },
+       {
+        "t": "Help tailored to your state",
+        "l": "What the bot offers depends on how you say you feel right now.",
+        "e": "Someone who reports feeling anxious gets walked through the anxious moment as it happens."
+       },
+       {
+        "t": "Goals with follow-up",
+        "l": "The bot asks for a personal two-week goal, then checks back on it to create a sense of being accountable.",
+        "b": "It also set the expectation of regular check-ins, so skipping felt like breaking an appointment rather than just closing an app."
+       },
+       {
+        "t": "Nudges and small rewards",
+        "l": "The bot messages you first every day or two, and uses emoji and animated gifs to praise effort.",
+        "b": "This is **prompting** (the bot starts the conversation) plus **positive reinforcement** (small rewards for finishing tasks), both meant to build a daily habit."
+       },
+       {
+        "t": "Weekly charts invite reflection",
+        "l": "Each week the bot sends a graph of your mood with a short plain-language reading of the pattern.",
+        "q": "Overall, your mood has been fairly steady, though you tend to become tired after periods of anxiety. It looks like Tuesday was your best day.",
+        "p": "Methods"
+       },
+       {
+        "t": "A companion that keeps you coming back",
+        "l": "Together these features make the bot feel like someone who notices you, remembers you and expects you back.",
+        "k": "join",
+        "b": "Mood-matched replies supply warmth. Tailoring makes help feel personal. Goals and follow-up supply accountability. Nudges and rewards build the habit. Charts turn daily check-ins into self-knowledge. Each one targets a reason people drop out of ordinary apps."
+       }
+      ]
+     },
+     {
+      "t": "Safety rails for crises",
+      "l": "Users who mentioned long-standing depression, suicidal thoughts or self-harm were automatically given helpline and crisis text numbers.",
+      "b": "Everyone was also told to call 911 in emergencies. The bot was framed as self-help, not as a crisis service."
+     },
+     {
+      "t": "Therapy's content plus therapy's manner",
+      "l": "Woebot packages standard CBT lessons inside a daily, caring conversation, aiming to keep the benefit of CBT while fixing the dropout.",
+      "k": "join",
+      "b": "Mood check-ins open the door. Videos and games carry the CBT content. The scripted tree keeps it reliable and honest. The therapy-like features supply the human process. The safety rails mark where self-help must hand off to real help."
+     }
+    ]
+   },
+   {
+    "t": "A small, fair test against an ebook",
+    "l": "Seventy students were randomly assigned either two weeks of Woebot or a free government ebook about depression, and both groups were measured before and after.",
+    "c": [
+     {
+      "t": "Random assignment, after filtering out bots",
+      "l": "A computer randomly sent each confirmed volunteer to Woebot or to the ebook, after fake sign-ups from software bots were removed.",
+      "b": "There were 204 sign-ups. Of 115 who confirmed by email, 45 looked machine-generated (nearly identical addresses and answers) and were excluded. That left 70: 34 got Woebot and 36 got the National Institute of Mental Health ebook \"Depression in College Students\". The trial was **unblinded**: everyone knew which group they were in.",
+      "e": "Like flipping a coin for each student, so differences afterward are unlikely to come from who signed up."
+     },
+     {
+      "t": "The ebook is a strong control",
+      "l": "The comparison group got real, high-quality information on depression, not nothing.",
+      "b": "The ebook covers signs and symptoms, treatment types, common questions and helplines. Because simply reading about mental health can itself reduce distress, beating it is harder than beating a waiting list."
+     },
+     {
+      "t": "Standard symptom questionnaires",
+      "l": "Depression, anxiety and mood were measured with well-known short questionnaires at the start and two to three weeks later.",
+      "b": "- **PHQ-9**: nine questions on depression over the past two weeks, scored 0 to 3 each.\n- **GAD-7**: seven questions on anxiety, total 0 to 21, with over 15 meaning severe.\n- **PANAS**: twenty words for positive and negative feelings right now.\n\nBoth groups also rated satisfaction, emotional awareness and whether they learned something, and wrote about the best and worst parts."
+     },
+     {
+      "t": "Analysis that counts everyone",
+      "l": "The main analysis included every person randomized, filling in missing answers statistically, and adjusted for starting scores.",
+      "b": "This is **intention-to-treat**: you analyze people in the group they were assigned to, even if they dropped out, which avoids flattering results. The study was sized to detect a moderate effect (Cohen's d of 0.4, a standard measure of how big a difference is)."
+     },
+     {
+      "t": "Enough to test feasibility, not to settle it",
+      "l": "The design can show whether the bot is usable and likely helpful against a decent comparison, but it is a pilot, not proof.",
+      "k": "join",
+      "b": "Randomization makes the groups comparable. The ebook makes the bar meaningful. Standard questionnaires make the results comparable to other studies. Counting everyone guards against cherry-picking. But 70 people and two weeks only allow a first look."
+     }
+    ]
+   },
+   {
+    "t": "Woebot cut depression and kept users engaged",
+    "l": "Students using Woebot became less depressed, kept chatting most days and liked it more than the ebook.",
+    "c": [
+     {
+      "t": "Depression fell only in the Woebot group",
+      "l": "The Woebot group's depression scores dropped over two weeks while the ebook group's did not.",
+      "b": "At the start nearly half the sample scored moderately severe or severe for depression, and three-quarters scored severe for anxiety.",
+      "c": [
+       {
+        "t": "A moderate difference between groups",
+        "l": "The gap between groups was statistically solid and moderate in size.",
+        "b": "The result was F(1,48) = 6.03, P = .017, with an effect size of d = 0.44, and it held up after correcting for testing several outcomes at once. No group differences showed up for anxiety or for positive and negative mood."
+       },
+       {
+        "t": "Body and interest symptoms moved most",
+        "l": "Within the Woebot group, the biggest improvements were in restlessness or slowness, appetite, and loss of interest in things.",
+        "b": "Effect sizes, largest first: motor symptoms (being slowed down or fidgety, 2.09), appetite (0.65), little interest or pleasure (0.44), feeling bad about yourself (0.40), concentration (0.39), suicidal thoughts (0.30), feeling down (0.14), sleep (0.12), energy (0.06)."
+       },
+       {
+        "t": "A real but modest early effect",
+        "l": "Woebot produced a genuine improvement in depression, spread unevenly across symptoms, after only two weeks.",
+        "k": "join",
+        "b": "The between-group test shows the change was not just time passing, since the ebook group didn't improve. The item breakdown shows where the change came from. Together they suggest a moderate effect worth testing at longer doses."
+       }
+      ]
+     },
+     {
+      "t": "Anxiety fell in both groups",
+      "l": "Among people who finished, anxiety dropped about equally whether they used Woebot or read the ebook.",
+      "b": "This was a secondary analysis of completers only: F(1,54) = 9.24, P = .004, a within-person effect of d = 0.37. The authors read it as a sign that even passive information can ease distress, which is why the ebook was a tough comparison."
+     },
+     {
+      "t": "Users came back almost every day",
+      "l": "Woebot users checked in about 12 times in 14 days, nearly always on different days, and few dropped out.",
+      "b": "Average check-ins were 12.14 (range 8 to 18). Dropout was 9% in the Woebot group versus 31% in the ebook group, and dropouts didn't differ from stayers at baseline."
+     },
+     {
+      "t": "Users liked the bot more",
+      "l": "Both options were rated acceptable, but Woebot users were clearly more satisfied and felt more emotionally aware.",
+      "b": "Overall satisfaction was 4.3 versus 3.4 out of 5, satisfaction with content 4.0 versus 3.4, and emotional awareness 3.3 versus 2.7. Every Woebot user said they learned something new, versus 77% of ebook readers. The groups did not differ on how relevant that learning felt to daily life."
+     },
+     {
+      "t": "Feasible, engaging and preliminarily effective",
+      "l": "The bot did what a pilot needs to show: people used it, liked it, and their depression improved more than with good information alone.",
+      "k": "join",
+      "b": "The depression result shows it can help. The shared anxiety drop shows the limits of what this trial can credit to the bot. The daily use and low dropout show the engagement problem can be eased. The satisfaction ratings show people found it acceptable. The authors call their hypothesis partially supported."
+     }
+    ]
+   },
+   {
+    "t": "Users cared most about how it talked",
+    "l": "When students described Woebot, they talked far more about its manner, empathy and follow-ups than about the CBT lessons.",
+    "c": [
+     {
+      "t": "Best parts: accountability, empathy, insight",
+      "l": "Students most valued being checked on daily, the bot's warm personality, and what they learned about their own feelings and thoughts.",
+      "b": "Counts: learning (12, split into emotional insight, general insight and insight about thoughts), accountability from daily check-ins (9), and empathy or personality (7). All 11 extra comments were positive.",
+      "q": "I really was impressed and surprised at the difference the bot made in my everyday life in terms of noticing the types of thinking I was having and changing it",
+      "p": "Results"
+     },
+     {
+      "t": "Users bonded with a robot-named bot",
+      "l": "People called Woebot \"he\", \"a friend\" and a \"fun little dude\", even though its name was chosen to sound obviously robotic.",
+      "b": "This suggests the empathy users felt came from the bot itself, not from imagining the people who built it. One user said they felt happy when it \"remembered\" to check in.",
+      "q": "Woebot is a fun little dude and I hope he continues improving.",
+      "p": "Results"
+     },
+     {
+      "t": "Worst parts: broken conversation",
+      "l": "The top complaint was the bot misunderstanding replies or getting confused, followed by glitches, loops and content issues.",
+      "b": "Process violations came up 15 times, mostly the bot failing to understand unexpected answers (10) or feeling repetitive (2). Technical problems (8) included glitches and conversation loops. Content problems (8) were mostly about emoji and the length of interactions.",
+      "e": "Typing a nuanced answer and getting a reply that clearly missed the point."
+     },
+     {
+      "t": "Process can heal or harm, so clinicians must design",
+      "l": "A bot's manner can strengthen the therapeutic experience or break it, so experienced clinicians should help build mental health apps.",
+      "k": "join",
+      "b": "The praise shows bots can approximate therapy's process factors, which in human therapy are thought to explain much of why different therapies work. The bonding shows this can happen even with a plainly artificial agent. The complaints show the same channel can backfire when the bot clumsily misreads you. Hence the call, echoed by psychiatric bodies in the US and UK, for clinicians on design teams.",
+      "q": "conversational agent process factors, such as the ability to convey empathy, may be capable of both amplifying and conversely, violating, a therapeutic process.",
+      "p": "Discussion"
+     }
+    ]
+   },
+   {
+    "t": "Early results with clear limits",
+    "l": "The study was small, short and lightly controlled, so its findings need repeating before anyone relies on them.",
+    "c": [
+     {
+      "t": "Small, short, no follow-up",
+      "l": "Seventy people, two weeks and no later check mean we don't know if the gains last.",
+      "b": "The small sample also ruled out a **mediator analysis**, a test of whether engagement is actually what drives improvement. Earlier app studies with bigger effects (d of 1.56 to 1.9) ran for eight weeks. Woebot's effect is in line with a 14-day trial of another app, DBT Coach."
+     },
+     {
+      "t": "Content and conversation can't be separated",
+      "l": "Because the ebook taught no CBT, the study can't tell whether the chatting or the CBT itself caused the improvement.",
+      "b": "The ebook may also have raised dropout, since it isn't built for repeat visits. The fix the authors propose: compare Woebot with an interactive online CBT program.",
+      "q": "it was not possible to evaluate whether the conversational delivery mediated symptom reduction, rather than the CBT content that the bot delivered.",
+      "p": "Discussion"
+     },
+     {
+      "t": "Blind spots in the data",
+      "l": "The researchers couldn't measure how much the ebook group read, or link each person's bot use to their outcome.",
+      "b": "About half the ebook group gave comments suggesting they had read it, but there were no page views to check. Because usage data were de-identified, no **dose-response** check (does more use mean more benefit?) was possible."
+     },
+     {
+      "t": "A narrow slice of students",
+      "l": "Participants were mostly white, non-Hispanic students from one New York area university, with no data on income or tech access.",
+      "b": "About 79% were Caucasian and 67% female, averaging 22 years old. Without measuring the **digital divide** (gaps in money and access to technology), the results may not apply to other groups."
+     },
+     {
+      "t": "Promising enough to replicate properly",
+      "l": "The findings justify a bigger, longer trial with follow-up and a CBT comparison, not a firm verdict.",
+      "k": "join",
+      "b": "The small, short design limits how long and how sure the result is. The weak control limits what caused it. The data gaps limit why it worked. The narrow sample limits whom it applies to. Each limit names a part of the next study."
+     }
+    ]
+   },
+   {
+    "t": "A scalable, engaging route into CBT",
+    "l": "If bots can carry therapy's warmth and follow-up, they could offer CBT to millions of struggling students who never walk into a clinic.",
+    "k": "join",
+    "b": "The access gap says many students need a private option. Woebot's design shows how to pack therapy's process into a chat. The trial shows people use it and feel better. The user reports show the manner of the conversation matters most. The limits say how to prove it properly. Together they suggest a new way to deliver CBT, with the next steps below.",
+    "c": [
+     {
+      "t": "People can bond with machines",
+      "l": "Other research shows people form real working bonds with health bots, and sometimes open up more to them than to humans.",
+      "b": "An earlier exercise bot with an animated face built a measurable therapeutic bond with users over 30 days. Another trial found people shared more with a \"virtual therapist\" when they thought no human was behind it, which fits the stigma problem.",
+      "q": "individuals were more willing to disclose to an artificially intelligent “virtual therapist” than when they believed it was human-operated",
+      "p": "Discussion"
+     },
+     {
+      "t": "Text alone may be enough",
+      "l": "Woebot had no face or body, so its results suggest plain text chat can do what earlier face-based bots did.",
+      "b": "Most everyday chatbots are text-only, so this matters for reach. Earlier evidence came from **embodied** agents, built with a graphical face to imitate face-to-face talk."
+     },
+     {
+      "t": "Built to last outside the lab",
+      "l": "The bot was commercially built so it could survive, unlike most research apps, which vanish after the study.",
+      "b": "One review of 5,464 abstracts found only 5 mental health apps backed by randomized trials, and as of January 2014 none were available to the public. Academic projects usually lack the support to keep running."
+     },
+     {
+      "t": "Millions of students could be reached",
+      "l": "Around 10 million US college students have debilitating anxiety and depression, most of whom avoid clinics.",
+      "b": "The US college population is about 20 million. A free, always-available, private chat sidesteps the stigma that keeps most of them away from services."
+     },
+     {
+      "t": "Measure the bond directly next time",
+      "l": "Future studies should use a standard tool to measure the working relationship between user and bot, and test whether it drives improvement.",
+      "b": "The **working alliance** is the sense of collaboration between client and therapist. The authors suggest the Working Alliance Inventory, plus samples large enough for mediation tests."
+     },
+     {
+      "t": "Design bots as good therapists, then test them",
+      "l": "The way forward is bots that deliberately imitate therapeutic process, built with clinicians and checked in rigorous trials.",
+      "k": "join",
+      "b": "Bonding research says the relationship is possible. Text-only results say it is cheap to deliver. Commercial building says it can last. The size of the student population says it is worth doing. Measuring the alliance says how to confirm the mechanism. The common thread: treat the bot's manner as part of the treatment."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "JMIR Mental Health",
+ "sub": "AI and chatbots"
+}

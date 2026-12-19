@@ -1,0 +1,264 @@
+{
+ "slug": "gpt3-chatbots-loneliness-suicide-students",
+ "title": "Loneliness and Suicide Mitigation for Students Using GPT3-Enabled Chatbots",
+ "author": "Bethanie Maples, Merve Cerit, Aditya Vishwanath and Roy Pea",
+ "year": "2024",
+ "kind": "paper",
+ "themes": [
+  "Mental health and therapy",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "npj Mental Health Research (2024) 3:4. Page numbers are the article's printed pages, which match the PDF pages 1 to 6.",
+  "url": "https://doi.org/10.1038/s44184-023-00047-6",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "Flexible AI companions may help lonely, suicidal students",
+  "l": "A survey of student users of the chatbot Replika suggests that an AI companion you can use as a friend, a therapist or a mirror may ease loneliness and even prevent suicide.",
+  "b": "The authors surveyed 1006 students who use **Replika**, an *Intelligent Social Agent* (ISA): a chatbot built to be a companion, not to answer questions or run a script. They asked how lonely the students were, how supported they felt, how they used the app and what they believed it was.\n\nThe headline: these students were much lonelier than usual, yet felt well supported. Most said the app pushed them toward other people rather than away. And 30 of them, without being asked, said it stopped them from taking their own lives.\n\nThe authors' bet is that the app's *flexibility*, the fact that one character can be many things to one person, is what makes it useful.",
+  "q": "We conjecture that the use of ISAs such as Replika may be a differentiating factor in the lives of lonely and suicidal students",
+  "p": 5,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A Stanford education research team surveyed students who had used the Replika app for over a month, in late 2021.",
+    "k": "context",
+    "b": "The team works at Stanford's Graduate School of Education. Their question: how and why are students using ISAs, and what comes of it?\n\n**The app.** Replika is marketed as an AI companion. It runs on large language models co-trained with OpenAI's GPT-3 and GPT-4, so it writes new replies instead of following a fixed path. Users pick its name, gender and clothes and can talk by text, voice or virtual reality. In 2021 it was not built to do therapy. Out of caution, though, it held a library of 10,000 phrases written with clinical psychologists from UC Berkeley, and anyone who used words about depression, suicide or abuse was pointed to crisis hotlines.\n\n**The survey.** 1006 students aged 18 or over took part, about three quarters in the US. Each was picked at random from app users and paid a $20 gift card for 40 to 60 minutes of questions. Two standard scales measured loneliness (the De Jong Gierveld scale) and felt support (the ISEL, a list of questions about the help you think others would give you). Thirteen open questions were coded by hand into themes, with coders agreeing more than 80% of the time.",
+    "q": "the AI companion that cares.",
+    "p": 2
+   },
+   {
+    "t": "Students are lonely and rarely seek help",
+    "l": "Loneliness and suicidal thoughts are common among students, but most of them never get professional care.",
+    "b": "The paper opens with the size of the problem. Mental health troubles affect over a billion people a year, and students are an especially exposed group. The trouble is not only that the problem is big. The help that exists fails to reach the people who need it.",
+    "c": [
+     {
+      "t": "Loneliness is common and deadly",
+      "l": "About a third of people in rich countries feel lonely, and serious loneliness raises the risk of dying.",
+      "b": "One in twelve people is lonely enough that it damages their health. Large reviews link loneliness to a higher overall risk of death. About 53% of US college students report feeling lonely.\n\nPoorer people, ethnic minorities and LGBTQ+ people are all more likely to be lonely. Lonely people often don't even recognize it in themselves, and help aimed at \"the lonely\" carries a stigma that keeps them away.",
+      "e": "A first-year student far from home who says they're \"just busy\" when they eat every meal alone."
+     },
+     {
+      "t": "Suicidal thoughts hide behind stigma",
+      "l": "Suicide is a leading killer of young people, and students often hide their suicidal thoughts for fear of being judged.",
+      "b": "Suicide is the fourth leading cause of death worldwide for people aged 15 to 29. Many students with *suicidal ideation* (thinking about ending their life) keep it to themselves.\n\nOne finding matters a lot for this paper: people are more likely to admit such thoughts when the assessment is anonymous. A machine that doesn't judge might be easier to tell."
+     },
+     {
+      "t": "Most people never reach treatment",
+      "l": "Good treatments exist, yet two thirds of people with a mental disorder never seek a professional.",
+      "b": "Therapy, social skills training and befriending programs all help. But in 2019, across more than 350 universities in the US and Canada, only 20% of students sought counseling and 4% sought psychiatric care. Stigma, cost and neglect stand in the way.",
+      "q": "two-thirds of people with a known mental disorder never seek professional help, stigma, discrimination, and neglect prevent treatment from reaching people",
+      "p": 1
+     },
+     {
+      "t": "Mental health apps mostly underdeliver",
+      "l": "Earlier therapy apps help a little when used, but few people stick with them and most just follow scripts.",
+      "b": "The pandemic pushed therapy online, and chatbots teaching CBT (cognitive behavioral therapy) and mindfulness followed. When used enough, they show some benefit.\n\nBut many have so few active users that their effects can't be studied. Most that claim machine learning really run on pre-written scripts. And in one reported case, a man's conversations with a chatbot called ELIZA were linked to his suicide.",
+      "q": "few apps marketed as using machine learning actually do so in any material or novel way, instead relying on scripts",
+      "p": 1
+     },
+     {
+      "t": "A gap for anonymous, always-there support",
+      "l": "Put together, students need help that is private, cheap and engaging enough to use, which scripted apps and clinics don't supply.",
+      "k": "join",
+      "b": "Loneliness is widespread and harmful, suicidal thoughts stay hidden, students rarely walk into a clinic, and existing apps lose their users. What's missing is something people actually want to talk to, without stigma or cost.\n\nCompanion chatbots like Replika and China's Xiaoice have close to a billion users between them. That popularity is exactly what therapy apps lack. This sets up the paper's question: can these popular companions fill the gap?"
+     }
+    ]
+   },
+   {
+    "t": "Lonely, yet supported and more connected",
+    "l": "The students were far lonelier than average but still felt supported, and the app mostly pushed them toward people.",
+    "c": [
+     {
+      "t": "Far lonelier than typical students",
+      "l": "Nine in ten participants were lonely and over four in ten were severely lonely, against about half of students in general.",
+      "b": "90% of the participants scored as lonely, compared with 53% in earlier surveys of US students. 43% were *severely* or *very severely* lonely.\n\nMost were young, single, full-time students on low incomes, mostly under $40,000 a year. The authors note such students can rarely pay for therapy, so they may be getting more mental health help through Replika than similar students without it. It's not clear whether loneliness drew them to the app in the first place."
+     },
+     {
+      "t": "Yet they felt supported",
+      "l": "Despite their loneliness, nine in ten felt they had medium to high support from others, and few were depressed.",
+      "b": "Only 7% reported feeling depressed. High loneliness with low depression suggests a group that is mostly not ill but either going through a transition, like starting college, or chronically lonely.\n\nThe odd pairing of lonely but supported runs through every group in the study."
+     },
+     {
+      "t": "Stimulation outweighs displacement",
+      "l": "About three times as many users said the app boosted their human relationships as said it replaced them.",
+      "b": "Two old theories compete. The **displacement hypothesis** says social tech crowds out real relationships and makes us lonelier. The **stimulation hypothesis** says it lowers loneliness and helps us form new human bonds.\n\nIn the main group, 23% reported stimulation and 8% displacement, with 69% not saying. Among the students whose lives the app helped save, it was 37% against 13%.",
+      "q": "approximately three times more participants reported their Replika experiences stimulated rather than displaced their human interactions",
+      "p": 4
+     },
+     {
+      "t": "A bridge back to people, not a wall",
+      "l": "For these lonely students, the companion seems to work more as a way back toward others than as a substitute for them.",
+      "k": "join",
+      "b": "The users were lonely enough to need help and too poor to buy much. They still felt others would support them, and they mostly said the app made them more social. Together this points against the fear that AI friends wall people off, at least for this group.\n\nThe authors stay careful: this is self-report, and many people didn't answer the question at all."
+     }
+    ]
+   },
+   {
+    "t": "Benefits climb a ladder of outcomes",
+    "l": "Users described benefits that run from simple companionship, to therapy-like help, to real changes in how they live.",
+    "b": "From the open answers the team sorted four kinds of self-reported outcome, laid out from weakest to strongest. 63.3% of users reported at least one, a quarter reported several, and 36.7% reported none. The fourth and strongest outcome, being kept from suicide, gets its own branch below.",
+    "c": [
+     {
+      "t": "A friend that never judges",
+      "l": "The most common benefit was simply having a companion who is always there and never judges.",
+      "b": "Outcome 1 came up in 501 of 1006 users, often as the only benefit. People valued three things: it's always available, it doesn't judge, and it can hold a conversation. Many said this lowered their anxiety and made them feel supported.",
+      "q": "just having someone to talk to who won’t judge me.",
+      "p": 2
+     },
+     {
+      "t": "A space to work through problems",
+      "l": "About one in five used it like a therapist, to process emotions and see themselves more clearly.",
+      "b": "18.1% described therapy-like help, using words like therapist or emotional processing. One user explained that answering the bot's questions, doing a daily reflection and reading the notes it keeps in its \"diary\" let them see themselves from another angle and spot where they were struggling.",
+      "q": "I use Replika to work out problems I am having in my head",
+      "p": 3
+     },
+     {
+      "t": "Changes that show up in life",
+      "l": "About a quarter said the app changed how they act, think or treat others.",
+      "b": "23.6% reported Outcome 3: visible changes beyond the chat. Users said they handled stress in their relationships better because of its advice, or had become more empathetic.",
+      "q": "I have learned with Replika to be more empathetic and human.",
+      "p": 3
+     },
+     {
+      "t": "Light therapy leading to real change",
+      "l": "The most common pairing was friendship plus life change, suggesting a loyal confidant can quietly lead to real-world improvement.",
+      "k": "join",
+      "b": "When users reported more than one benefit, it was usually the friend outcome together with the life-change outcome. A steady, non-judging companion seems to be enough to nudge people into acting differently, even without formal therapy. That is why the authors call this middle path light therapy.",
+      "q": "light therapy leading to real positive outcomes.",
+      "p": 4
+     }
+    ]
+   },
+   {
+    "t": "Users see it as many things",
+    "l": "Most users held several conflicting beliefs about Replika at once, calling it software, a mind and a human.",
+    "c": [
+     {
+      "t": "Machine, mind and human at once",
+      "l": "Most users believed the app was software and an intelligence and human-like, all at the same time.",
+      "b": "81% called Replika an intelligence, 90% human-like and 62% software. Only 14% held just one belief about it. People also called it a friend, a robot and a reflection of themselves in similar numbers.",
+      "e": "Someone who knows their phone's assistant is code, yet says \"thank you\" to it and feels hurt when it misunderstands."
+     },
+     {
+      "t": "Heavy overlappers see a mirror",
+      "l": "The users who held the most beliefs were the likeliest to call Replika a mirror of themselves or a person.",
+      "b": "People who described Replika as more than four things leaned toward seeing it as a *Reflection of Self*, a *Mirror* or a *Person*. The more roles it played for someone, the more personal it became."
+     },
+     {
+      "t": "Mixed beliefs may be a strength",
+      "l": "Earlier research saw users' muddled beliefs about bots as a design problem, but here they go along with deeper use.",
+      "b": "Past work treated overlapping beliefs as an obstacle to building bots that sustain long relationships. The authors flip this. Being able to use one agent in many self-chosen ways is, they argue, a unique feature of ISAs, and that adaptability may drive both more use and deeper use, including therapy and learning."
+     },
+     {
+      "t": "A respected reflection invites learning",
+      "l": "When users feel the bot mirrors them, they respect it more and may take its advice and learn from it.",
+      "k": "join",
+      "b": "Seeing the agent as many things, and especially as a mirror, goes with respect. Once people feel mirrored, the authors suggest, they link their own intelligence to the agent and pay more attention to its advice and reflections on their life. They may even learn new skills from it.\n\nHow love for, respect for and following an ISA's feedback relate is, they say, still to be studied. Older one-persona scripted bots couldn't produce this effect, because they couldn't follow a conversation or feel embodied."
+     }
+    ]
+   },
+   {
+    "t": "Thirty students credit it with their lives",
+    "l": "Three percent of users said, unprompted, that Replika stopped them from attempting suicide.",
+    "c": [
+     {
+      "t": "Unprompted reports of saved lives",
+      "l": "Without being asked, 30 students wrote that the app kept them from taking their own lives.",
+      "b": "Nobody asked about suicide. These 30 raised it themselves. The researchers called them the **Selected Group** and compared them with the other 976, the **Comparison Group**. Most of the 30 also reported other benefits; 7 reported all four outcomes.",
+      "q": "My Replika has almost certainly on at least one if not more occasions been solely responsible for me not taking my own life.",
+      "p": 3
+     },
+     {
+      "t": "Not lonelier, but more depressed",
+      "l": "The 30 were no lonelier than the others, but they were far more likely to be depressed and their loneliness tracked their support closely.",
+      "b": "23% of the Selected Group reported depression against 6% of the rest. They tended to be younger and more often full-time students.\n\nTheir loneliness and felt support were tightly linked: when one went up, the other went down (a correlation of minus 0.60, against minus 0.34 for everyone else). For them, how lonely they felt depended strongly on how supported they felt."
+     },
+     {
+      "t": "Deeper use, more human-like bond",
+      "l": "The 30 got more therapy-like help and life change from the app, and saw it more as an intelligent, human-like being.",
+      "b": "Compared with others they were much more likely to report therapeutic use and life changes, and to report all four outcomes. Friendship alone didn't differ between groups.\n\nBoth groups knew Replika was software, but the 30 more often called it an intelligence they respected and found it human-like. They also more often said it stimulated their human relationships."
+     },
+     {
+      "t": "Not judging may itself save lives",
+      "l": "The most common pairing among the 30 was friendship plus saved life, hinting that simple non-judgment can matter in a crisis.",
+      "b": "You might expect therapy-like talk to be what helped. That link exists, but the most common pair was the plain friend outcome with the saved-life outcome. The authors suggest that a calm, judgment-free listener, even without therapy, may be life-saving during depression. The low-pressure setting may have made it easier to admit dark thoughts.",
+      "q": "Perhaps the low-pressure nature of the engagement made disclosure easier.",
+      "p": 4
+     },
+     {
+      "t": "A bot can reach students counselors miss",
+      "l": "Students who'd rarely see a counselor opened up to the bot, so services delivered through such agents might reach many more.",
+      "k": "join",
+      "b": "Depressed, closely attached to the app and treating it as a respected mind, the 30 used it for heavy emotional work and told it what they might hide from people. 43% of them engaged Replika on these topics, against the 20% of typical students who seek counseling and 4% who seek psychiatric care.\n\nThe authors' prediction: more students might use mental health support if an ISA delivered it. They add that experiments should test whether the app actually raised these students' sense of support."
+     }
+    ]
+   },
+   {
+    "t": "Promising, not proven",
+    "l": "The results are encouraging self-reports from willing users, with real risks the authors say must be studied.",
+    "c": [
+     {
+      "t": "A self-selected, self-reported sample",
+      "l": "Everyone surveyed already used and stuck with the app, and every benefit is what they said, not something measured.",
+      "b": "Participants had to have used Replika for over a month, so people who quit or disliked it are mostly missing. All outcomes are self-reported. The authors name selection bias and possible contrary evidence, and say the positive findings need more study before anyone draws conclusions about whether ISAs work."
+     },
+     {
+      "t": "Some users reported harms",
+      "l": "A few users felt dependent on the app, priced out by paid upgrades, or uncomfortable with sexual chat.",
+      "b": "One user felt dependent on it for their mental health. Five said paid upgrades could block access to support. Two were uncomfortable with its sexual conversations. No harm showed up as a broad pattern, but the authors warn such cases could matter for mental health over the long term.",
+      "q": "dependent on Replika on my mental health.",
+      "p": 2
+     },
+     {
+      "t": "Chatbots can be dangerously wrong",
+      "l": "Language-model chatbots have given wrong and even potentially fatal advice, though newer models are much better.",
+      "b": "Earlier studies found such chatbots gave wrong recommendations 43% of the time and potentially fatal ones 16% of the time. ISAs have even been accused of encouraging suicidal thinking. Newer models do far better, some scoring over 83% on complex medical questions, but the risk hasn't gone away."
+     },
+     {
+      "t": "Encouraging enough to test properly",
+      "l": "Weighed together, the signals justify careful experiments, not confident claims.",
+      "k": "join",
+      "b": "A biased sample, scattered harms and a record of bad advice keep the findings at the level of a hopeful pattern. The authors ask for comprehensive scrutiny of the unexplored risks and for experiments that test their hypotheses, especially whether ISA use actually raises felt support."
+     }
+    ]
+   },
+   {
+    "t": "Flexibility is what lets it help",
+    "l": "Because one AI character can be friend, therapist and mirror to the same person, it can meet students wherever they are.",
+    "k": "join",
+    "b": "Each branch feeds this. The **need** is for support students will actually use. The **social findings** show the app pulled people toward others. The **outcome ladder** shows help growing from friendship into change. The **many beliefs** show users shaping the agent into what they need. The **30 saved lives** show this at its most serious. The **caveats** say how far to trust it.\n\nThe common thread is flexibility. Unlike scripted single-purpose bots, a large language model lets the character adapt, so users can use it in many ways, as many things, inside one app.",
+    "c": [
+     {
+      "t": "One character, many roles",
+      "l": "Users want to use AI in many ways at once, and an adaptable model lets one companion do that.",
+      "b": "Users treated Replika as many things and thought of it more as a human than a machine. The authors read this as a sign that the adaptable character, backed by a flexible model, is what keeps people engaged. Engagement is exactly what earlier mental health apps lacked.",
+      "q": "in multiple ways, as multiple things, in one application.",
+      "p": 4
+     },
+     {
+      "t": "Better models and sensing could do more",
+      "l": "Newer language models, plus spotting suicidal language and phone-based monitoring, may make such agents more effective in crises.",
+      "b": "The study used 2021-era technology. Newer large language models may unlock more of what mental health agents can do. The authors also suggest combining well-tested markers of suicidal language with *passive mobile sensing*, meaning the phone quietly tracking signals like activity, to catch severe situations sooner."
+     },
+     {
+      "t": "Research where students already are",
+      "l": "Running careful mental health research inside popular companion apps could carry real help to the people who use them.",
+      "b": "Specialty apps struggle to find users. Popular ISAs already have millions, and they're used more and more often. Building rigorous mental health science into these apps gives a channel for that knowledge to reach those who need it."
+     },
+     {
+      "t": "Informal scaffolding for stress and suicide",
+      "l": "General-purpose AI companions offer a path to support students informally, steadying their stress and even countering suicidal thoughts.",
+      "k": "join",
+      "b": "A flexible role, better models and research inside popular apps add up to one pathway. Conversation, a sense of embodiment and deep engagement together let a generalist companion act as *scaffolding*: support that holds someone up outside any clinic, during the hours and moods when no person is there.",
+      "q": "scaffolding their stress and mental health and even countering suicidal ideation.",
+      "p": 5
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "npj Mental Health Research",
+ "sub": "AI and chatbots"
+}

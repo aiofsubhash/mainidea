@@ -1,0 +1,286 @@
+{
+ "slug": "wysa-empathy-driven-conversational-agent",
+ "title": "An Empathy-Driven, Conversational Artificial Intelligence Agent (Wysa) for Digital Mental Well-Being: Real-World Data Evaluation Mixed-Methods Study",
+ "author": "Becky Inkster, Shubhankar Sarda, Vinod Subramanian",
+ "year": "2018",
+ "kind": "paper",
+ "themes": [
+  "Mental health and therapy",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "JMIR mHealth and uHealth journal article. The text has no page markers, so quotes are cited by section heading.",
+  "url": "https://doi.org/10.2196/12106",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "More chatbot use, more relief from depression",
+  "l": "People with strong depression symptoms who used the Wysa chatbot app more often improved more than people who barely used it, which is early but promising evidence.",
+  "b": "The authors watched real, anonymous users of a free mental well-being chatbot. Users who chatted with it between two depression check-ins showed a bigger drop in symptoms than users who only showed up for the check-ins.\n\nMost feedback said the app helped. The authors are careful: this is a small, unrandomized first look, and an app should support, not replace, professional care for serious problems.",
+  "q": "The real-world data evaluation findings on the effectiveness and engagement levels of Wysa app on users with self-reported symptoms of depression show promise.",
+  "p": "Abstract, Conclusions",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A team linked to the app's maker, Touchkin, tested an early version of Wysa using data from the second half of 2017.",
+    "k": "context",
+    "b": "Wysa was a young app at the time, free on phones, with a paid human coach option the study left out. Two earlier trials of automated chatbots (one was Woebot) had just reported positive results, and this study set out to add real-world evidence rather than lab-trial evidence."
+   },
+   {
+    "t": "Human therapy alone can't reach everyone",
+    "l": "Depression is common and costly, and there are far too few therapists to treat everyone who needs help.",
+    "c": [
+     {
+      "t": "Depression is the biggest cause of disability",
+      "l": "About 300 million people, roughly 4 to 5 percent of humanity, live with depression, and it harms daily life and relationships.",
+      "b": "Severe depression can lead to suicide, which in 2015 was the second leading cause of death for people aged 15 to 29. Depression also damages *psychosocial functioning*: a person's ability to handle daily tasks and keep up relationships."
+     },
+     {
+      "t": "The costs keep climbing",
+      "l": "Depression costs economies hundreds of billions each year, much of it in lost work.",
+      "b": "In the US, major depression cost about 210 billion dollars a year by 2010, up over a fifth in five years. For every dollar spent treating it, several more went on related illness and lost productivity. In the UK, employers lose tens of billions a year, over half from *presenteeism*: people at work but unable to function well.",
+      "e": "An employee who shows up every day but can't concentrate costs the company more, in total, than one who takes sick days."
+     },
+     {
+      "t": "Too few helpers, long waits, stigma",
+      "l": "There is about one psychiatrist per 100,000 people worldwide, waits can last years, and many people fear being judged.",
+      "b": "Governments spend under 2 percent of health budgets on mental health. In the UK, two thirds of mental health trusts had year-long waits before therapy began. People also hold back because of *perceived public stigma*: the sense that others look down on those who seek help."
+     },
+     {
+      "t": "Therapy sessions happen only now and then",
+      "l": "A therapist helps during the session, but nobody is there at 2 a.m. when things get bad.",
+      "q": "Face-to-face psychotherapy alone provides only point-in-time support and cannot scale quickly enough to address this growing global public health challenge.",
+      "p": "Abstract, Background"
+     },
+     {
+      "t": "An always-on support layer is needed",
+      "l": "Since therapists can't scale, an extra kind of help that is available anytime and to anyone could fill part of the gap.",
+      "k": "join",
+      "b": "The size of the problem, its cost, the shortage of help and the gaps between sessions all point the same way: something cheap, private and always available should sit alongside human care. It has to stay a supplement, though."
+     }
+    ]
+   },
+   {
+    "t": "Wysa listens and teaches proven skills",
+    "l": "Wysa is a text chatbot that responds to how you feel and guides you through techniques from established therapies.",
+    "c": [
+     {
+      "t": "It responds to emotions in text",
+      "l": "You type how you're feeling and the bot replies in a way that fits your mood and situation, anytime, for free.",
+      "b": "The conversation path differs for each person, depending on what they write. The goal is not diagnosis but building *resilience*, the ability to bounce back from stress."
+     },
+     {
+      "t": "Its tools come from evidence-based therapy",
+      "l": "The bot weaves in techniques from cognitive behavioral therapy, mindfulness and other tested approaches.",
+      "b": "These include:\n- **CBT**, which helps you spot and question unhelpful thoughts\n- **dialectical behavior therapy**, for handling strong emotions\n- **motivational interviewing**, which helps you find your own reasons to change\n- **mindfulness** and small guided actions\n\nThey target anxiety, sleep, focus, worry, loss and conflict. A scientific advisory board approves all content."
+     },
+     {
+      "t": "A mirror for self-reflection",
+      "l": "The app works by giving you something outside yourself to think out loud to, which answers back.",
+      "q": "The Wysa app assists users to develop positive self-expression by using AI to create an external and responsive self-reflection environment.",
+      "p": "Introduction, Wysa"
+     },
+     {
+      "t": "No names, no sign-up",
+      "l": "Wysa never asks who you are, which keeps users private and may make them more willing to open up.",
+      "q": "There is no user registration to sign in and no personal identifiable information is asked at any time during app use.",
+      "p": "Introduction, Wysa"
+     },
+     {
+      "t": "People open up to machines",
+      "l": "Earlier studies found people sometimes tell a computer more than they tell a person.",
+      "b": "In one study, people reported more trauma symptoms to a virtual human interviewer than in a standard assessment. Internet and app-based self-help, and text chats with counselors, had already shown benefits for depression, though some app trials were mixed."
+     },
+     {
+      "t": "Private, scalable, skill-building company",
+      "l": "Together these features promise a helper that is always there, private and grounded in real therapy, at almost no cost per user.",
+      "k": "join",
+      "b": "Emotional responsiveness makes people want to talk, evidence-based tools give the talk a purpose, anonymity lowers the barrier, and prior research suggests people will actually use it. Whether it helps is the question the study asks."
+     }
+    ]
+   },
+   {
+    "t": "Studying real users in the wild",
+    "l": "Instead of a lab trial, the authors analyzed data the app already collected from strangers who downloaded it themselves.",
+    "c": [
+     {
+      "t": "Anonymous users over eight weeks",
+      "l": "The study looked at people worldwide who installed Wysa from the Google Play Store between July and September 2017.",
+      "b": "Users had agreed to terms allowing anonymized data to be used for research. No extra questionnaires were added; the study used only what people typed during normal use. Most users were in American time zones, then Europe and Asia."
+     },
+     {
+      "t": "Only the most severe symptoms counted",
+      "l": "Users got in only if they scored the maximum on the first two depression questions.",
+      "b": "The app asks the **PHQ-9**, a standard nine-question depression survey about the past two weeks. Its first two questions, the **PHQ-2**, ask about feeling down and losing interest. A score of 6 means both happened nearly every day. With no doctor to check, the authors picked the strictest cutoff.",
+      "q": "we selected the most stringent threshold based on recommendations in the scientific literature",
+      "p": "Methods, Quantitative Measurement"
+     },
+     {
+      "t": "High users versus low users",
+      "l": "Users who chatted at least once between their two check-ins were compared with users who only showed up for the check-ins.",
+      "b": "Both groups took the PHQ-9 twice, at least 14 days apart. 108 people were **high users** and 21 were **low users**. Because both groups had the app for the whole period, they likely had similar expectations."
+     },
+     {
+      "t": "Numbers plus words",
+      "l": "The study combined symptom scores with users' feedback and a check of how often they pushed back on the bot.",
+      "b": "This is a *mixed-methods* design. The numbers measure impact. The feedback measures experience, sorted into themes with *thematic analysis*, a standard way of grouping answers by meaning. The pushback count measures how well the bot understood people."
+     },
+     {
+      "t": "A cheap quasi-experiment from built-in data",
+      "l": "The design gives a quick, low-cost first look at whether a chatbot helps, at the price of weaker proof than a randomized trial.",
+      "k": "join",
+      "b": "Anonymous real-world users, strict screening, a usage-based comparison and several kinds of data together make a *quasi-experiment*: a before-and-after study without random assignment. It can scale easily but can't rule out every other explanation."
+     }
+    ]
+   },
+   {
+    "t": "Heavy users improved more",
+    "l": "Everyone's scores dropped, but high users' scores dropped noticeably more than low users'.",
+    "c": [
+     {
+      "t": "Extreme scores drift back anyway",
+      "l": "Both groups improved, partly because people picked at their worst moment tend to look better next time regardless.",
+      "b": "This is *regression to the mean*. If you select people with the highest possible score, many will score lower later just by chance. So the drop within each group can't be credited to the app.",
+      "q": "The authors expected that regression to the mean (whereby values that are initially measured as extreme are more likely to be moderate on subsequent measurement) might play a role in this apparent large improvement",
+      "p": "Results, Impact Analysis",
+      "e": "A golfer who shoots their worst round ever will probably do better next week even without a lesson."
+     },
+     {
+      "t": "The gap between groups is the real signal",
+      "l": "High users' scores fell by about 5.8 points on average, low users' by about 3.5, a difference unlikely to be chance.",
+      "b": "The authors used a **Mann-Whitney U test**, which compares two groups without assuming the data is neatly bell-shaped (P=.03). The effect size of 0.63 means a randomly picked high user had a 63 percent chance of improving more than a randomly picked low user. That is roughly a medium effect. A second check with outliers removed agreed.",
+      "q": "Although the comparison group of “low users” does not fully constitute a control group, it provided an attempt to account for regression to the mean",
+      "p": "Discussion, Principal Findings"
+     },
+     {
+      "t": "The effect fades with milder cases",
+      "l": "When the entry bar was lowered to include less severe users, the advantage of high users got weaker.",
+      "b": "With a PHQ-2 cutoff of 5 the result was borderline, and at 4 weaker still. One reason may be that looser screening let in people who weren't really unwell, adding noise. The authors suggest a resilience scale might suit the general population better.",
+      "q": "One explanation is that the app is most effective for people who show more severe symptoms of depression.",
+      "p": "Discussion, Principal Findings"
+     },
+     {
+      "t": "These users were truly struggling",
+      "l": "Nearly 9 in 10 had a recent major life upheaval and 9 in 10 said daily tasks were hard to cope with.",
+      "b": "The most common upheaval was relationship trouble, especially breakups and family problems, followed by mental health changes, moving and bereavement. The authors cite research that how people rate their own ability to cope predicts later mental health, so improvement in such a low-coping group is notable.",
+      "q": "good mental health is not only the absence of symptoms but also what the user rates about his or her current ability to cope.",
+      "p": "Discussion, Principal Findings"
+     },
+     {
+      "t": "Engagement tracks with relief",
+      "l": "For people in real distress, actually using the app between check-ins went along with extra improvement beyond chance recovery.",
+      "k": "join",
+      "b": "Regression to the mean explains some of the drop, the between-group gap shows something more, the fading effect suggests the app suits severe cases best, and the users' hardships make the gain meaningful. Most high users (83 percent) used the app on more than four days."
+     }
+    ]
+   },
+   {
+    "t": "Most users said it helped",
+    "l": "About two thirds of feedback said the app was helpful and encouraging, while a third found it unhelpful or repetitive.",
+    "c": [
+     {
+      "t": "Most people gave feedback, mostly by tapping",
+      "l": "Three quarters of users answered the app's feedback questions, usually by choosing a ready-made button rather than typing.",
+      "b": "The app asked things like \"Have I been able to help you feel better yet?\" after sessions. There were 282 responses from 95 users, and only 17 people wrote free text. That limits how deep the analysis could go."
+     },
+     {
+      "t": "Two thirds favorable",
+      "l": "68 percent of responses said the conversations and tools made people feel better, mostly by picking \"Yes, Actually\".",
+      "b": "Favorable answers split into feeling *helped* and feeling *encouraged*. Almost all credited the chats and the mindfulness or physical activity tools."
+     },
+     {
+      "t": "One third less favorable",
+      "l": "32 percent said it hadn't helped yet, and some wanted the bot to understand them better or repeat itself less.",
+      "b": "Most of these said the chat or tools didn't help, or that they never tried the tools. About one in seven pointed to the bot misunderstanding or repeating itself. A few found it self-focused or bothersome."
+     },
+     {
+      "t": "Those in the worst shape liked it most",
+      "l": "Users who found daily life hard, especially after relationship trouble, gave mostly favorable feedback.",
+      "b": "Users who said they were coping fine gave mixed reviews. This fits the earlier finding that the app seems to do more for people with more severe symptoms."
+     },
+     {
+      "t": "A familiar chatbot experience",
+      "l": "The split of praise and complaints closely matched an earlier chatbot trial, suggesting a common user experience.",
+      "k": "join",
+      "b": "Mostly button-based feedback, a favorable majority, specific complaints and stronger approval from those struggling add up to a recognizable pattern. In the Woebot trial, 65 percent of participants were favorable and 35 percent less so, close to this study's 68 to 32. Users in both praised the help, encouragement and a sense of fun, and complained about repetition.",
+      "q": "suggesting users in both the studies reported a similar experience with a chatbot app.",
+      "p": "Discussion, Comparison With Prior Work"
+     }
+    ]
+   },
+   {
+    "t": "Listening well can be measured",
+    "l": "Counting how often users push back on the bot shows how well it understands them.",
+    "c": [
+     {
+      "t": "Objections are refusals and complaints",
+      "l": "Users objected in only 1.58 percent of over 8,000 messages, either refusing a suggestion or saying the bot got them wrong.",
+      "b": "Every message was hand-tagged. A *refusal* is like \"I don't want to do this\". A *complaint* is like \"That's not what I said\". For an empathy app, misreading someone in distress is a real failure."
+     },
+     {
+      "t": "The detector misses too many",
+      "l": "The app's automatic objection detector was right 99 percent of the time overall, but caught only about 6 in 10 real objections.",
+      "b": "Because objections are rare, a detector can score high *accuracy* just by saying \"no objection\" almost always. The telling numbers are *precision* (75 percent of flagged messages were real objections) and *recall* (62 percent of real objections were caught). Messages with emoji or several lines were skipped entirely.",
+      "e": "A smoke alarm that never rings is right on almost every day, yet useless on the day of the fire."
+     },
+     {
+      "t": "Depressed users object more",
+      "l": "Users with severe symptoms objected about twice as often as all app users combined.",
+      "q": "This might indicate that users with high self-reported symptoms tend to object more during their conversation with a well-being app.",
+      "p": "Discussion, Comparison With Prior Work"
+     },
+     {
+      "t": "Objection rate as an empathy benchmark",
+      "l": "Tracking objections over time gives chatbot makers a simple number to improve, and better detection matters most as users multiply.",
+      "k": "join",
+      "b": "Rare but meaningful objections, an imperfect detector and higher pushback from the most vulnerable users together argue for treating the objection rate as a core metric and building stronger models to catch it in real time.",
+      "q": "Continuous measurement of the objection rate can help provide an internal benchmark for chatbot apps to improve upon their engagement efficiency.",
+      "p": "Discussion, Principal Findings"
+     }
+    ]
+   },
+   {
+    "t": "A promising supplement, not yet proven",
+    "l": "The results match other digital therapies, but the study's weaknesses mean only bigger, longer trials can confirm them.",
+    "k": "join",
+    "b": "The gap shows the need, Wysa's design offers a candidate, the method makes testing cheap, the score gap and feedback show promise, and objection tracking shows where to improve. What they add up to is hope backed by a first, limited test.",
+    "q": "However, further work is required to validate these initial findings in much larger samples and across longer periods.",
+    "p": "Abstract, Conclusions",
+    "c": [
+     {
+      "t": "On par with other digital therapy",
+      "l": "Wysa's effect size was about the same as an earlier chatbot trial and within the range of online human-led therapy.",
+      "b": "The 0.63 effect converts to a *Cohen's d*, a common effect size scale, of about 0.47. The Woebot trial reported 0.44 on the same depression survey. Two web-based human therapy trials ranged from 0.18 to 0.81, and a 2018 review of computer therapy for major depression found 0.51 to 0.81."
+     },
+     {
+      "t": "The proof is still weak",
+      "l": "Without random assignment, medical histories or a real diagnosis, other explanations can't be ruled out.",
+      "b": "The limits include:\n- no randomization, so biases go unhandled\n- no clinical history or other conditions known\n- the PHQ screens for depression but does not diagnose it\n- small, lopsided groups (108 versus 21)\n- no data on age, gender or income\n- little written feedback",
+      "q": "A lack of a randomized controlled environment would lead to nonhandling of biases.",
+      "p": "Discussion, Limitations of the Study"
+     },
+     {
+      "t": "Design itself might be doing the work",
+      "l": "High users saw more of the app's colors, icons and features, which could affect mood in ways the study can't separate.",
+      "q": "There is a need to insulate the app’s design (such as color themes, font types, text alignments, icons, and emoticons) from contributing to the effects observed.",
+      "p": "Discussion, Limitations of the Study"
+     },
+     {
+      "t": "Support, never a replacement",
+      "l": "Apps like this should add to care, not stand in for a professional when problems are serious.",
+      "q": "Although such a technology can help manage these barriers, they should never replace time with a health care professional for more severe mental health problems.",
+      "p": "Abstract, Background"
+     },
+     {
+      "t": "The app can study itself as it helps",
+      "l": "Because the chatbot already collects feedback in the moment, it can become a tool for large, ongoing studies that improve it.",
+      "k": "join",
+      "b": "Matching effect sizes justify more research, the weaknesses define what that research must fix, and the supplement-only role sets its limits. The authors propose:\n- larger, longer studies that also track user retention\n- *ecological momentary assessment*, quick check-ins in daily life that capture mood as it happens rather than from memory\n- using conversation itself to learn context about anonymous users and personalize help\n- stronger models to catch objections early, making the bot more empathetic and ethical"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "JMIR mHealth and uHealth",
+ "sub": "AI and chatbots"
+}

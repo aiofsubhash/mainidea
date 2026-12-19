@@ -1,0 +1,319 @@
+{
+ "slug": "cubesat-communications-advances-challenges",
+ "title": "CubeSat Communications: Recent Advances and Future Challenges",
+ "author": "Nasir Saeed, Ahmed Elzanaty, Heba Almorad, Hayssam Dahrouj, Tareq Y. Al-Naffouri, Mohamed-Slim Alouini",
+ "year": "2019",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "arXiv preprint 1908.09501v2 (April 2020). Page numbers are the printed page numbers in the preprint header, which match the PDF pages.",
+  "url": "https://arxiv.org/abs/1908.09501",
+  "license": "open access"
+ },
+ "tree": {
+  "t": "Tiny satellites can connect the whole planet",
+  "l": "CubeSats are cheap enough to fill the sky, and if every layer of their radio system is built around their tight power and size limits, they can give the whole Earth, and even space, an internet connection.",
+  "b": "This paper is a survey. It gathers what researchers know about how CubeSats talk to the ground and to each other, layer by layer: where they fly, what happens to their signals, how much power a link needs, how bits are encoded, and how data is routed.\n\nThe thread through all of it is one tension. CubeSats are cheap and fly low, which is great for coverage and delay. But they are small, so they have little power, small antennas and weak computers. Every design choice is a way to get reliable communication out of that weak hardware.\n\nThe authors argue the field has spent its energy on remote sensing, taking pictures and measurements, and that the bigger prize is communication: a network of small satellites that brings connectivity to places with none.",
+  "q": "With the development of these small satellites, space technology is becoming cheaper, closer, and smaller",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A boom in commercial space and a gap in earlier reviews led a group at KAUST and Effat University to write a survey focused on how CubeSats communicate.",
+    "k": "context",
+    "b": "The CubeSat idea started at Stanford in 1999 as a way to build very cheap, light satellites from standard parts. Since then more than a thousand CubeSat missions have flown. Market forecasts put space revenue at $22 billion by 2024, and companies like SpaceX, OneWeb, Google and Facebook are chasing internet from small satellites.\n\nEarlier surveys mostly counted missions: how many launched, from which countries, how many failed. Only a few looked at communications at all, and none tied together modulation, coding, networking, constellation design and cost. This paper sets out to fill that gap."
+   },
+   {
+    "t": "Cheap, standard, and starved for power",
+    "l": "CubeSats are built from identical 10 cm cubes with off-the-shelf parts, which makes them cheap, but it also caps how much power they can spend on talking to Earth.",
+    "c": [
+     {
+      "t": "A satellite built from standard cubes",
+      "l": "The basic unit is a 10 cm cube weighing about 1.33 kg, and bigger CubeSats are just stacks of these units, from 1U up to 16U.",
+      "b": "Satellites are grouped by weight, from femto (under 0.1 kg) to mini (up to 1000 kg). CubeSats sit in the pico and nano range and have become the most popular kind.\n\nThe cube shape was chosen on purpose: it gives enough surface for solar cells and keeps the temperature stable in space. The standard design also calls for cheap commercial components, which is what keeps costs low.",
+      "e": "A 2U CubeSat is two cubes stacked: 10 by 10 by 20 cm and about 2.66 kg, roughly the size of a loaf of bread."
+     },
+     {
+      "t": "One watt to talk to Earth",
+      "l": "A CubeSat may transmit to the ground with at most 1 watt, while the ground station can shout back with 100 watts.",
+      "b": "Power comes from the sun. Solar cells mounted on the body give only 1 to 7 watts, while fold-out solar wings can give 20 to 60 watts in full sunlight.\n\nThe downlink, from satellite to ground, is limited to 1 watt (30 dBm). The uplink, from ground to satellite, can use 100 watts (50 dBm). So the weak direction is almost always the satellite talking down, and much of the paper is about squeezing reliable data out of that one watt.",
+      "e": "It is like a person whispering from a moving car to a friend who can answer through a megaphone."
+     },
+     {
+      "t": "Missions from the poles to Mars",
+      "l": "CubeSats have already provided polar internet, tested lasers, forecast weather, watched the ionosphere and relayed signals from Mars.",
+      "b": "The missions fall into four broad fields: communications, Earth remote sensing, space tethering and biology. Some examples:\n\n- **Communications:** KIPP gave 40 Mbps links near the North and South Poles; Radix tested laser downlinks.\n- **Earth science:** Lemur-2 combined weather prediction with ship tracking; QuakeSat looked for low-frequency signals thought to come before earthquakes; DICE measured the ionosphere.\n- **Space science:** OLFAR plans a swarm of 50 or more CubeSats in lunar orbit as a giant radio telescope; MarCO was the first CubeSat mission to deep space, relaying telecommunications from Mars.\n\nBigger small satellites (not CubeSats) like Starlink, OneWeb, Telesat LEO and Kuiper aim at internet for everyone."
+     },
+     {
+      "t": "Many cheap satellites, each one weak",
+      "l": "Low cost lets CubeSats fly in large numbers for many jobs, but their tiny power budget means communication has to be designed with great care.",
+      "k": "join",
+      "b": "The standard cube makes satellites cheap. The missions show they are useful. The power ceiling shows the catch: each satellite is a weak transmitter.\n\nPut together, the strategy is clear. Use many satellites instead of one big one, and design every part of the link so that little power still carries the data."
+     }
+    ]
+   },
+   {
+    "t": "Coverage is designed, not given",
+    "l": "Because a low-flying CubeSat sees only a small patch of Earth, getting coverage depends on antennas, orbits, and how many satellites fly together.",
+    "c": [
+     {
+      "t": "Low orbit means small footprints",
+      "l": "Flying low is cheap and fast, but each satellite sees so little ground that global coverage needs over a hundred of them.",
+      "b": "CubeSats fly in low Earth orbit (LEO) because it is cheaper and simpler. The price is a small footprint compared with satellites in medium orbit (MEO) or geostationary orbit (GEO).\n\nThe number of satellites needed depends on altitude and on the **elevation angle**, the angle of the satellite above the horizon as seen from the ground. If you insist on a higher minimum angle, or fly lower, you need more orbital planes and more satellites per plane. Raising the orbit from 500 to 900 km cuts the numbers.",
+      "q": "more than 100 LEO satellites are required for global coverage, compared to fewer than ten MEO satellites",
+      "p": 4
+     },
+     {
+      "t": "Shaping the beam",
+      "l": "Small, low-power antennas have to cover a wide area and still point a strong beam at the ground station.",
+      "b": "Antennas for commands and status data are simple: patches, monopoles, turnstiles, helical antennas. Fast data needs high-gain antennas that point accurately, which is hard on something so small.\n\nDesigners have built folding reflectors and a folded panel reflectarray that packs away better and points well. Another trick is a **hybrid beam**: a wide, low-frequency beam covers a big area while narrow, high-frequency spot beams give fast data to specific places.",
+      "e": "It is like a lighthouse that sweeps a dim beam over the whole bay but can also shine a bright flashlight at one boat."
+     },
+     {
+      "t": "Three ways to arrange a constellation",
+      "l": "Walker, street-of-coverage and Flower constellations each spread satellites differently, trading ease of building against evenness of coverage.",
+      "b": "A **constellation** is a group of satellites coordinated to cover the globe or a region.\n\n- **Walker:** symmetric, all planes at the same tilt. Easy to build, but places beyond the tilt angle may get no coverage.\n- **Street-of-coverage:** planes pass near the poles and overlap like lanes. Coverage is strongest at the poles and weakest at the equator.\n- **Flower:** all satellites follow the same closed path relative to the rotating Earth. Better coverage and interesting formation flying, but harder to set up."
+     },
+     {
+      "t": "Swarms that share the work",
+      "l": "Clusters of many tiny satellites flying close together can improve coverage, if they can talk to each other and keep from drifting apart.",
+      "b": "DARPA's F6 project first tried a swarm that shared resources over inter-satellite links, but it was cancelled. Later, the KickSat-2 mission released 105 chip-sized satellites and showed a free-flying swarm is possible. Another study showed that a drifting swarm of three CubeSats could serve Internet of Things devices in the Arctic.\n\nThe two hard problems are inter-satellite communication and formation flight. Without control, air drag slowly pulls cluster members apart, so drag has to be modeled and the drift between satellites cancelled.",
+      "e": "Like a flock of birds, the swarm is only useful if each member keeps its distance and can hear its neighbors."
+     },
+     {
+      "t": "Coverage is shaped to the mission",
+      "l": "Antennas, orbit height, constellation shape and swarming are tuned together to cover exactly what a mission needs, globally or one region.",
+      "k": "join",
+      "b": "Small footprints create the need. Beam shaping stretches each satellite further. Constellation geometry decides where coverage falls. Swarms add more eyes. None of these is best in general; global internet needs many satellites, while remote sensing can get by with a few.",
+      "q": "Constellations should be designed according to their applications",
+      "p": 7,
+      "e": "Two perpendicular orbital planes with eight satellites each were enough to give 99% coverage of Alaska for air-traffic surveillance."
+     }
+    ]
+   },
+   {
+    "t": "Two kinds of links, two kinds of trouble",
+    "l": "Signals from a CubeSat to the ground fight the atmosphere and obstacles, while signals between CubeSats travel clean but must hit a moving target.",
+    "c": [
+     {
+      "t": "Radio to the ground, for now",
+      "l": "Lasers can send data to Earth much faster, but the atmosphere and pointing problems mean radio is the practical choice today.",
+      "b": "Laser downlinks are attractive: huge bandwidth, no license needed, little power and mass. One 1.5U CubeSat reached 100 Mbps by laser. Visible light links have also been tried.\n\nBut light going down through the air suffers from gas and aerosol absorption, turbulence from temperature and pressure changes, beam spreading, background light from the Sun and stars, and pointing errors from vibration. So radio (RF) links, like DICE's 3 Mbps in the UHF band, still carry most traffic. Hybrid radio and optical relays are one bridge.",
+      "q": "Therefore, RF systems are currently preferable over optical communication for C2G links.",
+      "p": 11
+     },
+     {
+      "t": "Modeling a signal that fades",
+      "l": "The radio signal reaching a phone or station on the ground rises and falls randomly, and statistical models describe how.",
+      "c": [
+       {
+        "t": "Three causes of fading",
+        "l": "The signal wobbles because of echoes, because buildings and trees block the direct path, and because the blocked power itself varies.",
+        "b": "This channel is called the **land mobile satellite (LMS)** channel. It differs from ground-to-ground radio because the satellite has little power and the link geometry is different. Low elevation angles are especially hard, since the weak signal needs a clear line of sight.\n\n- **Multipath fading:** scattered echoes add and cancel, causing fast, small changes.\n- **Line-of-sight shadowing:** terrain or buildings partly block the direct ray, causing slow, large changes.\n- **Multiplicative shadow fading:** random swings in the power of both direct and echo parts.",
+        "q": "the CubeSats’ low power requires a strong line of sight, which makes establishing the link at low elevation angles particularly challenging.",
+        "p": 8
+       },
+       {
+        "t": "Static models assume one fixed pattern",
+        "l": "Static models describe the signal strength with a single probability curve that does not change over time.",
+        "b": "Each model mixes known distributions to match measurements:\n\n- **Loo (1985):** Rayleigh echoes with log-normal shadowing; good in rural areas, but ignores Doppler.\n- **Corazza-Vatalaro:** adds a Rician term so it fits cities too.\n- **Patzold:** includes the **Doppler shift**, the frequency change caused by the satellite's fast motion, making it a better fit for LEO.\n- **Abdi:** uses a Nakagami distribution that gives closed-form formulas, which makes analysis easier.\n- Others model tree shadowing or the chance that buildings block the path from street geometry."
+       },
+       {
+        "t": "Dynamic models follow a moving satellite",
+        "l": "Dynamic models switch between several states as the environment changes, which suits a satellite racing across varied terrain.",
+        "b": "These models use **Markov chains**: the channel jumps between states such as clear, partly shadowed and blocked, each with its own statistics. Fontan's three-state model matched measurements across many bands. Scalise's model learns the number of states from data instead of fixing them. Salamanca's model, built for CubeSats, switches between Rayleigh fading at low elevation and Nakagami at high elevation."
+       },
+       {
+        "t": "Adaptive, Doppler-aware models fit CubeSats best",
+        "l": "The best channel model for a CubeSat changes state with its geometry, includes Doppler, and keeps the math simple enough to analyze.",
+        "k": "join",
+        "b": "The three causes of fading explain what has to be captured. Static models give tractable formulas, such as Nakagami's closed form, and Doppler realism. Dynamic models handle the fact that a CubeSat sweeps over cities, forests and fields in minutes. Combining them points to finite Markov models tuned to CubeSat geometry."
+       }
+      ]
+     },
+     {
+      "t": "Satellite to satellite, light shines",
+      "l": "Between CubeSats there is no air, so laser links can be extremely fast, provided both satellites can find and track each other.",
+      "b": "Radio between satellites does not need precise pointing, but at high frequencies it needs more power and neighbors on the same band interfere. The QB-50 swarm used radio links among dozens of CubeSats.\n\nLasers between two LEO satellites have reached 5.6 Gbps with almost no errors. Their problems are pointing and tracking two objects moving at different speeds, Doppler shift, and noise from the Sun. Steering mirrors and tracking methods help. LED-based visible light is another light, low-power option, though sunlight lowers its signal quality.",
+      "q": "the optical beam for C2C communication in free space channels is not subject to atmospheric turbulence.",
+      "p": 11
+     },
+     {
+      "t": "Each link gets its own medium",
+      "l": "Use radio for the messy trip down to Earth and light for the clean trip between satellites, with channel models that keep up with motion.",
+      "k": "join",
+      "b": "Ground links face weather, buildings and trees, so robust radio plus a good fading model wins for now. Inter-satellite links face only distance and pointing, so light can deliver its speed. The common need on both sides is cheap, light pointing systems that fit a CubeSat's size and power.",
+      "q": "RF waves provide better coverage at the cost of low data-rate links, while optical waves provide high-speed links but require accurate pointing and acquisition methods.",
+      "p": 7
+     }
+    ]
+   },
+   {
+    "t": "The link budget sets what is possible",
+    "l": "A link budget adds up transmit power, antenna gains and every loss along the way to say whether a link will be reliable.",
+    "c": [
+     {
+      "t": "Energy per bit against noise",
+      "l": "The key number is how much signal energy each bit carries compared with the background noise at the receiver.",
+      "b": "This ratio is written Eb/N0. It goes up with transmit power and with the gains of the two antennas. It goes down with total losses, with the receiver's noise temperature, and with the data rate: send faster, and each bit gets less energy.\n\nSince the CubeSat's transmit power and antenna gain are both small, the other terms have to carry the load.",
+      "e": "In the paper's example, a CubeSat transmits at 15 dBm through a 0 dBi antenna to a 12 dBi ground antenna at only 2.4 kbps."
+     },
+     {
+      "t": "Four ways the signal gets lost",
+      "l": "Signal power drains away through distance, the atmosphere, mismatched antenna orientation and imperfect aiming.",
+      "b": "- **Free-space path loss:** power spreads out, falling with the square of distance, and grows with frequency.\n- **Atmospheric loss:** absorption and scattering by gases and rain.\n- **Polarization loss:** the receiving antenna is not aligned with the wave's orientation.\n- **Misalignment loss:** the antennas are not pointed exactly at each other.\n\nThe total loss is these four multiplied together."
+     },
+     {
+      "t": "Elevation angle rules the distance",
+      "l": "A satellite straight overhead is closest and easiest to hear; near the horizon it is far away and the signal weakens.",
+      "b": "The distance between station and satellite is shortest at a 90 degree elevation angle and grows sharply toward the horizon. Path loss follows. Higher orbits and higher frequencies add more loss. The paper's plots show signal quality depends heavily on elevation angle, swinging by up to about 12.5 dB as a CubeSat rises from low on the horizon to overhead.",
+      "e": "It is like listening to someone walking past: clearest when they pass right by you, faint when they are far down the street."
+     },
+     {
+      "t": "Narrow beams punish tiny aiming errors",
+      "l": "For radio, a small pointing error costs less than 1 dB, but a laser's narrow beam can miss almost entirely.",
+      "b": "Misalignment loss depends on the ratio of pointing error to beamwidth. Wide radio beams forgive mistakes, so designers just fold this loss into the safety margin. Laser beams are so narrow that accurate pointing becomes essential; gimbals, like NASA's rotary-tilting gimbal for CubeSats, help steer them.",
+      "q": "a tiny pointing error can lead to severe degradation in performance, due to the narrow beamwidth.",
+      "p": 13
+     },
+     {
+      "t": "Link quality swings within every pass",
+      "l": "Because distance and angle change minute by minute, a CubeSat's link is strong overhead and weak near the horizon, every time it passes.",
+      "k": "join",
+      "b": "The Eb/N0 formula says what matters, the four losses say where power goes, the elevation angle makes those losses change over a pass, and pointing explains why lasers are fragile. The result is a link whose quality is never constant, which is the problem the coding and modulation choices must solve."
+     }
+    ]
+   },
+   {
+    "t": "Encoding bits for a weak, shifting link",
+    "l": "The choice of how to turn bits into radio waves, and how much error-correcting redundancy to add, depends on bandwidth, data volume and the time the satellite is in view.",
+    "c": [
+     {
+      "t": "Bandwidth decides simple or dense signals",
+      "l": "With plenty of bandwidth, simple signals plus strong error correction save power; with little bandwidth, denser signals are needed to fit the data.",
+      "b": "In the X-band, up to 375 MHz may be available for about 150 Mbps of data. There, simple binary modulation with heavy, low-rate error-correcting codes is best, because extra redundancy lets the satellite use less power.\n\nIn the S-band, NASA missions may get only 5 MHz. Then denser schemes like 8-PSK, which pack more bits into each symbol, plus lighter codes such as rate-7/8 LDPC, are needed for spectrum efficiency."
+     },
+     {
+      "t": "Too much data, too little time",
+      "l": "A satellite is only in view of a ground station for minutes, so a lot of data may need many passes or many stations.",
+      "b": "The ground pass is the window when the CubeSat can see a station. If data piles up faster than passes can empty it, the mission needs faster, more bandwidth-efficient links.\n\nA precipitation-monitoring CubeSat generates 1.73 Gb a day but can send only 50 kbps, transmitting 25% of the time to save power. With 10.8 minute passes, it needs 53 passes and a network of 25 ground stations. A more efficient modulation would cut the stations needed.",
+      "q": "if the generated data volume is very high, the spectrum efficiency should increase by using higher-order modulation schemes.",
+      "p": 15
+     },
+     {
+      "t": "Constant-envelope signals suit cheap amplifiers",
+      "l": "Signals whose strength stays steady let a CubeSat run its power amplifier hard and efficiently without distortion.",
+      "b": "Cheap amplifiers distort signals whose amplitude varies, and most higher-order schemes are vulnerable to this. **GMSK** and filtered **OQPSK** keep a constant envelope, so amplifiers can run at full power efficiently. GMSK has a cleaner spectrum and let one receiver pick up signals as weak as about -102 dBm, but its error rate is worse than OQPSK. The CCSDS, the international committee for space data standards, recommends GMSK and filtered OQPSK across S, X and Ka bands."
+     },
+     {
+      "t": "Adapt as the pass unfolds",
+      "l": "Since signal quality can change by over 12 dB during one pass, the satellite should change its modulation and coding on the fly.",
+      "b": "Rain or a rising elevation angle can change the link a lot in minutes. **Adaptive modulation and coding** switches to denser, faster schemes when the signal is strong and back to robust ones when it is weak. This needs an accurate estimate of signal strength on the satellite, for example a carrier-to-noise estimator based on a fast Fourier transform.\n\nCombining coding and modulation in one design, as in trellis coded modulation, also gives real power gains."
+     },
+     {
+      "t": "Many small satellites act as one antenna",
+      "l": "A single CubeSat has no room for several antennas, so several CubeSats can cooperate to act like one multi-antenna system.",
+      "b": "On the ground, MIMO uses multiple antennas to boost links. A CubeSat's antennas would sit too close together to help. Instead, separate satellites each with one antenna can work as a virtual array, for example using Alamouti's space-time code; simulations show better error rates than a single link. The hard parts are keeping the satellites' timing and phase in sync and the delay of the links between them.\n\nA related idea is to put complexity on the ground: a lunar design used a simple decoder in space and left the heavy decoding to the Earth station.",
+      "q": "most CubeSats cannot support multiple antennas due to size and cost limitations.",
+      "p": 15
+     },
+     {
+      "t": "Fit the waveform to the mission and the moment",
+      "l": "No single scheme is best; the right encoding balances power, bandwidth, data volume, pass time and how much computing the satellite can afford.",
+      "k": "join",
+      "b": "Bandwidth sets the basic style, data volume and pass time set the speed needed, cheap amplifiers favor steady signals, changing conditions call for adaptation, and cooperation stands in for missing antennas. Together they turn a weak, swinging link into usable throughput."
+     }
+    ]
+   },
+   {
+    "t": "A network built for gaps and scarcity",
+    "l": "Above the radio link, CubeSats need ways to share channels, route data across hops, and manage the network with software, all while often out of contact.",
+    "c": [
+     {
+      "t": "Sharing the airwaves",
+      "l": "When many CubeSats talk at once, access rules decide who transmits when, and crowded clusters suffer the longest delays.",
+      "b": "This is the job of the **medium access control (MAC)** layer. A collision-avoidance protocol tested on 1U CubeSats showed big delays in tight clusters, where many satellites share one band nearby, so it suits only delay-tolerant missions.\n\nA hybrid TDMA/CDMA design gives each swarm a master satellite: slaves talk only to their master, using time slots or unique codes, and masters pass data on. It scales well with low delay. NOMA, which lets users share the same resource at different power levels, gave very reliable visible-light links in clusters."
+     },
+     {
+      "t": "Hop, store, and forward",
+      "l": "Passing data through several satellites saves power, and storing it until the next contact copes with satellites that are often out of reach.",
+      "b": "Routing protocols choose paths by bandwidth, reliability, delay and power, from shortest-path methods to ones that avoid links known in advance to be infeasible.\n\nBecause satellites are not always in contact, **delay-tolerant networking** holds data until the next pass. Contact graph routing plans paths from known future contact times and sends only when the satellite has enough energy. CubeSat Torrent splits big files into chunks spread across a cluster to cut delay.",
+      "q": "Since CubeSats have low power capabilities, multi-hop routing can significantly reduce their power consumption.",
+      "p": 16
+     },
+     {
+      "t": "Software runs the network",
+      "l": "Software-defined networking moves control out of fixed hardware so the satellite network can be reconfigured, virtualized and managed centrally.",
+      "b": "Traditional satellite networks are rigid because they depend on hardware. **SDN** (software-defined networking) and **NFV** (network function virtualization) separate the decisions from the devices.\n\nOne architecture has three layers: infrastructure (CubeSats, sensors, gateways), control and management, and a policy layer that gives users an abstract view. SDN-enabled satellites can run programmable radio functions, follow controller rules, host virtual satellites and switch between radio and optical bands. A multi-band SDN radio reached 489 Mbps with millimeter waves versus 35 Mbps in the S-band. Where to put controllers (GEO, LEO or ground) is its own design question."
+     },
+     {
+      "t": "Reliable or frugal at the application layer",
+      "l": "For IoT apps over satellites, MQTT is reliable but power-hungry, while CoAP is lighter and more efficient but less reliable.",
+      "b": "Little work exists here. MQTT, first designed by IBM for satellites, routes messages through a broker over TCP, which is reliable but wastes energy and makes throughput jumpy. CoAP runs over UDP with small overhead, saving energy at the cost of reliability."
+     },
+     {
+      "t": "Intermittent, power-aware, software-controlled networking",
+      "l": "CubeSat networks work by accepting gaps, spending energy only when worthwhile, and letting software reshape the network as needs change.",
+      "k": "join",
+      "b": "Access rules keep crowded clusters from jamming each other, routing and store-and-forward handle broken contact, SDN adds flexibility, and lightweight application protocols save energy. The common rule is the same as at the radio layer: design for scarcity and intermittency instead of fighting them."
+     }
+    ]
+   },
+   {
+    "t": "Toward an Internet of space things",
+    "l": "Put all these layers together and CubeSats become the building blocks of a network that links devices on Earth and in space, reaching places nothing else does.",
+    "k": "join",
+    "b": "Coverage design, link choices, power budgets, adaptive encoding and flexible networking are each answers to the same weak-hardware problem. Combined, they let a cloud of cheap satellites act as one connected system. The authors call this the **Internet of space things (IoST)** and lay out the open problems that remain.",
+    "q": "CubeSat technology is a key enabler for the emerging Internet of space things",
+    "p": 20,
+    "c": [
+     {
+      "t": "Joining 5G and beyond",
+      "l": "CubeSats could plug into next-generation mobile networks to reach users that towers cannot.",
+      "b": "One design pairs nano-satellites with 5G: millimeter waves on the ground, radio for satellite links. Because CubeSats are everywhere at once and cover large areas, they are strong candidates for closing the gap between connected and unconnected regions. Studies are still few, at both the physical and network layers."
+     },
+     {
+      "t": "Scheduling scarce contacts and energy",
+      "l": "With few transceivers and limited battery and storage, CubeSats need smart schedules for what to send, when, and through which contact.",
+      "b": "One method plans data under random arrivals while juggling battery, buffer and contact choice, and downloads much more data. Another scheduler runs four times faster than integer programming and folds in orientation and orbit to maximize coverage. A task scheduler keeps solar panels near peak output, saving about 5% energy. These models still need testing on real missions, and joint scheduling with routing is an open question."
+     },
+     {
+      "t": "Low-power IoT straight from orbit",
+      "l": "LoRa, a long-range, low-power radio used for IoT on Earth, can work from CubeSats to connect sensors in deserts, forests and farms.",
+      "b": "Ground-based low-power wide-area networks do not reach remote areas because it is not economical. LEO nanosatellites could. But Doppler shift and delay mean ground IoT techniques cannot be copied directly. Experiments found LoRa holds up above about 550 km, while fast Doppler changes at lower altitudes, as a satellite passes overhead, hurt it and shorten sessions. Interference with ground networks must be managed with cognitive radio or spread spectrum, and IoT protocols trimmed to cut overhead.",
+      "q": "at higher orbits with altitudes more than 550 km, LoRa modulation is immune to the Doppler effect.",
+      "p": 19
+     },
+     {
+      "t": "Mixing satellites, balloons and drones",
+      "l": "CubeSats can relay between big satellites and support high-altitude platforms and drones in one layered network.",
+      "b": "CubeSats could relay between GEO and MEO satellites and carry backhaul traffic for high-altitude platforms (HAPs) and high-flying UAVs. Such hybrid designs are still hypothetical, and linking such different, moving systems in an uncertain space environment is hard. Open SDN questions, like dynamic configuration for service quality and adding services without disrupting the network, belong here too."
+     },
+     {
+      "t": "Machines learning to share the spectrum",
+      "l": "Future CubeSats could use machine learning to shift power and spectrum across many frequency bands as conditions change.",
+      "b": "Limited bandwidth means low data rates and high delay. The authors envision multi-band CubeSats spanning microwaves, millimeter waves, terahertz and optical, with smart allocation. A deep neural network trained with random hill-climbing on real Iridium NEXT trajectories, accounting for Doppler and heavy rain fade, improved inter-satellite throughput to multiple Gbps. New transceivers and antennas are still needed."
+     },
+     {
+      "t": "Connecting beyond Earth",
+      "l": "Plans for settlements on Mars would need an internet that reaches deep space, and CubeSats could form it.",
+      "b": "Deep-space CubeSats would provide inter-satellite links, backhaul in space and data forwarding. The same network would also extend coverage to systems in rural areas on Earth. Iridium's 66 small satellites already host payloads for Earth sensing and space research."
+     },
+     {
+      "t": "Communication, not just sensing, closes the digital divide",
+      "l": "Most CubeSat work so far takes measurements, but the authors argue the real opportunity is using them to bring connectivity to everyone.",
+      "k": "join",
+      "b": "Integration with mobile networks reaches users, scheduling and learning squeeze the most out of scarce resources, LoRa links remote sensors, hybrid layers extend reach, and deep-space links carry it off-planet. Each points the same way: CubeSats as a communication system. The paper ends by calling these open problems, together with the existing work, a framework for tackling the global digital divide.",
+      "q": "Current CubeSat research is mostly focused on remote-sensing applications.",
+      "p": 20
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "IEEE Communications Surveys and Tutorials",
+ "sub": "Subsystems"
+}

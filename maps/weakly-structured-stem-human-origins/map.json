@@ -1,0 +1,266 @@
+{
+ "slug": "weakly-structured-stem-human-origins",
+ "title": "A Weakly Structured Stem for Human Origins in Africa",
+ "author": "Aaron P. Ragsdale, Timothy D. Weaver, Elizabeth G. Atkinson, Eileen G. Hoal, Marlo Möller, Brenna M. Henn and Simon Gravel",
+ "year": "2023",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Nature, vol. 617, 25 May 2023, pp. 755 to 763 (printed journal page numbers)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10208968/",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "Humans grew from connected African groups",
+  "l": "Our species did not come from one tidy ancestral group plus a mysterious 'ghost' archaic species, but from two or more similar African populations that kept swapping genes for hundreds of thousands of years.",
+  "b": "The paper calls this a **weakly structured stem**. The *stem* is the deep ancestry of all living humans. *Structured* means it was split into separate groups. *Weakly* means those groups stayed close cousins, because people kept moving between them.\n\nThis picture explains odd patterns in African DNA that earlier studies had blamed on interbreeding with an unknown archaic human species. It also says that the differences between living populations are mostly young, dating to the last 120,000 to 135,000 years.",
+  "q": "Such weakly structured stem models explain patterns of polymorphism that had previously been attributed to contributions from archaic hominins in Africa",
+  "p": 755,
+  "c": [
+   {
+    "t": "Bones across Africa, a simple tree in genes",
+    "l": "Fossils show early Homo sapiens features all over Africa, yet genetic models mostly assumed one ancestral population that branched like a tree.",
+    "k": "context",
+    "b": "Skulls from Jebel Irhoud in Morocco, Herto in Ethiopia and Klasies River in South Africa show modern human traits between 300,000 and 100,000 years ago. Middle Stone Age tool sites are spread across the continent too. Nobody knew which of these groups were real ancestors of people alive today.\n\nMeanwhile, the discovery that Europeans and Asians carry a little Neanderthal DNA inspired geneticists to add an unseen archaic 'ghost' population to African models. That improved the fit and set off a hunt for the ghost. The authors noticed that these studies only ever compared two options and used few or narrow African samples.",
+    "q": "It is unclear whether these fossils and archaeological sites represent populations that contributed to contemporary H. sapiens as population precedents or were local ‘dead ends’.",
+    "p": 755
+   },
+   {
+    "t": "Test many histories, not just two",
+    "l": "The authors pitted a wide range of possible human histories against each other using genomes from across Africa.",
+    "q": "These analyses confirm the inadequacy of tree-like models and provide an opportunity to directly evaluate a wide range of alternative models.",
+    "p": 756,
+    "c": [
+     {
+      "t": "Four stories of human origins",
+      "l": "They turned four ideas from fossil research into models that genes can test.",
+      "b": "- **Recent expansion:** one group spreads out and splits.\n- **Recent expansion with regional persistence:** groups split, stay apart, and later merge again.\n- **Archaic admixture:** a long-separate archaic group adds genes late.\n- **African multiregional:** separate regional lineages evolve together over a long time.\n\nThe first and last share the same shape. Only the dates the data choose tell them apart."
+     },
+     {
+      "t": "Genomes from south, east and west",
+      "l": "They used about 290 genomes, including 44 newly sequenced Nama people from South Africa, to cover far more African diversity than before.",
+      "b": "The core groups were the Nama (Khoe-San herders of southern Africa), the Mende of Sierra Leone, the Gumuz of Ethiopia (descended from hunter-gatherers) and Amhara and Oromo farmers from Ethiopia. British genomes stood in for gene flow back into Africa and colonial-era mixing. A Neanderthal genome from Vindija Cave in Croatia gave a deep time anchor.\n\nEarlier work often leaned on a database whose African samples were mostly of recent West African or Bantu-speaking ancestry."
+     },
+     {
+      "t": "Linked gene variants as a clock",
+      "l": "They measured how often pairs of nearby gene variants are inherited together, which holds clues to past population sizes and splits.",
+      "b": "This pattern is called **linkage disequilibrium**. Variants close together on a chromosome tend to travel together until recombination shuffles them apart, so the amount of linkage at different distances reflects history at different times.\n\nThe team computed what each candidate model predicts for these statistics and used **maximum likelihood**, a way of finding the settings under which the observed data are most probable, to score and tune every model."
+     },
+     {
+      "t": "Pin down what is already known",
+      "l": "To focus on the deep past, they fixed well-supported recent dates instead of re-estimating everything.",
+      "b": "Fixed values included a West and East African split at 60,000 years ago, the out-of-Africa split at 50,000 years ago, and 1.5% Neanderthal mixing into Europeans at 45,000 years ago. Later checks that let these values float barely changed the older parts of the models."
+     },
+     {
+      "t": "A fair contest between deep histories",
+      "l": "Diverse genomes, a sharp statistic and a fixed recent frame together let very different origin stories compete on equal terms.",
+      "k": "join",
+      "b": "The four stories supply the candidates, the broad sampling supplies enough signal to separate them, the linkage statistics turn that signal into a score, and fixing the recent past keeps the scoring focused on what is truly unknown."
+     }
+    ]
+   },
+   {
+    "t": "Today's divisions began about 120,000 years ago",
+    "l": "Whatever the deep model, every good fit agrees that living African groups started to split around 110,000 to 135,000 years ago.",
+    "b": "That falls in **Marine Isotope Stage 5**, a warm period in Earth's climate beginning roughly 130,000 years ago. The authors use 'divergence' to mean the time when two populations last shared ancestors, since gene flow blurs any clean split.",
+    "q": "We conclude that geographical patterns of contemporary H. sapiens population structure probably arose during MIS 5.",
+    "p": 756,
+    "c": [
+     {
+      "t": "The Nama branch splits first",
+      "l": "The ancestors of the Nama were the first living group to separate, and no strong model put that split earlier than about 140,000 years ago.",
+      "b": "After the split, the Nama's ancestors traded far fewer migrants with other Africans than West and East Africans traded with each other, about ten times less."
+     },
+     {
+      "t": "Later mixing left clear traces",
+      "l": "Several recent movements of people show up plainly in the genomes.",
+      "b": "- Gene flow back into Africa early in the last 12,000 years makes up almost 65% of the ancestry of Ethiopian farmers.\n- East African goat and cattle herders added about 25% to Nama ancestry around 2,000 years ago.\n- Colonial-era European ancestry in the Nama is about 15%.\n- West and East Africans kept up steady gene flow since splitting 60,000 years ago."
+     },
+     {
+      "t": "One unsplit source fits badly",
+      "l": "A model where everyone descends from a single undivided ancestral group, with no deeper structure, fit the data poorly.",
+      "b": "Its likelihood score was far worse than models allowing structure before 135,000 years ago. Something in the DNA demands a more complicated deep past."
+     },
+     {
+      "t": "Young branches on deeper roots",
+      "l": "The recent branching is solid, but the data also insist that something structured existed before it.",
+      "k": "join",
+      "b": "The early Nama split and the later mixing events form a stable recent history that every model reproduces. The failure of the single-source model shows that this recent tree sits on top of a deeper, divided ancestry that still needs explaining."
+     }
+    ]
+   },
+   {
+    "t": "Before that, a stem of linked groups",
+    "l": "Before 135,000 years ago, human ancestry was split into two or more populations that kept exchanging migrants.",
+    "c": [
+     {
+      "t": "Gene flow between stems is essential",
+      "l": "Models that let the stem populations keep trading genes beat models where they stayed isolated, by a wide margin.",
+      "b": "The migration rate between stems was moderate, about the same as between neighbouring human populations over the past 50,000 years. That is what sets this idea apart from archaic admixture, where a ghost group stays cut off for ages and then suddenly mixes in.",
+      "q": "This ongoing (or at least, periodic) gene flow qualitatively distinguishes these models from previously proposed archaic hominin admixture models",
+      "p": 757
+     },
+     {
+      "t": "The continuous-migration version",
+      "l": "In one strong model, two stems traded genes steadily for over a million years, and one of them gave rise to today's populations.",
+      "b": "Stem 1 splits into the lines leading to people in western, southern and eastern Africa. Stem 2 keeps feeding genes into them, most of all into the Mende of West Africa. Because the flow keeps going, there is no single fixed percentage of 'stem 2 ancestry'; it changes over time."
+     },
+     {
+      "t": "The multiple-merger version",
+      "l": "The best-scoring model has stems that drift apart for long stretches and then fuse to form today's groups.",
+      "b": "This is a **reticulation**, meaning loops in the family tree of populations, where branches rejoin instead of only splitting.",
+      "c": [
+       {
+        "t": "Stem 1 shrinks, then fractures",
+        "l": "After the Neanderthal line split off, stem 1 went through a sharp crash in numbers and later broke into a southern and an eastern piece.",
+        "b": "The break into stem 1S and stem 1E is dated around 478,000 years ago, though that date is loosely pinned (somewhere between about 276,000 and 478,000 years ago). The size of the crash is also uncertain."
+       },
+       {
+        "t": "Two mergers make two ancestries",
+        "l": "Around 120,000 years ago the southern stem fused with stem 2 to form the Khoe-San ancestors; around 100,000 years ago the eastern stem fused with stem 2 to form West and East Africans.",
+        "b": "The Khoe-San ancestors came 30% from stem 1S and 70% from stem 2. The West and East African ancestors came half and half from stem 1E and stem 2. Everyone outside Africa descends from that second group."
+       },
+       {
+        "t": "A late top-up for West Africans",
+        "l": "Around 25,000 years ago stem 2 replaced about 19% of the Mende's ancestry.",
+        "b": "Adding this pulse improved the fit enormously, which hints that stem 2 still lived somewhere in western or central Africa at that time."
+       },
+       {
+        "t": "Separate long enough, then rejoined",
+        "l": "The merger model shows the stems were not just leaky neighbours but groups that drifted apart and came back together.",
+        "k": "join",
+        "b": "The crash and fracture of stem 1 create distinct pieces, the two mergers turn those pieces into the ancestries of living groups, and the late pulse shows stem 2 persisting nearby. Models with this split, isolate and merge pattern beat models with only branching and steady flow."
+       }
+      ]
+     },
+     {
+      "t": "The old divisions barely show today",
+      "l": "Only 1 to 4% of the genetic differences between living populations go back to the split between stems.",
+      "b": "**Genetic drift** is the random change in gene frequencies that slowly makes separated groups differ. Because the stems kept exchanging genes, they drifted apart only a little, and nearly all of today's differences arose in the last 100,000 years. That is why living groups cannot be mapped neatly onto ancient stems.",
+      "q": "Because of this relatedness, only 1–4% of genetic differentiation among contemporary populations can be traced back to this early population structure",
+      "p": 757
+     },
+     {
+      "t": "Groups that split and fused, again and again",
+      "l": "The stems are best read not as two fixed tribes but as a shifting web of populations that broke apart and rejoined.",
+      "k": "join",
+      "b": "Steady gene flow, the continuous model, the merger model and the tiny 1 to 4% legacy all point the same way. The 'two stems' are a simplified stand-in for what researchers call **fragmentation and coalescence**: populations repeatedly splitting and recombining across Africa, kept similar by constant contact."
+     }
+    ]
+   },
+   {
+    "t": "Wrong models give wrong dates",
+    "l": "Much of the confusion about when humans first diverged comes from fitting the data with models that are too simple.",
+    "q": "Any attempt to build detailed models of human history is subject to model misspecification.",
+    "p": 760,
+    "c": [
+     {
+      "t": "The ghost may be an artefact",
+      "l": "Earlier studies saw a 'ghost' archaic group because they only compared it against a single-origin model.",
+      "b": "When the data did not fit one origin, the only alternative on the table was archaic mixing, so it won by default. None of those studies tried a weakly structured stem, which the authors find fits better.",
+      "q": "This is true of previous studies, which often assumed that data inconsistent with a single-origin model should be explained by archaic hominin admixture.",
+      "p": 760
+     },
+     {
+      "t": "Simple trees push splits too far back",
+      "l": "If a model assumes constant population sizes when the real ancestors were growing or divided, it invents an older split to compensate.",
+      "b": "Growth or structure in an ancestral group makes gene lineages take longer to find a common ancestor. A model that cannot represent that must stretch the split date backwards instead. This explains why some earlier estimates of the first human divergence were older than this paper's.",
+      "e": "It is like judging when two cousins' families separated only by how different they look, without knowing their grandparents lived in different towns; you would guess the split happened much earlier than it did."
+     },
+     {
+      "t": "Cross-coalescence shortcuts mislead",
+      "l": "A popular shortcut for dating splits can underestimate them by half and even get their order wrong when groups keep mixing.",
+      "b": "**Relative cross-coalescence rates** compare how fast gene lineages from two groups meet a shared ancestor, relative to lineages within each group. They assume a clean split with no later gene flow. With gene flow, the Mende and Gumuz split looked about 15,000 years old when the true model said 60,000, and appeared younger than the Gumuz and British split.",
+      "q": "We find that midpoint estimates of RCCR are poor estimates for population divergence, often underestimating divergence time by 50% or more",
+      "p": 759
+     },
+     {
+      "t": "Checks the model was never trained on",
+      "l": "The best models also matched kinds of genetic evidence that were not used to build them.",
+      "b": "They reproduced the pattern of variants shared with the Neanderthal genome better than archaic-admixture models fitted directly to that pattern. They also reproduced the apparent rise in ancient population size between 1 million and 100,000 years ago, but through structure rather than an actual increase in numbers."
+     },
+     {
+      "t": "Compare many models before trusting dates",
+      "l": "Robust conclusions about the deep past come from testing a range of models, not from tuning one favourite.",
+      "k": "join",
+      "b": "The ghost, the overly old splits and the misleading shortcuts all come from the same mistake: assuming one simple shape for history. Independent checks show that the richer models hold up, so the lesson is to always lay several plausible histories side by side.",
+      "q": "argue that studying a range of models is key to making robust inferences about deep history.",
+      "p": 755
+     }
+    ]
+   },
+   {
+    "t": "Stems spread over a changing continent",
+    "l": "The stems probably lived in different regions and met when climate shifts moved people around.",
+    "c": [
+     {
+      "t": "South, east and west-central stems",
+      "l": "The stems are tentatively placed in southern Africa (1S), eastern Africa (1E) and western or central Africa (2).",
+      "b": "Each stem is placed where it contributes most ancestry today; for example, stem 1S makes up most of the founding Khoe-San. Stem 2 kept adding genes to West Africans during the coldest part of the last ice age, at about five times the rate it reached East Africans, which points to a western or central home. The long isolation around 400,000 years ago suggests the stems lived far apart."
+     },
+     {
+      "t": "Wet and dry swings brought groups together",
+      "l": "Changing rainfall between 140,000 and 100,000 years ago may have pushed stems into each other's ranges.",
+      "b": "Rain in Africa does not follow ice ages neatly: a dry spell in the east can be a wet spell in the south. Rising seas during a warm peak may also have driven coastal people inland, as suggested for a now-drowned plain off South Africa's coast. A stem moving north or south into another would create the uneven mixes seen in living groups."
+     },
+     {
+      "t": "No single moment of first split",
+      "l": "In a history of loops and mergers there is no one 'first divergence', so 120,000 years ago is best seen as the last shared ancestry of sampled groups.",
+      "q": "Reticulated models do not have a unique and well-defined basal human population divergence.",
+      "p": 761
+     },
+     {
+      "t": "Climate stirred a pan-African web",
+      "l": "Regional stems, moved by climate, merged into the ancestors of today's groups, which then split into the regional populations we see.",
+      "k": "join",
+      "b": "Locating the stems gives the merger events a map, the climate swings give them a cause, and the lack of a single first split explains why dates in the literature vary so much. After the mergers, new subpopulations persisted for 120,000 years and can still be traced in living people despite later gene flow."
+     }
+    ]
+   },
+   {
+    "t": "A connected past rewrites genes and bones",
+    "l": "If our ancestors were linked groups rather than humans plus an isolated archaic species, several assumptions in genetics and fossil study need rethinking.",
+    "k": "join",
+    "b": "The method shows the weak stem wins the contest, the recent history shows today's differences are young, the stem branch shows the old divisions were shallow, the misspecification branch shows why earlier work saw ghosts, and the geography branch shows how the pieces met. Together they turn into predictions that genes, fossils and future sampling can test.",
+    "c": [
+     {
+      "t": "No long-isolated archaic group needed",
+      "l": "There is no need to imagine an African archaic population cut off for hundreds of thousands of years before mixing in.",
+      "q": "Instead, there would simply have been continuous or recurrent contact between two or more groups present in Africa.",
+      "p": 762
+     },
+     {
+      "t": "Hunts for archaic genes need rechecking",
+      "l": "Methods that flag 'archaic' DNA segments or signs of natural selection can produce many false alarms when populations were structured and mixing.",
+      "b": "Earlier models implied 8 to 10% archaic ancestry in Africa, far more than the Neanderthal share outside Africa, which suggested strong selection for or against those genes. Under a weak stem, adaptation would instead have played out gradually over much longer periods, so those findings should be re-examined.",
+      "q": "such approaches are subject to large numbers of false positives in the presence of population structure",
+      "p": 762
+     },
+     {
+      "t": "Ancestral fossils should look alike",
+      "l": "If the stems were as genetically close as living populations, their skeletons should be similar too, so very odd-looking fossils were probably not major ancestors.",
+      "b": "Skull shape tends to track genetic distance between populations. So fossils like Homo naledi from South Africa, different enough to be called another species, are unlikely to be big contributors to us. Later fossils with archaic-looking traits, such as those from Iwo Eleru in Nigeria or Ishango in Congo, may reflect local archaic mixing but probably left little ancestry in people today.",
+      "q": "the most morphologically divergent fossils are unlikely to represent branches that contributed appreciably to contemporary human ancestries.",
+      "p": 762
+     },
+     {
+      "t": "More groups and ancient DNA can test it",
+      "l": "The authors cannot rule out more stems or a mix of weak structure and archaic admixture, and say new data could decide.",
+      "b": "Their models trade off split times, migration rates and stem sizes against each other, so they avoided adding more branches than the data could support. Genomes from Central Africa, other Khoe-San groups, or ancient DNA from before about 12,000 years ago could test the model further."
+     },
+     {
+      "t": "Human origins as a network, not a branch",
+      "l": "Our species emerged from many connected African populations over a long time, and its deep history must be read through that network.",
+      "k": "join",
+      "b": "Dropping the isolated archaic ghost, rereading selection scans, predicting similar ancestral skeletons and naming the data that could overturn the model all follow from one shift in view: humanity's origin was spread across Africa and held together by gene flow, with no single cradle population and no single moment of birth."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Nature",
+ "sub": "Human evolution"
+}

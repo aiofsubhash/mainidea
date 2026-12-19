@@ -1,0 +1,235 @@
+{
+ "slug": "tsimane-coronary-atherosclerosis",
+ "title": "Coronary Atherosclerosis in Indigenous South American Tsimane: A Cross-Sectional Cohort Study",
+ "author": "Hillard Kaplan, Randall C Thompson, Benjamin C Trumble, et al.",
+ "year": "2017",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Body and health"
+ ],
+ "source": {
+  "label": "The Lancet, published online 17 March 2017 (printed article page numbers 1 to 10, which match the PDF pages)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028773/",
+  "license": "author manuscript"
+ },
+ "tree": {
+  "t": "Clogged heart arteries are largely avoidable",
+  "l": "A Bolivian forager-farmer people who keep every heart risk factor low for life have the cleanest heart arteries ever measured, even though they live with constant infection.",
+  "b": "The Tsimane hunt, fish, gather and farm in the Bolivian Amazon. The researchers scanned the hearts of 705 Tsimane adults and found almost no hardening of the arteries, even in people over 75.\n\n**Coronary atherosclerosis** means fatty, hardened buildup (plaque) inside the arteries that feed the heart muscle. It is what causes most heart attacks.\n\nThe paper's argument is that heart artery disease is not an unavoidable part of ageing. It follows from a modern way of life, and a lifetime of low risk could prevent it in most people.",
+  "q": "have the lowest reported levels of coronary artery disease of any population recorded to date",
+  "p": 1,
+  "c": [
+   {
+    "t": "Mummies, and a people still living the old way",
+    "l": "The study grew out of two teams: one that found hardened arteries in ancient mummies, and one that has worked with the Tsimane since 2002.",
+    "k": "context",
+    "b": "The HORUS team had CT-scanned mummies from several ancient populations and found that hardened arteries were common. They suspected that heavy infection, together with risk factors, played a part.\n\nThe Tsimane Health and Life History Project has followed this group of about 16,000 people along the Maniqui River since 2002. The Tsimane also carry a heavy load of infection, but they have few modern risk factors. That made them a natural test of which matters more.\n\nEarlier work had hinted at the answer. Large studies suggest that the usual risk factors explain more than 90% of heart artery disease risk. And in one active, vegetarian, non-smoking group in India, artery disease showed up about 15 years later than in a similar group in Texas."
+   },
+   {
+    "t": "A direct look inside the arteries",
+    "l": "Instead of guessing from risk factors, the team scanned the hearts of nearly every Tsimane adult over 40 and compared them with big Western studies.",
+    "c": [
+     {
+      "t": "Calcium in the arteries marks the disease",
+      "l": "A quick CT scan counts the calcium in the heart's arteries, and more calcium means more hardened plaque.",
+      "b": "**Coronary artery calcium (CAC) scoring** uses a CT scan without injected dye and with a low dose of radiation. The amount of calcium is turned into a number called the Agatston score.\n\n- 0: almost no risk\n- 1 to 99: low risk\n- 100 to 399: moderate risk\n- 400 or more: high risk\n\nThe team treated scores above 100 as real disease. They merged the top two groups because only one Tsimane person scored 400 or more. In Western studies, CAC predicts future heart attacks better than the usual risk factors do.",
+      "e": "It works like checking for limescale inside a kettle. The more crust you see, the longer the damage has been building up."
+     },
+     {
+      "t": "Almost everyone over 40 took part",
+      "l": "The team aimed to scan every Tsimane adult over 60 plus whole randomly chosen villages of 40 to 59 year olds, and almost nobody refused.",
+      "b": "Of 1,214 eligible adults, 731 were scanned and 705 had complete data. Some older people were missed because they had moved after a flood or were busy hunting, farming or looking after children. Only two refused outright.\n\nYounger adults were sampled village by village rather than person by person, so no one would feel singled out or left out. People who were scanned did not differ from those who were not in sex, blood pressure or body fat. That makes the sample representative.\n\nTrust explains the turnout. The project had been around for years and provided medical care. Travel, food and lodging were free, and participants received tools, needles and yarn for their time. The scans also turned up other problems in 72 people, mostly tuberculosis, and they were sent to specialists."
+     },
+     {
+      "t": "Compared age by age with rich countries",
+      "l": "Tsimane scores were set against large studies in the US, Germany, Japan and Korea, one age band at a time.",
+      "b": "The main comparison was MESA, the US Multi-Ethnic Study of Atherosclerosis, with 6,814 people. The German Heinz Nixdorf Recall study and eleven other CT studies were used too.\n\nMost of those studies left out people who already had heart symptoms, so their numbers are, if anything, flattering to the West. The gap they show is a lower bound."
+     },
+     {
+      "t": "Statistics built for lots of zeros",
+      "l": "Because most Tsimane scored zero, the team used a model that asks two questions: who has no calcium at all, and what drives how much the others have.",
+      "b": "Ordinary statistical models handle data badly when most values are zero and a few are large. A **zero-inflated negative binomial** model splits the problem in two. One part predicts who stays at zero. The other predicts the size of the score, after adjusting for age and sex.\n\nThis model fit the data better than the standard approach."
+     },
+     {
+      "t": "A fair, direct test of a whole people",
+      "l": "Near-complete coverage, a direct measure of disease, and a model suited to the data make the comparison with the West hard to dismiss.",
+      "k": "join",
+      "b": "The calcium scan measures the disease itself rather than its risk factors. The sampling covers almost a whole population, not volunteers. The comparison studies favour the West. The statistics match the shape of the data. Together these mean any gap found is real and probably understated."
+     }
+    ]
+   },
+   {
+    "t": "The least artery disease ever recorded",
+    "l": "Most Tsimane, even very old ones, have no calcium in their heart arteries at all.",
+    "c": [
+     {
+      "t": "Most hearts show zero calcium",
+      "l": "85% of Tsimane adults had no artery calcium, and only 3% had scores above 100.",
+      "b": "Of 705 people, 596 had a score of zero, 89 scored between 1 and 100, and 20 scored higher. Among older Americans in MESA, only 14% had no calcium and more than half scored at least 100."
+     },
+     {
+      "t": "Clean arteries even past 75",
+      "l": "Among Tsimane over 75, two in three had no calcium and only 8% had moderate buildup, five times less than in industrialised populations.",
+      "b": "Of 48 people over 75, 31 scored zero and 4 scored 100 or more. These are ages at which hardened arteries are nearly universal in the West."
+     },
+     {
+      "t": "Arteries decades younger",
+      "l": "Tsimane reach a given level of calcium about 25 years later than Americans do.",
+      "b": "Compared with MESA, Tsimane take 24 years longer to show any calcium at all and 28 years longer to reach a score of 100. Their scores also climb with age far more slowly. Even Tsimane men rise more gently than American women, who usually have much less calcium than men.",
+      "q": "By these findings, an 80-year old Tsimane possesses the “vascular age” of an American individual in their mid fifties.",
+      "p": 5
+     },
+     {
+      "t": "Tsimane men beat Japanese women",
+      "l": "Tsimane men had less artery calcium than Japanese women, the group previously thought to have the lowest scores in the world.",
+      "b": "In most populations men have two to four times more calcium than women. Tsimane men did have more than Tsimane women, especially at older ages. Even so, they came in below the former record holders, and the protection held for both sexes."
+     },
+     {
+      "t": "Heart attacks barely show up in deaths",
+      "l": "Of 50 recent adult deaths, only one might have been a heart attack.",
+      "b": "The study did not follow people over time to see who had heart attacks. Still, Tsimane most commonly die around age 70, and causes of death were collected by interviewing families with a WHO questionnaire. Heart attacks were almost absent."
+     },
+     {
+      "t": "Hardened arteries are not inevitable with age",
+      "l": "Taken together, the scans show that human heart arteries can stay largely clean into old age.",
+      "k": "join",
+      "b": "The low overall rate, the clean arteries in the very old, the 25-year delay, the record low in men, and the near absence of heart attack deaths all point the same way. The steady clogging seen in Western elders is not simply what ageing does to the body."
+     }
+    ]
+   },
+   {
+    "t": "Almost every risk factor is low",
+    "l": "Tsimane have low bad cholesterol, low blood pressure, low blood sugar, normal weight and almost no smoking, at every age.",
+    "c": [
+     {
+      "t": "The classic numbers stay low for life",
+      "l": "Cholesterol, blood pressure, blood sugar and weight are low in young and old Tsimane alike.",
+      "b": "Average LDL (\"bad\") cholesterol was 2.35 mmol/L (91 mg/dL). Only 5% had high blood pressure, 6% were obese, and almost none had high blood sugar. Average body-mass index was about 24.\n\nAbout 28% smoked now and then, but only around ten cigarettes a month. That adds up to half a pack-year over a lifetime. None of these rates went up with age, which is unusual by Western standards."
+     },
+     {
+      "t": "Low good cholesterol, yet no disease",
+      "l": "Tsimane have low HDL (\"good\") cholesterol, normally a warning sign, and it does not seem to hurt them.",
+      "b": "Average HDL was 1.0 mmol/L, and more than half of people were below the usual cutoff. The authors offer two readings. LDL may matter much more than HDL in building plaque. Or the ratio of LDL to HDL may still be low enough to count as low risk.\n\nLow HDL might also be tied to their frequent infections."
+     },
+     {
+      "t": "Within the group, age and body fat lead",
+      "l": "Among the Tsimane, older age, being male, more body fat and higher triglycerides predicted who had some calcium.",
+      "b": "Triglycerides are a type of blood fat. Because almost everyone scored so low, the model explained only 19% of the differences between people, and age and sex accounted for most of that. The other risk factors added just 5%."
+     },
+     {
+      "t": "They exceed the official heart-health goals",
+      "l": "Almost every Tsimane adult meets or beats the American Heart Association's lifestyle goals.",
+      "b": "Those goals are no smoking, a body-mass index under 30, regular moderate exercise and a healthy diet. In a large Western study, meeting three of the four cut heart disease events by 46%. The Tsimane meet all four, and by a wide margin."
+     },
+     {
+      "t": "All the risks held low at once",
+      "l": "What sets the Tsimane apart is not one good number but nearly all of them staying low together, for a whole life.",
+      "k": "join",
+      "b": "Low LDL, low blood pressure, low sugar, normal weight and little smoking all go together, and they stay low from youth to old age. Even the one bad number, low HDL, does not undo this. A MESA substudy found the same pattern: absent risk factors slowed calcium buildup when taken together, but possibly not one at a time."
+     }
+    ]
+   },
+   {
+    "t": "A way of life keeps the numbers low",
+    "l": "Tsimane eat unprocessed, low-fat food and are physically active most of the day, and that, not their genes, seems to explain their numbers.",
+    "c": [
+     {
+      "t": "Unprocessed, high-fibre, low-fat food",
+      "l": "Most Tsimane calories come from home-grown starchy crops, with lean meat and fish from hunting and fishing.",
+      "b": "About 72% of calories come from carbohydrate, 14% from protein and 14% from fat. They grow rice, plantain, manioc and corn by clearing forest, gather wild nuts and fruit, and hunt and fish with guns, bows and nets.\n\nTheir carbohydrates are high in fibre and very low in saturated fat and sugar. The diet has no trans fats at all."
+     },
+     {
+      "t": "Moving for most of the day",
+      "l": "Men are active six to seven hours a day and women four to six, and they spend under a tenth of daylight sitting.",
+      "b": "An average hunt lasts more than eight hours and covers nearly 18 km. Farming means chopping primary forest with axes, and the day also includes cooking, chores and childcare.\n\nLess than 10% of Tsimane daylight hours are spent sitting still. In industrial populations, more than 54% of waking hours are sedentary."
+     },
+     {
+      "t": "Rising cholesterol rules out genes",
+      "l": "Tsimane cholesterol has been climbing since motorboats made market food easy to reach, so their protection is not built into their DNA.",
+      "b": "From 2004 to 2011, average LDL was 1.84 mmol/L. Since 2011 it has risen by about 0.16 each year. This happened as small gasoline motors replaced paddling on trips to the market town of San Borja, where store-bought food is sold.\n\nSome people carry a gene variant (in PCSK9) that keeps LDL very low for life. A people whose LDL moves with their access to markets is clearly not protected that way. Whether their artery calcium will follow is a question for future studies.",
+      "q": "they do not seem to be genetically protected",
+      "p": 8
+     },
+     {
+      "t": "Lifestyle, not ancestry, is the shield",
+      "l": "Diet and constant activity hold Tsimane risk factors down, and the protection slips as that life changes.",
+      "k": "join",
+      "b": "The food keeps cholesterol and sugar low, and the activity keeps weight and blood pressure low. The recent rise in cholesterol shows the protection comes from how they live. If their genes are similar to North Americans', their life points to targets anyone could aim at."
+     }
+    ]
+   },
+   {
+    "t": "Heavy inflammation, yet clean arteries",
+    "l": "Tsimane bodies are constantly inflamed from parasites and infections, but this does not seem to clog their arteries.",
+    "c": [
+     {
+      "t": "A life full of infection",
+      "l": "Most Tsimane carry gut worms and live without clean water or sewers, so their immune systems are always switched on.",
+      "b": "Over two-thirds of adults have intestinal worms at any time. Half had C-reactive protein (CRP) above the clinical cutoff of 3 mg/L. **CRP** is a blood marker that rises when the body is inflamed.\n\nEarlier project work found this inflammation is steady over time, so it is chronic, not a passing illness."
+     },
+     {
+      "t": "In rich countries, inflammation predicts heart attacks",
+      "l": "In Western studies, the higher someone's CRP, the more likely a future heart attack, which made many see artery disease as an inflammatory illness.",
+      "b": "Clinical trials and observational studies support the idea that inflammation helps drive plaque. It has never been settled whether inflammation causes the disease or just travels alongside it."
+     },
+     {
+      "t": "Here, inflammation markers point both ways",
+      "l": "Among the Tsimane, CRP was only weakly linked to calcium, and several other inflammation markers went with less calcium, not more.",
+      "b": "Higher CRP slightly raised the chance of having calcium. But higher sedimentation rate (another inflammation test), neutrophil and monocyte counts (types of white blood cell), and the immune signals interleukin 5 and 10 went with lower scores. This is the opposite of what Western studies find."
+     },
+     {
+      "t": "Inflammation may need high LDL to do harm",
+      "l": "Inflammation may only damage arteries once cholesterol is high, or infection-driven inflammation may not cause plaque at all.",
+      "k": "join",
+      "b": "A heavily inflamed population with almost no plaque forces a rethink. One reading is a threshold: inflammation feeds plaque only above some level of LDL or existing disease. The other is that inflammation from infection is simply not a cause. Either way, keeping LDL low appears to matter more than avoiding inflammation.",
+      "q": "Inflammation in the presence of low LDL concentrations might not potentiate the atherosclerotic process, although this might depend on the type and severity of infection.",
+      "p": 8
+     }
+    ]
+   },
+   {
+    "t": "Heart disease is a modern, preventable condition",
+    "l": "The Tsimane show that hardened heart arteries come mostly from modern living, which sets a new and much lower target for prevention.",
+    "k": "join",
+    "b": "The scans show the disease can be nearly absent into old age. The risk profile shows nearly every factor held low. The lifestyle shows how that happens, and that genes are not the reason. The inflammation puzzle shows that low LDL may matter more than infection. Put together, the usual Western course of heart disease looks like a product of how we live, not of being human.",
+    "c": [
+     {
+      "t": "The target is a lifetime of low numbers",
+      "l": "Most heart artery disease could be avoided by keeping LDL, blood pressure, sugar and weight low, not smoking, and moving a lot, for life.",
+      "b": "The Tsimane suggest a goal far below what Western guidelines usually treat as normal. It applies from youth onward, not only once problems appear.",
+      "q": "These findings suggest that coronary atherosclerosis can be avoided in most people by achieving a lifetime with very low LDL, low blood pressure, low glucose, normal BMI, no smoking, and plenty of physical activity.",
+      "p": 9
+     },
+     {
+      "t": "Leaving subsistence life is itself a risk",
+      "l": "Moving to cities and giving up a hunting, farming diet and routine may count as a new risk factor for heart disease.",
+      "b": "Seen this way, the industrial lifestyle is not the healthy baseline that some people stray from. It is the exposure. The Tsimane's own rising cholesterol shows the shift happening in real time.",
+      "q": "Urbanisation and the elimination of a subsistence diet and lifestyle might represent a novel risk factor for coronary artery disease.",
+      "p": 2
+     },
+     {
+      "t": "Borrow parts, since the whole life won't fit",
+      "l": "Nobody in a city can hunt and farm all day, but adopting pieces of that life could still help.",
+      "b": "A diet of lean game, fish and high-fibre starches with little saturated fat, plus activity spread through the day, are the pieces most worth copying.",
+      "q": "the subsistence lifestyle in which each individual hunts, grows or gathers his own food, and exercises half the day, is impractical in an industrialised society.",
+      "p": 8
+     },
+     {
+      "t": "What the evidence cannot yet show",
+      "l": "The scan misses soft plaque, the groups were not matched, and nobody knows which ingredient matters most.",
+      "b": "- The calcium scan cannot see soft, non-calcified plaque. Dye-based scans would show more but were skipped for safety.\n- MESA differs from the Tsimane in sex and ethnic mix, and age groups had to be compared in broad bands rather than person by person.\n- The study is a single snapshot, not a long follow-up of heart attacks.\n- How much each factor (diet, activity, LDL, blood pressure) contributes is still unknown.\n- Whether there is a point beyond which more exercise or a better diet stops helping is also unknown."
+     },
+     {
+      "t": "Prevent early, on every front at once",
+      "l": "The deepest lesson is that clean arteries come from keeping all the risks low together across a whole life, starting early.",
+      "k": "join",
+      "b": "The target says what to aim for. The urbanisation point says why modern people miss it. The practical point says to borrow what can be borrowed. The open questions say the exact recipe is still unknown, but the evidence so far favours the combination over any single fix, held for decades. Heart disease prevention should begin long before middle age and should not chase one number alone."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "The Lancet",
+ "sub": "Peoples and tribes"
+}

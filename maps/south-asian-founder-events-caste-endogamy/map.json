@@ -1,0 +1,216 @@
+{
+ "slug": "south-asian-founder-events-caste-endogamy",
+ "title": "The Promise of Discovering Population-Specific Disease-Associated Genes in South Asia",
+ "author": "Nathan Nakatsuka, Priya Moorjani, David Reich, Kumarasamy Thangaraj and colleagues",
+ "year": "2017",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Body and health"
+ ],
+ "source": {
+  "label": "Nature Genetics, 2017 advance online publication (doi:10.1038/ng.3917). No printed page numbers appear, so page numbers are PDF page indexes.",
+  "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2017_NatureGenetics_Nakatsuka_SouthAsianFounderEvents_0_0.pdf",
+  "license": "free copy from the authors' lab"
+ },
+ "tree": {
+  "t": "South Asia's closed communities hide findable disease genes",
+  "l": "Most South Asians belong to small groups that marry only among themselves, so each group carries its own inherited diseases, and these can be found and prevented.",
+  "b": "The paper studies DNA from over 2,800 people in more than 260 South Asian groups. It finds that many of these groups descend from a small number of ancestors, an even stronger effect than in Finns or Ashkenazi Jews, two populations famous for this.\n\nIn those European groups, knowing this history led to dozens of disease genes being found, and to testing that sharply cut the number of sick children. The authors argue that South Asia offers the same chance on a far bigger scale, and that hardly anyone has noticed.",
+  "q": "This study highlights an underappreciated opportunity for decreasing disease burden among South Asians",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The idea comes from decades of disease-gene hunting in isolated European groups, now applied to South Asia by a joint Harvard and Indian team.",
+    "k": "context",
+    "b": "Groups such as Ashkenazi Jews, Finns, the Amish, Hutterites, Sardinians and French Canadians each descend from a small set of founders. Studying them revealed dozens of disease-causing mutations per group, and testing before birth for those mutations greatly reduced disease in every one of these communities.\n\nThe study was led from Harvard Medical School and the CSIR-Centre for Cellular and Molecular Biology in Hyderabad. It builds on the same team's earlier work reconstructing the population history of India, which had already hinted that many Indian groups went through strong founder events."
+   },
+   {
+    "t": "South Asia is thousands of small populations",
+    "l": "South Asia is best seen not as one huge population but as thousands of separate groups that rarely marry outside themselves.",
+    "b": "The region holds roughly 5,000 well-defined communities. Many are **endogamous**, meaning custom requires people to marry within their own group, often a caste, tribe or religious community. Over many centuries this keeps each group's DNA largely separate from its neighbors'.",
+    "q": "The more than 1.5 billion people who live in South Asia are correctly viewed not as a single large population but as many small endogamous groups.",
+    "p": 1,
+    "c": [
+     {
+      "t": "Marriage rules wall off gene pools",
+      "l": "When custom forbids marrying outside your group, the group's genes stop mixing with its neighbors' genes.",
+      "b": "Cultural practices that restrict marriage between groups act like a barrier to **gene flow**, the movement of DNA variants from one population to another. Of the few South Asian groups studied before, many showed large differences in how common particular DNA variants were compared with groups living right next to them.",
+      "e": "Two villages a few kilometers apart can differ genetically as much as two distant countries if their communities never intermarry."
+     },
+     {
+      "t": "A few founders, many descendants",
+      "l": "A founder event happens when a small number of ancestors give rise to a large population, so their quirks become everyone's inheritance.",
+      "b": "If a group started from, say, a few hundred people, any rare mutation one of them carried gets copied into a large share of the later population. Geneticists also call this a **bottleneck**: the population squeezes through a narrow neck of a few people before growing again.\n\nThe group can later grow to millions, yet still carry the genetic signature of that small start.",
+      "e": "If one founder in a small founding group carried a rare faulty gene, thousands of descendants centuries later may carry it too."
+     },
+     {
+      "t": "Recessive disease needs two faulty copies",
+      "l": "A recessive disease strikes only a child who inherits the same faulty gene from both parents, who are usually healthy carriers.",
+      "b": "Everyone has two copies of each gene, one from each parent. A **recessive** disease appears only when both copies are broken. Carriers, who have one broken copy and one working copy, usually feel nothing.\n\nSo these diseases stay rare in big mixed populations, because two carriers of the same mutation rarely meet. In a group descended from few founders, they meet much more often.",
+      "e": "Two healthy carrier parents have a one in four chance with each child of passing on both broken copies."
+     },
+     {
+      "t": "Each group carries its own disease load",
+      "l": "Walled-off groups that started from few founders end up with their own set of common recessive diseases, different from their neighbors'.",
+      "k": "join",
+      "b": "Marriage rules keep each group sealed. The founder event loads it with whatever rare mutations its founders happened to carry. Because recessive disease needs two copies, a sealed group where the same mutation is common produces far more sick children than a mixed population would. The result is a patchwork: each community has its own particular list of diseases to look for."
+     }
+    ]
+   },
+   {
+    "t": "Shared DNA stretches measure founder strength",
+    "l": "The team measured how strong each group's founder event was by counting long stretches of DNA that members share from a common ancestor.",
+    "b": "The core tool is a new score built from **identity by descent**: long matching segments of DNA two people inherited from the same ancestor. The more such sharing among unrelated members of a group, the smaller the group's founding population must have been.",
+    "c": [
+     {
+      "t": "The richest well-documented sample anywhere",
+      "l": "The study gathered genetic data from about 2,800 people in 263 distinct South Asian groups, most of them newly tested.",
+      "b": "The team newly genotyped 1,663 people from 230 groups, meaning they read hundreds of thousands of single-letter DNA markers in each person. They combined this with earlier data sets on four different genotyping chips, and added reference groups such as Finns, Ashkenazi Jews, Europeans and West Africans. Samples came from India, Pakistan, Nepal, Sri Lanka and Bangladesh.\n\nThe authors believe no other region has this much genome-wide data from anthropologically well-documented groups."
+     },
+     {
+      "t": "Identical stretches point to a common ancestor",
+      "l": "When two people share a long identical stretch of DNA, they likely inherited it from the same ancestor within the last few thousand years.",
+      "b": "DNA gets shuffled every generation, so inherited stretches get chopped shorter over time. A long shared stretch therefore means a fairly recent common ancestor. The team counted segments of medium length, which roughly reflects ancestors from the last 100 or so generations.\n\nTheir **IBD score** is the average amount of such sharing between two members of a group, adjusted for how many people were sampled.",
+      "e": "Two strangers from the same founder group may share a long matching segment, a genetic trace of a forebear who lived well over a thousand years ago."
+     },
+     {
+      "t": "Screening out cousins and close kin",
+      "l": "To measure old founder events rather than recent family ties, the team removed close relatives and ignored very long shared segments.",
+      "b": "Marriage between close relatives also causes recessive disease, but it is a different thing from an ancient founder event. To keep the two apart, the team:\n\n- removed one person from any pair who looked like recent relatives\n- ignored matches within a single person's own two DNA copies, which mainly reflect parents being related\n- left out the very longest shared segments, which point to family links only a few generations back\n\nSimulations showed this reliably caught and removed first and second cousins."
+     },
+     {
+      "t": "Finns as the yardstick",
+      "l": "Each group's score was expressed relative to Finns, so a score above 1 means a stronger founder event than the Finns had.",
+      "b": "Finns are a classic founder population with many known recessive diseases, so they make a natural benchmark. The score is roughly proportional to each person's risk of recessive disease from the founder event.\n\nThe DNA chips used were designed mostly around European variation, which makes them better at spotting founder events in Europeans. So the South Asian scores, if anything, understate the real strength.",
+      "q": "our estimates of founder-event strengths in South Asian groups are conservative underestimates relative to those in Europeans",
+      "p": 2
+     },
+     {
+      "t": "Checked by simulation and other methods",
+      "l": "Computer-simulated populations and two independent measures confirmed the score finds strong founder events and does not exaggerate weak ones.",
+      "b": "The team simulated groups with known histories, with founder events half as strong, as strong, and twice as strong as in Finns. With only about five people sampled, the method spotted the twice-as-strong case more than 95% of the time, and never wrongly rated the half-as-strong case above Finns.\n\nTwo other measures, one of genetic drift since the group formed and one of how much a group's variant frequencies differ from its neighbors', gave closely matching results."
+     },
+     {
+      "t": "A cautious, trustworthy risk score",
+      "l": "Together these steps give a score for founder-driven disease risk that is reliable, separate from close-kin marriage, and errs on the low side.",
+      "k": "join",
+      "b": "The big sample supplies the groups to score. Shared DNA stretches supply the signal. Removing relatives makes the signal about ancient founders, not recent cousins. The Finnish yardstick makes it comparable and deliberately cautious. Simulations and other measures show it can be trusted. So when a group scores high, the risk is real and probably larger than stated."
+     }
+    ]
+   },
+   {
+    "t": "Many groups outdo Europe's famous founders",
+    "l": "About a third of the South Asian groups studied had founder events stronger than both Finns and Ashkenazi Jews.",
+    "b": "Out of 263 distinct groups, 81 scored above both European benchmarks. The result held even when the samples removed during quality checks were added back in.",
+    "q": "We identified 81 unique groups, 14 of which had estimated census sizes of more than 1 million, that descend from founder events more extreme than those in Ashkenazi Jews and Finns",
+    "p": 1,
+    "c": [
+     {
+      "t": "Millions of people in high-risk groups",
+      "l": "Fourteen of the strong-founder groups each number more than a million people.",
+      "b": "These large groups are the most promising targets, because a disease gene found in them could help millions. Examples from the paper's table:\n\n- the Reddy of Telangana, about 22.5 million people\n- the Pattapu Kapu of Andhra Pradesh, about 13.7 million\n- the Gujjar of Jammu and Kashmir, with a score about 11.6 times that of Finns\n- the Baniyas of Uttar Pradesh, about 4.2 million, scoring about 9.6",
+      "e": "A single carrier test designed for the Reddy community could be relevant to a population larger than many countries."
+     },
+     {
+      "t": "Small groups matter just as much",
+      "l": "Small communities with extreme founder events are also valuable, as the Amish and Hutterites showed.",
+      "b": "Outside South Asia, small groups with very strong founder events, such as the Amish, the Hutterites and people of the Saguenay to Lac Saint-Jean region of Quebec, have each yielded dozens of new disease-causing variants. Some South Asian groups go far beyond them: the Ulladan scored about 26 times the Finnish level."
+     },
+     {
+      "t": "Some risk crosses group lines",
+      "l": "Some pairs of groups share the same founders, so they likely share the same diseases too.",
+      "b": "The team found 77 cases of clear DNA sharing between different groups. These usually followed geography, religion or language, especially among speakers of Austroasiatic languages.\n\nSuch sharing did not explain away the main result. There were still 68 separate sets of groups, with no strong sharing to others, that each scored above Finns and Ashkenazi Jews."
+     },
+     {
+      "t": "Not just marriages between relatives",
+      "l": "The high risk comes from shared ancient ancestors, not mainly from people marrying their cousins.",
+      "b": "Most disease-gene studies in South Asia focus on families where the parents are close relatives, a practice called **consanguinity**. The team checked whether that explains their signal, using a measure of how distinct each group's DNA is from its closest neighbors, with the share caused by inbreeding removed. Even then, 89 groups stood out more than Ashkenazi Jews and Finns.",
+      "q": "recessive diseases are also likely to occur at an elevated rate, even in nonconsanguineous cases, because of recent shared ancestors.",
+      "p": 2
+     },
+     {
+      "t": "Founder risk is widespread and its own thing",
+      "l": "Strong founder events touch a huge share of South Asians, in big and small groups alike, as a source of risk separate from cousin marriage.",
+      "k": "join",
+      "b": "The large groups show the scale: millions of people. The small groups show the intensity, often beyond anything in Europe. Cross-group sharing shows the risk sometimes spreads along lines of region, faith or language, without being the whole story. The inbreeding check shows this is a different kind of risk from marrying relatives. So it calls for its own kind of search."
+     }
+    ]
+   },
+   {
+    "t": "Real diseases trace back to founders",
+    "l": "Known South Asian diseases already fit the founder pattern, and the team showed how to pin one to a founder mutation.",
+    "c": [
+     {
+      "t": "The Vysya and a surgery drug danger",
+      "l": "The Vysya, a group of over 3 million, carry a gene problem about 100 times more often than others that makes some surgical muscle relaxants dangerous.",
+      "b": "The Vysya score about 1.2 times Finns. They have a roughly 100-fold higher rate of **butyrylcholinesterase deficiency**, a lack of an enzyme the body uses to break down certain muscle relaxants given before surgery, such as succinylcholine. Doctors already treat Vysya ancestry as a warning sign for these drugs.\n\nThe authors expect that, like Finns, the Vysya probably have higher rates of many other recessive diseases still waiting to be found.",
+      "e": "A patient's community background can change which anesthetic plan is safe for them."
+     },
+     {
+      "t": "Tracing a joint disease to an ancient founder",
+      "l": "Patients with a rare joint disease shared a long identical DNA stretch around the faulty gene, even though their parents were not related.",
+      "b": "The team tested 12 patients from southern India with **progressive pseudorheumatoid dysplasia**, a disease of the joints and skeleton caused by mutations in a gene called WISP3. Six had the same mutation, and five of those six were from marriages between unrelated people.\n\nThose six shared far more DNA right around the mutation than elsewhere in their genomes. That is the fingerprint of one mutation spreading from a single ancient founder."
+     },
+     {
+      "t": "A contrasting disease from close-kin marriage",
+      "l": "Patients with a different disease came mostly from marriages between relatives and showed no shared founder stretch at their mutation.",
+      "b": "Six patients with **mucopolysaccharidosis IVA**, a disease in which the body cannot break down certain sugar chains, all carried the same mutation in a gene called GALNS. They lacked substantial shared DNA across the mutation site, and their parents were mostly close relatives. The same was true of the other six joint-disease patients, who had a different mutation. Here, close-kin marriage, not a founder event, was the driver."
+     },
+     {
+      "t": "Two separate roads to recessive disease",
+      "l": "In South Asia recessive disease comes both from marrying relatives and from ancient founders, and today's research mostly sees only the first.",
+      "k": "join",
+      "b": "The Vysya case shows a founder-linked disease with real medical stakes. The joint-disease patients show how to prove a mutation came from a founder, using shared DNA around it. The contrasting patients show the other road, close-kin marriage, looks different in the DNA. Other founder-linked diseases are known only anecdotally, which is why the authors call for systematic study."
+     }
+    ]
+   },
+   {
+    "t": "Survey communities and match carriers",
+    "l": "The way forward is to study whole founder communities on purpose and then help carriers avoid having children together.",
+    "k": "join",
+    "b": "This is what the parts above add up to. Sealed communities give each group its own disease list. The risk score shows which groups have the strongest founder events. The findings show those groups hold millions of people and form a risk separate from cousin marriage. The disease cases prove founder mutations can be pinned down in real patients.\n\nPut together, they turn a finding about population history into a public health plan: find the disease genes by targeting the right groups, then use that knowledge to prevent disease where marriages are already arranged.",
+    "c": [
+     {
+      "t": "Today's search ignores community",
+      "l": "Disease genes in South Asia are usually hunted in big hospitals among patients with the same illness, often without recording which group they belong to.",
+      "b": "The current approach collects cases at **tertiary medical centers**, specialist hospitals that see referred patients, and compares people with the same symptoms. Researchers often do not know the patients' communities, as in this study's own joint-disease work.",
+      "q": "our results suggested that collecting information on group affiliation may greatly strengthen the power of these studies.",
+      "p": 3
+     },
+     {
+      "t": "Go to the communities, Amish style",
+      "l": "Instead of waiting for patients, researchers should visit strong-founder groups and look for inborn diseases that are unusually common there.",
+      "b": "This proactive strategy was pioneered in the 1950s among the Old Order Amish in the United States, a founder population of about 100,000 people. Many dozens of recessive diseases were mapped there.",
+      "q": "That research program was crucial to founding modern medical genetics and provided extraordinary health benefits.",
+      "p": 4
+     },
+     {
+      "t": "Arranged marriages can screen carriers",
+      "l": "Where families arrange marriages, a confidential carrier test can warn matchmakers when two people carry the same faulty gene.",
+      "b": "The model is **Dor Yeshorim**, a program among religious Ashkenazi Jews. It visits schools, tests students for the recessive mutations common in the community, and stores results in a confidential database. Before suggesting a match, matchmakers ask whether the pair is 'incompatible', meaning both carry a mutation in the same gene.\n\nAbout 95% of community members with arranged marriages take part, and diseases such as Tay-Sachs have virtually vanished there. Arranged marriage is common in South Asia, so the same tool fits.",
+      "q": "A similar approach should work as well in South Asian communities.",
+      "p": 4,
+      "e": "Two families considering a match learn only that the pairing is not advised, without anyone's private results being revealed."
+     },
+     {
+      "t": "Protecting the people behind the data",
+      "l": "Because participants consented only to limited use, the new DNA data is shared only with researchers who sign strict promises.",
+      "b": "The consent and permits do not allow fully public release. Researchers must sign a letter promising not to share the data outside their collaboration, not to post it publicly, not to try to link it to people's identities, and not to use it commercially. Careful handling of community data matters if communities are to trust future screening programs."
+     },
+     {
+      "t": "A payoff far bigger than the Amish",
+      "l": "With so many strong-founder groups and so many people, South Asia could yield vastly more disease genes and saved lives than the Amish ever did.",
+      "k": "join",
+      "b": "Recording community membership points researchers to the right groups. Surveying those communities directly, as with the Amish, finds the genes. Carrier matching inside arranged marriages turns each gene found into children spared. Respecting consent keeps communities willing to take part. Multiply this across hundreds of groups and over a billion people, and the authors see an investment in the health of future generations.",
+      "q": "Our results suggest that the potential for disease gene mapping in South Asia would be orders of magnitude greater.",
+      "p": 4
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Nature Genetics",
+ "sub": "Indian origins"
+}

@@ -1,0 +1,283 @@
+{
+ "slug": "exercise-for-depression-network-meta-analysis",
+ "title": "Effect of Exercise for Depression: Systematic Review and Network Meta-Analysis of Randomised Controlled Trials",
+ "author": "Michael Noetel, Taren Sanders, Chris Lonsdale and colleagues",
+ "year": "2024",
+ "kind": "paper",
+ "themes": [
+  "Body and health",
+  "Mental health and therapy"
+ ],
+ "source": {
+  "label": "The BMJ 2024;384:e075847. Page numbers are the printed journal pages (the PDF index minus one).",
+  "url": "https://doi.org/10.1136/bmj-2023-075847",
+  "license": "CC BY-NC"
+ },
+ "tree": {
+  "t": "Exercise belongs among depression's core treatments",
+  "l": "Across 218 trials, exercise eased major depression about as much as talk therapy, so it should stand beside therapy and pills, not behind them.",
+  "b": "The authors pooled every randomised trial they could find that gave exercise to people with clinically significant depression. They then compared each kind of exercise with each other and with the usual treatments.\n\nTheir answer: walking or jogging, yoga and strength training work best, especially when done hard. The effects are about the size of cognitive behavioural therapy and larger than antidepressant pills alone. The evidence is far from perfect, but the effect survives every stress test they ran.",
+  "q": "Exercise is an effective treatment for depression,",
+  "p": 1,
+  "c": [
+   {
+    "t": "A disabling illness with a treatment gap",
+    "l": "Depression wrecks lives, many people can't get treatment, and guidelines gave muddled advice about which exercise to prescribe.",
+    "k": "context",
+    "b": "Major depression is a leading cause of disability worldwide and worsens heart disease, anxiety and cancer. Many patients don't respond to drugs or therapy. Only about half of people with depression in rich countries get treated, and about a fifth in poorer ones.\n\nGuidelines in the US, UK and Australia already recommend physical activity, but they disagree on how. The British ones favour group programmes, the American psychiatrists accept any aerobic or resistance exercise, and the Australian and New Zealand ones suggest strength plus vigorous aerobic work two or three times a week.\n\nEarlier reviews couldn't settle this. Some lumped very different exercises together, others left out yoga, tai chi and qigong, and one big overview found no difference between types at all.",
+    "q": "has been found to lower life … satisfaction more than debt, divorce, and diabetes",
+    "p": 1
+   },
+   {
+    "t": "A network of trials ranks treatments fairly",
+    "l": "Linking 218 trials into one web let the authors compare every exercise with every other treatment, even pairs no trial had tested head to head.",
+    "c": [
+     {
+      "t": "Indirect comparisons fill the gaps",
+      "l": "If two treatments were each tested against the same control, you can compare them through that shared control.",
+      "b": "Ordinary meta-analyses pool trials of one treatment against one comparison. A **network meta-analysis** models all the comparisons at once, mixing **direct** evidence (trials that pit A against B) with **indirect** evidence (A and B each tested against a common control).\n\nThis only works if the trials are alike apart from the treatment. The authors checked whether direct and indirect evidence agreed. They clashed in only 2 of 120 comparisons, so the network held together.",
+      "e": "No trial may pit strength training against an antidepressant, but if both were tested against a waitlist, the waitlist becomes the bridge between them."
+     },
+     {
+      "t": "A wide net of real patients",
+      "l": "They took any randomised trial of exercise for people with clinical depression, of any age, with or without other illnesses.",
+      "b": "Participants had to meet the bar for major depression, either through a clinician's diagnosis or by scoring above a standard cut-off on a questionnaire. Exercise meant planned, structured, repeated movement aimed at fitness, which includes yoga, tai chi and qigong.\n\nUnlike earlier reviews, they kept people with physical illnesses like arthritis, people with postpartum depression, trials with several exercise arms, and programmes that mixed exercise with counselling. Unpublished studies and any language were allowed.\n\nFrom 18,658 records they ended up with 218 studies, 495 treatment arms and 14,170 people."
+     },
+     {
+      "t": "Measured against a tough comparison",
+      "l": "Each treatment was judged by how much more it helped than an active control like usual care or a placebo pill.",
+      "b": "Depression scores tend to drift down on their own, and people in **active control** groups (usual care, placebo tablets, stretching, health education, social support) improved a lot, roughly a large effect from before to after. So the authors report only the extra improvement beyond that.\n\nEffects are given as **Hedges' g**, a standardised size of change where more negative means less depression. They set the smallest change worth caring about at 0.2 beyond active control, which matches a large before-and-after improvement in a patient.\n\nWaitlist controls were kept separate, because people told to wait typically do worse than people given anything at all."
+     },
+     {
+      "t": "A single league table of treatments",
+      "l": "Together, the web of trials, the broad intake and the strict yardstick put exercises, therapy and pills on one fair scale.",
+      "k": "join",
+      "b": "Indirect comparisons let every treatment be ranked against every other. The wide net supplied enough trials to split exercise into distinct types and test what changes its effect. Measuring against active controls meant any exercise that scored well had to beat something that already helps.\n\nThe result is a table where walking, yoga, cognitive behavioural therapy and antidepressants can be read side by side."
+     }
+    ]
+   },
+   {
+    "t": "Some exercises clearly beat others",
+    "l": "Walking or jogging, yoga and strength training stood out, while cycling and activity counselling barely beat usual care.",
+    "c": [
+     {
+      "t": "Walking or jogging, the best supported",
+      "l": "Walking or jogging gave a moderate drop in depression and rests on the most trials of any exercise.",
+      "b": "Across 51 studies and 1,210 people, walking or jogging improved depression by a g of about -0.63 beyond active controls. Even the least favourable end of its estimate clears the bar for a clinically meaningful change.\n\nIt was also the only exercise whose evidence earned a rating of low confidence rather than very low.",
+      "q": "Overall, walking or jogging had … low confidence, with other modalities being very low.",
+      "p": 8
+     },
+     {
+      "t": "Yoga and strength training, effective and tolerable",
+      "l": "Yoga and strength training helped about as much as walking, and people were less likely to quit them.",
+      "b": "Yoga reached a g of about -0.55 and strength training about -0.49. Their real edge was **acceptability**: the odds of dropping out were roughly half those in active control groups.\n\nThe authors note dropout is an imperfect stand-in for sticking with exercise, since people can stay in a study without exercising, or keep exercising after leaving."
+     },
+     {
+      "t": "Dance looks strongest but is barely tested",
+      "l": "Dance had the biggest effect of all, but it rests on only five small studies, mostly of young women.",
+      "b": "Dance scored a large g of about -0.96, but only 107 people took part. Participants were 88% female with an average age of 31, so nobody knows yet whether it works as well for others. The authors call it promising and stop there.",
+      "q": "dance appears to be a promising … treatment for depression",
+      "p": 13
+     },
+     {
+      "t": "Gentler and mixed forms still help",
+      "l": "Mixed aerobic classes and tai chi or qigong helped meaningfully, while cycling and activity counselling were weak.",
+      "b": "Mixed aerobic exercise (about -0.43), tai chi or qigong (about -0.42) and aerobic plus strength training (about -0.33) all gave real benefits. Cycling (about -0.30) was uncertain, with a range that reached zero.\n\nPhysical activity counselling, where people are advised to move more but not given a programme, did almost nothing (about -0.07)."
+     },
+     {
+      "t": "Not every exercise wins a prize",
+      "l": "Earlier reviews said all exercise works the same, but splitting the types apart revealed real differences.",
+      "b": "Psychotherapy research once reached the \"dodo bird verdict\": every therapy works equally well. Network meta-analyses later showed some therapies are reliably better. The same thing happened here.\n\nOlder reviews often grouped yoga with stretching and qigong. Separated, yoga turned out to have strong effects, while stretching behaved like a control condition.",
+      "q": "everybody has won, and all must … have prizes",
+      "p": 12
+     },
+     {
+      "t": "Which exercise you pick matters",
+      "l": "Exercise isn't one treatment: some forms help a lot and are easy to stick with, others barely register.",
+      "k": "join",
+      "b": "Walking or jogging brings the most solid evidence, yoga and strength training add staying power, dance hints at a ceiling still unexplored, and gentler forms show that even low-key options help. Breaking the dodo verdict is what makes these differences visible.\n\nSo a prescription should name a type of exercise, not just say \"be more active\"."
+     }
+    ]
+   },
+   {
+    "t": "Exercise rivals therapy and outdoes pills alone",
+    "l": "The best exercises matched cognitive behavioural therapy and beat antidepressants given on their own.",
+    "c": [
+     {
+      "t": "As strong as cognitive behavioural therapy",
+      "l": "Cognitive behavioural therapy scored about the same as yoga and a little below walking or jogging.",
+      "b": "**Cognitive behavioural therapy** (CBT), a structured talk therapy that targets unhelpful thoughts and habits, reached a g of about -0.55 here, close to what reviews focused only on therapy find.\n\nConfidence in the exercise evidence is weaker than for CBT, but the effect sizes are comparable. That makes exercise a real option for patients who would rather not do therapy."
+     },
+     {
+      "t": "Stronger than antidepressants alone",
+      "l": "Pills of the most common antidepressant class gave only a small benefit, less than several kinds of exercise.",
+      "b": "**SSRIs** (selective serotonin reuptake inhibitors, the commonest antidepressants) scored about -0.26, similar to large drug-focused reviews. Earlier exercise reviews found exercise and SSRIs about equal. This one had far more participants (14,170 against 2,551) and could tell exercise types apart.\n\nThe authors add a caution: their search wasn't built to find every drug or therapy trial, so these figures shouldn't replace reviews dedicated to those treatments.",
+      "q": "Exercise may therefore be … considered a viable alternative to drug treatment",
+      "p": 13
+     },
+     {
+      "t": "Exercise boosts existing treatment",
+      "l": "Adding exercise to an antidepressant, or aerobic exercise to therapy, gave moderate, meaningful benefits.",
+      "b": "Exercise plus an SSRI scored about -0.55, roughly double the SSRI alone. Aerobic exercise plus psychotherapy scored about -0.54. So people already on treatment can add exercise on top."
+     },
+     {
+      "t": "An alternative or an add-on",
+      "l": "Exercise can stand in for therapy or drugs, or be stacked on top of them.",
+      "k": "join",
+      "b": "Matching CBT means exercise can replace therapy for those who prefer it. Beating SSRIs alone means it can be offered instead of pills. Boosting both means it also works alongside them. In every role, it holds its own against the established options."
+     }
+    ]
+   },
+   {
+    "t": "How you prescribe it changes the effect",
+    "l": "Intensity, structure and fit to the person shaped how much exercise helped, more than the total amount done.",
+    "c": [
+     {
+      "t": "Harder work, bigger benefit",
+      "l": "The more intense the exercise prescribed, the more depression dropped, though even light activity helped.",
+      "b": "Intensity was measured in **METs**, a unit for how hard the body works compared with sitting still. A clear dose-response curve appeared: light activity such as walking or gentle hatha yoga gave a meaningful g of about -0.58, and vigorous activity such as running or interval training about -0.74.\n\nThis wasn't simply about burning more energy. Total weekly energy spent gave no clear pattern, and the weekly amount of exercise made little difference.",
+      "e": "Two people each exercise for the same weekly time: the one running gets more relief than the one strolling."
+     },
+     {
+      "t": "A clear plan beats free choice",
+      "l": "Programmes that let people choose how, when and how hard to exercise worked worse than fixed prescriptions.",
+      "b": "The authors expected choice to help, as it does in other exercise research. The opposite happened: studies offering more **autonomy** scored about -0.28, versus about -0.75 for those that didn't. Activity counselling, the most open-ended approach, was among the weakest of all.\n\nTheir best guess is that depression saps self-belief, so free choice leads people to pick too little challenge. Another possibility is that people had already chosen by signing up for a trial they liked.\n\nAdd-on techniques meant to change behaviour, like goal setting or self-monitoring, made no measurable difference. The authors warn that their ratings of autonomy on paper may not match how free patients actually felt."
+     },
+     {
+      "t": "Groups for yoga, solo for strength",
+      "l": "Group and individual exercise worked equally well overall, but yoga did better in groups and strength training alone.",
+      "b": "Overall effects were nearly identical for individual and group sessions. Broken down by type, yoga worked better in groups, while strength training and mixed aerobic exercise worked better done individually."
+     },
+     {
+      "t": "Benefits hold for months",
+      "l": "The gains didn't fade within six months after programmes ended, and shorter programmes did slightly better.",
+      "b": "Effects measured right after treatment (about -0.59) were about the same as those measured up to six months later (about -0.63), with no sign of relapse. Weak evidence suggested 10-week programmes beat 30-week ones, but the uncertainty was wide."
+     },
+     {
+      "t": "Fit the exercise to the person",
+      "l": "The best type of exercise seemed to differ with sex and age, while severity and other illnesses didn't matter.",
+      "c": [
+       {
+        "t": "Sex seems to shift the best choice",
+        "l": "Strength training and cycling helped more in studies with more women, yoga and tai chi in studies with more men.",
+        "b": "Adding sex to the model explained more of the differences between studies. Walking or jogging worked for both. Aerobic exercise combined with psychotherapy also looked stronger in studies with more men."
+       },
+       {
+        "t": "Age seems to shift it too",
+        "l": "Yoga worked better for older groups, strength training for younger ones.",
+        "b": "Yoga and aerobic exercise with psychotherapy looked more effective in older samples, and strength training in younger ones. Some estimates were shaky because certain pairings, like tai chi for young adults, were rarely studied, and age was reported in only 71% of studies."
+       },
+       {
+        "t": "Severity and illness don't block benefit",
+        "l": "Exercise helped just as much whether depression was mild or severe and whether people had other health problems.",
+        "b": "Adding starting severity or physical illness to the model explained almost nothing extra. Walking and jogging in particular worked across different people, severities and illnesses."
+       },
+       {
+        "t": "Tailoring is a hint, not a rule",
+        "l": "The age and sex patterns compare whole studies, not individuals, so they suggest a starting point rather than prove one.",
+        "k": "join",
+        "b": "The sex and age patterns point to practical pairings, like yoga for older men and strength training for younger women. The finding about severity and other illnesses means nobody needs ruling out. But the authors could only see that studies with more women showed bigger effects, not that women themselves benefited more. Programmes built for women or older adults may also have differed in other ways.\n\nReviews that pool individual patient data are needed to confirm who benefits from what."
+       }
+      ]
+     },
+     {
+      "t": "Vigorous, structured, and matched to the patient",
+      "l": "The strongest prescription is challenging, clearly laid out, delivered in the right setting, and suited to who the patient is.",
+      "k": "join",
+      "b": "Intensity sets how big the effect can be. A clear plan stops people with low self-belief from aiming too low. Choosing group or solo by exercise type, and type by person, adds further gains. Lasting benefits mean even a short structured course is worth it."
+     }
+    ]
+   },
+   {
+    "t": "Many mechanisms, no single cause",
+    "l": "Exercise likely helps through several routes at once, and different exercises use different ones.",
+    "q": "It is unlikely that any single … causal mechanism explains all the findings",
+    "p": 12,
+    "c": [
+     {
+      "t": "Few trials tested why",
+      "l": "Only a handful of trials checked what drives the benefit, and their answers were scattered.",
+      "b": "One trial found that both aerobic exercise and yoga worked by reducing **rumination** (going over the same dark thoughts), with aerobic exercise also raising acceptance. Another found yoga worked through greater self-compassion.\n\nSeveral expected routes didn't show up: confidence in one's own ability to exercise or cope, a brain signal tied to mental control, and long-term activity levels. With so few small studies, no strong conclusion is possible."
+     },
+     {
+      "t": "Each exercise hits different levers",
+      "l": "Social contact, mindfulness, green spaces, brain changes, good feelings and growing confidence each help, and each exercise offers a different mix.",
+      "b": "Each of these factors is separately linked to less depression. Group exercise is social, yoga trains mindful awareness, walking often happens outdoors, running can give a \"runner's high\", and strength training gives fast, visible progress that builds self-belief.\n\nRunning may cover many routes but rarely the mindful self-awareness of yoga and qigong. Those, in turn, seldom offer quick, objective feedback that makes people feel capable."
+     },
+     {
+      "t": "Study why, not just whether",
+      "l": "The next step is trials big enough to test many mechanisms at once, so prescriptions can target them.",
+      "k": "join",
+      "b": "The scattered mediator results and the patchwork of levers point the same way. Knowing which routes matter for which person would turn exercise from a general recommendation into a precise, personalised treatment.",
+      "q": "to focus more on understanding why exercise helps … depression and less on whether exercise helps",
+      "p": 12
+     }
+    ]
+   },
+   {
+    "t": "Low certainty, but the effect is real",
+    "l": "Most trials had design flaws, so exact rankings are shaky, but no plausible bias makes the benefit vanish.",
+    "c": [
+     {
+      "t": "Few trials were blinded",
+      "l": "Participants and staff usually knew who was exercising, so hope and expectation may have inflated some effects.",
+      "b": "**Blinding** means keeping people unaware of which treatment they got or what the study expects, to stop expectations from shaping results. It is hard with exercise, and few trials tried. Only one study met the strict standard for low risk of bias.\n\nSo the confidence tool rated walking or jogging as low and everything else as very low. The authors note that many older trials simply didn't report details, and their rating tool can be harsh on such trials, so the true quality may be somewhat better. Future trials could at least hide the study's hypotheses from participants and staff."
+     },
+     {
+      "t": "Publication bias shrinks but can't erase it",
+      "l": "Positive studies probably got published more, but no realistic amount of that could wipe out the effect.",
+      "b": "**Publication bias** is when studies with exciting results get published and dull ones vanish, making treatments look better than they are. The authors found signs of it, and accounting for it shrank the effects.\n\nBut even counting only non-significant studies, exercise still helped. To push the effect below the level that matters clinically, positive studies would have to be published 58 times more often than negative ones.",
+      "q": "No amount of publication bias would be sufficient … to shrink effects to zero",
+      "p": 9
+     },
+     {
+      "t": "Funding and small trials add noise",
+      "l": "Funded studies showed bigger effects, and many trials were small, so some estimates are wobbly.",
+      "b": "Funded studies scored about -1.01 before-to-after, unfunded ones about -0.77. Many exercise types rest on small trials. The search didn't systematically comb trial registries or unpublished reports, which could reveal studies that never came out.\n\nWhether outcomes were self-reported or rated by clinicians made no real difference."
+     },
+     {
+      "t": "Trust the direction, hold the ranking loosely",
+      "l": "Exercise reliably helps depression, but which type is best for whom still needs firmer trials.",
+      "k": "join",
+      "b": "Unblinded trials and small, funded studies make the exact sizes and order uncertain. Yet the publication bias tests show the core effect is too large to be an artefact. Larger head-to-head trials of exercise types are the fix."
+     }
+    ]
+   },
+   {
+    "t": "Prescribe exercise as a first-line treatment",
+    "l": "Guidelines should name exercise, with type and intensity, as a core treatment beside therapy and antidepressants, not a last resort.",
+    "k": "join",
+    "b": "Every branch feeds this. The network showed exercise can be ranked fairly against other treatments. The best types work as well as therapy and better than pills alone. Vigorous, structured, well-matched programmes work best. Several mechanisms explain why different people respond. And the effect survives the evidence's flaws.\n\nSo exercise earns a place as a standard first option, not something offered only after other treatments fail.",
+    "q": "Instead, guidelines for … depression ought to include prescriptions for exercise",
+    "p": 12,
+    "c": [
+     {
+      "t": "Guidelines treat exercise as a fallback",
+      "l": "Current advice offers exercise mainly when therapy or drugs fail or are refused, which undersells it.",
+      "b": "Some guidelines only conditionally recommend exercise, as a complement or alternative for patients for whom psychotherapy or medication didn't work or wasn't acceptable. Given effects that rival CBT, the authors argue this is too cautious, even with low confidence in the evidence.",
+      "q": "treatment guidelines may be overly … conservative by conditionally recommending exercise",
+      "p": 12
+     },
+     {
+      "t": "What a clinician can tell a patient",
+      "l": "Most patients could be pointed toward vigorous, structured exercise of a type that works and that they can stick with.",
+      "b": "That means guidance on intensity (vigorous where possible) and on types that work, like walking, running, mixed aerobic exercise, strength training, yoga, tai chi and qigong, favouring well-tolerated ones like strength and yoga. Group or structured programmes add support where life circumstances allow.\n\nThe choice should still be shared: clinicians weigh each patient's values, preferences and limits, and the data inform that conversation."
+     },
+     {
+      "t": "A team around the patient",
+      "l": "Ideal care pairs exercise professionals with therapists, each covering what the other can't.",
+      "b": "Exercise professionals could make sure a programme is safe, personalised, challenging and supported. Therapists could spend time on the thoughts and habits that stop people exercising. Exercise staff would need training in handling depression, such as managing risk, and should stay within their scope."
+     },
+     {
+      "t": "More doors into treatment",
+      "l": "Adding exercise to first-line options could reach people who can't access or don't want other care.",
+      "k": "join",
+      "b": "Guidelines that stop treating exercise as a fallback, clear prescriptions, and team care together widen the front door. Exercise carries less stigma than therapy or pills. Group programmes are cheap for poorer health systems. Walking and jogging have few costs, side effects or practical barriers. And exercise also lowers the physical health risks that come with depression.\n\nThat could help close the gap where half or more of people with depression get no treatment at all."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "BMJ",
+ "sub": "Exercise and muscle"
+}

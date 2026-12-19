@@ -1,0 +1,247 @@
+{
+ "slug": "earliest-genomes-neanderthal-admixture-timing",
+ "title": "Earliest Modern Human Genomes Constrain Timing of Neanderthal Admixture",
+ "author": "Arev P. Sümer, Kay Prüfer, Johannes Krause and colleagues",
+ "year": "2024",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Nature vol. 638, 20 February 2025, pages 711 to 717 (printed journal page numbers)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11839475/",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "One Neanderthal mixing, 45,000 to 49,000 years ago",
+  "l": "DNA from the oldest known modern humans in Europe shows that everyone outside Africa got their Neanderthal ancestry from a single mixing event about 45,000 to 49,000 years ago.",
+  "b": "The team read genomes from about 45,000-year-old bones found in a cave at Ranis, Germany, and from a skull found at Zlatý kůň, Czechia. These people belonged to one small, isolated group that branched off the human family tree earlier than any other known group that left Africa.\n\nBecause they lived only about 80 generations after their ancestors mixed with Neanderthals, and because one of them has a precise radiocarbon date, they work as a very accurate clock. The clock dates the one Neanderthal mixing that every non-African alive today shares.",
+  "q": "Ranis genomes harbour Neanderthal segments that originate from a single admixture event shared with all non-Africans that we date to approximately 45,000-49,000 years ago.",
+  "p": 711,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Only five sites had given genomes from modern humans older than 40,000 years, and their story was patchy.",
+    "k": "context",
+    "b": "Modern humans reached Europe more than 45,000 years ago and shared it with Neanderthals for at least 5,000 years. Before this study, genome-wide DNA from that overlap came from Ust'-Ishim in Siberia, Oase in Romania, Bacho Kiro in Bulgaria, Tianyuan in China and Zlatý kůň in Czechia. Some carried extra, recent Neanderthal ancestors; others did not.\n\nThe Zlatý kůň skull could not be radiocarbon dated, apparently because it had been treated with glue made from animal products. Separately, a 2024 study used mitochondrial DNA from Ranis bones to show that a stone tool style called the LRJ (Lincombian-Ranisian-Jerzmanowician) was made by modern humans, not Neanderthals. The Ranis cave was dug twice, in 1932 to 1938 and 2016 to 2022."
+   },
+   {
+    "t": "Reading DNA from 45,000-year-old bones",
+    "l": "Most ancient bone DNA is ruined or swamped by modern contamination, so the team had to screen and filter hard to get usable genomes.",
+    "c": [
+     {
+      "t": "Most bones are swamped by modern DNA",
+      "l": "Of 13 Ranis bones screened, some held so much modern human DNA that they had to be thrown out.",
+      "b": "Two specimens were dropped because over 40% of their DNA came from present-day people, likely handlers or excavators. Two more gave too little data or were over 20% contaminated. Contamination matters because modern DNA would make ancient people look more like us than they were."
+     },
+     {
+      "t": "Ancient DNA carries chemical damage",
+      "l": "Very old DNA shows typical chemical wear, so keeping only damaged pieces strips out most modern contamination.",
+      "b": "Over thousands of years DNA breaks into short pieces and certain letters change in predictable ways. Fresh contaminating DNA lacks this wear. By keeping only worn sequences, and checking regions where a person's two gene copies are identical, the team got every specimen below 5% contamination.",
+      "e": "It is like sorting old coins from new ones by their scratches: the shiny ones are recent arrivals."
+     },
+     {
+      "t": "One bone held a full genome",
+      "l": "One Ranis bone was exceptionally well preserved, with 30% of its DNA from the ancient person, enough to read the whole genome many times over.",
+      "b": "That bone, from a man called Ranis13, gave a genome read 24 times over on average (24-fold coverage). The team also sequenced the Zlatý kůň skull further, to 20-fold. Both had about 3% modern contamination. High coverage means each position is read many times, so rare differences can be trusted."
+     },
+     {
+      "t": "Two sharp genomes and several blurrier ones",
+      "l": "The work produced two high-quality genomes plus thinner data from five more Ranis individuals, enough to trace families, population size and Neanderthal ancestry.",
+      "k": "join",
+      "b": "The cleaning steps make the data trustworthy, and the one rich bone plus the Zlatý kůň skull give the detail needed for fine analyses. The thinner Ranis genomes were captured at about 1.2 million chosen positions for population studies and 1.7 million positions that reveal Neanderthal and Denisovan ancestry. Together they support every later step of the argument."
+     }
+    ]
+   },
+   {
+    "t": "Ranis and Zlatý kůň were one extended family",
+    "l": "The people at Ranis were related to each other, and the Zlatý kůň woman 230 km away was their distant cousin.",
+    "c": [
+     {
+      "t": "Nine bones, six people",
+      "l": "DNA showed that nine Ranis bones came from six individuals, and one woman's bones were scattered across both excavations.",
+      "b": "Four fragments belonged to one female, Ranis12. Three were found in the 1930s dig and one in the recent dig, spread over a wide area, which links the layers of the two excavations. Three individuals were male, carrying old Y-chromosome lineages (a basal F, and NO like the Siberian Ust'-Ishim man)."
+     },
+     {
+      "t": "A mother and her small daughter",
+      "l": "Two of the Ranis individuals were a mother and her daughter, a child under five years old.",
+      "b": "Ranis4 and Ranis6 were both female with a parent and child relationship. Since Ranis6 was a young juvenile, judging by bone size, she must be the daughter. Ranis4 was also a second or third degree relative of Ranis12, such as an aunt or a cousin."
+     },
+     {
+      "t": "Distant cousins across 230 km",
+      "l": "The Zlatý kůň woman shared long stretches of DNA with two Ranis women, making her roughly a fifth or sixth degree relative.",
+      "b": "Standard kinship tools only detect relatives up to the third degree. So the team looked for long DNA segments inherited from a shared ancestor, called IBD (identical by descent) segments. Surprisingly, Zlatý kůň shared more long segments with Ranis12 (301 cM) and Ranis4 (268 cM) than most Ranis people shared with each other. A centimorgan (cM) is a unit of genetic length."
+     },
+     {
+      "t": "Statistics place them in one population",
+      "l": "Tests comparing who shares more genetic variants with whom showed Ranis and Zlatý kůň form one uniform group.",
+      "b": "Pairwise tests (f3 and f4 statistics) found Ranis and Zlatý kůň more similar to each other than to any other early hunter-gatherers, and neither closer to outsiders. A model-fitting tool (qpGraph) fit best when the two sat on one shared branch rather than one descending from the other.",
+      "q": "Ranis and Zlatý kůň are thus members of the same population, which we refer to as the Zlatý kůň/Ranis population hereafter.",
+      "p": 713
+     },
+     {
+      "t": "A kin-linked group, likely the LRJ toolmakers",
+      "l": "Close and distant family ties across two sites reveal one connected group, and since Ranis made LRJ tools, Zlatý kůň probably did too.",
+      "k": "join",
+      "b": "Separate individuals, a mother and child, distant cousins across a mountain range, and matching statistics all point to one population. LRJ sites also exist in Czechia, including the cave Nad Kačákem about 10 km from Zlatý kůň. That ties a genetic group to a stone tool culture, which is rare for this period."
+     }
+    ]
+   },
+   {
+    "t": "A tiny band that left no descendants",
+    "l": "The Zlatý kůň/Ranis people numbered only a few hundred and their line died out.",
+    "c": [
+     {
+      "t": "A few hundred breeding adults",
+      "l": "Genetic estimates put the group at around 300 breeding individuals per generation, or about 160 in the most recent generations.",
+      "b": "Effective population size is the number of people actually having children each generation. From long identical stretches in their genomes the team estimated about 300 (242 to 374) over the last 50 generations. From DNA shared between the two sharp genomes they got about 160 (100 to 240) over the last 15 generations."
+     },
+     {
+      "t": "Inbred by small numbers, not close-kin unions",
+      "l": "Their genomes have long stretches where both copies match, caused by everyone being somewhat related, not by parents being close relatives.",
+      "b": "When both copies of a stretch are identical it is called a run of homozygosity (ROH). These covered 5.2% of Ranis13's genome and 7.2% of Zlatý kůň's, like a 45,000-year-old Neanderthal and well above Ust'-Ishim's 3.7%. Most formed only a few generations back.",
+      "q": "this level of ROH is not due to a close family relationship between the parents… but rather due to a small population size in their very recent past.",
+      "p": 714
+     },
+     {
+      "t": "Normal diversity from an older squeeze",
+      "l": "Their overall genetic variety matches other non-Africans, because the big bottleneck came when humans left Africa and the later European one was too short to show.",
+      "b": "Heterozygosity, the share of positions where a person's two copies differ, reflects population size over a long stretch. Ranis13 and Zlatý kůň had about 7 to 8 differences per 10,000 sites, four times the Neanderthal figure and typical for non-Africans. A method tracing size over time (PSMC) showed both lived soon after the Out-of-Africa shrinkage. A further drop when they entered Europe was too brief to lower this long-term measure."
+     },
+     {
+      "t": "Low variety in immune genes",
+      "l": "Their immune-system genes were unusually uniform, which may have made it harder to fight new diseases.",
+      "b": "The HLA genes help the body recognise germs and are normally among the most varied in our genome. Three of five HLA genes were uniform in Ranis13 and one of five in Zlatý kůň, outside the inbred stretches, so small group size is the likely cause.",
+      "q": "Similar levels of homozygosity in the HLA region are observed only for isolated present-day human populations.",
+      "p": 714
+     },
+     {
+      "t": "No ancestry passed to later people",
+      "l": "No later hunter-gatherers or living people carry ancestry from this group.",
+      "b": "Apparent signals in comparisons with later groups were all explained by other deep ancestries, such as the Basal Eurasian lineage. A 2023 study claimed Zlatý kůň ancestry in 36,000-year-old people from Buran Kaya III in Crimea, but the team could not reproduce it with the sharper genomes. Like Ust'-Ishim and Oase 1, this group was a dead end."
+     },
+     {
+      "t": "Brief stays in the cave",
+      "l": "The cave itself shows short visits: few butchered bones, little fire, few tools.",
+      "b": "Overlapping radiocarbon dates and similar distances from the Neanderthal mixing suggest the Ranis people lived close in time. Archaeology agrees: a low share of processed animal remains, limited signs of fire and low artefact density point to short-term use of the cave."
+     },
+     {
+      "t": "A small, short-lived pioneer group",
+      "l": "Few people, related to each other, moving through briefly and leaving no heirs: an early wave that faded out.",
+      "k": "join",
+      "b": "The size estimates, inbreeding pattern, immune uniformity and missing descendants all describe a tiny isolated population. The intact long-term diversity shows they still carried the variety of the main Out-of-Africa group. The brief cave visits fit people on the move rather than settled residents."
+     }
+    ]
+   },
+   {
+    "t": "The deepest known branch off the Out-of-Africa tree",
+    "l": "This group split from the ancestors of other non-Africans earlier than any other ancient or living population sampled so far.",
+    "c": [
+     {
+      "t": "Older than Bacho Kiro and Ust'-Ishim",
+      "l": "Tree models place the Zlatý kůň/Ranis branch before the branches leading to Bacho Kiro in Bulgaria and Ust'-Ishim in Siberia.",
+      "b": "Using the two sharp genomes, qpGraph models put their shared branch splitting before the Bacho Kiro lineage, and a separate method (momi2) put it before Ust'-Ishim too. They are the earliest split sampled, though not necessarily the earliest people to leave Africa."
+     },
+     {
+      "t": "Dating Zlatý kůň through her cousin",
+      "l": "Since Zlatý kůň shared DNA with Ranis13 like close-in-time kin, she probably lived about 45,000 years ago as well.",
+      "b": "Shared DNA suggests the two lived about three generations apart, and at most 15. Two purely molecular clocks gave similar results: counting mutations an ancient genome has not yet had time to collect, and seeing how much of human population history its genome misses. Both gave about 47,000 to 48,000 years, with wide uncertainty."
+     },
+     {
+      "t": "None of today's European traits",
+      "l": "Neither genome carried the common modern European versions of genes for digesting milk as adults, light skin or light hair.",
+      "b": "These traits are frequent in Europe today but spread much later. Their absence fits people from a very early date and from a lineage separate from later Europeans."
+     },
+     {
+      "t": "A sample from just after the split",
+      "l": "An early, well-dated branch sits close to the shared Neanderthal mixing, which makes it an unusually precise clock.",
+      "k": "join",
+      "b": "Splitting so early puts this group near the base of the non-African family tree. The cross-checked dates anchor them at about 45,000 years ago. Lacking later traits confirms they are early and separate. Close to the base and precisely dated is exactly what you need to time an event in the shared ancestry."
+     }
+    ]
+   },
+   {
+    "t": "Neanderthal DNA as a clock",
+    "l": "Neanderthal DNA pieces get shorter every generation after mixing, so their lengths show how long ago the mixing happened.",
+    "c": [
+     {
+      "t": "About 3% Neanderthal, in long pieces",
+      "l": "The Ranis and Zlatý kůň people got about 2.9% of their DNA from Neanderthals, in longer pieces than later humans carry.",
+      "b": "Each generation, chromosomes swap parts when passed on, cutting inherited Neanderthal stretches into smaller pieces. A tool called admixfrog found 2.9% Neanderthal ancestry in both sharp genomes and 2.7 to 3.3% in three thinner Ranis ones. Longer pieces mean less time since mixing.",
+      "e": "Like a deck shuffled a few times, early on you still find long runs of cards in the original order."
+     },
+     {
+      "t": "One mixing, not several",
+      "l": "Unlike their contemporaries at Bacho Kiro, these people had no extra recent Neanderthal ancestors, just one early mixing.",
+      "b": "Piece lengths fit one burst of mixing better than two, and a second dating method agreed. Bacho Kiro individuals, living about the same time, had Neanderthal ancestors only 10 to 20 generations back.",
+      "q": "Further mixing with Neanderthals could have been hindered by a short presence and/or the small size of the Zlatý kůň/Ranis population in Europe.",
+      "p": 716
+     },
+     {
+      "t": "The same pieces everyone outside Africa carries",
+      "l": "Their Neanderthal pieces sit in the same places in the genome as in living non-Africans, so they come from the same mixing.",
+      "b": "Because the group split early and left no heirs, their Neanderthal DNA might have come from a separate encounter. The team compared piece locations with 274 present-day and 57 ancient genomes, and piece edges with 2,000 present-day and five ancient genomes. Both showed excess overlap, pointing to one shared burst of mixing."
+     },
+     {
+      "t": "Neanderthal deserts formed quickly",
+      "l": "Some genome regions that lack Neanderthal DNA in living people were already nearly empty in these early humans.",
+      "b": "Living non-Africans have five large Neanderthal deserts, likely cleared by natural selection because Neanderthal versions there were harmful. The Ranis genomes have no pieces in deserts; Zlatý kůň has one, on chromosome 1.",
+      "q": "Most of the desert regions were thus established within about 80 generations following the admixture.",
+      "p": 715
+     },
+     {
+      "t": "The mixing came about 80 generations earlier",
+      "l": "Put together, the evidence says these people lived about 80 generations after the single Neanderthal mixing shared by all non-Africans.",
+      "k": "join",
+      "b": "Long pieces make the clock readable, one mixing makes it simple, and the overlap with living people makes it the same event everyone outside Africa shares. Assuming a single generation of mixing gives 56 to 98 generations. A more realistic model of mixing spread over several generations fits even better and points to about 80."
+     }
+    ]
+   },
+   {
+    "t": "All non-Africans' ancestors were one group then",
+    "l": "The shared Neanderthal mixing must have spread through one common ancestral group, which therefore still existed 45,000 to 49,000 years ago.",
+    "k": "join",
+    "b": "The deepest branch, a well-dated individual, and Neanderthal ancestry shared with everyone outside Africa combine into one firm date. That date dates the mixing and also marks when the forebears of every living non-African still lived together as one population.",
+    "q": "Because Neanderthal ancestry must have spread among ancestors of all non-Africans, the estimate also provides a date for when a coherent ancestral non-African population must still have existed.",
+    "p": 716,
+    "c": [
+     {
+      "t": "Generations times years, pinned by radiocarbon",
+      "l": "Multiply 56 to 98 generations by 29 years each, add Ranis13's radiocarbon age, and the mixing lands at 45,000 to 49,000 years ago.",
+      "b": "Ranis13 was radiocarbon dated to 43,400 to 46,580 years before present. With an assumed generation length of 29 years, the mixing falls about 45,400 to 49,400 years ago.",
+      "q": "The narrow confidence interval for our estimate is due to the close proximity of Ranis13 to the admixture event and the precise radiocarbon date of the individual.",
+      "p": 716
+     },
+     {
+      "t": "Later than most earlier estimates",
+      "l": "The new date sits close to or after most earlier guesses, which ranged from about 41,000 to 65,000 years ago.",
+      "b": "Earlier studies gave 52,000 to 57,000, 47,000 to 65,000, and 41,000 to 54,000 years ago. Those relied on later individuals or living people, farther from the event, so their windows were wider."
+     },
+     {
+      "t": "Older remains outside Africa are other groups",
+      "l": "Any modern human bones or cultures outside Africa older than about 50,000 years cannot belong to the group that gave rise to today's non-Africans.",
+      "b": "They must come from separate migrations out of Africa, or from groups that split off before the shared Neanderthal mixing. That reframes claims of very early modern humans in Asia or Europe as other populations, not our direct ancestors.",
+      "q": "modern human remains and material cultures older than around 50 kyr found outside of Africa would not represent this non-African population",
+      "p": 716
+     },
+     {
+      "t": "Denisovan mixing came later still",
+      "l": "Mixing with the Denisovans, another archaic human group, must have happened after 45,000 to 49,000 years ago.",
+      "b": "Every population with Denisovan ancestry, such as people in Oceania, also carries the shared Neanderthal ancestry. So the Denisovan encounter came after the Neanderthal one.",
+      "q": "we can infer that the Denisovan admixture post-dates 45-49 ka.",
+      "p": 716
+     },
+     {
+      "t": "A fixed waypoint for the Out-of-Africa story",
+      "l": "With one firm date for when non-African ancestors were together, later and earlier migrations can be sorted around it.",
+      "k": "join",
+      "b": "The exact calculation sets the point, comparison with old estimates shows it is tighter and somewhat younger, and the two consequences sort older remains and the Denisovan mixing before or after it. Open puzzles remain, such as the Basal Eurasian lineage, which split off before the Neanderthal mixing, and the earliest waves into Europe and Asia. The authors say more ancient genomes, fossils and tools are needed."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Nature",
+ "sub": "Human evolution"
+}

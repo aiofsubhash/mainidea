@@ -1,0 +1,323 @@
+{
+ "slug": "statistical-learning-prediction-music-cognition",
+ "title": "Statistical Learning and Probabilistic Prediction in Music Cognition: Mechanisms of Stylistic Enculturation",
+ "author": "Marcus T. Pearce",
+ "year": "2018",
+ "kind": "paper",
+ "themes": [
+  "Story, art and craft",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Annals of the New York Academy of Sciences article. The text has no page numbers, so quotes are cited by section heading.",
+  "url": "https://doi.org/10.1111/nyas.13654",
+  "license": "CC BY"
+ },
+ "tree": {
+  "t": "Musical culture is learned prediction",
+  "l": "We soak up the statistical habits of the music around us without trying, then hear every new piece by guessing what comes next from those habits.",
+  "b": "Pearce argues that two processes explain how people become fluent in a musical culture. First, **statistical learning**: just by listening, we pick up which notes and rhythms tend to follow which. Second, **probabilistic prediction**: while listening, we use that learned knowledge to estimate how likely each possible next note is.\n\nHis bold claim is that prediction is not one musical skill among many. It is the base layer under expectation, emotion, memory, sense of similarity, hearing where phrases end, and feeling the beat. He backs this with a computer model, IDyOM, that learns from music and then predicts how real listeners respond.",
+  "q": "probabilistic prediction is put forward as a foundational mechanism underpinning other psychological processes in music perception.",
+  "p": "Introduction",
+  "c": [
+   {
+    "k": "context",
+    "t": "Meyer's old idea, finally testable",
+    "l": "In the 1950s Leonard Meyer said musical meaning comes from probabilistic expectation, but for decades nobody had a model good enough to test it.",
+    "b": "Meyer saw musical styles as sets of probabilities that composers, performers and listeners all carry in their heads. That shared knowledge is what lets a composer's surprise land as a surprise for the audience.\n\nThe idea was admired but hard to test, because psychology lacked a working computer model of learning and predicting music. Pearce's IDyOM model, built in his doctoral work, is meant to fill that gap.",
+    "q": "the idea that musical appreciation depends on probabilistic expectations has a venerable history, going back at least to Meyer's 1957 article.",
+    "p": "Statistical learning and predictive processing"
+   },
+   {
+    "t": "Two hypotheses drive enculturation",
+    "l": "One hypothesis says how we learn a style, the other says how we use what we learned while listening.",
+    "b": "**Enculturation** means becoming at home in a culture's music: hearing its patterns as natural and its surprises as surprising. Pearce splits it into a learning step and a using step.",
+    "c": [
+     {
+      "t": "A style is a shared probability grammar",
+      "l": "A musical style is a set of cultural habits about which notes and rhythms tend to follow which, held in the minds of everyone who knows it.",
+      "b": "Pearce separates three kinds of constraint on a composer: universal ones (physics, how hearing works), stylistic ones shared by a culture, and personal strategies of particular composers. The middle layer is the style.\n\nThese habits are not strict rules but tendencies, like a grammar of likelihoods. Because composers, performers and listeners all absorb the same grammar, musical meaning can travel between them."
+     },
+     {
+      "t": "Listeners soak up a style's statistics",
+      "l": "The statistical learning hypothesis says we absorb the regularities of the music we hear, automatically and without noticing.",
+      "b": "This learning happens at two time scales: within a single piece (you notice a motif repeating) and across a lifetime of listening (you learn what is typical of your culture's music).\n\nBecause it is implicit, nobody needs lessons for it. A child who never studies music still ends up with a detailed internal model of the local style.",
+      "q": "musical enculturation is a process of implicit statistical learning in which listeners progressively acquire internal models of the statistical and structural regularities present in the musical styles to which they are exposed",
+      "p": "Statistical learning and predictive processing"
+     },
+     {
+      "t": "Listeners hear by predicting what comes next",
+      "l": "The probabilistic prediction hypothesis says that while listening, we constantly estimate how likely each possible next note and its timing are.",
+      "b": "Prediction here is not a conscious guess. It is the brain assigning odds to every possible continuation, for both pitch and when the note arrives. Those odds then shape how we organise what we hear and how we respond to it.",
+      "q": "an enculturated listener applies models learned via the SLH to generate probabilistic predictions that enable them to organize and process their mental representations of the music",
+      "p": "Statistical learning and predictive processing"
+     },
+     {
+      "t": "Brains learn and predict in every domain",
+      "l": "Statistical learning and prediction are already known to shape language, vision and movement, so music would be no exception.",
+      "b": "The broad theory is **predictive coding**: the brain holds an internal model, makes top-down predictions, compares them with what actually happens, and uses the mismatch (prediction error) to update the model.\n\nErrors arise at several levels, from short to long time spans. Confident predictions produce bigger errors when they fail, which is called **precision weighting**. There is some evidence for this in hearing pitch sequences and speech, though not every part of the theory is confirmed.",
+      "q": "error signals generated from the comparison drive learning to improve future predictions by updating the model to reduce error.",
+      "p": "Statistical learning and predictive processing"
+     },
+     {
+      "k": "join",
+      "t": "Learning supplies the odds, prediction uses them",
+      "l": "Together the two hypotheses give one general-purpose account in which experience directly changes what a listener hears.",
+      "b": "The style grammar is what there is to learn. Statistical learning is how it gets into the head. Prediction is how it gets used, moment to moment. The wider science of predictive brains shows this is a plausible design, not a music-only trick.\n\nBecause the learning is general, the theory could apply to any musical style, and it naturally explains why listeners of different ages, cultures and training hear the same music differently."
+     }
+    ]
+   },
+   {
+    "t": "IDyOM, a machine that learns to expect",
+    "l": "IDyOM is a computer model that learns from a collection of music and then, note by note, gives the odds for what comes next.",
+    "b": "IDyOM stands for Information Dynamics of Music. Feed it a corpus (a large collection of pieces) and it learns which events tend to follow which contexts. Then, listening to a new melody, it outputs a probability for every possible next note. It was built to capture several things known about how people listen.",
+    "c": [
+     {
+      "t": "Two memories: a lifetime and this piece",
+      "l": "The model keeps one memory of the whole style and a second that learns only the piece currently playing.",
+      "b": "The **long-term model** is trained on a big corpus, standing in for a listener's years of exposure. The **short-term model** starts empty for each new piece and learns its repeated patterns as it goes. Their predictions are combined, just as a listener uses both general style knowledge and the tune's own motifs.",
+      "e": "In a pop song you have never heard, you expect a typical chord move from style knowledge, and by the third chorus you also expect the exact hook from the song itself."
+     },
+     {
+      "t": "Context of flexible length",
+      "l": "The model decides how many previous notes to look at, and blends long, specific contexts with short, reliable ones.",
+      "b": "The number of previous events used to predict is called the **order**. Looking back two notes is a second-order model.\n\nLong contexts are precise but rare in past experience, so their statistics are shaky. Short contexts are vague but seen often, so they are dependable. IDyOM is a **variable-order Markov model**: it picks a suitable order for each moment and mixes in the predictions from all shorter orders."
+     },
+     {
+      "t": "Many views of a note at once",
+      "l": "The model describes each note several ways, such as the jump from the last note or its place in the key, and combines the predictions.",
+      "b": "Listeners track pitch as height, interval, contour and **scale degree** (position relative to the home note), and time as both absolute durations and beat-based ratios. IDyOM builds a separate model for each such feature, then merges them.\n\nIt predicts pitch and timing in parallel and multiplies them for the note's overall probability. It can also link features, for example scale degree paired with rhythm ratio, to learn how melody and rhythm interact."
+     },
+     {
+      "t": "Surprise and uncertainty become numbers",
+      "l": "Entropy measures how unsure the model is before a note, and information content measures how surprised it is once the note arrives.",
+      "b": "**Entropy** is high when many continuations are equally likely and low when one is a strong favourite.\n\n**Information content (IC)** is the negative log of the arrived note's probability: unlikely notes get high IC. It also has a meaning in data compression, because predictable material can be stored in fewer bits. Compression has long been proposed as part of how perception finds patterns.",
+      "q": "Information content (IC) reflects how unexpected the model finds an event in a particular context.",
+      "p": "IDyOM"
+     },
+     {
+      "t": "It reads Schubert the way Meyer did",
+      "l": "On a Schubert theme Meyer analysed by ear, the model's probabilities line up with his account of where the tension and resolution lie.",
+      "b": "Meyer wrote that a note in Schubert's Octet moves to G but in the wrong register, so the move only half satisfies. IDyOM gives the actual low G a much smaller probability than the expected high G. When the theme returns and an A replaces the expected G, the model again rates the A as unlikely, and then rates the long-delayed G as very likely once it is set up.\n\nThe model also picks up Meyer's **gap-fill** idea: after a melodic leap, listeners expect the skipped notes to be filled in.",
+      "e": "IDyOM gives the actual G4 a probability of 0.015 against 0.186 for the anticipated G5."
+     },
+     {
+      "t": "Only notes on a page, for now",
+      "l": "IDyOM needs music written as symbols, mostly single melodies, so it cannot yet hear things like changing tone colour or loudness.",
+      "b": "Work is extending it to harmony and to several voices at once. But sound qualities such as timbre, dynamics and texture are outside its reach. Meyer called these **secondary parameters**, since in Western music they usually support rather than carry the grammar.\n\nPearce predicts that in styles built on them, such as electronic music or soundscapes, expectation probably works differently, by extending smooth physical changes rather than by learned note grammar.",
+      "q": "it cannot process aspects of music that rely on timbral, dynamic, or textual changes.",
+      "p": "IDyOM"
+     },
+     {
+      "k": "join",
+      "t": "A general learner that predicts like a listener",
+      "l": "Put together, these features give a model that learns any style from exposure and predicts in a way close to what brains are thought to do.",
+      "b": "The two memories mirror lifelong and in-the-moment learning. The flexible context and multiple views mirror how listeners actually represent music. Entropy and IC turn its predictions into measurable quantities, the Schubert case shows those quantities match expert hearing, and the limits mark where the claim stops.\n\nWhat matters most is what this kind of model can explain that its rivals cannot.",
+      "c": [
+       {
+        "t": "Rules describe the result, not the learning",
+        "l": "Rule-based models of expectation can be accurate and easy to inspect, but their rules never change, so they cannot show how a style is learned.",
+        "b": "Examples include the implication-realization theory of melodic expectation and preference-rule systems for finding meter. They rely on their designers' expertise and are useful for analysis.\n\nAt best they describe a listener who is already enculturated in one culture.",
+        "q": "since the rules are fixed and impervious to experience, such models cannot be used to simulate the acquisition of cognitive models of musical styles through enculturation",
+        "p": "IDyOM"
+       },
+       {
+        "t": "Oscillators explain by the sound, not the listener",
+        "l": "Models of coupled oscillators that lock onto rhythms explain the beat from the music itself, which leaves little room for culture.",
+        "b": "In these dynamical models, metrical expectations emerge as internal rhythms resonate with periodic patterns in the sound. Since the explanation lives in the stimulus, they give no compelling account of enculturation.\n\nPearce allows that they may be complementary to IDyOM, handling unlearned aspects of rhythm or describing the same process at a different level."
+       },
+       {
+        "t": "Its numbers map onto predictive coding",
+        "l": "IDyOM's surprise score is a prediction error, and its confidence weighting resembles the brain's precision weighting.",
+        "b": "Three parallels:\n\n- Apart from its musical inputs, nothing in IDyOM is music-specific. The same kind of model is used for language modelling and lossless data compression.\n- High IC means a big gap between the top-down prediction and what happened, which is exactly a prediction error.\n- IDyOM gives more weight to sub-models that are more certain (lower entropy), much like precision weighting."
+       },
+       {
+        "k": "join",
+        "t": "Only a learner can model enculturation",
+        "l": "Because IDyOM's expectations come from its training, changing what it hears changes how it hears, which is the core of enculturation.",
+        "b": "Fixed rules capture one culture's end state, and oscillators explain the beat from the sound alone. A general predictive learner that matches brain theory can do what neither does: show different listeners arriving at different hearing from different exposure. That is what the rest of the paper tests."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "One process explains many musical abilities",
+    "l": "The same model, trained on Western music, accounts for Western listeners' expectations, emotions, memory, sense of similarity, phrase boundaries and meter.",
+    "b": "Pearce reviews studies where IDyOM was trained on Western tonal music and compared with listeners who grew up with that music. Each ability is usually explained by its own theory. Here one prediction engine covers them all.",
+    "c": [
+     {
+      "t": "The model's surprise matches listeners' surprise",
+      "l": "When IDyOM finds a note unlikely, people rate it as unexpected and their brains react to it.",
+      "c": [
+       {
+        "t": "Ratings and bets track the model",
+        "l": "Across many kinds of listening tests, the model's surprise score explains most of how expected people find each note.",
+        "b": "Studies used probe-tone ratings, continuous ratings, reaction times and a betting game where people wagered on each next note of a Bach chorale. Listeners' sense of uncertainty also followed IDyOM's entropy.\n\nIDyOM often beat static rule-based models at this, while also being able to learn.",
+        "q": "IC accounts for up to 83% of the variance in listeners’ pitch expectations.",
+        "p": "Expectation and uncertainty"
+       },
+       {
+        "t": "The brain reacts to improbable notes",
+        "l": "A brain signal about a tenth of a second after each note is larger for notes the model finds surprising.",
+        "b": "Earlier EEG studies found an early negative brain wave, around the auditory N1 (80 to 120 milliseconds), for wrong endings in made-up melodies. Omigie and colleagues showed the same with real hymn tunes: the wave shrank step by step from high-IC to low-IC notes and tracked IC across every note.\n\nWhether this also holds for surprises in timing is still open."
+       },
+       {
+        "k": "join",
+        "t": "Expectation is measurable and learned",
+        "l": "Behaviour and brain signals both follow one number computed from learned statistics, which makes expectation something science can measure.",
+        "b": "The rating and betting results show the conscious side of expectation follows IC. The EEG results show the automatic, fast side does too. Together they make IC a solid stand-in for a listener's expectation, which the other abilities can then build on."
+       }
+      ]
+     },
+     {
+      "t": "Unpredictable passages feel tense and less pleasant",
+      "l": "Expectation is a main route by which music stirs emotion, and the model's surprise score predicts those feelings.",
+      "b": "Psychologists describe emotion along two axes: **arousal** (calm to excited) and **valence** (unpleasant to pleasant). Earlier studies used music theory to pick surprising passages, which says nothing about the listener's mind. IDyOM lets researchers measure surprise directly.",
+      "c": [
+       {
+        "t": "Surprise raises arousal and lowers pleasure",
+        "l": "In live concerts and lab tests, high-surprise passages made people more excited and less pleased, in feelings and in the body.",
+        "b": "Egermann and colleagues recorded ratings, skin conductance and heart rate during live solo flute music. High-IC passages brought higher arousal and lower valence. A lab study with folk songs replicated this and found rhythmic surprise mattered more than pitch surprise."
+       },
+       {
+        "t": "Making a tune predictable makes it nicer",
+        "l": "When researchers edited melodies to be more predictable, people rated them more pleasant, which points to cause and not just correlation.",
+        "b": "A classic idea says pleasure follows an inverted U: too predictable is dull, too surprising is unpleasant, the middle is best. Evidence for it in music is mixed. Pearce suggests these studies sampled only the right side of the U, where more surprise means less pleasure.",
+        "q": "transforming a melody to be more predictable resulted in increased valence ratings.",
+        "p": "Emotional experience"
+       },
+       {
+        "t": "Performers slow down before surprises",
+        "l": "Harpsichordists stretched their timing before notes the model found surprising, and listeners felt that stretching as tension.",
+        "b": "Twelve professionals played an unmeasured prelude by Louis Couperin, a piece with no fixed beat, on an instrument whose expression lives mostly in timing. Players slowed before high-IC events and varied more around high IC and entropy. Fifty listeners' tension ratings followed the timing."
+       },
+       {
+        "t": "Expectation is one route among several",
+        "l": "Music also moves us through imagery, emotional contagion and personal memories, and these must be studied together with expectation.",
+        "b": "Pearce is careful not to overclaim. The rich aesthetic experience of music likely comes from expectation working alongside these other mechanisms."
+       },
+       {
+        "k": "join",
+        "t": "Predictability carries feeling from composer to listener",
+        "l": "A composer's surprises, the performer's shaping of them, and the listener's emotional response all run through shared probabilities.",
+        "b": "The arousal results show surprise moves feelings. The editing results show the link is causal. The harpsichord study shows performers amplify the composer's improbable moments, completing a chain of communication. The caveat about other routes keeps this from being the whole story of musical emotion."
+       }
+      ]
+     },
+     {
+      "t": "Predictable music is easier to remember",
+      "l": "Since predictable sequences compress well, they should be easier to store, and people do remember low-surprise tunes better once they have learned the style.",
+      "b": "Predictable material need not be stored in full, because a good model can rebuild it. Complex, stylistically odd melodies are known to be harder to recall.\n\nAgres and colleagues taught people an artificial tone system over three sessions. An untrained IDyOM learned alongside them. In session one the model's IC did not predict memory. By session three it did, strongly. This is the one causal test of statistical learning so far, though it still needs repeating with real music.",
+      "q": "by the third session, IC accounted for 85% of the variance in memory performance, such that memory was better for predictable stimuli",
+      "p": "Recognition memory"
+     },
+     {
+      "t": "Similarity is how well one tune predicts another",
+      "l": "Train the model on one melody, use it to predict a second, and the lower the surprise, the more alike people judge them.",
+      "b": "A modern view treats similarity as how simple the transformation from one thing to another is. That can be measured as **compression distance**.\n\nCompared with listeners' ratings of pop melodies and altered versions, IDyOM's distance correlated at 0.87 to 0.94, best when predicting pitch and timing together. On a standard music-retrieval benchmark ranked by 35 experts, it matched the best purpose-built algorithms without any tuning.",
+      "q": "similarity emerges as the complexity of the simplest transformation between them.",
+      "p": "Perceptual similarity"
+     },
+     {
+      "t": "Phrases end where surprise jumps",
+      "l": "People hear a phrase boundary just before a note that is hard to predict, as babies do when finding words in speech.",
+      "b": "Infants and adults segment artificial sound streams at points of low transition probability. In music, IC falls toward the last note of a phrase and then leaps at the first note of the next.\n\nOn 15 pop and folk songs marked by 25 listeners, IDyOM found boundaries reasonably well. Rule-based detectors did better, but they were built for the task by experts and cannot explain cultural differences. IDyOM was not tuned at all, which leaves room to grow, including toward nested, hierarchical structure.",
+      "e": "In the Bach chorale, each pause mark in the score sits right after an IC dip and before an IC spike."
+     },
+     {
+      "t": "Meter is a guess that sharpens timing",
+      "l": "Treating the beat pattern as a hidden variable to infer, the model finds the right time signature and predicts note timing better.",
+      "b": "**Meter** is the repeating pattern of strong and weak beats a listener infers. The extended IDyOM computes, at each note, how likely each meter and alignment is, combining how common each meter is with how well it explains the next onset. Both depend on what came before, so its guess updates as the music unfolds.\n\nOn 4,966 German folk songs it named the written time signature 71% of the time, and inferring meter cut prediction error at every model order.",
+      "q": "metrical inference is a profitable strategy for improving accuracy of temporal prediction in processing music.",
+      "p": "Metrical inference"
+     },
+     {
+      "k": "join",
+      "t": "Prediction as foundation, not one tool among many",
+      "l": "Six abilities usually given separate theories all fall out of a single learned prediction process that was never tuned for any of them.",
+      "b": "Expectation shows the basic match between model and listener. Emotion rides on violated or confirmed predictions. Memory and similarity follow from prediction's link to compression. Phrase boundaries sit where prediction fails. Meter is a hidden structure inferred because it improves prediction.\n\nThe catch is that all of this used Western listeners and a Western-trained model, so it fits statistical learning without proving it."
+     }
+    ]
+   },
+   {
+    "t": "Your culture is the music you trained on",
+    "l": "If hearing comes from learned statistics, then models trained on different cultures' music should hear like people from those cultures.",
+    "b": "Most music psychology studies Western listeners through Western music theory. Pearce turns the statistical learning hypothesis into a direct, causal test of cultural differences.",
+    "c": [
+     {
+      "t": "Listeners from different cultures hear differently",
+      "l": "Experiments show people process unfamiliar rhythms and melodies worse than their own culture's, and babies change fastest.",
+      "b": "American adults detect rhythm changes better in even meters like 6/8 than in uneven ones like 7/8. Listeners from Turkey and the Balkans, where uneven meters are common, show no gap, but only for meters their culture uses.\n\nAmerican 6-month-olds show no gap. 12-month-olds do, but two weeks of Balkan music erases it, which does not work for adults. How such differences are acquired has been poorly understood."
+     },
+     {
+      "t": "The evidence so far is correlational",
+      "l": "A Western-trained model matching Western listeners fits the learning story but does not prove that learning caused the match.",
+      "b": "The one exception is the memory study with an artificial tone system, where learning was watched directly. To test enculturation itself, Pearce needs to vary the culture a model is exposed to."
+     },
+     {
+      "t": "Train one model per culture",
+      "l": "One IDyOM learned German folk songs and another learned Chinese folk songs, then each predicted both sets.",
+      "b": "Each model used only its long-term memory. Within-culture predictions used held-out songs from the same collection, and between-culture predictions ran each model on the other collection. Each song got an average surprise score from each model. These simulated listeners stand in for people raised on one style."
+     },
+     {
+      "t": "Cultural distance becomes a number",
+      "l": "A song's cultural distance is how much more surprising it is to one culture's model than to the other's.",
+      "b": "Plot each song's surprise for the Western model against the Chinese model. Songs on the diagonal are equally familiar to both. Songs near zero are easy for both and far out are hard for both, which is culture-neutral complexity. Distance from the diagonal is cultural distance.\n\nThe models sorted songs by culture with 98.52% accuracy, and did best when predicting pitch and timing together, so the styles differ in both.",
+      "q": "the degree to which the musics of any two cultures differ in the statistical patterns of pitch and rhythm will predict how well a person from one of the cultures can process the music of the other.",
+      "p": "Statistical learning in musical enculturation"
+     },
+     {
+      "t": "Culture shapes beat finding too",
+      "l": "The Chinese-trained meter model found German meters poorly, and each model was more surprised by the other culture's songs.",
+      "b": "Van der Weij and colleagues trained meter-inferring models on 1,136 songs from each culture and tested on 200 new ones. Prediction error rose for the foreign culture in both directions. The Chinese model's meter finding fell from 75% on Chinese songs to 47% on German songs. The Western model was 73% on German songs and 72% on Chinese."
+     },
+     {
+      "k": "join",
+      "t": "A testable model of enculturation",
+      "l": "Training on different music produces different hearing, giving precise predictions about which songs each culture will find easy or hard.",
+      "b": "Human studies show cultural differences exist. The correlational gap shows why a causal test was needed. Training separate models supplies that test, cultural distance turns the result into a number, and the meter study shows the effect reaches rhythm as well as melody.\n\nThe framework now predicts, for example, that songs with strongly Western-leaning distance will feel fluent to Western listeners and awkward to Chinese listeners. Those predictions still need testing on people."
+     }
+    ]
+   },
+   {
+    "k": "join",
+    "t": "Toward a general theory of music perception",
+    "l": "Prediction learned from exposure now has solid grounds as the base of music perception, and the next step is testing it in harder cases.",
+    "b": "The two hypotheses say what to look for. IDyOM makes them computable and shows why learning beats fixed rules. The review shows one process covering many abilities. The culture simulations show that changing exposure changes hearing.\n\nWhat remains is extending the theory to music and listeners it has not yet faced.",
+    "q": "there are increasingly valid empirical and theoretical grounds to propose probabilistic prediction based on statistical learning as a foundational psychological process in a general theory of music perception.",
+    "p": "Conclusions",
+    "c": [
+     {
+      "t": "Beyond written melody",
+      "l": "The model must handle many voices at once and music with no written tradition, where composing and performing blur together.",
+      "b": "All the results so far come from symbolic, mostly single-line Western and folk melodies. Many cultures have no notation, and in many, music is woven into dance, ritual or speech. Modelling these opens the theory to far more traditions but brings real computational challenges."
+     },
+     {
+      "t": "Training and exposure work together",
+      "l": "It is still unclear how deliberate lessons and passive listening each shape a listener's internal model.",
+      "b": "Training is active and explicit; exposure is passive and implicit. Studies of specialist listeners, such as jazz experts, hint that both matter, but how they combine is an open question."
+     },
+     {
+      "t": "Listeners raised on two styles",
+      "l": "For bimusical people, it is open whether one model holding both styles or two separate models describes them better.",
+      "b": "Some evidence suggests a bimusical brain is not just two single-style brains side by side. IDyOM could test whether its learning keeps the styles distinct enough to match such listeners."
+     },
+     {
+      "t": "Brain scans need mechanism models",
+      "l": "Neuroscience of musical prediction is growing fast, and pairing brain imaging with computational models is how to find out how enculturation is built in the brain.",
+      "b": "Imaging alone shows where and when the brain responds. A model like IDyOM says what each note's surprise and uncertainty should be, giving the imaging something precise to test against."
+     },
+     {
+      "k": "join",
+      "t": "Learned prediction, tested across cultures and brains",
+      "l": "The theory will stand or fall by whether one learned prediction process keeps explaining hearing in new styles, new listeners and the brain itself.",
+      "b": "Oral and many-voiced music tests the theory's reach. Training versus exposure and bimusical listeners test its account of learning. Neuroimaging paired with modelling tests whether the mechanism is real in the brain. Each is a chance for the core claim, that musical culture is learned prediction, to be confirmed or refined."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Annals of the New York Academy of Sciences",
+ "sub": "Music"
+}

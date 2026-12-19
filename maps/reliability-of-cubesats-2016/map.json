@@ -1,0 +1,226 @@
+{
+ "slug": "reliability-of-cubesats-2016",
+ "title": "Reliability of CubeSats: Statistical Data, Developers' Beliefs and the Way Forward",
+ "author": "Martin Langer and Jasper Bouwmeester",
+ "year": "2016",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Accepted author manuscript, Proceedings of the 30th AIAA/USU Conference on Small Satellites (SSC16-X-2). Page numbers are the printed page numbers in the paper's footer (PDF page index minus one).",
+  "url": "https://repository.tudelft.nl/record/uuid:4c6668ff-c994-467f-a6de-6518f209962e",
+  "license": "open access"
+ },
+ "tree": {
+  "t": "CubeSats die young, and testing can fix it",
+  "l": "Most CubeSats that fail do so right at the start of their mission, and the cure is enough realistic testing before launch, planned with real data, not heavier old-style space processes.",
+  "b": "A **CubeSat** is a tiny standardized satellite, built from 10 cm cubes, often by universities using ordinary commercial electronics. The authors gathered failure records for 178 launched CubeSats and found a stark pattern: a large share never work at all after release, and many more die in the first weeks.\n\nThey then asked developers what they believe about reliability, compared those beliefs with the data, and proposed a tool that tells a team, early on, how long it must run its satellite in tests to reach a chosen reliability.",
+  "q": "The large percentage of DOAs and early failures is not acceptable if CubeSats should evolve into reliable and accepted platforms for scientific payloads and commercial applications.",
+  "p": 7,
+  "c": [
+   {
+    "t": "From gold-plated to off-the-shelf satellites",
+    "k": "context",
+    "l": "Satellites used to be built slowly with ultra-reliable parts and endless tests, and CubeSats broke that tradition by using cheap modern commercial parts.",
+    "b": "Since the start of the space age, satellite design leaned on conservative choices: hardened components, backup systems (**redundancy**) and qualification testing at every level, from single parts to the whole spacecraft.\n\nCubeSats flipped this. Teams use **COTS** (commercial off-the-shelf) electronics, which can give far more performance per kilogram, if they survive. The authors ask what this speed and cheapness has cost in failures. Earlier work by Swartwout had counted successes and failures, but nobody had looked at *when* in a mission CubeSats fail. This paper sets out to fill that gap.",
+    "q": "CubeSats seemed to promise universities and companies to be faster, better and cheaper than larger traditional missions",
+    "p": 1,
+    "e": "It is like replacing a hand-built racing engine with a smartphone chip: more power for less weight and money, but nobody has proven it survives a rocket launch."
+   },
+   {
+    "t": "CubeSats mostly fail at the very start",
+    "l": "Failure records show that CubeSat losses pile up at release and in the first months, not later in life.",
+    "c": [
+     {
+      "t": "A failure database built from scattered sources",
+      "l": "The authors pieced together when and why 178 CubeSats failed, because no single record of this existed.",
+      "b": "The **CubeSat Failure Database** covers every CubeSat launched up to 30 June 2014 that they could document. It merges public satellite databases, earlier surveys of CubeSat radios, papers on individual missions, a survey sent to 987 people in CubeSat programs, and unpublished details picked up at conferences and by email.\n\nIt holds 70 failures among 178 missions, leaving out launch failures. Planet Labs' Flock satellites were excluded because too little public information existed about them. Each entry has the satellite's type, launch date, time of failure and root cause."
+     },
+     {
+      "t": "Counting survivors when the story is unfinished",
+      "l": "A standard method from medicine, the Kaplan-Meier estimator, turns incomplete satellite histories into an honest survival curve.",
+      "b": "Many satellites in the database had not failed yet: they were retired or still working when the record stopped. Statisticians call such cases **censored**. You cannot treat them as failures, and you cannot throw them away.\n\nThe **Kaplan-Meier estimator** handles this. At each moment a satellite fails, it asks what fraction of the satellites still being watched survived that moment, and multiplies these fractions together over time. The result is a **reliability curve**: the chance a CubeSat is still working at each day in orbit. It is called *nonparametric* because it assumes no formula, it just follows the data.",
+      "e": "A doctor tracking patients after surgery uses the same trick for people who moved away mid-study: they count as survivors up to the day they left."
+     },
+     {
+      "t": "Up to one in four never wakes up",
+      "l": "Between roughly 13% and 24% of CubeSats are dead on arrival: they leave their launcher box and never show a single sign of life.",
+      "b": "A **dead-on-arrival (DOA)** case is a CubeSat that was successfully pushed out of its deployer but never reached a detectable working state. Because of these, the reliability curve does not start at 100%. It drops instantly to somewhere between 75.6% and 87.1% (95% confidence range).\n\nThis single cliff at time zero is the biggest feature of the whole picture of CubeSat reliability."
+     },
+     {
+      "t": "Infant mortality rules the first 100 days",
+      "l": "After 100 days only about 59% to 73% of CubeSats still work, and after two years only about 48% to 65%.",
+      "b": "**Infant mortality** is the engineering name for failures that strike early in a product's life, usually from design or build flaws that testing should have caught. For CubeSats it is the dominant effect.\n\nThe opposite effect, **wear-out**, where parts age and fail late, barely shows yet for CubeSats in low Earth orbit, unlike big satellites in high geostationary orbit. The authors warn it may appear once CubeSats live longer and stop dying young. They also caution that late-mission predictions are shaky because so few satellites have been watched that long."
+     },
+     {
+      "t": "A formula with a cliff at zero",
+      "l": "To make the data usable in other work, the authors fitted a mathematical model that includes the instant dead-on-arrival drop.",
+      "b": "A *parametric* model replaces the raw curve with a formula controlled by a few numbers, which is easier to reuse, compare and predict with. The authors chose numbers using **Maximum Likelihood Estimation**: pick the values that make the observed failures most probable. The final model is plotted beside models of larger spacecraft classes from earlier studies.",
+      "c": [
+       {
+        "t": "The Weibull curve encodes how risk changes",
+        "l": "The Weibull formula's shape number tells you whether failures get rarer, stay steady, or grow more common with age.",
+        "b": "The **Weibull distribution** is the workhorse of reliability studies and was already used for larger satellites. Its **shape parameter** (β) is the key: below 1 means the risk of failing falls over time (infant mortality), about 1 means steady random failures, above 1 means wear-out.\n\nA single Weibull fit to CubeSats gave β of about 0.48, well below 1, a clear signature of early-life failure."
+       },
+       {
+        "t": "Out-of-the-box failures need a special fix",
+        "l": "Normal Weibull curves start at 100% survival, so the authors multiplied them by the share of satellites that work at all.",
+        "b": "Ordinary Weibull models, which worked for bigger satellites, cannot capture a sudden drop at time zero. The **Percent Non-Zero (PNZ)** method, borrowed from industry practice for products that fail straight out of the box, scales the whole curve by the fraction that did not fail instantly.\n\nThe fitted PNZ was about 0.81: roughly 81% of CubeSats reach a working state at all."
+       },
+       {
+        "t": "Two populations, one fragile and one sturdy",
+        "l": "The best fit treats the working CubeSats as a mix of a fast-dying group and a long-lived group.",
+        "b": "A **2-Weibull mixture** blends two Weibull curves. In the fit, about 21% of the working satellites follow a curve with a characteristic life of roughly 58 days, while the rest follow one with a characteristic life of several thousand days.\n\nThe PNZ factor is attached to the fast-dying part, since that is the piece that captures infant mortality. Comparing leftover errors (residuals) showed this mixture tracks the raw data better than a single Weibull."
+       },
+       {
+        "t": "A general reliability function for CubeSats",
+        "k": "join",
+        "l": "Together these pieces give one reusable formula: a DOA cliff, then a fragile group dying fast, then a sturdy group lasting years.",
+        "b": "The Weibull shape number shows *that* risk falls with age, the PNZ factor captures the satellites that never start, and the mixture separates the fragile from the sturdy. Combined, they turn 178 messy histories into a compact model other teams can plug into their own planning."
+       }
+      ]
+     },
+     {
+      "t": "CubeSat reliability is an early-life problem",
+      "k": "join",
+      "l": "Put together, the data say the danger for a CubeSat is concentrated at release and in its first weeks, so that is where effort should go.",
+      "b": "The database supplies the evidence, Kaplan-Meier turns it into a fair survival curve, the DOA cliff and the 100-day slump show where the losses are, and the parametric model condenses it all. The shared message: if a CubeSat survives its infancy, it tends to keep going. Fixing reliability means fixing the start."
+     }
+    ]
+   },
+   {
+    "t": "Failures hide in the basic bus",
+    "l": "When the cause is known, it is usually the core housekeeping systems, power, radio and computer, not the fancy science parts.",
+    "b": "The authors split failures among six subsystems plus an \"unknown\" bin: power (EPS), on-board computer (OBC), communications including antennas (COM), attitude determination and control (ADCS, which points the satellite), payload (the instrument or experiment), and structure and deployables. They then tracked each one's share of failures at release, after 30 days and after 90 days.",
+    "c": [
+     {
+      "t": "Early on, nobody knows what went wrong",
+      "l": "The biggest single cause of early CubeSat failure is \"unknown\", far more than for larger satellites.",
+      "b": "A satellite that never makes contact cannot report what broke. Many DOA CubeSats fall into this bin. Interviews with developers suggest about half of DOA cases are truly unexplained, while for the other half the team has some hint of the likely cause."
+     },
+     {
+      "t": "Power is the biggest known killer",
+      "l": "The electrical power system is the second-largest cause early on and the largest later, behind over 40% of failures after 30 days.",
+      "b": "The **EPS** holds the solar panels, batteries and the circuits that share power around the satellite. If it fails, everything fails."
+     },
+     {
+      "t": "Radios grow in importance over time",
+      "l": "After 90 days the communication system accounts for nearly 30% of failures, and the computer is the third main culprit.",
+      "b": "Power, computer and communications are the three main subsystems causing CubeSat failures. The authors model each of them, plus the unknown bin, with their own survival curves and Weibull PNZ fits, so a team can see how each risk evolves over the first year."
+     },
+     {
+      "t": "Pointing, payload and structure rarely fail",
+      "l": "Attitude control, payload and structure together cause less than 10% of CubeSat failures.",
+      "b": "These are often the parts teams worry about most, because they are novel or mechanical. The data say they are not where most missions are lost."
+     },
+     {
+      "t": "Shore up the platform, and make failures visible",
+      "k": "join",
+      "l": "The risk sits in the basic platform that keeps a satellite alive and talking, and many deaths go unexplained, which itself argues for testing the whole system before launch.",
+      "b": "The unknown bin shows that many failures are invisible once in orbit, so they must be caught on the ground. Power and radio failures show which subsystems most need that scrutiny. The low share of pointing, payload and structure failures shows where extra effort pays off least."
+     }
+    ]
+   },
+   {
+    "t": "Developers' gut feelings need checking",
+    "l": "A survey of CubeSat builders shows their sense of risk is inconsistent, especially about their own satellites.",
+    "b": "The authors treat developers' answers as **expert elicitation**: turning expert judgement into numbers that can be fitted with probability curves (here, normal distributions) and compared with real outcomes.",
+    "q": "we make a first attempt to correlate space engineering “best guesses” and intuition to actual data.",
+    "p": 1,
+    "c": [
+     {
+      "t": "Other people's CubeSats: a coin flip",
+      "l": "Developers estimated, on average, just under a 50% chance that a university-built CubeSat fails within six months.",
+      "b": "113 of the 987 people surveyed returned complete answers. Their estimates of failure for a generic university CubeSat centred on about 49%, with wide spread between respondents."
+     },
+     {
+      "t": "My own CubeSat: about one in six",
+      "l": "Asked about their own planned satellite, developers expected only around a 17% chance of failure, more than 23 points lower.",
+      "b": "88 respondents on teams with a satellite still to launch answered this question. Setting the two answers side by side reveals a gap that is hard to justify: either teams are too hopeful about their own work or too gloomy about everyone else's.",
+      "q": "meaning that the estimation for the likelihood of failure of the own mission is rather optimistic or the judgement of other missions is very conservative.",
+      "p": 6,
+      "e": "It is like most drivers rating themselves safer than the average driver."
+     },
+     {
+      "t": "A betting game on what breaks",
+      "l": "Developers also guessed which subsystem and which cause would most likely kill a generic CubeSat in six months.",
+      "b": "For each subsystem (computer, communications, power, attitude control, structure, payload) and each possible cause (electronics faults, software design errors, radiation, component degradation, thermal balance, loss of structural integrity), respondents judged how likely it was to be behind a critical failure. These answers are charted in the paper's appendix as a baseline of expert opinion."
+     },
+     {
+      "t": "Knowing risk analysis is not using it",
+      "l": "73% of respondents said they were past beginner level in risk and failure analysis, yet 34% used no method to quantify risk on their mission.",
+      "b": "Those who skipped such methods gave two main reasons: lack of time and lack of knowledge. This hints that any useful tool must be quick and simple, or teams will not use it."
+     },
+     {
+      "t": "Intuition needs data to calibrate it",
+      "k": "join",
+      "l": "Because developers' beliefs are spread out, self-favouring and rarely turned into formal analysis, they are useful only when checked and combined with real failure data.",
+      "b": "The general estimate gives a sense of the community's fears, the own-mission estimate exposes optimism, the betting game maps where people expect trouble, and the risk-analysis gap shows why a lightweight tool is needed. Beliefs become a starting point to be corrected by evidence, not a substitute for it."
+     }
+    ]
+   },
+   {
+    "t": "Test longer in flight-like conditions, planned early",
+    "k": "join",
+    "l": "Combining failure statistics, developer beliefs and a team's own test results tells it how much realistic testing it needs, which cuts early deaths without losing CubeSat speed.",
+    "b": "This is where the three strands meet. The statistics show *when* CubeSats die (early) and *what* fails (the basic platform, often invisibly). The survey shows that teams' instincts cannot be trusted alone and that they lack time for heavy methods. The answer the authors propose is targeted, measurable functional testing.",
+    "c": [
+     {
+      "t": "Old space methods are the wrong fix",
+      "l": "Copying big-agency practices like space-grade parts and batch testing would destroy what makes CubeSats worthwhile.",
+      "b": "To stay attractive, CubeSats must be built and launched fast, with carefully chosen commercial electronics and, given tight budgets, a trimmed set of the standard tests agencies use for large, expensive spacecraft. **Lot testing** means testing samples from each production batch of components, a costly practice of traditional space.",
+      "q": "The solution to improve overall reliability cannot be, in our opinion, to try solve everything with processes already used in the traditional space industry",
+      "p": 7
+     },
+     {
+      "t": "Early deaths come from too little system testing",
+      "l": "Many early failures happen because the finished satellite was never run, or not run long enough, the way it will run in space.",
+      "b": "Following Swartwout's earlier findings, the authors point to poor **system-level functional testing**: operating the fully assembled spacecraft in a flight-equivalent state before launch. Hidden faults that only show up when everything runs together for a while are exactly the kind that cause DOA and infant mortality.",
+      "q": "early failures could be resolved by a certain time of functional testing, rather than adding more and more complicated traditional acceptance and qualification tests.",
+      "p": 7
+     },
+     {
+      "t": "A Bayesian tool to set testing time",
+      "l": "The authors are building a probability tool that tells a team, early in a project, how long to test each subsystem and the whole satellite to hit a target reliability.",
+      "b": "The **Probabilistic CubeSat Reliability Estimation Tool** builds on earlier work on reliability growth through testing (Cho) and risk-based design for small satellites (Babuscia). It uses **Bayesian methods**: start with a belief, then update it as evidence arrives.",
+      "q": "CubeSat developers should be able to estimate their required functional testing time on subsystem and system level at an early project stage, while targeting a desired reliability goal on their CubeSat.",
+      "p": 1,
+      "c": [
+       {
+        "t": "Past missions and experts set the starting belief",
+        "l": "The failure database and the survey answers together form the tool's starting guess about how reliable a CubeSat is.",
+        "b": "In Bayesian terms this is the **prior**: what you believe before looking at your own satellite. The statistical model supplies the hard history, and developers' judgements fill in detail the data cannot yet give."
+       },
+       {
+        "t": "Your own test data update the belief",
+        "l": "As a team tests its subsystems and full satellite, those results sharpen the estimate for that specific spacecraft.",
+        "b": "Each hour of trouble-free running, or each fault found and fixed, shifts the estimate. This is **reliability growth**: reliability measurably rises as testing flushes out flaws."
+       },
+       {
+        "t": "First trial on MOVE-II",
+        "l": "The tool was to be tried for the first time during subsystem tests of the Munich CubeSat MOVE-II in late 2016.",
+        "b": "MOVE-II is the second small satellite from the Technical University of Munich, where the lead author works. The tool was still being built when the paper was written, so this is a plan, not a result."
+       },
+       {
+        "t": "A testing budget known from day one",
+        "k": "join",
+        "l": "By merging history, expert belief and live test results, the tool gives a concrete number of testing hours early enough to put in the project schedule.",
+        "b": "The prior gives a realistic starting point, the updates make it specific to one satellite, and the MOVE-II trial checks it works in practice. The payoff is that teams can reserve time for full functional testing from the start, instead of discovering too late that they skipped it."
+       }
+      ]
+     },
+     {
+      "t": "Reliable CubeSats that keep their spirit",
+      "k": "join",
+      "l": "Cutting infant mortality through planned functional testing lets CubeSats become trusted platforms for science and business while staying fast, cheap and novel.",
+      "b": "Rejecting old-space methods keeps CubeSats affordable, the diagnosis of too little system testing says where the real gap is, and the Bayesian tool turns that diagnosis into a number a team can act on. The authors' closing hope is that CubeSats, which already enabled business models unthinkable before them, can widen their uses once fewer of them die young."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "SmallSat Conference",
+ "sub": "Why CubeSats fail"
+}

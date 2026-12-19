@@ -1,0 +1,361 @@
+{
+ "slug": "universality-diversity-human-song",
+ "title": "Universality and Diversity in Human Song",
+ "author": "Samuel A. Mehr, Manvir Singh, Dean Knox, et al. (incl. Steven Pinker, Luke Glowacki)",
+ "year": "2019",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Science 366, eaax0868 (2019). Page numbers are the article's printed 'N of 17' pages; 'Summary' means the one-page Research Article Summary that precedes the article.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7001657/",
+  "license": "author manuscript"
+ },
+ "tree": {
+  "t": "Song is universal, but not one fixed thing",
+  "l": "Every human society sings, and the same mental machinery shapes song everywhere, yet music is not a single biological script built for a single purpose.",
+  "b": "The authors set out to settle an old argument. One camp says music is a human universal rooted in biology. The other, mostly music scholars, says music is so culturally varied that almost nothing about it is universal.\n\nUsing two large, carefully sampled collections (written descriptions of singing from 60 societies and audio recordings from 86), they find that both camps were partly right. Song is everywhere, is used for the same kinds of jobs everywhere, and has sound patterns that strangers can read. But each society uses the full range of song, and no single original function explains it.",
+  "q": "The ethnographic corpus reveals that music (including songs with words) appears in every society observed; that music varies along three dimensions (formality, arousal, religiosity), more within societies than across them",
+  "p": 1,
+  "c": [
+   {
+    "t": "A debate older than the data",
+    "l": "For almost two centuries people claimed music was universal without proof, while experts on world music doubted it.",
+    "k": "context",
+    "b": "In 1835 the poet Longfellow called music the universal language of mankind, and many scientists still repeat the idea, often without citing evidence. Ethnomusicologists, the scholars who study music across cultures, were skeptical. They pointed to how differently people interpret the same piece, how environment shapes music, and how hard it is to compare traditions fairly. Some also remembered that comparative work had once been used to argue for cultural or racial superiority.\n\nEarlier studies hinted at shared features, but they sampled societies by convenience, used vague categories, or ignored the situations in which music is actually performed. A survey of nearly 1000 scholars run by the authors found most music scholars thought music is mostly shaped by culture.",
+    "q": "The only universal aspect of music seems to be that most people make it. … I could provide pages of examples of the non-universality of music. This is hardly worth the trouble",
+    "p": 1
+   },
+   {
+    "t": "Build a natural history of song",
+    "l": "To test universality you need representative data on both how people use song and what song sounds like, so the authors built two new collections.",
+    "b": "They called the project the Natural History of Song (NHS), borrowing the idea of a naturalist cataloguing species: describe the phenomenon systematically before theorizing about it.",
+    "c": [
+     {
+      "t": "Study song, not instruments",
+      "l": "Singing needs no technology, is easy to define physically, and is what biological theories of music are mostly about.",
+      "b": "Instruments depend on what materials and tools a society has. The voice does not. Song also has a clear physical marker, pitched vocal sound, and the leading evolutionary theories of music are theories about singing."
+     },
+     {
+      "t": "A library of written descriptions",
+      "l": "The NHS Ethnography gathers 4709 descriptions of singing from 60 societies picked to represent the world's cultures.",
+      "b": "The texts come from the Human Relations Area Files, a huge archive of ethnographies, the detailed reports anthropologists write after living with a community. The authors used its Probability Sample File: one society drawn pseudo-randomly from each of 60 cultural clusters, covering 30 regions, chosen to be mostly historically independent.\n\nEach description was annotated by hand with 66 variables, such as the singer's age, the audience size, and whether there was dancing.",
+      "e": "A passage describing a mother singing quietly to a baby at night would be coded for singer age, number of listeners, time of day, and emotional tone."
+     },
+     {
+      "t": "A library of field recordings",
+      "l": "The NHS Discography holds 118 recordings of dance songs, healing songs, love songs and lullabies from 86 societies.",
+      "b": "The team tried to find one recording of each of the four song types from each of 30 world regions, 120 slots in all, and filled 118. The two gaps, healing songs from Scandinavia and the British Isles, are known from documents to have existed, but had probably faded before portable recorders arrived.\n\nSongs were chosen from liner notes and ethnographic text without listening first, so the selectors could not cherry-pick ones that sounded typical."
+     },
+     {
+      "t": "Four ways to describe a sound",
+      "l": "Each recording was described by software, by untrained listeners, by expert musicians, and by note-by-note transcription.",
+      "b": "- **Machine summaries** of the raw audio, like brightness and roughness.\n- **Naive listeners** from the United States and India rating things like happy or sad.\n- **30 expert musicians**, including PhD ethnomusicologists and music theorists, rating features such as rhythmic grouping.\n- **Manual transcriptions** into musical notation, from which features like note density were computed.\n\nAnything that gave away the context, such as how many singers could be heard, was removed, so that any later success had to come from the music itself."
+     },
+     {
+      "t": "Correct for what observers leave out",
+      "l": "Ethnographers skip things they don't care about or can't see, so the analysis models those gaps instead of ignoring them.",
+      "b": "An anthropologist interested in farming may barely mention shamans, or may never be allowed near infants. The authors could not know why something was missing, but they could detect patterns in the gaps. For example, when a singer's age is reported the singer tends to be young; when it is missing, clues like a ceremonial setting suggest the singer was often old.\n\nThese patterns were built into the statistics. And to test whether a behavior goes with song, they compared how often it appears in song passages against how often it appears in random passages by the same author about the same society."
+     },
+     {
+      "t": "Representative data makes universality testable",
+      "l": "Because societies were sampled without regard to their music and biases were modeled, the findings can be generalized, with care, to humanity.",
+      "k": "join",
+      "b": "Choosing song, rather than instruments, gives a fair target. The written library shows how song is used; the recordings show how it sounds; four descriptions of each recording guard against any one method's quirks; and the bias corrections keep missing reports from faking patterns. Together they turn an argument by anecdote into a set of tests."
+     }
+    ]
+   },
+   {
+    "t": "Every society sings",
+    "l": "Every society the researchers looked at has music, including songs with words.",
+    "c": [
+     {
+      "t": "315 societies, no exceptions",
+      "l": "The big ethnographic archive describes music in 309 of 315 societies, and the other six turn out to have it too.",
+      "b": "The six without music in the archive (the Turkmen, Dominican, Hazara, Pamir, Tajik and Ghorbat peoples) all have music according to other ethnographic sources. So music appears in 100% of a large sample of societies."
+     },
+     {
+      "t": "Songs with words everywhere",
+      "l": "All 60 societies in the representative sample have songs, and every one has songs with real words, not just humming.",
+      "b": "Humming or nonsense syllables were reported in 22 societies, but words were reported in all 60. Putting language to melody seems to be a human constant."
+     },
+     {
+      "t": "Why this sample counts",
+      "l": "The societies were picked without knowing whether they made music, unlike earlier studies that started from music collections.",
+      "b": "If you build a sample from recordings, every society in it has music by definition. Here the sample came first. Assuming it represents humanity, the statistical estimate of the share of societies with music lies between 99.4% and 100%."
+     },
+     {
+      "t": "The clearest proof song is universal",
+      "l": "Independent sampling plus first-hand reports from anthropologists who lived in each society make this the strongest evidence yet.",
+      "k": "join",
+      "b": "The archive count shows breadth, the presence of words shows song is more than vocal noise, and the sampling design means the result is not built in. Together they move the universality of song from assumption to finding.",
+      "q": "constitutes the clearest evidence supporting the claim that song is a human universal.",
+      "p": 3
+     }
+    ]
+   },
+   {
+    "t": "Every society uses the full range",
+    "l": "Musical behavior varies in a few shared ways, and the variety inside each society is far bigger than the differences between societies.",
+    "c": [
+     {
+      "t": "Expect shared clusters, not shared tunes",
+      "l": "If music comes from common psychology, what should be universal is typical pairings of situation and sound, not specific melodies.",
+      "b": "The authors' proposal: humans share faculties for moving to a beat, analyzing complex sounds, grouping sounds into streams, reading the melody of speech, and reacting to emotional calls. Different traditions draw on these differently, but the same kinds of situations should keep pulling out the same kinds of song.",
+      "q": "what should be universal about music is not specific melodies or rhythms but clusters of correlated behaviors",
+      "p": 3
+     },
+     {
+      "t": "Three dimensions of song events",
+      "l": "Most variation in how songs are performed can be summarized as formality, arousal and religiosity.",
+      "b": "A statistical method that compresses many variables into a few, a Bayesian version of principal components analysis, found three main dimensions:\n\n- **Formality:** ceremonies with adults, big audiences and instruments versus informal moments with children.\n- **Arousal:** lively events with many singers and dancing versus calm ones, like singing to yourself.\n- **Religiosity:** shamanic rites, possession and funerals versus secular celebrations.",
+      "e": "A wedding procession is high on formality and arousal but low on religiosity; a mourning chant at a funeral is high on religiosity."
+     },
+     {
+      "t": "Song types land in their own regions",
+      "l": "Dance songs, healing songs, love songs and lullabies each cluster in a recognizable part of this three-way space.",
+      "b": "Dance songs sit high on formality and arousal and low on religiosity. Healing songs are high on all three. Love songs are low on all three. Lullabies sit mostly low on formality and arousal.\n\nAbout 65% of song events were closest to the center of their own type, versus about 23% expected by chance. This held for dance, healing and love songs but not clearly for lullabies, which were thinly reported."
+     },
+     {
+      "t": "An average song fits anywhere",
+      "l": "In every society, a song of globally average formality, arousal or religiosity would not seem out of place.",
+      "b": "The distribution of each society's songs overlaps heavily with every other's and with the global average. This held up when checking for the ethnographer's sex or field and for societies being related by region or language family.",
+      "q": "a song with “average formality,” “average arousal,” or “average religiosity” could appear in any society we studied.",
+      "p": 4
+     },
+     {
+      "t": "Within beats between, about six to one",
+      "l": "The spread of song styles inside a single society is roughly six times the spread between societies.",
+      "b": "Using a comparison borrowed from genetics, the ratios of within-society to between-society variation were about 5.6 for formality, 6.4 for arousal and 6.2 for religiosity. None of the 180 society averages strayed far from the global average relative to that society's own spread."
+     },
+     {
+      "t": "Real but modest differences",
+      "l": "Societies do differ on average, but the most extreme ones mostly reflect thin documentation rather than true oddity.",
+      "b": "The Kanuri are estimated to have the least formal musical behavior and the Akan the most religious. About a third of societies differ from the global average on any given dimension.\n\nBut the societies that look most unusual are the ones with the fewest documents, which points to sampling error. As a check, the same method run on climate data, which really does differ by place, gave completely different results."
+     },
+     {
+      "t": "No society owns a musical type",
+      "l": "There are no Dance Cultures or Lullaby Cultures: every society has soothing, rousing and stirring songs of its own.",
+      "k": "join",
+      "b": "The prediction of shared clusters is confirmed: the three dimensions organize song everywhere, recognizable types sit in consistent places, every society spans the space, and between-society differences are small next to within-society ones. That rules out alternatives like a single prototype song spread by culture or societies specializing in one slice of music.",
+      "q": "the music of a society is not a fixed inventory of cultural behaviors, but rather the product of underlying psychological faculties that make certain kinds of sound feel appropriate to certain social and emotional circumstances.",
+      "p": 3
+     }
+    ]
+   },
+   {
+    "t": "Song goes with the same jobs everywhere",
+    "l": "Across cultures, singing reliably accompanies certain activities, such as dance, infant care, healing, religion and mourning.",
+    "c": [
+     {
+      "t": "Twenty claims, finally tested",
+      "l": "The authors listed 20 popular but untested ideas about what music is universally used for.",
+      "b": "The list came from anthropology, ethnomusicology and cognitive science, plus the survey of nearly 1000 scholars. It included dance, infancy, healing, religious activity, play, procession, mourning, ritual, entertainment, children, emotion, work, storytelling, greeting visitors, war, praise, love, group bonding, weddings, and music as art."
+     },
+     {
+      "t": "Two independent ways to find a behavior",
+      "l": "Each behavior was detected once by human topic tags and once by automatic keyword lists, and compared with ordinary text.",
+      "b": "The archive tags every paragraph with topics such as MOURNING or INFANT CARE. Some ideas fit no tag well, so the team also built keyword lists, expanded with a dictionary of related words. Tags can be too broad; keywords can be fooled by double meanings. When both agree, the case is strong.\n\nEach count from song passages was compared with a baseline drawn from random passages in the same documents."
+     },
+     {
+      "t": "Fourteen links confirmed twice",
+      "l": "Fourteen of the twenty associations held up under both methods, and the other six under one.",
+      "b": "Supported by both: dance, infancy, healing, religious activity, play, procession, mourning, ritual, entertainment, children, mood and emotion, work, storytelling, and greeting visitors.\n\nSupported by one method: war, praise, love, group bonding, weddings, and music as art."
+     },
+     {
+      "t": "Unrelated topics stay quiet",
+      "l": "A control set of topics nobody linked to music, like legal norms or domestic animals, almost never showed up more often with song.",
+      "b": "Only one of these control topics, cereal agriculture, appeared more often near song than expected. That contrast suggests the twenty associations are genuine, not a quirk of how song passages are written."
+     },
+     {
+      "t": "Song reliably travels with certain activities",
+      "l": "Song is not randomly sprinkled through life; it gathers around soothing infants, healing, worship, dancing, mourning and similar moments.",
+      "k": "join",
+      "b": "A list of hypotheses, two detection methods that cover each other's weaknesses, and a control test combine into a clean result: the situations that call for song are largely the same around the world, even if the songs differ."
+     }
+    ]
+   },
+   {
+    "t": "You can hear what a song is for",
+    "l": "The sound of a song reveals its purpose, so strangers and computers can guess whether it is for dancing, soothing, healing or love.",
+    "c": [
+     {
+      "t": "Strangers guess the job of a song",
+      "l": "Nearly 30,000 online listeners picked the right song type 42% of the time, well above the 25% expected by guessing.",
+      "b": "Visitors to themusiclab.org heard random songs from the recordings and chose among dance, healing, love and lullaby, giving 185,832 ratings. Dance songs were easiest (54%), then lullabies (46%), healing songs (43%) and love songs (26%), all above chance.\n\nDance songs and lullabies were rarely confused, likely because they contrast in so many ways, like speed. Listeners also over-guessed healing, perhaps because such songs are unfamiliar to Western ears."
+     },
+     {
+      "t": "Training helps only a little",
+      "l": "Musicians and world-music fans did slightly better, but people with no skill and no exposure did almost as well.",
+      "b": "The biggest boost was under five percentage points, for people somewhat familiar with traditional music. Listeners with no musical skill at all, or who had never heard traditional music, scored nearly the same as everyone else. So experience sharpens the skill but is not needed for it."
+     },
+     {
+      "t": "Machines read the music too",
+      "l": "A classifier trained on songs from 29 regions could predict the type of songs from the 30th about as well as people could.",
+      "b": "The model, a type of logistic regression called LASSO that keeps only the most useful features, was retrained 30 times, each time holding out one region. Every one of the four descriptions of the music beat chance. Combining expert ratings with transcriptions, the two least polluted by background sounds, reached about 51%, slightly better than the human listeners.\n\nResults held when whole continents, or groups like hunter-gatherers, were held out, so the model was not just matching neighbors to neighbors."
+     },
+     {
+      "t": "The tell-tale features",
+      "l": "Specific musical traits separate the types, like tempo and accent for dance versus lullaby.",
+      "b": "- **Dance vs lullaby:** dance songs are faster, more accented, and have a steadier large-scale beat pattern.\n- **Lullaby vs love:** love songs have stronger accents and a wider pitch range.\n- **Dance vs healing:** dance songs are more melodically varied.\n\nSome of these match common sense; others are subtler."
+     },
+     {
+      "t": "Love songs are the hardest to spot",
+      "l": "Love songs were identified least well, probably because they come in so many styles.",
+      "b": "This is a surprise given how dominant love songs are in Western pop. But a love song can be a slow ballad or a fast rocker, so its sound gives fewer consistent clues.",
+      "q": "despite their ubiquity in Western popular music, possibly because they span a wide range of styles",
+      "p": 8,
+      "e": "Elvis Presley's \"Love Me Tender\" and \"Burning Love\" are both love songs, yet sound almost nothing alike."
+     },
+     {
+      "t": "Far from perfect prediction",
+      "l": "Twice chance is impressive but well short of certainty, so much of music is not dictated by universal psychology.",
+      "b": "A song may be used in a setting because of its lyrics, history, style, religious associations or local conventions, not its sound. And because nearly all listeners were Western, the study cannot yet say whether non-Western listeners would do as well; that test still needs to be run.",
+      "q": "many aspects of music cannot be manifestations of universal psychological reactions.",
+      "p": 13
+     },
+     {
+      "t": "Relations, not tunes, carry the meaning",
+      "l": "What signals a song's purpose across cultures is the pattern of accent, beat and intervals, not any particular melody.",
+      "k": "join",
+      "b": "Untrained strangers and machines both read song purpose from sound, training barely matters, and the readable cues are concrete traits like tempo and accent, yet love songs and imperfect accuracy show the limits. The upshot: shared psychology nudges people toward certain kinds of patterning for certain moods and goals, while leaving lots of room for culture.",
+      "q": "These patterns do not consist of concrete acoustic features, such as a specific melody or rhythm, but rather of relational properties such as accent, meter, and interval structure.",
+      "p": 13
+     }
+    ]
+   },
+   {
+    "t": "Shared structure in the sounds themselves",
+    "l": "Beyond purpose, the world's songs share deeper building blocks: a home note, simple steps, and two ways of being complex.",
+    "b": "These analyses were exploratory and only cover the four song types in the recordings.",
+    "c": [
+     {
+      "t": "A home note almost everywhere",
+      "l": "Nearly every song in the collection has a tonal center, a note the melody feels built around.",
+      "b": "Tonality means a melody uses a fixed set of distinct notes, with one felt as stable, the \"home\" where the song should end. Half the ethnomusicologists surveyed doubted it was universal.",
+      "e": "In \"Row, Row, Row Your Boat\", the home note falls on each \"row\", the last \"merrily\", and the final word, \"dream\".",
+      "c": [
+       {
+        "t": "Experts hear a center",
+        "l": "Thirty expert listeners said they heard a tonal center in 97.8% of their ratings.",
+        "b": "More than two-thirds of songs were rated tonal by all 30 experts, and 113 of 118 by over 90%. Even the most ambiguous, a Kwakwaka'wakw healing song, got a 60% yes. When experts disagreed on which note, the rival choices were usually musically related, most often a perfect fourth apart.",
+        "q": "The results were unambiguous: 97.8% of ratings were in the affirmative.",
+        "p": 13
+       },
+       {
+        "t": "An algorithm agrees",
+        "l": "A standard key-finding program, working from the transcriptions, picked the same home note as the experts most of the time.",
+        "b": "The Krumhansl-Schmuckler algorithm weighs how long each note is held and matches that profile to each possible key. Its top guess matched the experts about 86% of the time, and its top two guesses about 94%, against roughly 9% by chance. This gives objective backing to the listeners' impressions."
+       },
+       {
+        "t": "Why a home note matters",
+        "l": "Tonality is likely what lets music work like a grammar, and it links melody to how the ear analyzes rich tones.",
+        "b": "If melodies everywhere have a tonal center, then the huge variety of music can be studied as products of one abstract musical grammar, much as linguists study languages.",
+        "q": "a tonal system is a likely prerequisite for analyzing music, in all its diversity, as the product of an abstract musical grammar",
+        "p": 13
+       },
+       {
+        "t": "Tonality looks universal",
+        "l": "Human ears and a neutral algorithm converge: songs worldwide are organized around a stable home note.",
+        "k": "join",
+        "b": "Expert agreement could reflect trained Western ears; the algorithm's match removes much of that doubt; and the grammar argument explains why it matters. The authors note the remaining gap: field tests with the singers' own communities are still needed."
+       }
+      ]
+     },
+     {
+      "t": "Simple steps dominate, rare leaps remain",
+      "l": "Small melodic steps and simple rhythms make up most of every song, with a long tail of rarer, bigger moves.",
+      "b": "The authors counted pairs of neighboring notes (bigrams) and found their frequencies follow a power law, also called Zipf's law: a few kinds are hugely common, and many kinds are individually rare. This fit strongly within every region.",
+      "c": [
+       {
+        "t": "Melodies move in small steps",
+        "l": "Three small intervals, repeating a note, a whole step, and a minor third, make up 73% of melodic moves.",
+        "b": "The tritone, a six-semitone jump, was the rarest at 0.2%. With just those three common intervals you can build any melody in a pentatonic scale, the five-note scale found in many cultures."
+       },
+       {
+        "t": "Rhythms use simple ratios",
+        "l": "Three simple duration ratios, equal, double and triple, cover 86% of rhythmic pairs.",
+        "b": "Odd ratios like 7 to 3 or 11 to 2 together make up under 1%. This fits earlier findings that simple-ratio rhythms appear across cultures."
+       },
+       {
+        "t": "Several causes could produce it",
+        "l": "Many processes generate power laws, so the authors list candidates rather than pick one.",
+        "b": "- The voice may favor small pitch jumps that take less effort.\n- Hearing may favor tracking similar sounds, which likely come from one source.\n- Composers may add notes similar to ones already used.\n- Aesthetic taste may prefer patterns neither too dull nor too chaotic."
+       },
+       {
+        "t": "Predictable yet surprising",
+        "l": "Songs everywhere mix a backbone of the simple and familiar with sprinkles of the rare.",
+        "k": "join",
+        "b": "Small steps in melody and simple ratios in rhythm form the predictable core; the long tail adds surprise. Whatever the cause, the same statistical shape found in Bach and Mozart shows up in songs across the world.",
+        "q": "inevitable and yet surprising,” as the music of Bach has been described",
+        "p": 15
+       }
+      ]
+     },
+     {
+      "t": "Two kinds of complexity",
+      "l": "Songs vary mainly in melodic complexity and rhythmic complexity, but this mostly does not reveal what a song is for.",
+      "b": "**Melodic complexity** rises with more distinct intervals, wider pitch range and ornamentation. **Rhythmic complexity** rises with faster tempo, more notes, syncopation and stronger accents.\n\nUnlike the behavior space, these dimensions did not sort songs by type. Rhythmic complexity did mark dance songs (more complex) and lullabies (less), but melodic complexity predicted nothing. Perhaps complexity matters to analysts more than to the people singing.",
+      "q": "Melodic complexity did not predict context",
+      "p": 14
+     },
+     {
+      "t": "Musical structure has a universal grain",
+      "l": "Under the surface variety, songs share a home note and a simple-heavy statistical shape, while complexity varies freely.",
+      "k": "join",
+      "b": "Tonality and power-law distributions show common building blocks; the complexity dimensions show where cultures roam widely without changing a song's job. Shared structure and free variation sit side by side."
+     }
+    ]
+   },
+   {
+    "t": "Universal faculties, diverse idioms",
+    "l": "Music is not one adaptation with one job; it rests on shared faculties for language, movement, hearing and taste that each culture uses its own way.",
+    "k": "join",
+    "b": "Each finding feeds this conclusion. The sampling design makes the claims general. Song being everywhere shows it is part of human nature. Every society using the full range of song, and song gathering around the same activities, shows a shared menu of uses. Readable form-function links and shared structure show common psychology shaping the sounds. Yet the variety and imperfect prediction show culture has wide freedom.",
+    "q": "language (all societies put words to their songs), motor control (people in all societies dance), auditory analysis (all musical systems have some signatures of tonality)",
+    "p": 15,
+    "c": [
+     {
+      "t": "Language: every society sets words to song",
+      "l": "Song everywhere carries words, tying music to our capacity for language and for reading the melody of speech.",
+      "b": "Songs with words appeared in all 60 sampled societies. The authors also name parsing the prosody of speech, its rhythm and rise and fall, as one of the faculties music draws on."
+     },
+     {
+      "t": "Movement: every society dances",
+      "l": "Dance accompanies song everywhere, reflecting our ability to lock our bodies to a beat.",
+      "b": "Dance was the most strongly supported context, and the steady beat and accents of dance songs were among the clearest cross-cultural signals. The underlying faculty is entrainment, syncing movement to rhythm."
+     },
+     {
+      "t": "Hearing: melodies as unpacked tones",
+      "l": "Signs of tonality everywhere suggest melody grows out of how the brain analyzes harmonically rich sounds.",
+      "b": "A rich tone, like the human voice, contains a base frequency plus higher overtones. One old theory says a melody is those overtones laid out one after another, with the home note playing the role of the base frequency. Listeners do tend to favor notes related to the home note this way."
+     },
+     {
+      "t": "Taste: between monotony and chaos",
+      "l": "Melodies and rhythms worldwide balance the simple and the surprising, hinting at a shared aesthetic sense.",
+      "b": "The power-law pattern in melodies and rhythms is one candidate signature of this taste: enough repetition to follow, enough novelty to stay interesting."
+     },
+     {
+      "t": "No single original purpose",
+      "l": "The data rule out the idea that music evolved for just one thing, like courtship, bonding or soothing babies.",
+      "b": "If music were a single adaptation, one song type should dominate everywhere, with others scattered or missing. Instead every society has many types, song appears in at least 14 well-supported contexts, and those contexts range across formality, arousal and religiosity.",
+      "q": "music is not a fixed biological response with a single, prototypical adaptive function such as mating, group bonding, or infant care",
+      "p": 15
+     },
+     {
+      "t": "A new science of music",
+      "l": "Pairing the rich records of anthropologists with computational tools can reveal both what is shared and what varies in culture.",
+      "k": "join",
+      "b": "The faculties explain the universals: words, dance, tonality and balanced patterning. The rejection of a single purpose explains the diversity: those faculties can be recruited for many jobs in many styles. Both sides of the old debate are reconciled, and the authors argue the same method can address similar debates about other parts of culture.",
+      "q": "These analyses show how applying the tools of computational social science to rich bodies of humanistic data can reveal both universal features and patterns of variability in culture",
+      "p": "Summary"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Science",
+ "sub": "Culture and human nature"
+}

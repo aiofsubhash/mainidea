@@ -1,0 +1,295 @@
+{
+ "slug": "satnogs-tinygs-ground-station-networks",
+ "title": "TinyGS vs. SatNOGS: A Comparative Analysis of Open-Source Satellite Ground Station Networks",
+ "author": "João Sá Gomes and Alexandre Ferreira da Silva",
+ "year": "2024",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Telecom 2024, 5, 228 to 254 (printed journal page numbers, PDF page 1 is p. 228)",
+  "url": "https://www.mdpi.com/2673-4001/5/1/12",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "Pick the open ground network that fits your goal",
+  "l": "Two free, volunteer-run networks let anyone receive signals from satellites cheaply: TinyGS is easier, cheaper and more widespread, SatNOGS hears and decodes far more satellites, so the right one depends on what you want.",
+  "b": "A **ground station** is the antenna-and-radio setup on Earth that talks to a satellite. SatNOGS and TinyGS link thousands of home-built stations into worldwide networks anyone can join.\n\nThe authors compare them on cost, difficulty, size, reach, frequencies and risks. Neither network wins outright. Each is strong where the other is weak, so the paper ends with a decision guide rather than a verdict.",
+  "q": "Ultimately, the choice between these projects depends on critical parameters defined by the reader.",
+  "p": 228,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Cheap small satellites from universities created a need for affordable ground stations, and a Portuguese team building tiny educational satellites compared the two biggest options.",
+    "k": "context",
+    "b": "Launching satellites has become cheap enough that universities and small companies now build their own. The authors work at the University of Minho, and the study was funded by PROMETHEUS, a project making very small satellites (PocketQubes) for research and education.\n\nThe numbers are a snapshot. Station and satellite counts come from 29 July 2023, and prices are for Portugal in August 2023. The authors compared 15 topics, from block diagrams to security."
+   },
+   {
+    "t": "Shared ground networks solve spaceflight's hidden half",
+    "l": "Building a satellite is only half the job: you also need antennas on the ground spread around the world, and open networks provide them ready-made.",
+    "c": [
+     {
+      "t": "Low satellites are in view for minutes",
+      "l": "A satellite in low orbit races across the sky, so any one station can only talk to it for a few minutes per pass.",
+      "b": "**LEO** (low Earth orbit) satellites fly low and fast. Unlike a **geostationary** satellite, which hangs over one spot, they disappear over the horizon quickly.\n\nTo stay in touch longer you need many stations in well-chosen places. Working out how many, and where, is hard because signal quality depends on things like the satellite's angle above the horizon and rain.",
+      "q": "as the GS has only a few minutes to communicate with the satellite",
+      "p": 228
+     },
+     {
+      "t": "Building your own network is a costly detour",
+      "l": "Buying, placing, maintaining and linking many stations costs money and time that satellite teams would rather spend on the satellite.",
+      "b": "Running your own network means buying hardware, finding sites, travelling to repair and update distant stations, and building servers and software to process and store the data. For a university team this is expensive and off-topic.",
+      "q": "In many cases, such as in universities and small businesses, the primary interest and focus lie solely in the development of satellites, not in the development and study of a GS network.",
+      "p": 229
+     },
+     {
+      "t": "Builders and hobbyists both gain",
+      "l": "Satellite teams get free receiving coverage, and hobbyists get a cheap way to hear space while their station also serves others.",
+      "b": "A satellite team sends the network its satellite's details: the frequency it transmits on and, if not secret, the **decoder** that turns raw signals into readable data. TinyGS takes these on Telegram, SatNOGS on GitLab. Once listed, stations everywhere start receiving it.\n\nHobbyists build a cheap station, learn about radio and orbits, and when their station isn't busy it picks up other satellites for the community. An existing station can also join, if its parts work with the network's software.",
+      "e": "A student team that launches a tiny satellite can watch its first data arrive from a stranger's rooftop antenna in another country."
+     },
+     {
+      "t": "A free, decentralized grid for hearing space",
+      "l": "Short passes, costly networks and shared interests together make an open, crowd-built network the natural way to open space up to everyone.",
+      "k": "join",
+      "b": "Short passes mean you need many stations. The cost of building them alone means few teams can. Shared benefit means volunteers will build them anyway. Put together, an open network spreads the load across thousands of people.",
+      "q": "they seek to democratize access to space by providing a decentralized infrastructure",
+      "p": 229
+     }
+    ]
+   },
+   {
+    "t": "Two designs: user-driven versus network-driven",
+    "l": "SatNOGS lets people book observations on any station using a general-purpose radio, while TinyGS lets the network decide automatically and uses a small LoRa chip.",
+    "c": [
+     {
+      "t": "SatNOGS builds flexibility from general parts",
+      "l": "SatNOGS splits the job into station hardware, client software on a Linux computer, a scheduling website and a satellite database.",
+      "b": "The **client** runs on a small computer like a Raspberry Pi and keeps asking the network whether it has jobs. The **network** schedules observations and publishes the results. The **database** lists each satellite's frequency and signal type, so the network knows which stations can hear it.",
+      "c": [
+       {
+        "t": "Users book observations on anyone's station",
+        "l": "You pick a satellite and a time window, the network suggests suitable stations, and the job joins that station's queue.",
+        "b": "You need your own station online before you can schedule. Then, on the website or with an auto-scheduler, you choose the satellite, which of its transmitters, and when. The network checks the database, lists stations whose frequency range and free time fit, and you choose one or more.\n\nThe station runs its jobs in order, records the signal (including a **waterfall**, a picture of signal strength over time and frequency, and audio), and uploads it for everyone to see."
+       },
+       {
+        "t": "Fixed or rotating station",
+        "l": "A fixed station uses an antenna that hears all directions but misses weak signals, while a rotating one aims a directional antenna to follow the satellite.",
+        "b": "An **omnidirectional** antenna listens everywhere at once, so it is simple but weak. A **directional** antenna is much more sensitive but must point at the satellite. A **rotator**, motors that turn the antenna up-down and left-right, plus a controller does the pointing as the satellite crosses the sky. This catches fainter, more distant signals at much higher cost and effort."
+       },
+       {
+        "t": "A receive chain of amplifier, filter and radio",
+        "l": "The signal passes from antenna to amplifier to filter to a software radio, each part cleaning or boosting it.",
+        "b": "- **LNA** (low noise amplifier): boosts faint signals while adding little noise, placed close to the antenna.\n- **Filter**: blocks unwanted signals, often FM radio stations (88 to 108 MHz) that drown out satellites.\n- **Diplexer**: lets two antennas (VHF and UHF) share one cable, so you don't need two of everything.\n- **SDR** (software-defined radio): a cheap USB radio whose tuning and processing happen in software, letting it hear a wide range of frequencies.\n\nParts must be supported by the libraries SatNOGS uses, such as Hamlib for rotators."
+       },
+       {
+        "t": "Choice built from general-purpose parts",
+        "l": "Booking, rotation and a wide-tuning radio add up to a network that can be pointed at almost any listed satellite.",
+        "k": "join",
+        "b": "User scheduling gives control over what to hear. Rotators extend how faint a signal can be caught. The SDR chain opens many frequencies. The price is more parts, more setup and more cost."
+       }
+      ]
+     },
+     {
+      "t": "TinyGS does one thing automatically",
+      "l": "TinyGS uses a cheap LoRa board and lets the network choose which satellite each station listens to.",
+      "c": [
+       {
+        "t": "LoRa trades speed for range on little power",
+        "l": "LoRa is a radio method that sends small amounts of data very far using very little energy, which suits power-starved satellites.",
+        "b": "TinyGS began in 2019 as the ESP32 Fossa GroundStation and mainly targets **LoRa** satellites. Because energy is scarce on a small satellite, long-range, low-power radio is increasingly popular there."
+       },
+       {
+        "t": "The network picks the satellite for you",
+        "l": "TinyGS decides which nearby satellite each station should listen for and sends it the settings to do so.",
+        "b": "Stations are tuned remotely, by proximity, to supported satellites. You can tune your own station to a satellite you care about, ideally with automatic tuning switched off, but you can't book other people's stations.",
+        "q": "While in SatNOGS the users are the ones carrying out the observations, in TinyGS, it is the TinyGS network that is responsible for this task.",
+        "p": 236
+       },
+       {
+        "t": "Just a board and an antenna",
+        "l": "The minimum TinyGS station is a LoRa board on Wi-Fi plus an antenna, with an amplifier strongly recommended.",
+        "b": "Satellite signals are faint, so an LNA helps a lot. If the amplifier is powered through the antenna cable, a **DC block** stops that current from reaching and harming the board. The board needs Wi-Fi to talk to the network.\n\nLoRa uses different bands in different regions, but those rules apply to transmitting. Receiving on 433 MHz in Europe is fine.",
+        "q": "it is crucial to emphasize that building a ground station that transmits on 433 MHz requires appropriate licensing.",
+        "p": 237
+       },
+       {
+        "t": "Simplicity by automating one task",
+        "l": "An efficient radio, automatic scheduling and a two-part station make TinyGS easy to join, but tie it to LoRa satellites.",
+        "k": "join",
+        "b": "LoRa fixes what kind of satellite it can hear. Automatic tuning removes the need to plan observations. The tiny parts list removes the computer and SDR. The result is ease, at the cost of range and choice."
+       }
+      ]
+     },
+     {
+      "t": "Control and range versus simplicity",
+      "l": "Every extra SatNOGS part buys reach or choice, and every part TinyGS leaves out buys ease and lower cost.",
+      "k": "join",
+      "b": "A fixed SatNOGS station differs from a TinyGS one mainly by the SDR and the computer the LoRa board replaces. A rotating SatNOGS station adds a rotator, controller and diplexer, which raises difficulty and cost sharply. The comparisons that follow are largely the consequences of this design split."
+     }
+    ]
+   },
+   {
+    "t": "TinyGS wins on ease, cost and reach",
+    "l": "TinyGS stations are quicker to build, cheaper, more numerous online and better spread around the globe.",
+    "c": [
+     {
+      "t": "A TinyGS station takes a day",
+      "l": "With bought parts, a TinyGS station is the easiest and fastest setup, while a fully home-built rotating SatNOGS station can take over ten days.",
+      "b": "The authors rated difficulty from 1 to 5 and time from 1 (a day or less) to 4 (over ten days). TinyGS with a bought antenna scored 1 and 1. A fixed SatNOGS station scored 2 and 1. A rotating SatNOGS station with home-built rotator, controller and antenna scored 5 and 4.\n\nSetup differs too. TinyGS needs a firmware uploader, a Wi-Fi setup page and login details from a Telegram bot, and updates itself. SatNOGS needs a flashed memory card, a command-line setup tool and manual updates.",
+      "q": "TinyGS without antenna construction represents the project with the lowest difficulty/time ratio, which can be achieved in a single day with relative ease.",
+      "p": 240
+     },
+     {
+      "t": "Costs climb from about 119 to 884 euros",
+      "l": "A reference TinyGS station costs about 119 euros, a fixed SatNOGS station about 164, and a rotating SatNOGS station about 884.",
+      "b": "TinyGS: LoRa board, amplifier with filter, and antenna. Fixed SatNOGS adds mainly the SDR and the computer. Rotating SatNOGS adds a rotator and controller (about 500 euros) and a directional antenna (about 235).\n\nThese use recommended parts at Portuguese prices in August 2023. Building your own antenna or skipping an unneeded filter cuts costs. The first two are affordable for most hobbyists, the rotator station much less so."
+     },
+     {
+      "t": "More members and five times more stations",
+      "l": "TinyGS had about 4,400 members and 1,307 stations online on the snapshot day, against at most 2,500 members and 255 stations for SatNOGS.",
+      "b": "Both networks cluster in Europe and North America, with few stations in South America, Africa and Asia, but TinyGS was spread more evenly.\n\nThe SatNOGS member count is an estimate from forum sign-ups, and its online count may include stations marked \"Testing\", which only their owner can use.",
+      "q": "This means that TinyGS had approximately five times more antennas online.",
+      "p": 243
+     },
+     {
+      "t": "Chat support is handier, forums stay tidier",
+      "l": "TinyGS answers questions in Telegram chats and SatNOGS in a topic-based forum, and both usually reply the same day.",
+      "b": "SatNOGS uses the Libre Space Community forum, where each question is its own thread, so it is easier to search. TinyGS uses Telegram channels for telemetry, a personal bot and a community chat, which the author finds more practical. This judgment is the author's own experience."
+     },
+     {
+      "t": "The lowest barrier to entry",
+      "l": "Fast setup, low price, a large community and quick help make TinyGS the easiest door into satellite listening.",
+      "k": "join",
+      "b": "Each advantage removes a different obstacle: time, money, isolation and getting stuck. Many stations in many places also mean better coverage for the satellites it supports."
+     }
+    ]
+   },
+   {
+    "t": "SatNOGS wins on how many satellites it hears",
+    "l": "SatNOGS received data from about 24 times as many satellites and decoded data from about three times as many.",
+    "c": [
+     {
+      "t": "611 satellites heard against 25",
+      "l": "On the snapshot day SatNOGS stations had received signals from 611 operational satellites, TinyGS from 25.",
+      "b": "Here \"operational\" means listed by the network as able to communicate, not just alive in orbit. A working satellite missing from the list is invisible to the network. The gap was expected, since TinyGS mainly targets LoRa satellites.",
+      "q": "it is as if that satellite does not exist, and the GSs will never be configured by the network to receive data from that satellite.",
+      "p": 231
+     },
+     {
+      "t": "Decoders are the real bottleneck",
+      "l": "Of the 611 satellites SatNOGS heard, only 73 had any data turned into readable form, while TinyGS decoded 22 of its 25.",
+      "b": "Receiving a signal isn't the same as reading it. You need a **decoder** that knows the satellite's data format. Many are simply not written yet, and some teams withhold them on purpose because their data is confidential.\n\nMost people who join want to see what satellites actually say, so decoded counts matter most. SatNOGS still leads, about three to one.",
+      "q": "the count went from 611 to 73, thus showing that, for a large majority of satellites, the decoder does not exist or has not yet been implemented.",
+      "p": 248
+     },
+     {
+      "t": "The two networks hear different skies",
+      "l": "SatNOGS received only 12 of TinyGS's 25 satellites and decoded none of them, so it is not a bigger version of TinyGS.",
+      "b": "SatNOGS had no decoder for any of the 22 satellites TinyGS decoded. Someone who wants LoRa satellite data can't just join the larger network and expect to get it."
+     },
+     {
+      "t": "Wide tuning, rotators and rich documentation",
+      "l": "SatNOGS hears many frequencies, can steer antennas, documents almost everything and has grown steadily since 2015.",
+      "b": "Its SDR covers a wide range where a TinyGS board is fixed to one LoRa frequency. Rotator control enables high-gain directional antennas. Users can book other people's stations. Its wiki covers building, operating, adding decoders and adding satellites.\n\nStation creation has grown roughly linearly since late 2018, reaching 2,841 stations created by mid-2023, though many are no longer active."
+     },
+     {
+      "t": "Breadth, at the price of complexity",
+      "l": "SatNOGS reaches far more satellites, but much of what it hears stays undecoded and the LoRa niche remains TinyGS's.",
+      "k": "join",
+      "b": "Wide tuning and rotators explain the huge received count. The decoder gap shrinks it a lot. The non-overlap shows the two networks complement each other more than they compete."
+     }
+    ]
+   },
+   {
+    "t": "Most traffic crowds near 436 to 437 MHz",
+    "l": "In both networks, most stations listen in the UHF band and most decoded satellites transmit around 436 to 437 MHz.",
+    "c": [
+     {
+      "t": "Stations listen mostly in UHF",
+      "l": "About 76 percent of labeled TinyGS stations work only in UHF, and most SatNOGS stations use UHF, VHF or both.",
+      "b": "**VHF** (very high frequency) and **UHF** (ultra high frequency) are radio bands, roughly 30 to 300 MHz and 300 to 3000 MHz. For SatNOGS, about 40 percent of stations were UHF only, 31 percent VHF only and 25 percent both. Stations cluster there because most satellites transmit there."
+     },
+     {
+      "t": "Decoded satellites cluster in one slice",
+      "l": "In both networks the frequencies with the most decoded satellites are 436 and 437 MHz.",
+      "b": "TinyGS satellites sat around 400, 402, 436 and 437 MHz. About 60 percent of satellites SatNOGS heard were between 400 and 450 MHz, and about 80 percent fell in three ranges: 100 to 149, 400 to 449 and 2200 to 2249 MHz. Some satellites use several frequencies and count in each."
+     },
+     {
+      "t": "Design for the band where listeners are",
+      "l": "Satellites and stations both get more contacts by meeting in the crowded slice around 436 to 437 MHz.",
+      "k": "join",
+      "b": "Station bands show where the ears are. Satellite frequencies show where the voices are. They match, so a satellite builder choosing a downlink frequency, or a hobbyist choosing an antenna, does best in that range. The authors suggest mapping where stations of each band sit, to sharpen this advice."
+     }
+    ]
+   },
+   {
+    "t": "Both have limits and security trade-offs",
+    "l": "Each network has practical weaknesses, and both share risks that come from being open and public.",
+    "c": [
+     {
+      "t": "TinyGS's limits come from its simplicity",
+      "l": "TinyGS hears one frequency, has no data API, ties your station to a Telegram account and documents little beyond setup.",
+      "b": "- Only the LoRa board's frequency, and only satellites in its database.\n- No **API** (a programmatic way to pull data), so history and growth can't be studied.\n- Lose your Telegram account and you lose your station's history.\n- Refreshing the web app too often gets you blocked, and retrying resets the block.\n- No rotator control, so no high-gain directional antennas.\n- No documentation on how the network works or how to add a decoder or satellite."
+     },
+     {
+      "t": "SatNOGS's limits come from parts and upkeep",
+      "l": "SatNOGS must be updated by hand, decodes little of what it hears, and works only with hardware its software libraries support.",
+      "b": "A remote station may need a trip just to update the client, which new satellites can require. Few decoders limit the data available. Hardware depends on libraries like SoapySDR for radios and Hamlib for rotators, so an unsupported rotator likely won't work. It also only hears satellites in its database."
+     },
+     {
+      "t": "Openness exposes locations, data and code",
+      "l": "Public station maps reveal where operators live, satellite data becomes public, and open code shows attackers its weak spots.",
+      "b": "Teams with confidential data should know their signals will be public, and encrypted data invites people to try cracking it. Open code gets community scrutiny that finds bugs, but also lets attackers study it, so fixes must come fast.",
+      "q": "This exposure essentially discloses the approximate locations of GSs, potentially including the residences of individuals operating these stations",
+      "p": 251
+     },
+     {
+      "t": "Openness is both the gift and the risk",
+      "l": "The same public, community-run design that makes these networks cheap and accessible creates their gaps and exposures.",
+      "k": "join",
+      "b": "TinyGS's gaps follow from keeping things simple. SatNOGS's follow from depending on many parts and volunteers writing decoders. The security risks follow from sharing everything. Knowing this lets users decide what to share and where to place a station."
+     }
+    ]
+   },
+   {
+    "t": "Choose by goal: ease, cost or satellite range",
+    "l": "Beginners and budget-minded people should start with TinyGS, anyone after non-LoRa satellites needs SatNOGS, and either way a well-placed station helps everyone.",
+    "k": "join",
+    "b": "The architecture split explains the trade. The ease-and-reach results favor TinyGS, the satellite results favor SatNOGS, the frequency results tell you what to tune for, and the limits tell you what to watch out for. Together they turn the comparison into a choice you make for yourself.",
+    "c": [
+     {
+      "t": "New or on a budget: start with TinyGS",
+      "l": "If you're new, short on know-how, or cost matters most and any satellite will do, TinyGS is probably the better first network.",
+      "b": "It is the easiest and cheapest to build and configure, it updates itself, and its chat community answers fast. A fixed SatNOGS station is also affordable, but takes more setup."
+     },
+     {
+      "t": "Need non-LoRa satellites: use SatNOGS",
+      "l": "If the satellite you want isn't supported by TinyGS, such as the NOAA 15 weather satellite, SatNOGS is the choice.",
+      "b": "NOAA satellites are US weather satellites that don't use LoRa. SatNOGS's wide-tuning radio, larger satellite list and optional rotators let it reach them.",
+      "q": "If the objective is to communicate with satellites that are not supported by TinyGS, for example, NOAA 15, then the choice should fall on SatNOGS.",
+      "p": 251
+     },
+     {
+      "t": "Build where stations are scarce",
+      "l": "A station in South America, Africa or Asia fills a real gap and helps either network more than another one in Europe.",
+      "q": "if the reader intends to build a GS and has the possibility of building it in areas with lower numbers of GSs, this construction would be very helpful to these networks.",
+      "p": 243
+     },
+     {
+      "t": "Either way, you learn and the network grows",
+      "l": "Whichever network you join, you gain hands-on knowledge of space radio and add coverage that every satellite team can use.",
+      "k": "join",
+      "b": "Matching the network to your goal keeps you building instead of giving up. Placing it well multiplies its value to others. The authors call for updated data, tracking of how many stations stay online over time, and closer study of the software and of cheap hardware upgrades.",
+      "q": "However, it is important to note that both projects offer ample opportunities for learning and enjoyment.",
+      "p": 251
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Telecom",
+ "sub": "Subsystems"
+}

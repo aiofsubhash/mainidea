@@ -1,0 +1,272 @@
+{
+ "slug": "reconstructing-indian-population-history",
+ "title": "Reconstructing Indian Population History",
+ "author": "David Reich, Kumarasamy Thangaraj, Nick Patterson, Alkes L. Price, Lalji Singh",
+ "year": "2009",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Nature author manuscript (PubMed Central). Page numbers are the manuscript's own 'Page N' headers; the abstract is page 1.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2842210/",
+  "license": "NIH author manuscript"
+ },
+ "tree": {
+  "t": "Indians are a mix of two ancient peoples, kept apart",
+  "l": "Most Indians descend from a blend of two very different ancient populations, and Indian groups have then married only within themselves for thousands of years.",
+  "b": "The paper reads the DNA of 25 Indian groups and finds two layers of history. The deep layer is a **mixture**: almost everyone on the mainland carries ancestry from two old populations the authors name Ancestral North Indians (ANI) and Ancestral South Indians (ASI). The newer layer is **separation**: many groups were started by small numbers of people and then stayed closed to outsiders.\n\nThose two layers explain why groups differ so much from one another, why caste and language line up with ancestry, where the Andaman Islanders fit, and why India should expect many inherited diseases, each specific to particular groups.",
+  "q": "We analyze 25 diverse groups to provide strong evidence for two ancient populations, genetically divergent, that are ancestral to most Indians today.",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "India had barely been studied with whole-genome data, so the team sampled widely and asked five sharp questions.",
+    "k": "context",
+    "b": "Earlier surveys of India looked at body measurements, blood groups and, more recently, a few hundred or a thousand genetic markers. That was too little to see fine patterns.\n\nThis team, from Harvard, the Broad Institute and the Centre for Cellular and Molecular Biology in Hyderabad, took blood from 132 volunteers in 25 groups across 15 states and 6 language families. Each sample was read at about 560,000 **SNPs** (single letters in the DNA that vary between people). They focused on castes from Uttar Pradesh and Andhra Pradesh so they could compare upper and lower castes in the same region.\n\nTheir five questions: Is India more genetically divided than Europe? Is marrying within the group old? Do nearly all Indians come from a mixture? Are tribes different from castes? Where do the Andaman Islanders come from?",
+    "e": "Instead of asking 'how tall are people in this village', they asked 'which letters appear at half a million spots in each person's genome'."
+   },
+   {
+    "t": "India is split into many distinct groups",
+    "l": "Genetically, Indian groups differ from each other much more than European groups do, because each was founded by few people and then stayed closed.",
+    "c": [
+     {
+      "t": "Outlier groups reveal separate stories",
+      "l": "A few groups stand far apart, and their DNA matches what is known about their origins.",
+      "b": "The team used **principal components analysis** (PCA), a method that arranges people on a map according to how similar their DNA is. Outliers jumped out:\n\n- The **Siddi** carry African ancestry, fitting their origin in the Arab slave trade.\n- The **Nyshi** and **Ao Naga** sit next to Chinese samples, fitting their Tibeto-Burman languages.\n- The **Chenchu**, a tribe in Andhra Pradesh, are unusually distant from every other group.\n\nThese were set aside so the main analysis could focus on the rest."
+     },
+     {
+      "t": "Differences run three times higher than Europe",
+      "l": "The average genetic distance between Indian groups is about three times the figure for European groups, and the gap survives every check.",
+      "b": "The measure is **FST**, which scores how much the frequency of DNA variants differs between groups (0 means identical populations). Across 19 Indian groups the average was 0.0109; a study of 23 European groups found 0.0033.\n\nThe authors tested two ways this could be a false alarm:\n\n- **Cousin marriage**, common in southern India, inflates FST. Correcting for it only lowered the figure to 0.0100.\n- **Sampling very different groups** could inflate it. But even pairs of groups from the same state and the same caste level scored 0.0069, against 0.0018 for neighbours within a European region.",
+      "e": "Two castes living in the same Indian state can be more different genetically than people from northern and southern Europe."
+     },
+     {
+      "t": "Small founding groups explain the gap",
+      "l": "If a group starts from a handful of ancestors and rarely takes in outsiders, it drifts far from its neighbours.",
+      "b": "This is a **founder event**: a small set of founders carries only a random slice of the wider population's variation, and the group keeps that odd slice if it stays closed.\n\nThe idea makes a testable prediction. Two members of such a group should share long stretches of DNA inherited from the same founder. The team found this excess sharing in many groups, and it was strongest in exactly the groups with the highest FST.",
+      "q": "We propose that the high FST among Indian groups could be explained if many groups were founded by a few individuals, followed by limited gene flow",
+      "p": 3
+     },
+     {
+      "t": "Shared stretches date the founding",
+      "l": "The shorter the shared DNA stretches have become, the longer ago the founders lived, so their length works as a clock.",
+      "b": "Every generation, chromosomes get shuffled, chopping inherited stretches into smaller pieces. By measuring how fast the sharing fades with distance along the genome, the authors estimated when each group was founded, and checked the method with simulations.\n\nSix Indo-European and Dravidian speaking groups showed founder events more than 30 generations old. The **Vysya** of Andhra Pradesh point to about 108 generations, roughly three thousand years."
+     },
+     {
+      "t": "Marrying within the group is thousands of years old",
+      "l": "Caste-like separation is not a colonial invention: groups must have stayed closed for millennia to keep these signatures.",
+      "k": "join",
+      "b": "The outliers show groups with distinct origins, the high FST shows how far apart groups are, the shared stretches show why (small founders), and the clock shows when. Together they force a conclusion about **endogamy**, the custom of marrying only within one's group.\n\nFor the founder signatures to survive, fewer than about 1 in 30 people per generation can have come from outside. Some historians argue caste became rigid only under British rule. The genetics says many of today's group boundaries are far older.",
+      "q": "our results suggest that many current distinctions among groups are ancient and that strong endogamy must have shaped marriage patterns in India for thousands of years",
+      "p": 3
+     }
+    ]
+   },
+   {
+    "t": "Two ancestral populations, ANI and ASI",
+    "l": "Most Indian groups sit on a line between two ancient source populations, one related to West Eurasians and one found only in India.",
+    "c": [
+     {
+      "t": "The Indian Cline points toward West Eurasia",
+      "l": "Plotted on a genetic map, Indian groups form a gradient, each a little closer to or farther from Europeans and Middle Easterners.",
+      "b": "When 22 Indian groups were analysed alongside Europeans and Chinese, one axis separated Europe from China and another captured ancestry found only in India. Most Indo-European and Dravidian speaking groups lined up along a slope of closeness to West Eurasians, with the **Kashmiri Pandit** at the closest end. The authors called this the **Indian Cline** (a cline is a smooth gradient).\n\nThe slope runs one way only: a similar analysis of Europeans showed no gradient toward India. Austro-Asiatic speakers and the Sahariya fell off the line.",
+      "q": "The most remarkable feature of the PCA is a gradient of proximity to West Eurasians",
+      "p": 4
+     },
+     {
+      "t": "Statistical tests prove a mixture",
+      "l": "Two tests show the cline is made by blending two populations, not by groups simply branching apart.",
+      "c": [
+       {
+        "t": "The three-population test flags blending",
+        "l": "A certain score must come out positive for a group that merely branched off, so a negative score means the group is a blend.",
+        "b": "Take group X and two reference groups Y and W. Multiply X's difference from Y by X's difference from W at each DNA position and average. If X just split off from a family tree, this number must be positive. If X is a mix of relatives of Y and of W, it can turn **negative**.\n\nUsing Europeans and the Santhal tribe as references, 16 of the 18 cline groups scored significantly negative. That does not make Indians a mix of Europeans and Santhal, only of two groups distantly related to them.",
+        "q": "However, this quantity can be negative if X descends from a mixture event",
+        "p": 4
+       },
+       {
+        "t": "The four-population test confirms it",
+        "l": "No cline group fits a simple family tree with Europeans, the Onge and West Africans, whichever way the tree is drawn.",
+        "b": "With four groups there are only three possible simple trees. If the tree pairs A with B and C with D, the differences between A and B should be unrelated to the differences between C and D. The team tried every tree for each cline group together with Europeans, the Onge of the Andamans and Yoruba from West Africa. None worked, which is what mixture predicts."
+       },
+       {
+        "t": "Two sources, not a single branch",
+        "l": "Since no simple tree fits and the blending score turns negative, cline groups must descend from at least two distinct ancestral populations.",
+        "k": "join",
+        "b": "The three-population test detects blending directly; the four-population test closes the escape route of some other tree shape. Each could be a fluke alone, but together they rule out a history of pure branching and point to a merger of two sources."
+       }
+      ]
+     },
+     {
+      "t": "A family tree with one merger fits",
+      "l": "A model where Africans, Europeans plus ANI, and ASI plus Onge form branches, with Indian groups as ANI and ASI blends, matches the data.",
+      "b": "The team built a model in which most groups are a mixture of two ancestral populations followed by their own **genetic drift** (random change in variant frequencies, strongest in small groups). They chose the branch lengths that best reproduce the measured differences between every pair of groups.\n\nThis extends an idea from Cavalli-Sforza and Edwards to trees with mergers. Unlike the popular STRUCTURE program, which does not model the branching history, it respects the tree and comes with a test of fit. Modelling the Pathan, Vaish, Meghawal and Bhil as ANI and ASI blends, every statistic matched the expectation within three standard errors."
+     },
+     {
+      "t": "ANI are cousins of Europeans",
+      "l": "The northern ancestral group forms one branch with Europeans, which hints at the spread of Indo-European languages.",
+      "b": "ANI and Europeans form a **clade**: a branch that includes a common ancestor and all its descendants. The Adygei of the Caucasus sit outside that branch.\n\nMany Indians and Europeans speak Indo-European languages, while the Adygei do not. So it is tempting to think the shared ancestors of ANI and Europeans spoke Proto-Indo-European, the reconstructed parent of Sanskrit and European languages. The authors stop short of claiming it, because they do not yet know when ANI and ASI mixed.",
+      "q": "It is tempting to hypothesize that the population ancestral to ANI and CEU spoke \"Proto-Indo-European\"",
+      "p": 5
+     },
+     {
+      "t": "ASI are a deep, separate lineage",
+      "l": "The southern ancestral group is as far from ANI and from East Asians as those two are from each other.",
+      "b": "ASI is not a slightly different version of any outside population. It sits on its own long branch, closest to the indigenous Andaman Islanders. No pure ASI group was sampled on the mainland; its features had to be inferred from the mixtures.",
+      "q": "is as distinct from ANI and East Asians as they are from each other",
+      "p": 1
+     },
+     {
+      "t": "Most mainland Indians are ANI and ASI blends",
+      "l": "The cline, the failed tree tests and the fitted model together say that nearly every mainland group is a mix of these two peoples.",
+      "k": "join",
+      "b": "The cline shows a gradient, the tests rule out simple branching, the model shows which two sources fit, and the branches show who those sources are: one tied to Europe, one rooted in India. Put together, the Indian Cline is simply different groups holding different shares of ANI and ASI ancestry."
+     }
+    ]
+   },
+   {
+    "t": "Ancestry shares follow language and caste",
+    "l": "How much ANI ancestry a group has lines up with whether it speaks an Indo-European language and with its traditional caste rank.",
+    "c": [
+     {
+      "t": "Measuring ancestry without pure ancestors",
+      "l": "New methods estimate each group's ANI share even though no unmixed ANI or ASI population survives to compare with.",
+      "b": "Normally you estimate someone's ancestry by comparing them with clean samples of each source population. Here neither source exists in pure form. The team built three methods that work around this, checked that they stay accurate despite biases in which SNPs were chosen and small errors in the tree, and found they agree.\n\nThey report the **f3 Ancestry Estimate**, which has the smallest error. Mainland groups range from about 39% to 71% ANI; the Sindhi and Pathan of Pakistan reach 74% and 77%.",
+      "e": "The Mala of Andhra Pradesh come out near 39% ANI; the Kashmiri Pandit near 71%."
+     },
+     {
+      "t": "Indo-European speakers carry more ANI",
+      "l": "Groups speaking Indo-European languages have significantly more ANI ancestry than Dravidian speakers.",
+      "b": "This fits the idea that ANI relate to the spread of Indo-European languages, and it suggests the ASI may have spoken a **Dravidian** language (the family of Tamil, Telugu, Kannada and Malayalam) before mixing with ANI."
+     },
+     {
+      "t": "Upper castes carry more ANI",
+      "l": "Traditionally upper castes have more ANI ancestry than middle or lower castes, even after accounting for language.",
+      "b": "Language and caste are tangled together, so the authors checked whether caste still mattered once language was controlled for. It did. That points to a link between how the caste system formed and how the two ancestral peoples mixed.",
+      "q": "suggesting a relationship between the history of caste formation in India and ANI-ASI mixture",
+      "p": 6
+     },
+     {
+      "t": "The gradient is stronger in male lines",
+      "l": "Father-to-son DNA tracks ANI ancestry more closely than mother-to-daughter DNA, hinting that ANI ancestry spread mostly through men.",
+      "b": "The **Y chromosome** passes only from fathers to sons; **mitochondrial DNA** passes only from mothers. West Eurasian-type Y chromosomes correlate clearly with ANI share; mitochondrial types only weakly.\n\nThis could mean men moved from more-ANI groups into less-ANI ones, or women moved the other way. But heavy movement of women would have evened out ANI ancestry across the whole genome, which is not seen. A deep split in one mitochondrial lineage, about 50,000 years old, with one branch Indian and the other European, also suggests little female gene flow between Europe and India."
+     },
+     {
+      "t": "Caste rank and ancient mixture are linked",
+      "l": "The way India's two ancestries are spread across groups mirrors its social order, so the history of mixing and the history of caste are entwined.",
+      "k": "join",
+      "b": "The new estimation method gives the numbers; the language and caste patterns show they are not random; the male-line pattern hints at how the mixing happened. Together they tie a biological event, the ANI and ASI merger, to the social structures that later grew up around it."
+     }
+    ]
+   },
+   {
+    "t": "The Andaman Islanders are pure ASI relatives",
+    "l": "The Onge of the Andaman Islands are related to ASI and carry no ANI ancestry, so they reached the islands before the mainland mixing.",
+    "c": [
+     {
+      "t": "The Onge stayed unmixed",
+      "l": "The Onge cluster tightly, while the Great Andamanese show recent mixing with mainlanders.",
+      "b": "In the genetic map, the Great Andamanese are spread out, a sign of gene flow from the mainland in the last few generations. The Onge, a hunter-gatherer group of under a hundred people, cluster closely, so they are the better window onto the islands' original population."
+     },
+     {
+      "t": "Onge and ASI share a branch",
+      "l": "A family-tree test fits when the Onge are placed beside ASI, and fails for every mainland cline group.",
+      "b": "The four-population test using Yoruba, Papuans, Dai and a test group came out consistent for the Onge (score 1.7) and wildly inconsistent for all cline groups (scores far below minus 9). The Onge belong on the ASI branch with nothing from ANI."
+     },
+     {
+      "t": "Maternal lines are tens of thousands of years apart",
+      "l": "Earlier mitochondrial studies found the Onge share no maternal ancestry with groups outside India for about 48,000 years.",
+      "b": "They do share some rare maternal lineages with Indian tribal groups from within the last 24,000 years or so. That still fits the Onge and ASI branch, as long as that contact happened before ASI mixed with ANI on the mainland."
+     },
+     {
+      "t": "The islands were settled before ANI arrived",
+      "l": "Unmixed ASI relatives survive only on the islands, so their ancestors arrived there before the mainland blending.",
+      "k": "join",
+      "b": "The Onge are unmixed, sit on the ASI branch, and have been isolated for tens of thousands of years. So the peopling of the Andamans predates the ANI and ASI mixing on the mainland, where groups with only ASI ancestry may no longer exist at all.",
+      "q": "Groups with only ASI ancestry may no longer exist in mainland India.",
+      "p": 1
+     }
+    ]
+   },
+   {
+    "t": "The same history shapes disease risk",
+    "l": "Because groups are closed and founder-based, India should have many inherited diseases, each concentrated in particular groups.",
+    "c": [
+     {
+      "t": "Hidden structure fools gene studies",
+      "l": "Lumping Indians by state hides big group differences, which can make a gene look linked to a disease when it is not.",
+      "b": "**Population stratification** means cases and healthy controls differ in ancestry, so ancestry differences masquerade as disease genes. An earlier study found low differentiation among Indian Americans, but it pooled people by state.\n\nThe authors show what pooling does. Gujarati Americans split into two distinct clusters. Groups from Uttar Pradesh and Andhra Pradesh average an FST of 0.0107, which falls to 0.0033 once pooled by state. Many Indian groups differ from their neighbours as much as northern and southern Europeans do, enough to cause false positives, so adjusting for five broad clusters is not enough.",
+      "e": "A study comparing patients from one caste with controls from another could 'discover' a gene that just marks caste."
+     },
+     {
+      "t": "Founder groups pile up recessive disease",
+      "l": "When a small founding group happens to carry a harmful recessive variant, closed marriage makes it common, as in Finland.",
+      "b": "A **recessive** disease appears only when a child inherits two broken copies of a gene. In a closed group descended from few founders, two parents are much more likely to carry the same broken copy.\n\nFinland is the classic case: a founder event left it with many such diseases and a minimum FST of 0.005 from other Europeans. Many Indian groups are at least that isolated. The geneticist J.B.S. Haldane saw this decades ago, but it has not been appreciated that it applies all over India.",
+      "q": "if inter-caste marriages in India become common, various… recessive characters will become rarer",
+      "p": 3
+     },
+     {
+      "t": "Founder effects outweigh cousin marriage",
+      "l": "In most groups tested, founder history causes more recessive disease risk than marriage between close relatives.",
+      "b": "Cousin marriage is the usual suspect for recessive disease in South India. The authors compared two chances: that a person's two copies trace back to a shared ancestor within the group since it split from other Indians (founder effect), versus within the last few generations (close-relative marriage).\n\nIn 9 of 15 groups, founder events were the bigger source of risk, including every Indo-European speaking group."
+     },
+     {
+      "t": "Shared Indian variants need Indian data",
+      "l": "Some risky variants are common across India but almost absent elsewhere, so catalogues built from Europeans and Chinese miss them.",
+      "b": "Because nearly all Indians share old Indian ancestry, some variants are widespread across India. One is a small deletion in the heart gene **MYBPC3** that raises heart failure risk about sevenfold, carried by around 4% of Indians and nearly absent elsewhere.\n\nTools that fill in Indian genomes using European and Chinese reference panels cannot capture such variants, since they barely exist in those panels.",
+      "q": "It is important to specifically characterize Indian variation to permit full powered gene mapping in India, instead of relying on catalogs of variation compiled in distantly related groups.",
+      "p": 4
+     },
+     {
+      "t": "Screen and map diseases group by group",
+      "l": "India should survey its groups, find those with the strongest founder effects, and hunt their particular recessive diseases.",
+      "k": "join",
+      "b": "Hidden structure means studies must respect group boundaries; founder effects mean each group has its own disease load, often larger than cousin marriage explains; and shared Indian variants mean Indian reference data are essential. The practical upshot is a programme: identify the most founder-shaped groups first, then screen them and map the genes behind their diseases.",
+      "q": "We therefore predict that there will be an excess of recessive diseases in India, different in each group, which should be possible to screen and map genetically.",
+      "p": 1
+     }
+    ]
+   },
+   {
+    "t": "One ancient merger, then millennia of closed groups",
+    "l": "India's genetic landscape is a mixture of ANI and ASI overlaid by thousands of years of separation, and dating that mixture is the next key.",
+    "k": "join",
+    "b": "Each part feeds this picture. The substructure shows the closed groups. The ANI and ASI analysis shows the shared mixture underneath. The caste and language patterns show how the mixture was distributed socially. The Andamans show what came before the mixture. The medical findings show what the closed groups mean for health today.",
+    "c": [
+     {
+      "t": "Each group is a blend plus its own drift",
+      "l": "Every Indian group can be described as some share of ANI and ASI, then reshaped by its own random drift since it closed off.",
+      "b": "This is the paper's working model. The mixture sets each group's starting point on the cline; the group's own founder event and isolation then push it in a random direction. The size of that second push is what the authors use to estimate founder-driven disease risk."
+     },
+     {
+      "t": "The model is a useful simplification",
+      "l": "Real ANI and ASI were probably clusters of related peoples mixing at different times, but treating each as one population still fits.",
+      "b": "The authors warn that population genetics models are oversimplified. Their tree says nothing about population sizes or the timing of events, only the order of splits. Still, modelling the ancestors as uniform reproduces the data and seems to capture real history.",
+      "q": "modeling them as homogeneous fits the data and appears to capture meaningful features of history",
+      "p": 6
+     },
+     {
+      "t": "Next: find when ANI and ASI mixed",
+      "l": "The length of ANI stretches in today's genomes could reveal how long ago the mixing happened.",
+      "b": "Like the founder clock, mixed ancestry arrives in long chunks that get chopped shorter each generation. Measuring the stretches of ANI ancestry in Indian genomes should give a date. Without it, questions like the Proto-Indo-European link stay open."
+     },
+     {
+      "t": "Next: trace ANI and ASI before they met",
+      "l": "Patterns in variant frequencies and linked DNA could show when the two ancestral peoples split and how their numbers rose and fell.",
+      "b": "The authors name two kinds of data for this: the **allele frequency spectrum** (how many variants are rare versus common) and **linkage disequilibrium** (which variants tend to be inherited together). Both carry traces of past population growth and shrinkage."
+     },
+     {
+      "t": "Dating the merger will explain today's groups",
+      "l": "Knowing when and how ANI and ASI mixed would show how India's present structure of castes and tribes came to be.",
+      "k": "join",
+      "b": "The blend-plus-drift model describes the structure; the caveat says the details are still rough; the two next steps would fill in the timing and the backstory. With them, the genetic record could be lined up against the history of language, caste formation and settlement, turning the ancient endogamy the paper detects into a dated story."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Nature",
+ "sub": "Indian origins"
+}

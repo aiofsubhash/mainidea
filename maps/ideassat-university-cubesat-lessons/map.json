@@ -1,0 +1,319 @@
+{
+ "slug": "ideassat-university-cubesat-lessons",
+ "title": "Lessons Learned from IDEASSat: Design, Testing, on Orbit Operations, and Anomaly Analysis of a First University CubeSat Intended for Ionospheric Science",
+ "author": "Yi-Chung Chiu, Loren C. Chang, et al.",
+ "year": "2022",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Aerospace 2022, 9, 110 (MDPI, open access). Page numbers are the journal's printed 'N of 35' pages, which match the PDF page index.",
+  "url": "https://www.mdpi.com/2226-4310/9/2/110",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "A failed first satellite still teaches",
+  "l": "Students at a Taiwanese university built a small satellite that worked for three weeks before space radiation knocked it out, and recording exactly why is what makes the mission valuable.",
+  "b": "IDEASSat was a 3U CubeSat, a satellite about the size of a loaf of bread, built mostly by students at National Central University (NCU). It launched in January 2021, proved that its attitude control, radios and self-running software worked, then went silent after 22 days.\n\nThe team got just enough data back during a brief three-day recovery to trace the failure to one tiny chip. The paper's argument is that an honest record of what worked, what broke and why is itself a result, one that other university teams can build on.",
+  "q": "The results and experiences encountered in implementation and operations of the IDEASSat mission are presented here as a reference for other university small satellite teams.",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "NCU had built space instruments for decades, and IDEASSat was its first chance to build an entire spacecraft.",
+    "k": "context",
+    "b": "NCU was founded in Taiwan in 1962, in the wave of space science that followed the 1957 to 1958 International Geophysical Year. Its plasma sensor, the Advanced Ionospheric Probe, has flown on the large FORMOSAT-5 satellite since 2017.\n\nIn 2017 the team proposed IDEASSat to Taiwan's National Space Organization. About 20 graduate and senior undergraduate students designed, built, tested and flew it. It was also the second satellite of the INSPIRE university consortium, so it carries a second name, INSPIRESat-2. It rode a SpaceX Falcon 9 to orbit on 24 January 2021 and was formally retired on 2 September 2021."
+   },
+   {
+    "t": "The ionosphere needs more close-up measurements",
+    "l": "A layer of electrically charged gas high above Earth bends and blocks radio signals, so scientists want more probes flying right through it.",
+    "c": [
+     {
+      "t": "Plasma bubbles scramble navigation signals",
+      "l": "At night, bubbles and ripples in the ionosphere can make GPS and satellite radio signals flicker or fade.",
+      "b": "The **ionosphere** is the part of the upper atmosphere, roughly 60 to 1000 km up, where sunlight has torn electrons off atoms, leaving a **plasma** of charged particles. That plasma bends and weakens radio waves. It affects the low frequencies used for long-distance radio over the horizon, and also the higher bands used for satellite navigation and communication.\n\nIrregular patches, such as **equatorial plasma bubbles**, cause **scintillation**: the signal twinkles the way a star does through turbulent air. Because these bubbles are a nighttime event, the satellite was planned to take its measurements while passing through Earth's shadow.",
+      "e": "A phone's GPS position jumping around on a clear night near the equator can be the ionosphere at work, not the phone."
+     },
+     {
+      "t": "A plasma sensor shrunk to fit a CubeSat",
+      "l": "The team miniaturized its big-satellite probe into a 0.47 kg box that still measures the same plasma properties.",
+      "b": "The Compact Ionospheric Probe (CIP) is a shrunk version of the sensor already flying on FORMOSAT-5. It is a stack of circuit boards about 10 by 10 by 7 cm. It takes turns running four measuring tools that together give electron temperature, ion density, ion temperature, the mix of light and heavy ions, and the speed and angle at which ions arrive.\n\nTo work, it has to face the direction the satellite is flying, scooping up plasma head-on. That is one reason precise pointing mattered so much."
+     },
+     {
+      "t": "Two altitudes at the same time of day",
+      "l": "IDEASSat's orbit was chosen so its readings could be paired with the bigger satellite's readings from a higher altitude.",
+      "b": "The plan was a 500 km **sun-synchronous** orbit, one that crosses each place at about the same local time every day, passing the home ground station about four times a day. The crossing time was kept between 10:00 and 12:00 to match FORMOSAT-5, which flies at 720 km around 10:30. Two probes at two heights at similar times of day can show how the plasma changes with altitude."
+     },
+     {
+      "t": "Science and skills on one small platform",
+      "l": "The mission had two jobs: add cheap ionosphere measurements, and teach students to build and fly a whole spacecraft.",
+      "k": "join",
+      "b": "The bubble problem explains why more measurements are needed. The shrunk probe makes it affordable to fly more often. The paired orbit makes each measurement worth more. Running all of this on a student-built satellite turned a science mission into a training ground, and that training purpose is why the paper spends as much effort on lessons as on data.",
+      "q": "The mission was envisioned to serve as a platform for in-situ ionospheric measurements using CIP, as well as an opportunity for project-based learning in spacecraft design…",
+      "p": 2
+     }
+    ]
+   },
+   {
+    "t": "Build what you can, buy what is proven",
+    "l": "The team built the parts it could finish in two years and bought flight-tested parts for the rest.",
+    "c": [
+     {
+      "t": "Home-built where confidence was high",
+      "l": "Power, computer, software, structure, thermal design, antenna and payload were made in-house because the team trusted it could finish them in time.",
+      "b": "The power control board went through four revisions. Most changes cut power use. One fixed a real design error: an early version put the power switches on the wrong side of the circuit, so connected devices could not be turned off. The structure was machined aluminum, with 3D-printed metal hinges for the solar panels.",
+      "q": "it was decided to use self-developed subsystems for those where there was a reasonable level of confidence that the flight model requirements and specifications could be met within a two-year development period.",
+      "p": 3
+     },
+     {
+      "t": "Flight-proven parts for the hardest jobs",
+      "l": "For pointing and radios, the team bought commercial units that had already worked in space.",
+      "b": "Engineers rate hardware by **technology readiness level** (TRL). TRL 9 means a part has already flown successfully. The team strongly preferred TRL 9 commercial parts to cut risk.\n\nThe attitude control unit, which keeps the satellite pointed the right way, had to hold aim to within a quarter of a degree. It combined reaction wheels and magnetic torquers for turning, a star tracker, sun sensor and magnetometer for knowing which way it faced, and a GPS receiver for position and time. The radios were a UHF transceiver for commands and status signals, and an S-band transmitter for fast data downloads."
+     },
+     {
+      "t": "Copying a sister mission's homework",
+      "l": "Where possible, the team reused designs that had worked on another university CubeSat, MinXSS from Colorado.",
+      "b": "The solar panel design, the choice of solar cells, the tape-measure UHF antenna and its deployment module all followed MinXSS. Reusing a proven design is a cheap way to inherit someone else's testing."
+     },
+     {
+      "t": "Passive cooling through careful heat paths",
+      "l": "Instead of active coolers, the team kept parts in their safe temperature ranges by choosing where heat could flow.",
+      "b": "Hot parts were tied to the metal frame. The UHF radio was bolted straight to the inside of the chassis, and the S-band transmitter sat on an aluminum block. The battery, which only tolerates 0 to 40 °C, was kept fairly isolated and given a thin film heater for the cold. Every subsystem had a temperature sensor so the software could react if one got too hot or cold."
+     },
+     {
+      "t": "Risk spent where the team could afford it",
+      "l": "Mixing proven bought parts with homemade ones kept the mission's risk manageable while still giving students real design work.",
+      "k": "join",
+      "b": "Homemade parts gave hands-on learning but carried the most risk. Bought TRL 9 parts covered the jobs too hard to finish in time. Borrowed MinXSS designs sat in between. Passive thermal design kept things simple. As the rest of the paper shows, the bought parts mostly behaved, while the serious surprises came from homemade circuits and from know-how the team did not yet have."
+     }
+    ]
+   },
+   {
+    "t": "Software that keeps it alive alone",
+    "l": "Because the ground can only talk to the satellite a few minutes a day, its flight software had to manage power and fix glitches by itself.",
+    "c": [
+     {
+      "t": "Modes ranked by battery charge",
+      "l": "The software switched among survival, charging and science modes based on how full the battery was and whether the satellite was in sunlight.",
+      "b": "- **Phoenix**: bare survival, only power, computer and UHF radio on. Also used for the first 30 minutes after release, as the launch company required.\n- **Safe**: points roughly at the Sun with a simple sun sensor to recharge fast.\n- **Charging**: precise Sun pointing in daylight, plus aiming the antenna at the ground station for data downloads.\n- **Science**: probe on, collecting data in Earth's shadow.\n- **Transition**: in shadow but too low on power for science, so the probe stays off.\n\nThe beacon also ticked at 30 or 60 seconds depending on mode, so listeners could tell the satellite's state from timing alone."
+     },
+     {
+      "t": "Easy to enter, hard to leave",
+      "l": "Each mode needed a higher battery level to exit than to enter, so the satellite would not flip back and forth.",
+      "b": "Switching a device on or off makes battery voltage jump, which could fool the software into bouncing between modes. The team handled this in two ways. They estimated charge from a calculated open-circuit voltage that does not jump when loads switch. They also left a 15 to 20 percent gap between the entry and exit thresholds.\n\nSimulations showed that starting from 40 percent charge the satellite would reach normal operations in about 16 hours and science mode in about 20, then stay there.",
+      "q": "Battery voltages can show rapid fluctuations when various subsystems are switched on and off. This should be taken into account when designing FSW mode transition thresholds and conditions to prevent rapid shifts in operating mode.",
+      "p": 32,
+      "e": "A home thermostat that turns heat on at 19 °C but off only at 21 °C, so the furnace does not click every few seconds."
+     },
+     {
+      "t": "Watching and restarting its own parts",
+      "l": "The software constantly checked each subsystem's readings and rebooted any part that drifted out of its limits.",
+      "b": "In orbit this worked. Three days after launch the attitude unit could not work out which way it was facing, and the software rebooted it on its own, after which bad attitude readings dropped sharply. By the first contact from home, the software had already quietly restarted the UHF radio twice."
+     },
+     {
+      "t": "Settings that survive a reboot",
+      "l": "Every six hours the software copied its settings to memory cards so it could pick up where it left off after a hard reset.",
+      "b": "Settings normally live in fast memory that is wiped when power is lost. Saving them to SD cards, which keep data without power, meant flight controllers would not have to rebuild the configuration by hand after a crash. This convenience later turned out to have a hidden cost."
+     },
+     {
+      "t": "A satellite that can wait for humans",
+      "l": "Together these features let the satellite guard its power and recover from glitches between the short ground contacts.",
+      "k": "join",
+      "b": "Modes decide what is on. The gap between thresholds keeps those decisions steady. Self-reboots clear stuck parts. Saved settings let recovery happen without a human. The result was a spacecraft that ran on its own for weeks, which the paper counts as one of the mission's clear successes."
+     }
+    ]
+   },
+   {
+    "t": "Ground tests catch faults, at a price",
+    "l": "Testing on Earth caught several serious faults, but each one found late forced the team to take the finished satellite apart.",
+    "c": [
+     {
+      "t": "One model, tested as the flight unit",
+      "l": "With little money or time, the team built a single satellite that served as both test article and the one that flew.",
+      "b": "Big missions usually build a separate engineering model to test hard. IDEASSat used a **protoflight** approach instead: one unit tested to slightly gentler standards, then launched. The parts were first laid out on a table and wired together, a **flatsat**, to check that every mode, reset and power path worked before final assembly."
+     },
+     {
+      "t": "A missing radio header, a split-packet fix",
+      "l": "Without packet-radio experience, the team left out the start signal that helps receivers lock on, then worked around it by sending smaller packets.",
+      "b": "The beacon followed a standard amateur radio format called AX.25, but the **preamble**, a lead-in pattern that lets a receiver catch the signal reliably, was not included. Too many packets arrived with errors. Since longer packets fail more often, the team chopped each status report into nine small 40-byte pieces, the 'lite' format.\n\nIn a 40 km test every lite packet still had some error, but the nine pieces could be read separately, so lite gave the most usable data. Each short packet also forced the receiver to resynchronize, doing part of what the missing preamble should have done."
+     },
+     {
+      "t": "A mismatched antenna burned out the transmitter",
+      "l": "The homemade antenna bounced radio power back into the radio until its transmitter was destroyed.",
+      "b": "An antenna must be **impedance matched** to its radio, meaning tuned so the power flows out rather than reflecting back. The self-made UHF antenna was poorly matched. During repeated tests, errors climbed until the radio could still hear commands but could no longer transmit.\n\nThe satellite had to be partly taken apart, the radio sent for emergency repair, and the antenna replaced with a properly matched one before a 40 km test finally passed."
+     },
+     {
+      "t": "Shaking and baking in the lab",
+      "l": "Vibration and vacuum-temperature tests checked the satellite could survive launch and space, and one shake shook loose a nut.",
+      "b": "On a shaker table it took sharp bursts of up to about 9 g along its long axis and 15 g sideways, plus a minute per axis of random vibration. Comparing its natural vibration frequencies before and after showed no shift beyond 10 percent, so nothing had come loose inside.\n\nBut after the antenna repair it had to be shaken again, and this time a nut inside the probe, never glued in place, came off. That meant more disassembly. In a vacuum chamber it was then cycled eight times between 5 and 35 °C, set by the battery's narrow range, and weighed to confirm it lost under 1 percent of its mass to outgassing."
+     },
+     {
+      "t": "Warped panels nearly jammed deployment",
+      "l": "At delivery, the solar panels had bent by up to a centimeter, risking the satellite sticking in its launch box.",
+      "b": "A bare metal stopper on a warped panel would press against the deployer's rail. In vacuum, clean metal surfaces pressed together can **cold weld**, fusing without heat. Returning the satellite to swap panels was not possible, so launch engineers placed the worst panel against the deployer's one moving rail, which gives an extra push at release. A body already moving slides more easily than one starting from rest.",
+      "q": "This should have served as a warning to seek an alternate provider, even if more expensive.",
+      "p": 32
+     },
+     {
+      "t": "Build and break prototypes early",
+      "l": "Because late faults meant tearing down a finished satellite, the team concludes that prototyping and flatsat testing should start as early as possible.",
+      "k": "join",
+      "b": "The single-model approach left no spare to test on. The radio header and antenna faults came from missing know-how. The shake tests and warped panels showed how much rides on assembly and suppliers. Every problem was caught, but late, and the cure each time was disassembly. Earlier, rougher prototypes would have surfaced the same problems more cheaply. The team adds that a full step-by-step assembly procedure with inspection points would have caught the unglued nut.",
+      "q": "At both a system and subsystem level, many bugs and faults are more easily detected and identified after prototyping and testing.",
+      "p": 31
+     }
+    ]
+   },
+   {
+    "t": "In orbit, the core design held",
+    "l": "After launch the satellite powered up, pointed itself, kept its temperatures safe and talked to the ground as designed.",
+    "c": [
+     {
+      "t": "First signal heard from Germany",
+      "l": "Four hours after launch an amateur radio station in Germany picked up the beacon, proving the satellite had survived and switched on.",
+      "b": "The first status packet showed exactly what was hoped for. The satellite was in safe mode with the right parts powered, attitude control was holding it pointed at the Sun, and the battery was at about 95 percent. Temperatures, voltages and currents were all within range."
+     },
+     {
+      "t": "Radio amateurs worldwide kept watch",
+      "l": "A volunteer network of ground stations called SatNOGS tracked and recorded the satellite from around the world.",
+      "b": "Because the beacon used an amateur radio band, hobbyists and partner universities could hear it and share recordings. This gave far more coverage than one home station. The team also found it useful to design the signal so its state could be read without decoding, for example from the beacon's timing in a spectrum display.",
+      "q": "SatNOGS is an invaluable resource for spacecraft tracking and monitoring, effectively providing worldwide coverage.",
+      "p": 32
+     },
+     {
+      "t": "The home ground station failed first",
+      "l": "For the first week, NCU's own station could not reach the satellite that others were hearing fine.",
+      "b": "Outdoor antennas and cables had degraded in the weather, and the software radio's output was too weak to drive the main amplifier. The 40 km ground test had missed this, because in orbit the satellite was 522 to 2600 km away, and signals fade with distance far more than a ground test can easily mimic. New antennas, cables and an extra preamplifier fixed it by 1 February. The lesson is that ground stations need routine upkeep and should practise on satellites already in orbit."
+     },
+     {
+      "t": "Temperatures stayed safe, if a bit warm",
+      "l": "Every part stayed within its allowed temperature range in orbit, though most ran warmer than the models predicted.",
+      "b": "The electronics probably gave off more heat in real operation than in vacuum tests or the thermal model. The two tricky spots worked well: the UHF radio, which heated up from beaconing every 30 seconds, was cooled by the chassis, and the sensitive battery stayed in a narrow safe band."
+     },
+     {
+      "t": "Proof the students could build a spacecraft",
+      "l": "Surviving launch, pointing, running itself and holding healthy margins showed the student team's design and workmanship were sound.",
+      "k": "join",
+      "b": "The first beacon showed the hardware survived. Worldwide listeners showed it kept working. The ground station trouble showed that early silence can be a ground problem, not a spacecraft one. Thermal data showed the passive design held. Together they validate the capacity-building goal even though the science was never completed.",
+      "q": "The spacecraft also showed healthy thermal, power, and structural margins, validating the design and workmanship abilities of the student team.",
+      "p": 33
+     }
+    ]
+   },
+   {
+    "t": "Space radiation found the hidden weak points",
+    "l": "Fast particles in orbit flipped memory bits and finally locked a power chip, exposing flaws no ground test had touched.",
+    "c": [
+     {
+      "t": "A flipped bit that refused to heal",
+      "l": "A radiation hit likely changed one software setting, and the routine save to memory cards kept the error alive through reboots.",
+      "b": "On 2 February the beacon switched by itself from 'lite' to 'normal' format, which only a ground command was supposed to do. The likely cause is a **single event upset**: a charged particle flips bits in memory. The chip's built-in error correction can fix one flipped bit but not several.\n\nWorse, the corrupted setting was saved to the SD cards every six hours, so restarting reloaded the bad value. It stayed wrong even through the six-week blackout, until a command reset it on 2 April. Future computers will use stronger error-correcting codes or more radiation-tolerant memory.",
+      "q": "FSW settings that persist following a power cycle should be used sparingly and with extreme caution.",
+      "p": 32
+     },
+     {
+      "t": "Glitches the logs were too short to explain",
+      "l": "The radio kept rebooting at a steady rate, but the software kept only 15 minutes of history, so nobody could see why.",
+      "b": "The UHF radio was restarted 4 times before 2 February and 13 times by 14 February, more than any other part. The steady rise points to a constant cause, such as electrical noise inside the satellite or a fault in the radio. But the reason for each reset only appeared in beacons for 15 minutes afterward. The attitude unit's resets had the same blind spot. Later software versions keep a rolling log of reboot causes."
+     },
+     {
+      "t": "Random noise posing as commands",
+      "l": "About 45 times a day, static happened to match the three-byte code that marks a real command.",
+      "b": "The radio treated any signal starting with the right **sync word** as a command and passed it on, and the software then rejected the garbage. The chance that random bits match three bytes is 1 in 2 to the 24th. At 9600 bits per second over a day, that predicts about 49 false matches, close to the 45 seen. A longer sync word would make such false alarms much rarer.",
+      "q": "However, this did not prevent cases of random noise from periodically matching the sync word, causing a persistent increase in the command reject count.",
+      "p": 32
+     },
+     {
+      "t": "Solar panels possibly stuck halfway",
+      "l": "Temperature and battery data hint that the side panels may have opened only about 60 degrees instead of fully.",
+      "b": "The fixed panel always ran much hotter than the two folding ones, a bigger gap than the thermal model predicted. Comparing the real battery charge with simulations at different panel angles fit best at about 60 degrees. A half-open panel could also block part of the star tracker's view, which may explain why bad attitude readings continued even after the reboot."
+     },
+     {
+      "t": "The fatal latch-up",
+      "l": "A radiation hit on one small chip in the reset circuit cut the satellite's power until the battery drained enough to free it.",
+      "c": [
+       {
+        "t": "Six weeks of silence, three days of clues",
+        "l": "The satellite went quiet on 15 February, woke briefly on 2 April, and the team used that window to pull back its stored data.",
+        "b": "Stations that had heard it before heard nothing, so the fault was aboard. Reset commands got no answer. When it returned, the team commanded a replay of saved flight data before contact was lost again on 4 April. The data showed:\n\n- the software had not been running or logging, so the satellite was probably unpowered the whole time\n- the reset counters had been zeroed, a full power cycle, but no reboot had been commanded\n- a commanded reboot takes seconds, not six weeks\n- the battery had dropped to 85 percent, well below its earlier level, hinting at a deep drain"
+       },
+       {
+        "t": "Ruling out parts that die for good",
+        "l": "The power transistors were cleared, because a radiation failure in them would be permanent and the satellite had come back.",
+        "b": "The team searched the power system for a single failure that could shut everything down yet later recover. Radiation damage to power transistors, such as **burnout** or **gate rupture**, destroys the part outright, so it could not explain a recovery. Those parts had also been ground tested, run well below their limits under NASA guidelines, flown before on MinXSS, and looked normal in the data."
+       },
+       {
+        "t": "A tiny chip locked the power off",
+        "l": "A logic chip meant to trigger restarts likely jammed into a short circuit and held the main power switch open.",
+        "b": "The reset circuit let the computer cut and restore power if a soft reset failed. Its key part was a small **CMOS Schmitt trigger inverter**, a chip that flips a high signal to low. CMOS chips can suffer **single event latch-up**: a particle strike makes them stick in a state with a near short circuit between power and ground.\n\nA latched inverter would hold the main switch off, cutting power to everything. Latch-up clears only when the chip loses power. But this chip was wired straight to the battery, so the only way out was for the battery to drain far enough. That fits both the six-week blackout and the low battery on return. The second silence after 4 April fits the same pattern, and each latch-up also heats and wears the chip."
+       },
+       {
+        "t": "Fixes: cut the current, power it only when needed",
+        "l": "The redesign adds overcurrent protection to the chip and keeps it switched off except during a commanded reset.",
+        "b": "If the chip latches, the overcurrent protection now cuts its supply, which clears the fault. In the new **two-step reset**, the inverter stays unpowered in normal flight, and an unpowered chip cannot latch up. The revised power and computer boards will be tested under proton bombardment, which mimics space radiation, plus longer stress tests."
+       },
+       {
+        "t": "The rescue circuit could not rescue itself",
+        "l": "The circuit built to restart the satellite after any fault was the one part with no way to restart itself.",
+        "k": "join",
+        "b": "The blackout and clues located the fault in the power system. Ruling out permanent failures narrowed it to something recoverable. Latch-up in the always-powered reset chip matched every clue. The fixes target exactly that gap: the safety net needed its own safety net.",
+        "q": "The spacecraft was found to be sensitive to single event latch-ups in the EPS reset circuit design, which is an important lesson learned for future spacecraft.",
+        "p": 33
+       }
+      ]
+     },
+     {
+      "t": "Recovery features can lock damage in",
+      "l": "The features meant to help the satellite recover, saved settings and the reset circuit, were exactly how radiation damage stuck.",
+      "k": "join",
+      "b": "The flipped bit lasted because saved settings faithfully restored it. The fatal blackout happened because the reset chip had no reset of its own. The short logs and the noisy command channel show the same pattern on a smaller scale: features meant to diagnose or protect were too limited to do their job. Radiation does not just break parts. It tests whether every recovery path can itself recover."
+     }
+    ]
+   },
+   {
+    "t": "Write it down so the next satellite does better",
+    "l": "The mission's lasting product is a set of hard-won lessons that NCU and other university teams can build into their next spacecraft.",
+    "k": "join",
+    "b": "Each part of the story feeds this. The science goal and the training goal explain why lessons count as a result. The build-or-buy strategy shows where risk landed. The self-running software and orbit successes show what to keep. The ground tests and radiation failures show what to change. Fixes from this list are already in NCU's next power system design.",
+    "c": [
+     {
+      "t": "Ask experts before improvising",
+      "l": "The radio header and antenna problems would have been solved faster by asking outside specialists earlier.",
+      "b": "Clever workarounds like the split-packet beacon can rescue a mistake, but they cost time and leave rough edges. When a team lacks some expertise, the cheaper path is to learn the standard solution from people who already know it.",
+      "q": "Although unconventional solutions can sometimes be devised, it is best to consult with experts to understand how to correctly implement accepted solutions.",
+      "p": 32
+     },
+     {
+      "t": "Know the limits of bought parts",
+      "l": "Commercial parts solve problems you cannot handle yourself, but only if you learn exactly how the maker tested them.",
+      "b": "The team advises getting the manufacturer's test report and comparing it with your own test conditions, so you know the conditions under which the part behaves. The warped solar panels add a supplier lesson: when parts keep failing, switch makers even if it costs more."
+     },
+     {
+      "t": "Test longer, and test for radiation",
+      "l": "Some faults appear only after days of running or under radiation, so ground tests should include both.",
+      "b": "The radio reboots only began four to five days after launch, so multi-day burn-in runs on the ground could catch such faults. Radiation testing for total dose and single particle hits is expensive but, the team argues, still crucial. Every circuit in the power system, not just the major subsystems, needs a way to be power-cycled back to life.",
+      "q": "Some anomalies will only manifest after extended operation of the spacecraft.",
+      "p": 32
+     },
+     {
+      "t": "Record procedures and lessons as carefully as designs",
+      "l": "Step-by-step assembly checklists and written lessons pass experience on in a way memory cannot.",
+      "b": "A satellite has many parts and many assembly steps, so a full integration procedure with clear inspection points, such as checking that every fastener is glued, should be written and shared with every team building a piece. Writing up what went wrong belongs in the same category as formal design reviews.",
+      "q": "Documentation and discussion of lessons learned during the development process and operational period are just as valuable as design reviews",
+      "p": 32
+     },
+     {
+      "t": "Each mission becomes the next one's starting point",
+      "l": "By turning a failure into concrete design changes, a first satellite becomes the foundation for a better second one.",
+      "k": "join",
+      "b": "Asking experts shortens the learning curve. Understanding bought parts limits surprises from outside. Longer and radiation testing catches what short ground tests miss. Written procedures and lessons make sure the knowledge outlives the students who earned it. Together they mean the next NCU spacecraft starts from where IDEASSat ended, not from zero."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Aerospace",
+ "sub": "Why CubeSats fail"
+}

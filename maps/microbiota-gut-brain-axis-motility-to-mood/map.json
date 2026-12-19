@@ -1,0 +1,358 @@
+{
+ "slug": "microbiota-gut-brain-axis-motility-to-mood",
+ "title": "The Microbiota-Gut-Brain Axis: From Motility to Mood",
+ "author": "Kara G. Margolis, John F. Cryan, Emeran A. Mayer",
+ "year": "2021",
+ "kind": "paper",
+ "themes": [
+  "Body and health",
+  "Mental health and therapy"
+ ],
+ "source": {
+  "label": "Review article in Gastroenterology, manuscript text without page numbers; quotes are cited by the section heading they appear under",
+  "url": "https://doi.org/10.1053/j.gastro.2020.10.066",
+  "license": "NIH author manuscript"
+ },
+ "tree": {
+  "t": "Gut, microbes and brain run one two-way loop",
+  "l": "Your brain, your gut's own nerves and the trillions of microbes in your gut constantly signal each other, which may help explain why gut troubles and mood troubles so often travel together.",
+  "b": "The authors call this loop the microbiota-gut-brain axis. *Microbiota* means the community of microbes living in the gut, mostly bacteria. The *axis* is the set of nerve, hormone, immune and chemical pathways that link that community to the gut's nervous system and to the brain.\n\nThe review follows the loop from how the gut moves (motility) to how we feel (mood). It pays special attention to serotonin, a messenger chemical that works in both the gut and the brain.\n\nThe honest bottom line runs through the whole paper. Most of the mechanisms come from mice, and nobody has yet shown that gut microbes actually cause human disease or that changing them reliably treats it.",
+  "q": "the microbiome (the trillions of microrganisms that reside in the gut) has emerged as an integral player in gut-brain communication",
+  "p": "Introduction",
+  "c": [
+   {
+    "t": "From Hippocrates to brain scans",
+    "l": "People have suspected for thousands of years that gut and brain are linked, but only recently could scientists test how.",
+    "k": "context",
+    "b": "Greek thinkers such as Hippocrates, Plato and Aristotle held that the brain and body are bound together, so a doctor should treat the whole person. In the 1840s William Beaumont showed by experiment that emotions change how fast food is digested. Darwin, Pavlov, William James, Claude Bernard and Walter Cannon all took up the idea.\n\nEarly 20th century studies linked gut changes to emotions but used crude tools and rarely asked how the gut affects the mind. Two recent tools changed this. Gene sequencing lets researchers count gut microbes, and brain imaging shows gut signals lighting up emotional brain regions.\n\nThe three authors span gastroenterology, neuroscience and microbiome research, and they wrote this as a broad review for gut specialists.",
+    "q": "It wasn’t until the 1840s, however, that William Beaumont experimentally showed that emotional status affected the rate of digestion",
+    "p": "Introduction"
+   },
+   {
+    "t": "Signals flow both ways along many channels",
+    "l": "The brain changes how the gut works, and the gut and its microbes send messages back up to the brain.",
+    "c": [
+     {
+      "t": "The brain steers the gut and its microbes",
+      "l": "Through stress chemicals and automatic nerves, the brain changes gut movement, secretion and immunity, and even how microbes behave.",
+      "b": "The *autonomic nervous system* is the part of the nervous system that runs things you don't consciously control, like heartbeat and digestion. Through it the brain speeds or slows gut movement, changes mucus and fluid secretion, and tunes gut immunity.\n\nThe brain can also act on microbes more directly. Stress chemicals released in the body can switch on bacterial genes linked to causing disease.",
+      "e": "Feeling your stomach churn before a big exam is the brain-to-gut direction at work."
+     },
+     {
+      "t": "The gut talks back to the brain",
+      "l": "Signals from the gut reach brain areas that handle emotion, and gut problems often show up alongside brain disorders.",
+      "b": "Brain scans show that stimulating the gut activates regions involved in regulating emotion. Gut symptoms accompany a growing list of brain disorders. In Parkinson's disease, gut trouble such as constipation may appear years before the movement symptoms.\n\nIrritable bowel syndrome (IBS), a gut disorder, frequently comes with anxiety and depression. That pattern hints that the gut can push on the mind, not only the other way round."
+     },
+     {
+      "t": "The gut has its own second brain",
+      "l": "The gut contains a large network of nerves that can run digestion by itself and is built much like the brain.",
+      "b": "The *enteric nervous system* (ENS) is a mesh of neurons and support cells called glia lining the gut wall. It can drive *peristalsis*, the wave-like squeezing that moves food along, largely without help from the brain or spinal cord, which together make up the *central nervous system* (CNS).\n\nThe ENS and CNS share structure, developmental patterns and chemistry. So a genetic flaw or an environmental hit might damage both at once. That would explain why some brain conditions come with gut problems even without a microbial cause. Serotonin is a key messenger in both.",
+      "q": "the ENS, often described as a “second brain,” shares many likenesses with the CNS",
+      "p": "Introduction"
+     },
+     {
+      "t": "A tangled web called the gut connectome",
+      "l": "Brain, gut nerves, immune cells and microbes form not a single line but a dense, interacting network.",
+      "k": "join",
+      "b": "Put the three pieces together. The brain sends commands down, the gut sends news up, and the gut has a nervous system of its own. Add the microbes, which signal through nerve, hormone and immune channels and are in turn shaped by gut secretion, movement and defenses. What you get is many parallel, overlapping routes rather than one cable.\n\nThis framing matters for the rest of the paper. A change anywhere in the web can ripple to the other parts, so a gut problem and a mood problem can be two faces of one disturbance.",
+      "q": "These parallel and interacting pathways are thus emerging to investigators as a complex communication matrix which also has been referred to as the gut connectome",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Microbes help wire both nervous systems early",
+    "l": "The gut microbiome grows up at the same time as the brain and the gut's nerves, and it seems to shape how both develop.",
+    "c": [
+     {
+      "t": "The microbiome assembles in stages",
+      "l": "A baby's gut microbes arrive mostly at birth, shift with feeding and weaning, and settle into an adult pattern shaped mainly by diet.",
+      "b": "Whether microbes colonize a baby in the womb is still unsettled. But the mother's diet and stress during pregnancy affect the baby's microbes. At birth the mix depends on delivery mode, breastfeeding, prematurity, genes, antibiotics and the mother's health.\n\nBreastfed babies tend to have *less* diverse microbes than formula-fed babies, with more Bifidobacteria. These differences don't seem to explain colic. Weaning onto solid food is the last big shift. After that, change is gradual through adolescence. In adults diet has the biggest lifelong influence, and antibiotics are a major disruptor at any age."
+     },
+     {
+      "t": "Germ-free mice show the brain needs microbes",
+      "l": "Mice raised with no microbes at all develop their brains differently, which shows microbes matter for normal brain growth.",
+      "b": "*Germ-free mice* are bred in sterile bubbles with no microbes. In them, basic brain processes look abnormal: brain growth, myelination (the fatty insulation around nerve fibers), the birth of new neurons and the activity of microglia, the brain's resident immune cells.\n\nThe authors stress a caveat. Germ-free mice also have broken immune systems, gut nerves and brain maturation. That makes it hard to carry the findings over to humans, who are never germ-free, and the mechanisms remain poorly understood."
+     },
+     {
+      "t": "Some windows close by weaning",
+      "l": "Giving germ-free mice microbes fixes more problems if done young, and some problems can't be fixed at all once weaning has passed.",
+      "b": "When researchers give germ-free mice a normal set of microbes, timing decides the outcome. Recolonizing soon after weaning restores more brain, immune and behavior functions than doing it later in life.\n\nSome functions are already locked by weaning, though. The brain's serotonin system in germ-free mice is not repaired even when microbes are added at that age. So there appear to be time-limited windows when microbes can shape particular brain systems.",
+      "q": "suggesting that the window for microbial influence on these functions is already closed",
+      "p": "Microbiota and CNS Development"
+     },
+     {
+      "t": "Gut nerves mature with microbes and sense them",
+      "l": "Without microbes the gut's nerves are fewer and sluggish, and adding microbes back, even in adults, restores much of their function.",
+      "b": "Germ-free mice have fewer gut neurons in the wrong proportions, slow gut movement and less excitable sensory neurons, the ones that start gut-to-brain signals. Giving adult germ-free mice normal microbes speeds transit, restores excitability and normalizes glia. Probiotics or single bacterial strains have similar effects. The ENS also keeps renewing neurons and glia and rewiring connections through adolescence, so it stays changeable.\n\nOne sensor is a protein called Ahr (aryl hydrocarbon receptor) inside gut neurons. Deleting it slows the colon much as removing microbes does. Restoring it in antibiotic-treated mice partly rescues gut movement.",
+      "q": "the ENS possesses an ability to monitor the luminal microbial environment and adjust neuronal activity and motility accordingly",
+      "p": "Enteric Nervous System Development"
+     },
+     {
+      "t": "Gut nerves may shape microbes in return",
+      "l": "Animals born missing gut nerves end up with abnormal gut microbes, so the influence probably runs both ways.",
+      "b": "In mice and zebrafish with *congenital aganglionosis*, a birth defect where part of the gut lacks nerve cells, the colon's microbial community is altered.\n\nIt is still unclear whether the nerves directly control which microbes thrive, or whether broken gut movement simply changes the environment the microbes live in."
+     },
+     {
+      "t": "Infant studies hint at the same link",
+      "l": "In babies, early antibiotics and the makeup of gut microbes have been linked to later thinking skills.",
+      "b": "Human studies are few, mostly in infants, and mostly snapshots at one point in time. Still, a few follow children to age two:\n\n- Antibiotic exposure in infancy was linked to worse cognitive development.\n- Microbe makeup at age one predicted cognitive scores at age two.\n- Microbial diversity was tied to connections between two brain areas in infancy, and those connections also predicted scores at two."
+     },
+     {
+      "t": "Early life wires the axis for life",
+      "l": "The first years are a sensitive period when microbes help set up how gut and brain will talk to each other from then on.",
+      "k": "join",
+      "b": "Each finding adds a piece. The microbiome changes fastest in infancy, and those changes overlap in time with brain and gut-nerve development. Germ-free mice show both nervous systems need microbes, and some needs have deadlines. Gut nerves can sense microbes and may shape them back. Infant studies point the same way in humans.\n\nTogether they suggest that early disruptions such as antibiotics, formula versus breast milk or maternal stress could tune the axis in lasting ways.",
+      "q": "these periods may correspond to sensitive periods in the development of the MGB axis that will be critical for establishing appropriate communication along the axis throughout the lifespan",
+      "p": "Microbiome-Gut-Brain Axis in early Life"
+     }
+    ]
+   },
+   {
+    "t": "Microbes message the body by relay",
+    "l": "Gut microbes reach the nervous system through three main routes: the vagus nerve, the immune system and the chemicals they produce.",
+    "c": [
+     {
+      "t": "The vagus nerve carries microbial news",
+      "l": "The vagus nerve, a direct cable from gut to brainstem, picks up microbial signals secondhand and passes them to emotional brain circuits.",
+      "b": "The *vagus nerve* runs from the gut to the brainstem and on to emotion networks. It doesn't touch microbes directly. Instead it senses bacterial products, and it hears from hormone-releasing cells in the gut lining that microbes stimulate. Its fibers carry receptors for serotonin and gut hormones. Some serotonin-making gut cells even reach out foot-like extensions that form synapse-like contacts with nerve fibers.\n\nWhen the vagus nerve is cut in mice, the mood-altering effects of feeding them Lactobacillus or Bifidobacterium bacteria disappear. So the nerve seems necessary for those effects to reach the brain."
+     },
+     {
+      "t": "The immune system relays microbial signals",
+      "l": "Immune sensors detect pieces of microbes and turn them into signals that reach gut nerves and the brain.",
+      "c": [
+       {
+        "t": "Bacterial fragments can reach the brain",
+        "l": "Bits of bacterial walls can get into the blood, reach the brain and be detected by its immune cells, which may change behavior.",
+        "b": "Bacteria shed molecules such as LPS (from the outer coat) and peptidoglycan (PGN, part of the cell wall). *Toll-like receptors* (TLRs) are immune sensors that recognize these fragments.\n\nTLRs on microglia have been studied in mouse models of Alzheimer's, Parkinson's, gut pain and depression. Germ-free and antibiotic-treated mice show fewer PGN detectors in a deep brain region called the striatum. Mice lacking one PGN-sensing protein became more sociable, so the brain's ability to sense bacterial fragments affects behavior."
+       },
+       {
+        "t": "A leaky gut lets inflammation spread",
+        "l": "Diet-driven microbe changes can thin the gut's protective layer, letting immune signals spill into the body and reach the brain.",
+        "b": "A poor diet can shift the microbiome so the gut's mucus layer weakens. Microbes then reach immune cells beneath it, which trigger inflammation and loosen the seals between lining cells. That makes the barrier leakier still.\n\nInflammatory signals entering the bloodstream this way are called *metabolic endotoxemia*. The resulting low-grade inflammation, including in the brain, has been implicated in some depression and in Alzheimer's and Parkinson's disease."
+       },
+       {
+        "t": "Gut nerves read microbes through immune sensors",
+        "l": "Gut neurons and glia carry the same microbe-detecting sensors as immune cells, and losing them disrupts gut movement.",
+        "b": "Enteric neurons and glia both carry TLR2 and TLR4. Mice lacking TLR4 have fewer of a key type of gut neuron and slower motility, much like germ-free mice. Mice lacking TLR2 have miswired gut nerves and poor gut movement.\n\nAntibiotics damage the ENS of normal mice, and a drug that activates TLR2 reverses the damage. So microbes, sensed through TLR2, help keep gut nerves in shape."
+       },
+       {
+        "t": "Macrophages broker deals between microbes and nerves",
+        "l": "Immune cells called macrophages in the gut muscle trade signals with gut nerves, and the microbiome keeps that exchange running.",
+        "b": "*Macrophages* are immune cells that clean up and repair tissue. Those in the gut muscle swap signaling molecules with nearby neurons, which affects gut movement. Antibiotics reduce both sides of that exchange, and germ-free mice have fewer macrophages.\n\nDuring Salmonella infection, nerve activity prompts macrophages to protect gut neurons. Gut neurons also release an immune signal, IL-18, that strengthens the gut barrier. Microbes may even switch on the body's alarm-response nerves through a circuit running via the brain."
+       },
+       {
+        "t": "Immunity is a two-way translator",
+        "l": "The gut immune system both keeps the peace with friendly microbes and turns microbial presence into messages nerves and brain can use.",
+        "k": "join",
+        "b": "Gut immunity has a balancing job: tolerate the friendly microbes while fighting invaders. The four findings show it doing a second job too. Fragments reaching the brain and inflammation leaking through the barrier carry microbial news to the brain. Immune sensors on gut nerves and macrophage partnerships carry it to the ENS.\n\nHow these immune messages work across a lifetime, especially when early infections or antibiotics disturb them, is still unknown. The authors see it as a promising target because the ENS is so changeable."
+       }
+      ]
+     },
+     {
+      "t": "Short chain fatty acids act locally, maybe centrally",
+      "l": "Fatty acids that gut bacteria make from fiber clearly affect the gut, but whether enough reach the brain is doubtful.",
+      "b": "*Short chain fatty acids* (SCFAs) such as butyrate, propionate and acetate are made when bacteria ferment fiber. They act through receptors on gut lining cells, hormone cells, immune cells and nerves to regulate motility, secretion and inflammation.\n\nIn mice, giving SCFAs repaired microglia in germ-free animals and reversed effects of chronic stress. In cell cultures they boosted an enzyme needed to make dopamine and noradrenaline. But SCFAs break down within minutes to hours, and experiments have used far more than microbes actually produce.",
+      "q": "studies investigating the effect of exogenous SCFA administration upon brain physiology and behavior have typically used concentrations that far exceed what is microbially derived",
+      "p": "Short Chain Fatty Acids"
+     },
+     {
+      "t": "Bacterial neurotransmitters probably stay in the gut",
+      "l": "Some bacteria make the same messenger chemicals as neurons, but these likely fall apart or get blocked before reaching the brain.",
+      "b": "In the lab, certain bacteria produce noradrenaline, dopamine and GABA, which are classic brain messengers. It's tempting to think they send these straight to the brain.\n\nThe authors doubt it. These molecules don't last long, and the *blood brain barrier*, the tight lining that screens what passes from blood into brain, keeps most of them out.",
+      "q": "The short half-lives of most neurotransmitters and their limited ability to cross the blood brain barrier, however, make this possibility unlikely.",
+      "p": "Microbial Metabolites"
+     },
+     {
+      "t": "Microbial messages work through host go-betweens",
+      "l": "Microbes rarely signal the brain directly; they act on gut nerves, immune cells and hormone cells, which pass the message on.",
+      "k": "join",
+      "b": "Each route depends on the body's own cells. The vagus nerve senses microbes through gut hormone cells and metabolites. The immune system turns bacterial fragments into inflammation and nerve signals. SCFAs act on gut receptors more convincingly than in the brain. Bacterial neurotransmitters probably can't make the trip at all.\n\nThe best-studied go-between is a chemical the gut makes in huge amounts under microbial influence: serotonin, built from the amino acid tryptophan."
+     }
+    ]
+   },
+   {
+    "t": "Serotonin links motility to mood",
+    "l": "Serotonin, made mostly in the gut and partly controlled by microbes, helps run both gut movement and mood.",
+    "c": [
+     {
+      "t": "Microbes tune the gut's serotonin factory",
+      "l": "Special gut lining cells make almost all the body's serotonin, and certain bacteria push them to make more.",
+      "b": "*Enterochromaffin cells* (ECCs) in the gut lining hold most of the body's serotonin. Spore-forming bacteria from the Clostridiales group produce SCFAs and bile acid byproducts that switch on Tph1, the enzyme that makes serotonin in these cells. Those bacteria work harder when the diet contains more tryptophan, the building block of serotonin.\n\nIn germ-free mice these bacteria raise serotonin and fix sluggish gut movement. Microbes also help the adult ENS mature by acting through one serotonin receptor, 5-HT4.",
+      "q": "ECCs contain more than 90% of the body’s serotonin (5-HT)",
+      "p": "Mechanisms of Microbiota to Gut-Brain Signaling"
+     },
+     {
+      "t": "Gut serotonin feeds microbes back",
+      "l": "Serotonin released into the gut can be taken up by some bacteria, which may explain why antidepressants and gut microbes affect each other.",
+      "b": "Nerve signals can make ECCs release serotonin into the gut's interior. One bacterium, Turicibacter sanguinis, has a pump for taking up serotonin, and that pump helps it settle in the gut and affect its host.\n\nThis may help explain two-way effects between psychiatric drugs and gut microbes. SSRIs are common antidepressants that block serotonin uptake."
+     },
+     {
+      "t": "Tryptophan is a shared and contested resource",
+      "l": "Microbes decide how much dietary tryptophan becomes serotonin and how much is turned into other, sometimes harmful, chemicals.",
+      "c": [
+       {
+        "t": "Microbes control tryptophan supply to the brain",
+        "l": "Germ-free mice have more tryptophan in their blood and more serotonin in a memory region of the brain.",
+        "b": "Male germ-free mice have notably higher blood tryptophan, along with more serotonin and its breakdown product in the hippocampus, a brain region for memory and mood. The cause is less tryptophan being diverted down the body's main alternative pathway.\n\nWhether this explains the social problems seen in these mice is not yet known."
+       },
+       {
+        "t": "Kynurenine can harm the brain",
+        "l": "Stress can shift tryptophan toward kynurenine, a chemical that enters the brain and promotes inflammation and depression-like behavior.",
+        "b": "Most tryptophan is normally broken down along the *kynurenine pathway*. In stressed mice, Lactobacillus bacteria declined. These bacteria normally make hydrogen peroxide that restrains the enzyme IDO1. With less restraint, IDO1 turned more tryptophan into kynurenine, and the mice showed depression-like behavior.\n\nUnlike serotonin, kynurenine can get into the brain.",
+        "q": "In contrast to serotonin, kynurenine can traverse the blood brain barrier and negatively impact brain health by inducing neuroinflammation and neurodegeneration",
+        "p": "Tryptophan Metabolism: Beyond Serotonin"
+       },
+       {
+        "t": "Indoles both help and harm",
+        "l": "Only gut microbes turn tryptophan into indoles, which keep the gut healthy but can dampen behavior once the body processes them.",
+        "b": "Indoles are found in the gut, blood and brain, and only microbes make them. They support gut and whole-body balance.\n\nAfter the body absorbs and modifies them, though, some indole products have shown depressant-like effects on behavior in animal studies."
+       },
+       {
+        "t": "Tryptamine nudges gut movement",
+        "l": "Gut bacteria can make tryptamine from tryptophan, and it speeds the gut by acting on a serotonin receptor.",
+        "b": "Some bacteria carry an enzyme that converts tryptophan to tryptamine. Bacterial tryptamine acts on the 5-HT4 receptor in the gut to affect motility and secretion.\n\nThis is one example of a broader pattern the authors flag: microbial products that mimic the body's own signals by fitting its receptors. Whether this tryptamine reaches the brain and affects behavior is unknown."
+       },
+       {
+        "t": "One amino acid, many fates",
+        "l": "What microbes do with tryptophan helps decide whether it becomes helpful serotonin, harmful kynurenine, or other active chemicals.",
+        "k": "join",
+        "b": "The four branches are competing uses of one dietary building block. Microbes affect how much tryptophan stays available for serotonin. Stress-altered microbes can tip it toward kynurenine, which reaches the brain. Microbes alone convert it to indoles, with mixed effects, and to tryptamine, which acts on gut receptors.\n\nSo the gut microbiome sits at a switch point between the body's mood chemistry and its gut chemistry."
+       }
+      ]
+     },
+     {
+      "t": "Serotonin shapes the IBS and mood overlap",
+      "l": "Serotonin controls gut movement, gut pain and mood and shapes how both nervous systems develop, so it may tie IBS to anxiety and depression.",
+      "b": "Serotonin helps build the ENS and CNS during development. Later it controls motility, secretion, *visceral hypersensitivity* (the gut feeling pain too easily) and mood. People with IBS, both adults and children, show altered serotonin signaling in the gut lining and in the blood.\n\nSerotonin acts on more than 15 receptor types, but IBS research focuses on 5-HT3 and 5-HT4 because both affect mood, motility and belly pain. That makes serotonin-based drugs a candidate treatment."
+     },
+     {
+      "t": "One chemical speaks for gut and mind",
+      "l": "Because microbes shape serotonin and serotonin shapes both gut and brain, it is the clearest thread from motility to mood.",
+      "k": "join",
+      "b": "Microbes regulate the gut's serotonin output. Serotonin in turn influences which microbes thrive. Microbes steer tryptophan between serotonin and its rivals. And serotonin governs both the gut symptoms and the mood symptoms that cluster in IBS.\n\nThat is why the review gives it pride of place. It is a concrete, testable mechanism by which one disturbance could show up in the bowel and in the mind together."
+     }
+    ]
+   },
+   {
+    "t": "Gut disorders have a mind, mood disorders a gut",
+    "l": "IBS and depression show how the axis can go wrong, with gut and mood problems feeding each other.",
+    "c": [
+     {
+      "t": "IBS is a brain gut disorder",
+      "l": "IBS is defined by gut symptoms alone, yet it is tightly bound up with anxiety and often starts after stress or trauma.",
+      "b": "IBS affects up to 4.8% of people worldwide. It is defined as recurring belly pain with changed bowel habits and no visible disease. That definition looks only at the gut.\n\nPeople with IBS have more than three times the risk of an anxiety disorder. Many cases follow psychological triggers such as trauma, abuse, neglect or stress. About half follow a gut trigger such as an infection.",
+      "q": "This gut-restricted definition overlooks the findings that up to 50% of individuals who meet diagnostic criteria for an anxiety disorder have IBS",
+      "p": "Disorders of brain-gut interactions: IBS"
+     },
+     {
+      "t": "Each can bring on the other",
+      "l": "Over one year, anxious people were more likely to develop IBS, and people with IBS were more likely to develop anxiety or depression.",
+      "b": "A population study followed people for a year. Those with more anxiety and depression at the start were more likely to develop IBS. Those with IBS at the start reported more anxiety and depression later.\n\nIn two thirds of the people who ended up with both, the gut problem came first.",
+      "q": "in 2/3 of these co-morbid cases, an IBS diagnosis preceded the mood disorder, implying that in some patients primary gut dysfunction might serve as a driver for mood disorders",
+      "p": "Disorders of brain-gut interactions: IBS"
+     },
+     {
+      "t": "The brain turns up gut pain",
+      "l": "In IBS, brain circuits for anxiety and pain amplify gut signals and change how the bowel moves.",
+      "b": "Brain scans link IBS belly pain to altered brain activity. Anxiety hubs such as the amygdala connect to systems that set how sensitive the colon is and how it moves. Pathways that boost pain are more active and pathways that dampen it are less active, in regions handling gut sensation and emotional arousal.\n\nThese circuits closely resemble a rodent stress circuit driven by *corticotropin releasing factor*, a key stress hormone."
+     },
+     {
+      "t": "IBS microbiome findings conflict",
+      "l": "Studies find altered gut microbes in some people with IBS but not others, so microbes have not been shown to cause it.",
+      "b": "Many snapshot studies report altered gut microbes in IBS, varying by subtype (diarrhea, constipation or mixed), age and sample type. Some find microbe-defined subgroups. In one study a group with abnormal microbes differed in brain region sizes from a group with normal microbes, yet both had the same symptoms. That undercuts the idea that the microbe changes cause IBS.\n\nOther studies found no difference from healthy people, though symptom severity tracked microbial imbalance. Another linked levels of Clostridiales bacteria to SCFAs and gut immune signals, but without a healthy comparison group."
+     },
+     {
+      "t": "Depressed people's microbes transfer mood to rodents",
+      "l": "Gut microbes from depressed people can make healthy rodents act depressed, hinting that microbes might help cause depression.",
+      "b": "People with major depression have gut microbes that differ from those of healthy people, though studies disagree on exactly how, for the same reasons as in IBS.\n\nThe striking finding comes from transfer experiments. Moving gut microbes from a depressed person into a healthy rodent produced depression-like behavior in the animal. This suggests a possible causal role and opens the idea of treating mental health through the microbiome."
+     },
+     {
+      "t": "The axis can fail in either direction",
+      "l": "A breakdown anywhere in the loop can surface as gut symptoms, mood symptoms or both, starting from either end.",
+      "k": "join",
+      "b": "IBS shows the brain side of a gut disorder: anxiety comorbidity, psychological triggers and brain circuits that amplify pain. The prospective study shows the traffic runs both ways, often gut first. Microbiome studies in IBS and depression hint at a microbial role but don't yet prove one, though rodent transfers come closest.\n\nThe result is a picture of disorders that don't belong to one organ. That is the case for treating them across specialties.",
+      "q": "A growing body of research has confirmed that disorders of brain gut interactions like IBS have a strong brain component and that many brain disorders have a GI facet to their manifestations or even their origins.",
+      "p": "Conclusions and Future Directions"
+     }
+    ]
+   },
+   {
+    "t": "Animal promise still awaits human proof",
+    "l": "Mouse studies make a strong case for the axis, but in people, microbe-based treatments for gut or mood disorders have mostly not panned out yet.",
+    "k": "join",
+    "b": "Everything above feeds this conclusion. The two-way web, the early wiring, the relay routes and serotonin come largely from germ-free and genetically altered mice. IBS and depression show the axis matters clinically, but the human microbiome evidence is mostly correlation.\n\nSo the question becomes practical: what happens when you try to change people's microbes, and why is the human evidence so murky?",
+    "q": "although animal studies have shown much promise, more progress is necessary before these findings can be translated for diagnostic and therapeutic benefit in patient populations",
+    "p": "Abstract",
+    "c": [
+     {
+      "t": "Probiotics barely move healthy minds",
+      "l": "In healthy people, probiotics sometimes shift brain activity, but trials disagree and there is no solid proof they change behavior.",
+      "b": "*Probiotics* are live bacteria taken to benefit health. Four weeks of a probiotic changed connectivity in an emotion-recognition brain network in healthy women. In another group of women, two types of microbial community were tied to differences in brain structure and emotional reactivity.\n\nBut a Lactobacillus strain given to healthy men helped stress behavior in one trial and did nothing in another. Small studies overall contradict each other.",
+      "q": "there is currently no solid evidence that probiotic ingestion in healthy individuals can modulate behavior",
+      "p": "The Microbiota-Gut-Brain axis in Healthy subjects"
+     },
+     {
+      "t": "Diet is the most promising lever",
+      "l": "Changing what people eat has the best evidence of any microbe-targeted approach, for IBS and for depression.",
+      "c": [
+       {
+        "t": "Low FODMAP eases IBS short term",
+        "l": "Cutting certain fermentable sugars reduces gas and IBS symptoms for a while, but may not suit long-term use.",
+        "b": "FODMAPs are a group of sugars and sugar alcohols that gut bacteria ferment readily, making gas and drawing in water. Cutting them reduces fermentation, which is thought to ease bloating, wind and pain.\n\nTrials in adults show improved IBS symptoms of every subtype, better quality of life and less anxiety. Its long-term value is questioned. The diet removes fibers that feed a diverse microbiome, and people struggle to stick with it."
+       },
+       {
+        "t": "Plant-rich diets may aid depression",
+        "l": "A mostly plant-based diet like the Mediterranean diet appears to help as an add-on treatment for depression.",
+        "b": "*Nutritional psychiatry* studies how diet affects mental health. Population studies and several trials suggest a largely plant-based diet, such as the traditional Mediterranean diet, helps alongside standard depression treatment.\n\nHow it works, and which parts of the diet matter most, remain open questions.",
+        "e": "Swapping processed snacks for beans, vegetables, olive oil and fish, alongside therapy or medication, is the kind of change these studies test."
+       },
+       {
+        "t": "Food helps, but how is unclear",
+        "l": "Diet changes do relieve gut and mood symptoms, yet it is not proven that they work by changing microbes.",
+        "k": "join",
+        "b": "Low FODMAP works for IBS in the short run and indirectly supports a microbial role. Plant-rich diets help depression as an add-on. In both cases the microbiome is a plausible go-between, but the mechanism is not pinned down, and the IBS diet may even harm microbial diversity over time."
+       }
+      ]
+     },
+     {
+      "t": "Probiotics lack proof in patients",
+      "l": "Probiotics have not shown meaningful benefit for psychiatric disorders, and IBS trials are too weak for guidelines to recommend them.",
+      "b": "Despite promising animal work, no clinically significant probiotic effect on psychiatric disorders has been shown. Some Bifidobacterium and Lactobacillus strains and the mix VSL#3 improved IBS symptoms. The studies were poor enough that the American Gastroenterological Association advises against probiotics for IBS outside research trials.\n\nPart of the problem is measurement. Some probiotics shift which microbes are present, while others barely or briefly change what the community actually does.",
+      "q": "measurement of probiotic intervention on gut microbial profiles must be accompanied by technologies assessing microbial function",
+      "p": "Supplementing the Gut Microbiome to improve MGB Axis"
+     },
+     {
+      "t": "Fecal transplants give mixed results",
+      "l": "Transferring stool microbes from a healthy donor changes the patient's microbiome but has not reliably helped IBS.",
+      "b": "*Fecal microbiota transplantation* (FMT) moves gut microbes from a donor's stool into a patient. A systematic review found no overall benefit for IBS.\n\nTwo recent controlled trials both changed patients' microbes. One saw symptoms drop after three months. In the other, the placebo group improved more. Quality trials in depression are under way."
+     },
+     {
+      "t": "Messy methods hide the signal",
+      "l": "Different lab methods, patient types and countless lifestyle factors make microbiome studies disagree and prevent proof of cause.",
+      "b": "Results vary because studies use different technologies, sample sources and patient subtypes. Microbes are also swayed by age, diet, antibiotics, geography, probiotics, medications, sleep and stress. Most human work is cross-sectional, a single snapshot, which can show links but not cause and effect.\n\nThe fix the authors call for: much larger studies that follow people over time and record their symptoms and diet.",
+      "q": "Results from these studies, however, have been inconsistent and without evidence establishing causality for the gut microbiome.",
+      "p": "The Microbiota-Gut-Brain (MGB) Axis"
+     },
+     {
+      "t": "Sex and race are blind spots",
+      "l": "Sex and race both seem to affect gut microbes and gut-brain disorders, but they have hardly been studied.",
+      "b": "Women are much more likely to have stress-related and functional gut disorders, and microbes may shape brain development differently by sex. Yet in animals the male brain appears more vulnerable to early microbial disruption.\n\nRace has been explored a little in cancer, but not at all in depth for gut-brain conditions.",
+      "q": "These sex-specific effects have given rise to justified calls for more intensive study of the “microgenderome”",
+      "p": "Conclusions and Future Directions"
+     },
+     {
+      "t": "Care stays practical while psychobiotics mature",
+      "l": "Until microbe-based therapies are proven, the best treatment for IBS and related disorders is tailored diet, behavioral therapy and a few drugs.",
+      "k": "join",
+      "b": "The siblings set the limits. Probiotics don't reliably change healthy behavior or treat patients. FMT is inconsistent. Diet helps without a confirmed mechanism. Messy methods and ignored factors like sex and race block proof of cause.\n\nResearchers are developing *psychobiotics*, live bacteria or other substances whose benefits to the brain work through gut microbes, but the field is in its infancy. Better treatment awaits two things: a way to sort patients into microbiome-based subtypes, and targeted microbial or drug approaches.",
+      "q": "the most effective treatments for IBS and other disorders of MGB interactions remain a combination of personalized diet approaches, behavioral therapies and a limited number of pharmacologic treatments aimed at improvement of bowel function",
+      "p": "Conclusions and Future Directions"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Gastroenterology",
+ "sub": "Gut"
+}

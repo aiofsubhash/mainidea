@@ -1,0 +1,290 @@
+{
+ "slug": "battery-technology-cubesats-review",
+ "title": "A Review of Battery Technology in CubeSats and Small Satellite Solutions",
+ "author": "Vaclav Knap, Lars Kjeldgaard Vestergaard and Daniel-Ioan Stroe",
+ "year": "2020",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering"
+ ],
+ "source": {
+  "label": "Energies 2020, 13, 4097 (MDPI, open access). Page numbers are the journal's printed 'N of 25' pages, which match the PDF page index.",
+  "url": "https://www.mdpi.com/1996-1073/13/16/4097",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "Cheap satellites run on proven off-the-shelf batteries",
+  "l": "A tiny satellite lives or dies by its battery, and that battery is usually an ordinary commercial lithium cell that must be tested for space, made safe, sized to the mission and bought from a young market.",
+  "b": "The review surveys what batteries CubeSats use, what they must survive, which rules they must pass, how hard each mission works them, and what is actually for sale.\n\nIts thread: CubeSats are cheap because they reuse *commercial off-the-shelf* (COTS) parts made for life on Earth. The battery is the part where that bargain is riskiest, because it is both essential and dangerous. So the whole craft of the CubeSat battery is turning a commodity cell into something trusted to fly.",
+  "q": "If the battery is not able to fulfill this requirement, it can lead to an interruption of the mission, or even to a loss of the spacecraft.",
+  "p": 2,
+  "c": [
+   {
+    "t": "NewSpace made satellites small and cheap",
+    "l": "A push to commercialize space produced CubeSats, satellites built from standard 10 cm cubes that even universities and small countries can now launch.",
+    "k": "context",
+    "b": "The *NewSpace* trend favors fast, cheap missions. A CubeSat is made of 10 x 10 x 10 cm units called **1U**, stacked into craft of typically 1U to 16U, so they weigh roughly 1 to 100 kg.\n\nTwo things cut cost: the fixed shape means launchers can standardize how they carry them, and parts built to fit the standard can be sold to everyone. On top of that, builders use ordinary terrestrial components once they pass space tests. Over 1200 CubeSats and nano-satellites had flown by 2020, with around 300 launches expected that year, many by students.",
+    "e": "A university team can buy a ready-made power board and battery that bolt straight into a 3U frame instead of designing one from scratch."
+   },
+   {
+    "t": "The battery carries the satellite through the dark",
+    "l": "Solar panels power a satellite in sunlight, and the rechargeable battery has to take over whenever the panels fall short, above all during eclipse.",
+    "b": "Nearly every CubeSat pairs solar panels (generation) with *secondary*, meaning rechargeable, batteries (storage). An **electrical power system (EPS)** routes energy between panels, battery and the rest of the craft.\n\nEach time the satellite passes into Earth's shadow, the panels go dark and the battery alone keeps everything running. A battery that fails here can end the mission. A handful of oddball satellites ran on throwaway batteries or none at all, but they are marginal cases."
+   },
+   {
+    "t": "Commercial lithium cells won the chemistry race",
+    "l": "Almost all CubeSats now use rechargeable lithium cells made for consumer products, because they store two to three times more than older types.",
+    "c": [
+     {
+      "t": "Single-use batteries only for one-off jobs",
+      "l": "Non-rechargeable batteries pack more energy or power but run out, so they only suit short tasks like the launch itself.",
+      "b": "*Primary* batteries are used once. Some deliver huge bursts of power, others hold lots of energy, but rarely both:\n\n- Silver-zinc gives big power but loses about 60% of its capacity per year.\n- Lithium-sulfur-dioxide works from -40 to 70 °C with good power.\n- Lithium-carbon-monofluoride holds the most energy but delivers very little power.\n\nMost CubeSats orbit for years and need far more total energy over their life than any single-use battery can give, so these play a minor role."
+     },
+     {
+      "t": "Lithium beats nickel two to three times over",
+      "l": "Lithium-based cells store two to three times more energy and power per kilo than nickel-cadmium or nickel-metal-hydride, so they took over.",
+      "b": "A 2010 survey of nano-satellites found 66% lithium-ion, 16% nickel-cadmium, 12% lithium-polymer and a few others. Since then nickel has nearly vanished, with one nickel-metal-hydride exception on the Horyu-4 satellite.\n\nOn a craft where every gram and every cubic centimeter counts, the denser chemistry wins almost by default."
+     },
+     {
+      "t": "The 18650 cylinder and the pouch cell",
+      "l": "Two cell shapes dominate: the finger-sized 18650 cylinder from laptops and power tools, and the flat lithium-polymer pouch.",
+      "b": "The **18650** is 18 mm wide and 65 mm tall. It fits CubeSats well and tolerates space reasonably. Its anode is carbon, and its character comes from the cathode: NCA gives the most energy, LFP (iron phosphate) gives the most power and best safety, NMC balances both. The best cells now hold about 3.5 Ah, around 252 Wh per kilo.\n\n**Pouch cells** are slim, flexible in shape and light, but their soft casing can bulge in vacuum. Potting them in resin solves this. Quality varies: in one test, one maker's pouch cells lost much capacity in vacuum while another's were fine.",
+      "e": "The same 18650 cells that power an electric screwdriver can, after testing, power a satellite."
+     },
+     {
+      "t": "Cold is lithium's weak spot",
+      "l": "Below freezing, lithium cells lose usable capacity and degrade fast when charged, and some satellites get very cold.",
+      "b": "A satellite's surface can swing about 100 °C either way. Small craft with little heat-storing mass, and deep-space probes, can leave their batteries below zero. Datasheets typically allow charging only down to 0 °C and discharging to -20 °C.\n\nSpecial cells and electrolytes push this lower: some cycle at -40 °C, and one improved electrolyte kept 71% of capacity at -40 °C. The other route is to pair the battery with something that handles cold better.",
+      "c": [
+       {
+        "t": "Supercapacitors absorb the cold current spikes",
+        "l": "In the cold a lithium cell's internal resistance shoots up, so a supercapacitor alongside it supplies the big bursts of current instead.",
+        "b": "High internal resistance means the voltage sags sharply under load, hitting the cutoff voltage early even when energy remains. Supercapacitors have low resistance and love high currents. In a hybrid, they shoulder the peaks, so the voltage drop stays small and the system keeps working at low temperature."
+       },
+       {
+        "t": "Lithium-ion capacitors trade energy for toughness",
+        "l": "A half-battery, half-capacitor device stores far less energy but works over a wider temperature range, gives more power and lasts much longer.",
+        "b": "One electrode works like a capacitor, the other like a lithium-ion battery. A flight test cell held only about 12 Wh per kilo. The testers concluded it can compete when the mission only ever uses about 10% or less of the battery's capacity, so endurance matters more than storage."
+       },
+       {
+        "t": "Cold missions call for hybrid storage",
+        "l": "When temperatures drop, no single device does everything, so designers combine a lithium cell for energy with a capacitor-like device for power.",
+        "k": "join",
+        "b": "The supercapacitor hybrid keeps a normal battery and adds a power buffer. The lithium-ion capacitor merges both ideas in one device at the cost of energy. Either way, the lesson is to split the jobs of storing energy and delivering current when the cold makes one cell bad at the second."
+       }
+      ]
+     },
+     {
+      "t": "Next: lithium-sulfur, solid-state, structural batteries",
+      "l": "Future batteries could be much lighter or safer, and might even be built into the satellite's frame, but none is ready yet.",
+      "b": "- **Lithium-sulfur** could in theory hold six times more energy per kilo, which in space means cheaper launches. In practice it degrades fast, self-discharges when full and limits power.\n- **Solid-state** cells promise more energy, longer life and better safety, and could be combined with lithium-sulfur.\n- **Structural energy storage** would turn part of the satellite's body, its \"dead weight\", into the battery."
+     },
+     {
+      "t": "Space batteries are adapted, not invented",
+      "l": "Today's CubeSat battery is a consumer lithium cell chosen for density and price and coaxed into space, with new chemistries still waiting in the lab.",
+      "k": "join",
+      "b": "Single-use cells handle niche moments. Lithium's density beat nickel. The 18650 and the pouch are what the consumer market mass-produces. Cold exposes their limits and invites hybrids, and the future chemistries are promising but unproven. Together this means the starting point is not a space-grade design but a commodity cell, which is why everything after this is about proving it can cope."
+     }
+    ]
+   },
+   {
+    "t": "Off-the-shelf cells must prove they survive space",
+    "l": "Because commercial cells were never designed for space, each type has to be tested against radiation, vacuum, temperature swings and launch shaking.",
+    "b": "The paper separates the **cell** (one electrochemical unit) from the **pack** (several cells wired together on a circuit board with safety and control electronics, in a frame). Cells are tested for chemistry, life, safety and build. Packs add electronics that must also survive space.",
+    "c": [
+     {
+      "t": "Radiation barely dents the cells but hits electronics",
+      "l": "Space radiation that would ruin circuits causes almost no capacity loss in lithium cells at the doses a low-orbit CubeSat receives.",
+      "b": "Energetic particles damage spacecraft in several ways: slow cumulative *total ionizing dose*, atoms knocked out of place, single-event glitches in chips, and electrical discharges inside insulators. CubeSats are too small for much shielding.\n\nLab studies show lithium cells only change noticeably after 1 to 3 Mrad, with cathode grains growing and electrolyte decomposing at higher doses. A CubeSat battery in low orbit sees about 10 to 30 krad, roughly a hundred times less, which works out to at most about 0.1% capacity loss. So radiation tests matter far more for the pack's electronics than for the cells.",
+      "e": "It is like worrying whether sunlight will fade a brick wall versus a photograph: same exposure, very different damage."
+     },
+     {
+      "t": "Vacuum tests for outgassing and leaks",
+      "l": "In vacuum a cell can release vapors that foul nearby instruments, or leak and swell, so cells are baked in vacuum and checked for leaks.",
+      "b": "**Outgassing**: anything not certified as low-outgassing is baked in a vacuum chamber, typically 24 hours, so stray vapors come off on the ground and not near a camera lens in orbit. The standard bakeout heat must be lowered for batteries so it does not harm them.\n\n**Leaks**: cells sit in vacuum and are then checked by eye, weighed, and measured. NASA's pass mark is under 0.1% change in weight and open-circuit voltage and under 5% in capacity. Cells should also be charged and discharged in vacuum, where differences between makers show up quickly."
+     },
+     {
+      "t": "Hot and cold cycles in vacuum",
+      "l": "Equipment is cycled eight times between its hottest and coldest limits, with at least one cycle in vacuum.",
+      "b": "The qualification limits sit 5 °C beyond what the hardware is expected to see, toward the harsher side, to leave a margin. Cycles can be split between ambient and vacuum chambers, but space conditions must be represented at least once."
+     },
+     {
+      "t": "Launch shaking can short or crack batteries",
+      "l": "Rockets shake hard, which can cause internal short circuits in cells or break packs, so batteries are vibrated on every axis and rechecked.",
+      "b": "The launch provider usually sets the vibration profile. NASA specifies a minute of random vibration per axis, across frequencies from 20 to 2000 Hz. Afterwards the same pass marks apply: under 0.1% change in voltage and mass, under 5% in capacity."
+     },
+     {
+      "t": "Space-worthiness is shown by test, not datasheet",
+      "l": "A commercial cell earns its place in orbit only by passing radiation, vacuum, thermal and vibration checks, because similar-looking cells can behave very differently.",
+      "k": "join",
+      "b": "Radiation turns out to be a small worry for cells but a real one for electronics. Vacuum and launch vibration are where weak seals and fragile builds reveal themselves. Thermal cycling checks the margins. Since two makers' pouch cells failed and passed the same vacuum test, no shortcut replaces testing the actual product."
+     }
+    ]
+   },
+   {
+    "t": "Batteries are dangerous goods, so safety gates every step",
+    "l": "Lithium batteries can catch fire or explode, so rules govern how they are shipped, launched and finally switched off in orbit.",
+    "b": "The UN classes lithium-ion batteries as dangerous goods of class 9. Safety rules apply from the factory floor to the end of the satellite's life.",
+    "c": [
+     {
+      "t": "Thermal runaway is the core hazard",
+      "l": "If a damaged or abused cell heats up faster than it can cool, it passes a point where it keeps heating itself until it vents, bursts or burns.",
+      "b": "A battery holds a lot of energy. Released quickly through abuse or damage, it becomes heat. Each cell has an onset point where self-heating starts and a higher threshold where runaway takes over. Both depend on how full the cell is: a fuller cell is more dangerous.",
+      "q": "Thermal runaway is a heat-generating exothermic reaction, which propels itself and often ends in cell’s venting, rupture, explosion, or fire",
+      "p": 9,
+      "e": "A phone battery that swells and catches fire after being crushed is a small-scale thermal runaway."
+     },
+     {
+      "t": "Shipping standards overlap but don't agree",
+      "l": "Several standards cover handling and transport of lithium batteries, testing similar things in different ways at different levels.",
+      "b": "UL 1642, UN 38.3, IEC 62133, IEC 62281 and others all test roughly the same families:\n\n- **Electrical**: external short circuit, abnormal charge, forced discharge.\n- **Mechanical**: crush, impact, shock, vibration.\n- **Environmental**: heating, temperature cycling, low pressure.\n- **Special**: fire projectile, drop, internal short circuit.\n\nBut they ask for different sample counts, test values and limits, and some apply to cells, others to packs or whole spacecraft."
+     },
+     {
+      "t": "Crewed launches raise the bar",
+      "l": "Each launch and deployment provider sets its own battery rules, and they get stricter when people are involved, such as release from the space station.",
+      "b": "Following agency guidelines like NASA's JSC 66548 and JSC 20793 or ESA's Li-ion battery testing handbook is the safe default, since they anticipate what providers will ask for. A satellite riding a crewed rocket or deployed from the International Space Station must meet the tougher crewed-vehicle requirements."
+     },
+     {
+      "t": "Dead satellites must have defused batteries",
+      "l": "At mission end a satellite that will not quickly burn up must be passivated, so its battery cannot explode and create space debris.",
+      "b": "A retired satellite may drift for up to 25 years before re-entering. Over that time the battery must not suffer a catastrophic event. The recommended steps from ESA, Airbus, Saft and others:\n\n- Discharge as far as possible, even down to 0 V, since an empty cell is far less prone to runaway.\n- Disconnect it from the solar arrays so it can never recharge.\n- Keep it below safety temperatures, for example by spinning the satellite to spread out sunlight.\n\nA passivated battery must never be cycled again."
+     },
+     {
+      "t": "Unharmonized rules make a heavy test burden",
+      "l": "Because every provider and standard asks for slightly different proof of safety, battery makers end up repeating many similar tests.",
+      "k": "join",
+      "b": "Thermal runaway is why the rules exist. The overlapping shipping standards, the provider-specific launch rules and the crewed-mission extras each add their own checklist, and passivation extends safety duties to the end of life. Added up, the battery has to satisfy several masters at once, and the paper names the lack of one unified standard as a real cost.",
+      "q": "Unfortunately, the standards are not unified, which causes a significant test burden on battery manufactures since every launch/deployment provider can have different requirements.",
+      "p": 21
+     }
+    ]
+   },
+   {
+    "t": "The mission sets how hard the battery works",
+    "l": "Where a satellite orbits, how long it must live and what it powers decide how often the battery cycles, how deeply it drains and how hot or cold it gets.",
+    "c": [
+     {
+      "t": "The orbit decides the rhythm of charging",
+      "l": "Low-orbit satellites charge and drain every 90 minutes, thousands of times a year, while geostationary ones see only a few dozen deep eclipses per season.",
+      "b": "Nearly all CubeSats so far flew in **low Earth orbit (LEO)**; the MarCO pair that flew past Mars is a rare exception. A generic LEO orbit lasts 90 minutes: 60 charging in sunlight, 30 draining in shadow, about 5500 cycles a year.\n\nIn **geostationary orbit (GEO)**, the battery mostly rests and only works during 45 eclipses per season, lasting 21 to 72 minutes. The longest eclipse sets the deepest drain, often designed at 60 to 80%."
+     },
+     {
+      "t": "Shallow drains buy thousands of cycles",
+      "l": "To survive tens of thousands of orbits, a low-orbit battery is only drained 10 to 40% each time.",
+      "b": "*Depth of discharge* (DOD) is how much of the stored energy one cycle uses. Shallow cycles wear a lithium cell far less than deep ones. A regular 3 to 5 year LEO mission means about 16,500 to 27,500 partial cycles, so lifetime limits the allowed DOD, and DOD in turn sets how much current flows. The result is that the average current asked of each cell is quite low."
+     },
+     {
+      "t": "CubeSats trade lifetime for speed and cost",
+      "l": "CubeSat missions accept shorter lives and less redundancy than big satellites in exchange for being cheap and quick to build.",
+      "b": "Because CubeSats are an agile platform with short development cycles, speed and cost come before very high reliability and long life. ESA expects in-orbit demonstration missions to cost under a million euros, reach flight within two years and operate under a year. Regular LEO missions run under five years, GEO about five to seven. So CubeSat batteries can be specified for shorter service than those of classic satellites, which last up to 15 to 18 years."
+     },
+     {
+      "t": "Average power is small, peaks are not",
+      "l": "A small CubeSat runs on a few watts, but a payload or thruster can briefly demand far more, and the battery must deliver those bursts.",
+      "b": "Body-mounted panels give roughly 2 W per 1U side, and not all sides face the Sun at once. Some craft even run a deficit: YUsend-1 used 2.2 to 2.8 W while generating at most 2 W, so it spent orbits in a 1.3 W safe mode to recharge. Most aim for a surplus, like DICE at about 1.4 W used versus 1.7 W generated.\n\nDeployable panels let larger CubeSats use up to 100 W. A CubeSat thruster may want 30 W for a short time, so peak power, not average, can drive battery choice."
+     },
+     {
+      "t": "Little thermal mass means wild temperature swings",
+      "l": "Big satellites keep their batteries at a steady temperature, but small CubeSats heat and cool quickly, so their batteries swing noticeably.",
+      "b": "Heat speeds chemical reactions exponentially, so hot batteries age fast. Charging too hard in the cold causes *lithium plating*, metal depositing inside the cell, which also wrecks it. Surfaces can exceed +100 °C or fall below -100 °C.\n\nTemperature comes from a balance of sunlight in, heat radiated out, payload heat and battery heaters. The chosen cell's safe range becomes a constraint on the whole spacecraft design.",
+      "q": "the temperature of batteries in CubeSats is fluctuating noticeably due to the reduced thermal mass of the spacecraft.",
+      "p": 15,
+      "e": "A cup of tea cools in minutes while a bathtub stays warm for hours; a CubeSat is the teacup."
+     },
+     {
+      "t": "Battery life must be tested or modeled",
+      "l": "How long a cell lasts depends on many conditions, so engineers run real-time or sped-up aging tests, or build detailed models, to size the battery.",
+      "b": "Tests split into *calendar* aging (just sitting) and *cycling* aging (being used), run in real time or accelerated. Studies of commercial cells showed life depends on drain depth, maximum charge voltage, temperature, current and the charge level during storage, and differs between cells. Extrapolating short tests can mislead. Physics-based models, such as one simulating LEO cycling at different depths, offer a complement."
+     },
+     {
+      "t": "A battery is sized by its duty, not just its capacity",
+      "l": "The right battery is the one whose cycle count, drain depth, peak power and temperature range match the mission, which often means carrying more capacity than one orbit needs.",
+      "k": "join",
+      "b": "The orbit fixes the rhythm, lifetime targets cap the drain depth, the CubeSat ethos keeps lifetimes modest, payload peaks set the power needed, the small thermal mass sets the temperature risk, and life testing checks the numbers. Put together, a battery is oversized on energy so that each orbit only sips from it, and chosen for power and temperature tolerance as much as for storage."
+     }
+    ]
+   },
+   {
+    "t": "The market is young, pricey and uneven",
+    "l": "A survey found about 18 makers selling some 25 CubeSat battery products that differ widely in design, energy density, features and published information.",
+    "b": "The authors searched three online supplier databases, counted only products on sale, and hid brand names to stay neutral. Public information was often incomplete. Most products use 1.5 Ah lithium-polymer pouch cells or 2.6 to 3.15 Ah 18650 cells.",
+    "c": [
+     {
+      "t": "Battery inside the power board, or a separate pack",
+      "l": "Cells are sold either built into the electrical power system board or as a standalone battery pack that plugs into it.",
+      "b": "The **EPS** takes energy from the panels, feeds the loads through converters at several voltages, and exchanges energy with the battery. Some EPS boards carry their own cells and need no separate pack. A **battery pack (BP)** holds cells plus circuitry to handle them safely."
+     },
+     {
+      "t": "Where the battery's brains sit",
+      "l": "Some packs are bare and leave safety and monitoring to the power board, while others carry their own full battery management.",
+      "b": "Common built-in protections are cutoffs for over-current (which also covers short circuits), over-voltage and under-voltage, plus sometimes over- or under-temperature. Many products include heaters to keep cells above 0 °C.\n\nCell balancing, which evens out charge between cells, is still uncommon. The authors suggest that is acceptable for CubeSats because they use few cells, can match cells before building, and fly fairly short missions."
+     },
+     {
+      "t": "Idle drain can kill a battery before launch",
+      "l": "The electronics themselves sip power, and over months of shipping and waiting that drain could leave the battery too empty to start the satellite.",
+      "b": "Right after release, a CubeSat must *detumble*, stop spinning, and deploy antennas or panels, often before the panels deliver power. A battery drained during transport and waiting might fail here or be damaged by over-discharge.\n\nSo a **kill switch** keeps the circuits off until deployment. In flight, self-consumption still eats into the power budget: power boards draw about 15 to 160 mW, packs roughly 15 to 74 mW when active and mere microwatts when idle."
+     },
+     {
+      "t": "Energy density varies more than threefold",
+      "l": "Separate packs generally store more per kilo than power boards with built-in cells, but the spread is huge and the best performer is simply the most minimal.",
+      "b": "Power boards ranged from 41 to 157 Wh/kg, battery packs from 94 to 333 Wh/kg. The top pack used ordinary 1.5 Ah pouch cells and reached its figure by stripping the mechanics and electronics down, with only over-current protection and no heaters. Density, in other words, is often bought by giving up features."
+     },
+     {
+      "t": "Space batteries cost a thousand times more per watt-hour",
+      "l": "CubeSat batteries cost roughly 65 to 400 euros per watt-hour, about a thousand times the price of an electric-car battery pack.",
+      "b": "Power boards cost 2335 to 7500 euros and packs 3000 to 40,000 euros. Small production volumes, testing and certification drive the price. The authors expect prices to fall as the CubeSat market grows, as happened in cars.",
+      "q": "That is approximately by three orders more than a considered automotive price for a pack with 187 Euro/kWh",
+      "p": 21
+     },
+     {
+      "t": "Buyers face hard comparisons and falling prices ahead",
+      "l": "With products differing in form, features, density and documentation, choosing a CubeSat battery means weighing trade-offs that the market does not yet make easy.",
+      "k": "join",
+      "b": "Board or pack, simple or smart, lean or feature-rich, frugal or power-hungry: each product sits at a different point, and incomplete public data makes comparison harder. The steep price reflects a small, test-heavy market, which the authors expect to mature as volumes grow."
+     }
+    ]
+   },
+   {
+    "t": "One acceptance chain turns a cell into a flight battery",
+    "l": "A CubeSat battery is made trustworthy through a staged process: mission needs set the requirements, candidate cells are screened, and survivors pass ever stricter tests up to the actual flight units.",
+    "k": "join",
+    "b": "This is where the paper's threads meet. Lithium cells are chosen because they are dense and cheap. Space tests show whether they survive. Safety rules decide whether they may fly. The mission decides what they must deliver. The market decides what can be bought. The acceptance process, built from NASA, ESA and industry practice, is how all of these demands are checked in order.",
+    "c": [
+     {
+      "t": "Mission needs flow down to the cells",
+      "l": "Requirements start at the top, from the launcher, the spacecraft and the mission, and become specific demands on the pack and then on each cell.",
+      "b": "Launch and deployment providers, market demands, spacecraft design and mission design together fix the pack's size, weight, energy, power, lifetime, safety and monitoring. Those pack targets then dictate what each cell inside must do."
+     },
+     {
+      "t": "Screen on paper, then test a shortlist",
+      "l": "Engineers first rank available cells against the criteria from datasheets, then put a few top candidates through early tests in space-critical areas.",
+      "b": "The early engineering tests target vacuum and vibration first, then performance, lifetime and safety, while the pack design is also tried and adjusted. Engineering-test units are unclassified and need no formal quality assurance, so this phase is fast and cheap."
+     },
+     {
+      "t": "Qualification units are abused and never flown",
+      "l": "Cells and packs identical to the flight hardware are pushed beyond flight conditions, even short-circuited and overcharged, to certify the design.",
+      "b": "Qualification is the most thorough stage and must be fully documented. Because the test units are stressed past normal limits, they are destroyed or retired. ESA's handbook lists tests such as capacity, resistance, vibration, thermal vacuum, leak, radiation, cycling, overcharge, short circuit and protective devices."
+     },
+     {
+      "t": "Every new batch gets sampled",
+      "l": "Because factories vary from batch to batch, a sample from each new lot of cells is tested, and destroyed, before the lot is trusted.",
+      "b": "The **lot acceptance test (LAT)** is lighter than qualification but still destructive, usually done only at cell level, and fully documented. It catches a good design built badly this time."
+     },
+     {
+      "t": "Every flight battery is checked without harm",
+      "l": "The actual batteries that will fly all pass a gentle, non-destructive check to catch any manufacturing defect, and then may not be modified.",
+      "b": "The **flight acceptance test (FAT)** covers every flight cell and pack without exception. It confirms safety and the absence of detectable defects while leaving the hardware unharmed, again with full documentation."
+     },
+     {
+      "t": "Confidence grows stage by stage, cheapest cuts first",
+      "l": "Each stage trusts the battery a bit more at a higher cost per unit, so weak candidates are dropped early and only proven hardware reaches orbit.",
+      "k": "join",
+      "b": "Requirements define what success means. Paper screening and engineering tests eliminate poor cells cheaply. Qualification proves the design, lot testing proves the batch, and flight acceptance proves each individual unit. This ladder is the practical answer to the paper's central tension: a cheap commodity cell can be trusted with a mission, but only after it has climbed every rung."
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Energies",
+ "sub": "Subsystems"
+}

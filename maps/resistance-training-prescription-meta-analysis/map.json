@@ -1,0 +1,268 @@
+{
+ "slug": "resistance-training-prescription-meta-analysis",
+ "title": "Resistance Training Prescription for Muscle Strength and Hypertrophy in Healthy Adults: A Systematic Review and Bayesian Network Meta-Analysis",
+ "author": "Brad S Currier, Jonathan C Mcleod, Stuart M Phillips, et al.",
+ "year": "2023",
+ "kind": "paper",
+ "themes": [
+  "Body and health",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "British Journal of Sports Medicine article text. The text has no page numbers, so locations name the paper's sections (Abstract, Introduction, Discussion, and so on).",
+  "url": "https://doi.org/10.1136/bjsports-2023-106807",
+  "license": "CC BY-NC"
+ },
+ "tree": {
+  "t": "Any lifting plan beats none, so just start",
+  "l": "Every common weight-training plan made healthy adults stronger and more muscular than doing nothing, so sticking with some plan matters more than finding the perfect one.",
+  "b": "The authors pooled about 190 randomised trials to compare twelve ways of lifting weights. Each way differs in three things: how heavy, how many sets, and how many days a week.\n\nHeavier loads edged ahead for strength, and more sets edged ahead for muscle size. But the bigger finding is that all twelve plans worked, and most could not be told apart. Their practical message is that people should pick a plan they will actually keep doing.",
+  "q": "we propose that, for most adults, regularly engaging in any RTx is more important than training to optimise strength and hypertrophy outcomes.",
+  "p": "Discussion",
+  "e": "Someone who only has time to lift once a week, with light dumbbells, still gets real gains compared with staying on the couch.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Earlier reviews looked at load, sets or frequency one at a time, which left the best overall plan an open argument.",
+    "k": "context",
+    "b": "Resistance training (lifting against a weight) is known to build strength and muscle, improve physical performance and lower the risk of chronic disease. Guideline writers lean on meta-analyses, studies that pool many trials.\n\nBut those earlier meta-analyses each asked about one variable, such as heavy versus light. Real programmes always combine several variables at once, so the authors set out to compare whole combinations. The team comes from McMaster University's exercise and statistics groups, and the review was registered in advance with PROSPERO, a public register of planned reviews."
+   },
+   {
+    "t": "Compare plans as whole combinations",
+    "l": "Because no one lifts with only a load or only a set count, the study compared complete plans against each other in one statistical network.",
+    "c": [
+     {
+      "t": "Training variables never come alone",
+      "l": "Every lifting plan sets a load, a number of sets and a weekly frequency together, so studying one at a time misses how they combine.",
+      "b": "The three most studied variables are:\n\n- **Load**: how heavy each lift is, measured as a percentage of your one-repetition maximum (1RM), the most you can lift once.\n- **Sets**: how many rounds of an exercise you do.\n- **Frequency**: how many sessions a week.\n\nAnalysing only one of these is like judging a recipe by its salt alone.",
+      "q": "individual RT variables are neither mutually exclusive nor prescribed independently; rather, several variables are collectively inherent to any RTx.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Twelve plans in a three-letter code",
+      "l": "Each plan got a code for heavy or light load, single or multiple sets, and one, two or three-plus days a week.",
+      "b": "The code is XY#:\n\n- **X**: H for higher load (80% of 1RM or more), L for lower load (under 80%).\n- **Y**: M for multiple sets per exercise, S for a single set.\n- **#**: 1, 2, or 3 (meaning three or more) sessions per week.\n\nSo HM2 means heavy, multiple sets, twice a week. Along with a no-exercise control group (CTRL), that makes 13 conditions. Splitting load and sets into finer categories left too few studies in each, so the categories had to stay coarse.",
+      "e": "Three sets of 10 squats with a weight you could lift about 25 times counts as LM, and doing that three times a week is LM3."
+     },
+     {
+      "t": "Network meta-analysis fills in untested matchups",
+      "l": "A network meta-analysis links trials through shared comparison groups, so it can estimate how two plans compare even if no trial ever pitted them directly.",
+      "q": "NMA leverages direct and indirect evidence to produce enhanced effect estimates between all treatments, even when some comparisons have never been tested in randomised trials.",
+      "p": "Introduction",
+      "c": [
+       {
+        "t": "Indirect evidence through a shared rival",
+        "l": "If plan A beats doing nothing by a lot and plan B beats doing nothing by a little, you can infer A beats B.",
+        "b": "An ordinary meta-analysis can only compare two treatments that trials tested head to head. A network uses every link at once. The no-exercise group sits at the centre of the network, joined to almost every plan, so it acts as a common yardstick.",
+        "e": "If Ana outruns Ben and Ben outruns Cal, you have a good guess about Ana versus Cal without a race between them."
+       },
+       {
+        "t": "Effects measured in standard deviations",
+        "l": "Because studies measured strength and muscle with different tools, results were turned into a common unit called the standardised mean difference.",
+        "b": "A standardised mean difference (SMD) expresses a gain in units of how spread out people's results are, rather than in kilograms or centimetres. That lets a leg press study and a handgrip study be pooled. Roughly, 0.2 is small, 0.5 moderate and 0.8 large."
+       },
+       {
+        "t": "Bayesian ranges and rankings",
+        "l": "The model gives each effect a 95% credible interval, a range the true value lies in with 95% probability, and ranks plans by how often they come out near the top.",
+        "b": "The analysis was Bayesian, meaning it reports probabilities for where the true effect lies. When an interval includes zero, the plan might help, do nothing or even hurt.\n\nRankings used a score called SUCRA (surface under the cumulative ranking curve). The authors also gave each plan's chance of landing in the top three, because the single winner is not necessarily best for everyone."
+       },
+       {
+        "t": "Every plan placed on one scoreboard",
+        "l": "Direct and indirect links, a common unit and probability ranges together let all twelve plans be compared and ranked in a single analysis.",
+        "k": "join",
+        "b": "Indirect evidence supplies matchups no trial ran, the SMD lets differently measured studies be pooled, and the Bayesian output turns all of it into effect ranges and rankings."
+       }
+      ]
+     },
+     {
+      "t": "The largest pool of training trials yet",
+      "l": "From nearly 17,000 records, 192 articles qualified, giving 178 strength studies with 5,097 people and 119 muscle-size studies with 3,364 people.",
+      "b": "Only randomised trials of healthy adults, lasting at least six weeks, with supervised training, were included. Athletes, military personnel and people with chronic illness were left out. About 45% of strength participants and 47% of muscle-size participants were women.\n\nThe biggest groups were no-exercise controls and lighter multi-set plans (LM3, LM2). Some plans, like heavy single set once a week, had only a handful of people. An earlier network analysis of load alone had about 23 studies per outcome."
+     },
+     {
+      "t": "A map ranking whole programmes",
+      "l": "Treating plans as combinations, coding them simply and linking every trial produced the first ranking of complete lifting programmes from hundreds of trials.",
+      "k": "join",
+      "b": "The insight that variables come bundled set the question, the code made plans comparable, the network method allowed comparisons that were never run, and the large evidence pool gave the map enough data to rank on."
+     }
+    ]
+   },
+   {
+    "t": "Every plan beats doing nothing",
+    "l": "All twelve combinations of load, sets and frequency increased strength and muscle size compared with not exercising.",
+    "c": [
+     {
+      "t": "Strength gains were moderate to large",
+      "l": "Compared with no exercise, plans improved strength by 0.75 to 1.60 standard deviations, with heavy, multi-set, three-times-weekly training (HM3) highest.",
+      "b": "HM3 scored 1.60, with a credible interval of 1.38 to 1.82. Any plan with at least two sets or two sessions a week had a 95% probability of raising strength. Using the low end of each range, plans produced at least a moderate strength gain."
+     },
+     {
+      "t": "Muscle size gains were smaller",
+      "l": "Muscle growth effects ranged from 0.10 to 0.66 standard deviations, with heavy, multi-set, twice-weekly training (HM2) highest.",
+      "b": "HM2 scored 0.66, with a range of 0.47 to 0.85. Training with at least two sets and two sessions a week reliably produced growth. Size gains are measured with tools like MRI and ultrasound, and they come more slowly than strength gains, which also benefit from the nervous system learning the lift."
+     },
+     {
+      "t": "Uncertain plans were data-poor, not useless",
+      "l": "A few plans had ranges crossing zero, but those plans had fewer than 60 participants, and the trials testing them still showed gains.",
+      "b": "For strength, the uncertain plans were single set once a week (HS1 and LS1). For size, they were HM1, HS2 and HS3. The authors argue the wide ranges come from thin data, not from the plans failing. Inside each trial that tested them, strength rose every time and size rose in most cases."
+     },
+     {
+      "t": "Older adults moved better too, on thin evidence",
+      "l": "In trials of healthy people over 55, several plans improved mobility and walking speed, though few studies measured this.",
+      "b": "Only 25 studies looked at mobility, 15 at walking speed and 11 at balance or flexibility, with an average age of 68. Lighter multi-set plans (LM2, LM3) and heavy multi-set three times a week (HM3) improved mobility and gait speed. Only HM3 improved balance. No plan beat another on these measures."
+     },
+     {
+      "t": "Prescribers can trust any plan to work",
+      "l": "With every plan showing real gains in strength and muscle, the choice of plan is not a gamble on whether training helps.",
+      "k": "join",
+      "b": "Large strength effects, smaller but real size effects, uncertainty explained by sparse data, and early signs of better movement in older adults all point the same way: the question is how much a plan helps, not whether it does.",
+      "q": "Those prescribing RT can be confident that all RTxs increased strength and hypertrophy compared with no exercise.",
+      "p": "Discussion"
+     }
+    ]
+   },
+   {
+    "t": "Heavy wins strength, sets win size",
+    "l": "The top-ranked strength plans used heavier loads, while the top-ranked muscle-size plans used multiple sets.",
+    "c": [
+     {
+      "t": "Heavier loads lead for strength",
+      "l": "Plans lifting 80% or more of your max were more likely to rank in the top three for strength than any lighter plan.",
+      "c": [
+       {
+        "t": "Heavy multi-set plans beat light ones",
+        "l": "Nine of the ten clear differences between plans were heavy multi-set plans (HM2 or HM3) beating a lighter plan on strength.",
+        "b": "HM3 had an 85.5% chance of ranking in the top three for strength, HM2 83.5% and HM1 60.5%. This matches earlier meta-analyses finding that heavy training builds the most strength."
+       },
+       {
+        "t": "Lighter loads still build strength",
+        "l": "Lighter-load plans clearly increased strength compared with not training, even if they gained a bit less than heavy plans.",
+        "b": "The authors call this a critical point for coaches and clinicians. Someone who dislikes or cannot handle heavy weights is not shut out of strength gains."
+       },
+       {
+        "t": "Heavy adds an edge, not an entry ticket",
+        "l": "Heavy lifting gives the most strength, but light lifting already captures most of the benefit over doing nothing.",
+        "k": "join",
+        "b": "The heavy plans' lead and the light plans' solid gains together mean load tunes how much strength you build, not whether you build any."
+       }
+      ]
+     },
+     {
+      "t": "More sets lead for muscle size",
+      "l": "Plans with multiple sets per exercise were most likely to rank in the top three for growth, while load mattered little.",
+      "b": "HM2 had an 86.9% chance of a top-three finish for size, followed by light multi-set plans LM1 (48.7%) and LM2 (48.3%). Light and heavy plans grew muscle comparably, agreeing with earlier work.",
+      "c": [
+       {
+        "t": "Volume drives growth",
+        "l": "Sets and weekly sessions are the main parts of training volume, the total work done, which earlier research ties to muscle growth.",
+        "b": "Volume is roughly load times reps times sets times sessions. Since the size winners all had multiple sets or multiple sessions, the result fits the idea that doing more total work is what grows muscle. The authors tried to model volume load directly, but it needed rough estimates and made the model fit worse."
+       },
+       {
+        "t": "Lifting to failure didn't explain growth",
+        "l": "Whether people lifted until they could not do another rep did not change the results, so failure is not why light loads grew muscle.",
+        "b": "Some researchers argue that light loads only grow muscle when you push to momentary failure. Adding failure to the model neither improved its fit nor shifted the estimates. Untrained people seem to grow well without it, though it may matter more for trained lifters.",
+        "q": "suggesting that lifting to fatigue does not suitably explain the observed hypertrophic response.",
+        "p": "Discussion"
+       },
+       {
+        "t": "Do more sets, not necessarily heavier",
+        "l": "For bigger muscles, adding sets matters more than adding weight, and you don't have to grind to failure.",
+        "k": "join",
+        "b": "Volume explains the multi-set lead, and the failure finding removes a supposed requirement, leaving extra sets as the main lever for growth."
+       }
+      ]
+     },
+     {
+      "t": "Most plans can't be told apart",
+      "l": "For 91% of plan-versus-plan comparisons, the data could not show that one plan beat the other.",
+      "b": "Only 9 of 66 strength comparisons and 1 of 45 size comparisons showed a clear winner. The single clear size result was HM2 beating light single-set training three times a week.\n\nBut \"no clear difference\" is not the same as \"equal\". Many of these ranges were wide, so real differences could still exist.",
+      "q": "The 95% CrI contained zero for a striking 91% (101/111) of all between-RTx comparisons",
+      "p": "Discussion"
+     },
+     {
+      "t": "Small edges at the top, a wide plateau below",
+      "l": "Heavy and multi-set plans hold a modest lead, while most plans sit on a broad plateau of similar results.",
+      "k": "join",
+      "b": "The load advantage for strength and the sets advantage for size mark the peak, and the 91% of indistinguishable comparisons show how flat the ground is below it. Load and sets tilt the results, but they don't decide whether training works."
+     }
+    ]
+   },
+   {
+    "t": "How far to trust the answers",
+    "l": "The rankings held up under several stress tests, but the trials themselves had flaws and the study left some questions open.",
+    "c": [
+     {
+      "t": "Most trials had some risk of bias",
+      "l": "Almost every included trial raised some concerns about bias, mainly from poorly reported randomisation and unregistered analysis plans.",
+      "b": "Among strength studies, 22% were high risk, 67% moderate and 1% low. Among size studies, 18% were high and 82% moderate. People in exercise trials always know which group they're in, which can't be avoided. But researchers rarely reported how they randomised or what analysis they planned in advance. The authors urge preregistering analysis plans."
+     },
+     {
+      "t": "Threshold analysis shows robust winners",
+      "l": "A test of how much the evidence would have to shift to change the top pick found the recommendations extremely stable.",
+      "b": "Threshold analysis asks how wrong the data could be, for any reason, before the recommended plan changes, and which plan would take over. This was its first use for training plans.\n\n- **Strength**: 65 comparisons could unseat HM3, but the new winner was HM2 in 60 cases and HM1 in 5. Heavy, multi-set training stays on top either way.\n- **Size**: HM2 was sensitive to only two comparisons, both from one study. Most other comparisons would need to shift by more than four standard deviations to dethrone it.",
+      "q": "The optimised recommendations of higher load, multiple-set programmes for strength and HM2 for hypertrophy were extremely robust.",
+      "p": "Discussion"
+     },
+     {
+      "t": "Extra checks changed little",
+      "l": "Dropping outlier and single-study groups, and adjusting for factors like age or sex, left the main conclusions intact.",
+      "b": "Removing plans backed by only one study improved model fit the most. Strength effects shrank slightly (0.77 to 1.49), with HM2 now on top, and HM2 and HM3 stayed most likely to finish top three.\n\nMeta-regression tested whether age, training history, share of women, study length, lifting to failure, volume, measurement tool, body region or publication year changed the effects. None did clearly."
+     },
+     {
+      "t": "What the study can't tell you",
+      "l": "The results don't cover athletes or sick people, use coarse categories and say nothing directly about long-term health.",
+      "b": "- Athletes, military personnel and people with chronic disease were excluded.\n- Load, sets and frequency were split into broad bins, and programmes that varied load over time couldn't be coded.\n- Rest periods, tempo and time under tension were too rarely reported to test.\n- Physical function findings rest on few studies.\n- The study measured muscle, not health outcomes like disease or death.",
+      "q": "The effects on health outcomes of various RTx remain largely unknown.",
+      "p": "Conclusion"
+     },
+     {
+      "t": "Robust rankings, uncertain equivalence",
+      "l": "We can trust which plans rank highest, but we can't yet claim the other plans are exactly as good.",
+      "k": "join",
+      "b": "Flawed trials and the study's limits urge caution, while threshold and sensitivity checks show the top picks are stable. Together they support the ranking but not a claim that all plans are equal.",
+      "q": "The available evidence does not permit definitive, statistically valid conclusions about the equivalency of each RTx",
+      "p": "Discussion"
+     }
+    ]
+   },
+   {
+    "t": "Consistency beats the perfect plan",
+    "l": "Since every plan works and the best ones win by modest margins, getting people to lift regularly matters more than fine-tuning their programme.",
+    "b": "The comparison shows all plans work, the rankings show the top plans' lead is modest, and the trust checks show the rankings are solid but not decisive. Put together, the case for perfecting a programme is weaker than the case for simply starting and continuing.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Top-ranked isn't best for everyone",
+      "l": "People who dislike heavy weights or can only train once a week can still pick a plan that suits them and benefit.",
+      "b": "The authors reported top-three chances instead of one winner on purpose. Given how few people do any resistance training at all, steering them away from a plan they would enjoy is a bad trade.",
+      "q": "practitioners should not avoid prescribing, nor should individuals be discouraged from completing non-top-ranked RTx.",
+      "p": "Discussion",
+      "e": "A busy parent who can manage one light session a week is better served by that than by a three-day heavy plan they quit after a fortnight."
+     },
+     {
+      "t": "Less than the guidelines still helps",
+      "l": "Current advice says to train at least twice a week, and that holds, but the data show gains even below that level.",
+      "b": "The findings support existing guidelines and don't undercut advice about rest periods or lifting speed. They add that people who can't meet the guidelines shouldn't give up, which fits the World Health Organization's line that some activity is better than none. Some data even suggest 30 to 60 minutes a week may give most of the health benefit.",
+      "q": "our results support RT at less than recommended often-cited levels for enhancing strength and hypertrophy.",
+      "p": "Discussion"
+     },
+     {
+      "t": "Complexity keeps people from starting",
+      "l": "Most adults don't meet strength-training guidelines, and detailed prescriptions may be part of what puts them off.",
+      "b": "Minimal-dose approaches, keeping training short and simple, have been proposed to lower the barrier. If many plans work about equally, simple ones lose little and may gain a lot in uptake."
+     },
+     {
+      "t": "Research should chase minimal doses and adherence",
+      "l": "Instead of hunting for the one optimal plan, future studies should find the least training that still works and how to keep people doing it.",
+      "k": "join",
+      "b": "Personal fit, the value of below-guideline doses and the cost of complexity all point the field away from optimisation and toward the smallest effective dose and the habits that make training stick.",
+      "q": "future work could determine minimal ‘doses’ of resistance exercise and practices to promote engagement and adherence",
+      "p": "How this study might affect research, practice or policy"
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "British Journal of Sports Medicine",
+ "sub": "Exercise and muscle"
+}

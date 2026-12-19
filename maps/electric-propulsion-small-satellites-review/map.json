@@ -1,0 +1,367 @@
+{
+ "slug": "electric-propulsion-small-satellites-review",
+ "title": "Electric Propulsion Methods for Small Satellites: A Review",
+ "author": "Dillon O'Reilly, Georg Herdrich and Darren F. Kavanagh",
+ "year": "2021",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering"
+ ],
+ "source": {
+  "label": "Aerospace 2021, 8, 22 (MDPI). Page numbers are the printed 'N of 30' page numbers, which match the PDF pages.",
+  "url": "https://www.mdpi.com/2226-4310/8/1/22",
+  "license": "CC BY 4.0"
+ },
+ "tree": {
+  "t": "Electric thrust can free small satellites from orbit",
+  "l": "Small satellites are stuck where the rocket drops them, and fuel-efficient electric thrusters are the most promising way to let them steer, last longer and travel into the solar system, though none does everything yet.",
+  "b": "The paper surveys every major family of electric thruster that could fit on a small satellite (under 500 kg, down to shoebox-sized CubeSats). For each, it explains how it works, what recent research has done, and what still holds it back.\n\nIts argument is that propulsion turns a smallsat from a passive object into a vehicle. The best choice depends on the mission, and progress now hinges on a handful of shared problems: lifetime, power, propellants, modelling and manufacturing.",
+  "q": "Propulsion systems on smallsats provide orbital manoeuvring, station keeping, collision avoidance and safer de-orbit strategies. In return, this enables longer duration, higher functionality missions beyond Earth orbit.",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The review responds to a sudden boom in small satellites and a wave of planned missions beyond Earth.",
+    "k": "context",
+    "b": "By October 2020 there were over 2500 active satellites, about 1000 of them smallsats added in just two years. More than 1700 smallsats had launched since 2012, with 1000 a year projected by 2025. Thirteen CubeSats were planned to ride on NASA's Artemis 1 mission.\n\nThe authors work in Ireland (Institute of Technology Carlow) and at the Institute of Space Systems in Stuttgart, a major electric propulsion lab whose own thrusters appear throughout. The work was funded by the Irish Research Council and advised by people from the Breakthrough Initiatives, the project aiming at laser-driven interstellar probes."
+   },
+   {
+    "t": "Smallsats need propulsion, and electric fits",
+    "l": "Without thrusters small satellites can only point themselves, and electric thrusters suit them because they need far less fuel than chemical rockets.",
+    "c": [
+     {
+      "t": "Most smallsats are stuck in place",
+      "l": "Typical small satellites can turn to aim their instruments but cannot change orbit, dodge debris or leave Earth.",
+      "b": "Traditional smallsats live in low Earth orbit (LEO) and use reaction wheels (spinning flywheels) and magnetorquers (coils that push against Earth's magnetic field) to control which way they face. That keeps instruments pointed, but it cannot move the satellite anywhere. In most cases they cannot even avoid a collision.",
+      "q": "They cannot manoeuvre, transfer orbits or design safe de-orbit strategies nor can they go interplanetary.",
+      "p": 1,
+      "e": "A CubeSat that sees a piece of debris heading its way can only wait and hope."
+     },
+     {
+      "t": "Chemical rockets burn too much fuel",
+      "l": "Big chemical rockets give huge thrust but use propellant wastefully, while electric thrusters squeeze far more motion out of each kilogram.",
+      "b": "Rockets like Falcon Heavy or NASA's SLS have very high thrust, short burns, high mass and poor fuel efficiency. Electric propulsion (EP) trades thrust for efficiency, so a satellite needs less propellant and smaller tanks. For a craft where every gram and cubic centimetre counts, that trade is the right one.",
+      "q": "Electric propulsion (EP) has higher fuel efficiency so less fuel and propellant storage is required, hence EP is more suitable for smallsats",
+      "p": 1
+     },
+     {
+      "t": "A thruster must fit a tiny budget",
+      "l": "Any smallsat thruster has to live within very little power, space, mass and money, without disturbing the electronics.",
+      "b": "The authors list what a designer must weigh: onboard power, volume, size and weight, electromagnetic interference, cost, and the mission's goals. Interplanetary craft also need extra radiation tolerance and long-distance radio. Smaller electronics made smallsats possible, but thrusters face their own scaling problems: worn-out exit chambers, getting more thrust from less fuel and power, and materials that survive space.",
+      "e": "A 1U CubeSat is a 10 cm cube weighing about 1.33 kg, roughly a carton of milk."
+     },
+     {
+      "t": "Efficient thrust in a tiny box",
+      "l": "Stuck satellites, wasteful chemistry and tight budgets together point to small, low-power electric thrusters as the ticket to mobility.",
+      "k": "join",
+      "b": "Being stuck explains why propulsion matters. The fuel waste of chemical rockets explains why it should be electric. The tight budget sets the real engineering challenge: make electric thrust work at tiny power and size. The rest of the paper asks which designs can meet that challenge."
+     }
+    ]
+   },
+   {
+    "t": "How to judge any thruster",
+    "l": "A few physics quantities, mainly thrust, fuel efficiency and total change in speed, let you compare very different thrusters on one scale.",
+    "c": [
+     {
+      "t": "Thrust is thrown-out momentum",
+      "l": "A thruster pushes the craft by throwing mass out the back fast, and thrust measures that push in newtons.",
+      "b": "Thrust depends on how much mass leaves per second (the mass flow rate) times how fast it leaves (exhaust velocity), plus a pressure term that is close to zero in space. Electric thrusters produce tiny thrusts, often millinewtons or micronewtons, about the weight of a feather or less."
+     },
+     {
+      "t": "Specific impulse measures fuel economy",
+      "l": "Specific impulse, in seconds, says how fast the exhaust leaves, and higher means less fuel for the same job.",
+      "b": "Specific impulse (Isp) is the exhaust velocity divided by Earth's gravity (9.81 m/s²). It works like miles per gallon for a rocket. Chemical rockets sit in the low hundreds of seconds. Ion thrusters reach thousands.",
+      "q": "In general, the higher the specific impulse the less fuel that is required",
+      "p": 3
+     },
+     {
+      "t": "The rocket equation gives delta v",
+      "l": "The total speed change a craft can make depends on its exhaust speed and how much of its starting mass is fuel.",
+      "b": "Tsiolkovsky's rocket equation says delta v (the total change in velocity available) equals exhaust speed times the logarithm of starting mass over final mass. Delta v is the currency of spaceflight: every manoeuvre, from dodging debris to leaving Earth, costs some of it."
+     },
+     {
+      "t": "Power caps electric thrust",
+      "l": "For an electric thruster, the power available sets a ceiling, so at fixed power you can have high efficiency or high thrust, not both.",
+      "b": "For electric thrusters, thrust is roughly twice the efficiency times input power, divided by exhaust speed. At fixed power, faster exhaust (better fuel economy) means less thrust. From thrust you get fuel flow, and from fuel flow you get how long the thruster can fire. This is why low-power smallsats tend to get gentle, long burns.",
+      "e": "A thruster with a 50 W budget can either nudge gently for months on little fuel, or push harder and drain its tank sooner."
+     },
+     {
+      "t": "Lifetime and delta v decide capability",
+      "l": "What a thruster can actually achieve comes down to how long it keeps working and how much speed change it can deliver.",
+      "k": "join",
+      "b": "Thrust, specific impulse and the power cap combine through the rocket equation into delta v. Burn time is limited by how long the hardware survives. Together these two numbers decide whether a thruster can keep station, avoid collisions, raise an orbit or go interplanetary. They are the yardstick for every family that follows.",
+      "q": "how long it can last and how much thrust it can produce, i.e., its lifetime and delta v.",
+      "p": 22
+     }
+    ]
+   },
+   {
+    "t": "Three physics for pushing with electricity",
+    "l": "Electric thrusters convert electrical energy into exhaust speed in one of three ways: electric fields, heat, or combined electric and magnetic forces.",
+    "q": "Space EP is defined as any system that accelerates a propellant through the conversion of electric potential energy into kinetic energy.",
+    "p": 2,
+    "c": [
+     {
+      "t": "Electrostatic: fling ions with voltage",
+      "l": "Electrostatic thrusters turn propellant into charged particles and accelerate them with an electric field, giving very efficient but gentle thrust.",
+      "b": "Power first ionises the propellant into a plasma (a gas of charged particles). Electrodes then apply an electric field that pulls the ions out at high speed.",
+      "c": [
+       {
+        "t": "Electrospray: tiny precise cones of ions",
+        "l": "Electrospray thrusters pull ions or droplets off sharp tips with a voltage, giving extremely fine, precise thrust from very little power.",
+        "b": "Charged liquid sits on a sharp tip and a voltage draws it into a cone (a Taylor cone) that sheds ions or droplets. Many cones in an array make one thruster, so the design scales easily. Variants include colloid, liquid-metal (FEEP) and ionic liquid (ILIS) types. Some need a neutraliser, which emits electrons so the craft does not build up charge.\n\nNanoFEEP gave the first electric thruster on a 1U CubeSat: 8 micronewtons from a 6 g system. Electrospray was chosen for LISA Pathfinder because it barely disturbs the spacecraft. The main weakness is lifetime: propellant hits the grids and high voltages degrade parts.",
+        "q": "Electrospray thrusters suffer shortened operating lifetimes due to impingement of ionised propellant onto the extractor and accelerator grids.",
+        "p": 6
+       },
+       {
+        "t": "Gridded ion: the efficiency champion",
+        "l": "Gridded ion thrusters ionise a gas and shoot it through charged grids, reaching the highest efficiency and very high specific impulse.",
+        "b": "First proposed by Tsiolkovsky in 1911 and built from the 1960s, a gridded ion thruster bombards propellant with electrons, then accelerates the ions through a screen grid and an accelerator grid. The voltage between the grids sets the exhaust speed.\n\nRecent work improves the power processing unit (PPU), the electronics that feed the thruster. A wider-range PPU on NASA's DART asteroid mission lets one thruster switch between raising its orbit and holding station. Other ideas: drive the grids with radio-frequency voltage so no neutraliser is needed, and stage thrusters, dropping spent layers as fuel runs out, so a smallsat can escape Earth.",
+        "q": "Staging increases the delta velocities by reducing mass as each stage is completed",
+        "p": 8
+       },
+       {
+        "t": "Hall thruster: proven, but wears out mysteriously",
+        "l": "Hall thrusters use crossed electric and magnetic fields to accelerate plasma, giving more thrust per watt than ion engines and a real interplanetary track record.",
+        "b": "A magnetic field traps electrons in a ring-shaped channel. They ionise the propellant, and the electric field accelerates the ions out, with no grid needed. Efficiency is a bit lower than ion thrusters, but thrust per watt is higher and the power supply simpler.\n\nESA's SMART-1, a 367 kg smallsat, used one to reach the Moon. Whether Hall thrusters work well much below that size is still open. The thrusters switch between operating modes, and why plasma fluctuates at those switches, and how each mode erodes the walls, is poorly understood. Full 3D simulations can take months.",
+        "q": "It should be noted that the hall thruster is already a proven method of enabling smallsat based interplanetary missions.",
+        "p": 9
+       },
+       {
+        "t": "Precision and economy, limited by erosion",
+        "l": "Electrostatic thrusters offer the best fuel economy and finest control, but charged particles slowly eat away the parts that accelerate them.",
+        "k": "join",
+        "b": "Electrospray brings precision at tiny scale, gridded ion brings top efficiency, and Hall brings more thrust and flight heritage. They share the same Achilles heel: grids, channels and emitters wear down under ion bombardment. That makes lifetime the thing to fix."
+       }
+      ]
+     },
+     {
+      "t": "Electrothermal: heat gas, blow it out",
+      "l": "Electrothermal thrusters use electricity to heat propellant and let it expand through a nozzle, like a kettle-powered rocket.",
+      "b": "These work much like a chemical rocket nozzle, but the heat comes from electricity instead of combustion. They are simpler and more forceful than ion thrusters, at the cost of fuel economy.",
+      "c": [
+       {
+        "t": "Arcjet: an electric arc as heater",
+        "l": "Arcjets heat propellant with a sustained electric spark, reaching two to three times the fuel economy of chemical rockets.",
+        "b": "Current arcs between two electrodes inside a narrow tube, heating the gas to very high temperatures before it exits a nozzle. Low-power arcjets of 100 W to 1 kW suit smallsats. Downsides are heat loss, low efficiency and complex power electronics.\n\nArcjets can share propellants in multi-mode systems, possibly even using leftover rocket fuel or resources found in space, which is why ESA's CleanSpace initiative highlights them for station keeping and de-orbiting. 3D-printed tungsten nozzles with cooling channels could preheat the propellant and raise efficiency.",
+        "q": "The main life limiting factor for arcjets is ablation of the electrodes and the nozzle throat, in particular occurring at start up.",
+        "p": 11
+       },
+       {
+        "t": "Resistojet: a heated coil, simplest of all",
+        "l": "Resistojets warm pressurised propellant with a hot coil and vent it through a nozzle, making them simple, tiny and green-fuel friendly.",
+        "b": "A resistojet is essentially a cold gas thruster with a heater. Flight-proven since the 1960s, it can be made just millimetres across. Many groups now use water, a safe green propellant that will be easy to find as humans spread into the solar system. Water sloshing in tanks can upset the satellite's stability.\n\nThe ceiling on performance is temperature. Metal 3D printing, which merges heat exchanger and nozzle into one piece and reaches around 3000 K, is pushing that ceiling up.",
+        "q": "The specific impulse of resistojets is limited by the melting temperature of the propellant used and by the maximum permissible temperature of the ohmic heater",
+        "p": 13,
+        "e": "Tokyo's AQUARIUS water resistojet made 4 mN of thrust on just 20 W in ground tests."
+       },
+       {
+        "t": "Simple workhorses capped by heat",
+        "l": "Electrothermal thrusters are rugged and simple, but how hot the materials can get limits how efficient they can be.",
+        "k": "join",
+        "b": "The arcjet pushes temperature up with an arc and pays in electrode wear. The resistojet keeps things simple and pays in a lower ceiling. Both improve mainly through better materials and manufacturing, which is why they top the station-keeping lists."
+       }
+      ]
+     },
+     {
+      "t": "Electromagnetic: magnetic forces on plasma",
+      "l": "Electromagnetic thrusters push plasma using electric and magnetic fields together, which gives strong thrust but usually costs more power.",
+      "b": "The plasma is accelerated by the Lorentz force, the push a magnetic field exerts on moving charges.",
+      "q": "For this reason, these systems can often require higher power levels.",
+      "p": 13,
+      "c": [
+       {
+        "t": "Pulsed plasma: small zaps from solid fuel",
+        "l": "Pulsed plasma thrusters store energy in a capacitor, then discharge it in a microsecond zap that turns a sliver of solid plastic into plasma and fires it out.",
+        "b": "Solar cells charge a capacitor, which dumps its energy every so often, ablating a solid propellant such as Teflon (PTFE). The heritage goes back to the Soviet Zond 2 probe in 1964. PPTs suit station keeping and making up for atmospheric drag.\n\nProblems include carbon deposits from the plastic, which can kill the thruster, and the strain on capacitors at high temperature. Better switching circuits and propellant choices have pushed efficiency above 30% in Stuttgart's ADD SIMPLEX.",
+        "q": "PPTs can be easily scaled up or down in size which is highly advantageous",
+        "p": 15
+       },
+       {
+        "t": "Magnetoplasmadynamic: most powerful, hardest to shrink",
+        "l": "MPD thrusters are the strongest electric thrusters, but they normally need tens to hundreds of kilowatts, far beyond a smallsat.",
+        "b": "Self-field MPDs make their own magnetic field from huge currents, needing around 100 kW. Applied-field MPDs add an external magnet and might run on as little as 10 kW, so they are the smallsat candidate. They can handle a denser plasma than other types.\n\nShrinking ideas include a compact plasma source from IIT Delhi giving about 50 mN at 600 W, solid propellant ignited by a laser so no feed system is needed, and a two-stage design pairing a micro arc thruster with an MPD that could in theory let a smallsat escape Earth.",
+        "q": "Since MPD thrusters require high power to operate, typically hundreds of kilowatts, scaling them down for smaller satellites proves to be extremely challenging.",
+        "p": 17
+       },
+       {
+        "t": "Strong push, paid for in power",
+        "l": "Electromagnetic thrusters show that more thrust is available, but only if a small satellite can supply far more electricity.",
+        "k": "join",
+        "b": "PPTs prove the approach works at tiny scale and power by working in pulses. MPDs show the high-thrust prize and how far smallsat power still falls short. The gap between them is a power problem, which links to the paper's interest in new power sources."
+       }
+      ]
+     },
+     {
+      "t": "Every physics makes a different trade",
+      "l": "Each way of using electricity buys a different balance of thrust, fuel economy, power need and lifespan, so no family wins outright.",
+      "k": "join",
+      "b": "Electrostatic designs give efficiency and precision but erode. Electrothermal designs give simplicity and force but hit temperature limits. Electromagnetic designs give strength but demand power. Seeing the three side by side shows the problems are partly shared (erosion, power, propellant) and the choice is always a compromise."
+     }
+    ]
+   },
+   {
+    "t": "Removing the fuel or the power limit",
+    "l": "Several alternative approaches attack the two hard limits directly, either carrying no propellant at all or bringing a much bigger power source.",
+    "c": [
+     {
+      "t": "Light sails ride sunlight or lasers",
+      "l": "A light sail is pushed by the pressure of photons hitting a huge mirror, so it needs no fuel at all.",
+      "b": "Sunlight exerts a tiny pressure. A large, light, highly reflective sail turns that into steady acceleration, stronger closer to the Sun. JAXA's IKAROS first proved it in 2010, followed by the Planetary Society's LightSail 2, which ran into power limits and atmospheric drag.\n\nLaser-driven sails could in models reach up to 26% of light speed, the goal of Breakthrough Starshot, but high-power lasers are still too expensive. The authors suggest a smallsat demo: a simple array of laser diodes pushing a small sail. Ultralight materials such as aerogel films or aerographite are being studied.",
+      "q": "No laser driven propulsion system has been demonstrated in space to date though the theoretical approach has been widely formulated and accepted.",
+      "p": 18
+     },
+     {
+      "t": "Nuclear power for bigger thrusters",
+      "l": "A nuclear source could supply far more electricity for thrusters, but fission is controversial and fusion does not yet produce net energy.",
+      "b": "Nuclear electric propulsion uses a reactor to make electricity for, say, an ion thruster, with specific impulses of 2000 to 10,000 s envisaged. Fission works but raises safety worries, so it is mostly considered for deep space. Fusion can be ignited but not sustained. Research focuses on lowering ignition energy with lasers and modelling the plasma.\n\nFor smallsats the realistic options are radioisotope thermoelectric generators (RTGs), which turn decay heat into electricity, though plutonium is scarce. Concepts like SPEAR (low-enriched uranium) and Prometheus (a 2 kg, 30 W generator using temperature differences in space) point toward CubeSat-scale power.",
+      "q": "fission can be utilised but is still highly controversial with many safety concerns yet to be addressed",
+      "p": 19
+     },
+     {
+      "t": "Thrust with no propellant tank",
+      "l": "Some designs drop the propellant feed system entirely, pushing against Earth's magnetic field or burning away part of the thruster itself.",
+      "b": "An electrodynamic tether is a long conducting wire. Current through it interacts with Earth's magnetic field to raise the orbit, or lower it for a safe de-orbit if reversed. It is reusable, light and cheap, and has been proposed for maintaining constellations instead of replacing satellites.\n\nVacuum arc thrusters (VATs) strike an arc in vacuum so the cathode itself erodes into exhaust, giving about 1000 s specific impulse at micronewton thrust with no feed system. For smallsats only the pulsed version is practical.",
+      "q": "Electrodynamic tethers are propellant-less propulsion systems.",
+      "p": 21
+     },
+     {
+      "t": "Exotic designs at the edges",
+      "l": "A crop of early-stage ideas pushes propulsion to new extremes, from chip-sized satellites to air-breathing and fusion-inspired thrusters.",
+      "b": "- **Porous silicon** thrusters suit chipsats, satellites under 100 g that could survey whole planetary atmospheres in swarms.\n- **Helicon double layer** thrusters use radio waves and a magnetic nozzle, and might breathe thin air in low orbit as fuel.\n- **VASIMR** ionises gas with radio waves and accelerates it magnetically, so far running about 2 hours at a time.\n- **Electrodeless** and **pulsed inductive** thrusters avoid electrodes, the parts that erode.\n- **Inertial electrostatic confinement**, a 1950s fusion idea now tested in Stuttgart, traps dense plasma between two spheres and may extract it as thrust."
+     },
+     {
+      "t": "Changing what the craft must carry",
+      "l": "By shedding fuel or bringing more power, alternative approaches show where smallsat propulsion could go once conventional limits are broken.",
+      "k": "join",
+      "b": "Sails and tethers remove the propellant. Nuclear sources remove the power ceiling that holds back strong electromagnetic thrusters. The exotic designs remove eroding electrodes or shrink everything to chip scale. None is mature, but each attacks a limit the mainstream families share."
+     }
+    ]
+   },
+   {
+    "t": "Shared bottlenecks across all thrusters",
+    "l": "The same few problems, wear, poor models, costly fuel, weak power electronics and old manufacturing, hold back almost every thruster type.",
+    "c": [
+     {
+      "t": "Make thrusters last and predict failure",
+      "l": "Thrusters wear out from erosion and degradation, so the authors want machine learning to track their health and forecast remaining life.",
+      "b": "Lifetime suffers from space weather, propellant hitting inner walls and electrochemical breakdown. Smallsat lifetimes range from under a year to ten years, and missions often run past their planned end. The authors propose accelerated-aging test beds to gather data, then machine learning to model degradation and estimate remaining useful life (RUL), known as condition-based monitoring.",
+      "q": "Robustness of electric propulsion systems for missions beyond Earth orbit is critical for future, longer missions.",
+      "p": 22
+     },
+     {
+      "t": "Plasma is hard to model or test",
+      "l": "The plasma inside thrusters is hard to measure and slow to simulate, and good ground results do not guarantee good results in space.",
+      "b": "Key quantities like plasma density and voltage are difficult to measure directly, so researchers rely on simulations that can take months. The authors suggest data-driven models, machine learning and even quantum computing to speed them up. Big electromagnetic thrusters also need rare, expensive vacuum chambers to test at all.",
+      "q": "promising ground performances does not always correspond to promising in-space performance",
+      "p": 22
+     },
+     {
+      "t": "Find cheaper, greener propellants",
+      "l": "Xenon is expensive and will get pricier, so iodine, water, argon and plastics are being tested, but the right choice depends on the thruster.",
+      "b": "Iodine gives more thrust than xenon in ion thrusters at similar power and is cheaper, though corrosive. Water is safe and abundant but performs worse. Argon is a low-cost option for arcjets, and new plastics are tried in PPTs.\n\nThere is no universal rule. Lowering the flow rate extends electrospray life but cuts an arcjet's performance, so propellant settings must be tuned per system.",
+      "q": "it is more abundant and cheaper than xenon which currently costs around USD 850/kg",
+      "p": 8
+     },
+     {
+      "t": "Better power electronics and sources",
+      "l": "The circuits that feed a thruster, and where the power comes from, shape how efficient and long-lived it can be.",
+      "b": "Wider-range power units let ion thrusters switch modes, and better switching circuits extend PPT life. The authors see untapped gains in matching circuit designs to thrust performance. Thermoelectric generators could give smallsats enough power for applied-field MPDs.",
+      "q": "The development of compact, safe and efficient power supply systems is important for the advancement of these technologies",
+      "p": 23
+     },
+     {
+      "t": "Print parts, engineer materials",
+      "l": "3D printing and nanomaterials could make thrusters hotter, lighter, longer-lived and easier to optimise.",
+      "b": "Additive manufacturing needs fewer steps and parts than welding or machining. It can raise heater temperatures in electrothermal thrusters, let designers try many electrospray emitter layouts, and cut satellite frame mass with printed carbon fibre. Engineered nanomaterials might resist sputtering (atoms knocked off by ions) or even self-heal, a prospect not yet realised."
+     },
+     {
+      "t": "Fix the common limits, lift every thruster",
+      "l": "Because the bottlenecks are shared, progress on lifetime, modelling, propellant, power or manufacturing improves many thruster types at once.",
+      "k": "join",
+      "b": "Health monitoring and better models attack lifetime. Cheaper propellants and stronger power electronics attack cost and delta v. New manufacturing attacks both. This is the research agenda the authors say their own future work will follow."
+     }
+    ]
+   },
+   {
+    "t": "Match the thruster to the mission",
+    "l": "Since no thruster does everything, the right choice comes from the mission's goals, mass and power budget.",
+    "c": [
+     {
+      "t": "No single thruster does it all",
+      "l": "Every current electric thruster is good at some tasks and poor at others, so each is tied to particular missions.",
+      "b": "Historically 62% of missions with electric propulsion used resistojets and 34% Hall thrusters. For smallsats under 50 kg, 38% used electrospray and 33% pulsed plasma thrusters.",
+      "q": "Currently, no single thruster can achieve a wide array of manoeuvrability, specific impulse, continuous acceleration, lifetime and adequate thrust efficiency and sensitivity for a range of smallsat requirements.",
+      "p": 22
+     },
+     {
+      "t": "Electric thrust is slow to build",
+      "l": "Electric thrusters take a long time to deliver a big speed change, where chemical rockets need only minutes or seconds.",
+      "b": "This slowness confines EP to jobs like station keeping and collision avoidance. More power would shorten the long burns needed for timely interplanetary trips.",
+      "q": "One of the major challenges for electric propulsion approaches in comparison to chemical propulsion is the duration of time that it takes for the system to reach high thrust",
+      "p": 21
+     },
+     {
+      "t": "Different jobs need different thrust",
+      "l": "Holding position needs little thrust, dodging debris needs a quick burst, and raising an orbit needs both strength and endurance.",
+      "b": "- **Station keeping**: PPTs, resistojets, arcjets and electrosprays are the usual picks.\n- **Collision avoidance**: may need high delta v fast if warning is short, but most EP can dodge with enough notice. It will matter more as debris grows.\n- **Orbit raising**: needs high thrust and long life, which most EP cannot yet provide within smallsat budgets.",
+      "e": "A satellite warned a week ahead can drift out of the way gently; one warned an hour ahead needs a much harder shove."
+     },
+     {
+      "t": "Adaptable versus special-purpose designs",
+      "l": "Some thrusters scale easily to many missions, while others only make sense for one specific kind of job.",
+      "b": "PPTs, arcjets and electrosprays scale to different mass, power and payload budgets. Self-field MPDs, nuclear electric propulsion and resistojets are less adaptable and fit missions with a specific purpose. Mass is critical: the average launched smallsat now weighs 109 kg, and as payload grows, available delta v shrinks."
+     },
+     {
+      "t": "Choose by mission, then prove in flight",
+      "l": "Picking a thruster means fitting it to the job and budget, and then showing in space that it really works.",
+      "k": "join",
+      "b": "Because no thruster covers every task, electric thrust is slow, and jobs differ, the choice is always a fit between mission and design. Adaptable systems widen the options. Flight demonstrations, even on tiny femtosatellites, turn a promising lab device into something other scientists will trust and adopt."
+     }
+    ]
+   },
+   {
+    "t": "Small, propelled craft can open the solar system",
+    "l": "If these improvements land, cheap small satellites could escape Earth, live longer and do new science across the solar system.",
+    "k": "join",
+    "b": "Why propulsion matters, how to measure it, what each family offers, which limits they share, and how to match them to missions all converge here. Better electric propulsion turns smallsats from disposable objects in low orbit into durable, steerable explorers.",
+    "c": [
+     {
+      "t": "A shortlist for escaping Earth",
+      "l": "The authors name the designs most likely to carry a smallsat out of Earth orbit on its own, and the ones that need more work first.",
+      "b": "Most promising now: gridded ion, arcjets, applied-field MPDs, Hall thrusters, resistojets, electrospray, vacuum arc thrusters and light sails.\n\nWorth considering if thrust, lifetime, power demand and efficiency improve: self-field MPDs, PPTs, porous silicon, nuclear electric propulsion, VASIMR and helicon thrusters."
+     },
+     {
+      "t": "A cheaper route past low orbit",
+      "l": "Cheap micro-launchers will drop smallsats in low orbit, and onboard electric thrusters can then carry them higher or farther for less than a bigger rocket.",
+      "b": "Raising orbit from LEO to medium or geostationary orbit with onboard EP costs less than launching directly there, though it takes a long time. High-thrust EP for interplanetary probes would cut the cost of reaching other worlds further."
+     },
+     {
+      "t": "Longer lives instead of clutter",
+      "l": "Propulsion lets valuable satellites keep working past their planned end, or leave safely, instead of drifting as junk in low orbit.",
+      "b": "Today most smallsats are locked to their orbit and planned lifetime, then clutter LEO until they fall. The authors want EP that opens new options for satellites past end of life, plus on-orbit servicing.",
+      "q": "There is a need for on-orbit servicing to avoid high value products being simply disposed of once they meet their EOL.",
+      "p": 23
+     },
+     {
+      "t": "New science from swarms",
+      "l": "Large fleets of small propelled satellites can do things no single big satellite can, from huge telescope baselines to planet-wide surveys.",
+      "b": "Constellations can monitor weather and pollution, connect rural areas, form large sensor arrays and act as giant interferometers (several telescopes combined into one very wide one). Chipsat swarms could survey a planet's whole atmosphere. The authors do note a cost: big constellations can spoil ground-based astronomy.",
+      "q": "Constellations comprising of thousands of smallsats, in general, will have much broader potential in comparison to single task satellites",
+      "p": 2
+     },
+     {
+      "t": "Cheap exploration within many hands' reach",
+      "l": "Capable propulsion on small, inexpensive craft would let far more groups run ambitious missions beyond Earth.",
+      "k": "join",
+      "b": "The shortlist says which engines to bet on. The cheaper route makes reaching far orbits and other worlds affordable. Longer lives keep each satellite valuable and orbits cleaner. Swarms multiply what the science can do. Together they turn smallsats into a broad, low-cost platform for exploring the solar system.",
+      "q": "Supplied with adequate EP systems, smallsats could provide more ambitious mission objectives, scientific gains and achievements.",
+      "p": 23
+     }
+    ]
+   }
+  ]
+ },
+ "venue": "Aerospace",
+ "sub": "Subsystems"
+}

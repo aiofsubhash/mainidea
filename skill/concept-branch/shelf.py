@@ -12,6 +12,9 @@ links straight to it, filters by theme, and shows how much of each map the reade
 Optional top-level fields in map.json that the shelf uses:
   "year": "1989"                                   shown under the title
   "themes": ["Mind and consciousness", ...]         first one is the main theme
+  "kind": "paper"                                   puts it under Research papers
+  "venue": "JMIR Mental Health"                     shown on a paper's cover
+  "sub": "Indian origins"                           a subcategory row inside its theme
 """
 import html, json, re, sys
 from pathlib import Path
@@ -25,9 +28,13 @@ THEMES = [  # name, colour (light), colour (dark)
     ("Work and building companies", "#8a6a1f", "#d9b04a"),
     ("Story, art and craft", "#b5476b", "#e07e9c"),
     ("Love, desire and persuasion", "#a33b3b", "#e07a72"),
+    ("Mental health and therapy", "#2f7a8c", "#6fb8c8"),
     ("Body and health", "#4f7a3a", "#93c47d"),
     ("Technology and society", "#5b554b", "#b7ad9e"),
+    ("Space and engineering", "#3b3f8f", "#9ea3e6"),
+    ("Humans and cultures", "#7d5a3c", "#c9a07a"),
 ]
+PAPER_KINDS = {"paper"}  # shown under "Research papers"; everything else sits on the book shelf
 OTHER = ("Other", "#8c8478", "#857c6f")
 
 
@@ -63,7 +70,7 @@ def entry(slug, m):
     themes = [t for t in (m.get("themes") or []) if any(t == x[0] for x in THEMES)] or [OTHER[0]]
     return {
         "s": slug, "t": m["title"], "a": byline(m), "y": str(m.get("year", "") or ""),
-        "th": themes, "k": m.get("kind", "book"),
+        "th": themes, "k": "paper" if m.get("kind") in PAPER_KINDS else "book", "v": m.get("venue", ""), "sb": m.get("sub", ""),
         "r": tree["t"], "rl": tree.get("l", ""),
         "p": [[c["t"], 1 if c.get("k") == "join" else 0] for c in parts],
         "n": len(ideas), "d": max(d for _, _, d in ideas),
@@ -176,6 +183,24 @@ section h2{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacin
 .parts li.more{color:var(--ink-3)}
 .parts li.more b{background:none;border:1px solid var(--ink-3)}
 
+/* a paper: a white sheet with a coloured band, not a bound cover */
+.paper .cover{background:var(--sheet);color:var(--ink);border-radius:4px;padding:0;border:1px solid var(--rule)}
+.paper .cover::before{position:static;display:block;width:auto;height:30%;background:radial-gradient(120% 120% at var(--gx) 0%,rgba(255,255,255,.25),transparent 60%),linear-gradient(160deg,var(--c),var(--c2))}
+.paper .cover::after{inset:0 0 70% 0;opacity:.18}
+.paper .cover h3{font-size:calc(var(--fs) - 4px);padding:16px 16px 0;text-shadow:none;font-weight:500}
+.paper .cover .au{padding:0 16px 16px;opacity:1;color:var(--ink-3);font-size:10.5px;letter-spacing:.07em}
+.paper .cover .au em{opacity:1}
+.paper .cover .tag{position:absolute;top:12px;left:14px;font:600 10px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#fff;opacity:.9}
+.paper .cover .meter{left:0;background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.paper .cover .meter i{background:var(--c)}
+.kinds{display:flex;gap:4px;padding:3px;border:1px solid var(--rule);border-radius:999px;width:max-content;margin-bottom:10px;background:var(--sheet)}
+.kinds button{border:0;background:none;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:500;color:var(--ink-2)}
+.kinds button.on{background:var(--ink);color:var(--paper)}
+.chips .kinds{flex-basis:100%}
+section h2 a{font:500 14px var(--sans);color:var(--ink-3);margin-left:10px;text-decoration:underline;text-underline-offset:2px}
+h4.sub{font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:22px 0 -6px}
+section h2 small{font:400 14px var(--sans);color:var(--ink-3);margin-left:10px}
+
 /* search results */
 #results{display:none}
 .searching #results{display:block}
@@ -224,7 +249,7 @@ footer a{text-decoration:underline;text-underline-offset:2px}
   <div id="shelf"></div>
   <div id="results"></div>
 </main>
-<footer><p>Each map is made by reading the whole book. Quotes are checked word for word against the text; everything else is a plain-language retelling. Your reading progress stays in this browser. <a href="https://github.com/subhash-kashyap/mainidea">Add a book</a>.</p></footer>
+<footer><p>Each map is made by reading the whole book or paper. Quotes are checked word for word against the text; everything else is a plain-language retelling. Your reading progress stays in this browser. <a href="https://github.com/subhash-kashyap/mainidea">Add a book or paper</a>.</p></footer>
 </div>
 <script>
 const MAPS = /*__MAPS__*/[];
@@ -255,17 +280,20 @@ function shade(hex, amt) {
   return "#" + [f(n >> 16), f(n >> 8 & 255), f(n & 255)].map(v => v.toString(16).padStart(2, "0")).join("");
 }
 
-let theme = new URLSearchParams(location.search).get("theme") || "";
-const present = THEMES.map(t => t[0]).filter(t => MAPS.some(m => m.th[0] === t));
+const params = new URLSearchParams(location.search);
+let theme = params.get("theme") || "", kind = ["book", "paper"].includes(params.get("kind")) ? params.get("kind") : "";
+const present = THEMES.map(t => t[0]).filter(t => MAPS.some(m => m.k !== "paper" && m.th[0] === t));
+const KINDS = [["", "Everything"], ["book", "Books"], ["paper", "Research papers"]].filter(([k]) => !k || MAPS.some(m => m.k === k));
 
 function book(m, i) {
   const h = hash(m.s), base = theme_(m.th[0])[1], c = shade(base, ((h % 7) - 3) * 0.025), c2 = shade(base, -0.16 - (h >> 3) % 5 * 0.02);
   const o = Math.min(opened(m), m.n), p = Math.round(100 * o / m.n);
   const len = m.t.length, fs = len > 60 ? 19 : len > 40 ? 22 : len > 24 ? 25 : 29;
   const parts = m.p.filter(x => !x[1]), shown = parts.slice(0, 3), rest = m.p.length - shown.length;
-  return `<a class="book" href="${m.s}/" style="--c:${colour(m.th[0])};--i:${i}" aria-label="${esc(m.t)} by ${esc(m.a)}">
+  const paper = m.k === "paper";
+  return `<a class="book${paper ? " paper" : ""}" href="${m.s}/" style="--c:${colour(m.th[0])};--i:${i}" aria-label="${esc(m.t)} by ${esc(m.a)}">
     <div class="cover" style="filter:hue-rotate(${(h % 9 - 4) * 6}deg);--c:${c};--c2:${c2};--gx:${20 + h % 60}%;--mark:${MARKS[h % MARKS.length]};--fs:${fs}px">
-      <h3>${esc(m.t)}</h3><span class="au">${esc(m.a)}${m.y ? `<em>${esc(m.y)}</em>` : ""}</span>
+      ${paper ? `<span class="tag">Paper</span>` : ""}<h3>${esc(m.t)}</h3><span class="au">${esc(paper ? short(m.a) : m.a)}${m.y || m.v ? `<em>${esc([paper ? m.v : "", m.y].filter(Boolean).join(", "))}</em>` : ""}</span>
       ${o ? `<span class="meter" title="${o} of ${m.n} ideas opened" style="--p:${p}%"><i></i></span>` : ""}
     </div>
     <div class="meta">
@@ -275,34 +303,63 @@ function book(m, i) {
   </a>`;
 }
 
+/* a long author list on a paper cover becomes "First author and others" */
+const short = a => { const p = String(a).split(/,|;| and /).map(x => x.trim()).filter(Boolean); return p.length > 2 ? p[0] + " and others" : a; };
+const inKind = m => !kind || m.k === kind;
 function shelf() {
   document.body.classList.toggle("filtered", !!theme);
-  const groups = theme ? [theme] : present;
   let i = 0;
-  $("#shelf").innerHTML = groups.map(t => {
-    const ms = MAPS.filter(m => theme ? m.th.includes(t) : m.th[0] === t).sort((a, b) => a.t.localeCompare(b.t));
+  const books = ms => `<div class="shelf">${ms.sort((a, b) => a.t.localeCompare(b.t)).map(m => book(m, i++)).join("")}</div>`;
+  const row = (title, ms, extra = "") => {
     if (!ms.length) return "";
-    return `<section><h2>${esc(t)}</h2><div class="shelf">${ms.map(m => book(m, i++)).join("")}</div></section>`;
-  }).join("");
+    const subs = [...new Set(ms.map(m => m.sb).filter(Boolean))];
+    if (!subs.length || extra) return `<section><h2>${esc(title)}${extra}</h2>${books(ms)}</section>`;
+    /* subcategories: one row each, and the rest after them */
+    const rest = ms.filter(m => !m.sb);
+    return `<section><h2>${esc(title)}<small>${ms.length}</small></h2>` + subs.map(sb => `<h4 class="sub">${esc(sb)}</h4>${books(ms.filter(m => m.sb === sb))}`).join("") +
+      (rest.length ? `<h4 class="sub">More</h4>${books(rest)}` : "") + `</section>`;
+  };
+  if (theme) { $("#shelf").innerHTML = row(theme, MAPS.filter(m => inKind(m) && m.th.includes(theme))); return; }
+  if (kind) {  /* one kind: a row per theme, so papers get their own subcategories */
+    $("#shelf").innerHTML = THEMES.map(t => t[0]).map(t => row(t, MAPS.filter(m => inKind(m) && m.th[0] === t))).join("");
+    return;
+  }
+  const papers = MAPS.filter(m => m.k === "paper");
+  $("#shelf").innerHTML = row("Research papers", papers, papers.length ? `<a href="?kind=paper" data-kind="paper">See by topic</a>` : "") +
+    present.map(t => row(t, MAPS.filter(m => m.k !== "paper" && m.th[0] === t))).join("");
 }
 
 /* filter: the categories stay tucked away until asked for */
 function chips() {
-  $("#chips").innerHTML = `<button class="chip ${theme ? "" : "on"}" data-t="">All</button>` +
-    present.map(t => `<button class="chip ${theme === t ? "on" : ""}" data-t="${esc(t)}" style="--c:${colour(t)}"><i></i>${esc(t)}</button>`).join("");
+  const here = THEMES.map(t => t[0]).filter(t => MAPS.some(m => inKind(m) && m.th.includes(t)));
+  $("#chips").innerHTML = (KINDS.length > 2 ? `<div class="kinds">${KINDS.map(([k, n]) => `<button class="${kind === k ? "on" : ""}" data-kind="${k}">${n}</button>`).join("")}</div>` : "") +
+    `<button class="chip ${theme ? "" : "on"}" data-t="">All</button>` +
+    here.map(t => `<button class="chip ${theme === t ? "on" : ""}" data-t="${esc(t)}" style="--c:${colour(t)}"><i></i>${esc(t)}</button>`).join("");
   const f = $("#filter");
   f.classList.toggle("set", !!theme); f.style.setProperty("--c", theme ? colour(theme) : "transparent");
-  $("#flabel").textContent = theme || "Filter";
+  $("#flabel").textContent = [kind === "paper" ? "Papers" : kind === "book" ? "Books" : "", theme].filter(Boolean).join(": ") || "Filter";
 }
+function setUrl() {
+  const p = new URLSearchParams(); if (kind) p.set("kind", kind); if (theme) p.set("theme", theme);
+  history.replaceState(null, "", p.size ? "?" + p : location.pathname);
+}
+function setKind(k) {
+  kind = k;
+  if (theme && !MAPS.some(m => inKind(m) && m.th.includes(theme))) theme = "";
+  chips(); shelf(); setUrl(); scrollTo({ top: 0 });
+  if ($("#q").value) search();
+}
+$("#shelf").addEventListener("click", e => { const a = e.target.closest("[data-kind]"); if (a) { e.preventDefault(); setKind(a.dataset.kind); } });
 $("#filter").addEventListener("click", () => {
   const open = $("#chips").classList.toggle("open");
   $("#filter").classList.toggle("on", open); $("#filter").setAttribute("aria-expanded", open);
 });
 $("#chips").addEventListener("click", e => {
+  const k = e.target.closest("[data-kind]"); if (k) { setKind(k.dataset.kind); $("#chips").classList.add("open"); return; }
   const b = e.target.closest(".chip"); if (!b) return;
   theme = b.dataset.t; chips(); shelf();
   $("#chips").classList.remove("open"); $("#filter").classList.remove("on"); $("#filter").setAttribute("aria-expanded", false);
-  history.replaceState(null, "", theme ? "?theme=" + encodeURIComponent(theme) : location.pathname);
+  setUrl();
   if ($("#q").value) { $("#q").value = ""; search(); }
 });
 
@@ -324,15 +381,15 @@ function search() {
   document.body.classList.toggle("searching", !!q);
   if (!q) return;
   const words = q.split(/\s+/).filter(Boolean);
-  const hits = INDEX.filter(x => (!theme || x.m.th.includes(theme)) && words.every(w => x.h.includes(w)))
+  const hits = INDEX.filter(x => inKind(x.m) && (!theme || x.m.th.includes(theme)) && words.every(w => x.h.includes(w)))
     .map(x => ({ ...x, score: words.filter(w => x.ht.includes(w)).length * 3 - x.d * 0.2 + (x.d < 0 ? 10 : 0) }))
     .sort((a, b) => b.score - a.score);
   if (!hits.length) { $("#results").innerHTML = `<p class="empty">No idea matches “${esc($("#q").value)}” yet.</p>`; return; }
   const by = new Map();
   hits.forEach(h => { if (!by.has(h.m)) by.set(h.m, []); by.get(h.m).push(h); });
-  $("#results").innerHTML = `<p style="color:var(--ink-3);font-size:14px;margin:8px 0 0">${hits.length} ${hits.length === 1 ? "idea" : "ideas"} in ${by.size} ${by.size === 1 ? "book" : "books"}</p>` +
+  $("#results").innerHTML = `<p style="color:var(--ink-3);font-size:14px;margin:8px 0 0">${hits.length} ${hits.length === 1 ? "idea" : "ideas"} in ${by.size} ${kind === "paper" ? (by.size === 1 ? "paper" : "papers") : by.size === 1 ? "source" : "sources"}</p>` +
     [...by].slice(0, 30).map(([m, hs]) => `<div class="res-book" style="--c:${colour(m.th[0])}"><h3><i></i><a href="${m.s}/">${esc(m.t)}</a> <small>${esc(m.a)}</small></h3>` +
-      hs.slice(0, 6).map(h => `<a class="hit" href="${m.s}/${h.id ? "#" + h.id : ""}"><b>${mark(h.t, words)}</b>${h.l ? `<span>${mark(h.l, words)}</span>` : ""}<div class="lvl">${h.d < 0 ? "The whole book" : h.d === 0 ? "Main idea" : "Level " + h.d}</div></a>`).join("") +
+      hs.slice(0, 6).map(h => `<a class="hit" href="${m.s}/${h.id ? "#" + h.id : ""}"><b>${mark(h.t, words)}</b>${h.l ? `<span>${mark(h.l, words)}</span>` : ""}<div class="lvl">${h.d < 0 ? (m.k === "paper" ? "The whole paper" : "The whole book") : h.d === 0 ? "Main idea" : "Level " + h.d}</div></a>`).join("") +
       (hs.length > 6 ? `<p style="color:var(--ink-3);font-size:13px;margin:4px 0 0">and ${hs.length - 6} more in this book</p>` : "") + `</div>`).join("");
 }
 let timer;
