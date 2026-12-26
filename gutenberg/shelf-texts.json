@@ -1,0 +1,95 @@
+{
+  "about": "Project Gutenberg texts for books already on the shelf. Built from the official catalogue, never from scraping the site.",
+  "source": {
+    "catalogue": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+    "rows_total": 79823,
+    "rows_english_text": 62197,
+    "catalogue_last_modified": "2026-12-20",
+    "note": "catalogue_last_modified is the feed's own Last-Modified header, so a reader can tell how stale this file is."
+  },
+  "urls": {
+    "text": "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt",
+    "epub": "https://www.gutenberg.org/ebooks/{id}.epub.noimages",
+    "page": "https://www.gutenberg.org/ebooks/{id}"
+  },
+  "summary": {
+    "maps_on_shelf": 335,
+    "books": 49,
+    "matched_on_gutenberg": 4,
+    "matched_other_source": 1,
+    "note": "Everything else on the shelf was published after 1929, so it is still in copyright and has no free full text."
+  },
+  "matched": [
+    {
+      "slug": "aristotle-politics-book-one",
+      "title": "Politics, Book One",
+      "author": "Aristotle, translated by Benjamin Jowett",
+      "year": "c. 350 BCE",
+      "kind": "book",
+      "gutenberg_id": 6762,
+      "gutenberg_title": "Politics: A Treatise on Government",
+      "gutenberg_author": "Aristotle, 385 BCE-323 BCE; Ellis, William, 1730-1801 [Translator]",
+      "match": "the book contains it",
+      "note": "The map covers Politics Book One. Gutenberg has the whole Politics, translated by William Ellis.",
+      "text": "https://www.gutenberg.org/cache/epub/6762/pg6762.txt",
+      "epub": "https://www.gutenberg.org/ebooks/6762.epub.noimages",
+      "page": "https://www.gutenberg.org/ebooks/6762"
+    },
+    {
+      "slug": "concerning-the-spiritual-in-art",
+      "title": "Concerning the Spiritual in Art",
+      "author": "Wassily Kandinsky",
+      "year": "1911",
+      "kind": "book",
+      "gutenberg_id": 5321,
+      "gutenberg_title": "Concerning the Spiritual in Art",
+      "gutenberg_author": "Kandinsky, Wassily, 1866-1944; Sadleir, Michael, 1888-1957 [Translator]",
+      "match": "title and author",
+      "note": "",
+      "text": "https://www.gutenberg.org/cache/epub/5321/pg5321.txt",
+      "epub": "https://www.gutenberg.org/ebooks/5321.epub.noimages",
+      "page": "https://www.gutenberg.org/ebooks/5321"
+    },
+    {
+      "slug": "federalist-10",
+      "title": "The Federalist No. 10",
+      "author": "James Madison (as Publius)",
+      "year": "1787",
+      "kind": "essay",
+      "gutenberg_id": 1404,
+      "gutenberg_title": "The Federalist Papers",
+      "gutenberg_author": "Hamilton, Alexander, 1757-1804; Jay, John, 1745-1829; Madison, James, 1751-1836",
+      "match": "the book contains it",
+      "note": "The map covers Federalist No. 10. Gutenberg has the complete Federalist Papers, No. 10 included.",
+      "text": "https://www.gutenberg.org/cache/epub/1404/pg1404.txt",
+      "epub": "https://www.gutenberg.org/ebooks/1404.epub.noimages",
+      "page": "https://www.gutenberg.org/ebooks/1404"
+    },
+    {
+      "slug": "how-to-tell-a-story",
+      "title": "How to Tell a Story",
+      "author": "Aristotle (translated by Philip Freeman)",
+      "year": "",
+      "kind": "book",
+      "gutenberg_id": 1974,
+      "gutenberg_title": "The Poetics of Aristotle",
+      "gutenberg_author": "Aristotle, 385 BCE-323 BCE; Butcher, S. H. (Samuel Henry), 1850-1910 [Translator]",
+      "match": "another translation",
+      "note": "The map uses Philip Freeman's translation of Aristotle's Poetics. Gutenberg has S. H. Butcher's translation of the same work.",
+      "text": "https://www.gutenberg.org/cache/epub/1974/pg1974.txt",
+      "epub": "https://www.gutenberg.org/ebooks/1974.epub.noimages",
+      "page": "https://www.gutenberg.org/ebooks/1974"
+    }
+  ],
+  "other_source": [
+    {
+      "slug": "orwell-politics-english-language",
+      "title": "Politics and the English Language",
+      "author": "George Orwell",
+      "year": "1946",
+      "source": "Project Gutenberg Australia",
+      "url": "http://www.gutenberg.net.au/ebooks02/0200151h.html",
+      "note": "Not on gutenberg.org, because the essay is still in copyright in the US. Project Gutenberg Australia carries it under Australian rules."
+    }
+  ]
+}
