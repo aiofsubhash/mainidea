@@ -1,0 +1,648 @@
+{
+ "slug": "knight-risk-uncertainty-and-profit",
+ "title": "Risk, Uncertainty and Profit",
+ "author": "Frank H. Knight",
+ "year": "1921",
+ "kind": "book",
+ "themes": [
+  "Work and building companies",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Houghton Mifflin 1921 first edition (Internet Archive scan). Page numbers are the printed page numbers; roman numerals are preface pages."
+ },
+ "tree": {
+  "t": "Profit is the residue of true uncertainty",
+  "l": "Businesses make or lose profit only because some things about the future can't be measured or insured, so someone has to bet on their own judgment.",
+  "b": "Knight starts from a puzzle. Standard economic theory says competition should push every price down to its cost, leaving no profit at all. Yet real firms make and lose money all the time.\n\nHis answer is that **risk**, meaning chances you can measure like fire or death rates, does not explain profit, because measured risks can be pooled and turned into an ordinary cost. Profit comes from **uncertainty**: situations so unique that no odds can be calculated. Someone must act on a guess and take the consequences, and the gap between that guess and what happens is profit.",
+  "q": "It is this \"true\" uncertainty, and not risk, as has been argued, which forms the basis of a valid theory of profit",
+  "p": 20,
+  "c": [
+   {
+    "t": "A prize essay refining standard theory",
+    "k": "context",
+    "l": "The book began as Knight's Cornell doctoral thesis and was rewritten after winning second prize in a business-sponsored essay contest.",
+    "b": "Alvin Johnson suggested profit as a thesis topic in 1914, and Allyn Young supervised the work. It was accepted at Cornell in 1916, won second prize in the 1917 Hart, Schaffner & Marx competition, and was then entirely rewritten under J. M. Clark at Chicago.\n\nKnight called it \"pure theory\": refining conventional economics rather than rebuilding it. His motive was that careful thinking about society matters, and that anyone wanting to reform free enterprise should first understand exactly what it is and what it can and cannot do.",
+    "q": "The net result of the inquiry is by no means a defense of the existing order.",
+    "p": "viii"
+   },
+   {
+    "t": "Theory says zero profit, reality has profit",
+    "l": "Economic theory predicts that competition wipes out profit, yet real firms earn it, and earlier explanations got the reason wrong.",
+    "b": "Knight first clears the ground. He argues that abstract theory is legitimate only if its unreal assumptions are spelled out, then shows that profit is exactly the gap between the theory's ideal and the real world. Finally he tests the two leading explanations of that gap, change and risk, and finds both wanting.",
+    "c": [
+     {
+      "t": "Good theory must advertise its unreal assumptions",
+      "l": "Abstract economics is useful only if everyone remembers which simplifications it made.",
+      "b": "Economics, like physics, studies what would happen under simplified conditions that never quite exist. Knight defends this method against those who want pure description, but blames economists for not flagging their assumptions loudly enough.",
+      "q": "This is the way our minds work; we must divide to conquer.",
+      "p": 17,
+      "c": [
+       {
+        "t": "Thinking means taking things apart",
+        "l": "To understand anything complex, we isolate a few forces and study each one as if the others were absent.",
+        "b": "A situation that could be grasped all at once would need no thought. Science studies one change at a time, assuming everything else holds still, then recombines the pieces. The \"static\" method in economics is simply this ordinary procedure.",
+        "q": "Thought in the scientific sense, and analysis, are the same thing.",
+        "p": 17
+       },
+       {
+        "t": "Economics needs bigger corrections than physics",
+        "l": "Economic laws sit further from reality than physical ones, and the public is less inclined to trust experts about them.",
+        "b": "Economic situations contain more variable, fluctuating factors than mechanical ones. Competitive markets are only a few generations old, so people lack intuition about them. And in a democracy, social science must be \"sold\" to voters, so its writing has to be as fool-proof as possible.",
+        "e": "Nobody votes on whether energy can be created, but everybody votes on tariffs and wages."
+       },
+       {
+        "t": "Theory is a flagged first approximation",
+        "k": "join",
+        "l": "Abstract laws are useful precisely because they are not literally true, as long as users know how far off they are.",
+        "b": "The first idea makes abstraction unavoidable; the second makes its gap from reality large and easy to forget. Together they demand that theory openly list its unreal premises, so nobody draws policy straight from them.",
+        "q": "we do not allow perpetual motion schemes to discredit theoretical mechanics, which is built upon the assumption of perpetual motion at every stage.",
+        "p": 11
+       }
+      ]
+     },
+     {
+      "t": "Profit is the gap between ideal and real competition",
+      "l": "In theory competition makes every price equal its cost, so any profit or loss shows where real markets depart from the ideal.",
+      "b": "By \"pure profit\" Knight means what is left after paying market rates for land, labor and capital, including the owner's own. Perfect competition would leave nothing over. So explaining profit and explaining why real competition is imperfect turn out to be the same task.",
+      "q": "the problem of profit is one way of looking at the problem of the contrast between perfect competition and actual competition.",
+      "p": 19
+     },
+     {
+      "t": "Change alone does not cause profit",
+      "l": "J. B. Clark said profit comes from economic progress, but change that people see coming creates no profit at all.",
+      "b": "Clark's \"dynamic theory\" held that in a static society there would be no profit, and that profit arises from growth in population, capital, technique, organization and wants. Knight shows the real issue is whether a change is foreseen.",
+      "q": "It cannot, then, be change, which is the cause of profit, since if the law of the change is known, as in fact is largely the case, no profits can arise.",
+      "p": 37,
+      "c": [
+       {
+        "t": "Foreseen change is discounted in advance",
+        "l": "If everyone knows a change is coming, prices adjust beforehand and nobody gains from it.",
+        "b": "This is the first principle of speculation. Even inventions and resource discoveries can be expected in a general way. Effort spent on predictable progress earns ordinary wages, interest and rent, competed down like any other use of resources.",
+        "q": "Dynamic changes give rise to a peculiar form of income only in so far as the changes and their consequences are unpredictable in character.",
+        "p": 37,
+        "e": "Land expected to rise in value as a city grows already sells at a higher price today."
+       },
+       {
+        "t": "Profit can arise with no progress at all",
+        "l": "Unpredictable ups and downs in a society that is not growing can create profit just as well as growth can.",
+        "b": "Irregular fluctuations make the future unknown even without progress. And an expected change that fails to happen upsets plans exactly as an unexpected one does."
+       },
+       {
+        "t": "Only unforeseen divergence matters",
+        "k": "join",
+        "l": "Profit comes from the difference between what people expected when they made plans and what actually happened.",
+        "b": "Since foreseen change makes no profit and fluctuation without progress can, change is only an occasion for ignorance, not the cause of profit.",
+        "q": "It is not dynamic change, nor any change, as such, which causes profit, but the divergence of actual conditions from those which have been expected and on the basis of which business arrangements have been made.",
+        "p": 38
+       }
+      ]
+     },
+     {
+      "t": "Measurable risk earns no reward",
+      "l": "F. B. Hawley said profit pays for bearing risk, but any risk whose odds are known can be insured away cheaply.",
+      "b": "Hawley argued that profit is the reward for the irksome burden of risk. Knight replies that if the burden were irksome and the odds were known, people would simply insure, and no special income could survive.",
+      "q": "When the technique of business organization has reached a fairly high stage of development a known degree of uncertainty is practically no uncertainty at all",
+      "p": 47,
+      "c": [
+       {
+        "t": "Pooling turns known risks into a cost",
+        "l": "Across many similar cases, known odds produce predictable totals, so the loss becomes a small fixed charge.",
+        "b": "One case with known odds is uncertain, but many cases together become nearly certain by the law of large numbers. Insurance, or some equivalent arrangement, then makes the risk just another cost of doing business.",
+        "q": "If risk were exclusively of the nature of a known chance or mathematical probability, there could be no reward of risk-taking",
+        "p": 46
+       },
+       {
+        "t": "Both camps assumed the odds were known",
+        "l": "Writers on both sides treated risk as a known quantity, even when they mentioned uninsurable risks.",
+        "b": "Willett, Johnson and Hawley all noticed that some risks cannot be insured and that luck plays a part, but none asked why. They took their examples from games of chance and insurance, where the probability is given."
+       },
+       {
+        "t": "Risk must be split into two kinds",
+        "k": "join",
+        "l": "The word \"risk\" hides two different things, and that confusion is what kept the profit problem unsolved.",
+        "b": "Clark mistook change for its usual effect, ignorance. Hawley's camp lumped measurable and unmeasurable risk together. Separating them reconciles what was true in both theories.",
+        "q": "both schools have followed everyday speech into the fallacy of treating risk as a substantially homogeneous category, where a fundamental difference in kinds of risk is in fact the key to the whole mystery.",
+        "p": 48
+       }
+      ]
+     },
+     {
+      "t": "The key must be unmeasurable uncertainty",
+      "k": "join",
+      "l": "Once change and measurable risk are ruled out, only ignorance that cannot be measured is left to explain profit.",
+      "b": "Clear method shows profit is the mark of imperfect competition. The failure of the dynamic theory shows only unforeseen change counts. The failure of the risk theory shows only unmeasurable chances count. What remains is true uncertainty, which the rest of the book must define and trace."
+     }
+    ]
+   },
+   {
+    "t": "Perfect knowledge would leave nothing over",
+    "l": "In an imagined economy where everyone knows exactly what they are doing, every price equals cost and every resource earns exactly what it adds.",
+    "b": "Part Two builds an idealized competitive society step by step, starting from individual choice and adding exchange, joint production, time and growth. The point is to find which assumption is the crucial one for a no-profit result. It turns out that nearly every simplification can be dropped except perfect knowledge.",
+    "c": [
+     {
+      "t": "Choice is weighing alternatives",
+      "l": "Every economic decision is a comparison between options, never an absolute measurement of pleasure.",
+      "b": "Knight rebuilds the theory of value on choice alone, avoiding any claim that satisfaction can be measured.",
+      "c": [
+       {
+        "t": "Value is always relative",
+        "l": "Utility means the power of a thing to sway our choices, and it only exists in comparison with something else we could have.",
+        "b": "We can rank satisfactions but not add them up, the way we can tell one light is brighter without saying how much. Things in endless supply, like air, have no utility in this sense, because they never force a choice."
+       },
+       {
+        "t": "Cost is a sacrificed alternative",
+        "l": "The cost of anything is whatever else you gave up to get it, so pain and lost pleasure are the same for decisions.",
+        "b": "Labor is not a special \"disutility\". It is the sacrifice of other uses of one's time. We measure costs in hours or dollars only because those are easy to count, not because they capture the real sacrifice.",
+        "e": "A boy picking berries stops when the next handful is not worth more than anything else he could do with the time."
+       },
+       {
+        "t": "Plans are about rates, not cravings",
+        "l": "Spending is planned for months ahead as a share of income per period, not decided by momentary hunger.",
+        "b": "Examples of boys eating successive oranges mislead, since a shopper planning ahead treats every unit alike. That is why Knight rejects the idea of a \"consumer's surplus\": paying a dime for bread does not give you $999.90 of free satisfaction just because you would have paid a thousand for the first loaf.",
+        "q": "The quantities of economics are properly rates, the motives not desires immediately present to consciousness, but detached judgments of need or value.",
+        "p": 59
+       },
+       {
+        "t": "Each thing is worth what it costs",
+        "k": "join",
+        "l": "A rational chooser spreads resources so the last bit in each use yields the same value, which makes cost and value two sides of one fact.",
+        "b": "Relative value, cost as forgone alternatives, and planning in rates combine into Knight's \"Law of Choice\": apportion resources so equal amounts yield equal returns everywhere. At that point it is meaningless to ask whether cost causes value or value causes cost.",
+        "q": "each is worth what it costs, but also costs what it is worth.",
+        "p": 71
+       }
+      ]
+     },
+     {
+      "t": "The ideal market rests on heroic assumptions",
+      "l": "Perfect competition requires rational, fully informed, independent people trading costlessly, conditions Knight lists in order to expose them.",
+      "b": "His list includes complete rationality and knowledge of consequences, formal freedom, perfect mobility and endless divisibility, costless communication, no collusion or outside effects, no fraud or theft, and unchanging conditions.",
+      "c": [
+       {
+        "t": "The market organizes by rewards",
+        "l": "Free enterprise assigns people to jobs by letting each seek the best pay for what they own.",
+        "b": "Every society must assign tasks and share out rewards. A competitive economy does both at once through private ownership and voluntary exchange. It decides what to produce, organizes production, and sets aside resources for growth.",
+        "q": "it apportions tasks through the apportionment of rewards",
+        "p": 56
+       },
+       {
+        "t": "Free exchange is best only from where we start",
+        "l": "Competition gives the best outcome people will agree to, given whatever wealth they started with, and nothing more.",
+        "b": "Calling the competitive result socially ideal assumes the starting distribution of goods was ideal. All that can be claimed is that nobody would voluntarily trade away from it.",
+        "q": "free exchange tends toward that redistribution of goods which is the most satisfactory all around of any that can be obtained by voluntary consent all around.",
+        "p": 86
+       },
+       {
+        "t": "Prices become a shared yardstick",
+        "k": "join",
+        "l": "Constant trading turns everything into a common fund of value that people calculate with and even compete over.",
+        "b": "Market organization plus voluntary consent produces a published scale of exchange ratios. This splits life into earning and spending, encourages storing value against unknown needs, and turns wealth-getting into a game scored in money."
+       }
+      ]
+     },
+     {
+      "t": "Each agent earns what it adds",
+      "l": "When many people and machines make one product, competition pays each the extra output it is responsible for.",
+      "b": "This is the theory of \"imputation\" or distribution. Employers bid for each worker or machine up to the value it adds, and competition between firms drives pay to that level.",
+      "q": "In the absence of a law connecting distributive share with effective contribution our social system would be no system, but chaos.",
+      "p": 103,
+      "c": [
+       {
+        "t": "Diminishing returns separates contributions",
+        "l": "Because inputs can be combined in varying proportions, the value of adding one more unit of any input can be identified.",
+        "b": "Adding more of one input to fixed amounts of others raises output by less and less. This makes it possible to see what each unit contributes, and with small enough units these contributions add up to the whole product. Critics who say one worker's loss \"dislocates\" everything are thinking of tiny organizations and huge units."
+       },
+       {
+        "t": "Productivity is causation, not desert",
+        "l": "Saying a worker or machine \"produced\" something describes cause and effect, and says nothing about what it morally deserves.",
+        "b": "A cause is just the condition we single out, usually because it is the one we can control. Inherited talent is no more morally earned than inherited property, so earning an income does not prove deserving it.",
+        "q": "\"The\" cause of a phenomenon is merely that one of its necessary conditions which is for some practical reason crucial, generally from the standpoint of control.",
+        "p": 114
+       },
+       {
+        "t": "There are no natural factors of production",
+        "l": "Land, labor and capital are not three distinct kinds of thing; productive agents differ by endless degrees and substitute for one another.",
+        "b": "A ditch-digger is economically closer to a steam shovel than to a bookkeeper. Land is \"produced\" by exploration and development like any capital good, and training a worker is an investment like building a machine.",
+        "e": "A steam shovel can replace a crew of diggers, so they compete for the same job."
+       },
+       {
+        "t": "Under certainty nothing is left over",
+        "k": "join",
+        "l": "When every input is paid what it adds and units are small, those payments use up the whole product, leaving no profit.",
+        "b": "Diminishing returns makes each contribution identifiable. Treating productivity as plain causation lets every agent, person or thing, be priced the same way. With no fixed factors, all inputs form one competing fund. So the costs of goods, the incomes of their makers and the value of the goods are three names for the same social income, with no remainder."
+       }
+      ]
+     },
+     {
+      "t": "Time and growth need not create profit",
+      "l": "Even with saving, investment and steady progress, perfect foresight would still leave no profit.",
+      "b": "Knight extends the ideal economy through time and growth to check that neither breaks the no-profit result.",
+      "c": [
+       {
+        "t": "Interest does not prove impatience",
+        "l": "People value a dollar today above a dollar next year because interest exists, not the other way around.",
+        "b": "A neutral attitude to time would mean spreading consumption evenly, not spending it all at once. People's actual attitudes vary wildly, and saving is driven more by social standards, prestige and the urge to build than by any preference for the future.",
+        "q": "The fact of the existence of interest in society is wrongly taken as proving that men discount the future.",
+        "p": 131
+       },
+       {
+        "t": "Saving is abstinence, not waiting",
+        "l": "Most new capital is never consumed by the person who saved it, so saving is a permanent sacrifice.",
+        "b": "Economists replaced \"abstinence\" with \"waiting\", but Knight prefers the older word. Most of what is invested was produced for that purpose and passes on at death.",
+        "q": "Capital formation is the result of abstinence rather than waiting.",
+        "p": 133
+       },
+       {
+        "t": "Every kind of progress is an investment",
+        "l": "Growth in skills, capital, land, technique and wants all come from diverting present resources, so with foresight they all earn the same return.",
+        "b": "The classical writers thought wages and interest sat near long-run resting points. Knight argues those equilibria are an indefinite distance away. But as long as results can be foreseen, competition equalizes returns across every form of investment.",
+        "q": "No sort of change interferes with the no-profit adjustment if the law of the change is known.",
+        "p": 173
+       },
+       {
+        "t": "Without uncertainty, lending barely exists",
+        "k": "join",
+        "l": "In a perfectly foreseen world, borrowing money to buy equipment would be no different from renting it.",
+        "b": "Interest, impatience, abstinence and foreseen progress together give only a capitalization rate, not a true share of income. The loan exists mainly to separate owning a value from bearing changes in that value, which only matters when the future is uncertain."
+       }
+      ]
+     },
+     {
+      "t": "Perfect competition undermines itself",
+      "l": "The conditions for ideal competition are partly impossible and would, if met, push the economy toward monopoly.",
+      "b": "Chapter VI covers the minor prerequisites, apart from knowledge, and finds them shaky.",
+      "c": [
+       {
+        "t": "Big indivisible units leave joint surpluses",
+        "l": "When key inputs come in large lumps, part of a group's output can't be traced to any one member.",
+        "b": "A person can't be split between firms, and partners or railway tracks come in large blocks. Their joint surplus is then divided by bargaining power or by fairness, not by competition."
+       },
+       {
+        "t": "Monopoly is productive in the causal sense",
+        "l": "Controlling a scarce input or brand really does cause extra value, even if society might prefer it didn't.",
+        "b": "An artificial restriction has the same effect as a physical one. Patents, trademarks and corners all create value for their owners. Whether that is good policy is a separate, moral question."
+       },
+       {
+        "t": "Deals spill onto outsiders",
+        "l": "Most bargains affect people who are not party to them, so free contract goes too far in some cases and not far enough in others.",
+        "b": "Education and communication benefit outsiders and get underproduced, while damaging land uses get overproduced. People also care about each other, not just about goods, and theory underrates that.",
+        "e": "A factory that raises a neighbourhood's land values gets nothing for it, and one that lowers them pays nothing."
+       },
+       {
+        "t": "Frictionless competition would breed monopoly",
+        "k": "join",
+        "l": "If organizing were free, sellers could always gain by combining into blocks until competition disappeared.",
+        "b": "Indivisibility, causal monopoly and spillovers all point the same way. A combined block captures more than its members' separate contributions, taken from the other inputs it works with. Only human limits on managing large organizations have kept this from happening."
+       }
+      ]
+     },
+     {
+      "t": "Knowledge is the one crucial condition",
+      "k": "join",
+      "l": "Strip away every other simplification and the no-profit result survives, except the assumption that people know what they are doing.",
+      "b": "Relative choice, the ideal market, payment by contribution and foreseen growth all deliver costs equal to values. The cracks in Chapter VI are real but secondary. The thing that cannot be dropped is perfect knowledge, so the gap between ideal and real competition has to be explained by its absence.",
+      "q": "that men must know what they are doing, and not merely guess more or less accurately.",
+      "p": 20
+     }
+    ]
+   },
+   {
+    "t": "Uncertainty is risk you cannot measure",
+    "l": "Knight separates known odds, which he calls risk, from situations so unique that no odds can be found, which he calls uncertainty.",
+    "b": "Chapter VII is a short theory of knowledge. It asks how living things predict anything at all, how far prediction can go, and what kinds of probability we actually rely on.",
+    "c": [
+     {
+      "t": "Life acts on inferences about the future",
+      "l": "Conscious behavior means reacting to a situation before it happens, based on what we infer from what we see now.",
+      "b": "Consciousness exists to let organisms see things coming. Every action involves four chances of error: perceiving the present, predicting what would happen anyway, predicting the effect of our action, and carrying out the action as planned.",
+      "q": "We perceive the world before we react to it, and we react not to what we perceive, but always to what we infer.",
+      "p": 201
+     },
+     {
+      "t": "Knowledge rests on things behaving consistently",
+      "l": "We can predict only because objects keep their ways of behaving and fall into manageable kinds.",
+      "b": "There are far too many things in the world to know individually. We cope by assuming similar things act alike, and by grouping things now by one property and now by another. Where things change in truly new ways, reasoning breaks down.",
+      "q": "that the world is made up of things, which, under the same circumstances, always behave in the same way.",
+      "p": 204
+     },
+     {
+      "t": "Most decisions are intuitive estimates",
+      "l": "Everyday and business choices rest on quick judgment, not on measured analysis.",
+      "b": "Exact measurement is possible only for narrow physical questions in a laboratory. Ordinary decisions emerge from a mostly unconscious process, much as a forgotten name suddenly comes back.",
+      "q": "Prophecy seems to be a good deal like memory itself, on which it is based.",
+      "p": 211
+     },
+     {
+      "t": "Probability comes in three kinds",
+      "l": "Some odds are calculated in advance, some are counted from past cases, and some are mere estimates with nothing to count.",
+      "c": [
+       {
+        "t": "A priori odds come from reasoning",
+        "l": "With a fair die, we know the chances from its structure without throwing it at all.",
+        "b": "Here we are confident that the remaining causes are truly indifferent. Knight thinks this reflects real indeterminacy in the world, not just our ignorance. Such odds are almost never found in business.",
+        "q": "we know in a positive sense that there is no reason",
+        "p": 222,
+        "e": "Nobody throws a perfect die 100,000 times to learn that a six comes up one time in six."
+       },
+       {
+        "t": "Statistical odds come from counting cases",
+        "l": "For fires or deaths we learn the chances only by tabulating many past instances.",
+        "b": "Such groups are never perfectly alike, so insurers keep refining classes and adjusting for special features. Paradoxically, perfectly identical cases would give certainty, not probability.",
+        "q": "if we had absolutely homogeneous groups we should have uniformity and not probability in the result",
+        "p": 218,
+        "e": "The chance a given building burns this year can only be estimated from records of similar buildings."
+       },
+       {
+        "t": "Estimates have no class to count",
+        "l": "Most real judgments concern one-off situations, so there is no group of similar cases to learn the odds from.",
+        "b": "A manufacturer deciding whether to double his plant cannot look up the success rate of \"decisions like this one\". He forms an estimate, and also an estimate of how far to trust it.",
+        "q": "The essential and outstanding fact is that the \"instance\" in question is so entirely unique that there are no others",
+        "p": 226
+       },
+       {
+        "t": "Only measurable odds can be grouped away",
+        "k": "join",
+        "l": "The first two kinds can be pooled into near-certainty, but estimates about unique situations cannot.",
+        "b": "Calculated and counted probabilities both rest on classes of cases, so they can be insured. Estimates have no class, so the uncertainty they carry stays with whoever decides.",
+        "q": "Business decisions, for example, deal with situations which are far too unique, generally speaking, for any sort of statistical tabulation to have any value for guidance.",
+        "p": 231
+       }
+      ]
+     },
+     {
+      "t": "True uncertainty is an estimate of an estimate",
+      "k": "join",
+      "l": "Business uncertainty is a judgment about how far to trust one's own judgment in a situation that has no precedent.",
+      "b": "Because we act on inference, depend on rough regularities, and mostly use intuition, the third kind of probability dominates real life. This is the uncertainty that cannot be insured and so can produce profit. Knight reserves \"risk\" for the measurable kind and \"uncertainty\" for this one.",
+      "q": "The practical difference between the two categories, risk and uncertainty, is that in the former the distribution of the outcome in a group of instances is known",
+      "p": 233
+     }
+    ]
+   },
+   {
+    "t": "Society reorganizes itself to tame uncertainty",
+    "l": "Many economic institutions exist to shrink uncertainty by pooling cases, handing it to specialists, and buying better information.",
+    "b": "Chapter VIII lists the methods: pooling cases, specialization, control of the future, better prediction, spreading losses thinly, and steering away from very uncertain lines of work.",
+    "c": [
+     {
+      "t": "People differ in facing the unknown",
+      "l": "People vary in foresight, planning, execution, self-confidence and appetite for chance, and that makes specialization possible.",
+      "b": "Each of these abilities varies further in accuracy, speed, how far ahead it looks, and how wide a field it covers. What drives action is felt confidence, not true ability. Most people also overrate their own luck and pay too much for small chances of big prizes."
+     },
+     {
+      "t": "Producers forecast for the crowd",
+      "l": "Firms make goods for a market before anyone orders them, because predicting many buyers is easier than predicting one.",
+      "b": "Consumers rarely contract in advance, since they do not know what they will want. A producer selling to thousands can rely on averages. This is the most basic way uncertainty shapes the economy: production for a general market.",
+      "q": "It turns out that an outsider can foresee the wants of a multitude with more ease and accuracy than an individual can attain with respect to his own.",
+      "p": 241
+     },
+     {
+      "t": "Pooling turns many cases into near-certainty",
+      "l": "Grouping uncertain cases lets gains and losses cancel out, through insurance or through bigger firms.",
+      "c": [
+       {
+        "t": "Insurance works where cases can be classed",
+        "l": "Insurance is most exact for deaths, rougher for fires, and weakest for sickness, accidents or one-off events.",
+        "b": "Life insurance nearly matches mathematical probability. Fire insurance relies heavily on judgment and covers only direct losses. Even Lloyd's odd policies work because many guesses together tend to balance out."
+       },
+       {
+        "t": "Firms pool what insurers cannot",
+        "l": "Risks tied to someone's own judgment carry a moral hazard, so they are pooled inside larger firms and corporations instead.",
+        "b": "An outside insurer can't check the inner basis of a business decision. Growing the firm, forming partnerships and then corporations brings more decisions under one roof and lets investors spread holdings. Limited liability alone only shifts losses onto creditors."
+       },
+       {
+        "t": "Grouping succeeds by degrees",
+        "k": "join",
+        "l": "No uncertainty is wholly unique or wholly classifiable, so pooling always works partly.",
+        "b": "Insurance handles what can be described from outside. Firms handle what needs unity of interest. Between them, every degree of uniqueness gets some reduction, but never zero."
+       }
+      ]
+     },
+     {
+      "t": "Specialists take on the uncertainty",
+      "l": "Speculators, promoters and lessors take uncertain parts of business off others' hands, both pooling them and judging them better.",
+      "b": "A miller hedges against price changes with a speculator who is in the market thousands of times. Promoters launch many ventures, expecting some to fail. Unlike an insurer, a specialist substitutes better judgment for the original owner's, so the uncertainty itself shrinks."
+     },
+     {
+      "t": "Information and guidance become products",
+      "l": "A large share of the economy sells information, persuasion and advice, all because the future is unknown.",
+      "b": "Market reports, trade journals and government statistics serve producers. Advertising informs, persuades or creates wants for consumers. Consultants go further and prescribe what to do. For the market, it doesn't matter whether the information is true: if buyers pay for a brand name, the name is part of the product."
+     },
+     {
+      "t": "Taming uncertainty becomes management",
+      "k": "join",
+      "l": "Because better judgment is the main way to reduce uncertainty, dealing with it merges into running the business.",
+      "b": "Different abilities, production for markets, pooling, specialists and information all point to one function: someone must decide and stand behind decisions about an uncertain future. That is the entrepreneur, the subject of the next part."
+     }
+    ]
+   },
+   {
+    "t": "Profit pays judgment that cannot be priced",
+    "l": "Entrepreneurs guarantee others fixed pay and keep whatever is left, and that leftover depends on how wrong everyone's guesses were.",
+    "b": "Chapters IX and X imagine uncertainty added to the ideal economy and trace the result: the enterprise system, the wage contract, and two kinds of income, fixed contractual income and residual profit.",
+    "q": "Profit arises out of the inherent, absolute unpredictability of things",
+    "p": 311,
+    "c": [
+     {
+      "t": "Uncertainty turns doing into deciding",
+      "l": "Once the future is unknown, deciding what to do becomes the main task, and it gets concentrated in a few hands.",
+      "c": [
+       {
+        "t": "Deciding becomes the main task",
+        "l": "Without uncertainty, managers would be just another kind of worker; with it, judgment takes priority over execution.",
+        "b": "Like the evolution of a head in animals, firms centralize decision-making in those with most foresight and ability to direct others.",
+        "q": "With uncertainty present, doing things, the actual execution of activity, becomes in a real sense a secondary part of life; the primary problem or function is deciding what to do and how to do it.",
+        "p": 268
+       },
+       {
+        "t": "The confident insure the timid",
+        "l": "Bold people guarantee cautious people a fixed income in return for the right to direct their work and keep the results.",
+        "b": "This \"double contract\" works only if confidence and good judgment usually go together, which in the large they must.",
+        "q": "the confident and venturesome \"assume the risk\" or \"insure\" the doubtful and timid",
+        "p": 269,
+        "e": "A worker takes a fixed wage; the employer keeps the gain or loss from the year's sales."
+       },
+       {
+        "t": "Responsibility and control cannot be split",
+        "k": "join",
+        "l": "Whoever directs economic activity in a free society must also bear the results of those decisions.",
+        "b": "Concentrated decisions plus guarantees to others produce enterprise and the wage system. People will not submit to direction without a guarantee, and nobody will guarantee without directing.",
+        "q": "The essence of enterprise is the specialization of the function of responsible direction of economic life",
+        "p": 271
+       }
+      ]
+     },
+     {
+      "t": "Profit is what is left after contracts",
+      "l": "Wages, rents and interest are fixed in advance by bidding; the entrepreneur gets whatever remains, positive or negative.",
+      "c": [
+       {
+        "t": "Fixed incomes follow the market's average guess",
+        "l": "The going wage reflects what employers as a group expect labor to be worth, not any single employer's view.",
+        "b": "An employer who thinks a worker is worth far more still pays only the market rate. That rate is set by the marginal bids of all employers, each judging uncertain future output and prices."
+       },
+       {
+        "t": "Optimism or timidity sets total profit",
+        "l": "Profits are high when capable entrepreneurs are few and others are cautious, and losses follow when many are overconfident.",
+        "b": "Scarcity of ability matters less than how boldly entrepreneurs as a class bid up the inputs they hire. A population of low ability and high courage would earn negative profits on the whole, made up from their other incomes."
+       },
+       {
+        "t": "Profit is a margin of error",
+        "l": "Unlike rent, profit is not the product of anything; it is the gap left by mistaken forecasts.",
+        "b": "Rent is what land adds after other inputs are paid for their products. Profit is what remains after inputs are paid by the market's collective bid, so it measures how far that bid erred."
+       },
+       {
+        "t": "Known skill gets competed away",
+        "k": "join",
+        "l": "If everyone knew each entrepreneur's true ability, competition would push that ability's reward into a wage.",
+        "b": "Market-average guesses, collective boldness and the error margin together show that profit lasts only where ability is unknown. Even European traders exploiting uninformed peoples lose their extra gains once enough of them compete."
+       }
+      ]
+     },
+     {
+      "t": "Control means choosing who decides",
+      "l": "In big organizations, real control lies in picking the people who will make the decisions.",
+      "b": "Shareholders elect directors who choose officers who choose subordinates. Since business has one end, making money, all its decisions concern means, and the crucial means is people.",
+      "q": "What we call \"control\" consists mainly of selecting some one else to do the \"controlling.\"",
+      "p": 291,
+      "c": [
+       {
+        "t": "Even laborers meet uncertainty routinely",
+        "l": "Every job involves some unexpected situations, but if the worker's competence is known, handling them is just routine.",
+        "b": "Purely repetitive work goes to machines. What remains needs judgment, but an employer can predict a worker's ability to cope, so the worker bears no real uncertainty and earns a fixed wage.",
+        "q": "It is the function of the operative in industry to deal with uncertainty as a matter of routine!",
+        "p": 295
+       },
+       {
+        "t": "The salaried manager is not the entrepreneur",
+        "l": "A hired president exercises judgment as a routine job; the real decision was made by those who hired him.",
+        "b": "The same logic runs up the ladder: foreman, superintendent, general manager. The apparent split between control and risk in a corporation is an illusion.",
+        "q": "in organized activity the crucial decision is the selection of men to make decisions",
+        "p": 297
+       },
+       {
+        "t": "Responsibility ends with owners of wealth",
+        "l": "The final judgment rests with those whose property backs the guarantees, though lenders and workers share a little.",
+        "b": "Only someone with wealth or pledged earning power can really guarantee others. So control falls to owners, spread across stocks, bonds and bank loans in every gradation. Wherever a guarantee is imperfect, the person relying on it shares in both uncertainty and control."
+       },
+       {
+        "t": "Knowing men replaces knowing things",
+        "k": "join",
+        "l": "Organized life depends less on understanding nature than on judging the people who understand it.",
+        "b": "Routine workers, hired managers and owning directors form one chain in which each level judges the level below. The only true uncertainty left is in judging human capacity, which is itself a capacity to meet uncertainty."
+       }
+      ]
+     },
+     {
+      "t": "Pure profit differs from interest and wages",
+      "l": "An owner's income usually mixes ordinary returns on his property and work with a pure residue, which is profit proper.",
+      "b": "Classical economists lumped profit with interest; Americans separated \"wages of management\". Knight finds the link to property far more common than to managerial labor. Saleable good-will is property; good-will tied to the person earns a wage. Pure profit is what remains after all of these are counted at market rates."
+     },
+     {
+      "t": "Evaluated skill becomes a wage",
+      "k": "join",
+      "l": "Whatever part of an entrepreneur's success can be predicted gets paid as salary; only the unpredictable remainder is profit.",
+      "b": "Uncertainty creates the decider, contracts make his income residual, control turns out to mean choosing people, and the residue is separated from ordinary returns. So profit is income that competition cannot impute to anything, because nobody can tell in advance whose judgment is good.",
+      "q": "in an individual case there is no way of telling good judgment from good luck, and a succession of cases sufficient to evaluate the judgment or determine its probable value transforms the profit into a wage.",
+      "p": 311
+     }
+    ]
+   },
+   {
+    "t": "Free enterprise has costs, limits and rivals",
+    "l": "Concentrating uncertainty in property owners works, but it is no ideal: profits are probably negative overall and free contract is not real freedom.",
+    "b": "Chapter XII turns to policy. Knight weighs the enterprise system against alternatives without endorsing either.",
+    "c": [
+     {
+      "t": "Reducing uncertainty always costs something",
+      "l": "More research, bigger organizations or slower progress could cut uncertainty, but each has a price.",
+      "b": "Bigger organization costs individual freedom. Slowing change costs progress. And it is unclear how bad uncertainty really is, since people seek it as well as avoid it. How to spread it among people matters as much as how much there is."
+     },
+     {
+      "t": "Freedom of contract is not freedom",
+      "l": "The right to trade what you own gives real freedom only in proportion to how much you own.",
+      "b": "Ownership traces back to what one inherited, plus earlier deals, plus luck. Calling this a move from \"status\" to \"contract\" hides that contract only changes status by agreement. Owning one's own powers matters more than owning things, yet in a machine age the line between them blurs.",
+      "q": "The actual content of freedom of contract depends entirely on what one owns.",
+      "p": 351
+     },
+     {
+      "t": "Business as a whole probably loses money",
+      "l": "Knight suspects entrepreneurs together earn less than market returns on what they put in, so they pay to bear uncertainty.",
+      "b": "Business people are optimistic, overrate their own luck, bid against rivals as at an auction, cling to failing ventures, and value being their own boss. Professions with a few big prizes likewise pay less on average. Statistics are thin, but they point the same way.",
+      "q": "The writer is strongly of the opinion that business as a whole suffers a loss.",
+      "p": 365
+     },
+     {
+      "t": "Business is a game played to win",
+      "l": "The rich work hard not to consume more but to excel, which a well-run public system might also harness.",
+      "b": "Big shareholders are really social functionaries. Their drive is to win at the biggest game going. Socialism could tap the same drive only if political machinery could pick capable managers and judge them on results, not by spoils.",
+      "q": "The real motive is the desire to excel, to win at a game, the biggest and most fascinating game yet invented, not excepting even statecraft and war.",
+      "p": 360
+     },
+     {
+      "t": "Socialism's danger is timidity, not waste",
+      "l": "Public managers tend to play safe, so the real risk of state control is stagnation.",
+      "b": "Corporations look democratic but are run by small groups of insiders, and most stockholders are really creditors. A public enterprise answerable to everyone would weaken each person's sense of responsibility.",
+      "q": "The real trouble with bureaucracies is not that they are rash, but the opposite.",
+      "p": 361
+     },
+     {
+      "t": "Each generation must inherit a working world",
+      "l": "Any reform must solve how goods, skills and habits pass to newborns who arrive with nothing.",
+      "b": "Private family, property and inheritance are one crude solution. Even confiscating estates would leave culture, training and \"pull\" as inherited advantages. True equality of opportunity seems out of reach while the private family exists, as Plato saw."
+     },
+     {
+      "t": "No single system fits every purpose",
+      "k": "join",
+      "l": "Each way of organizing has its own costs, so the task is to give each its proper sphere, approached with caution.",
+      "b": "Uncertainty is costly to reduce, free contract favors owners, profits are probably negative, the game motive could be redirected, bureaucracy tends to stall, and continuity between generations constrains everything. None of this settles the case for or against free enterprise. It defines the problem.",
+      "q": "In the ultimate society, no doubt, every conceivable type of organization machinery will find its place",
+      "p": "ix"
+     }
+    ]
+   },
+   {
+    "t": "A changing world runs on bets about its future",
+    "k": "join",
+    "l": "Because progress keeps producing the new, uncertainty can never be abolished, and private enterprise is how modern society chose to live with it.",
+    "b": "The puzzle points to true uncertainty. The ideal model shows knowledge is the crucial missing piece. Theory of knowledge defines uncertainty. Institutions grow up to tame it. Enterprise and profit are what is left untamed. The social chapter shows the arrangement has costs. Chapter XI adds that progress is the main source of uncertainty, so the arrangement is rooted in growth itself.",
+    "q": "the really far-reaching effects of change are not the results of the fact of change itself, but of the uncertainty which is involved in a changing world.",
+    "p": 147,
+    "c": [
+     {
+      "t": "Knowledge needs a future both new and familiar",
+      "l": "We need knowledge only because the future differs from the past, but we can have it only because the future resembles the past.",
+      "b": "We explain change by finding laws that do not change, and where that fails, by grouping cases into probabilities. Both methods have limits, and real decisions fall back on estimates.",
+      "q": "the existence of a problem of knowledge depends on the future being different from the past, while the possibility of the solution of the problem depends on the future being like the past.",
+      "p": 313
+     },
+     {
+      "t": "New knowledge is the least predictable change",
+      "l": "Inventions and discoveries can't be forecast in detail, since forecasting them would mean making them.",
+      "b": "Population growth and saving are fairly steady. Invention, discovery of resources and new wants are not. Organized research makes results somewhat predictable in bulk. Ideas are cheap to copy, so inventors rely on secrecy or patents, which Knight calls a crude reward that rarely reaches the real pioneer."
+     },
+     {
+      "t": "Capital is built by betting surpluses on the future",
+      "l": "Savers set aside goods so others can build equipment, and interest pays for handing over that bet.",
+      "b": "Saving supports the people who build new equipment while they build it. Turning savings into the right equipment needs the highest business judgment, so it is specialized, and the loan market handles it. At any moment the interest rate reflects the return on new investment, not people's impatience."
+     },
+     {
+      "t": "Capitalization turns forecasts into fortunes",
+      "l": "A business expected to earn more can be sold at once for its whole future value, so good guesses or luck create instant wealth.",
+      "b": "This is why speculation is so tempting, and why insiders can enrich themselves by manipulating policy or news. Credit-fed booms and busts multiply the gains and losses. Behind it all is a drive to own, not to consume.",
+      "q": "the dynamic urge back of modern economic life is the desire to increase wealth, rather than a desire to consume goods",
+      "p": 320
+     },
+     {
+      "t": "An open future is both burden and point",
+      "k": "join",
+      "l": "Uncertainty makes economic life hard, but a world without it would not be worth living in.",
+      "b": "Knowledge always needs a partly new future, new knowledge is the least predictable change, capital is a bet on that future, and capitalization turns the bet into fortunes. Uncertainty therefore cannot be engineered away, and people would not want it to be. Private property's real justification is that it spurs progress, not that it uses resources best. Its real test is whether it keeps life interesting as well as productive.",
+      "q": "Man's chief interest in life is after all to find life interesting, which is a very different thing from merely consuming a maximum amount of wealth.",
+      "p": 369
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1075 @@
+{
+ "slug": "helmholtz-on-the-sensations-of-tone",
+ "title": "On the Sensations of Tone",
+ "author": "Hermann von Helmholtz",
+ "year": "1863",
+ "kind": "book",
+ "themes": [
+  "Science and thinking",
+  "Story",
+  "art and craft"
+ ],
+ "source": {
+  "label": "On the Sensations of Tone, third English edition (1895) of Alexander J. Ellis's translation of the fourth German edition; page numbers are that edition's printed pages. Too long for one call, so it was mapped in two halves: the physics and physiology of tone first, then the musical scales, harmony and temperament. The two part maps are kept as they were generated and joined here by hand, so the root and the closing join are editorial rather than generated."
+ },
+ "tree": {
+  "t": "Physics sets limits, musicians invent inside them",
+  "l": "Helmholtz traces tone, consonance and dissonance back to vibrating air and the machinery of the ear, then shows that scales, keys and chords are historical inventions that work because they fit those physical facts, not because nature dictated them.",
+  "c": [
+   {
+    "t": "Music rests on how the ear hears",
+    "l": "Tone colour, consonance and even the shape of scales can be traced to the physics of vibration and the way the ear breaks sound into simple tones, though scales also carry the stamp of changing taste.",
+    "b": "Helmholtz sets out to join two fields that had stayed apart: the physics and physiology of sound, and the theory of music. Musicians had long known that consonant intervals match simple number ratios, but nobody could say why.\n\nHis answer runs in three steps. Every musical tone is really a bundle of simple tones (**partials**). The ear sorts sound into these simple tones, much as a set of tuned strings would. When two notes sound together, partials that nearly coincide produce **beats**, and fast beats are what we hear as roughness or dissonance.\n\nThe last part of the book adds a caution: the scales and keys built on top of this are partly artistic choices that differ between peoples and periods.",
+    "q": "Music stands in a much closer connection with pure sensation than any of the other arts.",
+    "p": 2,
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "A physiologist and physicist spent eight years building new instruments to answer a question first posed by Pythagoras.",
+      "k": "context",
+      "b": "Helmholtz was professor of physiology at Heidelberg when the book first appeared in 1863. A king paid for his apparatus for building artificial vowels, and a science prize paid for a harmonium tuned in perfectly pure intervals.\n\nThe puzzle he inherited was ancient. Pythagoras knew that strings in the ratios 1:2, 2:3 and 3:4 give the Octave, Fifth and Fourth, but music theory had only ever said that the mind enjoys simple ratios. Acoustics had helped instrument makers and nobody else.\n\nCritics attacked him from both sides. Some called the theory too mechanical, others wanted every rule of harmony turned into arithmetic. He took the opposite complaints as a sign that he had found roughly the right path.",
+      "q": "In laying before the Public the result of eight years' labour",
+      "p": "vi"
+     },
+     {
+      "t": "A musical tone is a chord of simple tones",
+      "l": "What sounds like one note from an instrument is really a stack of simple tones at whole-number multiples of the lowest one.",
+      "b": "Part I of the book establishes this one surprising fact and tests it from several angles: by mathematics, by sympathetic resonance in objects outside the ear, and by careful listening.",
+      "c": [
+       {
+        "t": "Tones are periodic, noises are not",
+        "l": "A musical tone comes from a motion that repeats exactly at equal intervals, while a noise comes from irregular motion.",
+        "b": "Noises like rushing wind or rattling carts are quick, irregular mixtures of sounds. A musical tone strikes the ear as a smooth, unchanging sound. Helmholtz shows this matches a **periodic** vibration of the air, one that returns to the same state again and again.\n\nSound travels like ripples on a pond. The wave moves forward, but each bit of air only shakes back and forth around its own place, the way a floating chip bobs without drifting.\n\nBecause tones are the simpler element, the book studies them first.",
+        "q": "musical tones are the simpler and more regular elements of the sensations of hearing",
+        "p": 8,
+        "e": "Pressing every key in two octaves of a piano at once turns musical tones into a noise."
+       },
+       {
+        "t": "Each feature of a tone has a physical cause",
+        "l": "Loudness, pitch and tone colour each depend on a different property of the vibration.",
+        "b": "Tones differ in three ways: force (loudness), pitch, and **quality** (tone colour), the thing that lets you tell a violin from a flute on the same note. Each must correspond to something in the wave.",
+        "c": [
+         {
+          "t": "Pitch is the number of vibrations",
+          "l": "Pitch depends only on how many vibrations happen per second, not on how they are produced.",
+          "b": "The **siren** proves this neatly. A spinning disc with a ring of holes lets out a puff of air each time a hole passes a pipe. The pitch number is just holes times turns per second. Holes of any shape, or a metal point tapping the holes instead of air, give the same pitch.\n\nMusically useful tones run from about 40 to 4000 vibrations a second, seven octaves. Audible ones run from about 20 to 40,000, roughly eleven. The eye, by contrast, sees colours spanning only a little over an octave.",
+          "e": "Rings of 8 and 16 holes blown on the same disc always give an Octave, however fast it spins."
+         },
+         {
+          "t": "Consonances match small-number ratios",
+          "l": "Pleasant intervals correspond to pitch numbers in ratios of small whole numbers.",
+          "b": "Using the siren, Helmholtz confirms the old law. Octave 1:2, Fifth 2:3, Fourth 3:4, major Third 4:5, minor Third 5:6, major Sixth 3:5. Apart from the minor Sixth (5:8), every consonance inside an Octave uses only the numbers 1 to 6.\n\nThis had been treated as a deep mystery since Pythagoras. The book's second part explains it."
+         },
+         {
+          "t": "Quality must lie in the wave's shape",
+          "l": "Since loudness is the size of the swing and pitch is its rate, tone colour can only depend on how the motion unfolds within each cycle.",
+          "b": "Picture the motion drawn as a curve over time. A pendulum or tuning fork traces a smooth wave. A hammer lifted slowly by a water wheel and then dropped traces a sawtooth. A violin string behaves like that hammer.\n\nHelmholtz calls this the **form of vibration**. It must carry tone colour by elimination, but he will show the link is subtler than it looks: different forms can give the same colour."
+         },
+         {
+          "t": "Three features of a tone, three features of the wave",
+          "l": "Loudness comes from swing size, pitch from repetition rate, and colour from the shape of each repetition.",
+          "k": "join",
+          "b": "The siren pins pitch to rate. Watching a string fade pins loudness to swing size. That leaves shape for colour, and the strange fact that the ear hears shape as a set of extra tones opens the next step."
+         }
+        ]
+       },
+       {
+        "t": "Any repeating wave splits into simple ones",
+        "l": "Every periodic vibration can be built in exactly one way from simple pendulum-like vibrations at 1, 2, 3, 4 and more times its rate.",
+        "b": "The French mathematician Fourier proved this. Helmholtz pairs it with **Ohm's law** of hearing: only a pendulum-like (simple, or sine) vibration is heard as one pure tone, and any other periodic motion is heard as the series of simple tones it contains.\n\nThe lowest is the **prime**; the others are **upper partials** or harmonics, forming the series Octave, Twelfth, double Octave, major Third above that, and so on. The eye can't spot them by looking at the wave's curve; sharp corners in the curve simply mean strong high partials.",
+        "e": "A low C contains, faintly, the c above it, the g above that, and further notes of the harmonic series."
+       },
+       {
+        "t": "Resonance proves the partials are real",
+        "l": "Objects that vibrate in sympathy respond to the partials of a sound, showing those partials exist in the air and not just in our heads.",
+        "b": "One could object that splitting a wave into sine waves is just a mathematician's trick. Helmholtz answers with experiments that use no ear at all.",
+        "c": [
+         {
+          "t": "Bodies swing along with their own pitch",
+          "l": "A body that keeps vibrating once struck can be set going by small pushes that arrive at its own rhythm.",
+          "b": "A boy can ring a huge church bell by pulling at the right moment each swing. Sing into an open piano and the matching string echoes back. Massive bodies that ring a long time, like tuning forks, respond only to an almost exact match; a bit of wax on one fork stops it answering its twin. Light, quickly damped bodies like membranes respond to a wider range.",
+          "e": "A singer's note can set a wine glass ringing when it hits the glass's own pitch."
+         },
+         {
+          "t": "Resonators pick single partials out of a sound",
+          "l": "Glass spheres tuned to one pitch, held to the ear, make that one simple tone ring out loudly from any mixture.",
+          "b": "Helmholtz's **resonators** are hollow spheres with a small neck that fits the ear. Each strongly reinforces one pitch. Put one to your ear and its tone 'brays' whenever it is present, even as an upper partial of a much lower note. Even untrained ears can then pick out partials that previously only a few experts could hear."
+         },
+         {
+          "t": "Plucking at a node removes those partials",
+          "l": "A string plucked at a point where some partial would stay still produces none of that partial.",
+          "b": "This is Thomas Young's law. Pluck a string at its middle and all the even-numbered partials vanish, giving a hollow sound. Pluck at a third of its length and the 3rd, 6th, 9th partials vanish. Touching the string at a node afterwards silences everything except partials with a node there, and the results agree with what resonators and the ear report."
+         },
+         {
+          "t": "Partials exist outside the ear",
+          "l": "A tone's partials are as physically real as the colours hidden in white light.",
+          "k": "join",
+          "b": "Sympathetic swinging shows the physical principle, resonators show it for real sounds, and string experiments show it agrees with Fourier's prediction exactly. So the analysis into simple tones is a fact of nature, not a convenience of calculation.",
+          "q": "every individual partial tone exists in the compound musical tone produced by a single musical instrument, just as truly … as the different colours of the rainbow exist in the white light",
+          "p": 48
+         }
+        ]
+       },
+       {
+        "t": "Hearing partials takes trained attention",
+        "l": "The partials are always there, but we usually hear them as part of the note rather than as separate tones.",
+        "b": "A helpful trick is to first sound the partial softly on its own, for instance as a harmonic on a string, then sound the full note and listen for it. Musicians are not automatically better at this.",
+        "q": "Success depends rather upon a peculiar power of mental abstraction or a peculiar mastery over attention, than upon musical training.",
+        "p": 49,
+        "c": [
+         {
+          "t": "We notice sensations only as needed",
+          "l": "We attend to our sensations only as far as they help us recognise outside things, so parts that always come together go unnoticed.",
+          "b": "Helmholtz distinguishes perceiving a sensation **synthetically**, where it only colours our idea of an object, from perceiving it **analytically**, as a distinct part of what we feel. Many examples: taste mixed with smell, the feeling of wetness made of cold plus smooth gliding, depth in vision from two slightly different eye images. In each case we use the parts without noticing them."
+         },
+         {
+          "t": "Partials fuse because they move together",
+          "l": "Partials of one note start, swell and stop together, so nothing separates them in our experience.",
+          "b": "Notes from different instruments begin at different moments and carry their own noises, which helps the ear keep them apart. Partials share every change of their note. Two bottles blown together at an Octave can even merge so that the upper one seems to vanish into a changed vowel-like colour of the lower."
+         },
+         {
+          "t": "Unnoticed partials are felt as brightness",
+          "l": "Even when we don't hear them separately, partials make a note sound brighter and change its colour.",
+          "k": "join",
+          "b": "Because attention follows objects, and because partials always arrive together, we normally hear them only as quality. But they never stop acting: a tone rich in partials sounds higher and brighter than a pure tone of the same pitch, and people easily misjudge pitch by an Octave when colours differ."
+         }
+        ]
+       },
+       {
+        "t": "Every musical tone is a bundle of partials",
+        "l": "Almost all musical sounds are compounds of a prime and its harmonic upper partials, and these partials are often strong.",
+        "k": "join",
+        "b": "Periodicity defines a tone, Fourier says it splits into harmonics, resonance shows the harmonics exist physically, and attention studies explain why we rarely notice them. Earlier theory treated upper partials as a curiosity. Helmholtz makes them central: the first few are often nearly as loud as the prime.",
+        "q": "upper partial tones are, with a few exceptions already named, a general constituent of all musical tones",
+        "p": 58
+       }
+      ]
+     },
+     {
+      "t": "Tone colour is the recipe of partials",
+      "l": "What makes instruments and vowels sound different is which partials are present and how strong each one is.",
+      "b": "Chapter V surveys real instruments and the human voice, and Chapter VI tests whether anything else, such as the timing of the partials, also matters.",
+      "c": [
+       {
+        "t": "Simple tones sound soft but dull",
+        "l": "A tone with no upper partials, like a tuning fork over a resonance box, is very mild, and in the bass it sounds empty.",
+        "b": "Wide stopped organ pipes and tuning forks give nearly pure tones. They are free of any harshness, but deep ones seem dull and strangely low, and high ones bright but weak. Add the first few partials and the sound becomes richer and more musical, like a soft major chord built into one note."
+       },
+       {
+        "t": "How a string is struck shapes its colour",
+        "l": "On strings, the method and place of exciting the string decide which partials sound and how loudly.",
+        "b": "Strings are the one case where theory can predict the partials exactly, so they make a good test bed.",
+        "c": [
+         {
+          "t": "The striking point removes partials",
+          "l": "Striking a string at a node of some partial wipes that partial out.",
+          "b": "Piano hammers usually strike between a seventh and a ninth of the string's length from the end. This silences or weakens the 7th and 9th partials, the first ones that don't fit the major chord of the prime, while keeping the first six."
+         },
+         {
+          "t": "Soft hammers dull, hard edges tinkle",
+          "l": "A hard, quick blow excites many high partials, while a soft, slow blow keeps the sound mellow.",
+          "b": "Plucking with a sharp point or striking with metal gives a thin, tinkling, 'poor' tone where high partials swamp the prime. Felt-covered hammers stay on the string a little while, and partials whose period is short compared with that contact are damped. Heavier, softer hammers are used for the bass, lighter ones for the treble."
+         },
+         {
+          "t": "A good bow gives steady, even vibration",
+          "l": "A bowed string is dragged along then snaps back, producing all the partials, and fine instruments keep this motion very even.",
+          "b": "Watching a violin string through his **vibration microscope**, Helmholtz found each point moves at a steady speed one way, then jumps back. The string clings to the bow and slips. All partials are present, fading as they rise. Scratchy tone shows up as sudden jumps in the pattern, and an old Italian violin held the pattern steadier than newer ones.",
+          "q": "This great uniformity of vibration is evidently the reason of the purer tone of these old instruments",
+          "p": 85
+         },
+         {
+          "t": "Makers chose string colour by ear",
+          "l": "Piano builders, guided only by trained ears, settled on hammers and striking points that keep a moderate set of low partials.",
+          "k": "join",
+          "b": "Striking point, hammer hardness and the stick-slip of the bow are the three controls on string colour. Since piano makers had a free hand and still kept the first six partials while removing the 7th and 9th, their choice tells us what a musical ear wants for harmony."
+         }
+        ]
+       },
+       {
+        "t": "Pipes and reeds favour different partials",
+        "l": "Flute pipes give few partials, stopped pipes give only the odd ones, and reed instruments give many, shaped by their tubes.",
+        "b": "Wide flue pipes on the organ give mostly the prime and Octave, so the organ's mixture stops add rows of pipes tuned to the partials to brighten them. Narrow stopped pipes sound the prime plus the Twelfth. Reeds chop the air into puffs, which produce a long series of partials; the attached tube reinforces those matching its own tones. The clarinet's cylindrical tube favours odd partials, giving its hollow colour.",
+        "e": "A free harmonium reed with no pipe attached sounds harsh and buzzing; adding a tuned resonator makes it full and soft."
+       },
+       {
+        "t": "Vowels are fixed resonances of the mouth",
+        "l": "Each vowel is the voice's buzzing tone filtered by the mouth cavity, which is tuned to particular pitches for each vowel shape.",
+        "b": "The vocal cords act like a membrane reed, so the voice is rich in partials. The mouth then acts as a resonator.",
+        "c": [
+         {
+          "t": "Each vowel has its own resonant pitch",
+          "l": "Shaping the mouth for a vowel tunes it to a set pitch, which you can find by holding tuning forks in front of it.",
+          "b": "For the U (as in 'poor') series the mouth acts like a bottle with one resonance: about f for U, b flat above middle c for O, and higher still for A. Vowels like E and I make the mouth a bottle with a narrow neck, giving two resonances, one low and one very high. These pitches hardly change with age or sex."
+         },
+         {
+          "t": "Resonators reveal which partials each vowel boosts",
+          "l": "Listening through resonators shows that the partials near a vowel's resonance get strong while others weaken.",
+          "b": "A b flat resonator rings loudly when a bass sings O on any note whose partials include that b flat, less for A or E, least for U and I. In singing, high notes have widely spaced partials, so vowels get harder to tell apart, which is why sung words are harder to follow than spoken ones."
+         },
+         {
+          "t": "Tuning forks can build artificial vowels",
+          "l": "Combining electrically driven tuning forks at the right strengths imitates vowel sounds.",
+          "b": "Helmholtz drove a set of forks tuned to a prime and its harmonics with electric pulses, and opened resonance boxes by keys to set each partial's strength. A strong prime with weak low partials gave U, a strong Octave gave O, strong higher partials gave A. E and I were weaker, as his highest forks were too faint."
+         },
+         {
+          "t": "Vowels depend on the absolute pitch of partials",
+          "l": "Unlike instruments, vowels are marked by strengthening partials at fixed pitches, whichever note is sung.",
+          "k": "join",
+          "b": "Fixed mouth resonances, shown by forks and resonators, mean the boosted partial for A sits near the same pitch whether it is the 12th partial of a low note or the 2nd of a high one. The fork synthesis confirms that this recipe alone makes a vowel.",
+          "q": "the loudness of their partial tones does not depend solely upon their numerical order but … upon the absolute pitch of those partials.",
+          "p": 118
+         }
+        ]
+       },
+       {
+        "t": "Phase does not change tone colour",
+        "l": "Shifting the partials earlier or later relative to each other changes the wave's shape but not the sound we hear.",
+        "b": "With the electrically driven forks Helmholtz could shift the **phase** (timing) of each partial, either by slightly detuning its resonance box or by detuning the fork itself and watching the shift under a microscope. No change in colour was heard, and vowels stayed the same vowels. So many very different wave shapes give one and the same colour."
+       },
+       {
+        "t": "Colour depends only on which partials and how strong",
+        "l": "Tone colour is set by the presence and strength of the partials alone, which gives a few general rules for how instruments sound.",
+        "k": "join",
+        "b": "Pure tones, strings, pipes, reeds and vowels all fit one rule, and the phase test removes the last alternative. The practical rules:\n\n- Few low partials: soft and sweet.\n- First six partials moderately strong: rich and musical (piano, open pipes, the voice sung softly).\n- Only odd partials: hollow or nasal (clarinet, narrow stopped pipes).\n- Strong partials above the 6th or 7th: cutting and rough (violin, reeds, brass)."
+       }
+      ]
+     },
+     {
+      "t": "The ear is a bank of tuned resonators",
+      "l": "Inside the ear, many tiny elastic parts are each tuned to a different pitch, so each simple tone sets only a few of them vibrating.",
+      "b": "Chapter VI offers an anatomical hypothesis to explain why the ear analyses sound exactly as Fourier's theorem and sympathetic resonance do. Helmholtz stresses that his theory of consonance does not depend on it.",
+      "c": [
+       {
+        "t": "The ear analyses wave form; the eye sees it",
+        "l": "The eye can see every wave shape as a curve, but the ear instead splits each shape into simple tones and hears those.",
+        "b": "Through a microscope the eye can tell every vibration form apart but cannot split it into parts. The ear does the opposite: it confuses forms that share the same partials but can feel each partial. The only process in nature that does what the ear does is sympathetic vibration, as when a sound sets the matching piano strings ringing.",
+        "q": "Hence the ear does not distinguish the different forms of waves in themselves, as the eye distinguishes the different vibrational curves.",
+        "p": 128
+       },
+       {
+        "t": "The middle ear trades sweep for force",
+        "l": "The drumskin and three tiny bones turn big, weak air movements into small, strong pushes on the fluid of the inner ear.",
+        "b": "Air is light and moves far; the fluid of the **labyrinth** is heavy and needs force. The drumskin is 15 to 20 times larger than the oval window it drives, the bones add a lever of about 1.5, and the drumskin's curved, funnel shape multiplies force further. The joint between hammer and anvil can slip apart, which protects the ear and may also help create extra tones when sounds are loud."
+       },
+       {
+        "t": "The cochlea's fibres are tuned like strings",
+        "l": "The membrane in the snail-shaped cochlea is stretched across its width and widens along its length, so different parts respond to different pitches.",
+        "b": "The **basilar membrane** splits easily lengthwise but holds strongly across, so it behaves like a row of separate strings. It widens more than twelvefold from the base to the tip; narrow parts near the base answer high tones, wide parts near the tip answer low ones. On it sit **Corti's arches** and hair cells connected to nerve fibres, about 4500 outer arches, roughly 50 per Semitone across the musical range.",
+        "e": "In small shrimp-like crustaceans, Hensen watched individual external hairs vibrate to particular notes of a horn."
+       },
+       {
+        "t": "Each fibre answers notes within a Semitone",
+        "l": "Each part of the ear responds most to one pitch but also, more weakly, to pitches up to about a Semitone away.",
+        "b": "If the ear's parts rang on for long, fast passages would blur. A trill of ten notes a second stays clear in most of the range but gets muddy in the low bass on every instrument alike, so the cause must be the ear. Helmholtz estimates that an exciting tone one Semitone off produces only about a tenth of the full response.",
+        "e": "A trill on low notes of a cello or organ sounds rough and smeared however it is played."
+       },
+       {
+        "t": "Pitch is which nerve fibre fires",
+        "l": "Different pitches feel different because they excite different nerve fibres, each of which can only signal more or less.",
+        "b": "This extends Johannes Müller's idea that a nerve gives its own kind of sensation however it is triggered. Thomas Young explained colour with three kinds of fibre; Helmholtz explains pitch and tone colour by which fibres in the cochlea are excited. A noise or a sudden click shakes many fibres at once and so has no clear pitch. Very high squeaks, poorly judged in pitch, may be heard by other hair cells.",
+        "q": "Nerves have been often and not unsuitably compared to telegraph wires.",
+        "p": 149
+       },
+       {
+        "t": "Hearing is sympathetic resonance in the ear",
+        "l": "The ear hears a note as a set of simple tones because tuned parts inside it each vibrate only with their own tone.",
+        "k": "join",
+        "b": "The middle ear delivers sound with enough force, the tuned membrane sorts it by pitch, the moderate damping sets how finely pitches are separated, and the nerve fibres report each region separately. Together they reproduce Fourier's analysis mechanically.",
+        "q": "This analysis of compound into simple pendular vibrations is an astonishing property of the ear.",
+        "p": 128
+       }
+      ]
+     },
+     {
+      "t": "Consonance is smooth sound, dissonance is beating",
+      "l": "Two notes sound consonant when their tones blend without interference, and dissonant when nearby partials beat against each other.",
+      "b": "Part II deals with what goes wrong when tones sound together: extra tones and beats. From these alone it explains which intervals are consonant and why.",
+      "c": [
+       {
+        "t": "Two loud tones create combination tones",
+        "l": "When two strong tones sound together, a faint third tone is heard at the difference of their pitch numbers, and an even fainter one at their sum.",
+        "b": "**Difference tones** were found by the organist Sorge in 1745 and made famous by the violinist Tartini. Helmholtz discovered **summation tones**. They arise because large vibrations no longer add up simply, in the air of a siren or harmonium where both tones share one wind chest, or in the ear's unevenly curved drumskin and loose bone joint. The same effect lets loud pure tones produce faint harmonics in the ear.",
+        "e": "Two high whistles a little apart produce a deep growling tone far below either."
+       },
+       {
+        "t": "Close pitches beat; fast beats become roughness",
+        "l": "Two tones of nearly the same pitch swell and fade together, and when these beats get fast enough they sound harsh.",
+        "b": "Beats are the bridge between physics and the unpleasant feeling of dissonance.",
+        "c": [
+         {
+          "t": "Beats count the pitch difference",
+          "l": "Two tones beat as many times a second as the difference between their vibration numbers.",
+          "b": "When the waves line up they reinforce; half a cycle later they cancel. On the double siren, turning one wind box makes one tone slightly sharper, and each quarter turn adds one puff and one beat. Two identical tones exactly out of step cancel: two matched stopped organ pipes on one wind supply can fall almost silent.",
+          "e": "Two piano strings for the same note slightly out of tune give a slow wah-wah-wah."
+         },
+         {
+          "t": "Interrupted sound irritates the nerves",
+          "l": "A sound that keeps switching on and off excites the ear more harshly than a steady one, just as a flickering light tires the eye.",
+          "b": "Any strong excitement dulls a nerve; a pause lets it recover, so each new pulse hits harder. Helmholtz shows that mechanically interrupting a tone, by hearing it through a spinning disc with holes, gives exactly the roughness of beating tones. The letter R in speech is a deliberately interrupted sound.",
+          "q": "A jarring intermittent tone is for the nerves of hearing what a flickering light is to the nerves of sight, and scratching to the nerves of touch.",
+          "p": 170
+         },
+         {
+          "t": "Roughness peaks near 33 beats a second",
+          "l": "Beats are worst at around 30 to 40 per second, and fade as they get faster or as the two tones get further apart.",
+          "b": "Slow beats of a few per second are a gentle wavering, even pleasant. Faster ones become a jarring roughness. The ear can still sense pulses at 132 per second high up, far beyond the eye's limit of about 24 flickers. But the same number of beats is less rough between widely separated tones, because one region of the ear can't be shaken strongly by both. So a Semitone is harsh everywhere, while Thirds sound rough only low down.",
+          "q": "Such rapidly beating tones are jarring and rough.",
+          "p": 168
+         },
+         {
+          "t": "Roughness is fast beating",
+          "l": "The harshness of a dissonance is simply beats too fast to count but slow enough to disturb.",
+          "k": "join",
+          "b": "The beat law gives the rate, nerve fatigue explains why interruption hurts, and the 33-per-second peak with its dependence on interval sets where harshness lies. A listener can follow the change by speeding up beats gradually and hearing them turn into roughness without any break."
+         }
+        ]
+       },
+       {
+        "t": "Consonances are where partials coincide",
+        "l": "Intervals with small-number ratios are smooth because their low partials land exactly on each other and so cannot beat.",
+        "b": "This is the heart of the explanation of Pythagoras's ratios.",
+        "c": [
+         {
+          "t": "Mistuned Octaves and Fifths beat",
+          "l": "A slightly wrong Octave or Fifth beats because two partials that should coincide are now almost but not quite equal.",
+          "b": "In a Fifth, the 3rd partial of the lower note should equal the 2nd of the upper. Shift the upper note a little and those partials beat; a resonator tuned to that shared partial makes the beats obvious. Organ builders long used such beats to tune. The siren, where ratios are exact by construction, shows beats only when its box is turned."
+         },
+         {
+          "t": "Consonances rank by their shared partial",
+          "l": "The lower and louder the coinciding partials, the more sharply an interval is defined and the smoother it sounds.",
+          "b": "The ratio numbers tell which partials coincide. The order that follows:\n\n- Absolute: Octave, Twelfth, double Octave.\n- Perfect: Fifth, Fourth.\n- Medial: major Sixth, major Third.\n- Imperfect: minor Third, minor Sixth.\n\nThirds and Sixths depend on weak 4th, 5th and 6th partials, so small mistunings in them barely show, which helps explain why tempered tuning is bearable on a piano."
+         },
+         {
+          "t": "Neighbouring consonances spoil each other",
+          "l": "In every consonance, the partials that would coincide for the next consonance up or down are close but unequal, and they beat.",
+          "b": "A major Third contains partials a Semitone apart, the same ones that would coincide in a Fourth, and vice versa. So intervals near the Octave and Fifth are the harshest dissonances, and the Thirds pay a small price in roughness. Low in the scale, Thirds and Sixths sound rough; high up, the beats are too fast to hurt."
+         },
+         {
+          "t": "Combination tones mark consonance for pure tones",
+          "l": "Simple tones without partials still mark Octaves and Fifths through beating combination tones, but barely mark Thirds.",
+          "b": "For a mistuned Octave of pure tones, the difference tone beats with the lower tone. For a Fifth, a second-order difference tone is needed, which is weaker. For Thirds the effect is almost inaudible, so two pure tones anywhere between a minor and major Third sound equally smooth. Adding a third tone, as in a full triad, makes Thirds sharply defined again."
+         },
+         {
+          "t": "The line between consonance and dissonance is blurred",
+          "l": "Smoothness shades gradually into roughness, so where musicians draw the line depends on the system of scales, not on hearing alone.",
+          "k": "join",
+          "b": "Coinciding partials define consonances, neighbouring intervals reduce them, and combination tones extend this to pure tones. The result is a continuous scale of roughness. The interval 4:7 can sound as good as the minor Sixth, yet it is excluded because our scales contain no tones built on the number 7. History confirms this: Greeks treated Thirds as dissonant, and Franco of Cologne first admitted them as imperfect consonances around the twelfth century."
+         }
+        ]
+       },
+       {
+        "t": "Minor triads are slightly muddier than major",
+        "l": "Only major and minor triads are fully consonant chords, and the minor triad sounds less clear because its combination tones don't fit it.",
+        "b": "Chapter XII applies the theory to chords of three and four notes.",
+        "c": [
+         {
+          "t": "Every concord is a major or minor triad",
+          "l": "Requiring every pair of notes to be consonant leaves only major and minor triads, in their various positions.",
+          "b": "Within an Octave there are just six consonant triads: the major and minor chords in root position, as chords of the Sixth, and as chords of the Sixth and Fourth. Any consonant chord of four or more parts only doubles notes of these. A chord like C, E, G sharp sounds consonant pair by pair on a tempered piano yet is clearly dissonant, because E to A flat is really a diminished Fourth."
+         },
+         {
+          "t": "Combination tones betray the minor chord",
+          "l": "The difference tones of a minor triad include notes foreign to it, giving minor chords a veiled, mysterious colour.",
+          "b": "In C major, every difference tone is just a lower C, E or G. In C minor, they form an A flat major chord underneath. These faint foreign tones don't make the chord dissonant but cloud it. This also explains why older composers ended pieces on major chords or bare Fifths.",
+          "q": "Hence minor chords are especially adapted to express mysterious obscurity or harshness.",
+          "p": 216
+         },
+         {
+          "t": "Spacing changes how harmonious a chord is",
+          "l": "The same chord sounds smoother or rougher depending on which notes are on top and how widely they are spaced.",
+          "b": "Widening a Fifth to a Twelfth or a major Third to a Tenth improves it; widening Fourths and Sixths, and especially the minor Third to a minor Tenth, makes them worse. Helmholtz lists the best positions of major and minor chords, those that avoid minor Tenths and Thirteenths and create no foreign combination tones."
+         },
+         {
+          "t": "Great composers chose the predicted positions",
+          "l": "The smoothest chord positions predicted by the theory are the ones Mozart and Palestrina used where they wanted perfect harmony.",
+          "k": "join",
+          "b": "The theory says which chords are concords, how the minor chord differs, and which spacings are best. Mozart's Ave verum corpus uses almost only the best major positions in its sweet first phrase, then rougher positions in its yearning second phrase. Palestrina shades expression by chord position rather than by dissonance. This was before anyone knew combination tones existed, so it came from their ears."
+         }
+        ]
+       },
+       {
+        "t": "Instrument colour sets how harsh harmony sounds",
+        "l": "Tones with few partials make all harmony bland, while tones with many partials make dissonance stark, so each instrument suits different music.",
+        "b": "Wide stopped pipes play even wild dissonances softly but shapelessly. Open organ pipes and voices, with moderate low partials, are ideal for harmony. Bowed strings are bright enough to make Thirds a little harsh, so string writing favours runs and broken chords; uneven bowing can make quartets rough. On the piano a note fades fast, so beats appear only when it has weakened, allowing piano music to pile up dissonances. With the clarinet, which lacks even partials, an interval can sound better or worse depending on which instrument takes the top note.",
+        "q": "uniformly soft and harmonious, and for that very reason also indefinite, wearisome and weak, without character or energy.",
+        "p": 205
+       },
+       {
+        "t": "Consonance is a continuous sensation",
+        "l": "Consonant tones flow on side by side undisturbed, while dissonant tones chop each other into pulses.",
+        "k": "join",
+        "b": "Combination tones and beats are the two disturbances. Coinciding partials explain why small-number ratios escape them; chord studies extend this to triads and spacing; instrument colour sets how strongly the effect is felt. This revives Euclid's old definition of consonance as the blending of two tones, and dissonance as their roughness.",
+        "q": "Consonance is a continuous, dissonance an intermittent sensation of tone.",
+        "p": 226
+       }
+      ]
+     },
+     {
+      "t": "Scales are chosen, guided by kinship of tones",
+      "l": "The tones a culture uses for melody follow natural relationships between notes, but which ones are picked is an artistic choice that changes over history.",
+      "b": "Part III moves from physics into esthetics, where national and historical differences appear at every step. It asks how scales arise in music with only one melody line, since harmony came very late.",
+      "c": [
+       {
+        "t": "Three eras of musical style",
+        "l": "Music developed from single melodies, to interwoven independent melodies, to music built on chords.",
+        "b": "Each era has its own guiding principle, and the rules of each only make sense from that principle.",
+        "c": [
+         {
+          "t": "Single-line music served words",
+          "l": "Ancient and Eastern music was sung in unison or Octaves, mostly to carry poetry, with only short pieces standing alone.",
+          "b": "The Greeks sang in Octaves at most; Aristotle asks why only the Octave is sung together. Long works like tragedies and epics were half-sung, the music depending on the meaning of the words, much like the chanted readings of the Roman liturgy, which copy the rise and fall of speech."
+         },
+         {
+          "t": "Polyphony wove independent melodies",
+          "l": "Medieval music combined separate melodies and held them together by having voices imitate each other.",
+          "b": "Early discant fitted two different songs together just to avoid clashes. Voices repeating each other's phrases in canon gave the first purely musical way to build long pieces. Chords were a by-product; nobody yet knew how to accompany a melody with plain harmonies."
+         },
+         {
+          "t": "Harmonic music made chords meaningful",
+          "l": "From the sixteenth century, chords themselves became the main way to give music shape and expression.",
+          "b": "Protestant congregations needed simple chorales sung together, Palestrina reformed church music for clarity, and early opera needed solos with plain accompaniment. Peri's recitative and Viadana's figured bass around 1600 wrote down chords rather than voices; Monteverde used the dominant Seventh without preparation. The old church modes were gradually reshaped into major and minor."
+         },
+         {
+          "t": "Each style principle shapes its own rules",
+          "l": "Like the beam, round arch and pointed arch in architecture, each musical style follows its own principle, and none is nature's only form.",
+          "k": "join",
+          "b": "Words ruled single-line music, imitation ruled polyphony, and chords rule modern music. Helmholtz warns against judging old music by modern harmony, just as one wouldn't put Gothic windows in a Greek temple."
+         }
+        ]
+       },
+       {
+        "t": "Melody moves in steps to be measurable",
+        "l": "Melodies jump between fixed pitches rather than sliding, because only steps let the ear measure how far the music has moved.",
+        "b": "Melody is motion in pitch over time. It can express graceful, heavy, calm or excited motion, and so express moods. But the ear hears notes one after another and can't look back, so motion must be measured against fixed marks, just as rhythm measures time by equal beats. A howling wind gliding through pitch gives only a confused impression.",
+        "q": "The musical scale is as it were the divided rod, by which we measure progression in pitch, as rhythm measures progression in time.",
+        "p": 252
+       },
+       {
+        "t": "Tones are related by shared partials",
+        "l": "Two notes feel related when they share partials, which the ear notices even when they are sung one after the other.",
+        "b": "The same coinciding partials that make intervals consonant also make melodic steps feel natural, before any harmony existed.",
+        "c": [
+         {
+          "t": "The Octave repeats what was already heard",
+          "l": "A note an Octave higher contains nothing new, only some of the partials of the lower note, so it feels like a repetition.",
+          "b": "That is why every scale is divided into Octaves and notes an Octave apart share a name. Singing in Octaves adds power without variety, which is why polyphony forbids parallel Octaves."
+         },
+         {
+          "t": "The Fifth and Fourth frame the scale",
+          "l": "The Fifth repeats part of what was heard and adds a little, and the Fourth mirrors it, so both appear in nearly every scale.",
+          "b": "Untrained singers who can't reach a tune often sing it a Fifth away. Fugues answer their theme in the Fifth. The Greeks split the Octave into two matching four-note groups called **tetrachords**, each spanning a Fourth, with the second a Fifth above the first."
+         },
+         {
+          "t": "Thirds were long uncertain",
+          "l": "Thirds depend on the faint 5th partial, so peoples hesitated for centuries over how to tune them.",
+          "b": "The natural major Third (4:5) feels calm; the sharper Pythagorean Third reached by stacking Fifths feels strained. Where the relationship is too faint to guide the ear, people often fell back on dividing an interval into steps that merely sound equal."
+         },
+         {
+          "t": "Kinship of tones sets the scale's skeleton",
+          "l": "Octave, Fifth and Fourth fix the frame of a scale, while how the gaps are filled varies from people to people.",
+          "k": "join",
+          "b": "The Octave gives the repeating unit, the Fifth and Fourth give the frame inside it, and the uncertain Thirds leave room for different filling. The closer the shared partials, the stronger the kinship, which is why bland flute tones make melody feel less clearly related too."
+         }
+        ]
+       },
+       {
+        "t": "Many peoples' scales follow the same kinship",
+        "l": "Scales from China, Scotland, Greece and Persia can all be explained as different ways of filling the frame with related tones.",
+        "b": "Helmholtz surveys scales of five and seven tones to show the principle at work across cultures.",
+        "c": [
+         {
+          "t": "Five-tone scales avoid Semitones",
+          "l": "Many early scales use five notes spaced by whole Tones and Tones-and-a-half, with no Semitones at all.",
+          "b": "Such scales appear among the Chinese, Gaels, Javanese and others. They come in several forms, each built from tones directly related to the tonic plus tones related to its Fifths. Any note of the five can serve as tonic, so the key is less firmly felt than in modern music.",
+          "e": "A tune played only on a piano's black keys sounds Scottish or Chinese."
+         },
+         {
+          "t": "Greek tetrachords and modes",
+          "l": "The Greeks filled each Fourth in several ways and used every note of the diatonic scale as a starting point for a different mode.",
+          "b": "Their tetrachords were enharmonic (with Quarter-tones), chromatic, or diatonic, tuned by Thirds or by Fifths. Helmholtz insists these fine differences were real, since he can hear a difference of a comma on a justly tuned instrument, and Quarter-tones still occur in Cairo. The seven Octave modes later passed into church music under muddled names, which Glarean reordered in 1547."
+         },
+         {
+          "t": "Arabic scales reached pure Thirds by Fifths",
+          "l": "The old Persian and Arabic system divided the Octave into 17 notes by a chain of Fifths and so reached nearly perfect natural Thirds.",
+          "b": "Abdul Kadir's directions give 17 tones from a chain of 16 Fifths. Eight Fifths down from C gives F flat, which lies within about a tenth of a comma of the natural major Third. Most of the main Arabic modes therefore had natural intonation, and some used a leading note below the tonic, unknown to Greek scales. Earlier writers wrongly thought the 17 steps were equal thirds of a Tone."
+         },
+         {
+          "t": "Kinship explains scales better as music matures",
+          "l": "Arbitrary steps that don't follow tone kinship fade away as music develops, while kinship-based steps remain.",
+          "k": "join",
+          "b": "Five-tone scales show the frame with Semitones avoided, Greek scales show many fillings, and Arabic practice shows an ear seeking natural Thirds even through a system of Fifths. Odd divisions survive mostly in less developed systems."
+         }
+        ]
+       },
+       {
+        "t": "Diatonic modes grow from the tonic's relatives",
+        "l": "The classic seven-note modes come from filling the Octave first with notes directly related to the tonic, then with relatives of its Fifths.",
+        "b": "Helmholtz rebuilds the scales from his principle rather than from history.",
+        "c": [
+         {
+          "t": "Direct relatives fill most of the Octave",
+          "l": "Notes sharing low partials with the tonic give the Third, Fourth, Fifth and Sixth, as close as a Semitone allows.",
+          "b": "Europeans, like the Greeks, accepted the Semitone as the smallest step. From C this gives E or E flat, F, G, and A or A flat, but not both versions of a Third or Sixth at once since they lie too close. That leaves large gaps next to the tonic."
+         },
+         {
+          "t": "Relatives of the Fifths fill the gaps",
+          "l": "The remaining steps, the Second and Seventh, are borrowed from notes related to the Fifth above or below the tonic.",
+          "b": "Relatives of G give D and B; relatives of F give B flat and a slightly lower D. These intercalary tones are less firmly fixed and may differ by a comma. Helmholtz introduces a notation marking tones a comma lower, so that exact tunings can be written."
+         },
+         {
+          "t": "A pure chain of Fifths can't be heard as kinship",
+          "l": "Pythagoras built the scale by stacking Fifths, but notes four or five Fifths away have no relationship the ear can feel.",
+          "b": "In the Pythagorean scale E is four Fifths from C and B five. No singer can sense such distant links. Nor does the chain of Fifths explain why the scale should stop at seven notes with its uneven pattern of Tones and Semitones."
+         },
+         {
+          "t": "Five melodic modes with natural tuning",
+          "l": "Applying tone kinship yields exactly the five usable old modes, from the major mode to the mode of the minor Sixth, in natural rather than Pythagorean tuning.",
+          "k": "join",
+          "b": "Direct relatives supply the frame, relatives of the Fifths fill the gaps, and the failure of the Pythagorean chain shows why kinship, not arithmetic, is the guide. The result: major, mode of the Fourth, mode of the minor Seventh, mode of the minor Third (descending minor), and mode of the minor Sixth. The mode built on the Fifth, with its awkward Fourth, was rejected in practice."
+         }
+        ]
+       },
+       {
+        "t": "Tonality ties all tones to one tonic",
+        "l": "Over history, music came to link every note ever more firmly to a single home note, the tonic.",
+        "b": "Greek writers on music say almost nothing about a tonic, though Aristotle notes that if the middle string is out of tune the whole melody sounds wrong, as it is the note most often returned to. Greek melody probably ended on the note a Fifth below, as speech does at the end of a statement. Church modes required melodies to end on their first note but often broke the rule. Modern harmonic music fixes the key within a few chords."
+       },
+       {
+        "t": "Our system is a freely chosen style",
+        "l": "Modern major and minor scales are a magnificent artistic construction, not a law of nature.",
+        "k": "join",
+        "b": "The three eras show principles of style changing, steps make melody measurable, kinship of tones gives the frame, other cultures show different fillings, the diatonic modes follow from kinship, and tonality is the principle modern Europe adopted. That principle, binding all tones and chords to one tonic, is an invention of genius, not a necessity.",
+        "q": "our modern system was not developed from a natural necessity, but from a freely chosen principle of style",
+        "p": 249
+       }
+      ]
+     },
+     {
+      "t": "Physiology fixes the materials; taste builds the art",
+      "l": "Science can explain the raw elements of musical sound, like consonance, but the structures built from them are the work of artistic choice.",
+      "k": "join",
+      "b": "The partials of Part I explain tone colour; the ear's tuned parts explain why we hear partials; beats explain consonance; and tone kinship explains the frame of scales. But the book shows at every level that these facts limit and guide music without dictating it. Helmholtz claims to have reached only the lowest level of musical grammar.",
+      "c": [
+       {
+        "t": "Music's material is shapeless until art shapes it",
+        "l": "Unlike painting or poetry, music finds no ready-made forms in nature and must build its own from raw sound.",
+        "b": "Painting imitates natural forms and colours; poetry uses words that already mean something. Music has only the endless range of tones, which it must select and shape. That freedom is why music's material developed so slowly.",
+        "q": "Music alone finds an infinitely rich but totally shapeless plastic material in the tones of the human voice and artificial musical instruments",
+        "p": 250
+       },
+       {
+        "t": "The ear senses effects, not number ratios",
+        "l": "We don't perceive simple ratios as such; we feel the smoothness that those ratios physically produce in the ear.",
+        "b": "Euler argued that the mind enjoys orderly ratios because it grasps them. But ordinary listeners don't know that pitch is vibration at all. Helmholtz's answer is that ratios matter only because they decide whether partials coincide or beat. Fourier's theorem, by making whole-number partials, is thus the hidden source of harmony. Rameau and d'Alembert had glimpsed this through upper partials but lacked the knowledge of beats.",
+        "q": "'Why is consonance determined by the ratios of small whole numbers?'",
+        "p": 229
+       },
+       {
+        "t": "Melody, not consonance, is music's basis",
+        "l": "Harmony is a recent European way of strengthening melody, so a theory of consonance cannot be the foundation of all music.",
+        "b": "Helmholtz protests that critics treated his consonance theory as the core of his work. Fine music existed for thousands of years, and still does outside Europe, with no harmony at all. Harmony has become essential to modern Western taste only as a means of reinforcing melodic relations.",
+        "q": "The essential basis of Music is Melody.",
+        "p": "vii"
+       },
+       {
+        "t": "Explaining everything would prove too much",
+        "l": "A theory claiming every rule of harmony is a law of nature would be wrong, because many rules are matters of style.",
+        "b": "To critics who wanted every rule reduced to numbers, Helmholtz replies that a scientist need not build systems about everything. To those who called him too mechanical, he replies that finding the physical facts beneath esthetic feeling does not belittle that feeling. Musicians objected most to his view of the minor mode; he points them to its slow development between 1500 and 1750.",
+        "q": "I should consider a theory which claimed to have shewn that all the laws of modern Thorough Bass were natural necessities, to stand condemned as having proved too much.",
+        "p": "vii"
+       },
+       {
+        "t": "Music imitates the motion of moods",
+        "l": "Melody expresses states of mind by imitating the kinds of motion that moods produce, not by naming feelings.",
+        "b": "Moving water holds our attention like music, through rhythmic, varied motion. Melody can be quick, heavy, restless or calm, and so can our thoughts. This is why different listeners attach different stories to one piece: music conveys the shape of a mood, which many situations could produce. Aristotle already explained it by motion.",
+        "q": "Why do rhythms and melodies, which are composed of sound, resemble the feelings",
+        "p": 251
+       },
+       {
+        "t": "A science of musical grammar, not of beauty",
+        "l": "Physiology explains the grammar of tones on which composers build, while beauty and expression remain matters of art and history.",
+        "k": "join",
+        "b": "Because sound is shapeless, art must choose; because the ear feels physical effects, those choices are guided by beats and shared partials; because melody is primary and rules are partly style, the guidance stops short of dictation; and because music imitates motion, its meaning lies beyond acoustics. Helmholtz's achievement is to give that lowest grammar a firm scientific footing while leaving the rest to esthetics."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Harmony is invented, built on the ear's physics",
+    "l": "Modern scales, keys and chords were invented by musicians, not handed down by nature, but they are built from real facts about hearing, above all that every musical note is itself a small chord.",
+    "b": "Earlier in the book Helmholtz showed that a musical note is a blend. It has a lowest tone, the **prime**, plus fainter higher tones, the **upper partials**, vibrating 2, 3, 4, 5 times as fast. Notes sound related, and chords sound smooth or rough, because of how these partials line up or clash. When they clash they cause **beats**, a fast throbbing that the ear feels as roughness.\n\nThis half of the book uses those facts to explain the system Europe actually built: the pull of every note toward one home note, the **tonic**; why only major and minor survived; how discords and voice-leading rules work; and what keyboard tuning costs.\n\nHis central point is that the ear supplies the building stones, but people chose the building. The same ear has served very different musical systems, so the system itself is a work of art and must be judged by the laws of beauty.",
+    "q": "the construction of scales and of harmonic tissue is a product of artistic invention, and by no means furnished by the natural formation or natural function of our ear",
+    "p": 365,
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Helmholtz, a German physicist and physiologist, published this book in 1863, and Ellis's 1885 English edition added long notes and a large appendix of his own.",
+      "b": "Helmholtz wanted to join physics and physiology to music theory, which he felt had so far lacked any scientific base. He built sirens, resonators and electrically driven tuning forks to test every claim by ear.\n\nThis text is the second half of Ellis's translation. It picks up in the middle of Chapter XIV on the leading note and runs to the end, including the mathematical appendices. Ellis, a phonetician, added Appendix XX: measurements of real tuning, a 500-year history of concert pitch, a survey of non-European scales, and reports of newer experiments, some of which question Helmholtz.\n\nEllis measures every interval in **cents**: one hundredth of a piano Semitone, so an octave is 1200 cents.",
+      "k": "context"
+     },
+     {
+      "t": "Every note is pulled toward the tonic",
+      "l": "Over centuries musicians reshaped the scale so that each note relates directly to one home note, the tonic, and gave up older links between notes to do it.",
+      "c": [
+       {
+        "t": "The leading note borrows closeness",
+        "l": "The seventh note of the major scale is the one most weakly related to the tonic, yet it feels bound to it because it sits only a Semitone below.",
+        "b": "On its own, the major Seventh (B in C major) shares almost nothing with C. But a singer going from F up to the high C aims at the C, falls a little short, and lands on B on the way. The B is then heard as a step toward C, and the listener expects C to follow. That is why it is called the **leading note**.\n\nHelmholtz quotes Aristotle on Greek singers finding a note next to the lowest string harder to sing than the string itself. He explains this effort as the strain of holding the voice on one note while the mind is already set on the next.",
+        "q": "It is not till we reach the final tone that we feel ourselves at home and at rest",
+        "p": 287,
+        "e": "Sing do-re-mi up to ti and stop: almost everyone feels the urge to finish on do."
+       },
+       {
+        "t": "A small known step fixes an uncertain note",
+        "l": "A note we cannot place securely on its own can be fixed by its known small distance from a note we can place, just as astronomers locate faint stars from well-measured ones.",
+        "b": "Nearness in pitch is a second kind of bond between notes, besides shared partials. The Semitone is well known from the scale, so voice and ear can measure it even when the relationship behind it is not felt.\n\nThis is why a decorating note before a scale note (an **appoggiatura**) may come from outside the key if it is a Semitone away, but not if it is a whole Tone away. Players may sharpen the leading note slightly to stress its pull, but never so far that the change is clearly heard."
+       },
+       {
+        "t": "Sharp Sevenths spread to every key",
+        "l": "Musicians gradually used the major Seventh before the tonic in all modes, even those where it did not belong.",
+        "b": "The habit appears in medieval church chant. Pope John XXII condemned it in 1322, after which the sharpened note was no longer written but singers still supplied it, so its spread cannot be traced exactly.\n\nGiving the old Greek modes a major Seventh turned two of them into the major mode and gradually merged three others into the modern minor during the 17th century. Even in the 19th century, Estonian congregations still refused to sing the leading note in minor tunes although the organ played it."
+       },
+       {
+        "t": "The chain of Fifths was broken",
+        "l": "The oldest scales were a chain of perfect Fifths, and bringing in pure Thirds and the sharp leading note broke that chain link by link.",
+        "b": "All the Greek modes can be built from the series F C G D A E B, each a perfect Fifth above the last. Tuning the Thirds pure makes one Fifth, D to A, slightly out of tune. A sharp leading note, such as G sharp in A minor, has no Fifth relation at all to the rest.\n\nSo the variety of the old modes, and many of their expressive means, were lost. Helmholtz presents this as a real cost paid for a clearer centre.",
+        "q": "the various links of the chain which bound the tones together were sacrificed successively to the desire of connecting all the tones in a scale with one central tone, the tonic.",
+        "p": 288
+       },
+       {
+        "t": "The tonic wins at the cost of variety",
+        "l": "Musicians consciously developed tonality exactly as far as they were willing to give up older bonds between notes in favour of one centre.",
+        "b": "The leading note shows how a weak relation can be made strong by nearness. The small known step explains why that nearness works. The spread of sharp Sevenths shows the habit taking over every key. The broken chain of Fifths shows what was given up.\n\nTogether they describe a trade: a more consistent feeling for one tonic in exchange for the colour of the old modes. Harmony, the next stage, pushed the same trade further.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A chord stands in for one note",
+      "l": "Because a single musical note is already a chord of partials, a chord can play the part of a single note, and this explains which chords may end a piece and which note a chord belongs to.",
+      "c": [
+       {
+        "t": "Melody and harmony share one cause",
+        "l": "The same partials that make notes sound related one after another also make them sound smooth together, so neither one comes from the other.",
+        "b": "Musicians liked to say that melody is resolved harmony. Helmholtz points out that melodies existed in times and places that had no harmony, or rejected it.\n\nIn his account, two notes in sequence feel related when they share a partial, and two notes together sound smooth when their partials do not clash. Both follow from the make-up of musical tones themselves.",
+        "q": "both would have a common cause in the natural formation of musical tones.",
+        "p": 289
+       },
+       {
+        "t": "Simple tones give only an outline",
+        "l": "Melodies played in pure tones without partials can be recognised, but only through memory, and they lose what makes music charming.",
+        "b": "Whistling, stopped organ pipes, glass harmonicas and musical boxes produce almost pure tones. We recognise tunes played on them because we remember how the intervals sound with partials, and the ear itself adds faint partials to loud tones.\n\nHelmholtz compares this to a single photograph of a landscape versus a stereoscope view. Memory can rebuild the depth from one photograph, but the stereoscope gives it directly to the senses, and direct impressions are livelier than remembered ones.",
+        "q": "but they are decidedly without the immediate impression on the senses which gives music its charm.",
+        "p": 290,
+        "e": "A tune chimed by a clock is recognisable but flat compared with the same tune on a violin."
+       },
+       {
+        "t": "The last chord must sound like the tonic",
+        "l": "Only notes that are themselves partials of the tonic, its Octaves, Twelfth and major Third, were allowed in the closing chord, which is why final chords long avoided the minor Third.",
+        "b": "A closing chord should simply reproduce the tonic's own compound tone. The Octave, Twelfth and major Third (the 2nd, 3rd and 5th partials) do. The Fourth and Sixth are perfect consonances but are not partials of the tonic, which may be why some medieval theorists counted the Fourth as a dissonance.\n\nUntil the early 18th century, final chords had either no Third or a major Third, even in modes whose scale only contained a minor Third. The deep root in the bass also comes from this: the chord sounds best when its notes are arranged like the partials of its lowest note.",
+        "q": "The minor Third of the tonic can never stand for a constituent of its compound tone.",
+        "p": 291
+       },
+       {
+        "t": "Harmony makes relationship heard",
+        "l": "In a melody we must remember the previous note to feel two notes related, but in a chord we hear the relation directly as smoothness or beats.",
+        "b": "Going from C up to A in a bare melody, the link rests on a weak 5th partial of C matching the 3rd partial of A. Accompany the A with the chord F A C and the old C sounds out loud in the chord.\n\nThis direct display changed taste. Because relations can be heard with certainty, harmony allows weaker relations and longer pieces held together by strong links.",
+        "q": "Unaccompanied songs no longer please us ; they seem poor and incomplete.",
+        "p": 292,
+        "e": "A few strummed guitar chords under a folk song make it feel complete."
+       },
+       {
+        "t": "Dominant drives, subdominant soothes",
+        "l": "Moving to the chord on the Fifth above feels like a definite step forward, while moving to the chord on the Fifth below feels softer and calmer.",
+        "b": "From C E G, the move to G B D is prepared because G is already in the first chord, and it reaches the notes furthest from the tonic. The move to F A C is not prepared, but stays among notes directly related to C, so it is quieter.\n\nEnding dominant to tonic is the **perfect cadence**; ending subdominant to tonic is the gentler **plagal cadence**. Many simple songs and dances use only tonic and dominant, and the accordion gives the tonic chord when the bellows open and the dominant when they close. Putting the subdominant chord just before the dominant gathers every note of the key at the close."
+       },
+       {
+        "t": "In major, note and chord agree",
+        "l": "In the major mode, every note of the scale belongs to one of three major chords that stand for the tonic, dominant and subdominant tones, so the reign of the tonic note and the tonic chord coincide.",
+        "b": "Showing that melody and harmony share a cause lets chords be read as compound tones. The outline melody of pure tones shows what partials add. The rule for final chords and the clear hearing of relations in harmony explain why the tonic chord must be major to close cleanly. Dominant and subdominant give the two directions of travel.\n\nPut together, the major mode reduces everything to the closest relation that exists, the Fifth, with no contradiction between tonic note and tonic chord.",
+        "q": "The major mode has, therefore, the character of possessing the most complete melodic and harmonic consistency, combined with the greatest simplicity and clearness in all its relations.",
+        "p": 300,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Only major and minor survive harmony",
+      "l": "Of the old modes only two allow a well connected family of chords around the tonic chord; the minor is a compromise, and the rest survive only in traces.",
+      "c": [
+       {
+        "t": "The minor chord has two possible roots",
+        "l": "C E-flat G can be heard as the tone of C with a foreign E-flat added, or as the tone of E-flat with a foreign C added.",
+        "b": "In C E G, both G and E are partials of C, so C is clearly the **root** (Rameau's fundamental bass). In C E-flat G, G is a partial of both C and E-flat, and neither of the others fits the third. Usually C is taken as root.\n\nRameau also read the same notes in another key as an E-flat chord with an added Sixth. Later theorists dropped this, but Helmholtz sides with Rameau. Composers who wanted C heard as root put it low or doubled it, as Handel does in minor closes.",
+        "q": "it is one in which Rameau's fine artistic feeling fully corresponded with the facts in nature.",
+        "p": 309
+       },
+       {
+        "t": "Minor endings came late",
+        "l": "Composers hesitated for a long time to end a piece on a minor chord, and when they did, they chose by expression.",
+        "b": "Partly the minor chord mixes a foreign tone into the tonic, and partly its combination tones (faint extra tones the ear produces from two notes) do not fit the chord. Hauptmann's other reason, that no voice could step smoothly into the minor Third, Helmholtz rejects with counter-examples.\n\nBach ends preludes in minor but not fugues or chorales. Handel and Mozart switch between a minor close, a bare close without Third, and a major close, according to the words. A major chord at the end of a minor piece can feel like a sudden ray of hope, while the minor close suits a piece that stays restless, as in Mozart's Dies irae.",
+        "q": "it has the effect of a sudden and unexpected brightening up of the sadness of the minor key",
+        "p": 297
+       },
+       {
+        "t": "Connected chords pick the winners",
+        "l": "When the consonant chords of each old mode are lined up by Thirds, only the major mode and the mode of the minor Third give a complete chain directly related to the tonic chord.",
+        "b": "Helmholtz writes each mode's chords in a row where neighbours share notes. The major mode has four triads directly related to the tonic chord; the minor mode has a full chain too. The other modes leave gaps, or force chords that obscure the tonic.\n\nThis also fixes which version of the Second to use. The D that is a pure Fifth above G belongs to the key; the chord D F A with a slightly flatter D is really a step outside the key. Equal temperament makes the two Ds identical, so musicians stopped noticing."
+       },
+       {
+        "t": "Minor is a compromise with its own uses",
+        "l": "The minor mode came from a compromise between tonality and the linking of chords, so it is less consistent than major, and that makes it right for dark and unsettled feelings.",
+        "b": "Only its dominant chord is major. Its scale contains an awkward wide step between the minor Sixth and the leading note, so it needs different forms going up and down, and it modulates readily.\n\nHelmholtz expects musicians to protest, but points to the slow, careful history of the minor, Handel's and Mozart's caution, and popular custom: among songs sung by students, soldiers and artisans, only one or two in a hundred are minor. He adds that this is no criticism. Major suits clear feelings, even gentle regret, while minor suits the dreary, mysterious or rough.",
+        "q": "it has arisen, as it were, from a compromise between the different conditions of the laws of tonality and the interlinking of harmonies.",
+        "p": 301
+       },
+       {
+        "t": "The mode of the minor Sixth lives on",
+        "l": "The old Doric mode, with a Semitone leading down to the tonic, cannot form a proper dominant chord, yet its striking cadence survives in great composers.",
+        "b": "Its minor Second (D-flat above C) pulls downward the way the leading note pulls up. It is loosely connected, too loose for long pieces, but powerful in short ones.\n\nHelmholtz finds it in Handel's Messiah fugue 'And with his stripes', in a Samson chorus, in Bach's chorales on sorrowful texts, in Donna Anna's grief in Mozart's Don Giovanni, and in Beethoven's E minor sonata Op. 90. The puzzling **chord of the extreme sharp Sixth** (F A D-sharp resolving to E) is, he argues, simply a remnant of this mode.",
+        "q": "It is well suited for the expression of dark mystery, or of deepest depression",
+        "p": 306
+       },
+       {
+        "t": "Old modes put minor chords on the dominant side",
+        "l": "The real change from old to new is that the old modes had their minor chords on the dominant side and the new ones have them on the subdominant side, and the only true advance is harmonisation.",
+        "b": "The two possible roots explain why minor chords close weakly. The history of minor endings shows composers sensing this. The chain of connected chords shows why only major and minor fit harmony. The compromise explains the minor's character, and the minor-Sixth mode shows what was lost but still worth keeping.\n\nIn Helmholtz's table, the major mode has major chords on all three degrees and the modern minor has minor subdominant and tonic but a major dominant. The old modes ran the other way. Modern music, he says, beats the ancient in only one point: harmony.",
+        "q": "The essential difference between the old and new tonal modes is this : the old have their minor chords on the dominant, the new on the subdominant side.",
+        "p": 309,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Temperament trades purity for convenience",
+      "l": "Keyboards split the octave into twelve equal Semitones so music can move through every key, but this spoils the Thirds that make chords smooth, and Helmholtz argues the cost is real and partly avoidable.",
+      "c": [
+       {
+        "t": "Nothing fixes the tonic's height",
+        "l": "The tonic can sit at any pitch, so music must be playable in every key, and modulation became more important once only two modes were left.",
+        "q": "There is nothing in the nature of music itself to determine the pitch of the tonic of any composition.",
+        "p": 310,
+        "c": [
+         {
+          "t": "Keys have no character of their own",
+          "l": "A key sounds different from its neighbour only because of the instrument, not because of the key itself.",
+          "b": "Musicians told Helmholtz that keys sound alike on the organ, and Hauptmann says the same for voices. On the piano C major sounds brighter than D-flat even when the D-flat of one piano is tuned to the C of another, so absolute pitch is not the cause. Helmholtz suspects the short black keys are struck differently.\n\nOn violins, open strings sound stronger and stopped notes vary; wind instruments differ even more. The ear's own sensitive region near a very high G may add a slight colour. Ellis later lists claimed key 'characters' from Pauer and argues they mostly come from memories of pieces and from old keyboard tuning.",
+          "q": "A great change in the pitch of the tonic can at most cause all the higher notes to be strained or all the lower ones obscured.",
+          "p": 310
+         },
+         {
+          "t": "Concert pitch has drifted upward",
+          "l": "Ellis's measurements show that the pitch of A was fairly steady for two centuries and then rose, pushed mostly by wind instruments.",
+          "b": "Old church organs ranged widely, from about 374 to 567 vibrations per second for A. A 'mean pitch' around 415 to 429 then held across Europe for two centuries; Handel's own fork gives 422.5.\n\nThe rise began with sharper band instruments. France fixed the **diapason normal** at 435 in 1859, a compromise already anticipated in London by Sir George Smart around 433, but English orchestras reached about 452 by 1885. Ellis notes that Handel and Mozart are therefore sung more than a Semitone higher than they wrote for.",
+          "q": "The rise in pitch began at the great Congress of Vienna, 1814, when the Emperor of Russia presented new and sharper wind instruments to an Austrian regiment",
+          "p": 512
+         },
+         {
+          "t": "Pitch is a practical choice",
+          "l": "Since the key carries no meaning of its own and concert pitch has wandered, what matters is free movement between keys, not any one height.",
+          "b": "Keys lacking any absolute character means a piece can be moved for convenience. The drift of pitch shows that the height has always been set by practice. Both point to the real requirement: musicians need free command of the tonic's pitch, which on fixed-pitch instruments raises the problem of tuning.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Equal tuning's fault lies in the Thirds",
+        "l": "In equal temperament the Fifths are barely altered, but the major Thirds are noticeably too wide, and that makes chords rough and their combination tones false.",
+        "b": "Twelve pure Fifths overshoot seven octaves by a small amount, the **Pythagorean comma**. Spreading this over twelve Fifths makes each about 2 cents flat, roughly one slow beat a second in the middle range: harmless. But a major Third reached by four Fifths ends about 14 cents wider than the pure 5:4 Third.\n\nThe worst effect, for Helmholtz, is in the combination tones. Those of tempered Thirds fit no note of any key and form a 'horrible bass' that sounds like an instrument badly out of tune. He also rejects Naumann's defence of the older Pythagorean tuning, which makes the leading note pull harder: if closeness were the goal, there would be no limit to squeezing it.",
+        "q": "The fault rather lies in the Thirds",
+        "p": 315,
+        "e": "Play a slow major Third high on an electric organ and listen for a faint, out-of-tune low hum beneath it."
+       },
+       {
+        "t": "Just tuning on keys is possible",
+        "l": "Helmholtz and later inventors showed that keyboards can play pure chords in many keys, at the price of more notes and more complex tuning.",
+        "c": [
+         {
+          "t": "The skhisma shortcut",
+          "l": "Eight Fifths downward land within about 2 cents of a pure major Third, so one row of Fifths can stand in for the Thirds and two keyboards can play pure chords.",
+          "b": "Arab and Persian theorists already used this trick. Helmholtz had a two-manual harmonium tuned this way, with 24 notes per octave: pure Thirds and Fifths flattened by an inaudible eighth of the tempered error. It plays all major keys from C-flat to B in pure intonation, but only some minor keys.\n\nHe kept equal-tempered stops on the same instrument, so he could compare at the pull of a stop. Pure chords sounded full and calm; minor and major, consonance and dissonance, and different chord positions became sharply distinct. The diminished Seventh chord became nearly unbearable beside pure chords.",
+          "q": "they flow on, with a full stream, calm and smooth, without tremor or beat.",
+          "p": 319
+         },
+         {
+          "t": "Fifty-three steps nearly match pure",
+          "l": "Dividing the octave into 53 equal steps gives Fifths and Thirds so close to pure that the difference is practically inaudible, while allowing endless modulation.",
+          "b": "The idea goes back to Mercator. Bosanquet built a harmonium with this division and a symmetrical keyboard on which every scale and chord has the same shape in every key. Ellis's appendices describe other experimental instruments, including General Perronet Thompson's three-manual organ, Poole's organ with natural Sevenths, Colin Brown's voice harmonium, and his own cheap 'Harmonical', a specially tuned harmonium.",
+          "q": "The ear cannot distinguish this scale from the just",
+          "p": 329
+         },
+         {
+          "t": "Cost is complexity, not impossibility",
+          "l": "Pure intonation on keyboards needs more notes and careful tuning, but it can be built and played.",
+          "b": "The skhisma shortcut shows that a few extra notes give pure chords in many keys. The 53-step division shows that endless modulation and near-pure chords can coexist on one keyboard. So the choice of equal temperament was a matter of convenience and cost, not of necessity.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Voices and strings can tune pure",
+        "l": "Singers and string players are free to pitch notes anywhere, and the best of them naturally use pure intervals.",
+        "q": "singing will always remain the true and natural school of all music.",
+        "p": 325,
+        "c": [
+         {
+          "t": "Unschooled ears choose pure intervals",
+          "l": "Singers who learn without a piano, like Tonic Sol-fa choirs in England, sing pure Thirds and Sixths and find tempered ones wrong.",
+          "b": "The Tonic Sol-fa method names notes by their place in the key (do re mi) rather than absolute pitch, and teaches without instruments. Helmholtz heard London schoolchildren read music in two parts at sight with remarkable accuracy, and heard singers match Thompson's pure-toned organ.\n\nOne girl, practising a song in F minor, complained that the A-flat and D-flat on her piano were wrong; these are just the notes where tempered and pure tuning differ most. Delezenne's measurements, and Helmholtz's own test with the violinist Joachim, showed top players using pure Thirds and Sixths.",
+          "q": "the intervals which have been theoretically determined in the preceding pages, and there called natural, are really natural for uncorrupted ears",
+          "p": 428
+         },
+         {
+          "t": "Violinists may vary by context",
+          "l": "Cornu and Mercadier found violinists using pure intervals in chords but wider, Pythagorean-style intervals in bare melody.",
+          "b": "Helmholtz replies that a melodic major Third is not sharply defined to the ear, and that modern players are used to the sharp Thirds of the piano; only the leading note perhaps gains from sharpening. Ellis, reworking the measurements, finds the pitches varied so much, even for Fifths and Octaves, that the intonation may simply be variable from moment to moment.",
+          "q": "The intervals employed in melodies which have no modulations agree with those of the Pythagorean scale.",
+          "p": 487
+         },
+         {
+          "t": "Singers need a pure model to learn from",
+          "l": "Since tempered pianos give singers no exact target, they should practise against sustained, purely tuned chords and listen for beats.",
+          "b": "Choirs that learn by ear sing pure intervals, and string players can do so too, even if they vary in melody. A singer trained only against a tempered piano has about a fifth of a Semitone of leeway and no principle for choosing. Against a sustained pure chord, every slight error produces beats, a clear signal that lets the larynx learn fine control. A single correctly tuned key is enough for this practice.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Temperament reshaped how music is written",
+        "l": "Once tempered chords lost their fine distinctions, composers reached for harsher dissonances and bolder modulations to get the expression back.",
+        "b": "Equal tuning first helped, opening free movement into all keys. But when consonant chords lose their perfect intonation, the differences between their positions blur, and composers lean on dominant Sevenths and striking key changes. Helmholtz sees Mozart as nearly the last master of the sweetest harmony, and Beethoven as turning toward instrumental power with the voice as a mere handmaid.\n\nHe also warns against modulating round the whole circle of keys: the ear cannot hold the original tonic through it, so the sense of a home key is lost.",
+        "q": "continual bold modulational leaps threaten entirely to destroy the feeling for tonality.",
+        "p": 327
+       },
+       {
+        "t": "Convenience should not overrule the ear",
+        "l": "Equal temperament made modern instrumental music possible, but the gap between tempered and pure tuning is real, audible even to unmusical listeners, and need not be accepted everywhere.",
+        "b": "Free choice of key makes some tempering necessary on fixed instruments. Its fault is concentrated in the Thirds. Pure tuning is possible on keyboards and natural for voices and strings. And tempering has quietly changed composition.\n\nHelmholtz therefore argues that the piano's mechanism should not dictate the whole system, that violinists could play every scale purely, and that orchestras could follow them.",
+        "q": "it must not be imagined that the difference between tempered and just intonation is a mere mathematical subtilty without any practical value.",
+        "p": 320,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Discords and voice-leading drive the music on",
+      "l": "Dissonances and the rules for moving parts exist to keep many voices clear and to give the music a felt push toward rest; they are tools, not laws.",
+      "c": [
+       {
+        "t": "Dissonance is a passage between consonances",
+        "l": "A dissonance has no right to exist on its own; it is used for contrast and drive, and only the expected arrival of a consonance justifies it.",
+        "b": "Physically, a dissonance is a rough, tiring sensation. Art often uses the physically unpleasant, to set off the pleasant and to express passion and effort. That is why discords cluster just before the end of a piece.\n\nBecause dissonant notes have no independent standing, each part must still move within the scale, by the same steps the consonances set up.",
+        "q": "the anticipation of its approach is the only motive which justifies the existence of the dissonances.",
+        "p": 331
+       },
+       {
+        "t": "One keyboard key hides several intervals",
+        "l": "In pure tuning there are several different minor Thirds, Fifths and Sevenths of distinct roughness, which a tempered keyboard plays as one.",
+        "b": "For example, D to F in C major is a Pythagorean minor Third, a comma narrower than the pure one, and D to A is a 'grave' Fifth that beats like a mistuned Fifth. Helmholtz draws a curve of roughness against interval size, setting each pure interval against the tempered one that replaces it.\n\nThe extreme sharp Sixth comes very close to the natural Seventh (ratio 4:7) and sounds about as smooth as a minor Sixth, while on keyboards it is played as an ordinary minor Seventh. Seeing the curve, Helmholtz calls this fusion one of the greatest imperfections of tempered tuning."
+       },
+       {
+        "t": "Seventh chords join two triads",
+        "l": "The mildest four-note discords are two consonant triads sharing two notes, and those built from the outer edges of the key mark the key exactly.",
+        "b": "C E G and E G B fuse into C E G B, where only the Seventh C to B clashes. Helmholtz calls these the **direct** system. Chords that combine notes from both edges of the key, like G B D F, form the **reverted** system and serve to fix which key we are in.",
+        "c": [
+         {
+          "t": "The dominant Seventh is nearly one tone",
+          "l": "In G B D F, the F lies so close to G's natural seventh partial that the whole chord almost reproduces the compound tone of G.",
+          "b": "Since the Seventh is nearly a partial, it was freed from many rules: it may enter without preparation. The chord names the key more exactly than the plain dominant triad, urgently asks to resolve to the tonic, and is barely obscured. Helmholtz credits Monteverde, early in the 17th century, with discovering it, and notes that singers may naturally take the F slightly flat toward the natural Seventh.",
+          "q": "its harmoniousness is so extremely little obscured, that it is the softest of all dissonant chords",
+          "p": 347
+         },
+         {
+          "t": "The dissonant note is the outsider",
+          "l": "Musicians call one note of a chord 'the dissonance', meaning the note that does not belong to the compound tone the rest of the chord represents.",
+          "b": "In a pair of clashing notes each clashes with the other, so the label seems odd. But in C E G B, the notes C E G form one compact tone of C, and B stands alone against them. That lone note needs a simple, easily followed melodic path, while C may move freely. The term describes a practical difference in how voices must move."
+         },
+         {
+          "t": "The diminished Seventh points many ways",
+          "l": "The chord of the diminished Seventh can be bent by tiny pitch changes into several unrelated keys, which makes it a favourite pivot for changing key.",
+          "b": "Its three kinds of minor Third are so close in size that the chord can be heard as belonging to C minor, A minor, F-sharp minor or E-flat minor. On tempered instruments they are identical. Helmholtz thinks it is used far too often, and in pure tuning it is extremely harsh.",
+          "q": "borders upon the insupportable, when the other chords are tuned justly.",
+          "p": 320
+         },
+         {
+          "t": "Seventh chords mark the key's edges",
+          "l": "By bundling notes from both sides of the key, Seventh chords tell the ear where it is and urge it toward the tonic, more or less sharply.",
+          "b": "The dominant Seventh fixes a single key while staying almost consonant. The idea of the outsider note explains how each Seventh chord must resolve. The diminished Seventh shows the opposite use: deliberate ambiguity, opening several keys at once.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Prepared dissonances express struggle",
+        "l": "A dissonant note is clearest when held over from the previous chord and then pushed down by the new one, which gives a feeling of effort against resistance.",
+        "b": "Notes connect either through relationship or through nearness in pitch, so passing notes that fill gaps by step on weak beats need no harmonic justification. In a **suspension**, the held note becomes dissonant on a strong beat and yields on a weak one, usually downward, since falling feels like giving way. A Seventh resolves downward partly because rising would reach the Octave and the dissonance would simply vanish by itself. Dissonance played lazily or dragged simply sounds out of tune."
+       },
+       {
+        "t": "Chords move by Fifths and Thirds",
+        "l": "Rameau's rule that the root of the chords should move by Fifths or Thirds is the chord-level version of moving a melody to a closely related note.",
+        "b": "C to G or C to F keeps a shared note; moving the root by a Third to a minor chord keeps two shared notes. Rameau allowed a step in the bass only between a major and a minor chord, and Helmholtz explains this: A C E can be heard as the tone of C with an added A, so G to A minor is really G to C.\n\nWhen two chords are only distantly related, adding Sevenths can tie them together, as F A C D followed by G B D F share two notes."
+       },
+       {
+        "t": "Why parallel Fifths are banned",
+        "l": "Parts moving together in Octaves or Fifths add no independent voice, only reinforce one tone, and a voice cannot keep shadowing another in Fifths without leaving the key.",
+        "b": "An Octave or Twelfth above a note merely strengthens one of its own partials. Brief parallel Fifths in the middle of independent part-writing look like an accidental loss of richness. Mixture stops on organs, which add Fifths and Octaves to every pipe, are fine because they build one bright tone, not separate voices.\n\nHauptmann adds that related chords do not invite parallel Fifths, so their appearance signals an abrupt change. Rules against hidden Fifths and false relations mostly protect singers, and Bach breaks them freely in his chorales.",
+        "q": "consecutive Fifths merely infringe the laws of artistic composition, and are not disagreeable to the natural ear",
+        "p": 360
+       },
+       {
+        "t": "Rules serve clarity, not prohibition",
+        "l": "Voice-leading rules describe how to keep a flowing, understandable texture; breaking them gives an unusual effect, which is sometimes exactly what is wanted.",
+        "b": "Dissonance aims toward consonance; the hidden variety of intervals makes the exact tuning matter; Seventh chords mark the key; preparation expresses effort; root motion by Fifths and Thirds keeps chords linked; and the ban on parallels keeps voices independent.\n\nAll of these serve one goal: a connected, intelligible stream of sound. Helmholtz faults teachers for saying something is 'forbidden'. Too much caution makes music dull; too much rule-breaking makes it eccentric.",
+        "q": "In point of fact nothing musical is absolutely forbidden, and all rules for the progression of parts are actually violated in the most effective pieces of the greatest composers.",
+        "p": 357,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The ear's machinery underneath",
+      "l": "The appendices give the instruments, physics and mathematics behind the argument: how tones are made, how the ear might pick them apart, and where combination tones come from.",
+      "c": [
+       {
+        "t": "Tools for hearing partials",
+        "l": "Helmholtz built and refined devices to make single partials audible or visible: resonators, sirens, gas flames and electrically driven forks.",
+        "b": "A **resonator** is a hollow globe with a neck placed in the ear; it booms when its own pitch is present in a sound. Its pitch depends on the size of its opening and the volume of its cavity, and he gives the measurements of his glass set.\n\nKoenig's **flames** let a whole audience see a resonator respond: a gas jet flickers with the air in the globe. Tuning forks kept vibrating by electric current, each before a tuned tube that can be opened gradually, were used to build artificial vowels."
+       },
+       {
+        "t": "How sources shape their partials",
+        "l": "The way a body is set vibrating decides how strong its higher partials are, and the rule is that the sharper the corners in its motion, the stronger the high partials.",
+        "c": [
+         {
+          "t": "Plucked and struck strings",
+          "l": "A plucked string's partials fade fast, a string struck by a hard point keeps more of them, and any partial with a node at the point of excitation disappears.",
+          "b": "In theory, the strength of the m-th partial falls like one over m squared for a plucked string, and like one over m for a hard, sharp blow. A soft felt hammer spreads the blow, so high partials weaken further. Thomas Young's rule says that exciting a string at a node of a partial silences it.\n\nEllis reports that when Hipkins tested a piano string struck at one eighth of its length, the 8th partial was still clearly present, so the rule does not hold exactly for real pianos."
+         },
+         {
+          "t": "Bowed strings move in straight lines",
+          "l": "A bowed violin string forms two straight lines meeting at a corner, and that corner races back and forth along a curve, which is why the violin is so rich in partials.",
+          "b": "Seen through Helmholtz's vibration microscope, each point of the string moves up at one steady speed and down at another. The shape is two straight segments whose meeting point runs round a parabola between the ends. Small wiggles appear when the bow sits near a node of some partials."
+         },
+         {
+          "t": "Reeds and pipes",
+          "l": "A reed opens and shuts the air stream, a pipe's air column picks which of its tones to favour, and in a flue pipe a thin sheet of air flips in and out at the mouth.",
+          "b": "Reeds in cylindrical tubes favour the tones of a stopped pipe, as in the clarinet; conical tubes favour all harmonics, as in the oboe. Light reeds like cane or the lips follow the tube; stiff metal reeds force their own pitch.\n\nIn a flue pipe the blade of air breaks into whirls at the lip and adds energy to the air rushing in and out. Ellis adds Hermann Smith's long practical study of reeds and the debate on how this 'air reed' works."
+         },
+         {
+          "t": "Sharper corners mean stronger high partials",
+          "l": "Whenever a vibration contains a sudden jump or kink, its high partials decline slowly; smooth motion leaves only the low ones.",
+          "b": "Plucking makes a kink and partials fall as one over m squared; a hard blow makes a jump in velocity and they fall as one over m; bowing makes moving corners; reeds chop the air stream abruptly. Stokes's theorem on such series states the rule in general, which explains the bright tone of violins and reeds and the dull tone of stopped pipes and soft hammers.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "The inner ear as a bank of strings",
+        "l": "A membrane stretched hard across but slack along, like the basilar membrane in the cochlea, behaves like a row of separate strings, so each tone sets only a narrow strip vibrating.",
+        "b": "In Appendix XI Helmholtz solves the vibration of such a membrane fixed between two diverging edges. With little tension along its length, the strips do not drag each other, and each responds to the tone it is tuned to. Friction decides how narrow the responding strip is.\n\nThis supports his idea that the ear analyses a sound into partials by sympathetic vibration. Other appendices calculate how sharply such resonators respond and how fast they die away.",
+        "q": "the motion of the membrane is the same as that of a series of juxtaposed but unconnected strings.",
+        "p": 410
+       },
+       {
+        "t": "Combination tones from uneven forces",
+        "l": "Faint extra tones at the difference and sum of two pitches arise whenever a vibrating body does not respond proportionally to large pushes.",
+        "c": [
+         {
+          "t": "Squared forces create new tones",
+          "l": "If the force pulling a body back depends partly on the square of its displacement, two tones produce new tones at their difference and sum.",
+          "b": "Appendix XII works this out for a single weighted point. The first step gives the difference tone, the sum tone and the Octaves; further steps give weaker tones of higher order. Such a response needs a body that behaves differently when pushed one way than the other, and the drumskin, pulled inward by the hammer bone, is just such a body.",
+          "q": "I venture therefore to conjecture that this peculiar form of the tympanic membrane conditions the generation of combinational tones.",
+          "p": 413
+         },
+         {
+          "t": "Sirens and reeds make them in the air",
+          "l": "When two openings share one supply of wind, as in the siren or harmonium, the flow through one varies with the other, producing real sum and difference tones outside the ear.",
+          "b": "The amount of air escaping depends on both the opening size and the pressure. If the pressure itself pulses with a second tone, the result contains the sum and difference frequencies. This explains why these instruments show combination tones strongly."
+         },
+         {
+          "t": "Koenig's beat-tones challenge the theory",
+          "l": "Koenig argued that the tones heard are produced by fast beats themselves, with pitches that often differ from Helmholtz's difference tones.",
+          "b": "Using pure tones from very thick forks and a 'wave siren' cut to exact curves, Koenig heard two sets of beats, an upper and a lower, turning into tones as they sped up. Preyer and Bosanquet showed with fine forks and sealed resonators that difference tones are not found in the air outside the ear. Bosanquet worked out a mathematical version of Helmholtz's drumskin theory instead.",
+          "q": "No experiment has yet proved with certainty the existence of differential and summational tones",
+          "p": 530
+         },
+         {
+          "t": "Their origin stays an open question",
+          "l": "The extra tones are real sensations, but whether they come from the drumskin, from beats, or from the air depends on the case and was still unsettled.",
+          "b": "The mathematics shows how an uneven drumskin could make them. Sirens and harmoniums make them in the air. Koenig's experiments suggest beats themselves become tones. Ellis concludes that the whole subject needs much more study.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Beats measure roughness",
+        "l": "Helmholtz calculated how rough each interval is from the strength and speed of the beats between partials, giving his curve of consonance.",
+        "b": "Appendix XV takes the beat strength of two partials as proportional to the product of their amplitudes, which for a violin-like tone gives one over the product of their ranks. It then weighs beats by speed, with roughness greatest at roughly 30 beats a second near middle C.\n\nEllis adds Mayer's measurements: the speed at which beats blur into a continuous tone, and the speed of greatest dissonance, both rise as pitch rises."
+       },
+       {
+        "t": "Physics explains materials, not the building",
+        "l": "The appendices show why some intervals are smooth and some notes related, but they cannot decide which system musicians choose.",
+        "b": "Resonators, sirens and flames make partials observable. The theory of strings, bows and pipes explains where the partials come from. The membrane model shows how the ear might separate them. Combination tones and beats account for consonance and roughness.\n\nAll this supplies the raw facts that the musical chapters rely on. The choice among possible systems, and why it pleases, is the question of the final chapter.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Beauty is felt as unconscious order",
+      "l": "Musical rules please because the ear senses their regularity without knowing it, which is how all art works, and music's scale moves like space and so can picture motion and emotion.",
+      "c": [
+       {
+        "t": "Music prefers harmonic tones",
+        "l": "Serious music uses tones whose partials are whole-number multiples of the prime, because steady sources make such tones and because the ear itself adds harmonics.",
+        "b": "Voices, wind and bowed instruments, and struck strings all produce harmonic partials. Bells, rods and plates have inharmonic partials and serve mainly for rhythm. Only sustained sources allow expressive control of loudness. The ear, too, adds faint harmonics to loud simple tones and finds irrational partials dissonant.\n\nMelodies in nearly pure tones sound lifeless, which shows that partials matter for melody, not only for harmony."
+       },
+       {
+        "t": "Scales follow relationship, not equal steps",
+        "l": "Almost every music stresses the Octave and Fifth and mixes small and large steps, which makes sense only through the kinship of notes.",
+        "b": "Equal steps would be the obvious way to divide pitch, as we divide rhythm. Yet steady equal division appears only in a few corners. The Fifth and Fourth dominate scales everywhere, and the major Third followed once ears grew finer.\n\nHelmholtz treats tonal relationship as a freely chosen principle of style. European music grew from it, and harmony made it far more vivid, since a relationship heard at once in a chord is stronger than one remembered in a melody."
+       },
+       {
+        "t": "Other peoples chose other scales",
+        "l": "Ellis's measurements of Asian and African instruments show scales that have nothing to do with harmony, confirming that a musical system is a cultural choice.",
+        "b": "Javanese salendro divides the octave into five almost equal steps of about 240 cents; Siamese instruments aim at seven equal steps of about 171 cents. Arabic theory used 'neutral' Thirds midway between major and minor, later 24 Quartertones; Indian theory used 22 degrees per octave.\n\nThe Fourth is prominent in Greece, Arabia, India and Japan, but many tunings drift from it. These scales show no harmony and no tonality in the European sense. And five-note scales do not come from an inability to hear Semitones, since Javanese pelog has small intervals."
+       },
+       {
+        "t": "Art hides its own regularity",
+        "l": "A work of art follows rules, yet must seem unplanned, and it delights us precisely through the order we sense but cannot spell out.",
+        "b": "If we see conscious calculation in a work, it feels poor. Still, we expect everyone to share our judgment of beauty, which means we take it to rest on laws of the human mind. The more order criticism finds in a great work, the richer it seems.\n\nSensing order without grasping its full plan makes us feel the work came from a design beyond our own reach, which is why we honour genius and feel lifted by art.",
+        "q": "Art creates as imagination pictures, regularly without conscious law, designedly without conscious aim.",
+        "p": 366
+       },
+       {
+        "t": "Music's rules work below awareness",
+        "l": "Listeners feel notes as related and chords as smooth or rough without knowing about partials or beats, just as we see a family likeness we cannot locate.",
+        "b": "The ear normally hears a compound tone as one thing and does not notice its partials, so the reason notes are related stayed hidden until Helmholtz's analysis. The same is true of beats behind dissonance, and of the root behind a chord.\n\nHelmholtz compares this to recognising that a father and daughter look alike, or that a new passage is by a known author, without naming any shared feature. The Thirds and Sixths, at the very edge of clear relationship, are the most attractive intervals, much as an elusive likeness fascinates more than an obvious one.",
+        "q": "It is precisely from that part of its regular subjection to reason, which escapes our conscious apprehension, that a work of art exalts and delights us",
+        "p": 367
+       },
+       {
+        "t": "The scale moves like space",
+        "l": "Because any melody or chord can be repeated at any pitch and recognised, the scale behaves like space, so changes of pitch feel like motion and can picture the forces behind emotion.",
+        "b": "The partials give the scale a built-in measure: a Fifth is always recognised by its shared partial, wherever it lies. So several voices can move through the scale like bodies through space, and rising or falling feels like movement.\n\nMusic may first have imitated the natural rise and fall of an excited voice, but developed melody goes far beyond imitation, and its fixed steps make exact imitation impossible. Instrumental music shows its means of expression have a wider meaning than instinctive cries.",
+        "q": "And on this, as I believe, essentially depends the power of music to picture emotion.",
+        "p": 370
+       },
+       {
+        "t": "Physics ends where psychology begins",
+        "l": "Helmholtz stops at the point where the physiology of hearing directly shapes the musical system, leaving rhythm, form and expression to others.",
+        "b": "The preference for harmonic tones and the choice of scales by relationship show what the ear contributes. Other cultures' scales show that the system is chosen. The hidden regularity of art, the unconscious working of musical rules, and the space-like scale explain why this chosen order delights and expresses.\n\nBeyond this the problems become mainly psychological: how great works affect the mind and how feeling finds expression. Helmholtz calls that the more interesting part of musical esthetics, but declines it, preferring to stay on the safe ground of natural science where he is at home.",
+        "k": "join"
+       }
+      ],
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The physics constrains, the art chooses",
+    "l": "The first half establishes what the ear can and cannot hear; the second shows musicians building systems that exploit those limits, so physiology explains why the inventions sound as they do without deciding which ones get made.",
+    "k": "join"
+   }
+  ]
+ }
+}

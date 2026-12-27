@@ -1,0 +1,619 @@
+{
+ "slug": "menger-principles-of-economics",
+ "title": "Principles of Economics",
+ "author": "Carl Menger",
+ "year": "1871",
+ "kind": "book",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Ludwig von Mises Institute 2007 reprint of the Dingwall and Hoselitz translation; page numbers are the printed page numbers of that edition"
+ },
+ "tree": {
+  "t": "Economic life begins and ends with human needs",
+  "l": "Goods, value, prices and money are not built into things. They all grow out of people's needs and how much of what they need is on hand.",
+  "b": "Menger sets out to rebuild economics from its simplest parts. He does not ask what a thing costs to make. He asks how a person's well-being depends on having it.\n\nStep by step he shows that being a *good*, being *scarce*, having *value*, being *traded*, fetching a *price* and even becoming *money* are all relationships between people and things, not properties of the things themselves. Each later phenomenon follows from the earlier ones by cause and effect.",
+  "q": "man, with his needs and his command of the means to satisfy them, is himself the point at which human economic life both begins and ends.",
+  "p": 108,
+  "c": [
+   {
+    "t": "Where it came from",
+    "k": "context",
+    "l": "A young Austrian civil servant noticed that textbook price theory did not match what traders thought drove prices, and spent years building a new theory.",
+    "b": "Carl Menger (1840 to 1921) wrote market reports for the official Vienna newspaper. According to Wieser, the gap between traditional price theory and the facts that practical men treated as decisive pushed him toward the problem.\n\nThe book appeared in 1871, the same year as Jevons's *Theory of Political Economy*. Together with Walras, the two are credited with the marginal revolution. In the German-speaking world, the Historical School distrusted all abstract theory, and its leader Schmoller dismissed Menger's approach as merely \"Austrian\". The label stuck, and Menger's students Böhm-Bawerk and Wieser built the Austrian School on this book.\n\nIt was planned as only the general first part of a larger treatise that was never finished. Menger never used the phrase *marginal utility*, which Wieser coined later. He preferred longer, exact descriptions.",
+    "q": "appealing from doctrine to experience, from the thoughts of men to the nature of things.",
+    "p": 46
+   },
+   {
+    "t": "Goods are relations between things and people",
+    "l": "A thing becomes a good only because someone needs it, knows it can help, and can actually put it to use.",
+    "b": "The book opens with cause and effect: when a person passes from need to satisfaction, something must cause the change. Things that can cause satisfaction are *useful things*. They become *goods* when people both recognize this and control them.\n\nThis chapter builds the vocabulary the rest of the book needs: what makes a good, how goods are linked in chains of production, and why time and uncertainty are always part of that chain.",
+    "c": [
+     {
+      "t": "Four conditions make a thing a good",
+      "l": "A thing is a good only if there is a need, it can meet that need, people know it can, and they control it.",
+      "b": "Menger's four prerequisites, which must all be present at once:\n\n- a human need\n- properties that let the thing serve that need\n- human knowledge of this causal link\n- enough command of the thing to direct it to the need",
+      "q": "goods-character is nothing inherent in goods and not a property of goods, but merely a relationship between certain things and men",
+      "p": 52,
+      "c": [
+       {
+        "t": "Mistaken beliefs create imaginary goods",
+        "l": "Charms, love potions and quack medicines are treated as goods only because people wrongly believe in their powers or in a need for them.",
+        "b": "Imaginary goods arise either when people credit a thing with powers it lacks or when they assume needs that do not exist. Menger notes that such goods are most common among the peoples poorest in true goods. As knowledge grows, true goods multiply and imaginary ones shrink."
+       },
+       {
+        "t": "Useful actions by others count as goods",
+        "l": "Customer goodwill, a monopoly or a copyright are goods because they consist of other people's helpful actions, or helpful restraint, that you can dispose of.",
+        "b": "Earlier writers put these in a mysterious class called \"relationships\". Menger dissolves it: all goods are either material goods, including forces of nature, or useful human actions and inactions, of which labor services are the most important.",
+        "e": "When a prosperous doctor stops practicing in a small town with only one other doctor, his inaction is a real benefit to the remaining doctor, who becomes a monopolist."
+       },
+       {
+        "t": "A good exists only while all four hold",
+        "k": "join",
+        "l": "Remove any one condition and the thing stops being a good at once, even though the object itself has not changed.",
+        "b": "This is what the parts add up to. Imaginary goods show that the conditions live in human knowledge and belief. Useful actions show that the conditions apply to services and restraints as well as objects. Either way, a thing loses its goods-character if the need vanishes, its properties change, the knowledge is lost, or control is lost beyond recovery."
+       }
+      ]
+     },
+     {
+      "t": "Goods form a chain back from consumption",
+      "l": "Bread is a first-order good, flour and the baker's labor second-order, grain and mills third, fields and farm tools fourth: each serves needs more indirectly.",
+      "b": "Goods of first order satisfy needs directly. Goods of higher order satisfy them indirectly, by being turned into lower-order goods. The relationship that makes them goods is the same in every case. Only its closeness differs.\n\nThe order of a good is not a fixed property either. It depends on the particular use the good is put to.",
+      "e": "The bread we eat, the flour it is baked from, the grain milled into flour and the field the grain grows on are all goods, standing at successive distances from the eater."
+     },
+     {
+      "t": "A means of production needs its partners",
+      "l": "A higher-order good is useless unless you also control all the other goods needed with it, all the way down to a finished product.",
+      "b": "Menger calls these partners *complementary goods*. Flour, salt, yeast, tools and a baker do not make bread without fuel and water.\n\nIn a developed economy the complements sit in different hands. Each producer quietly assumes others will supply theirs, and only notices the dependence when that assumption fails.",
+      "q": "Nothing can place the great causal interconnection between goods more vividly before our eyes than this principle of the mutual interdependence of goods.",
+      "p": 62,
+      "e": "When the American Civil War cut off cotton in 1862, the labor of English and continental mill workers stopped being a good, and many were forced to seek public charity. When cotton returned, their labor became a good again."
+     },
+     {
+      "t": "Means borrow their status from final goods",
+      "l": "If a need disappears, every good used only to satisfy it loses its status as a good, all the way up the chain.",
+      "b": "This is the same principle as the first condition, restated for whole chains of production. Goods that also serve other needs keep their goods-character, but only for those other uses.",
+      "e": "If people stopped wanting tobacco, the finished cigars, the leaf, the seeds, the graders' skills in Havana and even pipes and humidors would all stop being goods. The farmland and some machines would remain goods for other crops."
+     },
+     {
+      "t": "Production takes time and carries uncertainty",
+      "l": "Turning means into products always takes time, so people produce for future needs and can never be fully sure what they will get.",
+      "b": "Causation happens in time, so production can shorten but never vanish. An oak forest takes about a century, a drink a few moments. Means of production therefore serve needs that will exist when production ends.\n\nUncertainty about the quantity and quality of the result comes from factors people either do not understand or cannot control, such as weather. Shoemaking is fairly predictable, flax less so, and hops, hunting and pearl fishing even less. Knowledge, such as agricultural chemistry, shrinks this uncertainty but never removes it.",
+      "q": "Goods of higher order acquire and maintain their goods-character… not with respect to needs of the immediate present, but as a result of human foresight",
+      "p": 68
+     },
+     {
+      "t": "Welfare grows with knowledge of causal chains",
+      "k": "join",
+      "l": "Societies get richer as they learn how things cause well-being and take control of more and more distant means of production.",
+      "b": "This is what the chapter's parts add up to. Knowledge is one of the four conditions, so every newly understood causal link creates new goods. The chain of orders shows where new goods can be found. Complementarity and derived goods-character show that the chain must be mastered as a whole. Time and uncertainty show the price of reaching further back.",
+      "c": [
+       {
+        "t": "Division of labor is only one cause",
+        "l": "Adam Smith credited specialization with progress, but a tribe that only divides its gathering more neatly stays poor.",
+        "b": "Menger imagines an Australian tribe dividing hunting, fishing and food gathering with perfect efficiency. It would get somewhat more for its effort, but nothing like the gains seen in progressive peoples. The division of labor becomes more useful as goods multiply, but it is not the main engine.",
+        "q": "it should be regarded only as one factor among the great influences that lead mankind from barbarism and misery to civilization and wealth.",
+        "p": 73
+       },
+       {
+        "t": "Reaching back to higher orders multiplies output",
+        "l": "When people use tools, herds, fields and machines, consumption goods stop being accidents of nature and become products of human will.",
+        "b": "A gathering economy takes whatever nature happens to offer. Once people combine things deliberately as higher-order goods, the quantity of consumption goods is set by a process they control, within the limits of natural law.",
+        "e": "The hunter who chases game with a club turns to bow and net, then to simple herding, then to ever more intensive stock farming, and his people's welfare rises with each step."
+       },
+       {
+        "t": "Progress keeps pace with knowledge",
+        "k": "join",
+        "l": "The amount of goods people can enjoy is limited only by what they know about causes and what they can control.",
+        "b": "Smith's specialization and the move to higher orders both feed here. Specialization helps exploit a longer chain, and the longer chain depends on knowing and commanding more distant causes of well-being. This is how sparse, miserable populations became dense, civilized countries.",
+        "q": "Nothing is more certain than that the degree of economic progress of mankind will still, in future epochs, be commensurate with the degree of progress of human knowledge.",
+        "p": 74
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Scarcity turns goods into economic goods",
+    "l": "When people need more of a good than they have, they start to economize it. When they have more than enough, they do not.",
+    "b": "Menger compares two quantities: a person's *requirements* (what they need over the period they plan for) and the *available quantity*. Hayek points out that Menger never uses the word *scarcity*. He speaks of an insufficient quantity instead, but the whole analysis rests on the idea.\n\nThis chapter derives economizing, property and wealth from that single comparison.",
+    "c": [
+     {
+      "t": "Economizing starts with knowing ends and means",
+      "l": "To plan, people must estimate both what they will need over a coming period and what they will have to meet it.",
+      "b": "Civilized people plan for years and even for their descendants. Summer cloth is woven while winter coats are still worn, and universities train today the doctors and lawyers society will need later.",
+      "c": [
+       {
+        "t": "Needs can grow yet stay finite",
+        "l": "Even if wants grow without end over history, the amount needed in any given planning period is definite and finite.",
+        "b": "Uncertain needs are still planned for. Healthy country people keep a medicine chest and careful householders keep fire extinguishers. People also allow for growth: a family expecting children builds larger, and towns build waterworks and schools for future populations."
+       },
+       {
+        "t": "Needs for means of production are joint",
+        "l": "You can use only as much of each input as your scarcest complementary input allows, so the rest of your need sits idle.",
+        "b": "Menger separates *effective* requirements, which can actually be used, from *latent* ones, which wait for the missing complement.",
+        "e": "If you need 10,000 pairs of shoes but have leather for only 5,000, your effective need for tools and shoemakers' labor shrinks to what 5,000 pairs require. The rest becomes latent until more leather arrives."
+       },
+       {
+        "t": "Merchants track the stocks of others",
+        "l": "Once trade spreads, people care what others hold, so traders, censuses and market reports gather data on stocks.",
+        "b": "Government censuses are slow and cover only stable goods such as land and buildings. So the business world funds its own correspondents and periodic reports on stocks, crops, shipments and factory capacity. These estimates directly influence prices.",
+        "e": "The Liverpool cotton reports of Ellison and Haywood listed stocks of each grade worldwide, cargoes at sea, and whether English stocks were still with wholesalers or already with spinners."
+       },
+       {
+        "t": "Foresight of ends and means makes action possible",
+        "k": "join",
+        "l": "Knowing future needs gives action its goal, and knowing available stocks gives it a plan; together they are the base of all economizing.",
+        "b": "Each part supplies one side. Finite needs make requirements estimable. Joint needs show how requirements for means follow from requirements for products. Market reports show how people learn the other side, the quantities available.",
+        "q": "Lacking knowledge of the first, the activity of men would be conducted blindly, for they would be ignorant of their objective. Lacking knowledge of the second, their activity would be planless",
+        "p": 80
+       }
+      ]
+     },
+     {
+      "t": "Shortage forces four kinds of care",
+      "l": "When supply falls short, people keep every unit, preserve it, choose which needs to leave unmet, and squeeze the most result from each unit.",
+      "b": "These four activities together are what Menger calls *economizing*. Goods in this shortfall position are *economic goods*. The same holds for an isolated person as for a whole society, however organized. Even earth, stones and scrap are usually economic goods, because people could use more of them."
+     },
+     {
+      "t": "Abundant goods stay free and shared",
+      "l": "Where a good exceeds every need, nobody guards or rations it, and people freely share it like water from a large river.",
+      "b": "Losing part of such a good harms no one, so none of the four economizing activities makes sense. These are *non-economic goods*. Nobody tries to grab them for exclusive possession.",
+      "q": "men are communists whenever possible under existing natural conditions.",
+      "p": 100,
+      "e": "A village using 300 pails a day from a stream that never falls below 100,000 does not ration water. In a virgin forest everyone takes the timber he needs."
+     },
+     {
+      "t": "Economic character follows the quantity ratio",
+      "l": "The same good can be free in one place or time and economic in another, and only the ratio of needs to supply decides.",
+      "b": "Labor cannot be the test: alluvial land and water power cost no labor yet can be economic. Exchange cannot be the test either: an isolated person also economizes. A good becomes economic when requirements rise (population growth, new wants, new knowledge of uses) or supply falls.\n\nBetter grades can become economic while poorer ones stay free. Government can make a good free for users, as with public schooling or piped water, and a powerful owner can make a free good economic, as when lords seize forests. People also begin to treat goods as economic when they foresee coming scarcity.",
+      "e": "In once densely forested Germany, Menger believes few places have not seen firewood change from a free good to an economic one."
+     },
+     {
+      "t": "Property is the answer to scarcity",
+      "l": "Because scarce goods cannot satisfy everyone, society must protect possessors against others, so property is a necessity, not an invention.",
+      "b": "Where goods fall short, interests clash over every unit, and the legal order of ownership is the only practical way to settle the conflict. A new social order could change *who* gets the goods, but some needs would still go unmet and possessors would still need protection. So reform can aim only at distribution, never at abolishing property, unless scarcity itself disappears.",
+      "q": "Property, therefore, like human economy, is not an arbitrary invention but rather the only practically possible solution…",
+      "p": 97
+     },
+     {
+      "t": "Wealth measures scarcity, not welfare",
+      "k": "join",
+      "l": "Wealth is the sum of someone's scarce goods, so making a good abundant can shrink wealth while making people better off.",
+      "b": "Everything in the chapter leads here. Foresight of needs and stocks reveals the shortfall. Shortfall forces economizing and turns goods into economic goods. The quantity ratio decides which goods those are, and property protects them. Their sum is *wealth*.\n\nThe paradox that more goods can mean less wealth dissolves: if a mineral spring suddenly flowed abundantly, its water would leave the class of scarce goods. \"National wealth\" is really a composite of separate individual wealths, and its size alone says little about a people's welfare.",
+      "q": "the highest welfare of all individuals and of society would be attained if the quantities of goods at the disposal of society were so large that no one would be in need of wealth.",
+      "p": 110
+     }
+    ]
+   },
+   {
+    "t": "Value is the importance of what we depend on",
+    "l": "A good has value when we realize that some satisfaction of ours hangs on having that particular good.",
+    "b": "Value springs from the same source as economic character, the shortfall of supply against requirements. Seeing the shortfall makes us economize. Seeing that each unit secures some satisfaction makes us value it.\n\nThis chapter explains what value is, how large it is, and how it spreads from consumer goods back to the means that produce them.",
+    "q": "Value is thus the importance that individual goods or quantities of goods attain for us because we are conscious of being dependent on command of them for the satisfaction of our needs.",
+    "p": 115,
+    "c": [
+     {
+      "t": "Value is a judgment, not a property",
+      "l": "Value is not inside goods. It is the importance people carry over to goods from their own lives and well-being.",
+      "b": "Only satisfactions matter to us directly. We attribute their importance to goods as their causes, the way we know outer things only through their impressions on us.",
+      "c": [
+       {
+        "t": "Only scarce goods have value",
+        "l": "A tree in a vast forest is worthless to its owner, but each of his few fruit trees has value, since losing one would cost him something.",
+        "b": "Non-economic goods have no value at all, not even use value, contrary to much earlier literature.",
+        "e": "A forest-dweller with hundreds of thousands of trees who needs twenty a year loses nothing if fire burns a thousand. If fire burned one of his ten fruit trees, he would go hungrier."
+       },
+       {
+        "t": "Useful is not the same as valuable",
+        "l": "Utility is a thing's capacity to meet a need. Value adds the fact that some satisfaction actually depends on this particular unit.",
+        "b": "Air and spring water are useful but valueless. Confusing utility with use value never misled practical people, who never valued a cubic foot of air, but Menger says it badly obstructed economic theory."
+       },
+       {
+        "t": "Value exists only in the mind",
+        "k": "join",
+        "l": "Since value is a person's judgment, treating goods as values, or value as a thing out in the world, is a mistake.",
+        "b": "Scarcity supplies the condition and the utility distinction marks the boundary. Together they show that value appears and disappears with a relationship. If an earthquake cut an oasis spring's flow, each measure of water would suddenly gain value, and lose it again if the flow returned. Because value is a judgment, it can also be mistaken, which gives *imaginary value*.",
+        "q": "Hence value does not exist outside the consciousness of men.",
+        "p": 121
+       }
+      ]
+     },
+     {
+      "t": "Each extra unit of a need matters less",
+      "l": "Needs rank from life, to health, to passing pleasure, and within each need the first portions matter most and later ones less and less.",
+      "b": "Food first keeps us alive, then healthy, then gives pleasure, then becomes indifferent, and finally harmful. Menger's table scores satisfactions from 10 down to 0. Once someone's next portion of food is worth only 6, a first pipe of tobacco is worth as much, so he balances the two. Hayek notes that the numbers express only relative rank.\n\nMenger treats this falling importance as one tool for ranking satisfactions, not as the core of his theory.",
+      "q": "the satisfaction of any one specific need has, up to a certain degree of completeness, relatively the highest importance, and that further satisfaction has a progressively smaller importance",
+      "p": 125
+     },
+     {
+      "t": "A unit is worth its least important use",
+      "l": "Any one unit is worth the least important satisfaction the whole stock secures, because that is what you would give up if you lost it.",
+      "b": "This is Menger's version of what was later called marginal utility. People spend a stock on their most important satisfactions first. Losing one unit therefore costs only the last and least of them.",
+      "c": [
+       {
+        "t": "Ask what one unit fewer would cost",
+        "l": "To find a unit's value, imagine having one unit less: you would drop your least important use, not your most important one.",
+        "e": "Someone with 7 units of a good, facing needs ranked 10 down to 1, covers needs 10 to 4. Lose a unit and only the need worth 4 goes unmet, so each unit is worth 4. With 5 units each would be worth 6, with 1 unit, 10."
+       },
+       {
+        "t": "Identical bushels share one value",
+        "l": "A farmer's grain feeds his family, seeds his fields and feeds his pets, yet every bushel has the same value.",
+        "b": "No one would say the bushels feeding his family are worth more than the bushels turned into whiskey. Since all are interchangeable, each is worth only what the last bushels do, feeding pets or making luxuries."
+       },
+       {
+        "t": "Water is cheap and diamonds dear",
+        "l": "Water is so plentiful that no need depends on any single pint, while gold and diamonds are so rare that even their least uses matter a lot.",
+        "b": "This dissolves the classic water-diamond puzzle. In the desert, where a traveler's life may depend on a drink, a pound of water can be worth more than a pound of gold."
+       },
+       {
+        "t": "Value equals the least satisfaction secured",
+        "k": "join",
+        "l": "The value of a unit rises as the stock shrinks, because ever more important satisfactions come to depend on each remaining unit.",
+        "b": "The one-unit-fewer test gives the rule, the farmer shows it holds for identical units, and the water-diamond case shows it explains real differences in value. Menger's island dweller sees his water's value climb from 0 to about 1, 6 and finally 10 as his spring dries up.",
+        "q": "the value to this person of any portion of the whole available quantity of the good is equal to the importance to him of the satisfactions of least importance among those assured by the whole quantity",
+        "p": 132
+       }
+      ]
+     },
+     {
+      "t": "Labor spent does not set value",
+      "l": "Whether a good took a thousand days of work or was found by chance makes no difference to its value; only the needs it serves do.",
+      "b": "Reproduction cost fails too. Antiques and old paintings cannot be reproduced yet have value, and obsolete machines may be worth more or less than their reproduction cost. Comparing a product's value with what went into it tells you only whether past production was wise.",
+      "q": "Whether a diamond was found accidentally or was obtained from a diamond pit with the employment of a thousand days of labor is completely irrelevant for its value.",
+      "p": 146
+     },
+     {
+      "t": "People can misjudge what matters to them",
+      "l": "Valuation is a judgment and so can be wrong, especially when vivid momentary pleasures are rated above lasting well-being.",
+      "b": "The importance of satisfactions is not arbitrary, but knowing it is a matter of judgment. People also err about the quantities and qualities of goods available. So values fluctuate not only with needs and stocks but with changes in what people know."
+     },
+     {
+      "t": "Value flows backward from products to means",
+      "k": "join",
+      "l": "Means of production get their value from the value of the products they are expected to make, never the other way round.",
+      "b": "All the parts lead here. Value as a judgment of dependence, the ranking of satisfactions, the marginal rule and the irrelevance of labor together imply that the importance of satisfactions passes back along the chain of goods.\n\nThe opposite view, that goods are valuable because valuable inputs went into them, is the old error. It is only a pseudo-explanation, because it pushes the question back one order at a time without ever answering it. It also cannot explain the value of land, labor or capital services, which are not produced from anything.",
+      "c": [
+       {
+        "t": "Means take the product's expected value",
+        "l": "Inputs are valued by what their product is expected to be worth when it is finished, not by what similar products are worth today.",
+        "q": "the value of goods of higher order is always and without exception determined by the prospective value of the goods of lower order in whose production they serve.",
+        "p": 150,
+        "e": "Ice is worthless in winter, yet the materials and equipment for making artificial ice can have value now because of the ice they will yield in summer."
+       },
+       {
+        "t": "Command of goods over time is valuable",
+        "l": "Longer production yields more, but only those with goods to spare for later periods can use it, so the use of this capital has value.",
+        "b": "People must provide for the near future before the distant one, and that limits how far back along the chain they can reach. Having goods for future periods, which Menger calls *capital*, is therefore itself an economic good.\n\nThis is why buyers pay less for means of production than for the finished product, a bit like discounting a future payment. It is also why credit promotes production, and why a sudden halt in credit stalls it."
+       },
+       {
+        "t": "The entrepreneur's decisions are a factor too",
+        "l": "Gathering information, calculating, committing goods to a plan and supervising it are productive services with their own value.",
+        "b": "Menger lists four entrepreneurial functions: getting information about the economic situation, economic calculation, the act of will that assigns goods to production, and supervision. He rejects Mangoldt's view that risk-bearing is the essence, since the chance of loss is balanced by the chance of profit. The amount of enterprise is limited by access to capital, which credit expands."
+       },
+       {
+        "t": "Each factor is worth what losing it costs",
+        "l": "A single input is worth only the satisfactions that would be lost without it, since other inputs can often substitute or be redirected.",
+        "b": "Inputs rarely combine in fixed chemical proportions. Lose one, and you usually lose only part of the product, or some of its quality, or you shift the other inputs to less important uses. Hayek reads this as an early marginal productivity theory.",
+        "e": "A shortage of fertilizer can be made up by farming more land, using better machines or applying more labor, so the fertilizer is worth only the difference it makes."
+       },
+       {
+        "t": "The product's value is shared among its causes",
+        "k": "join",
+        "l": "All inputs together, counting capital services and entrepreneurship, are worth the expected product, so the technical inputs alone are always worth somewhat less.",
+        "b": "Expected product value sets the total. Capital services and entrepreneurship must be counted in it, and each input's share is the difference its loss would make. So an input is worth more the higher the product's expected value and the lower the value of its complements.",
+        "e": "If grain expected next year is worth 100 and a year's command of the needed capital is worth 10, the seed, land services and labor together are worth 90."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Trade happens where valuations cross",
+    "l": "Two people trade when each values what the other has more than what he would give up for it.",
+    "b": "Adam Smith left open whether people trade from an inborn propensity. Menger replaces the propensity with a calculation of gain. Trade is one more way of satisfying needs more completely.",
+    "c": [
+     {
+      "t": "People do not trade for its own sake",
+      "l": "If trading were a pleasure in itself, people would swap identical barley back and forth endlessly; instead they trade only when it improves their position.",
+      "b": "Two farmers each with surplus barley gain nothing by swapping it, and would be thought insane if they did. A hunter short of food and a farmer short of furs would make each other worse off by trading food for furs, and would refuse."
+     },
+     {
+      "t": "Each must gain by his own measure",
+      "l": "Trade needs three things: goods each side values below what the other offers, knowledge of this, and the power to carry the swap out.",
+      "b": "In general form: A values some of his good less than some of B's, while B values the same quantities the other way round. After the swap each is as well off as if a new good had been added to his wealth. If any of the three conditions is missing, economic exchange is impossible.",
+      "e": "A grain farmer letting grain rot in his fields and a vintner about to pour out old wine for lack of barrels can each relieve the other's thirst or hunger at no sacrifice."
+     },
+     {
+      "t": "Trading stops at a definite limit",
+      "l": "Gains shrink with each further swap until neither side has anything it values less than what the other offers; beyond that, trade causes losses.",
+      "b": "Trading nations show the same pattern: when borders open, trade booms at first because the gains are large, then settles into normal channels.",
+      "e": "Two frontiersmen, one with six horses and one cow, the other the reverse, gain 40 each from the first horse-for-cow swap and 20 from the second. The third swap gains nothing, and further swaps leave both worse off."
+     },
+     {
+      "t": "Trade is as productive as farming",
+      "l": "A good exchange improves both sides as surely as making new goods, so merchants and middlemen are productive.",
+      "b": "Freight, tolls, insurance, commissions, storage and banking are costs of exchange that eat into its gains, and sometimes make it impossible. Economic development lowers these costs, which lets ever more distant trade happen.",
+      "q": "For the end of economy is not the physical augmentation of goods but always the fullest possible satisfaction of human needs.",
+      "p": 190
+     },
+     {
+      "t": "Exchange is economizing between two people",
+      "k": "join",
+      "l": "Trade is not a separate instinct. It is the same effort to meet one's needs as fully as possible, applied across two households.",
+      "b": "Each part feeds this. The absence of trading for its own sake rules out the propensity theory. The crossing of valuations gives the cause, the limit gives the stopping point, and the productivity of trade shows exchange serves the same end as all economic activity.",
+      "q": "The principle that leads men to exchange is the same principle that guides them in their economic activity as a whole",
+      "p": 180
+     }
+    ]
+   },
+   {
+    "t": "Prices are symptoms, not equivalences",
+    "l": "Prices are visible traces of people improving their positions through trade, not measures of some equal value contained in the goods exchanged.",
+    "b": "Menger compares prices to the waves when lock gates open between two bodies of water: the waves are only signs of gravity and friction at work. Because prices are the only measurable part of exchange, economists mistook them for its essence.\n\nHayek stresses the order of the argument: subjective value first, then exchange, and only then price.",
+    "q": "Prices are only incidental manifestations of these activities, symptoms of an economic equilibrium between the economies of individuals.",
+    "p": 191,
+    "c": [
+     {
+      "t": "No two goods are objective equivalents",
+      "l": "If a house and a farm were truly equal in value, the traders would happily reverse the deal at once; they never would.",
+      "b": "Economists wasted effort searching for what makes exchanged quantities equal, whether labor or production cost. But no such equality exists. Even on a stock exchange you cannot buy and sell again at the same price: the gap between asking and bidding prices is a general feature of the economy, not an accident."
+     },
+     {
+      "t": "A lone pair settles between their limits",
+      "l": "In an isolated exchange the price must fall between each side's walk-away point, and tends toward the middle when the bargainers are equally able.",
+      "b": "Each side's *subjective equivalent* sets a boundary. Inside the range, bargaining decides the split, and skill or knowledge of the other side can push it either way. Such deviations are not economic in nature.",
+      "e": "If 100 units of grain equal 40 units of wine for A, and 80 units do for B, the price of 40 units of wine must lie above 80 and below 100, tending toward 90."
+     },
+     {
+      "t": "Rival buyers narrow the price range",
+      "l": "With several bidders for one good, the keenest buyer gets it at a price between his own limit and that of the next keenest buyer.",
+      "b": "The keenest buyer gains by outbidding the others, and only needs to go as high as the strongest excluded rival would. Each new competitor narrows the range. In an auction without a reserve price, the price lands at the lower limit.",
+      "e": "A horse worth 10 bushels to its owner and 80 to the keenest farmer could sell anywhere from 10 to 80. A rival who would pay up to 30 narrows it to 30 to 80. A newcomer who values it at 90 takes it at between 80 and 90."
+     },
+     {
+      "t": "A monopolist picks price or quantity",
+      "l": "A monopolist can set his price or the amount he sells, but not both; the market then fixes the other.",
+      "b": "This choice is what sets the monopolist apart. Everything else still follows the general law that both sides must gain from each exchange.",
+      "c": [
+       {
+        "t": "More supply reaches poorer buyers",
+        "l": "The more units a monopolist offers, the lower the price, and the further down the ranks of purchasing power the good spreads.",
+        "b": "Price and quantity need not move in proportion. Doubling supply may cut the price a little or a lot, depending on how buyers' valuations fall. A necessity like grain drops in price much faster than a luxury.",
+        "e": "With buyers valuing a first horse at 80, 70, 60 bushels and so on, three horses sell at 60 to 70 bushels and six horses at 50 to 60, reaching a third buyer."
+       },
+       {
+        "t": "Holding back output can pay a monopolist",
+        "l": "If selling everything would push prices too low, a monopolist earns more by destroying part of his stock or leaving means of production idle.",
+        "b": "A monopolist may also start high and lower prices step by step, exploiting each class of buyers in turn.",
+        "e": "The Dutch East India Company destroyed spice plants in the Moluccas, and medieval guilds limited the number of artisans through long apprenticeships."
+       },
+       {
+        "t": "Even monopoly obeys definite laws",
+        "k": "join",
+        "l": "Given the monopolist's aim of maximum profit, only one price and quantity serve him best, so the outcome is determinate, not arbitrary.",
+        "b": "The link between supply and price, and the gain from restriction, together tell the monopolist exactly where his interest lies. Errors and ignorance still occur, but Menger treats them as disease, not as a refutation of the law.",
+        "q": "these are the pathological phenomena of social economy and prove as little against the laws of economics as do the symptoms of a sick body against the laws of physiology.",
+        "p": 216
+       }
+      ]
+     },
+     {
+      "t": "Competition grows out of monopoly",
+      "l": "The first doctor or weaver in a town is a monopolist; as the town grows and he rations his service, demand for competition calls rivals in.",
+      "b": "Monopoly as an actual condition usually comes first, competition later. A growing, richer population makes the monopolist seem hard and selfish, and if no barrier stops them, rivals arrive. Monopolists often fight entrants fiercely, then strike understandings with those who succeed."
+     },
+     {
+      "t": "Competition pushes output up and prices down",
+      "k": "join",
+      "l": "No single rival gains by destroying stock or rationing buyers, so competitors sell everything, expand output and reach even the poorest customers.",
+      "b": "The parts combine here. Without objective equivalents, prices come from valuations. Pair bargaining and rival bidding set the limits. The monopolist's laws show how quantity drives price, and competition arises once monopoly exploits a growing market.\n\nA given quantity sells at the same price whether offered by one seller or many. Competition matters because it changes the quantity: each seller must price with the whole supply in mind, stepwise exploitation becomes impossible, and output usually grows. Competition also pushes toward large-scale production, small profits per unit and less waste.",
+      "e": "A monopolist could earn more selling 800 of his 1,000 pounds at 9 ounces of silver than all 1,000 at 6. Split the stock between two competing heirs, and either one who withheld 200 pounds would hand the gain to his rival and lose money himself."
+     }
+    ]
+   },
+   {
+    "t": "Money arises unplanned from saleability",
+    "l": "Money is the good everyone accepts because it sells most easily, and it emerged from individual self-interest, not from any law or agreement.",
+    "b": "The last chapters extend the theory of value and exchange to goods produced for the market. They build toward money step by step: two forms of value, the commodity, degrees of saleability, and finally money and coins.",
+    "c": [
+     {
+      "t": "Goods have use value and exchange value",
+      "l": "A good can matter to you directly through being used, or indirectly through what it can be traded for; these are two forms of one value.",
+      "c": [
+       {
+        "t": "Both forms are one phenomenon",
+        "l": "A hunter's bearskin has value for the same reason whether he wears it or trades it: some need of his depends on it.",
+        "b": "Use value is importance secured directly, exchange value is importance secured indirectly through trade. Some goods have only one form. A cripple's crutches have use value but no exchange value, while an optician's stock has exchange value but no use value to him."
+       },
+       {
+        "t": "The greater form guides action",
+        "l": "When a good has both forms, whichever is larger is its economic value and decides whether you keep it or sell it.",
+        "e": "A gold cup won in a lottery has high exchange value but almost no use value to a poor man, while glasses fitted to their owner's eyes have high use value and little exchange value."
+       },
+       {
+        "t": "Life changes move goods to market",
+        "k": "join",
+        "l": "Lost tastes, defects, aging, gluts and changes in wealth shift goods between being kept for use and being sold.",
+        "b": "Because the two forms are one phenomenon and the larger governs, anything that changes either one shifts what Menger calls the *center of gravity* of a good's value. Families soften this, since goods pass from old to young out of affection rather than for money.",
+        "e": "An heir who already owns furniture sells much of an inherited set. Farmers sell grain after the harvest. A man ruined by speculation sells his jewelry to buy necessities."
+       }
+      ]
+     },
+     {
+      "t": "Goods differ in how easily they sell",
+      "l": "Some goods can be sold almost anywhere, anytime, in any amount at a fair price, while others find few buyers.",
+      "b": "Economists studied the ratios at which goods exchange but neglected how easily they can be exchanged at all. Menger argues the origin of money can only be explained through this neglected property.",
+      "c": [
+       {
+        "t": "A commodity is a good held for sale",
+        "l": "Being a commodity is a passing relation: the hat in a shop window stops being one the moment the hatter decides to wear it.",
+        "b": "In science, a commodity is any economic good intended for sale, tangible or not. Goods stop being commodities when they reach the final consumer. Calling money a commodity is true, but it explains nothing about money's special position."
+       },
+       {
+        "t": "Saleability has four limits",
+        "l": "A good sells only to certain people, within a certain area, in certain amounts and within a certain time.",
+        "b": "Buyers must need the good, be legally and physically able to buy, know of it, and value it more than the seller. Transport costs bound the area, total requirements bound the amount, and perishability and storage costs bound the time.",
+        "e": "A book on the language of the Tupi Indians might sell 300 copies, popular fiction hundreds of thousands. Watches can pay their way from Geneva to Rio, while building stone rarely travels more than a few miles."
+       },
+       {
+        "t": "Organized markets make goods liquid",
+        "l": "Exchanges, fairs, published price quotes and active speculation let owners sell at economic prices, which makes grain nearly as good as cash.",
+        "b": "Within the outer limits, saleability depends on how many buyers there are and how well they are gathered, how many trading points exist, whether speculation absorbs surpluses, and how often markets meet. Gold and silver could be sold even if a thousand times more were mined, while extra bread or scholarly books would become unsaleable.",
+        "e": "A wheat holder can almost always sell slightly below the quoted price, while a fur holder may have to wait or take a heavy loss."
+       },
+       {
+        "t": "Free circulation needs saleability in every hand",
+        "k": "join",
+        "l": "A good passes easily from hand to hand only if it sells equally well in anyone's possession, in all four respects.",
+        "b": "Commodity status, the four limits and market organization combine here. Goods that look suspect after use, need special licenses or skill to sell, must be fitted to each buyer, or swing wildly in price do not circulate freely, however saleable they are in the right hands.",
+        "q": "for a commodity to be capable of circulating freely it must be saleable in the widest sense of the term to every economizing individual through whose hands it may pass",
+        "p": 256,
+        "e": "Gold nuggets washed from a river by a poor man are as saleable in his hands as a mine owner's, but clothing or bedding would be suspect and nearly unsaleable coming from him."
+       }
+      ]
+     },
+     {
+      "t": "Money emerges from trading up in saleability",
+      "l": "People who cannot find a direct swap accept goods that sell more easily, and the most saleable of these become money.",
+      "c": [
+       {
+        "t": "Direct barter rarely finds a match",
+        "l": "To trade a fishing net for hemp, you must meet someone who has hemp and wants a net at the same time, which seldom happens.",
+        "b": "Without a way out, this difficulty would have blocked the division of labor and production for future sale."
+       },
+       {
+        "t": "Traders accept goods that sell more easily",
+        "l": "An armorer who takes cattle for his armor, though he needs no more cattle, can then buy copper, fuel and food far more easily.",
+        "b": "Taking a more saleable good always brings a trader closer to his final goal, whether or not anyone else treats that good as money yet.",
+        "q": "he is led by this interest, without any agreement, without legislative compulsion, and even without regard to the public interest, to give his commodities in exchange for other, more saleable, commodities",
+        "p": 260
+       },
+       {
+        "t": "Imitation turns a shrewd habit into custom",
+        "l": "Others see the success of those who accept saleable goods, copy them, and custom finally makes the good acceptable to everyone.",
+        "b": "Not everyone sees the advantage at once. The most discerning traders lead, and nothing teaches people their interest better than watching others succeed. Menger notes that the German word *Geld* (money) comes from *gelten*, to pay or compensate."
+       },
+       {
+        "t": "Each era's money is its most saleable good",
+        "l": "Cattle served herding peoples, metals replaced them as crafts and cities grew, and cocoa, furs, tobacco or salt served elsewhere.",
+        "b": "Cattle were wanted by everyone, walked themselves to market and cost little to keep on open pasture. City artisans could not easily take them, so copper, then silver and gold, took over. The Aztecs used cocoa beans, cotton cloths and quills of gold dust. Hunting peoples in foreign trade used furs, and export staples like tobacco in Virginia or cod in Iceland served as money.",
+        "e": "Solon converted Athenian fines from cattle into metal at one drachma for a sheep and five for a cow."
+       },
+       {
+        "t": "The state improves money but did not create it",
+        "l": "Legal sanction makes a money binding for debts and taxes, strengthening a role that markets had already given it.",
+        "b": "Once the state sanctions a good, payments not contracted in other goods can be required or offered with legal force only in that good. This makes it a universal substitute and improves its money-character, but the money-character itself arose without the state."
+       },
+       {
+        "t": "No one invented money",
+        "k": "join",
+        "l": "Money is a natural product of human economy, arising independently in many places from people pursuing their own interest.",
+        "b": "The parts form one story. Barter's difficulty creates the problem, shrewd traders find the solution, imitation spreads it, local conditions decide which good wins, and the state only refines the result. This overturns the view, going back to Plato and Aristotle, that money was set up by convention or law. In his appendix Menger credits John Law with founding the correct theory.",
+        "q": "Money is not the product of an agreement on the part of economizing men nor the product of legislative acts. No one invented it.",
+        "p": 262
+       }
+      ]
+     },
+     {
+      "t": "Measure and store of value are side roles",
+      "l": "Money is usually the handiest unit for valuing goods and for holding exchangeable wealth, but these jobs are accidental, not what makes something money.",
+      "b": "Since no objective equivalents exist, there is no \"exchange value\" for money to measure. Wool may trade between 101 and 105 florins on the same market at the same moment. What money does offer is the simplest basis for estimating selling and buying prices, so it can be called a *measure of price*. Some monies, like weapons or bronze rings, never served as measures, and perishable monies were not used to store value.",
+      "q": "the functions of being a “measure of value” and a “store of value” must not be attributed to money as such",
+      "p": 280
+     },
+     {
+      "t": "Coins certify weight and purity",
+      "l": "Coins spare traders from testing and cutting metal by guaranteeing its fineness and weight, which raises the metal's saleability even further.",
+      "b": "Stamps first certified fineness, then weight. Governments became the natural guarantors, but they debased coins so often that people half forgot a coin is just metal of a certain weight. Some even concluded money was imaginary. Small change in base metal is a convenient exception, safe if it is redeemable at the mint.",
+      "e": "In Burma, where silver circulated uncoined, a shopper had to bring silver, hammer, chisel, scales and weights, hack off pieces, and for large purchases pay an assayer."
+     },
+     {
+      "t": "Money is the most saleable commodity",
+      "k": "join",
+      "l": "Money remains a commodity at the top of the saleability scale, even when habit leads people to see it as a mere token.",
+      "b": "Every part feeds this. The two forms of value explain why people hold goods for trade. Saleability ranks goods by how easily they trade. The emergence story shows the most saleable good becoming money. The side roles and coinage are refinements built on that saleability, not its cause. If coins ever lost their worth as metal, Menger argues, the custom of accepting them would collapse.",
+      "q": "money is regarded by many economizing men only as a token. But it is quite certain that this illusion would immediately be dispelled…",
+      "p": 320
+     }
+    ]
+   },
+   {
+    "t": "One law of value explains every income and price",
+    "k": "join",
+    "l": "Rent, wages, interest and all prices follow from the same principle of subjective value, found by tracing causes up from simple elements.",
+    "b": "This is what the whole book adds up to. Goods as relations, scarcity, value, exchange, price and money form a single causal chain starting from human needs. Each step uses only the results of earlier ones, so no separate principles are needed for special cases.\n\nMenger's stated aim in the preface was a price theory based on reality that would bring all price phenomena, including interest, wages and rent, under one view.",
+    "c": [
+     {
+      "t": "Reduce the complex to simple observable elements",
+      "l": "Menger builds economics like any empirical science: start with the simplest observable parts, then show how complex phenomena grow from them by definite laws.",
+      "b": "He calls this the *empirical method*, common to all fields of knowledge, and warns against copying natural science by drawing loose analogies between economic and natural phenomena. Each field gets its character from its own subject matter.",
+      "q": "I have endeavored to reduce the complex phenomena of human economic activity to the simplest elements that can still be subjected to accurate observation",
+      "p": 46
+     },
+     {
+      "t": "Economic laws hold despite free will",
+      "l": "Whether something is a good, has value or can trade at a given price is as independent of anyone's wishes as chemistry is of the chemist's.",
+      "b": "Free will may limit how well we can predict what people will do. It does not touch the laws governing the conditions their actions depend on. Economic theory is not a set of practical rules but a study of those conditions.",
+      "q": "these and many other matters are fully as independent of my will as any law of chemistry is of the will of the practicing chemist.",
+      "p": 48
+     },
+     {
+      "t": "Land, labor and capital obey one law",
+      "l": "Classical economists invented special rules for rent, wages and interest. Menger values all three like any other means of production.",
+      "b": "Because cost theories could not explain these incomes, their supporters gave each one a special principle. Menger takes the failure as evidence that the theory needs reform, not as a reason to split the science in two.",
+      "c": [
+       {
+        "t": "Land's history does not set its value",
+        "l": "Whether land was won from the sea at great cost or left free by a river, its value depends only on the future services it offers.",
+        "b": "Ricardo's rent theory picked out one factor, differences in fertility and location, and mistook it for the principle. Yet where land is scarce, even the worst land yields rent. Land's peculiarities (fixed supply, fixed location, many grades) are just facts about its quantity and quality. The price of land is the discounted value of its future services, so it rises when rents rise or interest falls.",
+        "q": "A buyer of a piece of land attempts to reckon the “future” but never the “past” of the land he is purchasing.",
+        "p": 167
+       },
+       {
+        "t": "Wages follow labor's value, not subsistence",
+        "l": "Labor is priced like other goods, by the importance of what it helps produce, so some labor earns many times subsistence and some earns less.",
+        "b": "Some labor is useless or not even economic, as with unpaid offices, so it fetches no price. Unpleasant work needs compensation, but Menger thinks most work is itself a satisfaction people would partly pursue anyway.",
+        "q": "A laborer’s standard of living is determined by his income, and not his income by his standard of living.",
+        "p": 171,
+        "e": "A Berlin seamstress working fifteen hours a day earned enough for food, shelter and firewood, but not for clothing."
+       },
+       {
+        "t": "Interest is the price of using capital",
+        "l": "Interest pays for the economic good of commanding goods over time, not for the owner's sacrifice in saving.",
+        "b": "Abstinence alone cannot be a good or have value, and much capital arises without any abstinence, for instance when formerly free goods become scarce. Since lending capital means handing it over, part of interest is a risk premium.",
+        "q": "Thus the payment of interest must not be regarded as a compensation of the owner of capital for his abstinence, but as the exchange of one economic good (the use of capital) for another (money, for instance).",
+        "p": 156
+       },
+       {
+        "t": "Rent, interest and wages are ordinary prices",
+        "k": "join",
+        "l": "All three are prices of productive services, governed by their value like any other good.",
+        "b": "Land, labor and capital each feed this conclusion by showing that the general laws of value for higher-order goods apply without exception. Against Rodbertus, Menger concludes that capitalists and landowners live on the services of their capital and land, which have value just as labor does, not on what they take from laborers.",
+        "q": "rent, interest, and wages are all regulated according to the same general principles.",
+        "p": 173
+       }
+      ]
+     },
+     {
+      "t": "Science explains incomes but does not judge them",
+      "l": "Whether rent and interest are moral lies outside economics; they arise necessarily wherever land and capital services are scarce and valuable.",
+      "b": "A landowner may earn more in a year than a laborer working his hardest, and that may look deplorable. But demanding higher wages, unless through better training or freer competition, amounts to paying labor above its value for the sake of equality. Menger says that would require a complete transformation of the social order.",
+      "q": "the satisfaction of more important human needs depends upon the services of the given amount of capital or piece of land than upon the services of the laborer.",
+      "p": 174
+     },
+     {
+      "t": "Economics becomes a science of real prices",
+      "k": "join",
+      "l": "With subjective value as the first stage and exchange as the second, every price phenomenon falls under one view grounded in reality.",
+      "b": "Each part supplies a piece. The method builds from simple elements. The free-will argument shows these phenomena follow laws. The theory of land, labor and capital removes the special cases, and leaving ethics aside keeps the theory a matter of causes. What remains is an exact, causal account of the prices actually paid in real markets, the foundation the Austrian School grew from.",
+      "q": "placing all price phenomena (including interest, wages, ground rent, etc.) together under one unified point of view",
+      "p": 49
+     }
+    ]
+   }
+  ]
+ }
+}

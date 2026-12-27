@@ -1,0 +1,279 @@
+{
+ "slug": "lewontin-apportionment-of-human-diversity",
+ "title": "The Apportionment of Human Diversity",
+ "author": "R. C. Lewontin",
+ "year": "1972",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Evolutionary Biology, vol. 6 (Dobzhansky et al., eds., 1972), printed page numbers 381 to 397"
+ },
+ "tree": {
+  "t": "Race explains almost none of human genetic variety",
+  "l": "When you measure human genes objectively, most differences are between individuals in the same group, and only about 6% line up with the races people usually name.",
+  "b": "Lewontin takes 17 genes that had been surveyed in peoples all over the world. He asks how the total genetic variety of humanity splits up: how much lies inside a single population, how much between populations of the same 'race', and how much between races.\n\nThe answer is lopsided. About 85% lies inside populations, about 8% between neighbouring peoples, and only about 6% between races. Two random people from the same village differ almost as much as two random people from different continents.",
+  "q": "Less than 15% of all human genetic diversity is accounted for by differences between human groups!",
+  "p": 396,
+  "c": [
+   {
+    "t": "A 1972 test of an old question",
+    "k": "context",
+    "l": "Lewontin wrote this just as new lab methods let biologists count genetic variation directly, ending a long, opinion-driven debate.",
+    "b": "Before the mid-1960s geneticists argued about how varied individuals really are. H. J. Muller thought people carried almost no genetic variety inside a population, which would make race differences a big share of the total. Theodosius Dobzhansky thought the opposite, that variety within populations is the rule.\n\nLewontin had helped settle this himself. In 1965 he and J. L. Hubby used protein tests to measure variation gene by gene. He had also argued elsewhere that scientific ideas about evolution tend to mirror the social relations of their time.",
+    "q": "most men were homozygous for wild-type genes at virtually all their loci",
+    "p": 381
+   },
+   {
+    "t": "Our eyes inflate group differences",
+    "l": "People naturally notice and overrate differences between groups, so judgments made by eye exaggerate how distinct races are.",
+    "c": [
+     {
+      "t": "Classifying creates the gaps it sees",
+      "l": "Sorting people into groups is itself an act of noticing group differences, so any classification starts out biased toward them.",
+      "b": "To classify, you have to pick out features that separate groups. Once you've done that, those features feel important, and the variety inside each group fades from view.",
+      "q": "This bias necessarily flows from the process of classification itself, since it is an expression of the perception of group differences.",
+      "p": 382
+     },
+     {
+      "t": "We are tuned to faces and skin",
+      "l": "Racial categories rest on exactly the traits humans use to recognise individuals, so we see those differences sharply.",
+      "b": "Nose, lip and eye shape, skin colour and hair are what we look at to tell one person from another. A classification built on them feels obvious because our perception is finely tuned to them, not because they reflect most of our genes.",
+      "q": "gives tremendous emphasis to those characters to which human perceptions are most finely tuned (nose, lip and eye shapes, skin color, hair form and quantity)",
+      "p": 382
+     },
+     {
+      "t": "Unfamiliar animals expose the bias",
+      "l": "With animals we can't tell apart, scientists seize on tiny group differences, which again puts the focus on groups instead of individuals.",
+      "b": "Wild mice all look alike to us, so a slight shift in coat colour between groups gets used to name subspecies. The individual variety among mice is invisible, and the group difference gets all the attention.",
+      "q": "All wild mice look alike because we are deprived of our usual visual cues",
+      "p": 382,
+      "e": "A birdwatcher who can't tell individual sparrows apart may still confidently sort them into 'northern' and 'southern' by a faint wing shade."
+     },
+     {
+      "t": "Social bias leaks into science",
+      "l": "Ideas about how much groups differ have tracked social attitudes, not only new facts.",
+      "b": "Lewontin notes that shifts in how scientists weigh within-group against between-group variation came partly from discoveries and partly from prejudices carried over from everyday social life.",
+      "q": "They have also reflected general sociopolitical biases derived from human social experience and carried over into \"scientific\" realms.",
+      "p": 381
+     },
+     {
+      "t": "Guesswork always tilted toward groups",
+      "k": "join",
+      "l": "As long as nobody could count variation objectively, the question stayed a matter of opinion, and opinion always overrated race.",
+      "b": "Classification emphasises groups, our perception is tuned to racial traits, unfamiliar species push us toward group labels, and social attitudes add their weight. All four errors point the same way. Only a measurement that doesn't depend on human perception could correct them.",
+      "q": "the problem of the relative degree of variation within and between groups remained subjective and necessarily was biased in the direction of attaching a great significance to variations between groups.",
+      "p": 382
+     }
+    ]
+   },
+   {
+    "t": "Molecules made variation countable",
+    "l": "New protein and blood tests let scientists read genetic differences directly, without first deciding which differences matter.",
+    "c": [
+     {
+      "t": "Protein tests read genes without prejudice",
+      "l": "Electrophoresis and immune tests detect gene variants in each person directly, so the result doesn't depend on what the observer expects.",
+      "b": "**Electrophoresis** pushes proteins through a gel with electricity. Variant forms of a gene make slightly different proteins that travel at different speeds, so you can see which version someone carries. Blood groups are detected through immune reactions.\n\nThese methods don't care whether a difference is between individuals or between groups, or whether it seems important. They just count.",
+      "q": "The techniques do not depend upon any a priori judgments about the significance of the variation",
+      "p": 382
+     },
+     {
+      "t": "Individuals within groups differ a lot",
+      "l": "In flies, mice, birds, plants and humans alike, members of the same population routinely carry different versions of many genes.",
+      "b": "A gene with more than one common version in a population is called **polymorphic**. A person carrying two different versions of a gene is **heterozygous** for it. These tests found both to be common everywhere, which settled the Muller and Dobzhansky debate in Dobzhansky's favour.",
+      "q": "it is the rule, rather than the exception, that there is genetic variation between individuals within populations.",
+      "p": 382,
+      "e": "In fruit flies, 42% of sampled genes varied within populations. In humans, estimates were 30% for enzymes and 36% for blood groups."
+     },
+     {
+      "t": "Seventeen genes as a fair sample",
+      "l": "Lewontin used every gene that had been surveyed widely enough: nine blood group systems plus several blood proteins and enzymes.",
+      "b": "The genes weren't chosen because they differ between races. They were simply the ones with enough data from around the world, so they act like a random sample of the genome.\n\nThe data came from published compilations by Mourant, Boyd and Giblett. Some genes, like ABO, had been tested in hundreds of populations. One, Xm, had only four samples.",
+      "e": "For the Duffy blood group, the frequency of one version ranged from about 6% in Bantu samples to 100% in Chenchu and Eskimo samples."
+     },
+     {
+      "t": "Now the split can be measured",
+      "k": "join",
+      "l": "With unbiased tests and a broad sample of genes, the share of variety within versus between groups can finally be calculated instead of guessed.",
+      "b": "The tests remove observer bias, the finding of rich individual variety shows there is plenty to divide up, and the 17 genes give a fair sample. Together they turn an old argument of taste into a question with a number for an answer."
+     }
+    ]
+   },
+   {
+    "t": "A test built against its own conclusion",
+    "l": "Lewontin designs his measurement so that every judgment call favours finding big race differences, making his low figure hard to dismiss.",
+    "c": [
+     {
+      "t": "A fair ruler for diversity",
+      "l": "He needs a number that measures how varied a group is for any gene, however many versions it has.",
+      "c": [
+       {
+        "t": "Variance fails with many gene versions",
+        "l": "The usual statistics for spread only work when there are two versions of a gene, because more versions can't be put in a meaningful order.",
+        "b": "With two versions you can code them 0 and 1 and compute ordinary variance. With three, any numbering makes some versions look 'further apart' than others for no reason, giving absurd results.",
+        "q": "when there are more than two alleles at one locus, there is no single well-ordered variable whose variance can be calculated.",
+        "p": 386,
+        "e": "Coding blood types A, B and O as 0, 1, 2 would make a group of A and O people look more varied than a group of A and B people, which is meaningless."
+       },
+       {
+        "t": "Four rules a diversity measure must obey",
+        "l": "A good measure is zero with one version, highest when versions are equally common, grows with more versions, and rises when different groups are pooled.",
+        "b": "- Zero when everyone carries the same version.\n- For a fixed number of versions, largest when all are equally common.\n- Larger when there are more equally common versions.\n- Pooling two groups with different makeups gives more diversity than their average. This last rule is what makes the later split into slices possible.",
+        "q": "a collection of individuals made by pooling two populations ought always to be more diverse than the average of their separate diversities",
+        "p": 388
+       },
+       {
+        "t": "Shannon's information measure fits",
+        "l": "He uses the information formula ecologists use for species diversity, which meets all four rules.",
+        "b": "Heterozygosity, the chance that two randomly drawn gene copies differ, would also work and gives similar numbers. Lewontin picks Shannon's measure, called H, because he sees his task as a kind of taxonomy, like ecologists counting species in a community.",
+        "q": "since I am performing a kind of taxonomic analysis here, I will use H.",
+        "p": 388
+       },
+       {
+        "t": "Three nested levels",
+        "l": "He computes diversity inside each population, inside each race as a whole, and across the whole species.",
+        "b": "- **Within populations**: average diversity inside single populations.\n- **Race level**: diversity computed on a race's average gene frequencies. It is higher than the population level, and the extra is the variety between populations of the same race.\n- **Species level**: diversity computed on humanity's average. The extra over the race level is the variety due to race."
+       },
+       {
+        "t": "Diversity becomes a pie with three slices",
+        "k": "join",
+        "l": "Because pooling always adds diversity, the species total splits cleanly into within-population, between-population and between-race shares.",
+        "b": "Ordinary variance fails, so he needs a new measure. The four rules define it, Shannon's H satisfies them, and the three levels use the pooling rule to cut the total into slices that add up to 100%."
+       }
+      ]
+     },
+     {
+      "t": "The deck stacked toward groups",
+      "l": "His choices about which peoples to include and how to group them all push the race share up, not down.",
+      "c": [
+       {
+        "t": "Every population counts equally",
+        "l": "He gives a small isolated tribe the same weight as a nation of millions, which inflates both total diversity and the share between groups.",
+        "b": "Small isolated groups often have unusual gene frequencies. Weighting by population size would shrink their influence nearly to zero. Lewontin instead counts each population once and includes roughly equal numbers of African, European, Asian, Oceanian and Native American peoples, then warns the reader about the effect.",
+        "q": "This bias should be born in mind when interpreting the results.",
+        "p": 385,
+        "e": "Japan, with about a hundred million people, counts the same as the Yanomama of the Orinoco."
+       },
+       {
+        "t": "Races are cuts in a continuum",
+        "l": "Human populations do cluster, but many sit between clusters, so any line drawn between races is arbitrary.",
+        "b": "Classifiers pick clear stereotypes, such as Indo-European speakers of Europe or peoples of sub-Saharan Africa, then sort everyone else by language, looks and history. This works only because the in-between peoples are assigned by convention.",
+        "q": "populations are sprinkled between the nodes so that boundary lines must be arbitrary.",
+        "p": 385,
+        "e": "Nobody confuses a Papuan with a South American Indian, yet no one can say where to draw the line in the chain through Polynesians, Micronesians and Melanesians."
+       },
+       {
+        "t": "Some peoples fit no box",
+        "l": "Groups like the Lapps match Europeans on some genes and Asians on others, showing that racial boxes don't follow genetic lines.",
+        "b": "The Lapps (Sami) have European frequencies for ABO and Lutheran, Asian ones for Duffy, Lewis and others, and an MNS pattern that fits neither. Hindi and Urdu speakers are genetically the mix of Aryans, Persians, Arabs and Dravidians their history suggests.",
+        "q": "Linguistically they are Asians; morphologically they are ambiguous",
+        "p": 385
+       },
+       {
+        "t": "Seven conventional races, on purpose",
+        "l": "He uses the usual racial groupings with a few tweaks, because the question is what ordinary race categories explain.",
+        "b": "Drawing races from the genetic data itself has no stopping point: making every population its own race would maximise the race share. So he uses seven familiar groups: Caucasians, Black Africans, Mongoloids, South Asian Aborigines, Amerinds, Oceanians and Australian Aborigines.",
+        "q": "How much of human diversity between populations is accounted for by more or less conventional racial classification?",
+        "p": 386
+       },
+       {
+        "t": "Every bias favours finding race",
+        "k": "join",
+        "l": "Equal weighting and the inclusion of divergent small groups mean the race share he finds is more likely too high than too low.",
+        "b": "Equal weighting inflates the between-group shares. Arbitrary boundaries and misfit peoples show races aren't natural units, and sticking with standard categories keeps the question honest. The measured race share therefore works as a generous upper estimate."
+       }
+      ]
+     },
+     {
+      "t": "An upper bound on race",
+      "k": "join",
+      "l": "A fair diversity measure applied to a sample tilted toward groups gives a race figure that can only be smaller in reality.",
+      "b": "The ruler makes the split possible, and the stacked sample makes the race slice as big as it can reasonably be. Whatever number comes out, critics can't say the method hid race differences."
+     }
+    ]
+   },
+   {
+    "t": "Most variety lies inside every group",
+    "l": "Averaged over the 17 genes, about 85% of human genetic diversity is found within single populations.",
+    "c": [
+     {
+      "t": "85% lives within populations",
+      "l": "The bulk of all human genetic variety is the difference between individuals living in the same population.",
+      "b": "The average within-population share is 85.4%. It ranges from 99.7% for the Xm gene down to 63.6% for Duffy. Even at its lowest, most variety is still inside groups.",
+      "e": "Two people from the same town in Nigeria, or in Norway, typically differ genetically almost as much as a random Nigerian and a random Norwegian."
+     },
+     {
+      "t": "Neighbouring peoples add 8%",
+      "l": "Differences between populations of the same race account for about 8.3% of the total.",
+      "b": "This is the gap between, say, the French and the Danes, or between different African peoples. It is larger than the race slice."
+     },
+     {
+      "t": "Race adds only 6%",
+      "l": "Conventional racial classification accounts for about 6.3% of human genetic diversity, and Lewontin thinks even that is a bit high.",
+      "b": "Some choices push this up (too many small, divergent groups) and some push it down (lumping Hindi and Urdu speakers with Caucasians, or Melanesians with Oceanians). Weighing them, he judges 6.3% about right or slightly too high.",
+      "q": "the 6.3% of human diversity assignable to race is about right, or a slight overestimate",
+      "p": 397
+     },
+     {
+      "t": "A few genes do track geography",
+      "l": "Some genes, like Duffy and Rh, differ much more between races than average, but they are the exception.",
+      "b": "Duffy and Rh each have about a quarter of their diversity between races, and adenylate kinase about 13%. Most other genes have 5% or less, and Lewis has almost nothing. Picking these few genes would exaggerate race. Averaging over a fair sample does not."
+     },
+     {
+      "t": "Small races carry founder signatures",
+      "l": "Amerinds, Australian Aborigines and Oceanians show less diversity overall, likely because each began from a small group of ancestors.",
+      "b": "If isolation of small bands were the cause, each band would be uniform but different bands would differ, so the race as a whole would stay varied. That pattern hardly appears. Low diversity across the whole race points instead to an early bottleneck, a small founding group. The Oceanians surprised him: genetically more uniform than their variety of body types suggested.",
+      "q": "The genetic evidence of low Hrace strongly supports this view.",
+      "p": 395
+     },
+     {
+      "t": "The true within share is even larger",
+      "k": "join",
+      "l": "The sampling biases shrink the within-population figure twice over, so the real share of individual variety is above 85%.",
+      "b": "Small, overweighted groups tend to have low internal diversity, which pulls the within share down. They also have unusual gene frequencies, which inflates the species total. The 85%, 8% and 6% split, the odd genes, and the founder effects all add up to one picture: race is a thin slice, and the method makes it look thicker than it is.",
+      "q": "Thus the fraction of diversity within populations is doubly underestimated since the numerator of that fraction is underestimated and the denominator overestimated.",
+      "p": 397
+     }
+    ]
+   },
+   {
+    "t": "Race deserves no place in biology or society",
+    "k": "join",
+    "l": "Since perception overrates race, the genes show it explains little, and it harms people, the classification should be abandoned.",
+    "b": "The biased eye explains why race felt real. The molecular tools and the stacked test produce a trustworthy upper bound. The results show that bound is tiny. Together they leave racial classification without a scientific leg to stand on.",
+    "c": [
+     {
+      "t": "Big race gaps are a perception",
+      "l": "The feeling that races differ greatly is a bias of perception, since on randomly chosen genes human groups are strikingly alike.",
+      "q": "human races and populations are remarkably similar to each other, with the largest part by far of human variation being accounted for by the differences between individuals.",
+      "p": 397
+     },
+     {
+      "t": "Sorting by genes alone breaks race apart",
+      "l": "If you grouped people purely by their gene frequencies, the result would cut across traditional races in absurd ways.",
+      "b": "Regrouping after the fact by genes would raise the race share, but it would produce groupings no one would call races. That shows standard race categories aren't the genetic units people imagine.",
+      "q": "A post facto assignment, based on gene frequencies, would also increase the racial component, but if this were carried out objectively it would lump certain Africans with Lapps!",
+      "p": 397
+     },
+     {
+      "t": "Race classification harms people",
+      "l": "Dividing humanity into races has no social benefit and actively damages relations between people.",
+      "q": "Human racial classifcation is of no social value and is positively destructive of social and human relations.",
+      "p": 397
+     },
+     {
+      "t": "Nothing justifies keeping it",
+      "k": "join",
+      "l": "With no genetic or taxonomic weight and real social harm, there is no remaining reason to classify humans by race.",
+      "b": "Before, one could argue race was harmful but biologically real. The data remove the second half: a category explaining about 6% of variation is of virtually no taxonomic significance. Once biology no longer props it up, the social harm alone decides the matter.",
+      "q": "no justification can be offered for its continuance.",
+      "p": 397
+     }
+    ]
+   }
+  ]
+ }
+}

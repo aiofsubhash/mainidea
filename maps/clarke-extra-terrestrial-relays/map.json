@@ -1,0 +1,238 @@
+{
+ "slug": "clarke-extra-terrestrial-relays",
+ "title": "Extra-Terrestrial Relays",
+ "author": "Arthur C. Clarke",
+ "year": "1945",
+ "kind": "article",
+ "themes": [
+  "Space and engineering",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Wireless World, October 1945, printed pages 305-308. The text has no per-page printed numbers, so page references are PDF page indexes (1 to 11)."
+ },
+ "tree": {
+  "t": "Three stations in 24-hour orbit can link the world",
+  "l": "Three relay stations placed far out in space, each hanging still over one spot on Earth, could carry radio and television to the whole planet better and more cheaply than any network on the ground.",
+  "b": "Clarke takes a hard engineering problem, sending radio and TV over long distances, and solves it by moving the transmitter off the planet. A station high enough sees half the globe at once.\n\nThe trick is a special orbit where a station circles exactly once a day, so it seems frozen in the sky. Put three of these around the equator and every place on Earth can see at least one. Today we call this the geostationary orbit, and it carries much of the world's TV and communications.",
+  "q": "A single station could only provide coverage to half the globe, and for a world service three would be required, though more could be readily utilised.",
+  "p": 6,
+  "e": "A satellite TV dish on a house points at one fixed spot in the sky and never has to move. That fixed spot is Clarke's orbit.",
+  "c": [
+   {
+    "t": "Written as the V2 era began",
+    "l": "Clarke wrote this in 1945, right after Germany had shown with the V2 that long-range rockets were real.",
+    "k": "context",
+    "b": "The V2 was the first large guided rocket, used as a weapon in the Second World War. To Clarke it proved that rockets able to reach orbit were only a few steps away.\n\nHe expected readers to call the idea far-fetched and argued back that it was just the next step from ten years of progress. He also noted that German planners had been thinking of a similar space station, expecting it in 50 to 100 years. The article appeared in a radio engineering magazine, written for technicians, not dreamers.",
+    "q": "everything envisaged here is a logical extension of developments in the last ten years",
+    "p": 2
+   },
+   {
+    "t": "Ground-based radio cannot cover the world",
+    "l": "On Earth, long-distance radio is unreliable and television barely reaches past the horizon, so a true worldwide service is impossible from the ground.",
+    "c": [
+     {
+      "t": "The ionosphere makes long-distance radio erratic",
+      "l": "Long-range radio works by bouncing off a layer of the upper air, and that layer is moody, so calls sometimes fail entirely.",
+      "b": "The ionosphere is a layer of electrically charged gas high in the atmosphere. Lower-frequency radio waves bounce off it and come back down far away, which is how long-distance radio worked in 1945.\n\nBut the layer changes with the time of day, the season and the sun. Engineers had to keep choosing different frequencies and routes, and some days no link worked at all."
+     },
+     {
+      "t": "Television reaches only about a hundred miles",
+      "l": "TV signals pass straight through the ionosphere instead of bouncing, so a TV station only covers the area it can see directly.",
+      "b": "Television needs very high frequencies to carry pictures. Those waves go straight up into space rather than reflecting back, so a TV transmitter covers only the land within its line of sight, roughly a hundred miles across even on a good hilltop.\n\nThe same limit applies to other services that need high frequencies, such as wide-band FM radio and fast facsimile (sending images over the air)."
+     },
+     {
+      "t": "Relay chains are costly and stop at the sea",
+      "l": "Covering a country with TV means a chain of relay towers every fifty miles or so, which is expensive and cannot cross oceans.",
+      "b": "A small country like Britain could be covered with a network of transmitters joined by cables or radio links, at great cost. A whole continent would be out of reach, with only the big cities joined up.\n\nLinking continents was hopeless: there is nowhere to put a relay tower in the middle of an ocean.",
+      "q": "A relay chain several thousand miles long would cost millions, and transoceanic services would still be impossible.",
+      "p": 1
+     },
+     {
+      "t": "A world society needs a broadcast nothing on Earth gives",
+      "l": "Put together, these limits mean the steady worldwide signal a connected world needs can only come from somewhere other than the ground.",
+      "k": "join",
+      "b": "The ionosphere makes long-range radio unreliable. The physics of TV waves limits each station to its horizon. Relay chains are too costly and cannot cross water.\n\nSo the goal, an even signal everywhere at all times, has to be met by a different kind of solution.",
+      "q": "A true broadcast service, giving constant field strength at all times over the whole globe would be invaluable, not to say indispensable, in a world society.",
+      "p": 1
+     }
+    ]
+   },
+   {
+    "t": "One orbit lets a body hang still in the sky",
+    "l": "At just the right height, an object circles Earth once a day and so stays above the same spot forever.",
+    "c": [
+     {
+      "t": "Fast enough, a rocket never falls back",
+      "l": "A rocket moving about 8 kilometres a second above the air keeps falling around the Earth instead of into it, becoming an artificial moon.",
+      "b": "This is orbital velocity. Once reached, no engine is needed: the object keeps circling because its sideways speed balances gravity's pull.\n\nClarke predicted that radio-controlled rockets would soon be put in orbit to send back scientific data, with crewed flights to follow.",
+      "q": "circling the world for ever with no expenditure of power, a second moon, in fact.",
+      "p": 2
+     },
+     {
+      "t": "Higher orbits move slower and take longer",
+      "l": "The farther out an orbit is, the slower the object moves and the longer each lap takes, because gravity is weaker there.",
+      "b": "There are endless possible stable orbits. The closest one, just above the air, takes about 90 minutes per lap. As the distance grows, less speed is needed to balance gravity, so the period stretches out. The Moon is just the same rule at a much greater distance."
+     },
+     {
+      "t": "At 42,000 km, one lap takes exactly a day",
+      "l": "An orbit 42,000 km from Earth's centre takes 24 hours, so if it lies over the equator it turns exactly with the Earth.",
+      "b": "Because the station and the ground turn together, the station seems frozen in the sky. A lower satellite would outrun the Earth and rise in the west, like Mars's inner moon Phobos.\n\nThe orbit has to sit over the equator. Tilted, the station would drift north and south each day.",
+      "q": "It would remain fixed in the sky of a whole hemisphere and unlike all other heavenly bodies would neither rise nor set.",
+      "p": 3
+     },
+     {
+      "t": "A fixed tower 36,000 km tall, without the tower",
+      "l": "Together these facts give a point in the sky that acts like an impossibly tall, perfectly still radio mast visible from half the world.",
+      "k": "join",
+      "b": "Orbital speed means a station can stay up with no fuel. The rule that higher means slower lets you pick a height where one lap equals one day. Over the equator, that height makes the station stand still.\n\nThe result is everything a radio engineer wants from a mast: height, so it sees far, and stillness, so antennas can be aimed once and left."
+     }
+    ]
+   },
+   {
+    "t": "A crewed station there could relay anything",
+    "l": "A station built in that orbit could receive a signal from anywhere on its half of Earth and send it to any other point, or to everyone.",
+    "c": [
+     {
+      "t": "Build it from parts carried up by rocket",
+      "l": "Rockets would ferry up materials and crew, and because there is almost no strain in weightlessness, the station could be light and as big as needed.",
+      "b": "Clarke pictured a real space station with living quarters and laboratories, its crew swapped and resupplied by regular rocket flights. It would also be valuable for astronomy, physics and weather science.\n\nHe stressed that the rockets needed were only about twice as fast as ones already being designed.",
+      "q": "Since the gravitational stresses involved in the structure are negligible, only the very lightest materials would be necessary and the station could be as large as required.",
+      "p": 4
+     },
+     {
+      "t": "Straight-line links need little power and fixed aerials",
+      "l": "Signals go straight up and straight down, so beamed antennas need little power and ground aerials can be pointed once and never moved.",
+      "b": "Line of sight means nothing stands between sender and receiver, so no energy is lost bouncing around. Because the station never moves in the sky, dishes on the ground need no tracking.\n\nA signal from point A could go just to point B, or be spread over a whole region or the entire visible hemisphere.",
+      "q": "There is the further important point that arrays on the earth, once set up, could remain fixed indefinitely.",
+      "p": 4
+     },
+     {
+      "t": "Short waves should pass through the atmosphere",
+      "l": "Clarke argued that a wide range of high radio frequencies would travel between ground and space with little loss, though nobody had yet tested it.",
+      "b": "In 1945 there was no direct proof that radio waves reached space; only that short waves were not reflected back. Clarke pointed to clues: light gets through, medium waves pass the lower ionosphere twice, and radar echoes had come back from meteors high up.\n\nHe judged frequencies from about 50 to 100,000 megacycles per second (million cycles a second, today written MHz) would work. He suggested testing with leftover V2s, or by bouncing radio off the Moon.",
+      "q": "it is to be hoped that someone will do something about this soon as there must be quite a surplus stock somewhere!",
+      "p": 5
+     },
+     {
+      "t": "Three stations spaced around the equator",
+      "l": "Three stations, roughly a third of the way round from each other and linked by beams, would together see the whole globe.",
+      "b": "Clarke proposed longitudes for each:\n\n- 30 degrees east, for Africa and Europe\n- 150 degrees east, for China and Oceania\n- 90 degrees west, for the Americas\n\nThe stations would pass signals among themselves by radio or light beams, so a call could cross the planet in a few hops."
+     },
+     {
+      "t": "Any service, anywhere on the planet",
+      "l": "Putting it together, the three-station chain could carry any kind of beamed or broadcast service between any two places on Earth.",
+      "k": "join",
+      "b": "Rocket-built stations supply the hardware. Line-of-sight links make the connection cheap and stable. Frequencies that cross the atmosphere make the link physically possible. Three stations close the gaps between hemispheres.\n\nThe outcome is a network with no blind spots and no oceans to stop it."
+     }
+    ]
+   },
+   {
+    "t": "The station needs almost no power, and sunlight supplies it",
+    "l": "Because every bit of signal is aimed at Earth and nothing is wasted, the station needs tiny transmitters, which sunlight in space can easily run.",
+    "c": [
+     {
+      "t": "Mirrors aim all the energy at Earth",
+      "l": "Dish reflectors can squeeze the signal into a narrow beam that just covers Earth's disc, so none spills into empty space.",
+      "b": "From the station, Earth looks only a little over 17 degrees across, a small target. Dish mirrors about a metre wide, at 3,000 megacycles per second, would put nearly all the power on it. Bigger dishes could target single countries and save even more.\n\nWith no gravity to fight, the mirrors could be any size, and the same mirrors could carry many transmissions at once."
+     },
+     {
+      "t": "A broadcast to half the world for tens of watts",
+      "l": "Clarke's arithmetic showed that a station could cover a whole hemisphere with about a kilowatt, and perhaps as little as 50 watts.",
+      "b": "Using the US standard for FM signal strength, a plain antenna would need about 94 kilowatts. A focusing array is about 80 times stronger, cutting this to about 1.2 kilowatts.\n\nWith small dishes on the ground and almost no interference (they point at an empty sky), a weaker signal would do, needing only 50 watts. Point-to-point links might need just 10 watts. That is less than a household light bulb.",
+      "q": "Ridiculously small though it is, this figure is probably much too generous.",
+      "p": 7
+     },
+     {
+      "t": "London TV used more power for fifty miles",
+      "l": "The London television service needed about 3 kilowatts to cover an area less than fifty miles across, far more than the station needs for half the planet.",
+      "b": "This comparison shows how wasteful ground transmitters are: they spray energy in all directions, into the ground and the sky, while the space station aims everything at its audience."
+     },
+     {
+      "t": "Sunlight in space is strong and steady",
+      "l": "Above the air, each square metre facing the sun gets 1.35 kilowatts, and mirrors could turn that into electricity.",
+      "b": "Clarke pointed to solar engines already used in hot countries, which focus sunlight on a boiler to drive a steam engine. In space they would work better: constant intense light, a vacuum, and a cold side near absolute zero.\n\nA mirror 50 metres in radius would catch over 10,000 kilowatts, with at least a quarter usable. He also guessed that direct conversion, as in today's solar cells, might come later."
+     },
+     {
+      "t": "Darkness lasts only about two days a year",
+      "l": "The station passes through Earth's shadow only for a few weeks around the equinoxes, never for much more than an hour, so stored power can bridge the gap.",
+      "b": "Most of the year the station's orbit carries it past Earth's shadow. Near the March and September equinoxes it clips the shadow once a day, at worst for 1 hour 9 minutes around March 21st. In total that adds up to about two days of darkness a year.",
+      "q": "The station would be in continuous sunlight except for some weeks around the equinoxes, when it would enter the earth's shadow for a few minutes every day.",
+      "p": 8
+     },
+     {
+      "t": "A self-powered system with almost no waste",
+      "l": "Needing so little power, and getting it free from the sun nearly all the time, the station can run without stopping at very low cost.",
+      "k": "join",
+      "b": "Aimed mirrors and line-of-sight links shrink the power bill to watts, as the London comparison makes vivid. Constant sunlight provides that power, and the short eclipses are easy to cover with storage.\n\nSo the system is not just possible but cheap to keep running."
+     }
+    ]
+   },
+   {
+    "t": "Rockets able to get there are only years away",
+    "l": "Clarke argued that rockets powerful enough to reach orbit were a matter of years, not decades.",
+    "c": [
+     {
+      "t": "Reaching orbit needs a huge fuel-to-payload ratio",
+      "l": "To reach 8 km/s, plus margin for air and steering, a rocket must start out mostly fuel, about 20 to 37 times its final weight.",
+      "b": "The rocket equation says the final speed depends on how fast the exhaust shoots out and on the ratio of starting mass to final mass. Allowing 10 km/s in total, and an exhaust speed of 3.3 km/s, the ratio is about 20 to 1.\n\nBecause gravity drags on the rocket while it climbs, the real ratio rises to about 37 to 1. Better fuels with faster exhaust, like hydrogen and oxygen, would lower it."
+     },
+     {
+      "t": "Stacked rockets can reach that ratio",
+      "l": "No single rocket can be that much fuel, but rockets stacked in stages, each dropped when empty, can.",
+      "b": "Clarke called these step-rockets: today we say multi-stage rockets. Shedding empty tanks along the way means the rest gets lighter and faster. He cited a cellular design idea that could reach ratios as high as 1,000 to 1."
+     },
+     {
+      "t": "Atomic power could leap the problem",
+      "l": "Writing just after the atomic bomb, Clarke expected nuclear rockets within twenty years that would need only a tiny fraction of their weight as fuel.",
+      "b": "In an epilogue he argued that nuclear energy could raise exhaust speed enormously, making even trips to distant planets possible with only a few per cent of the rocket being fuel. This prediction did not come true; chemical stage rockets did the job instead.",
+      "q": "The advent of atomic power has at one bound brought space travel half a century nearer.",
+      "p": 10
+     },
+     {
+      "t": "The launch problem is solvable soon",
+      "l": "With staging now and possibly nuclear power later, getting stations into the 24-hour orbit is an engineering task, not a fantasy.",
+      "k": "join",
+      "b": "The rocket equation sets the target, staging shows how to meet it with known technology, and atomic power promises to make it easy. Together they back Clarke's claim that the whole plan rests on near-term progress."
+     }
+    ]
+   },
+   {
+    "t": "Space relays beat every network on the ground",
+    "l": "Weighed up, the orbiting relay wins on coverage, capacity, power and cost, so building ever-longer chains on Earth makes little sense.",
+    "k": "join",
+    "b": "Each part of the article feeds this verdict. The ground's limits define the problem. The 24-hour orbit gives a still, high vantage point. Three stations deliver global reach. The tiny, sun-supplied power keeps running costs low. Near-term rockets make it buildable.\n\nClarke closes by listing the advantages, then drawing the practical conclusion for engineers of his day.",
+    "c": [
+     {
+      "t": "The only true world coverage",
+      "l": "No other method can reach every place on Earth with every type of service.",
+      "q": "It is the only way in which true world coverage can be achieved for all possible types of service.",
+      "p": 9
+     },
+     {
+      "t": "Room for almost unlimited channels",
+      "l": "A band at least 100,000 megacycles wide, split up further by narrow beams, gives space for vast numbers of channels at once.",
+      "b": "Because the station can use any frequency that crosses the atmosphere, and beams aimed at different regions can reuse the same frequencies, capacity is almost without limit."
+     },
+     {
+      "t": "Cheaper to build and far cheaper to run",
+      "l": "However costly the station is up front, it would cost a fraction of the world networks it replaces, and its running costs would be far lower.",
+      "e": "Instead of thousands of relay towers each needing power, land and repair crews, three stations run mostly on sunlight."
+     },
+     {
+      "t": "Long relay chains are a dead end",
+      "l": "Since space relays are coming, Clarke judged it hardly worth building long-distance relay chains, and expected even local networks to be outdated within decades.",
+      "q": "Even the local networks which will soon be under construction may have a working life of only 20-30 years.",
+      "p": 10
+     },
+     {
+      "t": "Build upward, not outward",
+      "l": "The future of global communication lies in a few stations above the Earth, not in ever more towers spread across it.",
+      "k": "join",
+      "b": "Total coverage, huge capacity and low cost show the space relay is better on every count. The short life Clarke gave ground chains turns that comparison into advice: spend on the sky.\n\nWithin twenty years of this article, the first geostationary communication satellites were launched, and the orbit is now often called the Clarke orbit."
+     }
+    ]
+   }
+  ]
+ }
+}

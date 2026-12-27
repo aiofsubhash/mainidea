@@ -1,0 +1,1530 @@
+{
+ "slug": "marx-capital-volume-1",
+ "title": "Capital: A Critique of Political Economy, Volume 1",
+ "author": "Karl Marx",
+ "year": "1867",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Capital, Volume 1, in the Progress Publishers edition of the 1887 Moore and Aveling translation (Marxists Internet Archive transcription); page numbers are that edition's printed pages. Too long for one call, so it was mapped in two halves: the commodity, money and the production of surplus value first, then machinery, wages, accumulation and primitive accumulation. The two part maps are kept as they were generated and joined here by hand, so the root and the closing join are editorial rather than generated."
+ },
+ "tree": {
+  "t": "Capital makes the workers it exploits",
+  "l": "Money becomes capital only by buying labour, and the same process that piles up wealth keeps producing a class with nothing to sell but its ability to work, so the system's riches and its poverty come out of one mechanism.",
+  "c": [
+   {
+    "t": "Profit is unpaid labour hidden by fair exchange",
+    "l": "Capital grows because workers sell their ability to work at a fair price and then work longer than it takes to earn back that price, and the extra goes to the owner.",
+    "b": "Marx's central claim is that in a society built on buying and selling, profit does not come from cheating, clever trading or the owner's sacrifice. It comes from the gap between what a worker's ability to work costs, which is the cost of keeping the worker alive, and the value that worker's labour actually creates in a day.\n\nThat gap stays invisible because every step looks like a fair trade. Goods sell at their value and wages pay the value of labour-power. Everything that follows, from the struggle over the length of the working day to the rise of factories and machines, comes from capital's drive to widen that gap.",
+    "q": "Capital is dead labour, that, vampire-like, only lives by sucking living labour, and lives the more, the more labour it sucks.",
+    "p": 163,
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Marx published this first volume in London in 1867 as a scientific study of capitalism, using England as his main case because it was the most developed.",
+      "k": "context",
+      "b": "The book continues Marx's 1859 *Contribution to the Critique of Political Economy*, delayed by years of illness. He chose England as his laboratory because it was the classic home of capitalism and kept detailed official reports, written by factory inspectors and public health doctors. He warned German readers that England's story was their own future.\n\nHe called his method dialectical. He took it from Hegel but turned it \"right side up\": ideas reflect the material world, not the other way round. On this view every social form is temporary and carries the seeds of its own end. He treated capitalists and landlords as **personifications of economic categories**, people playing roles, rather than as villains.\n\nAfter Marx died in 1883, Engels edited later editions and the English translation. He also defended Marx against a charge of misquoting Gladstone, a charge that turned out to be false.",
+      "q": "it is the ultimate aim of this work, to lay bare the economic law of motion of modern society",
+      "p": 7
+     },
+     {
+      "t": "The commodity hides a social relation",
+      "l": "Every product made for sale looks like a simple thing, but it carries a hidden relation between the people who made it.",
+      "b": "Marx starts with the commodity, anything produced in order to be sold, because capitalist wealth appears as \"an immense accumulation of commodities.\" He calls it the economy's *cell*, small but containing the whole pattern.\n\nPicking the commodity apart shows that its price measures human labour time, and that this fact is hidden from the very people who produce it.",
+      "q": "the commodity-form of the product of labour, or value-form of the commodity, is the economic cell-form.",
+      "p": 6,
+      "c": [
+       {
+        "t": "A commodity is both useful and valuable",
+        "l": "A thing for sale has two sides: what it is good for, and what it is worth in exchange.",
+        "b": "**Use-value** is a thing's usefulness: a coat keeps you warm. **Value** is what lets a coat trade for so much linen or so much gold. The two are completely different. Air is useful but has no value, and a useless product has no value however much work went into it.",
+        "c": [
+         {
+          "t": "Value is the labour all products share",
+          "l": "Wildly different goods can be swapped in fixed amounts only because each holds some amount of human labour.",
+          "b": "If a quarter of corn trades for some weight of iron, both must contain equal amounts of some third thing. That thing cannot be a natural property, because exchange ignores what things are physically. Strip away usefulness and one property remains: both are products of labour.\n\nThis is not labour as tailoring or mining. It is labour in general, plain human effort of brain, nerve and muscle. Marx calls it *abstract labour*.",
+          "q": "As values, all commodities are only definite masses of congealed labour time.",
+          "p": 29
+         },
+         {
+          "t": "Only socially necessary labour time counts",
+          "l": "A thing's value is set by the average time society needs to make it, not by how long a slow worker took.",
+          "b": "A lazy or clumsy worker does not create more value by taking longer. What counts is the time needed with normal tools and average skill and speed. When this changes, the value of every existing item of that kind changes with it.",
+          "q": "The labour time socially necessary is that required to produce an article under the normal conditions of production, and with the average degree of skill and intensity prevalent at the time.",
+          "p": 29,
+          "e": "When power-looms halved the time needed to weave cloth, a hand-weaver's hour of work suddenly counted as only half an hour of social labour."
+         },
+         {
+          "t": "Labour itself is two-fold",
+          "l": "The same work makes a specific useful thing and, at the same time, counts as a quantity of general human effort.",
+          "b": "Tailoring is a particular skill that turns cloth into a coat. That side is **concrete labour**, and it makes use-values. As value, tailoring is just so many hours of human effort, interchangeable with weaving. That side is **abstract labour**, and it makes value.\n\nMarx claimed he was the first to see this clearly and called it the pivot of the whole subject. Useful labour is not the only source of wealth either: as William Petty put it, labour is the father of material wealth and the earth its mother.",
+          "q": "I was the first to point out and to examine critically this two-fold nature of the labour contained in commodities.",
+          "p": 30
+         },
+         {
+          "t": "More wealth can mean less value",
+          "l": "When productivity rises you get more useful things, but each one is worth less.",
+          "b": "Productivity belongs to concrete labour: better methods make more coats per hour. Value belongs to abstract labour: an hour always yields an hour's worth of value, however many coats it makes. So a jump in productivity raises material wealth while each item, and possibly the total, falls in value.",
+          "q": "an increased quantity of material wealth may correspond to a simultaneous fall in the magnitude of its value.",
+          "p": 33
+         },
+         {
+          "t": "Value is a social measure of labour time",
+          "l": "Value is not inside things at all; it is society's reckoning of how much of its total labour each product took.",
+          "k": "join",
+          "b": "Abstract labour supplies value's substance and social necessity sets its size. The two-fold character of labour explains why value and usefulness pull apart, and the productivity paradox shows that the two really are separate measures.\n\nPut together, a product's value is a purely social fact: its share of society's total labour time. That raises the next question of how such an invisible thing ever shows up."
+         }
+        ]
+       },
+       {
+        "t": "Value shows itself only in another thing",
+        "l": "A commodity cannot display its own value, so it borrows the body of another commodity to show it, and this process ends in money.",
+        "b": "Value cannot be seen or touched. Turn a coat over as much as you like and you will not find its value. It appears only when one commodity is set equal to another. Marx traces how this simple equation grows step by step into money, which he says economists had never explained.",
+        "c": [
+         {
+          "t": "The coat becomes the linen's mirror",
+          "l": "In \"20 yards of linen = 1 coat,\" the coat's physical body serves as the visible form of the linen's value.",
+          "b": "The two sides play opposite roles. The linen is in the **relative form**: its value is being expressed. The coat is in the **equivalent form**: it is the material that expresses it. The coat seems to be value by nature, the way iron on a scale seems to be pure weight.\n\nThe weight comparison breaks down, though. Weight is a natural property, while value is purely social. That is why the equivalent form looks so mysterious.",
+          "q": "the body of commodity B acts as a mirror to the value of commodity A",
+          "p": 36
+         },
+         {
+          "t": "One commodity becomes everyone's measure",
+          "l": "As trade spreads, a single commodity is set apart for all the others to measure themselves against.",
+          "b": "First linen is equated with many goods (the **expanded form**), which shows its value does not depend on any one trade. Reverse the list and every good expresses its value in linen (the **general form**). Now all commodities can be compared with one another, because they share one yardstick.\n\nThis takes the joint action of the whole world of commodities. That proves value is a social thing.",
+          "q": "As a commodity, it is a citizen of that world.",
+          "p": 42
+         },
+         {
+          "t": "Gold becomes money by social habit",
+          "l": "Gold is just the commodity that custom finally fixed in the universal-measure role.",
+          "b": "Moving from the general form to the **money form** changes nothing essential. Gold simply takes the place linen held. Its natural traits suit the job, since it is uniform, divisible and durable, but it became money only because all other goods came to express their values in it. A price is that equation written in gold.",
+          "q": "The simple commodity form is therefore the germ of the money form.",
+          "p": 47
+         },
+         {
+          "t": "Aristotle saw equality but not its source",
+          "l": "Aristotle noticed that exchange equates unlike things, but his slave society kept him from seeing that the equal thing is human labour.",
+          "b": "Aristotle saw that \"5 beds = 1 house\" is the same as \"5 beds = so much money,\" and that exchange needs equality. Then he gave up and called the equality a mere makeshift. To see that all labour counts as equal, people must already believe that humans are equal. That belief became a common assumption only once most products were made for sale.",
+          "q": "Greek society was founded upon slavery, and had, therefore, for its natural basis, the inequality of men and of their labour powers.",
+          "p": 40
+         },
+         {
+          "t": "Money is value made visible",
+          "l": "Money is not an invention or a mere symbol; it grows out of exchange as the necessary visible form of value.",
+          "k": "join",
+          "b": "The mirror explains how one thing can stand for another's value. The general form shows a single yardstick emerging from all exchanges, and gold is simply where that role settled. Aristotle's dead end shows why the secret stayed hidden.\n\nTogether they give money a history. Owners act first and think later: they swap goods, and money forms from those swaps like a crystal. Its \"magic\" is only the riddle of the commodity in its most dazzling form.",
+          "q": "Money is a crystal formed of necessity in the course of the exchanges",
+          "p": 61
+         }
+        ]
+       },
+       {
+        "t": "Fetishism: people's relations look like things' relations",
+        "l": "Under commodity production, the way people's labour connects them appears as a relation between products, as if things had powers of their own.",
+        "b": "Marx borrows the idea of a *fetish*, an object believed to hold its own power. A table becomes \"transcendent\" once it is a commodity. The mystery does not come from its usefulness or from labour itself. It comes from the commodity form, where the social character of labour shows up as a property of the product.",
+        "q": "There it is a definite social relation between men, that assumes, in their eyes, the fantastic form of a relation between things.",
+        "p": 48,
+        "c": [
+         {
+          "t": "Private producers meet only through products",
+          "l": "Because people work separately and connect only by trading, their labour becomes social only when their goods are exchanged.",
+          "b": "Nobody plans who makes what. Each producer works privately and finds out whether the work counted only when the product sells. Equating goods as values is the act that equates the different kinds of labour, but nobody experiences it that way. Value turns every product into a \"social hieroglyphic.\"",
+          "q": "We are not aware of this, nevertheless we do it.",
+          "p": 48
+         },
+         {
+          "t": "Prices rule producers like a law of nature",
+          "l": "Shifting exchange rates push producers around as if they were natural forces, though they are the result of people's own actions.",
+          "b": "Producers care first about how much they get in exchange. Once ratios settle by custom, they seem to come from the goods themselves. Behind the random swings, labour time asserts itself the way gravity does when a house falls on your head. Even discovering this law does not dissolve the illusion, just as learning the chemistry of air leaves the air unchanged.",
+          "q": "To them, their own social action takes the form of the action of objects, which rule the producers instead of being ruled by them.",
+          "p": 49
+         },
+         {
+          "t": "Other societies show labour openly",
+          "l": "In societies not run through commodities, who works for whom is plain to see.",
+          "b": "Marx gives three examples:\n\n- **Robinson Crusoe** on his island knows exactly how his hours are split among tasks.\n- The **medieval serf** knows how many days he works for his lord. Relations are unequal but transparent.\n- A **peasant family** making its own food and clothes divides labour by age, sex and season, with no prices involved.\n\nThe mystery belongs only to commodity production.",
+          "q": "The tithe to be rendered to the priest is more matter of fact than his blessing.",
+          "p": 50
+         },
+         {
+          "t": "Free association would lift the veil",
+          "l": "Only a society of free producers planning their shared work openly would see its economy for what it is.",
+          "b": "Marx imagines a community owning the means of production in common and allocating labour by a conscious plan. Labour time would then measure both the division of work and each person's share of the product, simply and openly. Getting there requires material conditions that come only from a long and painful development.",
+          "q": "The life-process of society … does not strip off its mystical veil until it is treated as production by freely associated men, and is consciously regulated by them in accordance with a settled plan.",
+          "p": 52
+         },
+         {
+          "t": "The mystery is built into commodity production",
+          "l": "Fetishism is not a mistake individuals can just stop making; it comes with any economy run through buying and selling.",
+          "k": "join",
+          "b": "Private producers who meet only through products supply the cause. Prices that rule like natural law supply the felt effect. Other societies prove it is not universal, and a planned association shows what would end it.\n\nTogether these show that economic categories like value and price are **historical**, valid only for one way of producing. Economists who treat them as eternal laws are themselves caught in the fetish."
+         }
+        ]
+       },
+       {
+        "t": "Money circulates goods and can stall them",
+        "l": "Money measures, moves, stores and settles value, and each job opens a new way for the system to break down.",
+        "b": "With gold established as money, Marx follows what it does: it measures value, carries goods from hand to hand, sits in hoards, pays debts and settles accounts between nations.",
+        "c": [
+         {
+          "t": "Money measures value and sets prices",
+          "l": "A price is value expressed in imagined gold, and it can drift from the real value or attach to things that have none.",
+          "b": "To price goods, a trader needs no actual gold, only the idea of it. Over time, money names such as the pound drifted away from the weights of metal they once meant, and worn coins and paper notes came to stand in for gold.\n\nPrice can wander above or below value. That is not a flaw: it is how a law that works only as an average enforces itself. Even conscience and honour can carry a price without having any value.",
+          "q": "Under the ideal measure of values there lurks the hard cash.",
+          "p": 71
+         },
+         {
+          "t": "Selling and buying split apart",
+          "l": "Money lets someone sell without buying straight away, and if too many do, the chain of trade breaks into crisis.",
+          "b": "In barter, giving and getting are one act. With money, C-M-C (commodity, money, commodity) splits into a sale and a later purchase. No one is forced to buy just because they have sold, so the claim that sales and purchases must always balance is false. If the gap grows too wide, their hidden unity reasserts itself violently as a crisis.",
+          "q": "These modes therefore imply the possibility, and no more than the possibility, of crises.",
+          "p": 77
+         },
+         {
+          "t": "Hoards, debts and world money",
+          "l": "Money also sits still as a store of wealth, settles debts later and crosses borders as bare gold.",
+          "b": "Three further functions:\n\n- **Hoarding**: holding money back from circulation. Hoards also act as reservoirs that let the amount of money in use expand and shrink.\n- **Means of payment**: goods change hands now and are paid for later. This creates chains of debt, and when the chains snap, everyone suddenly wants hard cash.\n- **World money**: across borders, gold drops its national names and settles balances between countries.",
+          "q": "But now the cry is everywhere: money alone is a commodity!",
+          "p": 88
+         },
+         {
+          "t": "Money's power invites endless accumulation",
+          "l": "Since money can buy anything but any sum is limited, the urge to pile it up has no natural stopping point.",
+          "k": "join",
+          "b": "Measuring makes money the universal form of wealth. The split between selling and buying lets it be held instead of spent, and hoards and debts make holding it necessary and powerful. Together they turn money from a go-between into a goal.\n\nAny actual sum is limited while money's buying power is unlimited, so the hoarder labours like Sisyphus. This sets the stage for capital: money that seeks to grow without end.",
+          "q": "The desire after hoarding is in its very nature unsatiable.",
+          "p": 86
+         }
+        ]
+       },
+       {
+        "t": "Exchange as a system of equals that no one controls",
+        "l": "A commodity economy is a web of equal trades, measured in labour time, that governs its members behind their backs.",
+        "k": "join",
+        "b": "The two sides of the commodity establish that goods trade by labour time. The value form shows how this measure becomes visible as money. Fetishism explains why nobody sees it, and money's functions show how the web can seize up and how money becomes something to accumulate for its own sake.\n\nTogether they describe a market where, normally, equal values swap for equal values. That sets up the puzzle of the next part: if every trade is fair, where can profit come from?"
+       }
+      ]
+     },
+     {
+      "t": "Profit cannot come from trading itself",
+      "l": "If all exchange is of equal values, money can grow only by buying one special commodity whose use creates new value.",
+      "b": "Part Two poses the riddle of capital. Money invested comes back as more money, yet fair exchange cannot produce that increase. The answer is the purchase of labour-power.",
+      "q": "We shall at last force the secret of profit making.",
+      "p": 123,
+      "c": [
+       {
+        "t": "Capital is money that comes back bigger",
+        "l": "Capital is money spent in order to get more money back, a movement with no natural end.",
+        "b": "Marx contrasts two circuits. **C-M-C** is selling in order to buy, and ends in a useful thing. **M-C-M'** is buying in order to sell, and starts and ends in money. The second only makes sense if M' is bigger than M. Marx calls the increase **surplus-value**.",
+        "q": "while the miser is merely a capitalist gone mad, the capitalist is a rational miser.",
+        "p": 107,
+        "c": [
+         {
+          "t": "Money is advanced, not spent",
+          "l": "A shopper spends money once and for all, but a capitalist releases money only so that it will return.",
+          "b": "In C-M-C the money leaves for good and the aim is consumption, which lies outside the market. In M-C-M the money flows back to its starting point because the same goods are resold. The aim is exchange-value itself.",
+          "q": "The money, therefore, is not spent, it is merely advanced.",
+          "p": 105
+         },
+         {
+          "t": "The chase for more has no limit",
+          "l": "Because £110 is no closer to absolute wealth than £100, every gain becomes the start of the next round.",
+          "b": "Wants can be satisfied, but an amount of money can always be bigger. So the capitalist is not after any single profit but the restless, never-ending process of profit-making. Aristotle already distinguished household management, which has limits, from money-making, which has none.",
+          "q": "The circulation of capital has therefore no limits.",
+          "p": 107
+         },
+         {
+          "t": "Value in motion that grows itself",
+          "l": "In capital, value acts like a living thing, passing through money and goods while swelling its own size.",
+          "k": "join",
+          "b": "Advancing money gives the circuit its form, a return to the start, and the limitless chase gives it its motive, endless growth. Together they make value seem to be the subject of the process, a self-moving substance that produces offspring. That appearance is exactly what needs explaining.",
+          "q": "It brings forth living offspring, or, at the least, lays golden eggs.",
+          "p": 107
+         }
+        ]
+       },
+       {
+        "t": "Exchange cannot create surplus-value",
+        "l": "Trading equal values adds nothing, and trading unequal ones only moves value from one pocket to another.",
+        "b": "Swapping goods may benefit both sides in usefulness, but not in value. Value is fixed before the goods reach market, so circulation only changes its form.",
+        "q": "Circulation, or the exchange of commodities, begets no value.",
+        "p": 114,
+        "c": [
+         {
+          "t": "Selling dear gains nothing",
+          "l": "If every seller could mark prices up 10%, each would lose it again when buying, and nothing real would change.",
+          "b": "Sellers are also buyers. A general price rise is just a change of label. A class that only buys and never sells, such as tribute-takers, would be paying with money taken from the sellers in the first place.",
+          "e": "Rome took tribute from the towns of Asia Minor, then overpaid them for goods, but the towns were still paying with their own money."
+         },
+         {
+          "t": "Cheating only shifts value around",
+          "l": "When one trader outwits another, the total value stays the same; one side's gain is the other's loss.",
+          "b": "If A sells wine worth £40 for corn worth £50, A gains £10 and B loses £10. The total is still £90, as if A had simply stolen the £10. Society's total value cannot grow by redistributing it.",
+          "q": "The capitalist class, as a whole, in any country, cannot over-reach themselves.",
+          "p": 114
+         },
+         {
+          "t": "Merchant and lender profits are derived forms",
+          "l": "Trade and money-lending profits are older and better known, but they cannot be the basic source of surplus-value.",
+          "b": "Within equal exchange, merchants' profit looks like cheating the producers on both sides, and interest looks like money breeding money, which Aristotle called most unnatural. Marx sets these forms aside. He promises to show later that they live off surplus-value made elsewhere."
+         },
+         {
+          "t": "Surplus must arise both in and outside the market",
+          "l": "The capitalist must buy and sell everything at its value yet end up with more, so the answer lies partly inside circulation and partly outside it.",
+          "k": "join",
+          "b": "Selling dear and cheating are ruled out, and merchant and lender profits are secondary. Yet outside the market a producer can only add value by adding labour, never make value grow itself. That leaves a precise puzzle: Moneybags must buy at value, sell at value, and still withdraw more than he put in.",
+          "q": "It must have its origin both in circulation and yet not in circulation.",
+          "p": 116
+         }
+        ]
+       },
+       {
+        "t": "Labour-power is the one commodity that creates value",
+        "l": "The capitalist finds on the market a commodity whose use is labour itself, and labour creates value.",
+        "b": "The increase cannot come from the money or from reselling. It must come from using up the commodity bought, so that commodity's use must create value. That commodity is **labour-power**: a person's capacity to work, as opposed to work actually done.",
+        "q": "the aggregate of those mental and physical capabilities existing in a human being, which he exercises whenever he produces a use-value of any description.",
+        "p": 119,
+        "c": [
+         {
+          "t": "The worker must be free in a double sense",
+          "l": "To sell labour-power, a person must own himself and also own nothing else to live by.",
+          "b": "First, the worker must be legally free, selling labour only for set periods, or he would be a slave. Second, he must be \"free\" of any land, tools or materials of his own, so that he has nothing to sell but himself.\n\nNature does not produce such people. They are the result of a long history that destroyed older forms of production. That one condition holds a whole world history and marks a new epoch.",
+          "q": "the owner of money must meet in the market with the free labourer, free in the double sense",
+          "p": 120
+         },
+         {
+          "t": "Its value is the cost of the worker's upkeep",
+          "l": "Labour-power is worth whatever it costs to keep a worker going and to raise the next generation.",
+          "b": "Like any commodity, labour-power's value is the labour time needed to produce it. Here that means the food, clothing, housing and fuel to keep the worker working, plus his children and any training. What counts as \"necessary\" depends on climate and on a country's customs and standard of living.",
+          "q": "there enters into the determination of the value of labour-power a historical and moral element.",
+          "p": 121,
+          "e": "If a worker's daily necessities take 6 hours of social labour to produce, a day's labour-power is worth 6 hours, say three shillings."
+         },
+         {
+          "t": "The worker gives the capitalist credit",
+          "l": "Wages are paid after the work is done, so the worker in effect lends labour to the employer.",
+          "b": "Workers are paid weekly or monthly, after their labour has been used. They lose wages when employers go bankrupt and are pushed into buying on credit from shops that overcharge or sell adulterated goods.",
+          "q": "he everywhere gives credit to the capitalist.",
+          "p": 122,
+          "e": "London workers paid at week's end had to take whatever bread their baker gave them on credit, often mixed with alum, chalk or stone-dust."
+         },
+         {
+          "t": "The market looks like an Eden of rights",
+          "l": "Where labour-power is bought and sold, everything looks free, equal and fair.",
+          "k": "join",
+          "b": "Double freedom brings buyer and seller to market as legal equals. Pricing labour-power at its upkeep makes the deal a true exchange of equivalents, and paying wages later does not change the nature of the bargain.\n\nSo the market really is a realm of freedom, equality and property, and of self-interest, which Marx names after Bentham. That is why the free-trade view of the world finds nothing wrong there.",
+          "q": "There alone rule Freedom, Equality, Property and Bentham.",
+          "p": 123
+         }
+        ]
+       },
+       {
+        "t": "The secret lies in the hidden abode of production",
+        "l": "To find where profit comes from, we must leave the noisy market and enter the workplace, where labour-power is used up.",
+        "k": "join",
+        "b": "Capital's formula supplies the goal of more money. The failure of exchange shows the increase cannot arise in the market, and labour-power is the commodity whose use creates value. Together they send the analysis behind the factory door marked \"No admittance except on business.\"\n\nAs the pair leave the market, their faces change: one strides ahead as capitalist, the other follows timidly as worker.",
+        "q": "like one who is bringing his own hide to market and has nothing to expect but, a hiding.",
+        "p": 123
+       }
+      ]
+     },
+     {
+      "t": "Surplus-value is work beyond the worker's own upkeep",
+      "l": "A worker reproduces the value of his wages in part of the day, and everything made in the rest of the day is surplus for the capitalist.",
+      "b": "Part Three opens up production and shows how a day's labour divides into **necessary labour**, which replaces the wage, and **surplus labour**, which creates surplus-value, with no rule of fair exchange broken.",
+      "q": "He creates surplus-value which, for the capitalist, has all the charms of a creation out of nothing.",
+      "p": 152,
+      "c": [
+       {
+        "t": "Labour is purposeful human activity",
+        "l": "In every society, people work by imagining a result and shaping nature to fit it.",
+        "b": "The **labour process** combines purposeful activity, the material worked on and the tools. It is common to every social form: the taste of porridge does not tell you who grew the oats.\n\nUnder capital, two things change. The worker works under the capitalist's control, and the product belongs to the capitalist.",
+        "q": "what distinguishes the worst architect from the best of bees is this, that the architect raises his structure in imagination before he erects it in reality.",
+        "p": 127
+       },
+       {
+        "t": "A day's labour-power creates more than it costs",
+        "l": "Labour-power costs only half a day's labour to maintain, but it can work a whole day.",
+        "b": "Two different amounts are involved: what it costs to keep the worker alive for 24 hours, which is labour-power's exchange-value, and how much labour the worker can perform in that time, which is its use-value. The capitalist pays the first and gets the second.",
+        "q": "the value of labour-power, and the value which that labour-power creates in the labour-process, are two entirely different magnitudes",
+        "p": 135,
+        "c": [
+         {
+          "t": "Six hours only replace the wage",
+          "l": "If the spinner stops once he has added value equal to his wage, the yarn is worth exactly what went into it.",
+          "b": "Take 10 lbs of cotton worth 10s, wear on the spindle worth 2s, and 6 hours of spinning that adds 3s. The yarn is worth 15s, exactly the 15s advanced. No surplus, no capital.",
+          "q": "Our capitalist stares in astonishment.",
+          "p": 134
+         },
+         {
+          "t": "The capitalist's excuses fail",
+          "l": "Claims about abstinence, providing tools or supervising work cannot explain a surplus the product does not contain.",
+          "b": "Marx mocks the capitalist's pleas one by one. Sacrificing enjoyment adds no value to the yarn. Providing cotton and spindles is matched by the worker turning them into yarn. Supervision is done by paid overseers, who hide their smiles. In the end the capitalist laughs and drops these \"professors'\" arguments, because he knew the real answer all along."
+         },
+         {
+          "t": "Equal exchange, yet money became capital",
+          "l": "Twelve hours of work turns 27 shillings of outlay into 30 shillings of yarn, and every trade along the way was fair.",
+          "k": "join",
+          "b": "The six-hour case shows the wage is only replaced, and the failed excuses clear away false explanations. Extending the same process to 12 hours yields 20 lbs of yarn worth 30s, against 27s spent on cotton, spindle and labour-power. The 3s surplus appears without anyone selling above value.\n\nThe riddle is solved: capital arises in the market, where labour-power is bought, and outside it, where labour-power is used.",
+          "q": "The trick has at last succeeded; money has been converted into capital.",
+          "p": 136,
+          "e": "The spinner's wage is paid back in the first six hours; the other six are worked for free."
+         }
+        ]
+       },
+       {
+        "t": "Labour both preserves old value and adds new",
+        "l": "Simply by doing useful work, a worker carries over the value of tools and materials and at the same time creates fresh value.",
+        "b": "The worker does not do two separate jobs. As **concrete labour** (spinning), his work moves the cotton's and spindle's value into the yarn. As **abstract labour** (hours of effort), it adds new value.",
+        "q": "By the simple addition of a certain quantity of labour, new value is added, and by the quality of this added labour, the original values of the means of production are preserved in the product.",
+        "p": 143,
+        "c": [
+         {
+          "t": "Tools and materials never add more than they lose",
+          "l": "A machine passes into the product only the value it loses through wear, and things nature provides pass on no value at all.",
+          "b": "A machine worth £1,000 that lasts 1,000 days transfers £1 a day, while taking part in the work as a whole. However useful a tool is, it cannot add more value than its own. Land, wind and water help make useful things but transfer no value.",
+          "q": "the means of production can never add more value to the product than they themselves possess independently of the process in which they assist.",
+          "p": 145
+         },
+         {
+          "t": "Preserving value is a free gift to capital",
+          "l": "The worker keeps the owner's existing capital intact at no extra cost, and the owner notices this only when work stops.",
+          "b": "Because useful work automatically carries old value into the new product, capital's machines and materials keep their worth. During crises, when mills stand idle, owners discover how much decay and waste they suffer without that living labour.",
+          "q": "a gift of Nature which costs the labourer nothing, but which is very advantageous to the capitalist",
+          "p": 146
+         },
+         {
+          "t": "Constant capital and variable capital",
+          "l": "Money spent on tools and materials only reappears in the product, while money spent on wages grows.",
+          "k": "join",
+          "b": "Limited transfer means the means of production stay a fixed amount of value, and the free preserving gift keeps them intact. So Marx calls capital spent on means of production **constant capital** (c), because its value just passes through.\n\nCapital spent on labour-power is **variable capital** (v), because labour reproduces it and then produces a surplus (s). Only v can account for growth."
+         }
+        ]
+       },
+       {
+        "t": "The rate of surplus-value measures exploitation",
+        "l": "Divide surplus-value by wages, not by total capital, and you see what share of the working day is unpaid.",
+        "b": "The ratio s/v equals surplus labour divided by necessary labour. It tells you how the day is split between work for oneself and work for the capitalist.",
+        "q": "The rate of surplus-value is therefore an exact expression for the degree of exploitation of labour-power by capital, or of the labourer by the capitalist.",
+        "p": 153,
+        "c": [
+         {
+          "t": "Set constant capital aside to see it",
+          "l": "Profit measured against total investment hides the real rate, which can be five times higher.",
+          "b": "With £410 constant, £90 variable and £90 surplus, profit on £500 looks like 18%. But the new value created is only £180: £90 replacing wages and £90 surplus. So s/v is 100%, meaning the worker spends half the day working for the capitalist.",
+          "e": "A Manchester spinning mill Marx analysed earned £80 surplus on a £52 wage bill, a rate of over 150%: in a 10-hour day, about 4 hours replaced wages and 6 were unpaid."
+         },
+         {
+          "t": "Senior's \"last hour\" was an illusion",
+          "l": "Economist Nassau Senior claimed all profit came from the last hour of work, so shorter days would ruin industry, but his sum was wrong.",
+          "b": "In 1837 Senior argued against the Factory Acts that cutting the day by an hour would wipe out net profit. He mixed up the value carried over from cotton and machinery with value created by labour.\n\nWorked out properly, the workers replaced their wages in about half the day. Cutting 11½ hours to 10 would still leave a rate of surplus-value above 80%.",
+          "q": "But this dreadful 'last hour,' about which you have invented more stories than have the millenarians about the day of judgment, is 'all bosh.'",
+          "p": 158
+         },
+         {
+          "t": "The day splits into paid and unpaid time",
+          "l": "Every working day under capital divides into necessary labour that pays the worker and surplus labour that pays the owner.",
+          "k": "join",
+          "b": "Removing constant capital reveals the true ratio, and Senior's error shows how easily that ratio is misread. Together they reduce surplus-value to its plain form: hours worked beyond those needed to reproduce the wage. Seeing surplus-value as \"congealed surplus labour time\" matters as much as seeing value as congealed labour."
+         }
+        ]
+       },
+       {
+        "t": "More workers, more surplus, up to a threshold",
+        "l": "Total surplus-value is the rate times the number of workers, and a money-owner becomes a true capitalist only above a minimum size.",
+        "b": "Mass of surplus-value = variable capital × rate of surplus-value. Fewer workers can be offset by a longer day, but only up to the 24-hour limit.\n\nTo live off others' labour and still expand, the owner needs enough workers to free himself from manual work. Medieval guilds capped workshop size to stop masters becoming capitalists. Past a certain point a difference in amount becomes a difference in kind.",
+        "q": "merely quantitative differences beyond a certain point pass into qualitative changes",
+        "p": 216
+       },
+       {
+        "t": "The length of the working day decides the surplus",
+        "l": "Once wages are fixed, the simplest way to get more surplus-value is to make the day longer.",
+        "k": "join",
+        "b": "The labour process is the stage, and the gap between labour-power's cost and output is the mechanism. The split between constant and variable capital locates the source, the rate measures it, and the mass scales it up.\n\nWith necessary labour fixed, everything hinges on how long the day runs past it. Marx calls this **absolute surplus-value**. But the length of the day is not fixed by any law of exchange.",
+        "q": "The working day is, therefore, determinable, but is, per se, indeterminate.",
+        "p": 162
+       }
+      ]
+     },
+     {
+      "t": "The working day is set by struggle",
+      "l": "No rule of fair trade says how long a working day should be, so its length is fought over between owners and workers.",
+      "b": "Chapter 10, the longest in this part, mixes theory with page after page of evidence from official reports on English industry.",
+      "c": [
+       {
+        "t": "Right against right, force decides",
+        "l": "The buyer rightly wants the longest day and the seller rightly wants a normal one, so power settles it.",
+        "b": "The capitalist, as buyer, claims the right to use what he bought as fully as possible. The worker answers, in a speech Marx writes for him, that working him so hard he lasts 10 years instead of 30 robs him of the value of his commodity. Both appeal to the same law of exchange.",
+        "q": "Between equal rights force decides.",
+        "p": 164
+       },
+       {
+        "t": "Capital's hunger for surplus labour has no inner limit",
+        "l": "Left alone, capital stretches the working day past every moral and physical boundary.",
+        "b": "Marx compares England's Factory Acts, which hold this greed back, with the Danubian corvée (forced unpaid labour) code, which wrote it into law.",
+        "q": "If the Règlement organique of the Danubian provinces was a positive expression of the greed for surplus labour which every paragraph legalised, the English Factory Acts are the negative expression of the same greed.",
+        "p": 166,
+        "c": [
+         {
+          "t": "Every ruling class took surplus labour",
+          "l": "Wherever a few own the means of production, others must work extra to feed them; capitalism only changes how the surplus is taken.",
+          "b": "Athenian nobles, Roman citizens, Norman barons, slave-owners and Wallachian boyars all lived on others' surplus labour. Where production is for use, the surplus is limited by the masters' wants. Production for sale removes that limit. American slavery grew murderous once cotton was grown for export.\n\nUnder corvée, unpaid days are marked off openly. Under wage labour, paid and unpaid time blur together.",
+          "q": "The essential difference between the various economic forms of society … lies only in the mode in which this surplus labour is in each case extracted from the actual producer, the labourer.",
+          "p": 153
+         },
+         {
+          "t": "Factories stole minutes",
+          "l": "Mill owners nibbled minutes from meals and from the start and end of shifts, adding up to weeks of extra work a year.",
+          "b": "Factory inspectors documented the \"petty pilferings of minutes\": starting a quarter of an hour early, cutting breakfast short. Five hours 40 minutes a week came to 27 extra working days a year. Owners kept doing it even in slumps.",
+          "q": "Moments are the elements of profit.",
+          "p": 167,
+          "e": "One owner told an inspector that ten extra minutes a day would put a thousand pounds a year in his pocket."
+         },
+         {
+          "t": "Unregulated trades wore people out",
+          "l": "In industries with no legal limits, children and adults worked such long hours that they were stunted and died young.",
+          "b": "Official reports describe child lace workers working from early morning till midnight, potters dying of lung disease, match-makers with phosphorus-rotted jaws, and London bakers working nights in adulterated bakehouses who rarely reached 42. Railway workers on 40-hour shifts caused crashes and were then charged with manslaughter.",
+          "e": "In 1863 the milliner Mary Anne Walkley, 20, died after 26½ hours of unbroken work sewing ball gowns in an overcrowded room at a respectable London dressmaker's."
+         },
+         {
+          "t": "Round-the-clock relays",
+          "l": "Since idle furnaces waste capital, owners ran them day and night with shifts of workers, including young boys.",
+          "b": "In iron and steel works, boys as young as 9 worked night shifts and sometimes 36 hours straight. Owners told inquiries that banning boys' night work would raise costs or leave furnaces idle. Machinery exists to absorb labour, so any pause looks like a loss."
+         },
+         {
+          "t": "Capital spends workers' lives",
+          "l": "Like slave-drivers who work slaves to death when replacements are cheap, capital uses workers up as long as new ones keep coming.",
+          "k": "join",
+          "b": "The age-old drive for surplus becomes limitless once production is for sale. Stolen minutes, worn-out trades and night relays show it at work. Together they show capital shortening workers' lives to lengthen their working time.\n\nThe labour market's supply from the countryside and abroad plays the role of the slave market. Each capitalist expects disaster to land on someone else.",
+          "q": "is the watchword of every capitalist and of every capitalist nation.",
+          "p": 181
+         }
+        ]
+       },
+       {
+        "t": "Law first lengthened the day, then shortened it",
+        "l": "Early English statutes forced workers into longer days; only the Factory Acts of the 1800s began to cut them back.",
+        "b": "The legal history runs in two directions. Young capital needed the state to impose long hours. Mature capital had shorter hours forced on it.",
+        "c": [
+         {
+          "t": "Old labour statutes forced longer days",
+          "l": "From 1349 to the 1700s, laws tried to make workers labour longer, because they still worked only as long as they needed to live.",
+          "b": "Workers who could live on four days' wages refused to work six. Writers like the anonymous author of the 1770 *Essay on Trade and Commerce* proposed a \"House of Terror\" workhouse with 12-hour days. A few decades later, the factory realized that dream for ordinary workers.",
+          "q": "It is called the Factory. And the ideal this time fades before the reality.",
+          "p": 184
+         },
+         {
+          "t": "Factory Acts won step by step",
+          "l": "Between 1833 and 1850, workers won limits on hours, and owners fought back with every trick they could find.",
+          "b": "The milestones:\n\n- **1833**: limits for children and young people, undermined by shifting \"relay\" schedules.\n- **1844**: women included and a public clock imposed.\n- **1847**: the Ten Hours Act.\n- **1848-50**: after the defeat of the Chartists and of the June uprising in Paris, owners openly revolted, magistrates who were themselves mill-owners acquitted them, and a court gutted the Act.\n- **1850**: a compromise fixed a 10½-hour day between 6 a.m. and 6 p.m. and ended relays.\n\nThe law then spread to other trades from 1860."
+         },
+         {
+          "t": "The movement spreads abroad",
+          "l": "France won a 12-hour law in 1848, and after slavery ended in the US, workers there and in the International demanded eight hours.",
+          "b": "France's law was weaker than England's but applied to all workplaces at once. In the US, independent labour movements were paralysed while slavery lasted. After the Civil War, the 1866 Baltimore congress and the International's Geneva congress both made the eight-hour day their goal.",
+          "q": "Labour cannot emancipate itself in the white skin where in the black it is branded.",
+          "p": 195
+         },
+         {
+          "t": "A normal day is the product of civil war",
+          "l": "The limit on working hours was not granted by reason or kindness but won through decades of class conflict.",
+          "k": "join",
+          "b": "The old statutes show the state serving young capital. The Factory Acts show workers and their allies forcing limits on mature capital, and the spread abroad shows the same fight wherever industry arrives.\n\nThe lesson is that a single worker, as a \"free\" seller, cannot resist. Only workers acting together as a class can set limits.",
+          "q": "The creation of a normal working day is, therefore, the product of a protracted civil war, more or less dissembled, between the capitalist class and the working-class.",
+          "p": 194
+         }
+        ]
+       },
+       {
+        "t": "A legal limit is the workers' Magna Charta",
+        "l": "A law fixing the working day protects workers from \"freely\" selling their own lives, and marks where the owner's time ends and theirs begins.",
+        "k": "join",
+        "b": "Equal rights leave the outcome to force. Capital's limitless hunger shows what happens without a check, and the legal history shows the check being won.\n\nTogether they reveal the worker's market freedom as a sham: the time he is free to sell is the time he is forced to sell. So workers must win, as a class, a social barrier against their own voluntary contracts. In place of grand declarations of rights stands a modest law on hours.",
+        "q": "In place of the pompous catalogue of the 'inalienable rights of man' comes the modest Magna Charta of a legally limited working day",
+        "p": 195
+       }
+      ]
+     },
+     {
+      "t": "Capital remakes production to cheapen labour",
+      "l": "Once the day is capped, capital raises its share by making workers more productive, which cheapens what they need to live on.",
+      "b": "Parts Four and onward (Chapters 12 to 15 here) follow how capital transforms the way work is done: first by gathering workers together, then by dividing their tasks, then by machines.",
+      "c": [
+       {
+        "t": "Relative surplus-value shortens the paid part of the day",
+        "l": "If necessities get cheaper, workers reproduce their wage in fewer hours, leaving more of a fixed day as surplus.",
+        "b": "Cutting wages below value is excluded by assumption. Instead, cheaper necessities lower the value of labour-power itself. If a 12-hour day once split 10 hours paid and 2 unpaid, it might become 9 and 3. That requires raising productivity, which means revolutionizing the methods of production.",
+        "q": "The surplus-value produced by prolongation of the working day, I call absolute surplus-value.",
+        "p": 221,
+        "c": [
+         {
+          "t": "Only cheaper necessities lower labour-power's value",
+          "l": "Productivity gains count here only in industries that make, or supply materials for, what workers consume.",
+          "b": "Cheaper shirts lower labour-power's value only in proportion to the part shirts play in a worker's budget. Better luxury production changes nothing. The total effect is the sum of savings across all the industries that feed workers."
+         },
+         {
+          "t": "The first innovator pockets extra surplus-value",
+          "l": "A capitalist who adopts a better method sells below the market value but above his own cost, until competitors catch up.",
+          "b": "If his workers make 24 articles where others make 12, each costs him 9d against a social value of 12d. He can sell at 10d and still gain. His workers effectively produce more value per hour. Competition then forces the method on everyone, and the extra gain disappears.",
+          "e": "This is why every individual capitalist has a motive to cheapen goods, whether or not workers buy them."
+         },
+         {
+          "t": "Cheapen goods to cheapen the worker",
+          "l": "Capital constantly raises productivity, not to shorten the day, but to shrink the part of it workers keep.",
+          "k": "join",
+          "b": "Cheaper necessities provide the general mechanism, and the innovator's windfall provides each capitalist's motive. Together they solve Quesnay's riddle of why capitalists, who want exchange-value, keep lowering the value of goods.\n\nSaving labour under capitalism never aims to free workers' time. Economists praise workers' rising productivity on one page and demand longer hours on the next.",
+          "q": "to cheapen commodities, and by such cheapening to cheapen the labourer himself.",
+          "p": 224
+         }
+        ]
+       },
+       {
+        "t": "Co-operation creates a collective power",
+        "l": "Many workers working together achieve more than the same number working alone, a new power that arises from combination itself.",
+        "b": "Capitalist production truly begins when one capital employs many workers in one place. Working together raises force (lifting weights), speed (masons passing bricks in a line), reach (harvesting before rain) and morale (people spur each other on).",
+        "q": "Not only have we here an increase in the productive power of the individual, by means of co-operation, but the creation of a new power, namely, the collective power of masses.",
+        "p": 229,
+        "c": [
+         {
+          "t": "Numbers turn individuals into average labour",
+          "l": "With enough workers, individual differences in skill and speed cancel out, so their labour counts as true social average.",
+          "b": "A small master with one or two workers may squeeze out more or less than the average rate of surplus-value. A large employer reliably gets average labour. Shared buildings and tools also cost less per product."
+         },
+         {
+          "t": "Command becomes a function of capital",
+          "l": "Large-scale work needs direction, and under capitalism that direction belongs to the owner and serves exploitation.",
+          "b": "Any orchestra needs a conductor. But capitalist supervision is also control over resisting workers and over property they do not own, so it becomes despotic. The owner hands daily oversight to managers and foremen, an industrial army with officers and sergeants.",
+          "q": "It is not because he is a leader of industry that a man is a capitalist; on the contrary, he is a leader of industry because he is a capitalist.",
+          "p": 232
+         },
+         {
+          "t": "Workers' combined power appears as capital's",
+          "l": "The capitalist pays 100 separate workers, gets the power of 100 combined, and that extra power seems to belong to capital.",
+          "k": "join",
+          "b": "Averaging and command are both brought about by capital, which hires the workers and organizes them. Because the workers only combine after they are hired, their collective power costs the owner nothing and looks like a natural gift of capital.\n\nThe pyramids show this power under ancient kings. Capital now holds the same command."
+         }
+        ]
+       },
+       {
+        "t": "Manufacture turns workers into parts",
+        "l": "From the 1500s to the late 1700s, capital split crafts into tiny tasks, each done for life by one worker.",
+        "b": "Manufacture here means workshop production by hand with a fine division of labour, before machines.",
+        "q": "a productive mechanism whose parts are human beings",
+        "p": 238,
+        "c": [
+         {
+          "t": "Two origins, one result",
+          "l": "Manufacture arose either by gathering different crafts under one roof or by splitting one craft into many steps.",
+          "b": "Carriage-making brought together wheelwrights, upholsterers and painters, who each lost their full trade. Needle-making divided a single Nuremberg craftsman's twenty operations among twenty workers. Either way, it ends in a mechanism made of people."
+         },
+         {
+          "t": "Detail workers and specialized tools",
+          "l": "Repeating one task makes workers faster and tools more specialized, and creates a ladder of skilled and unskilled labour.",
+          "b": "Gaps between tasks disappear, and tricks of the trade pile up. Birmingham produced 500 kinds of hammer. Groups fall into fixed ratios, such as four type-founders to two breakers to one rubber.\n\nA hierarchy of wages appears, and so does a new class of unskilled labourers. Cheaper training lowers labour-power's value, which raises surplus-value."
+         },
+         {
+          "t": "Anarchy in society, despotism in the workshop",
+          "l": "Inside the workshop the capitalist plans everything; across society, no one plans anything.",
+          "b": "Between workshops, products meet as commodities and are balanced only by market chance. Inside, workers produce no commodities of their own and obey one authority. The same people who praise factory discipline denounce any social planning as an attack on freedom.\n\nBy contrast, ancient Indian village communities fixed their division of labour by tradition. That kept them unchanged for centuries while dynasties rose and fell above them.",
+          "q": "anarchy in the social division of labour and despotism in that of the workshop are mutual conditions the one of the other",
+          "p": 247
+         },
+         {
+          "t": "Skill drained from workers into capital",
+          "l": "As each worker is narrowed to one task, the knowledge of the whole process passes to capital.",
+          "b": "Adam Smith himself admitted that repetitive work makes a person \"as stupid and ignorant as it is possible for a human creature to become.\" The intelligence of production now confronts workers as someone else's power. This begins with co-operation, deepens in manufacture, and is completed when modern industry makes science a force serving capital.",
+          "q": "It converts the labourer into a crippled monstrosity, by forcing his detail dexterity at the expense of a world of productive capabilities and instincts",
+          "p": 249
+         },
+         {
+          "t": "A refined exploitation, limited by handcraft",
+          "l": "Manufacture raised productivity by crippling workers, but its reliance on human skill set limits that only machines could break.",
+          "k": "join",
+          "b": "Its two origins built the mechanism and specialization made it productive. The anarchy-despotism pair defines its social shape, and the draining of skill shows its human cost.\n\nCapital still depended on skilled hands, who resisted discipline and could move elsewhere. Manufacture's highest product, the workshop that made tools and machines, produced the machines that would sweep handcraft aside."
+         }
+        ]
+       },
+       {
+        "t": "Machinery is a means of producing surplus-value",
+        "l": "Machines are introduced not to lighten toil but to cheapen goods and so lengthen the unpaid part of the day.",
+        "b": "John Stuart Mill doubted that inventions had eased anyone's daily toil. Marx answers that easing toil was never the point. In manufacture the revolution started with labour-power; in modern industry it starts with the instruments of labour.",
+        "q": "In short, it is a means for producing surplus-value.",
+        "p": 260,
+        "c": [
+         {
+          "t": "A machine takes the tool out of the hand",
+          "l": "What makes a machine is not its power source but that it holds and works the tools that a person used to hold.",
+          "b": "A full machine has a motor, a transmission and a working part. The industrial revolution began with the working part: the spinning jenny drove 12 to 18 spindles where a person could manage one or two. Once tools leave the hand, any power can drive them, and Watt's steam engine made that power universal, controllable and urban.",
+          "q": "From the moment that the tool proper is taken from man, and fitted into a mechanism, a machine takes the place of a mere implement.",
+          "p": 261
+         },
+         {
+          "t": "Machines had to be built by machines",
+          "l": "Modern industry stood on its own feet only when it used machines to make machines.",
+          "b": "Early machines depended on skilled craftsmen, which made them costly and scarce. Linked revolutions in spinning, weaving, cotton ginning, railways and steamships demanded huge, precise iron parts. Maudsley's slide rest replaced the guiding hand, and Nasmyth's steam hammer could crush granite or tap in a nail.",
+          "q": "Modern Industry had therefore itself to take in hand the machine, its characteristic instrument of production, and to construct machines by machines.",
+          "p": 266
+         },
+         {
+          "t": "Machines pass on value but work largely for free",
+          "l": "A machine adds only its wear to each product, so beyond that it works gratuitously, like a natural force.",
+          "b": "Machinery creates no new value. It transfers its own value bit by bit. Because it lasts long and serves huge output, each yard of cloth carries only a tiny share. A machine pays off as long as it costs less labour than it replaces, so its productivity is measured by the human labour-power it displaces.",
+          "q": "In modern industry man succeeded for the first time in making the product of his past labour work on a large scale gratuitously, like the forces of Nature.",
+          "p": 268,
+          "e": "Eli Whitney's cotton gin let one worker clean 100 lbs of cotton a day, where cleaning one pound had cost a day's labour."
+         },
+         {
+          "t": "The worker becomes an appendage of the machine",
+          "l": "In machine industry, the organization of work is built into the equipment, and workers fit themselves around it.",
+          "k": "join",
+          "b": "Taking the tool from the hand removes the worker's craft. Machines building machines frees industry from handcraft limits, and almost-free machine power makes displacing labour profitable.\n\nTogether they produce an objective system, a factory-wide \"mechanical monster\" in which working together is a technical necessity and the worker serves the machine. (The text supplied stops partway through this chapter.)",
+          "q": "in which the labourer becomes a mere appendage to an already existing material condition of production",
+          "p": 267
+         }
+        ]
+       },
+       {
+        "t": "Productivity gains become capital's power",
+        "l": "Every advance in how people work together, from co-operation to machines, raises surplus-value and puts more control in capital's hands.",
+        "k": "join",
+        "b": "Relative surplus-value gives the motive: cheapen the worker. Co-operation supplies collective power, manufacture divides and deskills, and machinery builds the division of labour into objects.\n\nAt each step, powers that belong to social labour appear as powers of capital, and the worker grows poorer in individual capacity while capital grows richer."
+       }
+      ]
+     },
+     {
+      "t": "Dead labour commands living labour",
+      "l": "Under capitalism, past labour stored up as capital rules over the people whose present labour keeps it alive and growing.",
+      "k": "join",
+      "b": "Each part feeds this conclusion:\n\n- The commodity shows labour hidden behind things.\n- The riddle of profit points to labour-power.\n- Surplus-value shows the unpaid hours.\n- The struggle over the working day shows capital pushing those hours to the limit.\n- Relative surplus-value shows it reshaping work itself.\n\nTogether they reveal a complete inversion. Value, which is past labour, becomes a live monster that employs and consumes living workers. The pieces below show how that inversion works and why it is not permanent.",
+      "q": "converts value, i.e., past, materialised, and dead labour into capital, into value big with value, a live monster that is fruitful and multiplies.",
+      "p": 136,
+      "c": [
+       {
+        "t": "The capitalist is capital personified",
+        "l": "The owner acts as capital's agent, its will and consciousness, more than as a free individual with his own aims.",
+        "b": "The endless growth of value becomes the capitalist's personal goal. Marx says this is why he blames the system rather than individuals: a decent mill-owner and a cruel one are both bound to the same drive.",
+        "q": "he functions as a capitalist, that is, as capital personified and endowed with consciousness and a will.",
+        "p": 107
+       },
+       {
+        "t": "Means of production employ the worker",
+        "l": "Factories and machines become claims on other people's labour, as if they owned the work that will be done in them.",
+        "b": "In the labour process a tanner works on skins. In the process of creating value, the furnaces and workshops consume the worker as the fuel of their own growth. Idle furnaces at night count as a \"loss,\" and so as a lawful claim on night work.",
+        "q": "It is now no longer the labourer that employs the means of production, but the means of production that employ the labourer.",
+        "p": 217,
+        "e": "A Paisley thread manufacturer protested that the Ten Hours Act would cut the sale value of his factory by a sixth, as if his spindles came with a right to two extra hours of other people's labour."
+       },
+       {
+        "t": "Competition enforces the rules on everyone",
+        "l": "Market competition turns capital's inner laws into outside pressures that no single owner can escape.",
+        "b": "Owners who would like to treat workers better cannot, or rivals will undersell them. Staffordshire pottery firms themselves asked Parliament for a law, because no voluntary agreement between them could hold. The innovator's advantage is likewise forced on every competitor.",
+        "q": "Free competition brings out the inherent laws of capitalist production, in the shape of external coercive laws having power over every individual capitalist.",
+        "p": 181
+       },
+       {
+        "t": "A passing historical system, not a law of nature",
+        "l": "Because this order arose from history and runs on social relations, it can be changed and will be.",
+        "k": "join",
+        "b": "Personified capital, means of production that employ people and coercive competition together make the system seem natural and unchangeable to those inside it. Marx's analysis shows the opposite: each feature depends on historical conditions, above all on workers separated from the means of production.\n\nHis dialectical method sees every social form as in motion and destined to pass. Even the ruling classes, he notes, sensed that a radical change in the relation between capital and labour was coming.",
+        "q": "the present society is no solid crystal, but an organism capable of change, and is constantly changing.",
+        "p": 8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Capital grows by turning labour against labourers",
+    "l": "Under capitalism every gain in productive power, from machines to piled-up wealth, comes back to workers as longer hours, insecurity and poverty, because what they make belongs to owners who use it to command them.",
+    "b": "Marx's claim is not that machines or wealth are bad in themselves. It is that when the means of production are owned as **capital**, meaning value whose whole purpose is to grow by absorbing unpaid work, each advance is used to squeeze more out of workers and to make more of them unnecessary.\n\nThe result is a single process with two faces: fortunes and productive power grow at one end of society, while overwork, unemployment and misery grow at the other. The same process, he argues, also builds the organised working class and the socialised production that will end it.",
+    "q": "Accumulation of wealth at one pole is, therefore, at the same time accumulation of misery, agony of toil slavery, ignorance, brutality, mental degradation, at the opposite pole",
+    "p": 449,
+    "e": "England in the 1860s doubled its exports and railway capital while government doctors found its farm workers fed worse than its convicts.",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Marx wrote Capital in London and published the first volume in 1867, building his case largely from British government reports on factories, children's work and public health.",
+      "b": "Most of the evidence comes from official Blue books: the reports of factory inspectors such as Leonard Horner and Alexander Redgrave, the Children's Employment Commission, and Dr John Simon's Public Health reports. Marx liked to let the state's own investigators condemn the system.\n\nThis map covers the second half of the volume: the later part of the machinery chapter, the parts on surplus value and wages, the accumulation of capital, and the story of how capitalism began. Engels edited later editions and added notes.",
+      "k": "context"
+     },
+     {
+      "t": "Machines in capital's hands work against workers",
+      "l": "Machinery could lighten and shorten work, but used as capital it drags in women and children, lengthens the day, speeds up the work and turns the worker into a part of the machine.",
+      "b": "Marx separates two things: what a machine can do, and what it does when owned by someone whose goal is profit. The second is what the factory reports show.",
+      "c": [
+       {
+        "t": "Machines come in only when they beat wages",
+        "l": "An owner buys a machine only if it costs less than the wages it saves, so where workers are paid very little, machines are not used at all.",
+        "b": "A machine always embodies less labour than it replaces, or it would not be worth building. But the owner does not pay for labour, only for the worker's means of living. So the test is the gap between the machine's price and the wages saved.\n\nWhere wages fall below what people need to live, it is cheaper to keep using people. This is why machines invented in one country were often used only in another.",
+        "q": "Hence nowhere do we find a more shameful squandering of human labour-power for the most despicable purposes than in England, the land of machinery.",
+        "p": 270,
+        "e": "English canal boats were still sometimes hauled by women instead of horses, because the women of the surplus population cost less to keep."
+       },
+       {
+        "t": "Machines pull whole families into the mill",
+        "l": "Because machines need little muscle, capital hires women and children, which cheapens the father's labour and puts the whole family to work.",
+        "c": [
+         {
+          "t": "One wage gets spread over four workers",
+          "l": "A man's wage used to cover his family; once wife and children must work too, four people now work to get roughly what one earned.",
+          "b": "The value of labour-power, meaning what it costs to keep a worker and family alive, was paid to the head of the household. Machinery spreads that value over every family member, so each person's labour becomes cheaper and the family as a whole hands over more unpaid work."
+         },
+         {
+          "t": "The father becomes a seller of his children",
+          "l": "The free contract between worker and employer turns into parents selling their children's labour, sometimes in open markets.",
+          "q": "Now he sells wife and child. He has become a slave-dealer.",
+          "p": 271,
+          "e": "In Bethnal Green children from nine years up were hired out to silk makers at a Monday and Tuesday market."
+         },
+         {
+          "t": "Babies die and schooling is a sham",
+          "l": "With mothers away at work, infant deaths soar, and the law's school clauses produce certificates signed by teachers who cannot write.",
+          "b": "Official inquiries in 1861 tied the highest infant death rates to mothers working away from home. The education clauses of the Factory Acts required children to sit in a room called a school; some teachers signed with a cross."
+         },
+         {
+          "t": "More bodies to exploit, exploited harder",
+          "l": "Machinery both widens the pool of people capital can use and raises how much is taken from each.",
+          "b": "The family wage, the sale of children and the wreck of home life combine: capital gains new human material, and the degree of exploitation goes up at the same time. The extra workers also break the resistance adult men had put up in the older workshops.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Machines push the working day longer",
+        "l": "The tool that saves labour time becomes, under capital, the strongest motive to work people longer than ever.",
+        "c": [
+         {
+          "t": "New machines lose value fast to better ones",
+          "l": "A machine can become worthless before it wears out because cheaper or better models appear, so owners want to run it day and night while it is new.",
+          "b": "Marx calls this **moral depreciation**: loss of value not from wear but from newer machines. The shorter the time it takes to recover a machine's value, the smaller this risk, and longer days shorten that time."
+         },
+         {
+          "t": "Every idle hour wastes costly capital",
+          "l": "A stopped factory leaves huge sums sitting useless, so owners see any worker leaving as a loss.",
+          "q": "When one of our people leaves the mill, he renders useless a capital that has cost £100,000.",
+          "p": 276,
+          "e": "A cotton magnate told economist Nassau Senior that a labourer putting down his spade idles eighteen pence, a mill hand leaving idles a fortune."
+         },
+         {
+          "t": "Fewer workers means longer hours for those left",
+          "l": "Surplus value comes only from living workers, so replacing workers with machines shrinks its source, and owners compensate by lengthening the day.",
+          "b": "The mass of surplus value depends on two factors: the rate taken from each worker and the number of workers. Machinery raises the first only by cutting the second. You cannot get as much from 2 workers as from 24. This hidden contradiction drives owners, without their knowing it, toward excessive hours."
+         },
+         {
+          "t": "The great labour saver devours all free time",
+          "l": "The machine that could have freed people instead puts every moment of the worker's and family's time at capital's disposal.",
+          "b": "Each sibling adds a motive: fast obsolescence, the cost of idle capital, and the shrinking source of surplus value. Together with a surplus population that must accept any terms, they sweep away every moral and natural limit on the working day. Marx contrasts this with Aristotle, who dreamed that self-moving tools would end slavery.",
+          "q": "the most powerful instrument for shortening labour-time, becomes the most unfailing means for placing every moment of the labourer’s time and that of his family, at the disposal of the capitalist",
+          "p": 277,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "When law caps hours, work gets denser",
+        "l": "Once Parliament limited the working day, capital turned to speeding up machines and squeezing more effort into each hour.",
+        "c": [
+         {
+          "t": "Shorter days raise output per hour",
+          "l": "Experiments showed that cutting hours from twelve to eleven left output the same, because rested people work steadier and faster.",
+          "e": "Robert Gardner cut hours in his Preston mills in 1844; a year later output and piece wages were unchanged."
+         },
+         {
+          "t": "Faster machines, more machines per worker",
+          "l": "Owners raised spindle speeds and gave each worker more looms to tend, so the same person did far more work.",
+          "e": "A mule spinner who walked 8 miles a day in 1815 was walking 20 by 1832; weavers went from two looms with helpers to three or four alone."
+         },
+         {
+          "t": "Speed-up wears bodies out again",
+          "l": "Inspectors admitted the new pace was itself damaging health, which would force yet another cut in hours.",
+          "b": "Factory inspectors linked the exhausting excitement of minding accelerated machines to rising deaths from lung disease. Marx notes that the eight-hour agitation had already begun in Lancashire by 1867."
+         },
+         {
+          "t": "Labour gets a measure of density",
+          "l": "Work is now measured not only by how long it lasts but by how hard it is packed, and capital fills every gap in the day.",
+          "b": "Shorter hours give workers the energy to work harder, and machinery becomes the means to make them. So an hour of the ten-hour day contains more labour than an hour of the old twelve-hour day.",
+          "q": "closer filling up of the pores of the working day",
+          "p": 278,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "In the factory the machine uses the worker",
+        "l": "In the old workshop people used tools; in the factory people follow the machine's motion and become its living attachment.",
+        "q": "In handicrafts and manufacture, the workman makes use of a tool, in the factory, the machine makes use of him.",
+        "p": 284,
+        "c": [
+         {
+          "t": "Skill moves from the worker into the machine",
+          "l": "Since the machine now holds the skill, most factory jobs become alike, and the only differences left between workers are age and sex.",
+          "b": "In earlier manufacture each worker had a trained specialty. Machinery wipes out that technical basis, leaving machine minders, child feeders, and a small group of engineers who repair things."
+         },
+         {
+          "t": "A lifetime tied to one machine",
+          "l": "Instead of freeing workers to move between tasks, capital keeps each one on the same machine from childhood, making them helpless outside the factory.",
+          "b": "Technically, anyone can switch machines at any time. Capital keeps the old lifelong specialism anyway, because a worker who knows nothing else is cheap to produce and fully dependent on the factory."
+         },
+         {
+          "t": "Barrack discipline and fines",
+          "l": "The factory runs like an army, with overseers as sergeants and a private code of rules enforced by fines on wages.",
+          "q": "The place of the slave-driver’s lash is taken by the overlooker’s book of penalties.",
+          "p": 285,
+          "e": "One mill owner fined weavers sixpence for being two minutes late, at a time when they earned ten to twelve shillings a week."
+         },
+         {
+          "t": "Dead labour rules living labour",
+          "l": "Past work frozen into machines, owned as capital, faces the worker as a master that drains him.",
+          "b": "Levelled skills, lifelong attachment and military discipline all express one inversion: the means of production employ the worker rather than the reverse. The knowledge of production is separated from the hands and becomes the power of the owner.",
+          "q": "the instrument of labour confronts the labourer, during the labour-process, in the shape of capital, of dead labour, that dominates, and pumps dry, living labour-power.",
+          "p": 285,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "The fault is in capitalist use, not the machine",
+        "l": "Every harm comes from machinery serving profit; the same machines could shorten and lighten work and enrich the producers.",
+        "b": "Pulling in families, lengthening the day, intensifying effort and factory despotism all follow from one fact: the machine is capital. Defenders of the system reply that these harms come from use, not machinery, and then treat any other use as impossible. Marx's point is the reverse: change the ownership and the machine's promise becomes real.",
+        "q": "since in itself it is a victory of man over the forces of Nature, but in the hands of capital, makes man the slave of those forces",
+        "p": 294,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Displaced workers pay for every advance",
+      "l": "Machines throw skilled workers out of their trades, break strikes and create a permanent stream of the unemployed, while economists promise it all balances out.",
+      "c": [
+       {
+        "t": "Workers first attacked the machines themselves",
+        "l": "From the ribbon-loom riots of the 1600s to the Luddites, workers smashed machines before learning that the enemy was how capital used them.",
+        "q": "It took both time and experience before the workpeople learnt to distinguish between machinery and its employment by capital",
+        "p": 287,
+        "e": "In 1758 a water-driven wool-shearing machine was burned by people it had thrown out of work."
+       },
+       {
+        "t": "Skill made useless makes the worker unsaleable",
+        "l": "When a machine takes over the task a worker was trained for, his only commodity, his labour-power, suddenly has no buyer.",
+        "q": "the workman becomes unsaleable, like paper money thrown out of currency by legal enactment.",
+        "p": 288,
+        "e": "English hand-loom weavers starved slowly over decades, and India's cotton weavers were ruined almost at once by English machine cloth."
+       },
+       {
+        "t": "Machines are weapons against strikes",
+        "l": "Owners openly invented and installed machines to defeat organised workers.",
+        "b": "Marx quotes Andrew Ure, the great defender of the factory, praising the self-acting mule for restoring order, and the engineer Nasmyth boasting that new tools let him halve his skilled workforce after a strike.",
+        "q": "when capital enlists science into her service, the refractory hand of labour will always be taught docility.",
+        "p": 291
+       },
+       {
+        "t": "The compensation theory is a trick of words",
+        "l": "Economists claimed machines free up capital to re-employ the fired workers; in fact the capital is locked into the machine.",
+        "c": [
+         {
+          "t": "Capital is locked up, not freed",
+          "l": "Money once paid as wages is now sunk in machinery, so the same capital employs fewer people, and the fired workers stop being buyers.",
+          "b": "In Marx's carpet-factory example, half the workers are fired and their wage money buys a machine. Nothing is set free for them. What is set free is their food, which they can no longer buy, so job losses spread to the trades that supplied them.",
+          "q": "Instead of being set free, a part of the capital is here locked up in such a way as to cease to be exchanged against labour-power",
+          "p": 292
+         },
+         {
+          "t": "Blaming the knife, not the hand",
+          "l": "Saying the harm comes from capitalist use, not machines, is used to dismiss critics as enemies of progress.",
+          "b": "Marx mocks the argument with a murderer, Bill Sikes, telling the jury the knife did it, and that banning knives would hurl society back into barbarism.",
+          "q": "But that is not my fault, it is the fault of the knife.",
+          "p": 294
+         },
+         {
+          "t": "Any new jobs come from new capital",
+          "l": "Displaced workers find work, if at all, only when fresh capital appears, and usually in worse trades, while many starve meanwhile.",
+          "b": "The locked-up capital and the defence of the machine together hide the real sequence: workers are thrown on the labour market and become extra supply for capital, which economists then call compensation.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Growth creates jobs in strange places",
+        "l": "Machine industry does expand mining, transport, raw materials and luxuries, but also slavery abroad and a vast class of servants at home.",
+        "b": "Cheap machine-spun cotton turned breeding slaves into the main business of the American border states. In England in 1861 the servant class outnumbered everyone in textile factories and mines combined.",
+        "e": "Five new industries, including railways and telegraphs, employed only about 94,000 people in England and Wales in 1861."
+       },
+       {
+        "t": "Booms and busts toss workers back and forth",
+        "l": "Factory industry expands in jumps and depends on world markets, so it swings between feverish production and crisis, hiring and firing in waves.",
+        "q": "The workpeople are thus continually both repelled and attracted, hustled from pillar to post",
+        "p": 300,
+        "e": "During the cotton famine of 1862 to 1863, owners experimented with cheap dirty cotton that cut wages by half and made workers sick."
+       },
+       {
+        "t": "Temporary misery becomes permanent",
+        "l": "Because machinery keeps invading new trades, the suffering it causes never ends; it just moves.",
+        "b": "Riots against machines, unsaleable skills, strike-breaking inventions, false compensation, odd new jobs and the trade cycle all add up to one result: a working population that is always, somewhere, being made unnecessary.",
+        "q": "since machinery is continually seizing upon new fields of production, its temporary effect is really permanent.",
+        "p": 288,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Wages hide the unpaid labour behind profit",
+      "l": "Profit comes from the part of the working day workers are not paid for, and the wage form makes this invisible by seeming to pay for all their labour.",
+      "c": [
+       {
+        "t": "Surplus value is unpaid labour",
+        "l": "Workers spend part of the day producing the value of their own wages and the rest producing value the owner keeps for nothing.",
+        "c": [
+         {
+          "t": "Productive means profitable for capital",
+          "l": "Under capitalism a worker counts as productive only if they make surplus value for an owner, whatever the useful result.",
+          "b": "A teacher in a private school is a productive worker if they enrich the school's owner. The label describes a social relation, not the usefulness of the work.",
+          "q": "To be a productive labourer is, therefore, not a piece of luck, but a misfortune.",
+          "p": 357
+         },
+         {
+          "t": "Longer days or cheaper workers",
+          "l": "Surplus can grow by lengthening the day (absolute surplus value) or by making the worker's needs cheaper to produce (relative surplus value).",
+          "b": "Absolute surplus value just needs the worker under the owner's control. Relative surplus value needs constant technical revolution, which is the specifically capitalist way of working. In practice the two methods feed each other."
+         },
+         {
+          "t": "Nature allows a surplus, force extracts it",
+          "l": "A fertile land makes surplus labour possible, but people work extra for others only because history and compulsion make them.",
+          "b": "Marx imagines an islander who gets a week's food from sago trees in twelve hours. Nature gives him leisure. Only capitalist relations would make him work six days to keep the product of one.",
+          "q": "Favourable natural conditions alone, give us only the possibility, never the reality, of surplus labour",
+          "p": 360
+         },
+         {
+          "t": "The true rate of exploitation is hidden",
+          "l": "The real rate compares unpaid with paid labour, not unpaid labour with the whole product, and it can far exceed 100 percent.",
+          "b": "Saying the owner gets half the product sounds like a 50 percent share. Compared with the paid half, it is 100 percent. An English farm worker who keeps a quarter of his product is exploited at 300 percent.",
+          "e": "If a 12-hour day splits into 6 paid and 6 unpaid hours, the rate is 6 over 6, or 100 percent."
+         },
+         {
+          "t": "Capital is command over unpaid labour",
+          "l": "All profit, interest and rent are pieces of the same unpaid work, so capital is not just command over labour but over unpaid labour.",
+          "b": "The narrow meaning of productive work, the two methods of raising surplus, the role of force and the true rate all point here: capital grows by disposing of other people's unpaid labour.",
+          "q": "It is essentially the command over unpaid labour.",
+          "p": 374,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Hours, intensity and productivity set the split",
+        "l": "How a day's value divides between wages and profit depends on how long, how hard and how productively people work.",
+        "c": [
+         {
+          "t": "Cheaper goods widen the gap",
+          "l": "When productivity cheapens what workers consume, their wage can buy more while their share still shrinks and profit grows.",
+          "b": "A fixed working day creates a fixed value. If workers' necessities get cheaper, the wage part falls and the profit part rises by the same amount. Real wages may even rise, yet the gulf between worker and owner keeps widening."
+         },
+         {
+          "t": "Longer and harder days add value",
+          "l": "A longer or more intense day creates more value, so wages and profit can rise together while the worker is used up faster than the pay makes good.",
+          "b": "Beyond a point, wear and tear grows much faster than hours, and no wage can compensate. Marx notes that English profits rose in 1799 to 1815 through longer hours, not falling, as Ricardo assumed."
+         },
+         {
+          "t": "Leisure for some is made from others' lives",
+          "l": "Productivity could shorten everyone's work if labour were shared, but capitalism converts the masses' whole lives into working time so a class can have free time.",
+          "b": "Both siblings show capital using every gain to enlarge the unpaid share. If everyone able worked, the working day could shrink toward what is needed; capitalism forbids that.",
+          "q": "In capitalist society spare time is acquired for one class by converting the whole life-time of the masses into labour time.",
+          "p": 371,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Labour itself has no price",
+        "l": "What the worker sells is labour-power, the capacity to work; labour is what creates value, so talk of the value of labour is nonsense.",
+        "b": "If a 12-hour day were paid its full value there would be no profit and no capitalism. The worker actually sells their ability to work for a period, whose value is the cost of keeping them alive. The difference between that and what their work creates is the profit.",
+        "q": "Labour is the substance, and the immanent measure of value, but has itself no value.",
+        "p": 377
+       },
+       {
+        "t": "The wage makes all labour look paid",
+        "l": "A day's wage seems to pay for the whole day, so the unpaid hours vanish from sight, the reverse of slavery where even paid work looks unpaid.",
+        "q": "There the property-relation conceals the labour of the slave for himself; here the money-relation conceals the unrequited labour of the wage labourer.",
+        "p": 379,
+        "e": "A medieval serf could see exactly which three days a week he worked for his lord."
+       },
+       {
+        "t": "Wage forms deepen exploitation",
+        "l": "Paying by the hour or by the piece gives owners new ways to cut the price of labour.",
+        "c": [
+         {
+          "t": "Paying by the hour cheapens each hour",
+          "l": "Hourly pay lets owners stretch the day, offer low basic rates that force overtime, or hire people only for odd hours.",
+          "q": "It is a fact generally known that, the longer the working days, in any branch of industry, the lower are the wages.",
+          "p": 384,
+          "e": "Underselling London bakers got 18 hours of work for 12 hours of pay and beat full-price bakers on bread prices."
+         },
+         {
+          "t": "Piece rates turn workers into drivers",
+          "l": "Paying per item makes workers push themselves and lets middlemen and head workers exploit those under them.",
+          "b": "Piece wages measure intensity automatically, make supervision unnecessary, and support the sweating system, where each layer of subcontractor takes a cut. When productivity rises, the rate per piece is cut.",
+          "q": "The exploitation of the labourer by capital is here effected through the exploitation of the labourer by the labourer.",
+          "p": 389
+         },
+         {
+          "t": "Wage forms set workers against each other",
+          "l": "Both forms turn individual differences and competition among workers into pressure on the whole class, and the same logic makes higher-paid English labour cheaper per product than poorly paid foreign labour.",
+          "b": "Longer hours lower the hourly price; piece rates raise intensity and spur rivalry; together they push the average down while some individuals earn more. Across countries, high nominal wages can mean labour is cheaper for the owner.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "The wage is the mask of exploitation",
+        "l": "Because wages seem to pay for work done, they underpin every legal idea, economic theory and feeling of freedom that hides the real relation.",
+        "b": "Surplus is unpaid labour, its size depends on hours and productivity, labour has no value, and the wage form makes everything look paid. Combined, they explain why exploitation in capitalism does not look like exploitation.",
+        "q": "This phenomenal form, which makes the actual relation invisible, and, indeed, shows the direct opposite of that relation, forms the basis of all the juridical notions of both labourer and capitalist",
+        "p": 379,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Repetition turns profit into capital and workers into its property",
+      "l": "Seen as an ongoing cycle, production keeps remaking owners and wage workers, and turns unpaid labour into ever more capital.",
+      "c": [
+       {
+        "t": "Workers are paid from their own product",
+        "l": "Wages are not an advance from the owner; they come out of what workers produced last week, given back as money.",
+        "b": "The capitalist class gives workers money that is really a claim on part of the goods those workers made. The money form hides the fact that workers keep producing the fund that pays them.",
+        "q": "It is his labour of last week, or of last year, that pays for his labour-power this week",
+        "p": 399
+       },
+       {
+        "t": "Every capital becomes accumulated unpaid labour",
+        "l": "If an owner spends his profits each year, after enough years everything he owns equals profit he took, not money he originally had.",
+        "e": "A capital of £1,000 earning £200 a year that is all spent has, after five years, been replaced entirely by unpaid labour in value terms."
+       },
+       {
+        "t": "Workers' lives reproduce capital's workforce",
+        "l": "Even when workers eat and raise children for themselves, they are maintaining and breeding the labour-power capital needs.",
+        "b": "During the cotton famine a manufacturers' spokesman, Edmund Potter, opposed helping workers emigrate, calling them machinery the masters must keep in order. Parliament agreed and kept them in the cotton districts.",
+        "q": "The Roman slave was held by fetters: the wage labourer is bound to his owner by invisible threads.",
+        "p": 403
+       },
+       {
+        "t": "Fair exchange turns into its opposite",
+        "l": "Each wage deal can be an exchange of equals, yet the repeated process means owners appropriate others' labour without paying for it.",
+        "b": "Property first looked like the right to what you yourself made. Followed over time, it becomes the owner's right to others' unpaid work and the worker's inability to own his product, without any law of exchange being broken.",
+        "q": "property from labour has become the necessary consequence of a law that apparently originated in their identity.",
+        "p": 411
+       },
+       {
+        "t": "Accumulation is the owner's duty",
+        "l": "The capitalist must reinvest profit to survive competition, and economists dress this up as the virtue of abstinence.",
+        "c": [
+         {
+          "t": "The owner is capital with a will",
+          "l": "As a capitalist, a person is driven not by enjoyment but by making value grow, because competition forces him to keep expanding.",
+          "b": "This blind drive forces the development of productive powers that could later support a society built on the free development of everyone.",
+          "q": "Only as personified capital is the capitalist respectable.",
+          "p": 415
+         },
+         {
+          "t": "Abstinence is a flattering name",
+          "l": "The economist Senior renamed capital abstinence, as if owners earn profit by not eating their machines.",
+          "b": "Marx points out that any act can be called abstinence from its opposite, and that the people actually abstaining are the workers. As wealth grows, owners spend lavishly and accumulate at once."
+         },
+         {
+          "t": "Accumulate for accumulation's sake",
+          "l": "Classical economics honestly stated capital's mission: save and reinvest as much surplus as possible, production for production's sake.",
+          "b": "The driven owner and the abstinence story join in a single formula that treats the worker as a machine for making surplus and the capitalist as a machine for turning it into capital.",
+          "q": "Accumulate, accumulate! That is Moses and the prophets!",
+          "p": 416,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Capital is elastic, not a fixed fund",
+        "l": "The same capital can grow faster by working people harder, using free gifts of nature and science, and cutting wages below what people need.",
+        "b": "Economists pictured a fixed wage fund set by nature, to argue workers could not get more. In fact capital stretches: longer shifts use the same machines, new science reuses waste, and cut wages turn workers' food into capital."
+       },
+       {
+        "t": "The more capital has, the more it can take",
+        "l": "Owning past unpaid labour becomes the only condition for taking more living unpaid labour, on an ever larger scale.",
+        "b": "Wages paid from workers' own output, capital consumed and replaced by surplus, workers bred for capital, exchange turned inside out, the drive to reinvest and elastic capital all produce a spiral rather than a circle.",
+        "q": "The more the capitalist has accumulated, the more is he able to accumulate.",
+        "p": 410,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Accumulation creates its own unemployed",
+      "l": "As capital grows it needs relatively fewer workers, so it constantly produces a reserve army of jobless people that holds down the wages of everyone else.",
+      "c": [
+       {
+        "t": "Rising wages stay on a golden chain",
+        "l": "When accumulation booms, wages can rise, but only enough to loosen the chain, never enough to threaten profit.",
+        "b": "If higher wages cut profits too far, investment slows, demand for labour falls, and wages drop again. The system removes the obstacles it creates.",
+        "q": "the length and weight of the golden chain the wage worker has already forged for himself, allow of a relaxation of the tension of it",
+        "p": 434
+       },
+       {
+        "t": "Capital sets wages, not population",
+        "l": "Wages move because accumulation speeds up or slows down, not because workers have too many or too few children.",
+        "q": "the rate of accumulation is the independent, not the dependent, variable; the rate of wages, the dependent, not the independent, variable.",
+        "p": 435,
+        "e": "When English farm wages rose slightly in the 1850s, farmers did not wait for population to grow; they bought machines and the surplus returned."
+       },
+       {
+        "t": "Machines grow faster than payrolls",
+        "l": "As productivity rises, more of each pound goes into machines and materials and less into wages, so demand for labour falls relative to capital.",
+        "b": "Marx calls the ratio of means of production to wages the **organic composition of capital**. If it shifts from half and half to four to one, a capital must triple just to raise employment by a fifth."
+       },
+       {
+        "t": "Big capitals swallow small ones",
+        "l": "Competition and credit merge many small fortunes into a few huge ones, which can then afford labour-saving technology on a vast scale.",
+        "b": "**Concentration** is growth through accumulation; **centralisation** is redistribution of existing capital, one owner absorbing others, which can happen overnight through joint-stock companies.",
+        "q": "The world would still be without railways if it had had to wait until accumulation had got a few individual capitals far enough to be adequate for the construction of a railway.",
+        "p": 440
+       },
+       {
+        "t": "The reserve army of labour",
+        "l": "Accumulation keeps setting workers free, creating a pool of unemployed and half-employed people always ready for capital's sudden expansions.",
+        "q": "It forms a disposable industrial reserve army, that belongs to capital quite as absolutely as if the latter had bred it at its own cost.",
+        "p": 442,
+        "c": [
+         {
+          "t": "Overwork of some idles others",
+          "l": "Making employed workers do more labour pushes others into unemployment, and the jobless in turn force the employed to accept overwork.",
+          "q": "The overwork of the employed part of the working class swells the ranks of the reserve",
+          "p": 444
+         },
+         {
+          "t": "Floating, latent and stagnant layers",
+          "l": "The reserve exists as workers moving in and out of factories, country people waiting to leave the land, and the irregularly employed in sweated home trades.",
+          "b": "The stagnant layer has the longest hours and lowest pay and, Marx notes, the largest families, a law that recalls weak animals hunted constantly."
+         },
+         {
+          "t": "Pauperism at the bottom",
+          "l": "Below them are paupers: the able-bodied in slumps, orphans, and those broken by age, injury or the division of labour.",
+          "q": "Pauperism is the hospital of the active labour-army and the dead weight of the industrial reserve army.",
+          "p": 448
+         },
+         {
+          "t": "Supply and demand are rigged",
+          "l": "Capital acts on both sides of the labour market at once, raising demand for labour while also creating the supply, so workers can never bargain from strength.",
+          "b": "Overwork, the layers of reserve and pauperism mean the law of supply and demand works only within limits that suit capital. When workers unite employed and unemployed in unions, economists cry that the sacred law is violated; in colonies where no reserve exists, capital calls in the state.",
+          "q": "Capital works on both sides at the same time.",
+          "p": 446,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "England 1846 to 1866 proves the law",
+        "l": "In England's richest decades, official reports showed booming profits beside hunger, slums, ruined farm workers and a depopulated Ireland.",
+        "c": [
+         {
+          "t": "Wealth booms while workers go hungry",
+          "l": "Profits and exports soared, yet doctors found many working families eating below the level needed to avoid starvation diseases.",
+          "b": "Dr Edward Smith set a minimum diet and found needlewomen, silk weavers and glovers below it. In the 1866 crisis thousands of skilled London shipbuilders ended up breaking stones in the workhouse yard."
+         },
+         {
+          "t": "Improvements push the poor into slums",
+          "l": "Town improvements and railways demolish poor quarters, crowding workers into ever worse and dearer rooms.",
+          "q": "It is not too much to say that life in parts of London and Newcastle is infernal.",
+          "p": 457
+         },
+         {
+          "t": "Farm workers below convicts",
+          "l": "As English farming boomed, farm labourers ate worse than prisoners, lost their cottages and were driven into children's work gangs.",
+          "b": "Landlords demolished cottages to escape poor rates, so labourers walked miles from overcrowded open villages. In the eastern counties, gang masters led women and children from farm to farm.",
+          "e": "A 1863 inquiry found convicts at Portland better fed than agricultural labourers."
+         },
+         {
+          "t": "Ireland emptied and still poor",
+          "l": "Ireland lost over a fifth of its people through famine and emigration, yet wages stayed low and rents rose.",
+          "b": "Here was the experiment orthodox economics wanted: cut the population and misery should ease. Instead farms were merged into pasture, a relative surplus kept being produced, and landlords called for still more emigration.",
+          "q": "The Irish famine of 1846 killed more than 1,000,000 people, but it killed poor devils only.",
+          "p": 483
+         },
+         {
+          "t": "Misery follows wealth, not numbers",
+          "l": "In every case, deprivation grows where and when capital grows, and shrinking population does not cure it.",
+          "b": "Hungry town workers, packed slums, degraded farm labour and emptied Ireland all show suffering tied to how capital accumulates, not to how many people there are.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "The absolute general law of accumulation",
+        "l": "The more productive labour becomes, the more insecure workers become, because the reserve army grows along with wealth.",
+        "b": "Wages tied to accumulation, a falling share for labour, centralisation and the reserve army all mean that in this society the means of production employ the worker. So rising productivity shows up as rising pressure on jobs and a growing mass of poverty.",
+        "q": "the higher the productiveness of labour, the greater is the pressure of the labourers on the means of employment, the more precarious, therefore, becomes their condition of existence",
+        "p": 449,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Capital was born by force, not thrift",
+      "l": "Capitalism began not with frugal savers but with the violent separation of peasants from their land and tools, backed by brutal laws, plunder and slavery.",
+      "b": "Marx calls this **primitive accumulation**: the historical process that first created owners of money and means of production on one side, and people with nothing to sell but their labour-power on the other.",
+      "c": [
+       {
+        "t": "The thrifty elite is a fairy tale",
+        "l": "Economists tell how diligent savers grew rich and lazy people ended with nothing, a story like original sin that history contradicts.",
+        "q": "In actual history it is notorious that conquest, enslavement, robbery, murder, briefly force, play the great part.",
+        "p": 504
+       },
+       {
+        "t": "Peasants were driven from the land",
+        "l": "Over three centuries English peasants, mostly free smallholders in the 1400s, were pushed off the soil and their common land taken.",
+        "c": [
+         {
+          "t": "Sheep replaced people",
+          "l": "When wool prices rose, lords broke up their retainers and turned fields into sheep pasture, emptying villages.",
+          "b": "Thomas More wrote that English sheep had become so wild they swallowed men. Laws against enclosure failed for 150 years.",
+          "e": "An Act of 1533 complained that some owners held 24,000 sheep."
+         },
+         {
+          "t": "Church and crown lands were stolen",
+          "l": "The Reformation handed church estates to favourites and speculators, and after 1688 state lands were given away or seized.",
+          "b": "These stolen lands, Marx says, form the base of the princely estates of the English aristocracy. Elizabeth's government had to recognise pauperism officially with a poor rate."
+         },
+         {
+          "t": "Enclosure became law",
+          "l": "In the 1700s Parliament passed acts letting landlords grant themselves the people's common land.",
+          "q": "the law itself becomes now the instrument of the theft of the people’s land",
+          "p": 510,
+          "e": "Between 1801 and 1831, 3,511,770 acres of common land went to landlords without a farthing of compensation to labourers."
+         },
+         {
+          "t": "Highland clearances",
+          "l": "Scottish clan chiefs turned clan land into private property and evicted whole populations for sheep and later deer.",
+          "q": "In the year 1835 the 15,000 Gaels were already replaced by 131,000 sheep.",
+          "p": 512,
+          "e": "The Duchess of Sutherland had villages burned between 1814 and 1820; one old woman died in her hut."
+         },
+         {
+          "t": "Land turned to capital, people to outlaws",
+          "l": "These theft methods together made the soil into capital and created a free but propertyless class for the towns.",
+          "b": "Sheep walks, stolen church and crown land, legal enclosure and clearances were the idyllic methods that conquered the field for capitalist farming.",
+          "q": "They conquered the field for capitalistic agriculture, made the soil part and parcel of capital, and created for the town industries the necessary supply of a “free” and outlawed proletariat.",
+          "p": 513,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Bloody laws forced vagabonds into work",
+        "l": "People thrown off the land could not be absorbed at once, so they were punished as willing criminals until they accepted wage discipline.",
+        "q": "Thus were the agricultural people, first forcibly expropriated from the soil, driven from their homes, turned into vagabonds, and then whipped, branded, tortured by laws grotesquely terrible, into the discipline necessary for the wage system.",
+        "p": 520,
+        "c": [
+         {
+          "t": "Whipping, branding, slavery for idlers",
+          "l": "Tudor laws whipped beggars, cut their ears, enslaved those who refused work and executed repeat offenders.",
+          "e": "A 1547 statute let anyone denouncing an idler keep him as a slave, branded with the letter S if he ran away."
+         },
+         {
+          "t": "Maximum wages and banned unions",
+          "l": "From 1349 the state fixed maximum wages and outlawed workers' combinations, keeping pay low for five centuries.",
+          "q": "indeed a maximum of wages is dictated by the State, but on no account a minimum",
+          "p": 521,
+          "e": "France's revolutionary government banned workers' associations in 1791 as an attack on liberty."
+         },
+         {
+          "t": "Later, economic pressure is enough",
+          "l": "Once capitalism is established, open force becomes the exception because the need to earn a living compels people quietly.",
+          "b": "Brutal vagrancy laws and wage laws were needed in the birth phase to create workers who treat the system as natural. After that, the reserve army and dependence on wages do the job.",
+          "q": "The dull compulsion of economic relations completes the subjection of the labourer to the capitalist.",
+          "p": 520,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Farmers rose and the home market was made",
+        "l": "Capitalist farmers grew rich as prices rose under long fixed rents, and destroying peasant home industry turned their needs into a market for manufacturers.",
+        "b": "Peasant families once spun and wove their own cloth. Once separated from the land, they had to buy food and yarn, so the same flax became raw material and the same food became wages for capital.",
+        "q": "And only the destruction of rural domestic industry can give the internal market of a country that extension and consistence which the capitalist mode of production requires.",
+        "p": 528
+       },
+       {
+        "t": "Plunder, debt and slavery built industry",
+        "l": "Industrial capital was hothoused by colonial looting, national debt, heavy taxes, tariffs and the slave trade.",
+        "q": "Force is the midwife of every old society pregnant with a new one. It is itself an economic power.",
+        "p": 531,
+        "c": [
+         {
+          "t": "Colonial looting",
+          "l": "Dutch and English colonisers stole people, manufactured famines and paid bounties for Native American scalps.",
+          "q": "is one of the most extraordinary relations of treachery, bribery, massacre, and meanness",
+          "p": 531,
+          "e": "Officers of the East India Company bought up all the rice in 1769 to 1770 and sold it back at fabulous prices."
+         },
+         {
+          "t": "National debt and the banks",
+          "l": "Government borrowing turned idle money into capital, created stock markets and bankers, and required taxes that ruined small producers.",
+          "q": "Public credit becomes the credo of capital.",
+          "p": 532
+         },
+         {
+          "t": "Stolen children and enslaved Africans",
+          "l": "Early factories were staffed with workhouse children worked to death, and cotton fed on slavery in America.",
+          "q": "the veiled slavery of the wage workers in Europe needed, for its pedestal, slavery pure and simple in the new world.",
+          "p": 535,
+          "e": "Liverpool's slave ships grew from 15 in 1730 to 132 in 1792."
+         },
+         {
+          "t": "Capital is born covered in blood",
+          "l": "The founding wealth of industrial capitalism came from violence, not saving.",
+          "b": "Colonial plunder, public debt with its taxes, and child and slave labour together forced the transition from feudal to capitalist production.",
+          "q": "capital comes dripping from head to foot, from every pore, with blood and dirt.",
+          "p": 535,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Colonies reveal the secret",
+        "l": "Where free land let settlers work for themselves, capitalists could not find workers, which shows capital needs people with no other option.",
+        "b": "The economist Wakefield discovered that capital is not a thing but a social relation. His plan of systematic colonisation priced land high so immigrants would have to work for wages before they could farm for themselves.",
+        "q": "Mr. Peel was left without a servant to make his bed or fetch him water from the river.",
+        "p": 540,
+        "e": "Mr Peel brought £50,000 of goods and 300 workers to Swan River in Australia; the workers left to take land of their own."
+       },
+       {
+        "t": "Capital requires the worker to own nothing",
+        "l": "The hidden foundation of capitalist property is the destruction of property earned by one's own work.",
+        "b": "The myth of thrift, the loss of the land, the bloody laws, the made market, colonial plunder and the colonial experiment all show the same condition: capital exists only where producers have been separated from their means of production.",
+        "q": "the capitalist mode of production and accumulation, and therefore capitalist private property, have for their fundamental condition the annihilation of self-earned private property",
+        "p": 544,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Capitalism breeds the forces that will end it",
+      "l": "By socialising production, forcing regulation and organising workers, capitalism prepares the expropriation of the few owners by the many.",
+      "b": "Machinery used against workers, displacement, the wage form that hides unpaid labour, accumulation, the reserve army and violent origins add up to a system that concentrates production in few hands while making it ever more collective. That contradiction is what Marx expects to break it.",
+      "k": "join",
+      "c": [
+       {
+        "t": "Factory law is forced on capital and spreads",
+        "l": "Society, threatened at its roots, imposed Factory Acts, which spread from trade to trade and changed industry in the process.",
+        "c": [
+         {
+          "t": "Claimed impossibilities vanish under law",
+          "l": "Owners swore each limit on hours was technically impossible, yet once a law passed they invented ways to comply and often produced more.",
+          "q": "No poison kills vermin with more certainty than the Factory Act removes such everlasting barriers.",
+          "p": 312,
+          "e": "The 1864 Act on match making brought in a dipping machine that kept poisonous phosphorus fumes away from boys' faces."
+         },
+         {
+          "t": "Regulation speeds up concentration",
+          "l": "Because compliance needs more machines and buildings, the Acts drive out small masters and home workers and favour big capital.",
+          "q": "they hasten on the decline of the small masters, and the concentration of capital",
+          "p": 313
+         },
+         {
+          "t": "Health rules hit a wall",
+          "l": "Doctors agreed each worker needed 500 cubic feet of air, but enforcing it would have ruined thousands of small employers, so the law stopped short.",
+          "q": "Factory legislation is therefore brought to a deadlock before these 500 cubic feet of breathing space.",
+          "p": 315
+         },
+         {
+          "t": "Regulation ripens the contradictions",
+          "l": "By generalising factory conditions, the Acts build the materials of a new society and the forces to break the old one.",
+          "b": "Forced technical progress, concentration of capital and the limits of reform show that regulation destroys the old hiding places of capital and makes its rule open, so opposition to it also becomes general.",
+          "q": "it matures the contradictions and antagonisms of the capitalist form of production, and thereby provides, along with the elements for the formation of a new society, the forces for exploding the old one.",
+          "p": 328,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Modern industry needs all-round people",
+        "l": "Constant technical change makes lifelong single-task work absurd, and points to workers educated to do many kinds of work.",
+        "c": [
+         {
+          "t": "Half work, half school works",
+          "l": "Factory children at school half the day learned as much as full-time pupils, hinting at education that joins study, work and exercise.",
+          "b": "Inspectors found each activity rested the child for the other. Marx, following Robert Owen, sees here the germ of future education for every child.",
+          "q": "not only as one of the methods of adding to the efficiency of production, but as the only method of producing fully developed human beings",
+          "p": 316
+         },
+         {
+          "t": "Industry is revolutionary by nature",
+          "l": "Science broke open the secret crafts and treats no method as final, so jobs and skills keep changing.",
+          "b": "Old trades were called mysteries and stayed fixed for generations. Modern technology breaks every process into basic motions and keeps redesigning them.",
+          "q": "The technical basis of that industry is therefore revolutionary, while all earlier modes of production were essentially conservative.",
+          "p": 317
+         },
+         {
+          "t": "The fragment of a man must give way",
+          "l": "Society must replace the narrow detail worker with the fully developed individual or suffer the catastrophes of constant change.",
+          "b": "Schooling joined with work and ceaseless technical revolution together make variety of work a law of production; capitalism keeps the old division of labour and so turns progress into disaster.",
+          "q": "by the fully developed individual, fit for a variety of labours, ready to face any change of production",
+          "p": 318,
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Ruin now prepares a higher union later",
+        "l": "Capitalism tears apart the old family and the link between town and country, but lays the basis for better forms of both.",
+        "b": "Work for women and children outside the home dissolves the old family yet creates the basis for more equal relations between the sexes. Separating town from farm breaks the return of nutrients to the soil, exhausting both land and worker, while demanding that the cycle be restored rationally.",
+        "q": "Capitalist production, therefore, develops technology, and the combining together of various processes into a social whole, only by sapping the original sources of all wealth",
+        "p": 329
+       },
+       {
+        "t": "Few magnates, a growing organised class",
+        "l": "As capitalists destroy each other and production becomes collective and global, the number of magnates shrinks and the working class grows, united by the factory itself.",
+        "b": "Centralisation means the next expropriation is of capitalists by capitalists. With it grow cooperation, science in production and world markets, and also misery and revolt among workers disciplined and organised by capitalist production itself.",
+        "q": "One capitalist always kills many.",
+        "p": 539
+       },
+       {
+        "t": "The expropriators are expropriated",
+        "l": "Socialised production finally bursts its capitalist shell, and the few owners lose their property to the mass of producers.",
+        "b": "Forced regulation, the need for versatile workers, the promise of higher social forms and the shrinking circle of owners against an organised majority all converge on this outcome.",
+        "q": "The knell of capitalist private property sounds. The expropriators are expropriated.",
+        "p": 539,
+        "k": "join",
+        "c": [
+         {
+          "t": "First negation: small owners stripped",
+          "l": "Capitalist property arose by destroying the private property of peasants and artisans who owned their own tools.",
+          "b": "Small property allowed independence but also kept production scattered and mediocre. Its destruction, by the violent methods of primitive accumulation, was the first negation."
+         },
+         {
+          "t": "Second negation: common ownership",
+          "l": "The ending of capitalist property does not bring back small private plots but gives individuals property based on cooperation and shared ownership of land and means of production.",
+          "q": "It is the negation of negation.",
+          "p": 539
+         },
+         {
+          "t": "The second change will be quicker",
+          "l": "Turning already socialised capitalist production into social property is far easier than the long, violent dispossession that created capitalism.",
+          "b": "The first negation took centuries of force because it made the many lose to the few. The second takes property already run collectively and hands it to the many who run it.",
+          "q": "In the former case, we had the expropriation of the mass of the people by a few usurpers; in the latter, we have the expropriation of a few usurpers by the mass of the people.",
+          "p": 539,
+          "k": "join"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Production and accumulation are one circuit",
+    "l": "The first half shows where surplus value comes from inside the working day; the second shows that surplus, once reinvested, reshapes the workplace, the labour market and the history that produced them, so making profit and piling it up are two phases of the same circuit.",
+    "k": "join"
+   }
+  ]
+ }
+}

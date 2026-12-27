@@ -1,0 +1,300 @@
+{
+ "slug": "ellis-on-the-musical-scales-of-various-nations",
+ "title": "On the Musical Scales of Various Nations",
+ "author": "Alexander J. Ellis",
+ "year": "1885",
+ "kind": "paper",
+ "themes": [
+  "Humans and cultures",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Journal of the Society of Arts, vol. 33 (27 March 1885), pp. 485 to 527. Page numbers are the printed journal pages."
+ },
+ "tree": {
+  "t": "The musical scale is many, man-made and capricious",
+  "l": "Ellis measured the scales actually played from Greece to Japan and found no single natural scale: each culture built its own, and Europe's is just one choice among many.",
+  "b": "Europeans of 1885 tended to assume their twelve-note piano scale was the natural one, and that other peoples' music was a cruder attempt at it.\n\nEllis tested that assumption the hard way. He invented a unit for measuring any interval, then measured real instruments and real musicians from Arabia, India, Java, China, Japan and elsewhere.\n\nHis result: scales differ in their number of notes, in the size of their steps, and in which intervals they treat as basic. None of this follows from the physics of sound. It follows from history, habit and taste.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A paper read in London in 1885 by the phonetician and acoustician Alexander Ellis, built on many hours of listening tests with the piano expert Alfred Hipkins.",
+    "b": "Ellis was the English translator of Helmholtz's great book on the science of tone, and had already written a history of musical pitch for the same Society.\n\nLondon in the 1880s was full of visiting musicians: a Javanese gamelan at the Royal Aquarium in 1882, Chinese court musicians at the Health Exhibition of 1884, Japanese players at the Japanese Village in Knightsbridge in 1885. Ellis and Hipkins measured them with tuning forks, and measured museum instruments at South Kensington.\n\nAt the meeting itself Ellis mostly *played* the scales on specially tuned concertinas and a two-string instrument, because he thought the audience should hear them, not just be told about them. Hipkins supplied the ear, Ellis the calculations.",
+    "q": "All is a big word",
+    "p": 485,
+    "k": "context"
+   },
+   {
+    "t": "Cents: a ruler that fits any scale",
+    "l": "Ellis split the equal semitone into 100 tiny steps called cents, so any interval from any culture can be written as a plain number.",
+    "c": [
+     {
+      "t": "A scale is a set of ratios",
+      "l": "A note's pitch is how many times per second the air vibrates, but what defines a scale is the ratio between its notes, not their absolute pitch.",
+      "b": "Pitch is the number of back-and-forth vibrations per second. Raise every note by the same proportion and the tune is still the same tune.\n\nSo the thing to find for each culture is the *relative pitch*: the ratio between each pair of notes. Know those, and you can tune the whole scale from any starting note.",
+      "e": "You can sing Happy Birthday starting low or high; the tune survives because the ratios between its notes stay the same."
+     },
+     {
+      "t": "Ratios mean nothing to musicians",
+      "l": "Fractions like 4:5 or 8:9 carry no musical feeling, so Ellis tied his unit to the piano keyboard that everyone knew.",
+      "b": "On a piano the octave is cut into twelve equal semitones. Ellis imagined a giant piano with 99 extra keys squeezed between each pair, giving 100 equal steps per semitone and 1,200 per octave.\n\nNow an interval reads like a piano distance plus a little extra. A footnote shows how to get cents from a ratio by simple arithmetic or by logarithms.",
+      "e": "A pure major third (ratio 4:5) is 386 cents, while the piano's major third is 400: the piano's version is 14 cents wide."
+     },
+     {
+      "t": "The ear sets the fineness",
+      "l": "No one can hear a 1 cent step, good ears catch about 5, and singers and tuners should spot 10 to 20, so cents are fine enough for anything the ear does.",
+      "b": "Played one after another, 2 cents is barely noticeable even in ideal conditions. Played together, 2 cents changes how a chord sounds, and 5 cents already sounds out of tune.\n\nA piano tuner works all day with errors of 2 to 22 cents, which he corrects by sounding notes together and listening."
+     },
+     {
+      "t": "A neutral yardstick for comparing nations",
+      "l": "With cents, a Javanese gamelan, an Arab lute and a piano can be laid side by side without forcing any of them into European note names.",
+      "b": "The ratio fixes the facts, the piano link makes them imaginable, and the ear's limits say how precise the numbers need to be.\n\nBefore this, travellers wrote foreign music in European notation, which silently bent every interval to the nearest piano key. Cents let Ellis report what was actually there, including intervals no piano has.",
+      "e": "Pure major third 386, piano major third 400, and the Arab lutist Zalzal's third 355: three different numbers that European notation would all call one note.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Hear the instruments, distrust the treatises",
+    "l": "Scales must be measured from instruments as real musicians tune and play them, because written theory and actual practice rarely match.",
+    "c": [
+     {
+      "t": "Practice came first, theory tidied it",
+      "l": "People sang Fourths long before anyone found the string ratio, and the old string-length rules were only a lucky guess because pressing a string raises its pitch.",
+      "b": "Theory says three quarters of a string sounds a Fourth above the whole string. That is exactly true only for an ideal mathematical string. On a real instrument, pushing a string onto a fret stretches it and sharpens the note. On the Indian vina, with its very high frets, this can add a semitone.\n\nMusicians have only one real standard: their own ear. Indian theory refuses arithmetic altogether and leaves everything to the ear."
+     },
+     {
+      "t": "Even London's best tuners miss",
+      "l": "Pianos tuned by Broadwood's experts strayed several cents from equal temperament, so no one's tuning should be read as exact theory.",
+      "b": "Before testing distant cultures, Ellis checked English tuners. Several grand pianos, a cottage piano, an organ and harmoniums were measured. Only a harmonium tuned by careful counting of beats came close to perfect.\n\nHipkins said it takes a quick man three years to learn to tune a piano properly. If trained English tuners drift, so will everyone else's.",
+      "q": "most pianos are improperly tuned",
+      "p": 489
+     },
+     {
+      "t": "Every kind of evidence is flawed",
+      "l": "Treatises are vague, flutes and fretless strings mean nothing without a native player, and wooden or metal bars drift out of tune with travel and damp.",
+      "b": "Only Greek, Arabic and Persian treatises give real numbers. Indian theory rests on oral tradition.\n\nWind instruments change pitch with how they are blown. Fretless or movable-fret strings depend entirely on the player. Instruments that 'play themselves', like xylophones of wood or metal bars, are the best record, but they too go out of tune. Ellis found no standard pitch anywhere, not even in Europe."
+     },
+     {
+      "t": "Notes are not yet scales",
+      "l": "Knowing which notes an instrument has does not tell you which ones a tune selects, and guessing the intended theory from one player's tuning is very risky.",
+      "b": "From Europe's twelve semitones alone you could never deduce the major scale and the three forms of the minor scale. The same gap exists elsewhere.\n\nFor that step you need theorists or native informants. Where they fail, you only know the notes available, not the scales built from them."
+     },
+     {
+      "t": "Record what is heard, and show the data",
+      "l": "Ellis's method is to measure real sounds against tuning forks and print the raw numbers beside any guess about what was intended, so others can check.",
+      "b": "Because theory overstates precision, tuners err, instruments drift and notes underdetermine scales, the only honest record is the measured sound, with the guess kept separate.\n\nThe care went far. When a Chinese flute player seemed to be unconsciously matching the tuning fork, they held the fork to Hipkins's ear so the player could not hear it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Seven-note scales share a frame, not intervals",
+    "l": "Europe, Arabia and India all use seven notes to the octave, yet they fill the gaps with quite different step sizes.",
+    "c": [
+     {
+      "t": "Greece built everything on the Fourth",
+      "l": "Greek scales split the Fourth into a 'tetrachord' of three steps, and two tetrachords plus a whole tone made an octave.",
+      "b": "A tetrachord is literally 'four strings': four notes spanning a Fourth (498 cents). Early forms varied a lot. The oldest, the tetrachord of Olympos, used a semitone of 112 cents and a pure major third of 386.\n\nLater all forms collapsed into one, the Pythagorean or Doric, which gives seven modes, roughly the white-key scales starting on each note. These were purely melodic: they were never meant to be sung in chords."
+     },
+     {
+      "t": "Europe traded pure intervals for free modulation",
+      "l": "To sing and play chords, Europe kept nudging its intervals, from meantone tuning to equal temperament, which allows every key at the cost of harsh thirds.",
+      "b": "Harmony needs slightly different intervals from melody. The goal of every change was to fit usable chords into just 12 notes per octave.\n\nMeantone tuning, perfected by Salinas in 1577, ruled organs for nearly 300 years and gave sweet chords in a few keys. Modern music wants to move freely between keys, and only equal temperament allows that. In England it was only about forty years old, yet many musicians had no idea any other tuning had ever existed."
+     },
+     {
+      "t": "Zalzal's neutral third shaped Arabic music",
+      "l": "An early Baghdad lutist placed a fret halfway between the minor and major third, at 355 cents, creating intervals European ears cannot classify.",
+      "c": [
+       {
+        "t": "The lute's third kept moving sharper",
+        "l": "Arab and Persian players disliked the old Greek minor third on the lute and kept retying the fret: first to 303 cents, then Zalzal's 355.",
+        "b": "The lute (*al 'ood*, origin of our word) had gut ligatures tied round its neck as frets. The Greek layout put a note for the middle finger at 294 cents, which did not please.\n\nA Persian fix moved it to 303, almost exactly our piano minor third. Then Zalzal, a famous lutist who lived about a century and a half before the philosopher Al Farabi (died 950), tied it halfway between 303 and 408, at 355 cents."
+       },
+       {
+        "t": "Theorists replaced it with 17 notes",
+        "l": "Later systematists, bothered that Zalzal's notes did not fit a tidy chain of Fourths, built a fund of 17 Pythagorean notes and twelve classical scales from it.",
+        "b": "By the 13th century writers like Abdulqadir used 17 unequal divisions of the octave. Scales were chosen from this fund, sometimes with eight notes.\n\nOne of the twelve, Hhidjazi, happens to be closer to pure harmony than our equal temperament. The Arabs never used harmony, and never noticed. Ellis also shows that the old European belief in Arabic 'thirds of a tone' was a mistake."
+       },
+       {
+        "t": "The people kept it in 24 quarter tones",
+        "l": "The 19th-century Damascus system of 24 equal quarter tones, described by Michael Meshaqah, has a normal scale practically identical to Zalzal's.",
+        "b": "Meshaqah's treatise reached the West through the missionary Eli Smith, who needed it because Syrian children could not learn European intervals.\n\nThe normal scale runs 0, 200, 350, 500, 700, 850, 1000, 1200 cents. In practice players raised or lowered notes by about a quarter tone at will: of 95 melodies, only 7 used the normal notes unchanged."
+       },
+       {
+        "t": "The Highland bagpipe still plays it",
+        "l": "Measured on a real chanter, the Scottish bagpipe scale matched Zalzal's scale, not the European major scale.",
+        "b": "Charles Keene, the Punch cartoonist and a piper, played his chanter for Ellis and Hipkins. The intervals came out close to 0, 200, 350, 500, 700, 850, 1000, 1200.\n\nThe bagpipe maker Glen said the scale had never been altered, and that is why bagpipes cannot play with a band. A Glasgow lecturer found there was no scientific rule for boring the holes, and only one chanter in six came out usable. Ellis suggests the bagpipe may have arrived with the Crusades, and recommends going back to Zalzal's scale on purpose.",
+        "q": "This scale took us quite by surprise",
+        "p": 499
+       },
+       {
+        "t": "The three-quarter tone took deep root",
+        "l": "Zalzal's step of about 150 cents, three quarters of a tone, survived the theorists and turns up from Damascus to the Highlands and beyond.",
+        "b": "The fret moved by players' taste, was banished by theorists, survived in popular practice, and froze into an instrument a continent away.\n\nEllis keeps finding the same interval: on xylophones from Singapore and Burma, on a Kashmiri Tar, on a Chinese oboe. A step that no piano has is one of the most widespread intervals he measured.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "India measures in 22 unequal degrees",
+      "l": "Indian theory cuts the octave into 22 small degrees, and players produce them by bending strings on frets.",
+      "c": [
+       {
+        "t": "Seven notes, 22 degrees",
+        "l": "A major tone gets 4 degrees, a minor tone 3 and a semitone 2, and notes may be shifted by one to three degrees, giving 19 notes in all.",
+        "b": "The scale resembles the European major scale but with a sharper sixth. Seven notes are 'fixed' and twelve are 'changing' versions of them. C and G never change: they are the backbone.\n\nA degree is about a quarter tone, but never exact. Ellis works out two possible tunings, old and modern Bengali, with degrees ranging from about 45 to 65 cents."
+       },
+       {
+        "t": "Players bend notes on the frets",
+        "l": "On the vina and sitar, quarter tones come from pressing behind a fret or pulling the string sideways along it.",
+        "b": "A vina has only 12 frets per octave. The other notes come from extra pressure: Ellis and Hipkins raised one note by 90 cents and another by 106 just by pressing.\n\nRaja Ram Pal Singh reset his sitar's movable frets for several tunes, and Ellis recorded each setting. It was the first time an Indian scale had been measured as an Indian musician actually tuned it. His sideways bend added about 48 cents, roughly one degree."
+       },
+       {
+        "t": "A mode exists to awaken a feeling",
+        "l": "An Indian mode is a set of notes arranged to stir a particular mood, with a ruling note, supporting notes and an 'enemy' note that would ruin it.",
+        "b": "The ruler, or 'king', is the note that best shows the mode's living form, called its life and soul. Its 'ministers' sit a Fourth or Fifth away. The 'enemy' must never appear. The rest are subordinates.\n\nModes can be pure, blended from two, or mixed from several. Rajah S. M. Tagore lists 304 scales of five to seven notes. The Rajah states that Indian music is opposed to European-style harmony."
+       },
+       {
+        "t": "European notation flattens it",
+        "l": "Writing Indian music in European notes merges its quarter-tone notes into their neighbours, which gives it a harmonisable look that is foreign to it.",
+        "b": "Twelve of the 19 Indian notes map fairly well onto piano keys. The other seven can only be represented with Syrian-style quarter tones, so normal transcriptions quietly swap them for the nearest semitone."
+       },
+       {
+        "t": "An independent road to quarter tones",
+        "l": "India reached quarter-tone-like steps separately from Arabia, and its modes often produce the same three-quarter tones that Arabic music got from Zalzal.",
+        "b": "A theory of degrees, a playing technique of bending, and modes built for mood all lead the same way: to small, flexible intervals that chords would forbid.\n\nEllis leaves open who borrowed from whom, but thinks the Indian system must have grown up independently.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Seven notes, three very different tunings",
+      "l": "The seven-note frame is shared, but Greek-European, Arab and Indian traditions fill it with different intervals, and only Europe bent its intervals to fit chords.",
+      "b": "Greece supplied the tetrachord frame. Europe narrowed it into twelve equal semitones for harmony. Arabia kept neutral thirds and three-quarter tones, and India kept its 22 bendable degrees.\n\nSo 'seven notes per octave' describes a count, not a sound.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Five-note scales are not a primitive gap",
+    "l": "Five-note scales in East Asia and the Pacific are complete systems with their own intervals, not seven-note scales with notes missing.",
+    "c": [
+     {
+      "t": "The black-key myth",
+      "l": "Europeans pictured five-note music as the piano's black keys and supposed its users could not hear semitones; Ellis's measurements show this is simply wrong.",
+      "b": "The black keys give five scales of whole tones and minor thirds. To heptatonic ears they sound incomplete, and in fact such scales rarely occur exactly in real five-note music.\n\nMeasured instruments show steps of three quarters and five quarters of a tone, and more. A five-note balafon owned by General Pitt-Rivers came close to the black-key pattern, but most did not."
+     },
+     {
+      "t": "Java's Salendro: five near-equal steps",
+      "l": "One Javanese gamelan tunes the octave into five steps that are all about the same size, unlike any European interval.",
+      "c": [
+       {
+        "t": "Every step is between a tone and a minor third",
+        "l": "The Salendro intervals measured 228, 256, 244, 232 and 240 cents: wider than a whole tone, narrower than a minor third.",
+        "b": "A gamelan is a Javanese orchestra mostly of tuned gongs, metal bars and wooden bars. The one at the Royal Aquarium in 1882 had two separate sets, Salendro and Pelog, which could not play together.\n\nThree Salendro instruments agreed closely, and Dutch measurements in Leiden confirmed the pattern."
+       },
+       {
+        "t": "Europeans heard tones and thirds",
+        "l": "A European ear hears each Salendro step as either a whole tone or a minor third, whichever is convenient, so every writer transcribed it differently.",
+        "b": "Raffles, Crawfurd and a German musician at the Aquarium each wrote the scale as a different mix of tones and minor thirds. The German refused a version that would have meant leaving the key of C.\n\nThe disagreement itself is evidence: the real intervals fit no European category."
+       },
+       {
+        "t": "Five equal 'pentatones' reached by habit",
+        "l": "Ellis proposes that the unspoken ideal is five equal steps of 240 cents, reached not by design but by tuning Fourths slightly flat.",
+        "b": "The measured steps all lie between tone and third, and Europeans keep forcing them into one or the other; the simplest description is five equal steps.\n\nEllis calls each step a *pentatone*. He doubts any Javanese tuner planned an equal division. Instead, tune a true octave, then a Fourth a little flat (about 480 cents), then another from there, and work down from the octave the same way. Uneven Fourths explain the small irregularities, just as with English tuners.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Java's Pelog: seven notes, five at a time",
+      "l": "The second gamelan has a fund of seven notes, and each different choice of five makes a different scale, with steps from a semitone to beyond a Fourth.",
+      "b": "Its seven notes are spaced roughly 137, 309, 129, 112, 133, 278 and 102 cents apart. Scales named Pelog, Dangsoe, Bem and Barang each pick five. On the xylophone, unused bars are physically swapped out; on the gong set, unused kettles are moved aside.\n\nThere is no whole tone anywhere, the minor third is rare and the semitone is common. No Pelog note matched any Salendro note. A Javanese informant said gamelan tuning suffers badly from transport and even a few weeks without use, which may explain small disagreements between instruments."
+     },
+     {
+      "t": "China's played scales defy its books",
+      "l": "Western books said Chinese intervals matched Europe's, but instruments played by Chinese musicians in London gave three-quarter tones and other odd steps.",
+      "b": "Written history describes five notes, then seven, then five again under different dynasties, and a Jesuit account gives a chain of perfect Fifths.\n\nIn practice, the oboe (so-na) had bagpipe-like intervals, the flute's tones were badly uneven, and two gong chimes disagreed completely. An English violinist hired to teach the musicians English tunes struggled with every semitone, and a Chinese fiddler could barely play a Scottish air. Ellis concludes that the usual European transcriptions are thoroughly misleading."
+     },
+     {
+      "t": "Japan: Greek tetrachords by guesswork",
+      "l": "Popular koto tunings split each Fourth into roughly a semitone and a major third, like the oldest Greek tetrachord, but set by melodic feel rather than measured consonance.",
+      "b": "The koto is a 13-string zither tuned with movable bridges. A woman player and her music master at the Japanese Village both tuned the same scale, yet their Fifths differed by 36 cents, and their middle intervals came out near 150 and 350.\n\nThe Tokyo Institute of Music reported precise textbook intervals, and an anonymous Japanese informant said they were the same 'musically, but not mathematically'. Players also press strings behind the bridge to raise notes at will. Ellis suspects the ancient Greek Olympos tuned no more exactly: precision was added later by theorists."
+     },
+     {
+      "t": "Five notes, many different sounds",
+      "l": "Five-note systems range from Salendro's even steps to Pelog's wildly uneven ones, so 'pentatonic' names a count of notes, not a single sound.",
+      "b": "The myth fails on measurement. Salendro shows near-equal steps, Pelog shows a seven-note fund used five at a time, China shows written theory contradicted by playing, and Japan shows Greek-like tetrachords tuned by feel.\n\nIn Salendro no step is as small as a tone or as large as a minor third. In Pelog steps range from 100 to 550 cents. Few contrasts could be sharper.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Harmony is what fixed Europe's intervals",
+    "l": "Only Europe built its music on chords, and chords demand exact consonant intervals; melody-only traditions remain free to use neutral and shifting intervals.",
+    "c": [
+     {
+      "t": "Chords are a European invention",
+      "l": "Ellis reports that Greece and Asia never developed chords; even large gamelan and Japanese ensembles play in unison or parallel octaves and fifths.",
+      "b": "At the Aquarium the gamelan instruments either played the same tune together or one ornamented freely above the rest. A Japanese informant said his country had ensemble playing but no idea of chords. Arab instruments were tuned so differently that they could only steady a singer's voice, not accompany it in the modern sense.",
+      "q": "no harmony in our sense of the word",
+      "p": 509
+     },
+     {
+      "t": "Neutral intervals only live without chords",
+      "l": "Intervals like 350 cents have no harmonic meaning and could not exist in chord-based music, yet they sound pleasing in a melody.",
+      "b": "At 355 cents Hipkins could not say whether the interval leaned toward a minor or a major third: it was purely neutral. Two such steps make a Fifth, and the sequence 0, 350, 700 quickly becomes pleasing to the ear.\n\nThe same ambiguity appears at 250, 450 and 850 cents."
+     },
+     {
+      "t": "Unchecked players roam freely",
+      "l": "A solo player on a fretless instrument, with no harmony to keep him in line, can shade notes however his ear likes at the moment.",
+      "b": "Ellis sees this as the source of the constant quarter-tone alterations in Arabic melodies. Theorists later wrote the variations into a system, at least on paper.\n\nThe same freedom shows in Indian string bending and Japanese pressing behind the bridge."
+     },
+     {
+      "t": "Melody leaves the ear's options open",
+      "l": "Without harmony's demand for exact consonance, each culture's ear and habits, not acoustics, decide what the steps are.",
+      "b": "Chords lock intervals to the simple ratios that sound smooth together. Remove the chords, and neutral thirds, three-quarter tones and bent notes become usable, even beautiful.\n\nThis is why Europe's tempered scale is the odd one out, not the standard: it is shaped by a need most of the world's music never had.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "No natural scale, only cultural choices",
+    "l": "A few intervals recur widely, but none is strictly required, so scales must be studied by measuring them, not deduced from the physics of sound.",
+    "b": "The new ruler, the habit of measuring rather than trusting books, the comparison of seven-note and five-note systems, and the insight about harmony all point to one conclusion.\n\nHelmholtz had explained beautifully why some intervals sound smooth. Ellis shows that real scales are not built from that law alone.",
+    "c": [
+     {
+      "t": "The Octave is nearly universal",
+      "l": "Every culture Ellis studied recognises the octave, which human voices supply naturally, even if instruments often tune it a little sharp.",
+      "b": "When men and boys sing the same tune together, they sing it an octave apart without trying. Ellis found octaves everywhere, though many measured instruments stretched them, just as modern pianos sometimes do.",
+      "q": "naturally given by the voices of boys and men",
+      "p": 525
+     },
+     {
+      "t": "The Fourth was the main building block",
+      "l": "Greek, and so all European, music and much of Asia's divides the Fourth; the Fifth and the whole tone were heard as leftovers of Fourths.",
+      "b": "The Fifth was understood as what the Fourth leaves of the octave, and the tone as the gap between a Fourth and a Fifth. Modern tuners find the Fifth easier, but historically the Fourth came first.\n\nChina and Japan built five-note scales by cutting each Fourth into just two parts, a semitone plus major third or a tone plus minor third."
+     },
+     {
+      "t": "Java breaks even that rule",
+      "l": "Salendro's flat Fourth and sharp Fifth, and Pelog's near-tritone Fourth, overturn the idea that a scale must rest on true Fourths or Fifths.",
+      "b": "In Salendro both basic consonances are off, yet the music works. Oddly, its fourth note lands very near the 'natural seventh' harmonic, an interval Europe's scale lacks entirely. Some Pelog scales show it too.\n\nIn Pelog the Fourth is almost a tritone and the Fifth nearly a comma flat. Whatever the theory behind these scales, Ellis says, the fact is certain."
+     },
+     {
+      "t": "A job for physicists with musical ears",
+      "l": "Ellis calls his own results small and imperfect, and asks for long, careful measurement by scientists who know some music, rather than by musicians trained in one system.",
+      "b": "Musicians' ears are trained to their own scale and hear others through it, as the Salendro transcriptions showed. Someone with physics, tuning forks and an open ear is better placed.\n\nEllis, then in his seventies, says he is content to have shown that such an investigation is possible."
+     },
+     {
+      "t": "Diverse, artificial, capricious",
+      "l": "The musical scale is not one, not natural, and not dictated by the laws of sound: it is a varied human artefact shaped by history and taste.",
+      "b": "Some intervals are widely shared, like the octave and usually the Fourth. Java shows even those can bend. And the only way to know a culture's scale is to measure it.\n\nEllis's closing words call scales very diverse, very artificial and very capricious. That idea launched the comparative study of the world's music, later called ethnomusicology, and the cent is still its basic unit.",
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ }
+}

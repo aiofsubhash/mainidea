@@ -1,0 +1,361 @@
+{
+ "slug": "goddard-method-of-reaching-extreme-altitudes",
+ "title": "A Method of Reaching Extreme Altitudes",
+ "author": "Robert H. Goddard",
+ "year": "1919",
+ "kind": "paper",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Goddard's typescript, titled 'A Method of Sending Recording Apparatus to, and Beyond, the Highest Levels of the Atmosphere'. Page numbers are the typed page numbers, with i to iv for the opening outline."
+ },
+ "tree": {
+  "t": "Fast exhaust makes extreme altitudes affordable",
+  "l": "A rocket that is mostly fuel and throws its gas out very fast could carry a pound of instruments to the top of the atmosphere, or even away from Earth, starting from a surprisingly small weight.",
+  "b": "Goddard set out to find a way to send recording instruments above the roughly 20 miles that weather balloons could reach. His answer has three steps: a theory, experiments, and calculations that rest on both.\n\nThe theory shows that the starting weight of a rocket depends **exponentially** on how fast its exhaust leaves. A small gain in exhaust speed therefore cuts the needed weight enormously. The experiments show that a well-built steel chamber with a smooth nozzle throws gas about eight times faster than a firework rocket. The calculations put these together and find that the required weights become practical.",
+  "q": "The success of the method depends entirely upon the possibility of using an initial mass, M, of explosive material that is not impracticably large.",
+  "p": 8,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A physicist at Clark University wanted a way to send instruments higher than weather balloons and ended up working out how rockets really behave.",
+    "k": "context",
+    "b": "Goddard ran these experiments at the Physics Laboratory of Clark University in Worcester, Massachusetts, where he was an honorary fellow in physics. He borrowed gun-barrel steel from the Winchester Repeating Arms Company and had his springs and powder tests made locally.\n\nHe had already patented the key ideas, the nozzle, the reloading chamber and the staged rocket, because they had military value. The paper was later published by the Smithsonian Institution in 1919.",
+    "q": "Inasmuch as these principles are of some value for military purposes, the writer has protected himself, as well as aerological science in America, by certain United States Letters Patent",
+    "p": 4
+   },
+   {
+    "t": "The upper air is worth reaching",
+    "l": "The most interesting part of the atmosphere lies above where balloons can go, and nobody had a serious plan for getting there.",
+    "c": [
+     {
+      "t": "Balloons stall at twenty miles",
+      "l": "Sounding balloons topped out around 20 miles, only a small slice of how high the air was thought to reach.",
+      "b": "A *sounding balloon* is a weather balloon that carries recording instruments up and drops them back. At about 20 miles it gets only a third of the way through the *stratosphere*, the second layer of air. Everything above was guesswork.",
+      "q": "the most interesting, and in some ways the most important, part of the atmosphere lies in this unexplored region",
+      "p": 1
+     },
+     {
+      "t": "Open questions waiting up there",
+      "l": "Nobody knew the density, makeup, temperature or true height of the upper air, or what causes the aurora.",
+      "b": "Goddard lists the targets: how thick and how hot the high air is, what gases it holds, and how far up it goes. He also lists the nature of the aurora and, with instruments held steady by gyroscopes, the sun's ultraviolet light and its radioactive rays.\n\nHe leans on the German scientist Wagener, who guessed at four layers, the highest made of a gas called *geocoronium*. That gas was never found and is no longer believed to exist, but it shows how open the questions were."
+     },
+     {
+      "t": "Instruments are the easy part",
+      "l": "Building the recorders is simple compared with getting them high enough, so the paper is only about the lift.",
+      "q": "it will be at once evident that their construction is a problem of small difficulty compared with the attainment of the desired altitudes.",
+      "p": 2
+     },
+     {
+      "t": "The whole problem is altitude",
+      "l": "Because the science is waiting and the instruments are easy, everything comes down to finding a vehicle that can climb that high.",
+      "k": "join",
+      "b": "The empty region above the balloons supplies the reason to go. The ease of building instruments takes the payload off the list of worries. What is left is one engineering question: how to lift a small weight very high without needing an impossible amount of fuel."
+     }
+    ]
+   },
+   {
+    "t": "The rocket, rebuilt for efficiency",
+    "l": "Basic physics says only a rocket can do the job, but the ordinary firework rocket is far too wasteful and has to be redesigned.",
+    "q": "carries apparatus without jar, and does not depend upon the presence of air for propulsion.",
+    "p": 69,
+    "c": [
+     {
+      "t": "You must push against what you carry",
+      "l": "Above the air there is nothing to push on, so the machine has to throw away matter it brought along and ride the recoil.",
+      "b": "This is Newton's Third Law: push something backward and you are pushed forward. The energy you carry has to cover three things. It lifts and speeds up the payload, it speeds up the matter you throw out, and it beats air resistance on the way.",
+      "e": "A person on a frictionless frozen pond can only move by throwing their backpack the other way."
+     },
+     {
+      "t": "Chemical fuel packs the most punch",
+      "l": "Since atomic energy could not be tapped, burning fuel gives the most energy for the least weight, so the vehicle must shoot out jets of hot gas.",
+      "b": "The thrown-away matter should be light and the energy should be large. A fuel that burns or explodes supplies both at once: it releases energy and turns into gas that can be blown out the back. Goddard picks dense smokeless powder because it is energetic but does not explode too violently to control."
+     },
+     {
+      "t": "Ordinary rockets waste their power",
+      "l": "A firework rocket is mostly case, not powder, and turns only a small part of its powder's energy into motion of the gas.",
+      "b": "Two flaws limit it. The powder is only about a quarter or a fifth of the rocket's weight. And most of the powder's heat never becomes speed in the exhaust. Goddard expects it to be a poor *heat engine*, a machine that turns heat into motion, and his tests later confirm it."
+     },
+     {
+      "t": "Three principles fix the rocket",
+      "l": "A smooth nozzle, a small strong chamber fed charge after charge, and stacked rockets fired one after another make the rocket many times better.",
+      "c": [
+       {
+        "t": "A smooth tapered nozzle",
+        "l": "A polished cone-shaped exit lets the hot gas expand and speed up, turning more of its heat into motion.",
+        "b": "The idea comes from the De Laval steam turbine, where a flaring nozzle turns steam pressure into speed. The nozzle also makes sure the powder burns completely before the gas leaves."
+       },
+       {
+        "t": "Fire small charges in a strong chamber",
+        "l": "Feed many small charges, one at a time, into one tough little chamber, like a rapid-fire gun.",
+        "b": "A paper rocket cannot hold high pressure. A small steel chamber can, so it burns powder at much higher pressure. Because the chamber is reused, most of the rocket can be stored powder rather than casing.",
+        "e": "A machine gun fires thousands of rounds through one barrel instead of building a new barrel for each bullet."
+       },
+       {
+        "t": "Primary and secondary rockets",
+        "l": "A small copy of the rocket rides on top and fires when the big one runs out, so the useless empty casing gets left behind.",
+        "b": "This is what we now call **staging**. Goddard says it matters only for the most extreme heights. Each discarded casing should carry its own parachute so it does no damage when it lands."
+       },
+       {
+        "t": "Mostly propellant, start to finish",
+        "l": "Together the three principles keep fast exhaust and a high share of fuel throughout the whole flight.",
+        "k": "join",
+        "b": "The nozzle raises exhaust speed. The reloading chamber makes fuel the bulk of the rocket. Staging keeps that high fuel share as the rocket empties, by dropping dead weight along the way. These are exactly the two quantities the theory says matter most."
+       }
+      ]
+     },
+     {
+      "t": "Keep the rocket, fix its engine",
+      "l": "The rocket is the only possible vehicle, so the task becomes making its engine efficient instead of looking for something else.",
+      "k": "join",
+      "b": "Physics rules out everything except a vehicle that throws its own matter backward. Chemistry says that matter should be hot gas from burning powder. The firework shows where the waste lies, and the three principles target that waste directly."
+     }
+    ]
+   },
+   {
+    "t": "Exhaust speed counts exponentially",
+    "l": "The math shows that the starting weight grows exponentially as exhaust speed falls, so efficiency matters more than anything else.",
+    "c": [
+     {
+      "t": "An idealized rocket that shrinks evenly",
+      "l": "Goddard pictures a cone of fuel in a case that falls away as the fuel burns, so the rocket keeps the same shape all the way up.",
+      "b": "A one-pound payload sits on a cone of propellant inside a casing. Gas leaves downward at a constant speed, and bits of casing drop off as they empty. Because the shape stays similar, the front area shrinks more slowly than the weight. That keeps air drag as small as possible relative to mass.\n\nThe model stands in for a real rocket that drops spent cartridge shells or whole empty stages."
+     },
+     {
+      "t": "Too fast fights air, too slow fights gravity",
+      "l": "Climb fast and air resistance eats fuel, climb slowly and gravity eats fuel for longer, so there is a best speed at each height.",
+      "b": "Air resistance grows with the square of speed, so racing through thick low air is costly. Crawling up means fighting gravity for a long time. Finding the exact best speed at every height was a new and unsolved problem in the *calculus of variations*, the math of finding the best curve.",
+      "q": "In both cases the mass necessary to be expelled will be excessively large.",
+      "p": 8
+     },
+     {
+      "t": "Slice the climb into steps",
+      "l": "To dodge the unsolved math, Goddard cuts the climb into layers, treats each as simple, and multiplies the results.",
+      "b": "Within each layer he treats air resistance, gravity and acceleration as constant. For each layer he finds the starting weight that leaves exactly one pound at the top, trying speeds until that weight is smallest. The total starting weight is all the layer answers multiplied together.\n\nTaking average air density in each layer should come out close to the truth, because drag rises with speed while density falls as the rocket climbs."
+     },
+     {
+      "t": "Effective velocity is the key number",
+      "l": "Exhaust speed times the share of the rocket that is fuel gives one number that sums up how good a rocket is.",
+      "b": "Goddard calls this the **effective velocity**. If exhaust speed is *c* and the non-fuel share is *k*, the effective velocity is *c(1 - k)*. The problem works out the same as if the whole rocket were fuel thrown out at that slower speed. Everything about the flight path is separate. Everything about the rocket's quality is in this one number."
+     },
+     {
+      "t": "Small gains in speed, huge savings",
+      "l": "Because exhaust speed sits in an exponent, making it five times faster shrinks the needed starting weight to its fifth root.",
+      "k": "join",
+      "b": "The best-speed problem and the layer method produce a formula in which effective velocity sits in an exponent. Cut it tenfold and each layer's weight gets raised to the tenth power. Raise it fivefold and the total weight drops to its fifth root.\n\nThat is why a heavy firework design and a light efficient design differ not by a few times but by absurd amounts.",
+      "q": "are not intuitively evident until one realizes what an enormous reduction is involved in extracting anything as large as the twenty-seventh root of a number.",
+      "p": 56
+     }
+    ]
+   },
+   {
+    "t": "Experiments show the gas really flies fast",
+    "l": "Bench tests showed fireworks are terrible engines, while a steel chamber with a nozzle throws gas about eight times faster, even in a vacuum.",
+    "c": [
+     {
+      "t": "Fireworks run at two percent",
+      "l": "Measured on a heavy swinging pendulum, ordinary rockets turned only about 2 percent of their powder's heat into gas motion, at about 1000 feet per second.",
+      "b": "Goddard hung rockets on a 155-pound *ballistic pendulum*: the recoil swings it, and the size of the swing gives the exhaust speed. A chemist measured how much heat the powder held. Small rockets came in a little under 2 percent and the larger Coston ship rocket a little over. Even so, a Coston rocket flew a quarter of a mile.",
+      "q": "A range as large as this is rather remarkable in view of the surprisingly small efficiency of this rocket.",
+      "p": 13
+     },
+     {
+      "t": "Steel chamber reaches 64 percent",
+      "l": "Smokeless powder fired in a strong steel chamber with a polished nozzle reached about 50 to 64 percent efficiency and nearly 8000 feet per second.",
+      "b": "Three changes made the difference: a more energetic powder, a chamber strong enough for high pressure, and a nozzle with a gentle taper. The best runs passed 7000 feet per second, seven times a firework, a speed no sizeable amount of matter had reached before.\n\nNight photos showed the glow appearing some way in front of the nozzle. Goddard reads this as the gas leaving too fast to register on film, then glowing only once the air slows it. The shots were also very loud for so little powder, because all the energy went into the air rather than into a bullet."
+     },
+     {
+      "t": "Bigger chambers do better",
+      "l": "A chamber twice as wide was safe to use and more efficient, because losses grow with surface area while the powder grows with volume.",
+      "b": "Heat and friction losses scale with the square of size, but the powder a chamber can hold scales with the cube. One test bulged the chamber slightly when the powder was packed tight, which Goddard blames on powder grains too small for a big chamber. The lesson is to use larger grains in larger chambers.",
+      "q": "large chambers, even with comparatively short nozzles, are more efficient and give higher velocities than small chambers.",
+      "p": 20
+     },
+     {
+      "t": "Firing in a vacuum",
+      "l": "To prove the speed was not a trick of pushing on air, Goddard fired the same chambers inside pumped-out tanks.",
+      "c": [
+       {
+        "t": "Does the jet just push on air?",
+        "l": "The recoil in air might partly come from the gas shoving against the air, which would vanish high up.",
+        "b": "Goddard compares it to dynamite on an iron plate: the plate bends partly because the blast pushes against the air above. If rocket thrust worked the same way, it would fade where the air is thin, the very place the rocket must work.",
+        "q": "it is by no means self-evident that the reaction is zero",
+        "p": 21
+       },
+       {
+        "t": "Stopping the gas from bouncing back",
+        "l": "In a closed tank the exhaust can rebound and fake extra recoil, so Goddard built tanks that break up or slow the gas.",
+        "b": "One tank, a tall wide steel pipe, held a spiral and stacked disks of wire fencing to shatter the jet into small eddies. The other sent the gas round a loop of pipe so friction slowed it before it could return. Both were pumped down to a tiny fraction of normal air pressure.\n\nTo check, he used a strip of tissue paper that tears if the rebound is strong, and two small *impulse meters* that measure the push of any returning gas."
+       },
+       {
+        "t": "Rebound turned out negligible",
+        "l": "The most reliable meter showed rebound adding far less than one percent, so it could be ignored.",
+        "q": "The effect of gaseous rebound is therefore negligible",
+        "p": 38
+       },
+       {
+        "t": "Even faster in near vacuum",
+        "l": "Speeds in the thin-air tanks were as high as in air or higher, by up to about a fifth for one powder.",
+        "b": "The best trustworthy vacuum figure was about 7680 feet per second, and the true peak was probably higher. Tests where the chamber was lifted far read 300 to 600 feet per second too low because of friction. Goddard guesses that ignition behaves differently in vacuum, or that air in the nozzle disturbs the flow.\n\nThe medium-length nozzle beat the long one. He suspects the gas pulls away from the wall of a long cone and swirls, and suggests a straight cone that then curves outward, much like later bell nozzles."
+       },
+       {
+        "t": "The jet is real thrust",
+        "l": "The vacuum tests confirmed the rocket works by its own fast gas, so it will push just as hard where there is no air.",
+        "k": "join",
+        "b": "The worry about pushing on air set the question. The tanks removed the false signal from rebound, the meters showed what was left was tiny, and the vacuum speeds matched or beat those in air. One practical rule follows: design and test each cartridge and nozzle for the air density it will meet.",
+        "q": "the phenomenon is really a jet of gas having an extremely high velocity, and is not merely an effect of reaction against the air.",
+        "p": 40
+       }
+      ]
+     },
+     {
+      "t": "The rocket becomes the best heat engine",
+      "l": "With the new design, the rocket goes from one of the worst engines ever measured to better than any diesel or steam engine.",
+      "k": "join",
+      "b": "The firework tests set the low mark at 2 percent. The steel chamber and the larger chamber pushed it past 64 percent, against about 40 percent for a diesel and 21 percent for the best steam engine. The vacuum tests show the gain holds where it matters. Goddard credits the burst's suddenness (little time to lose heat), almost no friction, and the high burning temperature.\n\nBecause each shot is so brief, the chamber does not heat up the way a machine gun barrel does. That means a chamber can fire many times its own weight in powder, so a heavy test chamber does not doom the idea.",
+      "q": "it is possible to convert the rocket from a very inefficient heat engine into the most efficient heat engine that ever has been devised.",
+      "p": 5
+     }
+    ]
+   },
+   {
+    "t": "A few pounds lifts a pound very high",
+    "l": "Using measured speeds, the step-by-step math shows a small starting weight can send a pound of instruments to the edge of space and bring it home.",
+    "c": [
+     {
+      "t": "Deliberately cautious assumptions",
+      "l": "Goddard assumes slower exhaust than he measured, thicker high air than experts estimated, and a wider rocket than ideal, so the true weights should be smaller.",
+      "b": "He takes exhaust at 7500 feet per second with one fifteenth of the rocket as machinery, an effective velocity of 7000. His air densities high up are 3 to 20 times thicker than Wagener's. He also gives every pound one square inch of front area, which treats the rocket as a bundle of thin rockets rather than one slim shape. Each choice makes his answers too big, never too small."
+     },
+     {
+      "t": "About twelve pounds for 437 miles",
+      "l": "At full efficiency, roughly 12 pounds at launch would leave one pound coasting up to about 437 miles.",
+      "b": "The rocket burns out partway and the pound keeps coasting upward on its speed. Lighter loads reach 35 and 72 miles for only a few pounds at launch. Starting from a mountain at 15,000 feet helps a little more, mainly because it skips the thickest air.\n\nGoddard notes that a pound of instruments really means a final rocket of 3 or 4 pounds, once you count the chamber and casing."
+     },
+     {
+      "t": "Half the efficiency still works",
+      "l": "Even if the rocket only reached half the effective speed, about 90 pounds would reach 230 miles, close to the top of the air.",
+      "b": "An effective velocity of 3500 feet per second leaves plenty of room for disappointment: slower exhaust, or a rocket that is half machinery. At that level, 118 miles costs about 38 pounds, and less again from a high start."
+     },
+     {
+      "t": "Firework rockets would need more than Earth",
+      "l": "Built from bundles of ordinary ship rockets, the same 232-mile flight would need a starting weight more than six times the mass of the Earth.",
+      "b": "Using ship-rocket exhaust in a reloading design raises each figure to roughly the 7th power. Using bundles of whole ship rockets, fired and dropped in turn, raises it to about the 27th power. That matches the common hunch that reaching space needs a monstrous rocket. Goddard's point is that the hunch is only true for inefficient rockets."
+     },
+     {
+      "t": "A simple check by single shots",
+      "l": "A back-of-envelope version, throwing out a third of the rocket per shot, lands near the same answer.",
+      "b": "If each shot throws a third of the remaining rocket downward at 7000 feet per second, the rest gains 3500 feet per second each time. After four shots about a fifth of the rocket is left, moving at 14,000 feet per second, enough without air to coast hundreds of miles up.\n\nAn appendix repeats this with a 10-pound rocket firing small charges eight times a second, and finds it matches the tables. Goddard adds that such a cheap, gunless weapon could rival the best artillery in range."
+     },
+     {
+      "t": "The flight can be tracked and recovered",
+      "l": "The trip is so fast and the high air so thin that the instruments can be followed, slowed and found again.",
+      "c": [
+       {
+        "t": "Minutes up, minutes down",
+        "l": "The rocket reaches hundreds of miles in a few minutes, so watching and finding it is much easier.",
+        "b": "Like a bullet it reaches high speed, but it starts from rest and keeps accelerating. Puffs of smoke by day, flashes by night, or a long black streamer could mark its path.",
+        "q": "the motion fulfills closely the ideal conditions for extremely rapid transit",
+        "p": 59
+       },
+       {
+        "t": "Parachutes work in thin air",
+        "l": "Even falling at thousands of feet per second, a small parachute brakes hard, because high up the air is too thin to tear it.",
+        "b": "Goddard runs an extreme case: a pound falling from over 200 miles with a one-square-foot parachute, meeting no air until about 24 miles up. It would be doing about 8400 feet per second there, yet the drag would still slow it sharply, so in real conditions it would slow far earlier. Unlike a meteor, it starts its fall from rest.\n\nTo land fast enough to find, part of the parachute could drop off lower down, or more chutes could open near the ground. Another option is to fire leftover propellant downward to brake.",
+        "q": "high velocities and small atmospheric densities are essentially the same as low velocities and ordinary density.",
+        "p": 71
+       },
+       {
+        "t": "Daily weather soundings",
+        "l": "Small rockets sent five or six miles up each day from many stations could map pressure, temperature and wind for forecasting.",
+        "b": "Short flights mean easy recovery, so the main daily cost is a fresh magazine of cartridges. A gyroscope would keep the rocket's head from spinning."
+       },
+       {
+        "t": "A cheap, reusable instrument carrier",
+        "l": "Fast flights, workable parachutes and easy recovery turn the rocket into a routine tool, not a one-off stunt.",
+        "k": "join",
+        "b": "Short flight times make tracking possible. Thin-air braking makes a gentle landing possible. Together they mean the same instruments come back, which keeps costs low enough for everyday weather work."
+       }
+      ]
+     },
+     {
+      "t": "Efficiency decides practical or impossible",
+      "l": "With an efficient rocket the weights are modest, and with an inefficient one they are absurd, so efficiency must come first.",
+      "k": "join",
+      "b": "Cautious assumptions make the good numbers trustworthy. The 437-mile and half-efficiency results show a comfortable margin. The firework comparison shows the cliff on the other side, and the single-shot check confirms the tables. Recovery makes the whole scheme repeatable.\n\nThe practical rule: squeeze out the most effective velocity before building anything, because every bit of efficiency pays back exponentially."
+     }
+    ]
+   },
+   {
+    "t": "Escaping Earth is within reach",
+    "l": "The same method could push a small mass fast enough to leave Earth for good, and a flash on the Moon could prove it.",
+    "c": [
+     {
+      "t": "About 600 pounds per pound sent away",
+      "l": "Accelerating on past the air until it hits escape speed, a pound could leave Earth for about 602 pounds at launch.",
+      "b": "Escape speed, which Goddard calls the *parabolic velocity*, is about 6.95 miles per second at the surface and falls with height. He solves for the point where the rising rocket meets it. From 15,000 feet the figure drops to 438 pounds. At half the effective velocity it balloons to about 351,000 pounds, the exponent at work again.",
+      "q": "It will be observed that they are astonishingly small; provided the efficiency is high.",
+      "p": 65
+     },
+     {
+      "t": "Proof by a flash on the Moon",
+      "l": "To show something really got that far, send flash powder to the dark face of the new Moon and watch through a telescope for the burst on impact.",
+      "b": "A flash out in space would be faint and could appear anywhere. The dark side of a new Moon gives a known target and a black background. A telescope brightens a point of light while dimming the background around it, so a bigger telescope makes the flash easier to see."
+     },
+     {
+      "t": "A test flash two miles away",
+      "l": "Goddard fired tiny sealed samples of flash powder in partial vacuum and found even a pinch was visible to the naked eye at over two miles.",
+      "b": "He scaled this up to the Moon's distance of about 220,000 miles with a one-foot telescope. A few pounds of flash powder would be just visible, and somewhat more would be striking. Allowing for the container and last rocket stage, the launch weight comes to roughly 3 to 17 tons, and he judges 8 or 10 tons would surely do. A two-foot telescope would cut that to a quarter."
+     },
+     {
+      "t": "Meteors won't get in the way",
+      "l": "Using an old estimate of how far apart meteors are, the chance of a small craft hitting a visible one on the way is practically zero.",
+      "b": "An appendix treats the craft as a one-foot sphere crossing 220,000 miles among particles moving in random directions. Avoiding known meteor swarms would lower the risk further."
+     },
+     {
+      "t": "A few tons to reach the Moon",
+      "l": "Leaving Earth and proving it both fit inside a launch weight of a few tons, though the Moon flash is a demonstration rather than real science.",
+      "k": "join",
+      "b": "The escape calculation gives the cost per pound. The flash plan and the visibility test set how many pounds must arrive. The meteor estimate removes one more objection. Goddard admits the flash itself is mainly of public interest, and hints at further developments of real scientific value.",
+      "q": "This plan of sending a mass of flash powder to the surface of the moon, although a matter of much general interest, is not of obvious scientific importance.",
+      "p": 68
+     }
+    ]
+   },
+   {
+    "t": "Only building the rocket remains",
+    "l": "Theory and experiment together settle every serious doubt, so what stands between us and any altitude is engineering, not physics.",
+    "k": "join",
+    "b": "Each branch feeds this conclusion. The reason to go is clear. The rocket is the only vehicle and can be redesigned. The theory says exhaust speed rules everything. The experiments show the needed speed is real, even in vacuum. The calculations show the resulting weights are modest, recoverable, and even enough to escape Earth.",
+    "q": "it remains only to perform certain necessary preliminary experiments before an apparatus can be constructed that will carry recording instruments to any desired altitude.",
+    "p": 71,
+    "c": [
+     {
+      "t": "What the paper actually proves",
+      "l": "It proves a jet can reach nearly 8000 feet per second at over 60 percent efficiency, in air or vacuum, and that this makes the weights reasonable.",
+      "b": "These were the points open to reasonable doubt: whether high exhaust speed was possible, whether it was real thrust, and whether the numbers worked out. The paper answers each with measurements, not hopes."
+     },
+     {
+      "t": "What it takes on trust",
+      "l": "The reloading magazine and the staged rocket were never built; Goddard treats them as obviously workable and covered by his patents.",
+      "b": "The paper is not a description of a working model. Goddard also never tried to make the steel chamber light, since a heavy one made the pendulum tests easier. He argues the chamber's weight hardly matters because short, cool shots let one chamber fire many times its weight in powder. Finding the safe charge for each chamber would still need careful testing, as rifle makers know."
+     },
+     {
+      "t": "Hard, but nothing impossible",
+      "l": "Further developments would bring real experimental difficulties, but none that break physical law.",
+      "q": "they depend upon nothing that is really impossible.",
+      "p": 68
+     },
+     {
+      "t": "Engineering is the last barrier",
+      "l": "Once the physics is settled and the untested parts are plainly workable, reaching any height is a matter of building and testing, not of new discoveries.",
+      "k": "join",
+      "b": "The proven results remove the scientific doubts. The untested parts are mechanical, like a gun's reloading action. The admitted difficulties are practical, not physical. What remains is the work of building a light chamber, a magazine and stages, and testing them at the air densities they will meet."
+     }
+    ]
+   }
+  ]
+ }
+}

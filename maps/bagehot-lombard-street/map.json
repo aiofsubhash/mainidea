@@ -1,0 +1,866 @@
+{
+ "slug": "bagehot-lombard-street",
+ "title": "Lombard Street: A Description of the Money Market",
+ "author": "Walter Bagehot",
+ "year": "1873",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #4359 (no printed page numbers; citations give the chapter, I to XIII, or the Appendix)"
+ },
+ "tree": {
+  "t": "Money will not manage itself",
+  "l": "London's money market is the most powerful credit machine ever built and also the most fragile, so the Bank of England, which holds the nation's only real cash reserve, must keep plenty of it and lend it boldly in a panic.",
+  "b": "Bagehot describes Lombard Street, the street of banks in the City of London, as a real machine with real parts, not an abstraction. Its power comes from collecting the whole country's savings in a few hands and lending them out. Its danger comes from the same fact: almost all of that money can be asked for back at once, and the cash kept to repay it is tiny and sits in one place.\n\nThe book's argument runs from that diagnosis to a practical cure. The single-reserve system is strange and risky, but it cannot be replaced, so it has to be run well: a big reserve, a clear duty to lend freely in panics, and a stronger board to do it.",
+  "q": "Money will not manage itself, and Lombard street has a great deal of money to manage.",
+  "p": "Ch. I",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Bagehot, the editor of the Economist, wrote this in 1873, a few years after the crash of the great firm Overend, Gurney and Co. had caused the panic of 1866.",
+    "k": "context",
+    "b": "For decades, writing about money in England had been swallowed by one fight: whether Peel's Act of 1844, which capped how many banknotes the Bank of England could print, saved or ruined the country. Bagehot deliberately steps around it. He thinks the market has changed so much since 1844 that the real story now lies in deposit banking, the huge pile of money people leave with banks.\n\nHe quotes his own Economist articles and the evidence of bankers before Parliament, and he writes as an insider who watched the panics of 1857 and 1866 up close.",
+    "q": "I wish to deal, and to show that I mean to deal, with concrete realities.",
+    "p": "Ch. I"
+   },
+   {
+    "t": "Concentrated money is unequalled economic power",
+    "l": "Because English savings sit in banks instead of under mattresses, London can lend more money, faster, to more people than any city in history.",
+    "b": "Bagehot opens with sheer size. Banks that publish accounts held about 120 million pounds of deposits in London, against 40 million in New York, 13 million in Paris and 8 million in the whole German Empire. That pool is what lets England fund foreign railways, new industries and ordinary trade on credit.",
+    "q": "the greatest combination of economical power and economical delicacy",
+    "p": "Ch. I",
+    "c": [
+     {
+      "t": "Money in banks is borrowable money",
+      "l": "Savings only become power when they are gathered where a borrower can find them, and banks do that gathering.",
+      "b": "France and Germany may hold more cash in total, but it sits in private hoards. Nothing short of a national disaster could pry French savings loose. A banker holding a million can lend it at once, and borrowers know where to go. The same million spread across a nation in small sums helps nobody.",
+      "q": "But the same sum scattered in tens and fifties through a whole nation is no power at all",
+      "p": "Ch. I",
+      "e": "A thousand people each keeping 50 pounds in a drawer can't fund a factory; the same money in one bank can."
+     },
+     {
+      "t": "Borrowed capital lets new men undersell old",
+      "l": "Cheap, reliable credit lets a small trader with borrowed money beat a rich merchant who uses only his own fortune.",
+      "c": [
+       {
+        "t": "The arithmetic of leverage",
+        "l": "A trader who borrows most of his capital needs only to cover the interest on it, so he can charge less and still earn more on his own money.",
+        "b": "A merchant with 50,000 pounds of his own wants 10 percent, so 5,000 a year. A rival with 10,000 of his own borrows 40,000 at 5 percent, paying 2,000 a year. If he also makes 5,000, he keeps 3,000, which is 30 percent on his own stake. He can cut prices and still beat the old merchant. To *discount a bill* means a bank buys a merchant's IOU before it falls due, handing over cash minus interest; this is how such traders borrow.",
+        "q": "there is a steady bounty on trading with borrowed capital",
+        "p": "Ch. I"
+       },
+       {
+        "t": "The cost: lost dynasties and shoddier goods",
+        "l": "Borrowing newcomers push out old merchant families, and in their rush for business they sometimes make worse products.",
+        "b": "Old merchant houses, like those of Venice and Genoa, carried refinement and a reputation they wanted to pass on, so they could not afford small frauds. New men with little money of their own want business now, and win it with cheap, inferior goods. Bagehot blames the decline in the reputation of English goods on them."
+       },
+       {
+        "t": "The gain: a trade that is never sleepy",
+        "l": "New men treat every change as an opportunity, while rich men treat change as a threat, so a borrowing economy adapts faster.",
+        "b": "A wealthy merchant thinks: if things stay as they are, I keep my income. A newcomer thinks: if things change, I might make my fortune. Bagehot borrows the language of evolution: variety and restlessness are how a society improves.",
+        "q": "The rough and vulgar structure of English commerce is the secret of its life",
+        "p": "Ch. I"
+       },
+       {
+        "t": "A commerce that keeps renewing itself",
+        "l": "Leverage, its costs and its restlessness add up to a machine that keeps pulling hungry new traders into business, which helps England win and keep trades.",
+        "k": "join",
+        "b": "The arithmetic explains why borrowers win. The costs are real but are outweighed by the gain in alertness. Together they mean England can always field traders happy with low profits, which makes it hard for foreign rivals to dislodge English trade.",
+        "q": "England has a special machinery for getting into trade new men who will be content with low prices",
+        "p": "Ch. I"
+       }
+      ]
+     },
+     {
+      "t": "Lombard Street moves money between regions",
+      "l": "London acts as a broker, taking the surplus savings of farming counties and lending them to busy manufacturing counties.",
+      "b": "Agricultural counties like Somerset and Hampshire save more than they can safely lend at home. Their local banks send the money to London bankers and bill brokers, who use it to discount bills from Yorkshire and Lancashire. Because bills only exist where trade is brisk, money flows automatically toward profitable trades: a bad harvest floods London with corn bills, a slump in iron dries up iron bills.",
+      "q": "English capital runs as surely and instantly where it is most wanted, and where there is most to be made of it, as water runs to find its level.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Ready money wins sudden new trades",
+      "l": "Whoever has floating money on hand can grab a new opportunity first, which is why England often wins trades that geography seemed to give others.",
+      "b": "Everyone predicted the Suez Canal would shift Eastern trade back to Mediterranean ports. Tocqueville named the Greeks, Italians and Dalmatians as its future users. Instead the English used it most, because only they had the capital ready to build the large steamers the canal needed. The point is not that England has rich people, every country does, but that its money is instantly lendable."
+     },
+     {
+      "t": "English trade runs on borrowed money",
+      "l": "Mobile savings, cheap leverage, regional flows and quick reactions combine into an economy that could not function without bank credit.",
+      "k": "join",
+      "b": "Each part shows the same pool of borrowable money at work: making money findable, letting newcomers compete, steering capital to where it pays, and grabbing new trades. Together they mean England's whole commerce now depends on its banking system working.",
+      "q": "English trade is become essentially a trade on borrowed capital",
+      "p": "Ch. I"
+     }
+    ]
+   },
+   {
+    "t": "That power rests on a tiny reserve",
+    "l": "Nearly all the money in Lombard Street can be demanded at short notice, yet the cash kept to repay it is very small and sits in one bank.",
+    "b": "Power and danger rise together. A *reserve* is the cash a bank keeps idle so it can pay anyone who asks for their money back. Bagehot shows that England's whole credit system has one real reserve, and a small one.",
+    "c": [
+     {
+      "t": "Most of the money is payable on demand",
+      "l": "The depositors who own Lombard Street's millions can ask for them any day, and in a panic some do.",
+      "b": "Since the Franco-German war, London has also become banker to Europe, holding large sums of foreign money that could be called home in a fright. In 1866 a much smaller foreign sum was withdrawn, at great cost and suffering."
+     },
+     {
+      "t": "No country ever kept so little cash",
+      "l": "England's ratio of cash reserve to bank deposits is the smallest of any country, now or ever.",
+      "b": "The Appendix puts it in figures: the Bank of England and London joint stock banks held about 11 percent of their liabilities in cash, against 25 percent at the Bank of France and 47 percent in German banks. Even that overstates England's safety, since the same cash also stands behind every country, Scottish and Irish bank.",
+      "q": "a bystander almost trembles when he compares its minuteness with the immensity of the credit which rests upon it.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Every reserve ends at the Bank of England",
+      "l": "Each bank keeps its spare cash with a bigger bank, and the chain always ends at one place: the Bank of England's banking department.",
+      "q": "You always come back to the Bank of England at last.",
+      "p": "Ch. II",
+      "c": [
+       {
+        "t": "Banks bank with the Bank",
+        "l": "London banks keep their reserves on deposit at the Bank of England, just as ordinary people keep money with a banker.",
+        "b": "Guarding piles of gold is costly and worrying, so everyone shifts the job to someone they trust. Country bankers send their spare money to London; Scottish and Irish banks do the same. Bill brokers deposit with London banks, which deposit with the Bank. The convenience comes with a risk: if the Bank fails, they all fail."
+       },
+       {
+        "t": "The Bank lends out the reserves it holds",
+        "l": "The Bank of England lends part of the reserves other banks leave with it, so the cash actually standing behind everyone is smaller still.",
+        "b": "Suppose banks deposit 5 million of reserves and the Bank keeps two fifths in cash and lends the rest. Then only 2 million stands behind all the liabilities of all those banks. Before 1844 the Bank's reserve fell nearly to nothing in 1825; after 1844 the law capping notes had to be suspended in 1847, 1857 and 1866 because the banking department ran empty.",
+        "e": "It is like several families each leaving their emergency fund with one neighbour, who then lends most of it out."
+       },
+       {
+        "t": "London became Europe's only settling-house",
+        "l": "Since the Bank of France stopped paying gold for its notes in 1870, anyone in Europe needing gold in a hurry has to get it from London.",
+        "b": "Paris used to share the job of settling international payments. Once its notes were no longer reliably convertible, even tiny doubts about value made Paris useless for finely calculated exchange deals. London, which receives and pays more than any other city, became the natural clearing house, and foreign money now has to sit there.",
+        "q": "London has become the sole great settling-house of exchange transactions in Europe, instead of being formerly one of two.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "One reserve for a nation and a continent",
+        "l": "The Bank's cash is the final reserve of London, of the whole United Kingdom, and now of much of Europe's gold payments too.",
+        "k": "join",
+        "b": "Banks parking reserves with the Bank, the Bank lending part of them, and foreign demand landing on London all point to one place. Any large cash payment, domestic or foreign, must in the end come out of one fund."
+       }
+      ]
+     },
+     {
+      "t": "Experience cannot vouch for the system",
+      "l": "The system is too new and too large for its long history to prove it safe, and even famous firms have proved reckless.",
+      "b": "Since 1844 the liabilities of the four big London joint stock banks have grown from about 10.6 million to over 60 million pounds. A system that handled a few millions safely may fail with many millions. And discretion can't be assumed: Overend, Gurney and Co., once second only to the Bank, lost its partners' fortunes and then its shareholders' capital in six years of reckless lending.",
+      "q": "We cannot appeal, therefore, to experience to prove the safety of our system as it now is, for the present magnitude of that system is entirely new.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "The nation's solvency hangs on one board",
+      "l": "Because every merchant depends on some banker and every banker on the Bank of England, the whole country's ability to pay depends on one company's directors.",
+      "k": "join",
+      "b": "Demand liabilities, a record-low cash ratio, reserves funnelled into one bank and an untested scale all add up to this: one board of directors is, in fact if not in name, trustee for the reserve of the whole nation.",
+      "q": "On the wisdom of the directors of that one Joint Stock Company, it depends whether England shall be solvent or insolvent.",
+      "p": "Ch. II"
+     }
+    ]
+   },
+   {
+    "t": "The one-reserve system is a historical accident",
+    "l": "Nobody designed a system with a single reserve; it grew out of how banking spread in England and the special privileges the state gave one bank.",
+    "c": [
+     {
+      "t": "Deposit banking grows out of older banking",
+      "l": "Banks are not founded to take deposits; they are founded for urgent needs and only later win the trust that lets them take deposits.",
+      "q": "New wants are mostly supplied by adaptation, not by creation or foundation.",
+      "p": "Ch. III",
+      "c": [
+       {
+        "t": "Deposit banking needs many to trust a few",
+        "l": "A deposit system only works when huge numbers of people all agree to hand their money to a handful of bankers, which is hard to get started.",
+        "b": "It looks simple once it exists, but people dislike letting money out of sight without security. Even in the 1870s, French country towns had no cheque books; people kept their cash at home in a strongbox.",
+        "q": "Its essence is that a very large number of persons agree to trust a very few persons, or some one person.",
+        "p": "Ch. III"
+       },
+       {
+        "t": "Early banks were built for other jobs",
+        "l": "The first banks lent to governments, guaranteed good coin, or moved money between towns, and only later took deposits.",
+        "b": "Genoa's Bank of St. George began as a company lending to the city government. Banks in Amsterdam and Hamburg were set up so merchants could pay in reliable bank money instead of clipped and worn foreign coins. Others specialised in remittance, sending money to distant places. Being trusted for one job, they came to be trusted for another."
+       },
+       {
+        "t": "Note issue is the road to deposits",
+        "l": "Banks win public trust first by issuing paper notes, because people only have to accept the notes and not cash them in.",
+        "b": "A banker can push his notes out himself, paying wages and making loans with them. To get deposits he must wait for others to come to him. Once people hold piles of a banker's notes, they notice they already trust him with no reward, and start depositing instead. The Bank of Dundee, founded in 1763, lived on its notes for almost thirty years before receiving any deposits.",
+        "q": "A paper circulation is begun by the banker, and requires no effort on the part of the public",
+        "p": "Ch. III"
+       },
+       {
+        "t": "Local issuers spread banking fastest",
+        "l": "Many small local banks issuing notes spread banking quicker than one central bank, because locals know whom they can safely lend to.",
+        "b": "Swiss cantonal banks had far more deposits than notes; the Bank of France, a single monopoly issuer, had seven times more notes than deposits. A manager sent from the capital doesn't know the district, and the craftiest borrowers find him first."
+       },
+       {
+        "t": "Only safe, honest countries got there",
+        "l": "Note issue, and so deposit banking, can only take root where people don't fear invasion, revolution or a cheating government.",
+        "b": "In war or revolution everyone wants gold, and note-issuing banks face runs. Holland and Germany lived under constant threat of invasion. France was calm before 1789, but John Law's scheme, which paid off national debts in worthless paper, made the French distrust paper for generations."
+       },
+       {
+        "t": "Why London is full of money",
+        "l": "England and Scotland, safe and with many local note-issuing banks, grew a dense deposit system whose savings all flowed to London.",
+        "k": "join",
+        "b": "Needing many to trust few, starting from other jobs, using notes as the bridge, spreading through local banks, and enjoying peace: only Britain had all of these together. So country banks collected the nation's savings and sent them up to London.",
+        "q": "in consequence London is full of money, and all continental cities are empty as compared with it.",
+        "p": "Ch. III"
+       }
+      ]
+     },
+     {
+      "t": "The Bank of England was born to fund a war",
+      "l": "The Bank began in 1694 as a political finance company that lent money to a cash-starved government fighting France.",
+      "b": "Charles II had wrecked state credit by shutting the Exchequer and ruining the goldsmith bankers who kept their reserves there. William III's new government, born of a revolution, could not borrow. A group of Whig City men lent it 1.2 million pounds at 8 percent in return for being incorporated as the Bank of England. That debt helped keep James II from returning.",
+      "q": "But in its origin it was not only a finance company, but a Whig finance company.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Three privileges made it the bank",
+      "l": "In return for its loans, the Bank got the government's account, a monopoly of limited liability, and the sole right among companies to issue notes in England.",
+      "b": "- **Government balances**: people reasoned that if the state trusted the Bank, so could they.\n- **Limited liability**: until recently no other bank could protect its owners' private fortunes, so careful merchants willingly became its directors.\n- **Exclusive banking**: an Act of 1742 barred any partnership of more than six from issuing short-dated notes, which in time gave the Bank a monopoly of notes in London and was long read as banning other deposit companies too.",
+      "q": "If the Government is right in trusting the Bank of England with the great balance of the nation, I cannot be wrong in trusting it with my little balance.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "The state can no longer stand aside",
+      "l": "Because the government keeps its own money in the Bank and helped create its supremacy, it cannot simply let the money market look after itself.",
+      "b": "Bagehot agrees in principle that banking is a trade and governments should leave trades alone. But that only works if the government keeps its own money. Once its revenue sits in one bank, a failure of that bank would leave the state unable to pay its debts or salaries.",
+      "c": [
+       {
+        "t": "A government should keep its own money",
+        "l": "While banking is still unsafe, a government should hold its own cash rather than prop up and favour any one bank.",
+        "b": "Losing a little interest on idle state cash is a small cost. Trusting a bad bank, or rescuing it by tying national credit to it, is a great one. In a mature system of many banks, the state could spread its deposits among several, take security from each, and withdraw its favour as punishment for folly.",
+        "q": "any aid to a present bad Bank is the surest mode of preventing the establishment of a future good Bank.",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "Pitt's 1797 restriction gave the Bank a charmed life",
+        "l": "When Pitt forbade the Bank to pay gold for its notes in 1797, he removed the fear of failure that keeps every bank careful.",
+        "b": "From 1797 to 1819 the Bank could not be asked for gold, so it could not be in danger. Its directors came to feel above ordinary banking anxiety, and the public came to expect the government to rescue the Bank whenever needed. The later suspensions of the 1844 Act deepened that expectation, which tends to bring about what it expects.",
+        "q": "A bank of issue, which need not pay its notes in cash, has a charmed life",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "Four built-in evils of one reserve",
+        "l": "A single state-made reserve is more likely to need state help, is smaller, depends on one board, and is pushed by shareholders to be smaller still.",
+        "b": "- A system created by state aid is likelier to require state aid.\n- One reserve means less spare cash overall, so any mistake matters more.\n- One board's wisdom can't be averaged against many competitors.\n- That board's shareholders want higher dividends, which means less idle cash, while the public needs more.",
+        "q": "being created by state aid, it is more likely than a natural system to require state help.",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "The Chancellor must voice public opinion",
+        "l": "Having created and weakened the system, the finance minister must help the Bank do its duty, chiefly by expressing the public's judgement of it.",
+        "k": "join",
+        "b": "The state chose favouritism over self-reliance, removed the Bank's fear of failure, and built in four standing weaknesses. Since self-interest can no longer discipline the Bank, public approval and blame must, and the Chancellor of the Exchequer is the natural voice of that opinion.",
+        "q": "Under a natural system of banking we should have relied on self-interest, but the State prevented that; we now rely on opinion instead",
+        "p": "Ch. IV"
+       }
+      ]
+     },
+     {
+      "t": "Free banking would be a republic of equals",
+      "l": "Left alone, banking, like cotton spinning, would produce many banks of similar size, each keeping its own reserve.",
+      "b": "In Manchester, Liverpool and Scotland no single bank dominates, and no joint stock bank leads so far that others hand it their reserves. Such banks, each fearing for its own credit, would keep good reserves and lend freely in a panic to show their strength.",
+      "q": "A monarchy in any trade is a sign of some anomalous advantage, and of some intervention from without.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Not designed, but here to stay",
+      "l": "The single reserve grew from slow habits and old privileges, not from anyone's plan, and it now differs sharply from what free banking would produce.",
+      "k": "join",
+      "b": "The way deposit banking spread, the Bank's wartime birth, its three privileges and the state's entanglement all piled advantages onto one bank until every other bank leaned on it. Set beside the natural republic of many banks, the result is an anomaly, built up without anyone choosing it.",
+      "q": "Thus our one reserve system of banking was not deliberately founded upon definite reasons; it was the gradual consequence of many singular events",
+      "p": "Ch. III"
+     }
+    ]
+   },
+   {
+    "t": "The money market swings by its nature",
+    "l": "Interest rates, prices and confidence rise and fall in regular waves, so the system is far more fragile at some moments than others.",
+    "q": "When we understand that Lombard Street is subject to severe alternations of opposite causes, we should cease to be surprised at its seeming cycles.",
+    "p": "Ch. VI",
+    "c": [
+     {
+      "t": "The Bank sets prices like a big holder",
+      "l": "The Bank of England doesn't command the price of money; it just names a minimum rate as the biggest seller, and others price around it.",
+      "b": "Money's value is set by supply and demand like anything else. The Bank announces the lowest rate at which it will lend, and since the market usually needs some of its money, others can't go much below. If its business shrinks, the Bank lowers its rate, a bit like a Dutch auction where the seller comes down until he finds buyers.",
+      "q": "It has the power of a large holder of money, and no more.",
+      "p": "Ch. V",
+      "c": [
+       {
+        "t": "Cheap money undoes itself",
+        "l": "If a bank lends extra money cheaply, prices rise, people need to borrow more, and the rate climbs right back up.",
+        "b": "Borrowers use loans to buy, which pushes up prices. Higher prices mean everyone needs bigger loans, and their assets are worth more to borrow against. With convertible notes there is a third effect: high prices draw in imports, gold flows out, and the reserve-holder must raise rates. So a bank can move the rate for a moment but not its average.",
+        "q": "a stimulated market soon becomes a tight market",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Money swings harder than other goods",
+        "l": "Money's price jumps wildly because merchants must have it at any cost when bills fall due, yet it quickly becomes a glut when idle.",
+        "b": "A merchant who must pay tomorrow will borrow today at any price, which sends rates soaring in a panic. But good securities to lend on are limited, and much of London's money is held by banks and brokers who pay interest on it and must lend it at whatever rate they can get, or be ruined.",
+        "q": "money easily becomes a 'drug,' as the phrase is, and there is soon too much of it.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "The Bank controls swings, not the level",
+        "l": "The reserve-holder can't change the long-run price of money, but it decides how far that price lurches up and down.",
+        "k": "join",
+        "b": "Because cheap money corrects itself, the Bank has no lasting power over rates. Because money swings sharply, its short-term moves matter enormously. Badly managed, rates lurch from excitement to collapse; well managed, they stay near the average, and trade steadies too.",
+        "q": "These banks can in no degree control the permanent value of money, but they can completely control its momentary value.",
+        "p": "Ch. V"
+       }
+      ]
+     },
+     {
+      "t": "Booms and busts follow a regular cycle",
+      "l": "Good times and bad times spread through the whole economy and tend to reverse themselves, giving the market its rhythm.",
+      "c": [
+       {
+        "t": "Trouble in one trade spreads to all",
+        "l": "When work is divided, every industry is another's customer, so a slump in one spreads through all and bounces back.",
+        "b": "If industry A suffers, B, C and D, which sold to it, stand idle, and their customers in turn suffer, all down the alphabet. The biggest case is food: when corn is dear, workers have less to spend on clothes and drink, and every trade slows. When corn is cheap, the reverse happens and the whole machine speeds up.",
+        "q": "the loss of one spreads and multiplies through all",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Credit itself waxes and wanes",
+        "l": "Willingness to trust swings with memory: after a disaster everyone distrusts, and once it is forgotten everyone trusts again.",
+        "b": "Good credit is a real boost to output: goods sell faster and middlemen borrow easily to move more of them. Bad credit slows everything.",
+        "q": "In England, after a great calamity, everybody is suspicious of everybody; as soon as that calamity is forgotten, everybody again confides in everybody.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Idle savings breed manias",
+        "l": "When savings pile up faster than safe investments, savers rush into wild schemes, and banks turn the surplus into rising prices.",
+        "b": "In the 1690s and the South Sea Bubble, savers poured money into diving companies, perpetual motion wheels and even an undertaking whose purpose would be revealed later. In England, where surplus savings sit in banks, the effect goes further: bankers lend more to merchants, more is bought, and prices rise across the economy. A long spell of very low interest acts like a fall in the value of gold.",
+        "q": "John Bull can stand many things, but he cannot stand two per cent",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Boom prosperity is partly an illusion",
+        "l": "Real gains come from producing more, but a general rise in prices only makes people feel richer, since what they gain selling they lose buying.",
+        "b": "Rising prices hurt people on fixed incomes and give a windfall to owners of existing coal mines and ironworks. The real part of a boom depends on every industry running fully, which a single bad harvest can break.",
+        "q": "This prosperity is precarious as far as it is real, and transitory in so far as it is fictitious.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Cheap money ends in dear money",
+        "l": "The plentiful lending that lifts prices soon makes trade need more money than exists, so rates jump and prices fall.",
+        "b": "Higher prices and more trade mean merchants must borrow more to carry on, whatever the rate. Trade counts in hundreds of millions while loanable money counts in millions, so a surplus quickly turns into a shortage. Overtrading by the sanguine, bubble companies collapsing and frauds discovered all speed the turn.",
+        "q": "a long-continued low rate of interest is almost always followed by a rapid rise in that rate.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Panics strike a weakened trust",
+        "l": "By the end of a boom, trust has been quietly undermined, so a small shock can do great damage and a big one can nearly destroy credit.",
+        "k": "join",
+        "b": "Trades dragging each other down, credit swinging with memory, idle savings fuelling manias, illusory prosperity and the turn from cheap to dear money all converge at one point: the late boom and early bust, when the whole structure is most delicate.",
+        "q": "The peculiar essence of our banking system is an unprecedented trust between man and man",
+        "p": "Ch. VI"
+       }
+      ]
+     },
+     {
+      "t": "Any accident can set off a run",
+      "l": "A bad harvest, a war scare or the fall of a trusted firm can all trigger a sudden demand for cash, and they all need the same defence.",
+      "b": "Some writers sort panics by their cause. Bagehot thinks this gains little: in a country where cash is scarce and demand debts are huge, any large unexpected call on the reserve can shatter credit.",
+      "q": "we must prepare for all of them in the same way, by keeping a large cash reserve.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "The reserve decides how bad times go",
+      "l": "Because swings and shocks are inevitable, the size of the banking reserve matters more than anything else in getting through them.",
+      "k": "join",
+      "b": "The Bank governs the size of the swings, the cycle guarantees fragile moments, and accidents will strike at those moments. A large reserve sustains credit just by being seen; a shrinking one feeds fear.",
+      "q": "Whether the times of adversity are well met or ill met depends far more on this than on any other single circumstance.",
+      "p": "Ch. VI"
+     }
+    ]
+   },
+   {
+    "t": "The reserve-holder must lend boldly in a panic",
+    "l": "Whoever holds the final reserve must raise interest rates to stop gold leaving the country and lend freely at those rates to anyone with good security.",
+    "q": "in a panic the holders of the ultimate Bank reserve (whether one bank or many) should lend to all that bring good securities quickly, freely, and readily",
+    "p": "Ch. VII",
+    "c": [
+     {
+      "t": "Two kinds of drain need opposite cures",
+      "l": "Gold leaving for abroad calls for higher interest rates; fear at home calls for generous lending, and the two often come together.",
+      "c": [
+       {
+        "t": "Raise the rate to stop a foreign drain",
+        "l": "When gold flows abroad, for example to pay for imported corn, the reserve-holder should raise interest rates at once to pull money back.",
+        "b": "A higher London rate brings foreign bankers' money in quickly, and more slowly lowers prices, cutting imports and boosting exports. *Bullion* is gold or silver by weight, the only cash that counts between countries. From 1860 the Bank followed Goschen's advice to raise its rate in steps of one percent, not half a percent, and in 1864 it weathered a huge silver drain to India with no panic.",
+        "q": "That instrument is the elevation of the rate of interest.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Lend freely to stop a panic at home",
+        "l": "A domestic panic is the belief that you have no money, so the cure is to show you have it by lending it.",
+        "b": "The instinct is to hoard a fund under pressure. But discredit means an opinion that you can't pay, and hoarding confirms it. The time to save up is before; the reserve built in ordinary times is meant to be spent in extraordinary ones.",
+        "q": "A panic, in a word, is a species of neuralgia, and according to the rules of science you must not starve it.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "When both strike, lend a lot at high rates",
+        "l": "If gold is leaving and the public is frightened at once, first raise rates to stop the drain, then lend massively at those high rates.",
+        "b": "Unless the foreign outflow stops, the Bank keeps getting poorer and the fear keeps returning. But any hint that money can't be had at any price turns alarm into madness. So the answer is both medicines together.",
+        "q": "Very large loans at very high rates are the best remedy for the worst malady of the money market when a foreign drain is added to a domestic drain.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "A reserve is kept in order to be spent",
+        "l": "It sounds contradictory to hoard the nation's last cash and then lend it out, but lending it in a crisis is exactly what it is for.",
+        "k": "join",
+        "b": "Raising rates protects the reserve, lending in panics uses it, and doing both at once shows they are two sides of one job. The final treasury is also the last lender.",
+        "q": "we keep that treasure for the very reason that in particular cases it should be lent.",
+        "p": "Ch. II"
+       }
+      ]
+     },
+     {
+      "t": "How a panic spreads",
+      "l": "A panic starts as gossip, makes everyone scramble for cash, knocks out smaller dealers, and ends with all borrowers crowding at one door.",
+      "q": "A panic grows by what it feeds on",
+      "p": "Ch. II",
+      "c": [
+       {
+        "t": "Rumour first, then a rush to borrow",
+        "l": "Early panic is vague talk about who might be in trouble, and everyone responds by borrowing while they still can.",
+        "b": "Merchants bring in bills for discount weeks early to strengthen themselves. A banker hates to refuse a regular customer in case people say he is short of money. Smaller money dealers, whose credit is thin, run to the big dealers for advances.",
+        "q": "At first, incipient panic amounts to a kind of vague conversation: Is A. B. as good as he used to be?",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Old debts can only be paid with new loans",
+        "l": "Merchants pay their bills by discounting other bills, so when banks and bill brokers stop lending, sound merchants can't pay.",
+        "b": "A Manchester warehouseman buys on credit and sells on credit. To pay the maker, he must discount the bills his shopkeeper customers gave him. When ordinary banks stop renewing loans and bill brokers, who keep almost no idle cash, stop discounting, the chain breaks. The bills banks hold can only be paid if someone else pours in new money.",
+        "q": "All our mercantile community must obtain new loans to pay old debts.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "In a panic nothing can be sold",
+        "l": "Even government bonds, normally the easiest thing to sell, find no buyers in a general panic unless the Bank lends to the buyers.",
+        "b": "*Consols* were British government bonds, said to be sellable even on a Sunday. Bankers count them as reserve. But in a general panic every banker wants to sell at once and nobody has fresh money to buy. Country banks, which keep their spare money in London, come up to claim it too.",
+        "q": "In a great panic, Consols cannot be sold unless the Bank of England will advance to the buyer",
+        "p": "Ch. II"
+       },
+       {
+        "t": "All new money must come from one place",
+        "l": "At the height of a panic, the Bank of England is the only lender left, so the whole strain falls on it.",
+        "k": "join",
+        "b": "Rumour sets off the scramble, the scramble cuts off the loans merchants need, and with no buyers for securities, everyone ends at the Bank. In the worst of the 1866 crisis, even 50,000 pounds of fresh money could not be borrowed on Consols anywhere else. No bank ever faced such a demand, because none ever held the reserve of such a nation."
+       }
+      ]
+     },
+     {
+      "t": "The Bank cannot save itself by standing aside",
+      "l": "Some directors believed the Bank could stop lending and survive alone while others failed; Bagehot shows this is impossible.",
+      "q": "But ultimate banks have no similar rear-guard to rely upon.",
+      "p": "Ch. II",
+      "c": [
+       {
+        "t": "It cannot refill by calling in loans",
+        "l": "If the Bank stops discounting, the bills it already holds won't be paid, and if it tries to sell bonds, nobody can buy them.",
+        "b": "Merchants can only repay by borrowing anew. With no new money anywhere else, refused discounts just pile up as bills returned unpaid. And since the Bank is the only lender on stock, its own attempt to sell would fail almost completely.",
+        "q": "The notion that the Bank of England can stop discounting in a panic, and so obtain fresh money, is a delusion.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "The clearing house would break down",
+        "l": "If the Bank held back, people would stop accepting cheques, the system for settling payments would collapse, and the run would reach the Bank itself.",
+        "b": "The *clearing house* is where bankers settle cheques against each other each afternoon, so little cash changes hands. In terror, a creditor refuses a cheque and demands banknotes before handing over securities. His debtor can't sell the securities until he has them, so he fails, and the failure passes down a chain. Banks would pull their deposits from the Bank, and its banking department, created only in 1844 and already rescued three times, has little prestige to fall back on.",
+        "q": "On settling day, without the Clearing-house, there would be a mass of failures, and a bundle of securities.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "The only safe plan is the brave plan",
+        "l": "Lending nothing ruins the Bank, and lending a lot then stopping ruins it too, so its best chance is to lend on every good security.",
+        "k": "join",
+        "b": "Since it can't raise money by calling in loans and can't keep its deposits if the payments system collapses, the Bank has no privileged escape. It must do what any holder of the final reserve must do, and lend out of fear for itself, not out of charity.",
+        "q": "This policy may not save the Bank; but if it do not, nothing will save it.",
+        "p": "Ch. VII"
+       }
+      ]
+     },
+     {
+      "t": "Two rules for lending in a panic",
+      "l": "Lend only at a very high rate of interest, and at that rate lend as much as people ask on any good security.",
+      "c": [
+       {
+        "t": "Charge a very high rate, early",
+        "l": "A steep rate early in the panic discourages people from borrowing just in case and protects the reserve for those who need it.",
+        "b": "The high rate works like a fine. Nobody borrows out of idle precaution without paying well for it.",
+        "q": "This will operate as a heavy fine on unreasonable timidity",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Lend on every good security",
+        "l": "The Bank should accept anything that bankers normally accept as safe in ordinary times, because refusing even one good borrower spreads terror.",
+        "b": "The unsound are a feeble minority; the people to protect are the sound ones with good security. The Bank readily lent on bills, Consols and India bonds, but no one knew whether it would lend on railway debenture stock, which Bagehot thought safer than India stock. In a panic the Bank is the only lender, so its normal habits shouldn't limit what it accepts.",
+        "q": "But the way to cause alarm is to refuse some one who has good security to offer.",
+        "p": "Ch. VII",
+        "e": "Word that the Bank turned away a solid borrower would cross the City in half an hour and make every other loan useless."
+       },
+       {
+        "t": "Money is dear, but it can be had",
+        "l": "The point of both rules is to spread one belief: borrowing will be expensive, but nobody sound will be refused.",
+        "k": "join",
+        "b": "The high rate keeps the reserve from being wasted; lending on all good security removes the fear of being cut off. Together they tell the market that ruin isn't coming, and once people believe they can get money in a day or two, they stop running for it.",
+        "q": "What is wanted and what is necessary to stop a panic is to diffuse the impression, that though money may be dear, still money is to be had.",
+        "p": "Ch. II"
+       }
+      ]
+     },
+     {
+      "t": "The Bank's record of an unowned duty",
+      "l": "The Bank has often done roughly the right thing, but late and reluctantly, because it never accepted that this was its duty.",
+      "c": [
+       {
+        "t": "Directors deny the duty",
+        "l": "Leading directors insisted the Bank was just a bank like any other with no special obligation to support the market.",
+        "b": "Before 1844 the Bank was blamed or praised as manager of the paper currency. The 1844 Act made the currency run automatically, and people wrongly concluded the Bank had no public duty left. After the Governor in 1866 said the Bank had done its duty of supporting the banking community, director Thomson Hankey attacked the Economist for drawing that conclusion. His vague promise to bear a fair share leaves no one knowing what the Bank will do next time.",
+        "q": "the most mischievous doctrine ever broached in the monetary or banking world in this country",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "A dismal record from 1825 to 1857",
+        "l": "In crisis after crisis, the Bank let its reserve fall to dangerously low levels before acting.",
+        "b": "Its gold fell from about 10.7 million in 1824 to 1.3 million in 1825. In 1837 to 1839 it had to borrow 2 million from the Bank of France. In 1847 the banking reserve dropped to about 1.2 million, and in 1857 to under 1 million, and the government had to authorise breaking the 1844 Act. Bagehot traces this to directors who lacked both good principles and a guiding routine, since the old cash traditions had died during 22 years of suspended payments.",
+        "q": "A more miserable catalogue than that of the failures of the Bank of England to keep a good banking reserve in all the seasons of trouble between 1825 and 1857 is scarcely to be found in history.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "1825: lending by every means calmed the City",
+        "l": "The 1825 panic stopped within days once the Bank, after first refusing, lent on every kind of security it could.",
+        "b": "At first the Bank tried to protect its tiny reserve by lending as little as possible, and the country came within a day of falling back on barter. Then, at the government's urging, it reversed course, and the panic subsided. Bagehot praises the reversal and censures the delay.",
+        "q": "We lent it … by every possible means and in modes we had never adopted before",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Hesitant lending is the worst policy",
+        "l": "Lending a great deal while seeming unsure whether to continue costs the money without buying the confidence.",
+        "b": "Even in 1866, the panic in which the Bank behaved best, a report that it hesitated to lend on Consols made the panic much worse. Either refuse outright or lend boldly so the public believes you will keep lending.",
+        "q": "To lend a great deal, and yet not give the public confidence that you will lend sufficiently and effectually, is the worst of all policies",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Doing the duty without owning it",
+        "l": "Since 1857 the Bank keeps a decent reserve and lends heavily in panics, yet still won't commit to doing so, which leaves everyone guessing.",
+        "k": "join",
+        "b": "Denial, the bad years, the 1825 rescue and the cost of hesitation point the same way: practice has improved, but without a declared principle the public can never be sure what the Bank will do at the decisive moment.",
+        "q": "They have never acknowledged the duty; some of them, as we have seen, deny the duty; still they have to a considerable extent begun to perform the duty.",
+        "p": "Ch. VII"
+       }
+      ]
+     },
+     {
+      "t": "Confidence is the real cure",
+      "l": "What calms a panic is the public's belief that the reserve is big enough and will be used well.",
+      "k": "join",
+      "b": "Treating the two drains correctly, understanding how panics spread, seeing that the Bank has no escape, following the two rules, and learning from its record all lead here. Until the Bank's policy is clear and known, England will suffer more crises, and more terror in them, than it needs to.",
+      "q": "The best palliative to a panic is a confidence in the adequate amount of the Bank reserve, and in the efficient use of that reserve.",
+      "p": "Ch. VII"
+     }
+    ]
+   },
+   {
+    "t": "The keepers are badly fitted for the job",
+    "l": "The Bank of England, the joint stock banks, the private banks and the bill brokers are each governed or organised in ways that put extra strain on the one reserve.",
+    "c": [
+     {
+      "t": "Amateur directors with little at stake",
+      "l": "The nation's reserve is run by part-time merchants who aren't trained bankers, lose little if the Bank fails, and face shareholders wanting it smaller.",
+      "b": "Idle cash earns nothing. The London and Westminster Bank kept about 13 percent of its liabilities idle; the Bank's banking department kept over 40 percent, so shareholders keep pressing for higher dividends. Ordinary banks are held back by fear for their credit, but nobody fears for the Bank, despite its near failures in 1797, 1825 and three times since 1844.",
+      "q": "there is a faith in the Bank, contrary to experience, and despising evidence.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "A board run by rotation",
+      "l": "The Bank's government changes its leaders every two years, promotes by seniority and bars trained bankers.",
+      "q": "In theory, nothing can be worse than this government for a bank",
+      "p": "Ch. VIII",
+      "c": [
+       {
+        "t": "Governors change every two years",
+        "l": "The Governor and Deputy Governor serve two-year turns, so the Bank has no permanent chief executive like the general manager of an ordinary bank.",
+        "b": "Directors are chosen young so they reach the chair, about twenty years later, still vigorous. The Governor must be present daily and effectively does the manager's job. A new Governor, cautious by temperament, usually hesitates to raise the rate in time, which only makes a sharper rise necessary later.",
+        "q": "But in the Bank of England there is no fixed executive.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Seniority rules and bankers are barred",
+        "l": "Power sits with older ex-Governors in a committee chosen by seniority, while by old custom no practising banker may be a director.",
+        "b": "Young directors retire in rotation and have little influence. The Committee of Treasury, made up of all who have passed the chair, holds vague but large powers. Bankers were once excluded as rivals. The court of 26 meets weekly for a short time, and if it sits long the Stock Exchange gets nervous.",
+        "q": "The Bank directors may be blamed for many things, but they cannot be blamed for the changeableness and excitability of a neocracy.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Merchants lack a banker's caution",
+        "l": "Merchants are used to taking risks for big profits, but a banker earning only interest must be far more wary.",
+        "b": "A merchant adds 10 to 15 percent profit to his goods; a banker earns only interest, so he can afford far fewer bad debts. He also handles other people's money payable on demand and must always check his reserve. Bagehot thinks the Bank's long run of errors came from directors treating its business like their own.",
+        "q": "Adventure is the life of commerce, but caution, I had almost said timidity, is the life of banking",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Honest management, deplorable policy",
+        "l": "This board of upright merchants has kept the Bank remarkably free of bad debts and scandal, yet often managed the reserve badly.",
+        "k": "join",
+        "b": "Shifting leaders, rule by age and the absence of trained bankers leave sound judges of bills without a steady hand on the reserve. The directors act like the sensible merchants they are, following the received opinions of their day, which is excellent for lending and poor for the national reserve.",
+        "q": "In all its history I do not know that its name has ever been connected with a single large and discreditable bad debt.",
+        "p": "Ch. VIII"
+       }
+      ]
+     },
+     {
+      "t": "Joint stock banks: huge success, hidden government",
+      "l": "The big shareholder-owned banks are extremely profitable, but they keep small reserves and don't disclose who really runs them.",
+      "q": "The Joint Stock Banks of this country are a most remarkable success.",
+      "p": "Ch. IX",
+      "c": [
+       {
+        "t": "Capital is a guarantee, not a tool",
+        "l": "A bank's own capital mainly reassures depositors, so a small amount supports a huge business, which is why old banks earn so much.",
+        "b": "Banking should be simple: lend only on securities that are easy to sell and understand. Of 110 banks, more than a quarter of the capital earned over 15 percent. The best payers were old banks whose long-built credit gives them a *privileged opportunity* that no newcomer can match. Part of their profit also comes from keeping much of their reserve with bill brokers at interest rather than in idle cash.",
+        "q": "The business of banking ought to be simple; if it is hard it is wrong.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "A sanguine manager is the real danger",
+        "l": "A large board can't really supervise a big bank, so power drifts to the general manager, whose honest mistakes are far costlier than any fraud.",
+        "b": "Directors give only their spare time, meetings of fifteen or more can't examine much, and paying them for full attention would cost too much. The cure is a small standing committee that meets constantly, knows every large borrower and watches the manager. Directors attending by rotation won't do, because decisions must pass through the same minds.",
+        "q": "the mistakes of a sanguine manager are, far more to be dreaded than the theft of a dishonest manager.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Publish who really runs the bank",
+        "l": "If one opaque bank fails, the public will suspect all of them, so banks should openly name their managing committees now.",
+        "b": "A disclosure made after a disaster would be met with suspicion. Depositors and shareholders deserve to know who disposes of their money.",
+        "q": "One terra incognita being seen to be faulty, every other terra incognita would be suspected.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "A big bank failure means a national panic",
+        "l": "Because the reserve is small and these banks are huge, their governance is everyone's business, not just their shareholders'.",
+        "k": "join",
+        "b": "Thin capital, weak supervision and secrecy together mean one badly run giant could fall and drag down trust in all. Its fall would hit the system like Overend's did.",
+        "q": "no cause is more capable of producing a panic, perhaps none is so capable, as the failure of a first-rate joint stock bank in London.",
+        "p": "Ch. IX"
+       }
+      ]
+     },
+     {
+      "t": "Private banks are fading",
+      "l": "Banks run by wealthy families thrived on personal trust, but that trust no longer works in a huge city and the class is dying out.",
+      "c": [
+       {
+        "t": "Personal trust no longer scales",
+        "l": "In a vast, complex city nobody can tell who is truly rich, so no one can start a new private bank anymore.",
+        "b": "In 1810 there were 40 private banks in the London clearing house; now 3. The very rich shy away from banking's unlimited liability, and the merely rich can't win enough confidence. Joint stock banks, with published accounts and large capital, advertise themselves constantly, and people take their money to the biggest bank because it is biggest.",
+        "q": "everybody admits 'that you cannot found a new private bank.'",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Inherited management decays",
+        "l": "A family business can pass from brilliant founders to foolish heirs, and in a private bank secrecy hides the decline.",
+        "b": "Overend, Gurney and Co. went from the cleverest founders to a generation whose folly ruined it within years. It collapsed only because turning into a public company exposed the losses. Bringing in able new partners would help, but the old partners resist giving up income.",
+        "q": "The father had great brains and created the business: but the son had less brains and lost or lessened it.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "They need a general manager",
+        "l": "As detail grows, large private banks must hire a full-time manager and act like a joint stock board themselves.",
+        "k": "join",
+        "b": "Since no one can found new ones and heirs may falter, survivors must grow and organise. Cheques and coupon collection multiply the paperwork beyond what rich partners will handle. The partners should watch principles and big loans while a manager runs the detail, which would also ease any later shift to joint stock form.",
+        "q": "The precise shape of the organisation is immaterial; each bank may have its own shape, but the man must be there.",
+        "p": "Ch. X"
+       }
+      ]
+     },
+     {
+      "t": "Bill brokers live on borrowed reserves",
+      "l": "Bill brokers, specialists who borrow from banks to discount merchants' bills, hold much of the banks' reserves yet keep almost none of their own.",
+      "c": [
+       {
+        "t": "Brokers know the standing of parties",
+        "l": "Judging which merchants' bills will be paid is unwritten, fast-changing knowledge, and brokers specialise in it.",
+        "b": "In 1810 a broker like Richardson merely matched bills with money and guaranteed nothing. Now lenders rely on the broker's wealth and skill, take his guarantee, and sometimes lend him money without any security at all. A merchant's credit depends on his record of meeting his bills, not just his wealth.",
+        "q": "The 'credit' of a person, that is, the reliance which may be placed on his pecuniary fidelity, is a different thing from his property.",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "Paying interest forbids a reserve",
+        "l": "Because brokers pay interest on every penny deposited with them, they can't afford to keep cash idle, so in a panic they must run to others.",
+        "b": "They live on a narrow gap between what they pay and what they charge, and much of their money can be called at once. That makes them dependent dealers.",
+        "q": "if he constantly kept a large hoard of barren money he would soon be found in the 'Gazette.'",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "The Bank must rescue its own rivals",
+        "l": "Bankers keep part of their reserves with brokers and pull them out in a panic, so the Bank must save brokers who compete with it in normal times.",
+        "b": "In 1857 the Bank lent over 9 million to brokers. In 1858 it ruled that it would only help them at certain seasons. Overend tried to frighten it by suddenly withdrawing a 3 million deposit, which only hurt Overend's own reputation. Still, the rule could not hold: refusing brokers would only worsen the pressure on the Bank.",
+        "q": "the Bank of England has to help, has to maintain in existence, the dealers, who never in return help the Bank at any time",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "An anomaly to manage, not cure",
+        "l": "Brokers can soften the problem by preferring long-term deposits, but the strain they put on the Bank is built into the system.",
+        "k": "join",
+        "b": "Skill makes brokers useful, paying interest leaves them without a cushion, and bankers' reserve withdrawals hit them just when they are weakest, so the Bank must step in. Market custom stops them refusing money at call, so the anomaly can only be eased.",
+        "q": "this anomaly is, I believe, an inevitable part of the system of banking which history has given us",
+        "p": "Ch. XI"
+       }
+      ]
+     },
+     {
+      "t": "Every weak link loads the centre",
+      "l": "An amateur Bank board and the thin reserves of the banks and brokers around it all pile extra weight onto one small reserve.",
+      "k": "join",
+      "b": "The Bank's government makes it slow to act; joint stock banks keep little cash and hide their management; private banks risk decay; brokers hold others' reserves without one of their own. Each makes a panic likelier or bigger, and each throws its load on the same fund. So reform must strengthen the centre and lighten what presses on it."
+     }
+    ]
+   },
+   {
+    "t": "Make the best of the system we have",
+    "l": "Since the single-reserve system can't be replaced, England must patch it: a declared duty, a stronger Bank government, a reserve sized by judgement, and less strain from other banks.",
+    "k": "join",
+    "b": "Everything before converges here. The system is powerful, fragile, accidental, swings by nature, needs bold lending in panics and is run by ill-suited keepers. Bagehot concedes the cure looks small next to the disease, but argues these are the only remedies that can work.",
+    "c": [
+     {
+      "t": "Credit grows, it cannot be built",
+      "l": "The whole system rests on habitual trust in the Bank of England, and replacing it with a many-reserve system would destroy trust that took generations to grow.",
+      "b": "Bagehot compares it to the monarchy: a theorist could prove Queen Victoria superfluous, but millions obey her without reasoning, and if they started reasoning they might obey nothing. A banker who has to prove he deserves credit has already lost it. A many-reserve system dropped into Lombard Street would seem monstrous and nobody would trust it.",
+      "q": "Credit is a power which may grow, but cannot be constructed.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Foreign fixes do not fit England",
+      "l": "Neither the French plan of a state-appointed governor nor the American plan of a legal reserve ratio would help England.",
+      "c": [
+       {
+        "t": "A state-appointed governor brings party politics",
+        "l": "If ministers chose the Bank's governor, as in France, every panic would become a political fight and the post would change with elections.",
+        "b": "The French logic is sound: if keeping the reserve is a national function, the nation should choose its keeper. But in England the governor would become a shifting party appointee in a job needing consistency and skill, and the opposition would blame him after every crisis.",
+        "q": "No result could be worse than that the conduct of the Bank and the management should be made a matter of party politics",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "A legal ratio freezes the reserve",
+        "l": "A law requiring the Bank to hold a fixed fraction of its liabilities would make that cash unusable in a crisis and spark panic as it neared the limit.",
+        "b": "American national banks must keep a set proportion of cash, checked by inspectors. Bagehot argues the reserve exists to be lent in a panic, so locking it up defeats its purpose, and markets would panic the moment the limit came near.",
+        "q": "If you say that the Bank shall always hold one-third of its liabilities as a reserve, you say in fact that this one-third shall always be useless",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "England must steer by opinion",
+        "l": "What France does by decree and America by statute, England can do through the pressure of informed public opinion.",
+        "k": "join",
+        "b": "Political appointment would corrupt the Bank and a rigid ratio would cripple it. That leaves opinion: Bank directors are acutely sensitive to newspaper criticism, which can do the work of compulsion if it has a clear standard to measure them by.",
+        "q": "In England we can often effect, by the indirect compulsion of opinion, what other countries must effect by the direct compulsion of Government.",
+        "p": "Ch. II"
+       }
+      ]
+     },
+     {
+      "t": "Make the Bank an acknowledged trustee",
+      "l": "The Bank and the public should openly agree that the Bank holds the nation's reserve and will refill it against foreign drains and lend it freely in panics.",
+      "b": "Right now a nervous Governor fears that something may be said, but doesn't know from which side, so his fear guides him poorly. With an admitted code, he would know where criticism would come from and could defend himself by pointing to it, and cautious men of business would stick to it.",
+      "q": "I would have them real trustees, and with a good trust deed.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Add a permanent, trained deputy governor",
+      "l": "The Bank should gain one permanent, full-time, professionally trained official of equal rank to the directors, who would supply the continuity it lacks.",
+      "q": "I believe that the appointment of the new permanent and skilled authority at the Bank is the greatest reform which can be made there, and that which is most wanted.",
+      "p": "Ch. VIII",
+      "c": [
+       {
+        "t": "A permanent governor would be a little king",
+        "l": "Making the Governor himself permanent would create a figure of dangerous prestige who could make or break fortunes, and the post would attract the wrong men.",
+        "b": "Such a post would draw vain, lazy or well-connected men who covet dignity. A grave but shallow person could do great harm quietly before being found out. Elections by shareholders would be corrupted by big borrowers; elections by directors would bring canvassing and break the board's harmony.",
+        "q": "Scarcely anything could be more unpopular in the City than the appointment of a little king to reign over them.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Copy the permanent under-secretary",
+        "l": "Government departments survive changing ministers because a permanent official carries the routine and memory, and the Bank needs the same.",
+        "b": "Ministers and their political deputies come and go, but the permanent under-secretary keeps the office's secrets and traditions. A subordinate post with good pay but no grand prestige would attract able men without tempting status seekers.",
+        "q": "who is the hyphen between changing administrations",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Equal rank lets him argue freely",
+        "l": "The official must be a director of standing, give his whole time to the Bank, and be a trained banker, so he can contradict the Governor plainly.",
+        "b": "An inferior who must show respect rarely states his case well. And because the directors are busy merchants, their own affairs grip them hardest at exactly the moment of panic, when the Bank needs them most; a full-time official has no such distraction.",
+        "q": "He must not have to say 'Sir' to the Governor.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "The skilled counsellor would rule in fact",
+        "l": "A cautious, rotating Governor would almost always follow the expert's advice, since ignoring it and failing would be unforgivable.",
+        "k": "join",
+        "b": "Avoiding a king, borrowing the civil service model and giving the official equal standing together produce real influence without dangerous prestige. Bagehot adds smaller reforms: admit London bankers, who now depend on the Bank's reserve, to the board, and choose the Committee of Treasury by competence rather than age.",
+        "q": "In consequence, the one skilled counsellor would in fact rule the Bank.",
+        "p": "Ch. VIII"
+       }
+      ]
+     },
+     {
+      "t": "Size the reserve by fear, not a fraction",
+      "l": "The right reserve can't be read off as a fixed share of liabilities; it must stay comfortably above the level at which the public starts to worry.",
+      "q": "no certain or fixed proportion of its liabilities can in the present times be laid down as that which the Bank ought to keep in reserve.",
+      "p": "Ch. XII",
+      "c": [
+       {
+        "t": "Liabilities differ in kind",
+        "l": "Some deposits are predictable and safe, while others, especially bankers' balances, hide demands the Bank can't see.",
+        "b": "The government's account moves in ways known in advance, mostly into other accounts at the Bank. Bankers' balances look stable and even grow in panics, but foreigners can draw gold through them. The German government, holding French indemnity bills on London, could pull millions from the Bank at will, and banks restoring their balances afterwards would then need fresh loans from it. None of this shows in the Bank's accounts. Following the market rate is also wrong, since that rate ignores such drains.",
+        "q": "the bankers' deposits are a singularly treacherous form of liability",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "Stay above the apprehension minimum",
+        "l": "There is a level below which the reserve sets off vague public fear, and the Bank must stay well clear of it because too much is cheap and too little is ruin.",
+        "b": "Publishing the Bank's accounts calms the market, but only if the figure shown is reassuring. The *apprehension minimum* can only be found by watching the public mind, and it rises after recent heavy demands. Bagehot put it at about 10 million pounds.",
+        "q": "errors of excess are innocuous but errors of defect are destructive",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "Act early because remedies take time",
+        "l": "Raising rates takes time to draw gold in, so the Bank must start acting while its reserve is still well above the danger level.",
+        "b": "Several rate rises may be needed before the effective one is found, and 2 to 3 million may leave meanwhile. So Bagehot proposes a working floor of about 11 to 11.5 million, and starting to raise rates once the reserve falls toward 14 or 15 million under foreign demand."
+       },
+       {
+        "t": "Judgement needs a better board",
+        "l": "A rule that depends on reading public mood needs a capable governing body, which is one more reason to reform the Bank's government.",
+        "k": "join",
+        "b": "Hidden liabilities, a shifting fear threshold and slow remedies rule out any simple formula. If the Bank's current board can't frame such estimates, the answer is to strengthen the board, not to adopt a dangerous rule.",
+        "q": "We must not suffer from a dangerous policy because we have inherited an imperfect form of administration.",
+        "p": "Ch. XII"
+       }
+      ]
+     },
+     {
+      "t": "Lighten the load on the centre",
+      "l": "Since the central machinery is fragile, the rest of the system should be made to lean on it less.",
+      "b": "Bill brokers should favour fixed-term deposits over money at call. Joint stock and private banks should govern themselves better and say openly how, so that one failure doesn't set off a general panic. Each step reduces the demands that could fall on the single reserve.",
+      "q": "The central machinery being inevitably frail, we should carefully and as much as possible diminish the strain upon it.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Humble remedies, enough with good care",
+      "l": "These modest fixes can keep the system safe if worked with judgement, because the stakes are enormous and no grand redesign is on offer.",
+      "k": "join",
+      "b": "Trust that can't be rebuilt, foreign plans that don't fit, a declared duty, a permanent skilled official, a reserve set by judgement and less strain from outside: together they mend a structure that can't be replaced. Bagehot admits he offers palliatives for a deep malady, but insists they are the best available, and with good sense they may suffice.",
+      "q": "the problem is delicate, that the solution is varying and difficult, and that the result is inestimable to us all.",
+      "p": "Ch. XIII"
+     }
+    ]
+   }
+  ]
+ }
+}

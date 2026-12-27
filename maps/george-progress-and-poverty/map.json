@@ -1,0 +1,643 @@
+{
+ "slug": "george-progress-and-poverty",
+ "title": "Progress and Poverty",
+ "author": "Henry George",
+ "year": "1879",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Memorial Edition (Doubleday and McClure, 1898), Project Gutenberg text. The text has no page markers, so citations give book and chapter."
+ },
+ "tree": {
+  "t": "Land monopoly turns progress into poverty",
+  "l": "As societies get richer, the gains flow to whoever owns the land, so workers stay poor, and the cure is to collect land's rent for everyone.",
+  "b": "George starts from a puzzle. Steam, machines and railways have multiplied what human work can produce, yet the poorest are no better off, and the richest cities have the worst misery.\n\nHis answer is that land is needed for all work, and when it is privately owned, every gain in productive power ends up raising **rent**, the price of using land. Wages are squeezed toward a bare living.\n\nThe remedy is to take rent by taxing land values and to abolish every other tax. He argues this is economically efficient, morally just, and the key to whether civilization advances or falls back.",
+  "q": "This association of poverty with progress is the great enigma of our times.",
+  "p": "Introductory",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "George, a San Francisco printer and journalist, wrote the book from 1877 to 1879 after watching California grow from frontier to city.",
+    "b": "He first sketched the idea in an 1871 pamphlet, *Our Land and Land Policy*. The book was written during the long depression of the 1870s, when unemployment and 'tramps' spread across the United States.\n\nHe had seen gold-rush California, where land was free and wages high, turn into a place of land speculation and falling wages. He had also been shocked by the slums of New York.",
+    "q": "Only, when I first realized the squalid misery of a great city, it appalled and tormented me, and would not let me rest, for thinking of what caused it and how it could be cured.",
+    "p": "Conclusion",
+    "k": "context"
+   },
+   {
+    "t": "Wealth grows, yet want deepens",
+    "l": "The nineteenth century multiplied productive power, but poverty did not shrink and often grew worse exactly where progress was greatest.",
+    "c": [
+     {
+      "t": "Machines promised to end poverty",
+      "l": "Anyone in 1780 shown steamships, railways and factories would have predicted the end of want.",
+      "b": "George imagines Benjamin Franklin seeing the future: machines doing the work of all men and beasts combined, cloth woven faster than hundreds of hand weavers could manage. He would have expected the poorest laborer's life to become a holiday.\n\nPeople did come to believe this, and kept believing it despite disappointment after disappointment."
+     },
+     {
+      "t": "Poverty is worst where progress is furthest",
+      "l": "Raw new settlements have no beggars, while the richest, densest cities hold the deepest destitution.",
+      "b": "In a new frontier community nobody lives in luxury, but everyone able to work can make a living. As the place grows, builds railways and machines, some get far richer while others can barely live at all.\n\nSo the problem is not local bad luck. It comes with progress itself.",
+      "q": "The “tramp” comes with the locomotive, and almshouses and prisons are as surely the marks of “material progress” as are costly dwellings, rich warehouses, and magnificent churches.",
+      "p": "Introductory",
+      "e": "San Francisco had less deep poverty than New York only because it was younger. George predicted barefoot children on its streets once it caught up."
+     },
+     {
+      "t": "Progress drives a wedge through society",
+      "l": "New productive forces do not lift society from the bottom; they lift those above a certain point and push down those below.",
+      "q": "It is as though an immense wedge were being forced, not underneath society, but through society.",
+      "p": "Introductory",
+      "b": "The average level of comfort rises, so the effect is easy to miss. Where the poorest already live at bare survival, they cannot sink further, so the pressure shows instead in new places where it pushes people down for the first time."
+     },
+     {
+      "t": "Hard times strike every kind of country",
+      "l": "Depressions hit monarchies and republics, free-trade and protectionist nations, gold and paper currencies alike, so the cause must be common to all.",
+      "b": "If distress appeared only under tariffs or standing armies, those would be the culprits. But it appears under every arrangement. George concludes there must be one underlying cause linked to material progress itself."
+     },
+     {
+      "t": "A riddle that must be answered or destroy us",
+      "l": "Economics offers no explanation that fits all these facts, and a society of equal votes built on extreme inequality cannot last.",
+      "b": "The promise of machines, the poverty of advanced places, the wedge, and the worldwide hard times together form one puzzle. Experts blame overproduction, overconsumption, silver, railways or unions, and contradict each other.\n\nGeorge calls it the Sphinx's riddle: unanswered, it will bring collapse. He promises to take nothing on authority and follow the argument wherever it leads.",
+      "q": "to base on a state of most glaring social inequality political institutions under which men are theoretically equal, is to stand a pyramid on its apex.",
+      "p": "Introductory",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The accepted explanations fail",
+    "l": "The two standard answers, that wages come out of a limited pot of capital and that population outruns food, are both false.",
+    "c": [
+     {
+      "t": "Wages are not paid out of capital",
+      "l": "The 'wage fund' theory says wages depend on capital divided by workers, but in fact workers produce their own wages.",
+      "b": "Economists from Adam Smith to Mill held that employers must save up capital before they can hire, so wages equal capital divided by the number of workers. More workers mean smaller shares. George attacks the premise.",
+      "c": [
+       {
+        "t": "Wages and interest rise together",
+        "l": "The theory predicts scarce capital means high interest and low wages, but both are high in new countries and both are low in slumps.",
+        "b": "If wages depended on the ratio of capital to workers, plentiful capital (low interest) should go with high wages. The facts run the other way: labor and capital both flow to new countries for higher returns, and in depressions idle workers sit beside idle capital.",
+        "e": "In early California common wages were $5 a day and bank interest 24 percent a year. Later wages fell to about $2 and interest to 10 or 12 percent."
+       },
+       {
+        "t": "Labor comes before its pay",
+        "l": "A worker always produces value before being paid, so the employer never really advances capital to him.",
+        "b": "Wages are paid at the end of the day, week or month, after the work is done. The employer receives the value of the work first and hands back part of it.\n\nEven on long projects like ships or tunnels, value is created with every day's work, which is why a half-built ship can be sold at a profit. Capital is needed for accumulating stock, not for paying wages.",
+        "q": "Production is always the mother of wages.",
+        "p": "Book I, ch. 3",
+        "e": "Take a factory owner's inventory on Monday and again on Saturday after paying wages. Less cash, but more finished goods, and a net gain."
+       },
+       {
+        "t": "Earning is making",
+        "l": "Through exchange, every worker is really producing the things he buys with his wages.",
+        "b": "In the simplest society one man digs bait while others fish, and the bait-digger is as much a fish-catcher as they are. Modern division of labor only disguises this. A wage is a certificate that you added to the common stock and may draw from it.",
+        "q": "Earning is making.",
+        "p": "Book I, ch. 1",
+        "e": "A silver miner deep in the Comstock is, by a thousand exchanges, also picking the oranges he takes home to his sick wife."
+       },
+       {
+        "t": "Workers live on present production",
+        "l": "Society lives from hand to mouth on what is being made now, not on a hoard saved in advance.",
+        "b": "A rich heir 'living on' his inheritance actually eats eggs laid this week and milk from this morning. If all work in London stopped, people would die within weeks despite its stored wealth.\n\nWork on something that takes years, like an engine, draws food from farmers working at the same time, because demand directs labor.",
+        "q": "The demand for consumption determines the direction in which labor will be expended in production.",
+        "p": "Book I, ch. 4",
+        "e": "Robinson Crusoe did not need a stockpile of food to build his canoe. He spent part of each day finding food."
+       },
+       {
+        "t": "What capital really does",
+        "l": "Capital makes labor more productive through tools, natural growth and stocks for trade, but it does not limit how much work can happen.",
+        "b": "Capital is **wealth in the course of exchange**: produced things used to get more wealth. It helps by giving better tools, by using nature's reproduction (seed, livestock), and by allowing division of labor through stocks in warehouses and transit.\n\nIt does not supply raw materials (nature does), pay wages, or feed workers. In rich countries capital overflows, so it is not the bottleneck.",
+        "q": "Capital, therefore, does not limit industry, as is erroneously taught, the only limit to industry being the access to natural material.",
+        "p": "Book I, ch. 5"
+       },
+       {
+        "t": "More workers should mean more pay",
+        "l": "If each worker creates the fund his wage comes from, more workers should raise wages, which makes the real facts even more puzzling.",
+        "b": "The rising-together pattern, the fact that labor precedes pay, the idea that earning is making, and life on current output all show that wages come from production, not a fixed pot. Capital's real role confirms it.\n\nSo every remedy based on adding capital or limiting workers is misguided. But this sharpens the riddle: why are wages lowest where they should be highest?",
+        "q": "the more laborers, other things being equal, the higher should wages be.",
+        "p": "Book I, ch. 5",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Overpopulation does not cause poverty",
+      "l": "Malthus's idea that population naturally outruns food has no support in fact or analogy.",
+      "b": "Malthus argued that people multiply faster than food can grow, so misery and vice are nature's way of holding numbers down. This twin of the wage-fund theory made poverty seem a law of nature.",
+      "c": [
+       {
+        "t": "Malthus soothed the comfortable",
+        "l": "The theory spread because it blamed poverty on nature, which excused the rich and made reform look hopeless.",
+        "b": "Malthus wrote his *Essay on Population* to answer William Godwin's case for equality. If misery is natural, the rich hurt nobody, and even giving away their wealth would only breed more mouths.\n\nIt was later reinforced by rent theory and by Darwin, who called the struggle for existence Malthus applied to all life. George mocks the famous ratios: a puppy's tail grows 'geometrically' too.",
+        "q": "It furnishes a philosophy by which Dives as he feasts can shut out the image of Lazarus who faints with hunger at his door",
+        "p": "Book II, ch. 1"
+       },
+       {
+        "t": "Famines come from plunder, not numbers",
+        "l": "The standard cases of overpopulation, India, China and Ireland, were really cases of tyranny, taxation and rack-rent.",
+        "b": "India and China were less densely settled than Belgium or England. Their famines followed insecurity, extortionate taxes, and in British India a steady drain of tribute and a salt tax so high people could not get enough.\n\nIreland was a food exporter even during its famine, shipping grain and butter to pay absentee landlords.",
+        "q": "The real cause of want in India has been, and yet is, the rapacity of man, not the niggardliness of nature.",
+        "p": "Book II, ch. 2",
+        "e": "Grain and meat were carted for export along Irish roads lined with the starving."
+       },
+       {
+        "t": "People multiply their food",
+        "l": "Animals eat up their food supply, but more people grow, breed and catch more food, so the analogy with animals fails.",
+        "b": "Plants and animals reproduce far faster than humans, and they are our food. Only humans can harness that power. Human desires also rise as they are met, and birth rates fall as comfort and education rise, a third check Malthus missed.",
+        "q": "Both the jay-hawk and the man eat chickens, but the more jay-hawks the fewer chickens, while the more men the more chickens.",
+        "p": "Book II, ch. 3"
+       },
+       {
+        "t": "Denser populations make more per head",
+        "l": "In the same stage of civilization, the most crowded countries are the richest, because cooperation outweighs poorer soil.",
+        "b": "Dense England supports idle rich, servants, lawyers and luxuries that a frontier, where everyone works, cannot afford. Wealth is mostly made fresh, not inherited: cities burned flat are soon richer than before.",
+        "q": "Twenty men working together will, where nature is niggardly, produce more than twenty times the wealth that one man can produce where nature is most bountiful.",
+        "p": "Book II, ch. 4",
+        "e": "London after the fire of 1666 and Chicago after 1871 rebuilt grander than before."
+       },
+       {
+        "t": "Want is made by men, not nature",
+        "l": "Poverty blamed on too many people actually comes from social injustice.",
+        "b": "The theory's appeal to the powerful, the real causes of famine, humanity's power to grow food, and the higher output of dense societies all point the same way. George reverses Mill: more people, fairly sharing, would each be richer.",
+        "q": "I assert that the injustice of society, not the niggardliness of nature, is the cause of the want and misery which the current theory attributes to over-population.",
+        "p": "Book II, ch. 4",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The cause must lie in how wealth is divided",
+      "l": "Neither scarce capital nor stingy nature limits production, so the answer must be in the laws of distribution.",
+      "b": "Overturning the wage-fund and Malthus leaves the puzzle worse: wages ought to be highest where they are lowest. Like proving the sun does not circle the earth without yet explaining day and night, this only narrows the search. The cause is not in production but in how the product is shared.",
+      "q": "As it is not, therefore, to be found in the laws which bound the production of wealth, it must be sought in the laws which govern distribution.",
+      "p": "Book III, ch. 1",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Rising rent explains the riddle",
+    "l": "The share going to landowners grows with every advance, and that is why wages and interest stay low.",
+    "c": [
+     {
+      "t": "Three shares fixed by one margin",
+      "l": "Rent, wages and interest are all set by the margin of cultivation, the best land anyone can use without paying rent.",
+      "c": [
+       {
+        "t": "Land, labor, capital and their returns",
+        "l": "All wealth comes from labor applied to land, helped by capital, and splits into rent, wages and interest.",
+        "b": "**Land** means all of nature: soil, minerals, water power, location. **Labor** is all human effort. **Capital** is produced wealth used to make more. Rent goes to landowners, wages to labor, interest to capital.\n\nLand values, bonds and slaves are not real wealth: they only shift who gets it. The natural order is land, then labor, then capital; labor employs capital, not the reverse. 'Profits' muddles wages, risk and interest together.",
+        "q": "to talk about the distribution of wealth into rent, wages, and profits is like talking of the division of mankind into men, women, and human beings.",
+        "p": "Book III, ch. 1"
+       },
+       {
+        "t": "Rent is what the margin can't earn",
+        "l": "Any land earns as rent whatever it produces beyond what the same work would get on the poorest land in use.",
+        "b": "This is Ricardo's law of rent, accepted by every serious economist. Competition means labor and capital can get no more than they would on free land, so the owner of better land pockets the difference. It applies to city lots and mines as much as farms.",
+        "q": "The rent of land is determined by the excess of its produce over that which the same application can secure from the least productive land in use.",
+        "p": "Book III, ch. 2",
+        "e": "If the poorest farmed land yields 20 and a field yields 30, the owner can charge 10 in rent."
+       },
+       {
+        "t": "Rent is the price of monopoly",
+        "l": "Land value comes not from anything the owner does but from the power to exclude others from what nature supplies.",
+        "b": "Rich land yields no rent while equally good land is free. Value appears only when others are shut out. Buying land just means paying rent in advance.",
+        "q": "Rent, in short, is the price of monopoly, arising from the reduction to individual ownership of natural elements which human exertion can neither produce nor increase.",
+        "p": "Book III, ch. 2"
+       },
+       {
+        "t": "Interest comes from nature's growth",
+        "l": "Capital earns interest because seeds grow, herds multiply and trade adds value over time, so interest is just.",
+        "b": "George rejects interest as a reward for 'abstinence' and refutes Bastiat's borrowed plane. Production has three modes: **adapting** (shaping matter), **growing** (using nature's vital forces), and **exchanging**. In growing and exchanging, time itself adds value, and since wealth is interchangeable this advantage averages across all capital.\n\nBecause capital is stored labor, the two returns settle into equilibrium: interest rises and falls with wages.",
+        "q": "Thus interest springs from the power of increase which the reproductive forces of nature, and the in effect analogous capacity for exchange, give to capital.",
+        "p": "Book III, ch. 3",
+        "e": "Lend a calf for a year and you should get back a cow, not a calf."
+       },
+       {
+        "t": "Much 'profit' is monopoly, not interest",
+        "l": "Big fortunes often come from privilege, watered stock and monopoly power, which people wrongly blame on capital itself.",
+        "b": "Government bonds represent capital already blown away in war; their interest is really a tax. Railroads issue certificates for ten dollars where one was invested. Patents, tariffs and concentrated capital extort tolls. Confusing these with honest interest makes people think capital robs labor.",
+        "q": "A railroad company approaches a small town as a highwayman approaches his victim.",
+        "p": "Book III, ch. 4"
+       },
+       {
+        "t": "Wages are set at the margin",
+        "l": "No one will work for another for less than he could earn on free land, so wages equal what labor gets at the margin.",
+        "b": "Wages in skilled trades rest on wages in the lowest, widest occupations, and those rest on what labor can get directly from nature. Where land is open, wages are high. As it is monopolized, workers must compete for jobs and wages sink toward bare subsistence.",
+        "q": "Wages depend upon the margin of production, or upon the produce which labor can obtain at the highest point of natural productiveness open to it without the payment of rent.",
+        "p": "Book III, ch. 6",
+        "e": "Early California placer miners knew wages would fall as the free claims gave out."
+       },
+       {
+        "t": "Whatever rent takes, labor loses",
+        "l": "Wages plus interest equal the product minus rent, so if rent grows as fast as output, wages cannot rise.",
+        "b": "The definitions sort out the shares. The law of rent and its monopoly basis show rent takes everything above the margin. Interest, once separated from monopoly profits, moves with wages. Wages are set at the margin.\n\nAll three laws now point to one center, unlike the disjointed textbook versions, much as Copernicus replaced epicycles. The real conflict is not labor versus capital, but both against land monopoly.",
+        "q": "Thus wages and interest do not depend upon the produce of labor and capital, but upon what is left after rent is taken out",
+        "p": "Book III, ch. 2",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Why rent keeps rising",
+      "l": "Population growth, invention and speculation all push rent up faster than output.",
+      "c": [
+       {
+        "t": "Growth pushes the margin down",
+        "l": "More people bring poorer land into use, so rent on all better land rises.",
+        "b": "This is the usual Ricardian story. George adds that it does not mean output per head falls: cooperation among more people usually more than makes up for poorer soil. Wages as a share fall even when total wealth grows."
+       },
+       {
+        "t": "Crowds give land its value",
+        "l": "Land at the center of a growing community becomes enormously valuable just because people gather there.",
+        "b": "On an endless uniform plain the first settler chooses at random. The second settles beside him, and soon a village, then a town, then a city grows on his land. Its soil is unchanged, but its usefulness for trade and industry multiplies a thousandfold.\n\nGeorge thinks this is the more important cause of rising rent: value created by the whole community and captured by the owner.",
+        "q": "Like another Rip Van Winkle, he may have lain down and slept; still he is rich, not from anything he has done, but from the increase of population.",
+        "p": "Book IV, ch. 2",
+        "e": "City lots sell for more than it would cost to pave them with gold coin, while the towers on them are worth less than the land beneath."
+       },
+       {
+        "t": "Inventions raise rent too",
+        "l": "Even with a fixed population, every labor-saving invention ends up increasing rent rather than wages.",
+        "b": "Human wants have no limit, so saved labor is used to make more, which needs more land and pushes the margin lower. Taken to the extreme, if machines did all work, landowners would get everything and others would live only by their mercy. This shows Malthus's effects need no population growth at all.",
+        "q": "Man is not an ox, who, when he has eaten his fill, lies down to chew the cud; he is the daughter of the horse leech, who constantly asks for more.",
+        "p": "Book IV, ch. 3",
+        "e": "Steam plows were turning California and Dakota into vast estates where one rides for miles without seeing a home."
+       },
+       {
+        "t": "Speculators hold land out of use",
+        "l": "Because land values keep rising, owners hold land idle for higher prices, pushing settlers and builders further out than needed.",
+        "b": "The actual margin of cultivation moves beyond the necessary one. Settlers pass through half-used farms to find free land; cities sprawl around vacant lots. This drives rent up faster than production and can cut wages absolutely.",
+        "q": "produces “tramps” on virgin acres, and breeds paupers on half-tilled soil",
+        "p": "Book IV, ch. 4",
+        "e": "A redwood forest near San Francisco stood uncut while lumber from far away was hauled past it by rail."
+       },
+       {
+        "t": "Every improvement ends up raising rent",
+        "l": "Population, cooperation, invention and even better government all increase what labor can make, and landowners capture the gain.",
+        "b": "The falling margin, the value crowds create, invention and speculation each push rent up. Even reforms like free trade or honest city government only raise land values. Material progress, as now arranged, enriches owners while wages stand still or fall.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The riddle solved",
+      "l": "Rising and speculative rent explain both periodic depressions and the persistence of poverty amid wealth.",
+      "c": [
+       {
+        "t": "Depressions start with land speculation",
+        "l": "Booms push land prices beyond what production can pay, so work stops at the base and the shock spreads through the economy.",
+        "b": "People still want goods and are willing to work, so neither 'overproduction' nor 'overconsumption' makes sense. Speculation in produced goods steadies markets; speculation in fixed land blocks work. The check starts in primary industries and travels through credit until it snaps, like a pyramid whose base is shrinking.\n\nRailroad mania inflated land values everywhere a line was planned, which is why railways and depressions seemed linked.",
+        "q": "And that obstacle, it is clear, is the speculative advance in rent, or the value of land, which produces the same effects, as in fact, it is, a lock-out of labor and capital by land owners.",
+        "p": "Book V, ch. 1",
+        "e": "San Francisco's unemployed trooped out at harvest and back after, while unused land lay near the city at speculative prices."
+       },
+       {
+        "t": "Poor amid plenty, worse off than savages",
+        "l": "The modern worker gets no more than a bare living yet has lost the savage's independence.",
+        "b": "Division of labor makes the whole workforce more productive but each worker helpless. A savage can feed and shelter himself; a factory hand cannot even make his own tools. George thinks a newborn choosing between life as a Fuegian and as Britain's poorest would do better as the savage.",
+        "q": "He is a mere link in an enormous chain of producers and consumers, helpless to separate himself, and helpless to move, except as they move.",
+        "p": "Book V, ch. 2"
+       },
+       {
+        "t": "Cheap land means high wages",
+        "l": "Across countries and centuries, wages are high where land is cheap and low where land is dear.",
+        "b": "After the Black Death, landowners passed laws to hold down soaring wages. Tudor enclosures did the reverse, creating vagrants. Gold rushes on free land sent wages to fabulous heights; the monopolized Comstock lode made fortunes, not wages.\n\nA hard-headed businessman knows a growing town will mean higher rent, not higher wages: buy land and sit.",
+        "q": "Wherever you find land relatively low, will you not find wages relatively high?",
+        "p": "Book V, ch. 2",
+        "e": "Hugh Latimer's yeoman father raised a family on a farm whose rent later quadrupled, leaving the next tenant unable to give a poor man a drink."
+       },
+       {
+        "t": "Who owns the land owns its fruits",
+        "l": "Since all work needs land, whoever controls the land commands everything labor produces beyond survival.",
+        "b": "Depressions, the helplessness of workers, and the land-wage pattern all follow from one fact. Material progress cannot free us from dependence on land; it only raises land's value and the power of its owners.",
+        "q": "The great cause of inequality in the distribution of wealth is inequality in the ownership of land.",
+        "p": "Book V, ch. 2",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Rent swallows the gains of progress",
+      "l": "Productive power rises, but rent rises faster, so wages are pushed toward a bare living.",
+      "b": "The laws of distribution show rent sets what is left for wages. The causes of rising rent show progress feeds it. The solved riddle shows the consequences: slumps, helpless workers, and wealth beside want. The enemy of labor is not capital but land monopoly.",
+      "q": "Rent swallows up the whole gain and pauperism accompanies progress.",
+      "p": "Book III, ch. 8",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Only common land is a true cure",
+    "l": "Every milder remedy fails, and private ownership of land is unjust anyway, so land must become common property.",
+    "c": [
+     {
+      "t": "Every lesser remedy fails",
+      "l": "Popular reforms either help only a few or end up raising rent.",
+      "c": [
+       {
+        "t": "Cheaper government",
+        "l": "Cutting taxes and waste works like an invention: it adds to net output, which rent then absorbs.",
+        "b": "Simple, frugal government is still good because it keeps power with the people. But it cannot by itself lift wages while land is monopolized.",
+        "q": "reduction in the expenses of government can have no direct effect in extirpating poverty and increasing wages, so long as land is monopolized.",
+        "p": "Book VI, ch. 1",
+        "e": "Boss Tweed robbed New York yet stayed popular with the poor, who felt he had not robbed them."
+       },
+       {
+        "t": "Thrift, hard work and schooling",
+        "l": "These help individuals only as they beat others; if everyone adopts them, wages simply fall to the new standard.",
+        "b": "Like a race, anyone can win but not everyone. If workers live more cheaply, wages fall to match. Better habits follow better conditions rather than causing them.",
+        "q": "If you would have the slave show the virtues of the freeman, you must first make him free.",
+        "p": "Book VI, ch. 1",
+        "e": "The potato let Irish families live more cheaply; rents rose, wages fell, and the blight brought famine."
+       },
+       {
+        "t": "Unions and strikes",
+        "l": "Unions can raise wages at rent's expense, but strikes are wars of endurance that landowners, who can wait, will win.",
+        "b": "George was an honorary union member. Unions do not hurt other workers or capital, but they help only small trades, never the unorganized bottom, and their methods are destructive and necessarily authoritarian.",
+        "q": "It is not labor and capital. It is laborers on the one side and the owners of land on the other.",
+        "p": "Book VI, ch. 1"
+       },
+       {
+        "t": "Co-operation",
+        "l": "Co-operative stores and workshops just raise efficiency, which rent then captures.",
+        "b": "Isolated co-ops help their members, like any special advantage. Generalized, they act like any other improvement. Competition is not the problem; one-sided competition for monopolized land is.",
+        "q": "Destroy this monopoly, and industry must become the co-operation of equals.",
+        "p": "Book VI, ch. 1"
+       },
+       {
+        "t": "State direction and socialism",
+        "l": "Regulating industry and wealth replaces freedom with officials and invites fraud; socialism's ideal must grow, not be built.",
+        "b": "A graduated income tax needs inquisitive officials and rewards perjury. Planned societies like ancient Peru or Jesuit Paraguay needed a strong shared faith that modern society lacks. George admires socialism's ideal but wants it reached by freedom.",
+        "q": "Society is an organism, not a machine.",
+        "p": "Book VI, ch. 1"
+       },
+       {
+        "t": "Splitting up big estates",
+        "l": "Spreading ownership lowers output, creates a larger landowning class, and shields the big owners without helping the landless.",
+        "b": "Tenant rights just carve a second landlord out of the first. Equal division cannot survive population growth. Belgium's tiny holdings left laborers worse off than in England, and a Belgian writer praised peasant ownership as a lightning rod protecting great estates.",
+        "q": "The device is like that of the monkey, who, dividing the cheese between the cats, equalized matters by taking a bite off the biggest piece.",
+        "p": "Book VI, ch. 1"
+       },
+       {
+        "t": "Only removing the cause can work",
+        "l": "Since the cause of poverty is land monopoly, the only cure is to make land common property.",
+        "b": "Thrift, unions, co-ops, regulation, small holdings and frugal government each leave rent free to absorb the gains. Testing the cure is also a test of the diagnosis, like checking addition by subtraction.",
+        "q": "We must make land common property.",
+        "p": "Book VI, ch. 2",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Land ownership is a wrong",
+      "l": "Private property in land has no basis in justice and is in effect a form of slavery and ongoing robbery.",
+      "c": [
+       {
+        "t": "Property rests on labor",
+        "l": "You rightly own what you make because you own yourself, but no one made the land.",
+        "b": "The only true title runs back to a producer. Things made by labor are **wealth**; things given by nature are **land**. Lawyers lump them together as 'property', hiding the difference. Owning land lets non-producers take part of what producers make, which denies the right to the fruits of labor.",
+        "q": "As a man belongs to himself, so his labor when put in concrete form belongs to him.",
+        "p": "Book VII, ch. 1",
+        "e": "George's pen is justly his, by a chain of purchases back to those who dug and shaped its material."
+       },
+       {
+        "t": "Everyone has an equal right to the earth",
+        "l": "Being alive gives each person an equal claim to nature, which no grant or past generation can sign away.",
+        "b": "We are tenants for a day. Titles to land trace back to conquest and royal grants, force rather than right. Priority of arrival cannot give exclusive rights, any more than the first guest at a banquet may claim all the chairs.",
+        "q": "The equal right of all men to the use of land is as clear as their equal right to breathe the air, it is a right proclaimed by the fact of their existence.",
+        "p": "Book VII, ch. 1",
+        "e": "The poorest child born in London has as much right to the Duke of Westminster's estates as his eldest son."
+       },
+       {
+        "t": "Owning land means owning people",
+        "l": "Whoever controls the land others must live on can dictate their terms, so land monopoly produces slavery under the forms of freedom.",
+        "b": "On an island with no escape, owning the soil equals owning the people. Serfdom, helotry and feudalism came from land appropriation, not war captives. Modern 'free' labor may be worse than chattel slavery, since no master cares if workers starve.",
+        "q": "If chattel slavery be unjust, then is private property in land unjust.",
+        "p": "Book VII, ch. 2",
+        "e": "After emancipation, Southern planters found they had lost nothing: owning the land gave them the same command of labor without the responsibility."
+       },
+       {
+        "t": "Landowners deserve no compensation",
+        "l": "Buying out landowners would keep their unjust advantage, and the robbery continues fresh each day.",
+        "b": "Buying land at market price would make people pay speculative rent forever. Mill's plan to tax only future increases still leaves one class privileged. Under the common law, an innocent buyer of a bad title gets nothing, not even his improvements. George asks less: let owners keep improvements and personal property.",
+        "q": "It is not merely a robbery in the past; it is a robbery in the present",
+        "p": "Book VII, ch. 3"
+       },
+       {
+        "t": "Land was common first",
+        "l": "Early societies everywhere treated land as common, and private ownership grew by conquest, lawyers and usurpation.",
+        "b": "Village communities in India, Russia, Switzerland and elsewhere shared land. Feudalism treated land as a trust with duties: knights' service paid for defense. When English landholders abolished military tenures in 1660, they shifted that cost onto everyone through excise taxes. Commons were enclosed; Rome fell as great estates swallowed small farmers.",
+        "q": "Historically, as ethically, private property in land is robbery.",
+        "p": "Book VII, ch. 4"
+       },
+       {
+        "t": "America's frontier hid the wrong",
+        "l": "Cheap open land shaped the American character and concealed the effects of land monopoly, but the frontier is closing.",
+        "b": "Gold-rush miners, facing something new, returned to first principles: claims only as large as you could work, lost if unused. But elsewhere private ownership was accepted because more land always lay west. Now the best land is taken, farms are tenanted, and the old problems arrive.",
+        "q": "The general intelligence, the general comfort, the active invention, … are not causes, but results, they have sprung from unfenced land.",
+        "p": "Book VII, ch. 5"
+       },
+       {
+        "t": "Rent belongs to the community that makes it",
+        "l": "Land's value is created by everyone together, so it should go to everyone, and that value measures each person's fair share exactly.",
+        "b": "Labor gives the only title, nature is offered equally, monopoly enslaves, the robbery is ongoing, history shows common right came first, and America shows what free land does. Combined, they mean users can keep secure possession while paying rent to the community. Value gives a precise test of where the individual right ends.",
+        "q": "But rent, the creation of the whole community, necessarily belongs to the whole community.",
+        "p": "Book VII, ch. 3",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Expediency and justice point the same way",
+      "l": "The economic cure and the moral demand coincide, which George treats as proof that his diagnosis is right.",
+      "b": "The failure of all milder remedies shows what works; the injustice of land ownership shows what is right. George had promised that if his economics was correct it would translate into ethics and show a wrong at the root. It does.",
+      "q": "In justice is the highest and truest expediency.",
+      "p": "Book VII, ch. 3",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Tax land values and nothing else",
+    "l": "Collect land rent through taxes, abolish all other taxes, and production and fair distribution both follow.",
+    "c": [
+     {
+      "t": "How to do it",
+      "l": "Leave titles in place, tax away the rental value of bare land, and drop every tax on labor and its products.",
+      "c": [
+       {
+        "t": "Users need security, not title",
+        "l": "People improve land when they are sure to keep what they build and grow, not because they own the land itself.",
+        "b": "Much land is already farmed by tenants and built on under leases. Private ownership actually blocks use, by letting owners hold land idle. Believing ownership is needed to use land is like Lamb's tale of Chinese who burned houses to roast pigs.",
+        "q": "Give a man security that he may reap, and he will sow; assure him of the possession of the house he wants to build, and he will build it.",
+        "p": "Book VIII, ch. 1",
+        "e": "The U.S. leased Alaska's fur-seal islands instead of selling them, earning rent while the herds grew."
+       },
+       {
+        "t": "Take the rent, leave the land",
+        "l": "No need to seize or buy land: just tax its value until rent goes to the public.",
+        "b": "Herbert Spencer had proposed the nation become landlord and lease land out. George prefers using existing tax machinery, avoiding shock and new bureaucracy. Great changes go best under old forms. Owners may keep calling it their land and buy and sell it.",
+        "q": "It is not necessary to confiscate land; it is only necessary to confiscate rent.",
+        "p": "Book VIII, ch. 2"
+       },
+       {
+        "t": "The best tax by every test",
+        "l": "A land-value tax does not discourage production, is cheap to collect, cannot be evaded, and falls fairly.",
+        "b": "Four canons:\n- **Production**: other taxes punish making things; land cannot shrink, so taxing it discourages nothing and ends speculation.\n- **Cheapness**: land cannot be hidden, and the tax cannot be passed on in prices.\n- **Certainty**: no perjury, smuggling or bribed assessors.\n- **Equality**: it falls only on value the community created.",
+        "q": "It is the taking by the community, for the use of the community, of that value which is the creation of the community.",
+        "p": "Book VIII, ch. 3",
+        "e": "A tax on date trees in Egypt made peasants cut them down; twice the tax on land did not."
+       },
+       {
+        "t": "Resisted because it can't be shifted",
+        "l": "Economists concede the logic, but landowners fight this tax, while other taxes hide in prices and suit special interests.",
+        "b": "Ricardo, Mill and others admitted a rent tax falls wholly on landlords. The French Physiocrats, led by Quesnay and Turgot, proposed a single tax on land. Other taxes are paid by consumers who don't notice, and tariff lobbies profit from them.",
+        "q": "The tax on land values is the only tax of any importance that does not distribute itself.",
+        "p": "Book VIII, ch. 4"
+       },
+       {
+        "t": "The state becomes landlord with no new machinery",
+        "l": "Taxing rent makes land common property in effect while ownership looks just as it does now.",
+        "b": "Security of improvements, collecting rent instead of land, the tax's merits, and its known resistance combine into a practical plan: abolish all taxation save that on land values, and raise it as rent grows.",
+        "q": "In this way the State may become the universal landlord without calling herself so, and without assuming a single new function.",
+        "p": "Book VIII, ch. 2",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "What it would do",
+      "l": "Production would surge, wages would rise to full earnings, and greed born of fear would fade.",
+      "c": [
+       {
+        "t": "Industry freed, idle land opened",
+        "l": "With no taxes on work or buildings and no profit in holding land idle, enterprise and settlement would boom.",
+        "b": "Today we tax a man more for building a good house than his neighbor pays for a hovel. Under the single tax, a vacant lot pays as much as a hotel beside it, so speculation dies and unused land near cities, parks and mines opens to users.",
+        "q": "You shall not be fined for making two blades of grass grow where one grew before",
+        "p": "Book IX, ch. 1"
+       },
+       {
+        "t": "Employers compete for workers",
+        "l": "With land open, workers could employ themselves, so employers would have to bid wages up to labor's full product.",
+        "b": "Well-paid labor is efficient labor, and high wages spur invention. Machines would become a blessing to workers instead of a threat.",
+        "q": "into the labor market would have entered the greatest of all competitors for the employment of labor, a competitor whose demand cannot be satisfied until want is satisfied, the demand of labor itself.",
+        "p": "Book IX, ch. 1"
+       },
+       {
+        "t": "Almost everyone comes out ahead",
+        "l": "Workers, businesses, homeowners and working farmers all gain; only great fortunes shrink, and no one is impoverished.",
+        "b": "A homeowner's lot loses sale value but not usefulness, like boots after a price drop, while his other taxes vanish. Working farmers pay least, since land values are low in the country. Even the Duke of Westminster keeps his buildings.",
+        "q": "It would cut down great fortunes, but it would impoverish no one.",
+        "p": "Book IX, ch. 3"
+       },
+       {
+        "t": "Want gone, greed fades",
+        "l": "People grab for wealth because they fear poverty; remove that fear and the scramble eases.",
+        "b": "Poverty is the hell modern people dread most, and admiration of riches comes from it. Love of approval, now channelled into wealth, would turn to public service.",
+        "q": "Shortsighted is the philosophy which counts on selfishness as the master motive of human action.",
+        "p": "Book IX, ch. 4",
+        "e": "On early California steamers the steerage scrambled for food while the cabin, sure of enough, dined politely."
+       },
+       {
+        "t": "Talent now wasted would flower",
+        "l": "Gifted people are born everywhere, but poverty stunts most of them before they can develop.",
+        "b": "Had Shakespeare been apprenticed to a chimney-sweep or Newton made a farm laborer, their gifts would have been lost. People don't stop working when freed from want; they work at what they choose, as Humboldt and Franklin did.",
+        "q": "For one who attains his full stature, how many are stunted and deformed.",
+        "p": "Book IX, ch. 4"
+       },
+       {
+        "t": "Government as a great co-operative",
+        "l": "Simpler government with a growing rent surplus could fund public goods and reach the socialist ideal through freedom.",
+        "b": "Abundant production, high wages, broad gains, less greed and released talent shrink the need for tax collectors, courts and police. The rent surplus could pay for libraries, baths, parks, schools, research, and publicly run railways and telegraphs.",
+        "q": "to show that laissez faire (in its full true meaning) opens the way to a realization of the noble dreams of socialism",
+        "p": "Preface",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Freedom and plenty together",
+      "l": "A single tax on land joins efficient production with fair sharing, so the same reform raises both output and equality.",
+      "b": "The method makes land common at low cost; the effects show rent turned from a cause of inequality into a fund for all. Mirabeau ranked Quesnay's single tax with the invention of writing. Progress would then lift everyone instead of driving a wedge.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Justice is the law of progress",
+    "l": "Civilizations advance by people cooperating as equals and decline when inequality grows, so the land question decides our future.",
+    "b": "In Book X George tests his conclusions against all of history. If they are true laws, they should explain why civilizations rise and fall.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Race theory can't explain civilization",
+      "l": "If progress came from slowly improving human nature, it would keep going, but every civilization has stalled or collapsed.",
+      "b": "The popular Darwinian view says struggle and heredity make races fitter, a hopeful fatalism that tolerates misery. But India and China advanced far and then froze, Egypt petrified, and Greece and Rome decayed. New civilizations were begun by fresh 'barbarians', not heirs of the old.",
+      "q": "The earth is the tomb of the dead empires, no less than of dead men.",
+      "p": "Book X, ch. 1"
+     },
+     {
+      "t": "Civilization lives in the social web",
+      "l": "Differences between peoples come from the customs, knowledge and institutions they grow up in, not from inborn ability.",
+      "b": "No baby is born speaking a language or holding a religion. Children raised in another culture take it on. Each society weaves a web of knowledge and custom, which is to the race what memory is to a person.",
+      "q": "But it is because we stand on a pyramid, not that we are taller.",
+      "p": "Book X, ch. 2",
+      "e": "White children captured by Indians in infancy grew up as Indians."
+     },
+     {
+      "t": "Association in equality drives progress",
+      "l": "Living together frees mental energy for improvement, and equality stops it being wasted in conflict.",
+      "b": "Mental power is limited. What goes to mere survival (maintenance) or to struggle against others (conflict) cannot go to improvement, like a boat whose crew spend effort bailing or fighting. Association frees power; justice keeps it from being squandered. Commerce and religion often spread civilization by widening association.",
+      "q": "Thus association in equality is the law of progress.",
+      "p": "Book X, ch. 3"
+     },
+     {
+      "t": "Growth breeds the inequality that stops it",
+      "l": "As societies grow, new collective power and land value lodge in a few hands, and that inequality halts and reverses progress.",
+      "b": "Patriarchs become god-kings, war chiefs despots, priests castes, and land owners masters. The masses spend their minds surviving; the rich spend theirs on luxury and keeping power. Slavery never fostered invention. Rome rotted from within before the barbarians arrived.",
+      "q": "Great estates had ruined Italy.",
+      "p": "Book X, ch. 3"
+     },
+     {
+      "t": "Our civilization is already turning back",
+      "l": "Rising inequality is corrupting American democracy and could lead to despotism and a new barbarism from within.",
+      "b": "Universal suffrage with deep inequality hands power to the corrupt: city bosses sell offices, the rich buy legislatures, people come to expect dishonesty. Decline is hard to see from inside, as in Augustan Rome. The new barbarians are gathering in city slums, and rising crime, insanity and suicide are signs.",
+      "q": "It is not from top to bottom that societies die; it is from bottom to top.",
+      "p": "Book X, ch. 4"
+     },
+     {
+      "t": "Liberty means justice for all",
+      "l": "Freedom is complete only when everyone has equal access to the bounty of nature, or liberty withdraws and decline follows.",
+      "b": "Failed race theory, the social web, association in equality, inequality born of growth, and present decay all lead here. The law of progress is the moral law. Equal rights to land are the unfinished work of liberty.",
+      "q": "For Liberty means Justice, and Justice is the natural law",
+      "p": "Book X, ch. 5",
+      "k": "join",
+      "c": [
+       {
+        "t": "A vote without land is liberty to starve",
+        "l": "Political equality means little when people must compete for jobs at starvation wages because land is shut to them.",
+        "b": "George reads the Declaration of Independence's 'unalienable rights' as including the equal right to land. Without it, schools, votes and inventions only add to the pressure on the poor.",
+        "q": "We cannot go on permitting men to vote and forcing them to tramp.",
+        "p": "Book X, ch. 5"
+       },
+       {
+        "t": "The dismal science turns hopeful",
+        "l": "Doctrines that made poverty natural also made individual life seem meaningless; refuting them revived George's faith in purpose.",
+        "b": "Malthus and race-improvement theory implied nature wastes people and only the race matters, eroding belief in God and a future life. Free of them, economics shows want is not necessary and that human will shapes conditions. George, who had lost his faith, found it returning, and believed those who die for justice are not lost to oblivion.",
+        "q": "Freed, as I have tried to free her, in her own proper symmetry, Political Economy is radiant with hope.",
+        "p": "Conclusion"
+       },
+       {
+        "t": "Social law and moral law are one",
+        "l": "Economics and ethics reach the same truth, so a just society is both possible and the condition of any lasting progress.",
+        "b": "Equal votes need equal land, and freed economics shows misery is man-made. The intellect, after hard work, arrives where the moral sense goes by intuition. In society justice brings reward and injustice punishment, which suggests a moral order larger than any single life can see.",
+        "k": "join"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
