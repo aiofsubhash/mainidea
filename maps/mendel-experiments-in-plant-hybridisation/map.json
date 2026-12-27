@@ -1,0 +1,305 @@
+{
+ "slug": "mendel-experiments-in-plant-hybridisation",
+ "title": "Experiments in Plant Hybridization",
+ "author": "Gregor Mendel",
+ "year": "1866",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "ESP Foundations edition (1996) of the Bateson translation, revised by MendelWeb. Page numbers are the printed page numbers, which run two behind the PDF index."
+ },
+ "tree": {
+  "t": "Traits pass on as units that recombine by law",
+  "l": "When two different plants are crossed, each difference between them is handed down as a separate unit that splits apart and recombines by chance, giving offspring in fixed, countable ratios.",
+  "b": "Before Mendel, breeders saw hybrids as a messy blend that wandered unpredictably in later generations. Mendel crossed peas that differed in a few sharp traits and counted every offspring for several generations.\n\nThe counts were regular: 3 to 1, then 1 to 2 to 1, then neat combination series when several traits were mixed. His explanation was that a hybrid makes egg and pollen cells of every pure type in equal numbers, and these meet at random. The plants change, but the rule underneath does not.",
+  "q": "those differentiating characters, which admit of easy and certain recognition in the experimental plants, all behave exactly alike in their hybrid associations.",
+  "p": 19,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Mendel, a monk in Brünn, spent eight years crossing peas because earlier hybridizers had never counted their results.",
+    "k": "context",
+    "b": "Gardeners had long crossed ornamental plants to get new colours, and noticed that the same hybrid forms kept coming back. Naturalists like Kölreuter, Gärtner and Wichura spent decades on hybrids, but nobody had found a general law.\n\nMendel's diagnosis was that nobody had sorted the offspring by generation and counted them. He read this paper to the Brünn Natural History Society in February and March 1865. He framed it as bearing on a large question: how living forms evolve.",
+    "q": "not one has been carried out to such an extent and in such a way as to make it possible to determine the number of different forms under which the offspring of the hybrids appear",
+    "p": 2
+   },
+   {
+    "t": "Clear traits and full counts reveal the law",
+    "l": "The law only becomes visible if the plants, traits and bookkeeping are chosen so that nothing muddies the counts.",
+    "q": "The value and utility of any experiment are determined by the fitness of the material to the purpose for which it is used",
+    "p": 2,
+    "c": [
+     {
+      "t": "Pick traits that are either-or",
+      "l": "Mendel used only traits that come in two clearly different forms, like round or wrinkled seeds, and dropped any that differ by degree.",
+      "b": "He bought 34 pea varieties, grew them for two years to check they bred true, and kept 22. From the many ways they differed he picked seven sharp pairs: seed shape, seed colour, seed-coat colour, pod shape, unripe pod colour, flower position and stem length.\n\nTraits that differ in a \"more or less\" way, like leaf size, were left out because you cannot sort plants into clean boxes by them. For stem length he crossed 6 to 7 foot plants with ones under 1.5 feet so there could be no doubt.",
+      "e": "Sorting peas into a round pile and a wrinkled pile is easy. Sorting them by \"slightly bigger\" is not."
+     },
+     {
+      "t": "Pea flowers shut out stray pollen",
+      "l": "Peas fertilize themselves inside a closed flower, so a cross only happens when the experimenter makes it.",
+      "b": "Pollen from an unknown plant sneaking in would ruin every conclusion. In peas the sexual organs sit packed inside a boat-shaped petal called the keel, and pollen is shed before the flower even opens.\n\nMendel still kept potted control plants in a greenhouse to check for insects, since a pea beetle can open the keel. Among more than 10,000 plants he found only a very few stray fertilizations.",
+      "q": "the anthers burst within the bud, so that the stigma becomes covered with pollen even before the flower opens.",
+      "p": 3
+     },
+     {
+      "t": "Count every plant in every generation",
+      "l": "Every single offspring, not a handful of examples, had to be sorted and counted, generation after generation.",
+      "b": "Earlier workers described typical hybrids and striking exceptions. Mendel's point was that the relations between forms only show up as numbers, so all members of each generation must be recorded. Some experiments ran six generations.",
+      "q": "all member of the series developed in each successive generations should be, without exception, subjected to observation.",
+      "p": 3
+     },
+     {
+      "t": "Cross both ways, using strong plants",
+      "l": "Each cross was done in both directions, and only vigorous plants were used, so weak seed set could not skew the numbers.",
+      "b": "In a **reciprocal cross**, variety one supplies pollen to variety two, and separately variety two supplies pollen to variety one. This shows whether it matters which parent is the mother. Weak plants were avoided because they often fail to flower or set few seeds, which would distort the counts."
+     },
+     {
+      "t": "An experiment built to be counted",
+      "l": "Fertile, self-protecting peas with sharp traits, crossed both ways and fully counted, turned heredity into numbers that could be compared.",
+      "k": "join",
+      "b": "Sharp traits make every plant countable. Closed flowers make every cross known. Full counts across generations make ratios visible. Reciprocal crosses show whether the parent's sex matters. Together they let Mendel ask not just what hybrids look like, but how many of each kind appear."
+     }
+    ]
+   },
+   {
+    "t": "One trait splits 3 to 1, really 1:2:1",
+    "l": "Cross two pure forms and the hybrids all look like one parent, but their offspring split three to one, and that three hides a one-two.",
+    "c": [
+     {
+      "t": "Hybrids look like one parent",
+      "l": "In every pea cross the hybrid showed one parent's trait fully, and the other trait seemed to vanish.",
+      "b": "Mendel called the trait that shows in the hybrid **dominant** and the one that hides **recessive**. Round seed, yellow seed, coloured seed coat, inflated pod, green pod, flowers along the stem and tall stem were dominant.\n\nThe hidden trait was not destroyed. It came back, unchanged, in the next generation. (Tall hybrids were often even taller than the tall parent.)",
+      "q": "The expression recessive has been chosen because the characters thereby designated withdraw or entirely disappear in the hybrids, but nevertheless reappear unchanged in their progeny",
+      "p": 7
+     },
+     {
+      "t": "Which parent was mother does not matter",
+      "l": "The hybrid looked the same whether the dominant trait came from the seed plant or the pollen plant.",
+      "q": "it is perfectly immaterial whether the dominant character belongs to the seed plant or to the pollen plant; the form of the hybrid remains identical in both cases.",
+      "p": 7,
+      "e": "A round-seeded mother crossed with a wrinkled father gives the same round hybrid as the reverse cross."
+     },
+     {
+      "t": "The hidden trait returns in a quarter",
+      "l": "When hybrids breed among themselves, about three in four offspring show the dominant trait and one in four the recessive.",
+      "b": "Every one of the seven traits gave the same ratio. Seed shape: 5,474 round to 1,850 wrinkled, 2.96 to 1. Seed colour: 6,022 yellow to 2,001 green, 3.01 to 1. Across all seven the average was 2.98 to 1.\n\nNo in-between forms appeared. A wrinkled seed from a hybrid was as wrinkled as one from the pure wrinkled parent.",
+      "q": "Transitional forms were not observed in any experiment.",
+      "p": 9
+     },
+     {
+      "t": "The dominant three are two kinds",
+      "l": "Of the plants showing the dominant trait, one third breed true and two thirds are hidden hybrids that split again 3 to 1.",
+      "b": "Mendel grew the next generation to test each dominant-looking plant. Of 565 round-seed plants, 193 gave only round seeds and 372 gave both, about 2 to 1. The recessive plants always bred true.\n\nSo the 3 to 1 is really 1 pure dominant, 2 hybrids, 1 pure recessive. Mendel wrote this as **A + 2Aa + a**, with A the pure dominant form, a the pure recessive, and Aa the hybrid.",
+      "q": "The ratio 3:1, in accordance with which the distribution of the dominant and recessive characters results in the first generation, resolves itself therefore in all experiments into the ratio of 2:1:1",
+      "p": 13
+     },
+     {
+      "t": "Hybrids thin out but never vanish",
+      "l": "Because pure forms breed true and hybrids keep splitting, each generation has relatively fewer hybrids, though some always remain.",
+      "b": "If every plant self-fertilizes, the hybrid share halves each generation. By the tenth, out of 2,048 plants, 1,023 are pure dominant, 1,023 pure recessive and only 2 hybrid.\n\nThis explains the old observation by Gärtner and Kölreuter that hybrids tend to \"revert\" to the parent forms. Nothing is reverting. The pure forms simply pile up."
+     },
+     {
+      "t": "Half hybrid, half pure, in equal shares",
+      "l": "Each generation of a hybrid's offspring is half hybrid again and half pure, split equally between the two parent forms.",
+      "k": "join",
+      "b": "Dominance explains why the hybrid looks like one parent. Reciprocal crosses show both parents contribute equally. The 3 to 1 shows the hidden trait survives intact. Testing the dominants reveals the 1:2:1 beneath. Following generations shows the same split repeating. The single formula A + 2Aa + a covers all of it."
+     }
+    ]
+   },
+   {
+    "t": "Several traits sort independently",
+    "l": "When parents differ in two or three traits, each trait follows its own 1:2:1 split, and the results simply multiply together.",
+    "c": [
+     {
+      "t": "Hybrids resemble the parent with more dominants",
+      "l": "A hybrid of parents differing in several traits looks most like whichever parent carried more of the dominant ones.",
+      "e": "If the mother has only one dominant trait and the father three, the hybrid matches the father in three ways and the mother in one."
+     },
+     {
+      "t": "Two traits give nine classes",
+      "l": "Crossing round yellow with wrinkled green gives nine kinds of offspring in the proportions 1, 2 and 4.",
+      "b": "The hybrid seeds were all round and yellow. Their offspring came in four looks: 315 round yellow, 101 wrinkled yellow, 108 round green, 32 wrinkled green.\n\nGrowing these on showed nine true types. Four bred true in both traits (about 33 each). Four were pure in one trait and hybrid in the other (about 65 each). One was hybrid in both (138). That is 1 : 2 : 4. Two of the true-breeding types, round green and wrinkled yellow, were new combinations neither parent had.",
+      "q": "This expression is indisputably a combination series in which the two expressions for the characters A and a, B and b are combined.",
+      "p": 17
+     },
+     {
+      "t": "Three traits give 27 classes",
+      "l": "Adding seed-coat colour gave 27 types in proportions 1, 2, 4 and 8, exactly what multiplying three single-trait splits predicts.",
+      "b": "This was the most laborious experiment. From 687 seeds, 639 plants fruited. Eight types bred true in everything (about 10 each), twelve were hybrid in one trait (about 19), six in two (about 43), and one in all three (78). Mendel read 10:19:43:78 as 1:2:4:8."
+     },
+     {
+      "t": "Simple arithmetic for any number of traits",
+      "l": "With n differing traits there are 3 to the n kinds of offspring, 4 to the n in a full set, and 2 to the n true-breeding types.",
+      "b": "For four traits, that is 81 kinds among 256 offspring, 16 of them true-breeding. For all seven pea traits there are 2 to the 7, or 128, true-breeding combinations, and Mendel actually produced all 128 by repeated crossing.\n\nThat was practical proof that every possible combination of the varieties' traits can be bred."
+     },
+     {
+      "t": "Each trait pair goes its own way",
+      "l": "How one trait is inherited has nothing to do with the others, so mixed crosses are just single crosses combined.",
+      "k": "join",
+      "b": "The hybrid's look follows from counting dominants. The two-trait nine and the three-trait 27 are what you get by multiplying 1:2:1 splits. The powers of 3, 4 and 2 make this a rule for any number of traits. All point to independence: each pair is inherited as if the others were not there.",
+      "q": "It is demonstrated at the same time that the relation of each pair of different characters in hybrid union is independent of the other differences in the two original parental stocks.",
+      "p": 18
+     }
+    ]
+   },
+   {
+    "t": "The same law likely reaches beyond peas",
+    "l": "Mendel tested beans, considered blurrier traits and garden flowers, and argued the pea law probably holds across plants.",
+    "c": [
+     {
+      "t": "Beans follow the pea pattern",
+      "l": "A cross between two bean species gave the same ratios and the same eight true-breeding combinations as peas did.",
+      "b": "Phaseolus vulgaris (tall, yellow constricted pods) crossed with Phaseolus nanus (dwarf, green inflated pods) matched Pisum in every respect, including which traits were dominant."
+     },
+     {
+      "t": "Blended colours may be several units",
+      "l": "Where colour seemed to blend into many shades, Mendel guessed it was really several independent colour units splitting at once.",
+      "b": "A second bean cross, nanus x the scarlet runner bean, was barely fertile. Plant form still split as in peas, but flower colour came out in a range from purple to pale violet, and only 1 of 31 plants was white instead of the expected 1 in 4.\n\nMendel's guess: if purple is made of two separate colour units, each splitting on its own, you get nine colour combinations and white only once in 16. With three units, once in 64. He flagged this as a mere hypothesis built on a poor experiment.",
+      "q": "it is probable that in this way we might learn the significance of the extraordinary variety in the coloring of our ornamental flowers.",
+      "p": 30
+     },
+     {
+      "t": "Garden variety comes from crossing, not gardens",
+      "l": "Cultivated flowers vary wildly not because gardens break the laws of growth, but because crowded plants keep cross-breeding.",
+      "b": "People thought cultivation itself unsettled species. Mendel answered that plants grown for centuries in the same conditions should then settle down again, yet they don't. Self-pollinating legumes, protected by the keel, stay as stable as wild species.\n\nHis evidence: a white carnation shut in a greenhouse gave only white offspring. Isolated, some forms breed true, just like members of a hybrid series.",
+      "q": "No one will seriously maintain that in the open country the development of plants is ruled by other laws than in the garden bed.",
+      "p": 31
+     },
+     {
+      "t": "Fuzzy traits probably obey it too",
+      "l": "Because every sharp trait behaved the same way, Mendel argued that traits too vague to test likely follow the same rule.",
+      "b": "Flowering time of hybrids fell between the parents' times, and a trial with flower-stalk length gave fairly good results, but neither could be sorted with full certainty."
+     },
+     {
+      "t": "One law for plant life, still to be checked",
+      "l": "Mendel expected no essential difference across plants, while asking for his key experiments to be repeated and tried on other species.",
+      "k": "join",
+      "b": "Beans confirm the law directly. The colour guess shows how apparent blending could fit it. The garden argument shows apparent chaos may be hidden crossing. Fuzzy traits are probably governed the same way. Mendel stayed cautious: small differences can escape one observer, so repetition is needed.",
+      "q": "In the meantime we may assume that in material points an essential difference can scarcely occur, since the unity in the developmental plant of organic life is beyond question.",
+      "p": 36
+     }
+    ]
+   },
+   {
+    "t": "The law clears up older hybrid puzzles",
+    "l": "Results that confused Kölreuter and Gärtner make sense once you see how many forms a multi-trait cross can produce.",
+    "c": [
+     {
+      "t": "Many traits make huge series",
+      "l": "Species differ in many traits, so their hybrids' offspring come in so many forms that a few hundred plants cannot show the pattern.",
+      "b": "With seven differing traits, a full series holds 16,384 individuals in 2,187 forms. Raise 100 to 200 plants and whichever forms chance happens to deliver will dominate the impression. Gärtner admitted that judging resemblance depended a lot on the observer's eye."
+     },
+     {
+      "t": "Looks hide the inner makeup",
+      "l": "Because dominant traits mask recessive ones, offspring can look like one parent while being genetically mixed.",
+      "b": "In Mendel's three-trait cross all dominants came from the seed parent, so 54 out of every 64 offspring looked exactly like it or differed in only one trait, even though inside they drew equally on both parents.",
+      "q": "It is seen how rash it must be under such circumstances to draw from the external resemblances of hybrids conclusions as to their internal nature.",
+      "p": 34
+     },
+     {
+      "t": "Pure parents rarely reappear",
+      "l": "In a seven-trait cross each original parent type appears only once in over 16,000 offspring, so small trials only show near-copies.",
+      "e": "Gärtner saw only plants that \"approached\" the parent species. That is just what the numbers predict."
+     },
+     {
+      "t": "Turning one species into another",
+      "l": "Repeatedly crossing a hybrid back to species B soon yields pure B, because one of the hybrid's egg types already matches B.",
+      "b": "Gärtner turned species A into species B by crossing with B's pollen again and again, taking three to six rounds. Mendel's account: a hybrid between parents differing in three traits makes eight kinds of egg, one of them pure abc, so pure abc can appear after just the second cross. More traits and fewer plants mean more rounds.\n\nIn a pea test with five traits, the direction mattered: when the recessive-rich parent was the target, offspring looked identical and selection was blind, slowing the process. Mendel rejected Gärtner's conclusion that this proves species are fixed.",
+      "q": "The hybrid forms as many kinds of egg cells as there are constant combinations possible of the characters conjoined therein, and one of these is always of the same kind as that of the fertilizing pollen cells.",
+      "p": 37
+     },
+     {
+      "t": "Hidden makeup, not appearance, decides",
+      "l": "What earlier hybridizers saw as irregular follows from the same law once you count combinations instead of judging looks.",
+      "k": "join",
+      "b": "Huge series explain the fluctuating results. Dominance explains misleading resemblance. Low odds explain why pure parents seldom return. Egg types explain species transformation. All of it turns old impressions into predictable arithmetic."
+     }
+    ]
+   },
+   {
+    "t": "Hybrids make every pure germ cell equally",
+    "l": "A hybrid produces egg and pollen cells of every possible pure combination in equal numbers, and these meet at random.",
+    "k": "join",
+    "b": "This is the explanation behind every ratio above. The single-trait split, the independent sorting, the bean results and the old puzzles all follow if a hybrid's germ cells are pure and evenly mixed, and fertilization is a lottery between them.",
+    "q": "the hybrids produce egg cells and pollen cells which in equal numbers represent all constant forms which result from the combinations of the characters brought together in fertilization.",
+    "p": 27,
+    "c": [
+     {
+      "t": "True-breeding offspring need matching cells",
+      "l": "Since pure forms only arise when egg and pollen are alike, a hybrid must make as many kinds of each as there are pure forms.",
+      "b": "Pure forms of every combination came out of one hybrid plant, even one flower. So its ovaries and anthers must hold every pure type of egg and pollen, each carrying the makeup of one pure form.",
+      "q": "constant progeny can only be formed when the egg cells and the fertilizing pollen are of like character",
+      "p": 20
+     },
+     {
+      "t": "Back-crosses test eggs and pollen",
+      "l": "Crossing hybrids with each pure parent, both ways, showed that eggs and pollen alike come in all four types in equal numbers.",
+      "b": "Mendel crossed round yellow x wrinkled green hybrids with each parent, once using the hybrid as mother and once as father. Crossed with the all-recessive parent, every hidden egg or pollen type shows directly in the seed.\n\nPrediction: crosses with the dominant parent give all round yellow seeds; crosses with the recessive parent give four seed types in equal numbers. Results: 98 and 94 all round yellow; and 31, 26, 22, 26 and 24, 25, 22, 27 across the four types. Growing them on confirmed the hidden types.",
+      "q": "In all the experiments, therefore, there appeared all the forms which the proposed theory demands, and they came in nearly equal numbers.",
+      "p": 23
+     },
+     {
+      "t": "A second test with flowers and stems",
+      "l": "Crossing two single-trait hybrids predicted that each trait would show in exactly half the plants, and it did.",
+      "b": "A hybrid for flower colour (Aab) was crossed with a hybrid for stem length (aBb). The four predicted classes came out 47, 40, 38 and 41. Violet flowers showed in 85 plants and white in 81; long stems in 87 and short in 79."
+     },
+     {
+      "t": "Random meetings build the series",
+      "l": "Pair two A and two a pollen cells at random with two A and two a eggs, and you get one AA, two Aa, one aa.",
+      "b": "Mendel wrote each union as a fraction, pollen over egg: A/A + A/a + a/A + a/a. The first and last are pure. The middle two are both just hybrid, since it does not matter which parent gave which. That is A + 2Aa + a.\n\nWith two traits, four kinds of pollen meet four kinds of egg, giving the 16-member series with its nine classes. Three traits give eight kinds of each.",
+      "q": "It remains, therefore, purely a matter of chance which of the two sorts of pollen will become united with each separate egg cell.",
+      "p": 24
+     },
+     {
+      "t": "Chance makes small counts wobble",
+      "l": "Because fertilization is random, single plants stray from the ratio, and only large totals reveal the true numbers.",
+      "b": "One hybrid pea plant gave 43 round to 2 wrinkled seeds, another 14 to 15. When one trial gave 60 to 40 instead of about 67 to 33, Mendel repeated it and got 65 to 35. The law describes averages, not every pod.",
+      "q": "The true ratios of the numbers can only be ascertained by an average deduced from the sum of as many single values as possible; the greater the number the more are merely chance effects eliminated.",
+      "p": 26,
+      "e": "Flip a coin four times and you may get four heads. Flip it a thousand times and you get close to half."
+     },
+     {
+      "t": "Cell elements meet, then part again",
+      "l": "Mendel pictured the parents' cell elements joining in the hybrid and, in most hybrids, separating again when it forms germ cells.",
+      "k": "join",
+      "b": "Matching cells explain true-breeding offspring. Back-crosses and the flower test show the germ cells are equal in number. Random pairing turns them into ratios, and chance explains the wobble. What must be happening inside the cell to make all this true?",
+      "c": [
+       {
+        "t": "Egg and pollen fuse completely",
+        "l": "Both parents' cells merge fully in the embryo, since otherwise hybrids would just copy the father.",
+        "b": "If the egg only nursed the pollen, hybrids would look like the pollen parent. Instead both parent types return in equal numbers later, and it never matters which was mother.",
+        "q": "An evident proof of the complete union of the contents of both cells is afforded by the experience gained on all sides that it is immaterial… which of the original species is the seed parent",
+        "p": 35
+       },
+       {
+        "t": "In splitting hybrids the union is temporary",
+        "l": "The conflicting elements live together through the plant's life, then pull apart freely when egg and pollen are made.",
+        "b": "The hybrid plant shows no change while it grows, so the separation must happen only at germ-cell formation. There, the differing elements part and recombine in every possible way, which gives as many kinds of germ cell as there are combinations.",
+        "q": "In the formation of these cells all existing elements participate in an entirely free and equal arrangement, by which it is only the differentiating ones which mutually separate themselves.",
+        "p": 35
+       },
+       {
+        "t": "In true-breeding hybrids the union is permanent",
+        "l": "Some hybrids breed true like species, which Mendel explained as their parents' elements being reconciled for good.",
+        "b": "Gärtner and Wichura reported hybrids of columbine, mallow, avens, pinks and willows that bred true for generations. Mendel suggested their germ cells are all alike and match the hybrid's founding cell.",
+        "q": "For the history of the evolution of plants this circumstance is of special importance, since constant hybrids acquire the status of new species.",
+        "p": 34
+       },
+       {
+        "t": "Trait differences are differences in cell elements",
+        "l": "In the end, two plants differ only because the elements in their founding cells are made up or arranged differently.",
+        "k": "join",
+        "b": "Complete fusion brings both parents' elements together. Temporary union explains splitting hybrids, permanent union explains true-breeding ones. What joins them is the claim that visible traits rest on material units in the cell. Mendel offered it as a hypothesis, supported by the independence of trait pairs and the equal germ-cell types in peas.",
+        "q": "The differentiating characters of two plants can finally, however, only depend upon differences in the composition and grouping of the elements which exist in the foundation–cells of the same in vital interaction.",
+        "p": 36
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

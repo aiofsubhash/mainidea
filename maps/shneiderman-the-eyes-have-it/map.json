@@ -1,0 +1,316 @@
+{
+ "slug": "shneiderman-the-eyes-have-it",
+ "title": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations",
+ "author": "Ben Shneiderman",
+ "year": "1996",
+ "kind": "paper",
+ "themes": [
+  "Design and products",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Proceedings of the 1996 IEEE Symposium on Visual Languages (printed page numbers 336 to 341)"
+ },
+ "tree": {
+  "t": "Let people see their data and steer it",
+  "l": "Big collections of information become easy to explore when you show them visually and let users move from the whole picture down to single items themselves.",
+  "b": "Shneiderman argues that the way out of information overload is not better text search but fast, visual, user-controlled displays. He sums up the design rule as a slogan, the Visual Information-Seeking Mantra.\n\nThe slogan is only a starting point. To make sense of all the new visualization tools, he proposes a grid: seven kinds of data on one side, seven things users want to do on the other. Good tools, he says, should cover the whole grid.",
+  "q": "Overview first, zoom and filter, then details-on-demand",
+  "p": 337,
+  "c": [
+   {
+    "t": "A slogan rediscovered project after project",
+    "l": "Shneiderman kept arriving at the same design rule in different projects, so he wrote it down and then tried to map the whole field around it.",
+    "k": "context",
+    "b": "In the mid 1990s, people talked about information overload and information anxiety, while research labs were inventing many new ways to display data. The names for this work were a muddle: information retrieval, databases, data mining, warehousing, filtering.\n\nIn the paper he prints the mantra ten times, one line for each project where he found himself relearning it. His lab at the University of Maryland had built several of the tools he cites, such as the HomeFinder, the FilmFinder and treemaps.",
+    "q": "Information exploration should be a joyous experience, but many commentators talk of information overload and anxiety",
+    "p": 336
+   },
+   {
+    "t": "Vision is the widest channel into the mind",
+    "l": "Our eyes can take in far more information at once than any other sense, so displays should use them.",
+    "c": [
+     {
+      "t": "Human perception is badly underused",
+      "l": "People can scan, recognize and spot changes in images extremely fast, but most interfaces still make them read text.",
+      "b": "Users notice differences in size, color, shape, movement and texture almost instantly. They can point to a single pixel on a screen of a million pixels and drag one object onto another to make something happen.\n\nSince interfaces were mostly built around text, there is a lot of room to do better by going visual.",
+      "q": "Humans have remarkable perceptual abilities that are greatly under-utilized in current designs.",
+      "p": 337
+     },
+     {
+      "t": "Pictures win for some tasks, not all",
+      "l": "A map beats a list when you know roughly where something is, but a list beats a map when you only know its name.",
+      "b": "Shneiderman does not claim pictures always win. A map of the United States should let you point at one of 1000 cities to get tourist information. But a visitor who knows the name New Orleans and not where it is may do better with an alphabetical list.",
+      "e": "Finding a friend's town on a map is quick if you know the region; if you only know the spelling, typing it into a search box is faster."
+     },
+     {
+      "t": "Visuals reveal patterns and give orientation",
+      "l": "Good displays show you where you are, let you select regions, and make patterns, clusters, gaps and outliers jump out.",
+      "b": "Scientific visualization makes invisible physical things visible, such as airflow over wings or ozone holes. Abstract information visualization does the same for things with no physical shape, such as stock trades, computer folders or document collections.\n\nVisual displays can also show relationships by closeness, by one thing sitting inside another, by connecting lines or by color. Highlighting, like bold text or blinking, can pick out a few items among thousands.",
+      "e": "A weather map shows a storm moving across the country in a way a table of numbers never could."
+     },
+     {
+      "t": "Eye, hand and mind working as one loop",
+      "l": "Seeing, pointing and thinking fit together smoothly, so a visual display that responds to your hand lets you explore at the speed of thought.",
+      "k": "join",
+      "b": "The underused power of perception gives the bandwidth. Knowing when pictures help keeps that power aimed at the right tasks. Patterns and orientation are what the eye then picks up.\n\nTogether they point to displays you act on directly: you point, the display reacts at once, and you see the result.",
+      "q": "The eye, the hand, and the mind seem to work smoothly and rapidly as users perform actions on visual displays.",
+      "p": 340
+     }
+    ]
+   },
+   {
+    "t": "Seven tasks users need to perform",
+    "l": "Whatever the data, users want to do the same seven things: get an overview, zoom, filter, see details, relate items, keep a history, and extract results.",
+    "b": "These are tasks at a high level of abstraction, things the user wants to achieve, not specific buttons. Shneiderman expects more tasks and finer versions of them to be added later.\n\nThe first four are the mantra itself. The last three go beyond it and are where most prototypes of the time fell short.",
+    "c": [
+     {
+      "t": "The mantra: whole, narrow, then single item",
+      "l": "Start with the whole collection, cut it down by zooming and filtering, and only then open the details of what is left.",
+      "c": [
+       {
+        "t": "Overview: see the entire collection first",
+        "l": "Users need a zoomed-out view of everything, usually next to a detailed view of one part.",
+        "b": "A common design is an overview with a movable box that controls what the detail view shows, allowing zoom factors of about 3 to 30. Stacking intermediate views reaches further.\n\nAnother approach is the fisheye view, which magnifies some areas and squeezes the rest, though prototypes only reached zoom factors of about 5. Old query languages made overviews nearly impossible; visual tools should always offer one, plus ways to pan and scroll.",
+        "q": "Adequate overview strategies are a useful criteria to look for.",
+        "p": 339
+       },
+       {
+        "t": "Zoom: close in on what interests you",
+        "l": "Users should control both where they zoom and how far, and smooth zooming keeps them from getting lost.",
+        "b": "Zoom can work on one dimension at a time, using zoom bars or by resizing the field-of-view box. A satisfying method is to point at a spot and hold the mouse button for as long as you want to keep zooming in.",
+        "q": "Smooth zooming helps users preserve their sense of position and context.",
+        "p": 339
+       },
+       {
+        "t": "Filter: remove what you don't care about",
+        "l": "Sliders and buttons that instantly hide unwanted items let users focus on their interests in seconds.",
+        "b": "Shneiderman calls this dynamic queries, one of the key ideas in the field. Moving a control changes the display at once. The goal is an update in under 100 milliseconds, even with tens of thousands of items on screen.",
+        "e": "On a house-hunting site, dragging a price slider and watching the dots on the map vanish as you go."
+       },
+       {
+        "t": "Details on demand: open one item when ready",
+        "l": "Once the collection is down to a few dozen items, a click should show everything about one item or a group.",
+        "b": "The usual method is a pop-up window listing each attribute. In the commercial tool Spotfire, this window could hold web text with links to more information."
+       },
+       {
+        "t": "Narrow from the whole without losing your place",
+        "l": "The four steps form a funnel that takes you from everything to the one thing you want while you always know where you are.",
+        "k": "join",
+        "b": "The overview gives the map. Zoom and filter shrink the field, one by moving closer and one by removing clutter. Details on demand is the payoff at the bottom of the funnel. Each step keeps the context of the one before, which is why the order matters."
+       }
+      ]
+     },
+     {
+      "t": "Beyond the mantra: relate, history, extract",
+      "l": "After finding items, users want to see how they connect, retrace their steps, and take results elsewhere.",
+      "c": [
+       {
+        "t": "Relate: show how items connect",
+        "l": "Users want to pick an item and see the others that share something with it.",
+        "b": "In the FilmFinder, clicking a film's director reset the director slider so only that director's films showed. In LifeLines, clicking a medication showed the related visit, prescription and lab test.\n\nShneiderman notes that designing the action for choosing which relationship to show is still an open challenge."
+       },
+       {
+        "t": "History: keep every step for undo and replay",
+        "l": "Exploration rarely works on the first try, so tools should record what you did and let you go back or refine it.",
+        "b": "Most prototypes ignored this. Shneiderman suggests copying older information retrieval systems, which saved the sequence of searches so they could be combined or refined.",
+        "q": "Information exploration is inherently a process with many steps, so keeping the history of actions and allowing users to retrace their steps is important.",
+        "p": 340
+       },
+       {
+        "t": "Extract: take the results with you",
+        "l": "Users should be able to save the items they found, or the settings that found them, and use them in other programs.",
+        "b": "That could mean emailing, printing, graphing, or loading the set into a statistics or presentation package. Saving the slider settings instead lets someone else rerun the same search. Very few prototypes did this; Roth's Visage let users drag a set of items straight into another application."
+       },
+       {
+        "t": "Exploration is a journey, not a single lookup",
+        "l": "Finding an item is only the middle of the work: users branch out from it, look back over their path, and carry the results forward.",
+        "k": "join",
+        "b": "Relate lets users move sideways from one find to its neighbors. History lets them move backward through what they tried. Extract lets them move forward out of the tool into their real work.\n\nTogether they treat exploration as a process that unfolds over time, which is exactly the part most prototypes of the day left out."
+       }
+      ]
+     },
+     {
+      "t": "The full task list as a design checklist",
+      "l": "Checking a tool against all seven tasks exposes what it is missing.",
+      "k": "join",
+      "b": "The mantra covers the path from overview to detail. The extra three tasks cover what comes around it: understanding connections, managing a long process, and leaving with results.\n\nPut together, the seven tasks become a test any visualization tool can be measured against, and Shneiderman uses them to point out missed opportunities in the prototypes of his day."
+     }
+    ]
+   },
+   {
+    "t": "Seven data types, each with its own questions",
+    "l": "Data comes in seven basic shapes, and each shape changes what users are trying to figure out.",
+    "c": [
+     {
+      "t": "Every collection is items with attributes",
+      "l": "In all seven types, users look at many items that each have several properties, and the basic search is to pick the items matching certain values.",
+      "e": "Find every division in a company with a budget over $500,000.",
+      "b": "The data types are sorted by the problems users are trying to solve, not by how the data is stored. In a map you care about what is next to what; in a family tree you care about parents and children."
+     },
+     {
+      "t": "Data laid out in space: 1D, 2D, 3D",
+      "l": "Lines, flat maps and solid objects each bring their own problems of where things are.",
+      "c": [
+       {
+        "t": "1D: text, code and lists in sequence",
+        "l": "Linear data is a sequence of lines, and the challenge is fitting a huge sequence on one screen.",
+        "b": "Users want to count items, see only lines with some property, or see one item in full. Early solutions included the bifocal display, which showed one journal issue in detail with older and newer issues squeezed on either side, and SeeSoft, which compressed tens of thousands of lines of program code into one view.",
+        "e": "Showing only the lines of a program that changed since the last version."
+       },
+       {
+        "t": "2D: maps, floorplans and page layouts",
+        "l": "In flat data, each item covers part of an area, and users ask what is next to what, inside what, and how to get between them.",
+        "b": "Even systems with many map layers treat each layer as flat. Geographic information systems are the big example. Researchers also laid out document collections as maps, placing documents near each other when they share words."
+       },
+       {
+        "t": "3D: molecules, bodies and buildings",
+        "l": "Solid objects add above, below, inside and outside, plus the problems of knowing where you are and things hiding other things.",
+        "b": "Fixes include overviews, landmarks, perspective, stereo, transparency and color coding. The Visible Human project needed ways to navigate high-resolution images of the human body. Information visualization in 3D was still new, with attempts at 3D trees, networks and desktops."
+       },
+       {
+        "t": "Space shapes the questions users ask",
+        "l": "The more dimensions the data has, the more spatial relations matter and the harder it is to keep users oriented.",
+        "k": "join",
+        "b": "1D is about order and compression, 2D adds adjacency and paths, 3D adds depth, orientation and hidden objects. Each step up gives more to see and more ways to get lost."
+       }
+      ]
+     },
+     {
+      "t": "Time and many attributes",
+      "l": "Some data is about when things happen, and some has so many properties it can't be drawn in ordinary space.",
+      "c": [
+       {
+        "t": "Temporal: events that start, end and overlap",
+        "l": "Timeline data deserves its own type because events have a start and an end and can overlap.",
+        "b": "Users ask what happened before, after or during some moment. Examples include project management tools, the perspective wall, video editors, and LifeLines, which showed a young person's history for Maryland's juvenile justice department and was meant for patient medical records.",
+        "q": "The distinction in temporal data is that items have a start and finish time and that items may overlap.",
+        "p": 338
+       },
+       {
+        "t": "Multi-dimensional: rows become points",
+        "l": "Database records with many properties can be treated as points in a space with one axis per property.",
+        "b": "On screen this is usually a 2D scatterplot, with sliders controlling the extra dimensions. Users look for patterns, clusters, correlations, gaps and outliers. 3D scatterplots cause disorientation and hidden points; parallel coordinates help with some tasks but take practice.\n\nShneiderman's lab went from the HomeFinder to the FilmFinder, whose zoomable, color-coded starfield displays led to the commercial product Spotfire.",
+        "q": "items with n attributes become points in a n-dimensional space",
+        "p": 338
+       },
+       {
+        "t": "Abstract data must be given a visual form",
+        "l": "When data has no natural shape, the designer has to invent one, like a timeline or a scatterplot.",
+        "k": "join",
+        "b": "Time can be laid out as a line, and many attributes can be squeezed onto two axes plus sliders. In both cases the picture is a chosen mapping, not a copy of something physical, which is why choosing it well matters."
+       }
+      ]
+     },
+     {
+      "t": "Data made of links: trees and networks",
+      "l": "When the connections between items matter as much as the items, users need to see structure.",
+      "c": [
+       {
+        "t": "Trees: every item has one parent",
+        "l": "Hierarchies raise structural questions like how many levels there are and how many children an item has.",
+        "b": "Trees can be shown as indented outlines, as node and link diagrams, or as treemaps, where children are rectangles nested inside their parent's rectangle. Shneiderman's treemaps were used for computer folders, sales data and web browsing, though users needed some minutes to get used to complex ones.\n\nBroad, shallow trees and narrow, deep trees are important special cases.",
+        "e": "The folders on your computer, each inside exactly one other folder."
+       },
+       {
+        "t": "Networks: anything can link to anything",
+        "l": "When items connect freely, users want shortest paths or a way to walk the whole web of links.",
+        "b": "Shneiderman lumps all special kinds of networks into one type for convenience. They can be drawn as node and link diagrams or as a square table where each cell shows a link. Interest grew with attempts to map the World Wide Web.",
+        "q": "Network visualization is an old but still imperfect art because of the complexity of relationships and user tasks.",
+        "p": 339
+       },
+       {
+        "t": "Structure itself becomes the thing to see",
+        "l": "For linked data, the shape of the connections is often the main thing users want to understand.",
+        "k": "join",
+        "b": "Trees are the tidy case, with one parent each and clear levels. Networks are the messy case, with arbitrary links. Moving from one to the other, the display problem shifts from fitting many items to showing tangled relationships clearly."
+       }
+      ]
+     },
+     {
+      "t": "The types are a lens, not a law",
+      "l": "The seven types simplify reality, and real tools often mix them, so the list is valuable only if it sparks useful ideas.",
+      "k": "join",
+      "b": "The items-with-attributes premise ties all types together. The spatial types, the abstract types and the linked types each add their own user questions on top of the basic search.\n\nThere are in-between cases, like 2 and a half dimensional data or multitrees, and many prototypes combine types. Crossing the types with the tasks is what reveals the gaps.",
+      "q": "This taxonomy is useful only if it facilitates discussion and leads to useful discoveries.",
+      "p": 339
+     }
+    ]
+   },
+   {
+    "t": "Make filtering visible and touchable",
+    "l": "Filtering works best when the query itself is something you see and handle, not a formula you type.",
+    "c": [
+     {
+      "t": "Dynamic queries are direct manipulation",
+      "l": "Sliders and buttons that update results instantly let users explore without ever seeing an error message.",
+      "b": "Like dragging a file to the trash, both the action (the slider) and the result (the items on screen) are visible. Actions are fast, small and reversible, with feedback in under 100 milliseconds. They also reveal overall patterns in the data, not just answers to one question.\n\nIn a test with 18 chemistry students on the periodic table, dynamic queries beat a fill-in form with faster performance and fewer errors. The cost is speed: big databases need special data structures or parallel computing to keep up.",
+      "q": "Additional benefits are no error messages and the encouragement of exploration.",
+      "p": 340
+     },
+     {
+      "t": "Simple combinations are usually enough",
+      "l": "Allowing OR within one property and AND across properties covers most needs, because users can run many quick searches in a row.",
+      "b": "Professional search systems like DIALOG and Lexis/Nexis allowed complex logic with nested brackets, but few people adopted it because it was so hard to use.",
+      "e": "Show houses in Bethesda or Silver Spring, and under $300,000, and with three bedrooms."
+     },
+     {
+      "t": "Boolean logic fights everyday English",
+      "l": "In English, \"and\" and \"or\" often mean the opposite of what they mean in a search formula, which trips people up.",
+      "b": "Ask for employees who live in New York and Boston, and a computer returns nobody, since nobody lives in both. In ordinary speech, \"I'd like Russian or Italian dressing\" means one, not both, while Boolean OR includes both.",
+      "q": "In English, “and” usually expands the options; in Boolean expressions, AND is used to narrow a set to the intersection of two others.",
+      "p": 341
+     },
+     {
+      "t": "Filter-flow: queries as water through pipes",
+      "l": "Showing a query as water flowing through filters makes complex logic easy to read and build.",
+      "b": "Filters in a row mean AND: the stream gets narrower as each filter removes documents. Filters side by side mean OR: when paths rejoin, the width shows the combined size. A NOT button flips the selection inside a filter. Groups of filters can be bundled into one labeled filter, so the whole query fits on screen and can be saved for reuse.\n\nEarlier visual schemes like Venn diagrams got confusing as queries grew. In a study with 20 people new to Boolean logic, filter-flow beat a text interface for understanding and writing queries.",
+      "q": "The filter-flow interface was preferred by all 20 subjects.",
+      "p": 341
+     },
+     {
+      "t": "A query you can see is a query you can trust",
+      "l": "When the logic of a search is drawn as a picture that responds to your hands, ordinary people can ask precise questions.",
+      "k": "join",
+      "b": "Dynamic queries show that visible, reversible controls invite exploration. Simple combinations handle most cases. The clash between English and logic explains why typed formulas fail. Filter-flow shows that even complex logic can be made visible. Together they turn filtering from a specialist skill into something novices can learn by looking."
+     }
+    ]
+   },
+   {
+    "t": "The computer as a magic lens",
+    "l": "The same machines that flood us with information can become the lens that finds, sorts, filters and shows what matters, if products cover all the tasks and data types.",
+    "k": "join",
+    "b": "The power of vision explains why visual tools work. The seven tasks say what tools must let users do, and the seven data types say what they must do it on. Visible filtering shows how even precise questions can become visual.\n\nTogether these turn the computer from a cause of overload into the tool for finding the needle in the haystack.",
+    "q": "Although the computer contributes to the information explosion, it is potentially the magic lens for finding, sorting, filtering, and presenting the relevant items.",
+    "p": 341,
+    "c": [
+     {
+      "t": "Real products must handle several data types",
+      "l": "Research prototypes usually handled one kind of data, but commercial tools will need to handle many.",
+      "q": "successful commercial products will have to accommodate several.",
+      "p": 341,
+      "b": "Products must also fit smoothly with the software people already use, and support the full list of seven tasks rather than just a clever display."
+     },
+     {
+      "t": "Speed and hardware come at a price",
+      "l": "Rapid, user-controlled exploration needs fast data retrieval, special data structures, sharp color screens and some user training.",
+      "b": "These ideas are attractive precisely because they show information quickly and let users explore at will. That only works if the machinery underneath can keep up, sometimes using parallel computing."
+     },
+     {
+      "t": "New inventions still need taming and testing",
+      "l": "Treemaps, fisheye views, starfields and the rest are promising, but they still have to be refined and proven with real users.",
+      "b": "Shneiderman lists dynamic queries, treemaps, fisheye views, parallel coordinates, starfields and perspective walls. Several, like parallel coordinates and complex treemaps, take practice, so user studies matter.",
+      "q": "but a few of the inventions that will have to be tamed and validated",
+      "p": 341
+     },
+     {
+      "t": "Searching everything becomes a design problem",
+      "l": "Finding things in documents, images, sound and video is now a grand opportunity for interface designers, not just for search engines.",
+      "k": "join",
+      "b": "Covering many data types, paying for speed, and testing new inventions are the three conditions for the magic lens. Once they are met, the challenge of the information explosion shifts from storing data to designing how people see and steer it."
+     }
+    ]
+   }
+  ]
+ }
+}

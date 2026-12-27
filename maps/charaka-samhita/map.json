@@ -1,0 +1,736 @@
+{
+ "title": "The Charaka Samhita",
+ "author": "Charaka",
+ "year": "c. 400 CE",
+ "kind": "book",
+ "themes": [
+  "Body and health",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "The Charaka Samhita, the foundational Ayurvedic treatise on the body, diagnosis and treatment, in English translation. Read from a scan-derived OCR text, mapped in three parts because of its length and merged here; page numbers follow that text's order."
+ },
+ "tree": {
+  "t": "Balanced doshas, reasoned care, long life",
+  "l": "Health is the harmony of the body's three doshas and its tissues, and a physician who reasons carefully about causes, signs, substances and the whole person can keep that harmony or restore it.",
+  "c": [
+   {
+    "t": "The body, its doshas and dhatus",
+    "l": "A person is body, senses, mind and self joined together, run by three doshas and built from seven dhatus by the digestive fire.",
+    "b": "Dosha, which the translation calls a 'humour' or 'fault', names the three forces of wind (vata), bile (pitta) and phlegm (kapha). They are called faults because, once provoked, they spoil the body.\n\nDhatu means a body tissue: juice, blood, flesh, fat, bone, marrow and semen. The doshas do the spoiling and the dhatus are what get spoiled.",
+    "c": [
+     {
+      "t": "Life is body, senses, mind and soul together",
+      "l": "A living person is a union of four things, and medicine exists to keep that union going well.",
+      "c": [
+       {
+        "t": "Life is a union of four",
+        "l": "Body, senses, mind and soul joined together are what Charaka calls life."
+       },
+       {
+        "t": "Mind, soul and body prop each other up",
+        "l": "Like three sticks leaning together, mind, soul and body stand only by supporting one another."
+       },
+       {
+        "t": "Health is the root of every life goal",
+        "l": "Without freedom from disease, nobody can pursue religion, wealth, pleasure, or liberation."
+       },
+       {
+        "t": "Three aspirations: life, wealth, the next world",
+        "l": "A sensible person seeks to keep living, to earn a living honestly, and to prepare for what comes after death.",
+        "b": "Preserving life ranks first, because losing it loses everything. After that comes wealth earned by farming, cattle, trade, service and other work the good approve of.\n\nCharaka argues for rebirth from the testimony of the wise, observation, inference and reasoning. Since deeds follow us, the means of a good next life are service, study, generosity, non-injury and clean conduct now."
+       },
+       {
+        "t": "So medicine serves the whole of life",
+        "l": "Because life is a union of body, mind and soul aimed at all of life's goals, caring for health is caring for everything.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The person mirrors the universe",
+      "l": "A human being is a bundle of elements, mind and an eternal self, built from the same principles as the cosmos.",
+      "b": "Mind, ten organs, five sense objects and eight subtle principles together make up the twenty-four principles of the being called Purusha. Everything in the universe has a counterpart in the person, and seeing this leads to self-knowledge.",
+      "c": [
+       {
+        "t": "The self is the cause of all",
+        "l": "Behind body and mind stands an eternal self that knows, acts and reaps the fruits of its acts.",
+        "c": [
+         {
+          "t": "No self, no doer and no fruit",
+          "l": "Without a lasting self, one being would act and a different being would reap the results."
+         },
+         {
+          "t": "Unborn, yet born into each stage",
+          "l": "Birth is just the self passing into a new condition, so it is unborn in itself but born into each stage of life."
+         },
+         {
+          "t": "The knower stays unchanged",
+          "l": "The self is the immutable witness of everything, while all else that has a cause is passing and full of pain.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Conception needs six sources at once",
+        "l": "A fetus forms only when mother, father, self, suitable food, nourishing juices and mind all come together.",
+        "b": "The embryo takes shape month by month, and the mother's diet, mood and conduct shape the child.",
+        "c": [
+         {
+          "t": "Each parent supplies tissues",
+          "l": "The mother provides soft parts such as skin, blood, flesh, heart and organs, and the father provides hair, nails, teeth, bones and semen."
+         },
+         {
+          "t": "Self, food and mind add the rest",
+          "l": "The self brings life-breath, senses, memory and personality, nourishment brings growth and health, and the mind joins it all together."
+         },
+         {
+          "t": "Only the union makes a child",
+          "l": "No single source suffices, just as a cart needs all its parts.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Minds come in sixteen kinds",
+        "l": "The mind, which Charaka calls sattva, falls into seven pure types, six passionate types and three dull types, each modelled on a kind of being."
+       },
+       {
+        "t": "Know the person to treat the person",
+        "l": "Full knowledge of body, mind and self is the foundation of the whole Science of Life.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Three doshas run the body",
+      "l": "Wind, bile and phlegm run the body, and when one grows or shrinks out of proportion, illness follows.",
+      "c": [
+       {
+        "t": "The three doshas are working forces",
+        "l": "Wind, bile and phlegm name kinds of activity in the body, not literal air, liver juice or mucus."
+       },
+       {
+        "t": "Wind moves and holds everything",
+        "l": "Wind drives every motion in the body, carries sensation to the mind, and outside the body drives clouds, rivers and seasons."
+       },
+       {
+        "t": "Bile is heat, phlegm is strength",
+        "l": "Bile governs digestion, warmth, vision and courage; phlegm gives firmness, oiliness, patience and endurance."
+       },
+       {
+        "t": "Like increases like, opposite reduces",
+        "l": "Anything similar to a quality in the body makes it grow, and anything opposite makes it shrink."
+       },
+       {
+        "t": "Health is balance of doshas and dhatus",
+        "l": "Disease is some tissues growing too much or too little under a provoked dosha, and treatment restores the balance.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Digestive fire is the root of life",
+      "l": "The heat that digests food, called agni, builds every tissue, so when it weakens, sickens or rages, disease follows.",
+      "c": [
+       {
+        "t": "Seven tissues and the vital ojas",
+        "l": "Digested food becomes juice, then blood, flesh, fat, bone, marrow and semen in turn, and their finest essence, ojas, lives in the heart.",
+        "b": "Ojas is the vital essence that sustains life and strength. The coarse part of food becomes urine, sweat, faeces, the doshas themselves, and growths like hair and nails."
+       },
+       {
+        "t": "Undigested food turns to poison",
+        "l": "Food the weak fire cannot cook becomes ama, a sticky toxin that joins with whichever dosha is active."
+       },
+       {
+        "t": "A fire too fierce eats the body",
+        "l": "If the fire burns too hot and has no food to work on, it starts consuming the body's own tissues."
+       },
+       {
+        "t": "Feed the flame, never smother it",
+        "l": "The fire needs steady, suitable fuel: neither starved by fasting nor buried by overeating.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Health lives in balance and steady fire",
+      "l": "When the doshas are proportioned, the dhatus nourished and the fire steady, body, mind and self hold together in health.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Causes and signs of disease",
+    "l": "Disease begins with wrong contact with the world and lapses of judgment, and each major illness follows a traceable path from cause to signs.",
+    "c": [
+     {
+      "t": "Illness comes from wrong contact with the world",
+      "l": "Disease starts when we meet time, our own minds, and the things of the senses too much, too little, or the wrong way.",
+      "c": [
+       {
+        "t": "Too much, too little, or the wrong kind",
+        "l": "Every cause of disease is an excess, a lack, or a wrong use of sense objects, actions, or seasons.",
+        "b": "Charaka sums these up as three roots: harmful contact with sense objects, lapses of judgment, and the ripening of time and past acts."
+       },
+       {
+        "t": "Faults of the understanding",
+        "l": "Bad judgment, not bad luck, lies behind most harmful acts and all the passions that disturb the mind."
+       },
+       {
+        "t": "Holding back natural urges breeds illness",
+        "l": "Suppressing the urge to urinate, defecate, sneeze, yawn, cry, sleep or eat causes specific diseases."
+       },
+       {
+        "t": "Some diseases come from outside",
+        "l": "Wounds, poisons, curses, possession and strong emotions can start disease without a prior imbalance, and some are answered with prayer and ritual."
+       },
+       {
+        "t": "Most illness begins as a lapse of judgment",
+        "l": "Whether it is one person or a whole town, sickness usually traces back to choices made against one's better knowledge.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Epidemics come when shared surroundings sour",
+      "l": "Whole towns die together when the air, water, land and seasons everyone shares go bad.",
+      "b": "People differ in body and diet, but all breathe the same air, drink the same water, live on the same land and face the same season. In the first golden age people were strong and long-lived; greed later brought heaviness, laziness, hoarding, and with them disease.",
+      "c": [
+       {
+        "t": "Wrongdoing is the root of plague",
+        "l": "When rulers and leading citizens abandon right conduct, the gods withdraw, seasons fail and the land sickens."
+       },
+       {
+        "t": "Fate and effort both set a lifespan",
+        "l": "Lifespan is not fixed in advance; past deeds and present effort together decide it, and strong effort can override weak fate."
+       },
+       {
+        "t": "Prepare before the land fails",
+        "l": "Gather potent medicines early and live truthfully and kindly, so a plague finds people ready.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Every disease has a traceable cause",
+      "l": "The Nidana section shows how each major disease arises, how it shows itself, and which forms can be cured.",
+      "c": [
+       {
+        "t": "Fever is the king of diseases",
+        "l": "Fever comes in eight kinds, accompanies birth and death, afflicts body, senses and mind at once, and its handling shows the whole method at work.",
+        "c": [
+         {
+          "t": "Where fever came from",
+          "l": "Fever was born as the embodied fire of Shiva's anger at Daksha's sacrifice and told to attend every birth and death.",
+          "k": "context"
+         },
+         {
+          "t": "Fever is classed many ways",
+          "l": "Fever is classed by body or mind, inner or outer cause, season, daily rhythm, and the tissue it reaches."
+         },
+         {
+          "t": "Unripe versus ripe fever",
+          "l": "Early fever is 'unripe' and gets lightening and digestives; after about a week it 'ripens' and can take ghee, milk and purging.",
+          "b": "A breaking fever can look violent, and carelessness during recovery brings it back, sometimes fatally."
+         },
+         {
+          "t": "Fever teaches the whole method",
+          "l": "Classing by dosha and tissue, ripening before cleansing, and guarding recovery: fever shows each step in full.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Abdominal tumours come from wind",
+        "l": "Gulma is wind condensed into a ball in the abdomen, sometimes joined by bile, phlegm or trapped menstrual blood."
+       },
+       {
+        "t": "Twenty urinary diseases",
+        "l": "Prameha comes in ten phlegm types that are curable, six bile types that can only be held in check, and four wind types that are incurable."
+       },
+       {
+        "t": "Skin disease needs seven factors",
+        "l": "Kushtha arises only when all three doshas spoil skin, flesh, blood and lymph together."
+       },
+       {
+        "t": "Consumption has four causes",
+        "l": "Phthisis follows rash overexertion, suppressed urges, depletion of tissues and badly combined food.",
+        "c": [
+         {
+          "t": "A disease of kings and gods",
+          "l": "This 'royal disease' is said to have first struck the moon god, who neglected all his wives but one."
+         },
+         {
+          "t": "Guard the stools of the wasting",
+          "l": "In consumption so little food becomes tissue that the stools themselves hold the patient's strength."
+         },
+         {
+          "t": "Nourish, don't drain",
+          "l": "When tissues are already thin, the usual cleansing gives way to building up strength.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Insanity is a derangement of mind",
+        "l": "Insanity disturbs understanding, memory, conduct and speech, and comes from the doshas or from offending higher beings."
+       },
+       {
+        "t": "Trace the cause to choose the cure",
+        "l": "Knowing how a disease arose and which dosha drives it points straight to the remedy that opposes it.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Know the cause before the cure",
+      "l": "Whether from the senses, the judgment, the shared land or past acts, every illness has a path that the physician can follow back.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Diagnosis and prognosis",
+    "l": "The physician reads which dosha is provoked, measures the patient's strength, grades the case, and watches for signs of approaching death.",
+    "c": [
+     {
+      "t": "Reading which dosha is at work",
+      "l": "Every disease splits into wind, bile, phlegm and mixed versions, and the signs tell which one is acting.",
+      "c": [
+       {
+        "t": "Diagnose by teaching, observation, inference",
+        "l": "A physician knows a disease through what the wise have taught, what the senses show, and what can be reasoned.",
+        "b": "In practice a disease is known by five tools: its cause, its early signs, its full symptoms, its response to test treatment, and its course."
+       },
+       {
+        "t": "Symptoms map back to cause",
+        "l": "Dryness and pain mean wind, heat and yellow mean bile, heaviness and white mean phlegm, so the variety of a disease reveals its dosha and the dosha its variety."
+       },
+       {
+        "t": "Season and place tip the balance",
+        "l": "Each dosha builds up in one season and erupts in the next, so a fever that matches its season is easier than one that does not."
+       },
+       {
+        "t": "Diagnosis names fault, place and force",
+        "l": "Before treating, the physician pins down which dosha leads, which tissue it sits in, and how strong it and the patient are.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The patient is the field of treatment",
+      "l": "The main purpose of examining the patient is to judge his strength and so how much life remains.",
+      "c": [
+       {
+        "t": "Strength decides the dose",
+        "l": "A strong medicine can kill a weak patient, while a weak medicine fails against a violent disease.",
+        "b": "The capacity to eat and digest, the capacity to work, and the stage of life all show how much the patient can bear."
+       },
+       {
+        "t": "Constitution is set at conception",
+        "l": "Whether wind, bile or phlegm dominates a person's nature is fixed by the parents' seed, the timing of conception and the mother's diet."
+       },
+       {
+        "t": "Eight essences reveal real strength",
+        "l": "Strength shows in which tissue is dominant, from skin and blood up to mind, and not in body size.",
+        "b": "A compact, well-knit frame, standard proportions and the habit of eating all tastes also signal strength."
+       },
+       {
+        "t": "A strong mind steadies the body",
+        "l": "Patients of superior sattva, or strength of mind, bear even grave illness calmly, while those of weak mind collapse at slight pain."
+       },
+       {
+        "t": "Match the remedy to the measured strength",
+        "l": "Grade both the disease and the patient as strong, middling or weak, and choose medicine of matching force.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Curable, controllable or hopeless",
+      "l": "Diseases are easily curable, curable with effort, only controllable, or not to be treated.",
+      "c": [
+       {
+        "t": "More doshas, worse outlook",
+        "l": "A disease driven by one dosha is usually curable, two only held in check, all three often fatal."
+       },
+       {
+        "t": "Death can come before its time",
+        "l": "People can die early from wrong food, words and acts, which is why medicine is worth practising at all.",
+        "b": "Some patients die despite care and some recover without it, but in diseases that can be cured, treatment is never futile."
+       },
+       {
+        "t": "Know when not to treat",
+        "l": "Each lesson lists signs that make a case hopeless, and desperate measures come only with the family's consent."
+       },
+       {
+        "t": "Grade the case before taking it",
+        "l": "Knowing which grade a disease belongs to tells the physician whether to cure, to hold in check, or to decline.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The body announces approaching death",
+      "l": "The Indriya section teaches that unnatural changes in the senses and body foretell death, often well in advance.",
+      "c": [
+       {
+        "t": "Signs bloom before the fruit",
+        "l": "Fatal signs, called arishtas, come before death the way flowers come before fruit, and they never go unanswered."
+       },
+       {
+        "t": "Colour, voice and smell go wrong",
+        "l": "Sudden unnatural colours, a broken or doubled voice, strange body scents, and cold where there should be warmth all signal that death is near.",
+        "e": "A face split into two hues, or flies avoiding or swarming a body, is read as a fatal sign."
+       },
+       {
+        "t": "The senses perceive what is absent",
+        "l": "Seeing solid sky, unreal lights or ghosts, or failing to hear the inner sound of one's own ears, shows the end is near.",
+        "b": "Some dreams predict a fatal illness, and a reflection in water or a mirror that looks broken or headless warns of death. Even the look of the messenger who fetches the physician hints at the outcome."
+       },
+       {
+        "t": "Read the signs, then speak with care",
+        "l": "A physician who sees death coming should simply decline the case and not announce it unasked.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Foresight shapes every decision",
+      "l": "Reading dosha, strength, curability and fatal signs together lets the physician act where help is possible and step back where it is not.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Materia medica and the tastes",
+    "l": "Every food and drug moves the doshas through its tastes and qualities, so it helps or harms according to how well it is known and matched.",
+    "c": [
+     {
+      "t": "How a substance acts on the body",
+      "l": "A substance works through its taste, its qualities and its potency, and each of these raises or lowers particular doshas.",
+      "c": [
+       {
+        "t": "Six tastes, each made of the elements",
+        "l": "Sweet, sour, salty, pungent, bitter and astringent each come from a mix of earth, water, fire, air and ether, and each moves the doshas."
+       },
+       {
+        "t": "Taste, digestion, energy, potency",
+        "l": "A substance acts by its taste, by what it becomes when digested, by its hot or cold energy, and sometimes by a special potency."
+       },
+       {
+        "t": "Drugs are grouped by action and taste",
+        "l": "Charaka lists the plants used as emetics, purgatives, enemas and nasal remedies, with enemas sorted by the six tastes."
+       },
+       {
+        "t": "Knowledge makes poison into medicine",
+        "l": "In skilled hands even poison heals, and in ignorant hands medicine kills."
+       },
+       {
+        "t": "A substance moves the doshas by its qualities",
+        "l": "Knowing a thing's taste, energy and potency tells the physician which dosha it will raise and which it will calm.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Food is life when matched to taste and fire",
+      "l": "What and how much you eat must fit its tastes, your digestion, and many circumstances before it nourishes rather than harms.",
+      "c": [
+       {
+        "t": "Eat by the strength of your digestive fire",
+        "l": "The right amount of food is what your digestion can handle in time, leaving room for the body's forces to move."
+       },
+       {
+        "t": "Eight things decide whether food helps",
+        "l": "A food's nature, preparation, combination, quantity, origin, season, manner of eating, and the eater all change its effect."
+       },
+       {
+        "t": "Some combinations turn food harmful",
+        "l": "Foods that are fine alone can sicken or kill when combined, such as milk with fish, or honey heated."
+       },
+       {
+        "t": "Wholesome food builds the tissues",
+        "l": "Food splits into a nourishing essence and a refuse, and both, in right measure, keep the body in balance, while bad food causes disease wherever the excited doshas settle.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A drug is only as good as its knower",
+      "l": "The same substance is nectar or poison depending on the knowledge of the one who gives it.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Treatment and purification",
+    "l": "Treatment examines every element of the act, lightens and ripens the provoked dosha, expels it by its own route, rebuilds strength, and in the healthy builds vigour.",
+    "c": [
+     {
+      "t": "Treatment is an action with ten parts",
+      "l": "Like any purposeful act, healing has ten elements, and each must be examined before treatment begins.",
+      "c": [
+       {
+        "t": "Every action has ten elements",
+        "l": "An act needs a doer, a means, a material, a goal, a fruit, an after-effect, a place, a time, an effort and helping aids.",
+        "b": "In healing, the physician is the doer, medicine the means, the imbalance of the dhatus the material, and restored balance the goal. Time matters too: the same remedy helps or harms depending on the season and the stage of the illness."
+       },
+       {
+        "t": "The physician first examines himself",
+        "l": "Before treating, the healer must ask whether he has the knowledge, skill and equipment to succeed."
+       },
+       {
+        "t": "Examine all ten before beginning",
+        "l": "Careful examination of every element is what tells the physician how to cure.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Treat in order: lighten, ripen, expel, rebuild",
+      "l": "Treatment usually runs as fasting, digesting the excess, driving it out by the right exit, then slowly rebuilding.",
+      "c": [
+       {
+        "t": "Treat with opposites to restore harmony",
+        "l": "Each excited dosha is brought down by things of the opposite quality, given with attention to place, measure and time.",
+        "b": "Oily and warm things answer wind, cool and sweet things answer bile, and dry and pungent things answer phlegm. Lightening, nourishing, drying, oiling, sweating and binding are the six basic treatments, blended in different ways."
+       },
+       {
+        "t": "Fast first, but spare strength",
+        "l": "Lightening the body lets the fire ripen the doshas, but fasting must never sap the patient."
+       },
+       {
+        "t": "Expel through the dosha's own exit",
+        "l": "Stored doshas are loosened with oil and sweating, then driven out by the route suited to each.",
+        "c": [
+         {
+          "t": "Oil and sweat before cleansing",
+          "l": "Oils soften and lubricate, and sweating draws stored doshas loose so they can flow out."
+         },
+         {
+          "t": "Enema, purge and vomit match the doshas",
+          "l": "Enemas are the chief cure for wind, purgatives for bile, and emetics for phlegm.",
+          "b": "The old, the very young, the pregnant and the exhausted are soothed with mild remedies instead of being cleansed."
+         },
+         {
+          "t": "Don't stop a discharge too early",
+          "l": "Bleeding, diarrhoea or other outflows carrying spoiled matter should first be allowed to run."
+         },
+         {
+          "t": "Remove the excess, keep the reserve",
+          "l": "Cleansing removes doshas at their source so they do not return, but clears out only what is surplus, never the strength the patient lives on.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Rebuild slowly with diet and time",
+        "l": "After cleansing, food returns in steps, from thin gruel to thicker gruel to broth, and time is part of the medicine."
+       },
+       {
+        "t": "Knife and cautery when drugs fail",
+        "l": "Abscessed tumours, piles, dropsy and stubborn swellings go to the surgeon's lancet, caustic or hot iron."
+       },
+       {
+        "t": "Restore balance without spending life",
+        "l": "The whole method is a careful trade: remove what is provoked while keeping the patient's strength intact.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Good treatment harms nothing else",
+      "l": "A remedy is proper only if it relieves the disease early and at its root without stirring up another.",
+      "c": [
+       {
+        "t": "Cure one disease, excite none",
+        "l": "A treatment that clears one illness but provokes another is a failed treatment."
+       },
+       {
+        "t": "Act while disease is young",
+        "l": "Disease starts small and grows quietly, so a disease caught early is easy to remove and a neglected one grows hard to cure."
+       },
+       {
+        "t": "Treat the main disease first",
+        "l": "Complications grow from the main illness, so curing the root usually clears them, though dangerous ones need quick action."
+       },
+       {
+        "t": "Reasoned care lengthens life",
+        "l": "Timely, harmless, honest treatment of what can be saved is how medicine wins a person their full span.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Rejuvenation and virility extend life",
+      "l": "Rasayana, or rejuvenation, builds vigour and long life in the healthy, and vajikarana, or virility therapy, aims at many healthy children.",
+      "b": "Chebulic and emblic myrobalans, gathered ripe from the Himalayas, are the core of rasayana, and named compounds such as Chyavanaprasha are said to have restored old sages to youth. Some elixirs promise a hundred years or more from herbs no one can now identify.",
+      "c": [
+       {
+        "t": "Only a purified body benefits",
+        "l": "Elixirs work only for those cleansed in body and mind, best taken in a quiet sheltered chamber after purification."
+       },
+       {
+        "t": "Children are wealth and duty",
+        "l": "A man with many children is like one with many bodies; a childless man is empty."
+       },
+       {
+        "t": "Desire needs a cheerful, strong body",
+        "l": "Sexual power depends on joy and strength, and the beloved woman herself is called the best tonic."
+       },
+       {
+        "t": "Long life and offspring carry the self on",
+        "l": "Rejuvenation lengthens one life and virility multiplies it through children, and the sages spent their gained years on penance, learning and meditation.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Cure by measured opposition",
+      "l": "Whether curing or rejuvenating, treatment works by opposing the provoked dosha in the right order while guarding fire and strength.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Regimen, conduct and the physician's craft",
+    "l": "Health is kept by daily and seasonal habit and right conduct, and restored by a learned, compassionate physician who reasons well.",
+    "c": [
+     {
+      "t": "Daily and seasonal routine keeps the balance",
+      "l": "Health is maintained by steady daily habits and by adjusting diet and life to each season.",
+      "c": [
+       {
+        "t": "Guard your body like a city",
+        "l": "Daily care of eyes, mouth, skin, hair and feet protects the body the way a guard protects a city."
+       },
+       {
+        "t": "Six seasons store and excite the doshas",
+        "l": "Phlegm stored in winter flares in spring and bile stored in the rains flares in autumn, so food and habits should run against the season's grain.",
+        "b": "Half the year the sun dries the world and weakens people; the other half the moon and rain restore them. People are weakest in summer and early rains and strongest in the cold months. Harmful habits should be dropped gradually, a quarter at a time."
+       },
+       {
+        "t": "Sleep, weight and effort in the middle",
+        "l": "Too much or too little sleep, fat, exercise or sex harms; a moderate, well-proportioned body is the healthiest."
+       },
+       {
+        "t": "Balance is a habit fitted to time and place",
+        "l": "What keeps you well is what your body has grown used to, adjusted to season, region, age and constitution.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Mind and conduct heal or harm",
+      "l": "Feelings, virtue and the fruits of past acts are treated as real forces in sickness and cure.",
+      "c": [
+       {
+        "t": "Good conduct is health care",
+        "l": "Truthfulness, kindness, calm, cleanliness and avoiding bad company protect the body as well as the soul."
+       },
+       {
+        "t": "Emotions cause and cure disease",
+        "l": "Strong feelings provoke the doshas, and the opposite feeling can cancel them.",
+        "b": "Lust and grief stir wind, anger stirs bile, and fear or shock can unhinge the mind. Gardens, music, cool breezes, moonlight and loving company are prescribed alongside drugs.",
+        "c": [
+         {
+          "t": "Feelings start fevers and madness",
+          "l": "When emotion overwhelms understanding, mind and memory, the result can be insanity."
+         },
+         {
+          "t": "Shock and fear to restore reason",
+          "l": "The insane may be frightened, astonished, consoled or rewarded to jolt the wandering mind back."
+         },
+         {
+          "t": "Treat a feeling with its opposite",
+          "l": "Just as hot doshas get cool drugs, an overwhelming emotion is met with its counter-emotion.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Every act bears its fruit",
+        "l": "The results of significant acts, including those of past lives, must be lived out, while self-restraint and steady memory of truth free the self."
+       },
+       {
+        "t": "Health is a way of living",
+        "l": "Because character, feeling and belief shape illness, healing has to reach the whole conduct of life, not just the body.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The physician's craft",
+      "l": "A drug's effect depends on the one who gives it, so the physician must be learned, compassionate, honest and sharp in reasoning.",
+      "c": [
+       {
+        "t": "Where it came from",
+        "l": "The teachings of the sage Punarvasu Atreya to his pupil Agnivesha, revised by Charaka, were translated into English in instalments in colonial Calcutta around 1900.",
+        "k": "context"
+       },
+       {
+        "t": "Four pillars of treatment",
+        "l": "Cure needs a physician, a drug, a nurse and a patient, each with four good qualities, and the physician leads them."
+       },
+       {
+        "t": "Compassion is the first medicine",
+        "l": "Not harming any creature is named the foremost way to lengthen life."
+       },
+       {
+        "t": "The physician serves from compassion",
+        "l": "A healer is honoured like a guru and must treat out of duty and compassion, not for money."
+       },
+       {
+        "t": "True physicians versus quacks",
+        "l": "Real physicians save life; pretenders in physicians' clothes chase patients, boast, blame the sick, and flee when death nears."
+       },
+       {
+        "t": "Learning never ends",
+        "l": "Becoming a physician starts with a sound treatise, a skilled teacher and a disciplined pupil, and the study never stops.",
+        "b": "The treatise should be orderly and free of filler, and the teacher learned, practised, patient and eager to teach. The pupil vows chastity, truthfulness, obedience, care for the sick, and discretion in patients' homes."
+       },
+       {
+        "t": "Reasoning sharpens the healer",
+        "l": "Physicians improve their judgement by debating one another under strict rules of argument.",
+        "b": "Debate can be friendly and aimed at understanding, or hostile and aimed at winning, to be used with care and only against rivals one surely outmatches. Charaka defines forty-four technical terms, many shared with the Nyaya school of logic.",
+        "c": [
+         {
+          "t": "Talk shop with fellow physicians",
+          "l": "Discussion with others who know the same science clears doubts, confirms what you know and draws out rare teachings."
+         },
+         {
+          "t": "A proof has five limbs",
+          "l": "An argument states a claim, gives a reason, offers an example, applies it, and concludes."
+         },
+         {
+          "t": "Every word should carry a reason",
+          "l": "Well-built argument means speaking only what is true, examined and supported, and a mind sharpened by it treats disease better.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Clear knowledge brings a long, happy life",
+        "l": "All suffering grows from ignorance and all happiness from clear knowledge, so understanding is the deepest cure.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Right living and right healing meet",
+      "l": "Habit, conduct and the physician's learned compassion together keep the doshas in balance across a whole life.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Medicine guards the well and heals the sick",
+    "l": "Knowing the body's doshas, the causes and signs of disease, the powers of substances and the art of treatment, the Science of Life keeps healthy people healthy and cures the ill.",
+    "k": "join"
+   }
+  ]
+ },
+ "slug": "charaka-samhita"
+}

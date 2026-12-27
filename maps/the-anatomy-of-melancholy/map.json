@@ -1,0 +1,775 @@
+{
+ "title": "The Anatomy of Melancholy",
+ "author": "Robert Burton",
+ "year": "1621",
+ "kind": "book",
+ "themes": [
+  "Mind and consciousness",
+  "Body and health"
+ ],
+ "source": {
+  "label": "Project Gutenberg edition of The Anatomy of Melancholy. Page numbers follow the text's section order (Partition, Section, Member, Subsection), not printed pages. Every reference names its Partition."
+ },
+ "tree": {
+  "t": "Melancholy is universal but can be eased",
+  "l": "Burton argues that melancholy touches nearly everyone, in body and mind alike, and that by dissecting its causes in how we live, feel and love, we can ease it through a well-ordered life, a settled mind and trust in God.",
+  "b": "The book opens as a satire on a mad world and then turns into a medical anatomy: what melancholy is, where it comes from, how it shows itself and how it may end.\n\nThe Second Partition gives the cure, mostly through daily habits and comforting counsel. The Third applies the same method to love, jealousy and religion, where the most dangerous melancholy of all, despair, is finally answered with mercy.",
+  "q": "all the world is melancholy, or mad, dotes, and every member of it",
+  "p": "Democritus to the Reader",
+  "c": [
+   {
+    "t": "The whole world is mad, satirist included",
+    "l": "In a long comic preface written as Democritus Junior, Burton surveys religion, war, law, money, states and households and finds folly everywhere, himself included.",
+    "b": "The preface sets the scale of the book. If folly and melancholy differ only in degree, then the disease is not a rare affliction of a few but the common condition of humanity, and a cure concerns everyone.",
+    "c": [
+     {
+      "t": "A melancholy scholar in a mask",
+      "l": "Robert Burton, an Oxford clergyman who lived among books, wrote under the name Democritus Junior to ease his own melancholy.",
+      "k": "context",
+      "q": "they get their knowledge by books, I mine by melancholising.",
+      "p": "Democritus to the Reader"
+     },
+     {
+      "t": "Democritus laughed, and was the sane one",
+      "l": "The people of Abdera thought their laughing philosopher was mad, but the doctor Hippocrates found the townspeople were the real fools.",
+      "q": "the world had not a wiser, a more learned, a more honest man, and they were much deceived to say that he was mad",
+      "p": "Democritus to the Reader"
+     },
+     {
+      "t": "Folly, melancholy and madness are one disease",
+      "l": "Burton treats ordinary foolishness, sadness and lunacy as one illness differing only in degree, so almost nobody is free of it.",
+      "q": "Folly, melancholy, madness, are but one disease, Delirium is a common name to all.",
+      "p": "Democritus to the Reader"
+     },
+     {
+      "t": "Society calls its crimes virtues",
+      "l": "Across religion, war and commerce, Burton finds people praising what they ought to condemn.",
+      "c": [
+       {
+        "t": "War turns murder into honour",
+        "l": "Killing that would hang a private man wins a soldier statues and titles, and Burton calls that madness.",
+        "q": "if the same fact be done in public in wars, it is called manhood, and the party is honoured for it.",
+        "p": "Democritus to the Reader"
+       },
+       {
+        "t": "Money rules, and justice is for sale",
+        "l": "Wealth buys respect, office and even legal verdicts, while honest poor people are despised.",
+        "q": "Our summum bonum is commodity, and the goddess we adore Dea moneta, Queen money",
+        "p": "Democritus to the Reader"
+       },
+       {
+        "t": "Everyone mocks the madness of others",
+        "l": "War and money show the same disease: we see folly in our neighbours and never in ourselves.",
+        "k": "join",
+        "q": "We accuse others of madness, of folly, and are the veriest dizzards ourselves.",
+        "p": "Democritus to the Reader"
+       }
+      ]
+     },
+     {
+      "t": "Nations and households get sick too",
+      "l": "Burton extends the body metaphor: kingdoms, cities and families can all be melancholy, sickened by bad rulers, idleness, riot and strife the way bad humours sicken a person.",
+      "c": [
+       {
+        "t": "Bad rulers make sick states",
+        "l": "Ignorant, greedy or tyrannical rulers spread their vices downward until a whole country decays.",
+        "q": "Qualis Rex, talis grex",
+        "p": "Democritus to the Reader"
+       },
+       {
+        "t": "An imaginary commonwealth of his own",
+        "l": "Unable to fix the real world, Burton sketches an ideal state with plain laws, quick cheap justice, work for the able poor and offices given by merit.",
+        "q": "make an Utopia of mine own, a new Atlantis, a poetical commonwealth of mine own, in which I will freely domineer",
+        "p": "Democritus to the Reader"
+       },
+       {
+        "t": "A state sickens and heals like a body",
+        "l": "Because a commonwealth falls ill through its rulers and members as a body does through its humours, good order and just government are its cure.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The satirist is a fool too",
+      "l": "Burton admits he is as mad as anyone. He wears Democritus's mask to speak freely, then playfully takes it all back.",
+      "q": "I confess it again, I am as foolish, as mad as any one.",
+      "p": "Democritus to the Reader"
+     },
+     {
+      "t": "From joke to diagnosis",
+      "l": "Having shown folly in everyone, Burton turns serious and sets out to dissect melancholy as a real disease, the settled habit and not the passing mood.",
+      "k": "join",
+      "q": "my purpose and endeavour is, in the following discourse to anatomise this humour of melancholy, through all its parts and species, as it is an habit, or an ordinary disease",
+      "p": "Democritus to the Reader"
+     }
+    ]
+   },
+   {
+    "t": "Melancholy dissected: many causes, endless symptoms",
+    "l": "In the First Partition Burton defines melancholy as a settled disorder of body and mind, traces its many concurring causes, catalogues its symptoms and weighs its outlook.",
+    "b": "The method is a physician's: define the disease, find its causes, read its signs, then judge the prognosis. Only with the causes known can the cure in the Second Partition be aimed correctly.",
+    "c": [
+     {
+      "t": "A settled sickness of body and mind",
+      "l": "Before listing causes, Burton defines the disease: what humans are made of, how passing moods differ from the illness, and what marks it out.",
+      "c": [
+       {
+        "t": "Passing moods are not the disease",
+        "l": "Everyone has brief melancholy moods. The disease begins when those moods, repeated and indulged, harden into a fixed habit.",
+        "q": "Melancholy in this sense is the character of mortality.",
+        "p": "Part. 1, Sec. 1, Mem. 1, Subs. 5"
+       },
+       {
+        "t": "How the body and soul were built",
+        "l": "Burton gives a short tour of body and soul as the medicine of his day understood them, showing how organs, fluids, spirits and faculties are linked so that trouble in one part spreads to all.",
+        "q": "our body is like a clock, if one wheel be amiss, all the rest are disordered",
+        "p": "Part. 1, Sec. 1, Mem. 3, Subs. 2",
+        "c": [
+         {
+          "t": "Four humours and three spirits",
+          "l": "The body runs on four fluids (blood, phlegm, yellow bile and black bile) and on fine vapours called spirits that link body and soul.",
+          "q": "Spirit is a most subtle vapour, which is expressed from the blood, and the instrument of the soul, to perform all his actions",
+          "p": "Part. 1, Sec. 1, Mem. 2, Subs. 2"
+         },
+         {
+          "t": "Imagination sits between sense and reason",
+          "l": "The soul has growing, sensing and reasoning powers. The inner sense called phantasy, or imagination, is strongest and most dangerous in melancholy people.",
+          "q": "In melancholy men this faculty is most powerful and strong, and often hurts, producing many monstrous and prodigious things",
+          "p": "Part. 1, Sec. 1, Mem. 2, Subs. 7"
+         },
+         {
+          "t": "Linked parts carry one disorder",
+          "l": "Because humours, spirits and faculties are bound together, a fault in the body's fluids reaches the mind through the imagination, and a troubled imagination disturbs the body in turn.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Fear and sorrow without cause",
+        "l": "Burton's working definition: melancholy damages the mind's judgment, comes without fever, and brings fear and sadness that have no real reason.",
+        "b": "Physicians sorted it into three kinds by where it starts: in the head, in the whole body's blood, or in the belly organs. Burton notes that real patients usually mix them.",
+        "q": "a kind of dotage without a fever, having for his ordinary companions, fear and sadness, without any apparent occasion",
+        "p": "Part. 1, Sec. 1, Mem. 3, Subs. 1"
+       },
+       {
+        "t": "A body-and-soul disease run through imagination",
+        "l": "Melancholy is a lasting disorder in which a damaged imagination, fed by bad humours and feeding them in turn, tints everything with dread.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Causes reach from heaven to dinner plate",
+      "l": "Burton lists causes from the supernatural and the stars down to diet, air, daily habits, passions and life's accidents.",
+      "q": "It is in vain to speak of cures, or think of remedies, until such time as we have considered of the causes",
+      "p": "Part. 1, Sec. 2, Mem. 1, Subs. 1",
+      "c": [
+       {
+        "t": "God, devils and witches can strike",
+        "l": "Burton accepts that God may send melancholy as punishment, and that devils and witches can cause it, usually by stirring the body's humours.",
+        "q": "this humour of melancholy is called balneum diaboli, the devil's bath",
+        "p": "Part. 1, Sec. 2, Mem. 1, Subs. 2"
+       },
+       {
+        "t": "Born to it: stars, age and parents",
+        "l": "Some causes are built in before we act at all: the heavens at our birth, the drying of old age, and what our parents pass on, so some start closer to the edge.",
+        "c": [
+         {
+          "t": "The stars incline but do not compel",
+          "l": "Burton grants the planets some influence on temperament but insists a wise person can resist it.",
+          "q": "they do incline, but not compel; no necessity at all",
+          "p": "Part. 1, Sec. 2, Mem. 1, Subs. 4"
+         },
+         {
+          "t": "Parents pass it on",
+          "l": "Melancholy runs in families. Children inherit their parents' constitution and even their state of body and mind when they were conceived.",
+          "q": "is as well inheritor of his infirmities, as of his lands",
+          "p": "Part. 1, Sec. 2, Mem. 1, Subs. 6"
+         },
+         {
+          "t": "A starting tendency, not a sentence",
+          "l": "Birth and inheritance set how close to melancholy a person begins, but they leave room for care and choice to hold it off.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Five everyday things we misuse",
+        "l": "Physicians named six unavoidable things that harm us when misused: food, the body's emptying, air, exercise, sleep and the passions. These are the causes most within our control, so the cure will mostly consist of setting them right.",
+        "c": [
+         {
+          "t": "What and how much we eat",
+          "l": "Heavy, coarse or salty food, and above all eating too much, breed melancholy, though habit softens the harm.",
+          "q": "This gluttony kills more than the sword",
+          "p": "Part. 1, Sec. 2, Mem. 2, Subs. 2"
+         },
+         {
+          "t": "Idleness rusts the mind",
+          "l": "A mind with no work turns on itself and invents cares, fears and grievances.",
+          "q": "Idleness of the mind is much worse than this of the body; wit without employment is a disease",
+          "p": "Part. 1, Sec. 2, Mem. 2, Subs. 6"
+         },
+         {
+          "t": "Solitude is a sweet poison",
+          "l": "Being alone with pleasant daydreams feels delightful at first, then turns into the doorway of the disease.",
+          "q": "a most incomparable delight it is so to melancholise, and build castles in the air",
+          "p": "Part. 1, Sec. 2, Mem. 2, Subs. 6"
+         },
+         {
+          "t": "Misused habits, not fate, do most harm",
+          "l": "Overeating, idleness and solitude are everyday choices, so these causes are the ones we can most readily correct.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "The mind wounds the body",
+        "l": "The passions, which Burton calls the greatest of all causes, overturn the body through the imagination, and every passion in excess leaves the same residue of dread and grief.",
+        "c": [
+         {
+          "t": "Imagination steers the ship",
+          "l": "A strong fear or belief can make people truly sick, or truly well, because imagination drives the spirits and humours.",
+          "q": "this strong conceit or imagination is astrum hominis, and the rudder of this our ship, which reason should steer, but, overborne by phantasy, cannot manage",
+          "p": "Part. 1, Sec. 2, Mem. 3, Subs. 2"
+         },
+         {
+          "t": "Sorrow and fear feed on themselves",
+          "l": "Grief and fear are both causes and symptoms of melancholy, so each fit makes the next more likely.",
+          "q": "The mother and daughter of melancholy, her epitome, symptom, and chief cause",
+          "p": "Part. 1, Sec. 2, Mem. 3, Subs. 4"
+         },
+         {
+          "t": "Scholars wear out their own tools",
+          "l": "Too much study dries the brain and weakens the body, and scholars, Burton himself among them, are especially prone to melancholy.",
+          "q": "only scholars neglect that instrument, their brain and spirits (I mean) which they daily use",
+          "p": "Part. 1, Sec. 2, Mem. 3, Subs. 15"
+         },
+         {
+          "t": "Passions work through imagination",
+          "l": "Whether fear, grief or overwork, each passion acts through the imagination to disorder the body, then feeds on the damage it has done.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Life's accidents pile on",
+        "l": "Bad nurses, harsh schooling, frights, cutting words, prison, poverty and the death of friends can each push someone over, and poverty brings contempt as well as want.",
+        "q": "for to be poor, is to be a knave, a fool, a wretch, a wicked, an odious fellow, a common eyesore, say poor and say all",
+        "p": "Part. 1, Sec. 2, Mem. 4, Subs. 6"
+       },
+       {
+        "t": "The body works on the mind",
+        "l": "Diseased organs (brain, liver, spleen, stomach), and illness lingering after a fever, send up vapours that darken the soul.",
+        "q": "as wine savours of the cask wherein it is kept; the soul receives a tincture from the body, through which it works",
+        "p": "Part. 1, Sec. 2, Mem. 5, Subs. 1"
+       },
+       {
+        "t": "Causes concur and feed each other",
+        "l": "Melancholy rarely has one cause. Many small ones (inheritance, habits, passions, losses, organs) add up and reinforce one another.",
+        "k": "join",
+        "q": "many grains and small sands sink a ship, many small drops make a flood",
+        "p": "Part. 1, Sec. 2, Mem. 4, Subs. 7"
+       }
+      ]
+     },
+     {
+      "t": "Symptoms are as varied as people",
+      "l": "Melancholics grow lean, sleepless, suspicious and shy, and what they imagine shifts with their humour, their stars and their calling.",
+      "q": "The tower of Babel never yielded such confusion of tongues, as the chaos of melancholy doth variety of symptoms.",
+      "p": "Part. 1, Sec. 3, Mem. 1, Subs. 2",
+      "c": [
+       {
+        "t": "Grief and dread without a reason",
+        "l": "Most melancholics fear and grieve without being able to say why, often over imaginary dangers.",
+        "q": "grieving still, but why they cannot tell",
+        "p": "Part. 1, Sec. 3, Mem. 1, Subs. 2"
+       },
+       {
+        "t": "Sweet at first, bitter at last",
+        "l": "Melancholy begins as pleasant daydreaming and slowly turns into fear, despair and disgust with life.",
+        "q": "it was not so delicious at first, as now it is bitter and harsh",
+        "p": "Part. 1, Sec. 3, Mem. 1, Subs. 4"
+       },
+       {
+        "t": "Every patient is a different case",
+        "l": "Because symptoms mix and shift endlessly, melancholy must be read person by person, and the healthy should fear for themselves instead of mocking.",
+        "k": "join",
+        "q": "the best and soundest of us all is in great danger",
+        "p": "Part. 1, Sec. 3, Mem. 1, Subs. 4"
+       }
+      ]
+     },
+     {
+      "t": "Early cases mend, old ones linger",
+      "l": "New, mild and merry cases can mend, while long-standing melancholy is stubborn, returns at small provocations and can end in despair.",
+      "q": "This malady doth commonly accompany them to their grave",
+      "p": "Part. 1, Sec. 4, Mem. 1",
+      "c": [
+       {
+        "t": "A hell on earth",
+        "l": "Burton holds the suffering of severe melancholy to be worse than any bodily torment, because it attacks the will to live itself.",
+        "q": "if there be a hell upon earth, it is to be found in a melancholy man's heart.",
+        "p": "Part. 1, Sec. 4, Mem. 1"
+       },
+       {
+        "t": "Burton rejects the case for self-killing",
+        "l": "He lays out ancient Stoic and Platonic arguments that a sufferer may end their own life, rejects them as pagan and wrong, yet asks that those driven to it be judged with charity.",
+        "q": "these are false and pagan positions, profane stoical paradoxes, wicked examples",
+        "p": "Part. 1, Sec. 4, Mem. 1"
+       },
+       {
+        "t": "Treat it early, judge its victims kindly",
+        "l": "Because the disease worsens with time and can drive people to despair, it should be treated early and its sufferers met with compassion.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Know the cause, and remove it",
+      "l": "Since melancholy grows from many causes in body and soul, the cure is to know oneself and undo those causes one by one.",
+      "k": "join",
+      "q": "if the cause be removed, the effect is likewise vanquished",
+      "p": "Part. 1, Sec. 2, Mem. 1, Subs. 1"
+     }
+    ]
+   },
+   {
+    "t": "Cure lies mostly in how you live",
+    "l": "Burton argues that even deep melancholy can be helped if the sufferer wants help, and that the main cure is a well-ordered life and a settled mind, with drugs and surgery used last and carefully.",
+    "b": "The Second Partition mirrors the First. Every cause becomes a lever: diet, air, exercise, sleep and the passions that caused the disease are set right, comforting arguments answer each grief, and only then do medicines enter.",
+    "c": [
+     {
+      "t": "Seek only lawful help, God first",
+      "l": "Burton rejects magic cures and saints' shrines outright and says the right path is prayer together with an ordinary physician.",
+      "c": [
+       {
+        "t": "Magic cures are forbidden, even working ones",
+        "l": "Burton grants that wizards and charms may seem to cure, but says no one may use them, because a good end never excuses an evil means."
+       },
+       {
+        "t": "Pray and use medicine together",
+        "l": "God usually heals through ordinary means, so praying alone is as foolish as using medicine without prayer."
+       },
+       {
+        "t": "Lawful means, with God's blessing",
+        "l": "Healing must come through means God allows: prayer joined to honest medicine, never forbidden arts.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A willing patient who trusts the doctor",
+      "l": "Medicine only works when an honest physician meets a patient who wants to recover, seeks help early, trusts him and sticks with the treatment.",
+      "c": [
+       {
+        "t": "The patient must want to be well",
+        "l": "A patient has to spend on his health, tell the doctor what troubles him, and seek help early instead of hiding the problem."
+       },
+       {
+        "t": "Trust and patience heal, switching doctors harms",
+        "l": "Confidence in the doctor is itself medicine, and hopping from one doctor or remedy to another makes melancholy worse."
+       },
+       {
+        "t": "Cure is a partnership",
+        "l": "Recovery depends on the patient's will and steady trust as much as on the physician's skill.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Daily habits caused it, daily habits cure",
+      "l": "The main cure is to set right the everyday things that caused the illness: food, the body's clearing out, air, exercise and sleep, with the passions treated next.",
+      "c": [
+       {
+        "t": "Eat lightly, simply and by experience",
+        "l": "Melancholy people should eat easily digested food, not too much, from few dishes, and learn from their own bodies what suits them, since what agrees with one person may harm another."
+       },
+       {
+        "t": "Good air and changing scenes",
+        "l": "Clear air, bright rooms and frequent changes of place and view are among the strongest remedies Burton knows, because variety keeps the mind from circling on itself.",
+        "c": [
+         {
+          "t": "A mind's flight through the unknown world",
+          "l": "Before discussing air, Burton lets his mind soar like a hawk over every open question of geography and astronomy, finds the experts hopelessly divided over whether the earth moves and whether there are many worlds, and comes down humbled, content that God reveals hidden things in his own time."
+         },
+         {
+          "t": "Change of air and travel cure best",
+          "l": "Moving between places and travelling to see new things is, Burton says, the best physic a melancholy person can take."
+         },
+         {
+          "t": "Variety draws the mind outward",
+          "l": "Fresh air, wide horizons and travel all pull the mind away from its own gloom and give it new things to dwell on.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Exercise body and mind in balance",
+        "l": "Idleness breeds melancholy, so a person should always be busy with moderate bodily exercise and absorbing work or study.",
+        "c": [
+         {
+          "t": "Moderate sport and pleasant walks",
+          "l": "Ball games, hunting, fishing and above all walking with friends in gardens and fields refresh body and mind, as long as one stops short of heavy sweating."
+         },
+         {
+          "t": "Study is the best indoor cure",
+          "l": "For the idle or troubled mind, nothing indoors helps more than learning some art or science, or reading histories, poems and scripture. Demanding work like geometry, algebra or translation crowds out gloomy thoughts, unless too much study caused the trouble, in which case it only adds to it."
+         },
+         {
+          "t": "Body and mind must pull together",
+          "l": "Exercise both, in moderation, because a tired body exhausts the mind and an overworked mind breaks the body.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Sleep well, dream well",
+        "l": "Sleep is one of the best helps for melancholy, and since dreams echo the day's thoughts, it depends on a calm mind, a light supper and a quiet evening."
+       },
+       {
+        "t": "A reordered life is itself the medicine",
+        "l": "Together, food, air, exercise and sleep form a way of living that heals, and most authorities put it before any drug.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Settle the passions: the chiefest cure",
+      "l": "Fear, sorrow and anger are the main fuel of melancholy, so calming the mind matters more than anything else, beginning with arguing down gloomy fancies as soon as they appear.",
+      "c": [
+       {
+        "t": "Tell your grief to a trusted friend",
+        "l": "Hidden sorrow grows, but sharing it with a loyal friend eases it at once, because he can see what passion hides from us."
+       },
+       {
+        "t": "Clever tricks can break a fixed delusion",
+        "l": "When a person believes something impossible, a doctor may play along and stage a cure that the mind can accept."
+       },
+       {
+        "t": "Mirth and merry company, not the tavern",
+        "l": "Laughter, music, jokes, feasts and cheerful friends are prime remedies, but living in the alehouse in their name is a ruin of its own."
+       },
+       {
+        "t": "A busy, cheered mind stops feeding itself",
+        "l": "Reason, confiding, friends, tricks and mirth all keep the restless mind occupied, so it stops turning its fears over.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Good counsel: an answer for every grief",
+      "l": "Since comforting words can cure, Burton gathers the best arguments of philosophers and divines against each kind of discontent.",
+      "c": [
+       {
+        "t": "Poverty is misery mostly in opinion",
+        "l": "Want hurts far less than people think, because riches bring their own cares and contentment makes a person rich.",
+        "c": [
+         {
+          "t": "Want less instead of having more",
+          "l": "Nature needs only bread and water, so the way to be rich is to shrink your desires, not grow your goods."
+         },
+         {
+          "t": "Easy for the rich to praise poverty",
+          "l": "Burton honestly voices the real poor man's answer: comfortable philosophers praise want, but the starving need help, not sermons."
+         },
+         {
+          "t": "Contentment, not wealth, decides",
+          "l": "Poverty's sting lies mostly in desire and opinion, though real want still calls for real help.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Mourn the dead, but in measure",
+        "l": "Grief for the dead is natural and some is good, but overlong grief is unreasonable since all things, even cities, must die."
+       },
+       {
+        "t": "A clear conscience is its own feast",
+        "l": "Failure, envy, injury and slander hurt only as much as we let them, and someone who has done right is protected by their own integrity."
+       },
+       {
+        "t": "Prepare the mind before the storm comes",
+        "l": "The best defence against every grief is to think through possible misfortunes in advance, so none arrives as a shock.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Medicines and surgery come last",
+      "l": "Drugs, purges and bloodletting have their place, but only when diet and the other remedies fail, and then gently and with great care.",
+      "c": [
+       {
+        "t": "Hellebore: famed cure, feared poison",
+        "l": "The ancient plant cure for madness swung between fame and disgrace, and Burton concludes the danger lay in careless use, not the plant."
+       },
+       {
+        "t": "Gentlest first, then persevere",
+        "l": "Medicines should start mild, be continued steadily, and be paused to let nature rest, with strong ones kept for last."
+       },
+       {
+        "t": "Skilful, measured use makes medicine safe",
+        "l": "Drugs help melancholy only when given with skill and in measure, mild before strong, so the harm lies in the handling rather than the remedy.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Every remedy serves a settled mind",
+      "l": "Behind all of Burton's cures lies one idea: the mind decides whether we are happy or wretched, so every remedy succeeds by settling it.",
+      "k": "join",
+      "c": [
+       {
+        "t": "The mind, not the place, makes peace",
+        "l": "Fortune does not make us rich or poor, happy or miserable; our minds do."
+       },
+       {
+        "t": "Hope and patience hold when all fails",
+        "l": "When a trouble cannot be changed, hope and patience are the last and surest remedies."
+       },
+       {
+        "t": "A settled mind withstands any fortune",
+        "l": "If the mind makes our condition, then bringing it to contentment and arming it with hope is the cure behind every other cure.",
+        "k": "join"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Love gone wrong is a madness",
+    "l": "Love is the first of all passions, and whenever it is aimed at the wrong thing, or is too much or too little, whether its object is a person or God, it turns into melancholy.",
+    "b": "The Third Partition applies the anatomy to its largest special case. Lovesickness and jealousy come from love of persons gone astray; superstition, atheism and despair come from love of God gone astray.",
+    "c": [
+     {
+      "t": "A divine writing about love",
+      "l": "Burton, a clergyman, defends spending a whole volume on a subject critics thought too light for a man of the church.",
+      "k": "context"
+     },
+     {
+      "t": "Love changes with its object",
+      "l": "Love is a desire for what seems good and beautiful, and it takes as many forms as there are things to love: the profitable, the pleasant and the honest.",
+      "c": [
+       {
+        "t": "Love is desire for the good",
+        "l": "Writers from Plato to Augustine agree that love wants to enjoy something good, or to stay united with it."
+       },
+       {
+        "t": "Virtue is the most lasting beauty",
+        "l": "Wisdom and goodness make even ugly people lovable, and their beauty never fades."
+       },
+       {
+        "t": "The object decides health or sickness",
+        "l": "Because love takes the shape of what it loves, it either lifts us toward heavenly beauty or drags us down, and loving the wrong thing, or too much or too little, is what breeds melancholy.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Heroical love: how lovesickness starts",
+      "l": "Passionate love for a person, which doctors called 'heroical love', is a real disease, and the young, the rich, the idle and the well-fed are most prone to it.",
+      "c": [
+       {
+        "t": "A disease of the imagination",
+        "l": "Most physicians place lovesickness in the brain: a corrupted imagination fixed on one person."
+       },
+       {
+        "t": "The eye is love's main door",
+        "l": "Most love starts with seeing: beauty enters through the eyes, and Burton follows Ficino in thinking glances carry spirits into the other's heart and blood."
+       },
+       {
+        "t": "Closeness and courtship lay siege",
+        "l": "Love grows step by step through being near, talking, touching, kissing and being wooed, and people thrown together fall in love even when they would never have chosen each other."
+       },
+       {
+        "t": "An idle youth under siege rarely escapes",
+        "l": "A disordered imagination, a pampered body, a beautiful sight and constant opportunity together make lovesickness nearly certain.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "What love does to the lover",
+      "l": "Lovesickness shows in body and mind: the lover grows pale and sleepless, swings between joy and despair, and becomes obsessed and enslaved, yet sometimes braver and wittier.",
+      "c": [
+       {
+        "t": "Love is blind",
+        "l": "A lover admires flaws he would mock in anyone else, and thinks his beloved outshines every goddess."
+       },
+       {
+        "t": "Love also improves people",
+        "l": "Love can make cowards brave, clowns polite, the dull eloquent, and it inspires most poetry and art."
+       },
+       {
+        "t": "Left alone it ends in ruin",
+        "l": "If not cured, lovesickness leads to madness, death, or crimes against oneself and others.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "How to cure lovesickness",
+      "l": "Love can be cured if treated early, by hard work and plain living, by removing the occasion, by changing the mind, and finally by marriage.",
+      "c": [
+       {
+        "t": "Resist early and keep away",
+        "l": "Stop love at its first stirring, avoid the sight of the beloved, and if needed travel far away."
+       },
+       {
+        "t": "Reason the lover out of it",
+        "l": "Good counsel, given once the first fury has passed, can show the lover what he refuses to see.",
+        "c": [
+         {
+          "t": "Beauty is brittle and skin deep",
+          "l": "Look at her closely, undressed, sick or old, and the beauty you worship turns out fleeting and flawed."
+         },
+         {
+          "t": "Marriage can be argued either way",
+          "l": "Burton states the case for and against marriage, then admits it is a gamble both ways and sides with marrying."
+         },
+         {
+          "t": "Clear sight loosens the spell",
+          "l": "Seeing the beloved, and marriage itself, plainly and without passion's gloss weakens love's hold on the lover.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Best cure: let them marry",
+        "l": "When nothing else works, the surest remedy is to let the lovers have each other in marriage, and parents should not block a fit match for money or rank."
+       },
+       {
+        "t": "Starve the fire or fuel it lawfully",
+        "l": "Every cure either takes away what feeds love or lets it burn safely in marriage.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Jealousy: love turned to fear",
+      "l": "Jealousy, the suspicion that the one you love may love another, is a bastard branch of love-melancholy that usually comes after marriage and tortures as badly as lovesickness.",
+      "c": [
+       {
+        "t": "It ends in hatred and murder",
+        "l": "Unchecked, jealousy moves from spying and suspicion to hate, madness, violence and despair."
+       },
+       {
+        "t": "Locks fail; patience works",
+        "l": "Guarding a spouse is useless, so the best remedies are busyness, counsel, fair treatment, and marrying an equal in the first place."
+       },
+       {
+        "t": "Trust cures what watching cannot",
+        "l": "Jealousy is distrust grown into torment, so the cure lies in fit matches and trust, not in guards.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Religious melancholy: love of God gone wrong",
+      "l": "Love whose highest object is God can go wrong too, in excess as superstition or in defect as atheism and despair.",
+      "c": [
+       {
+        "t": "Superstition: too much, wrongly",
+        "l": "Superstition is zeal without knowledge, exploited by rulers and priests and kept alive among the ignorant and fearful.",
+        "c": [
+         {
+          "t": "The devil apes true religion",
+          "l": "Burton names the devil as first mover of false worship, imitating God with oracles, miracles and rites."
+         },
+         {
+          "t": "Fasting and solitude breed visions",
+          "l": "Excessive fasting, solitude and contemplation produce the visions and voices hermits mistake for revelation.",
+          "q": "If you shall at any time see (saith Guianerius) a religious person over-superstitious, too solitary, or much given to fasting, that man will certainly be melancholy",
+          "p": "Part. 3, Sec. 4, Mem. 1, Subs. 2"
+         },
+         {
+          "t": "False zeal feeds on fear and ignorance",
+          "l": "Whether stirred by the devil's imitations or by fasting and solitude, superstition thrives wherever true knowledge is lacking.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Gentle correction, then restraint",
+        "l": "Burton rejects both burning heretics and full toleration, favouring gentle admonition first, and physic for deluded prophets.",
+        "q": "The medium is best, and that which Paul prescribes",
+        "p": "Part. 3, Sec. 4, Mem. 1, Subs. 5"
+       },
+       {
+        "t": "Atheism: too little love of God",
+        "l": "In the other extreme are atheists, epicures and hypocrites who fear nothing and live for pleasure or profit.",
+        "q": "Their God is their belly, as Paul saith",
+        "p": "Part. 3, Sec. 4, Mem. 2, Subs. 1"
+       },
+       {
+        "t": "Despair: losing hope of God",
+        "l": "Despair is the conviction that one is damned and beyond mercy, the worst of all melancholy.",
+        "c": [
+         {
+          "t": "Conscience and harsh preaching cause it",
+          "l": "Despair grows from melancholy, too much brooding on judgment, misreading scripture, harsh preachers and a guilty conscience.",
+          "q": "the greatest harm of all proceeds from those thundering ministers, a most frequent cause they are of this malady",
+          "p": "Part. 3, Sec. 4, Mem. 2, Subs. 3"
+         },
+         {
+          "t": "A foretaste of hell",
+          "l": "The despairing cannot eat or sleep, feel already damned, hear devils, and are drawn to blasphemy and suicide.",
+          "q": "'Tis an epitome of hell, an extract, a quintessence, a compound, a mixture of all feral maladies, tyrannical tortures, plagues, and perplexities.",
+          "p": "Part. 3, Sec. 4, Mem. 2, Subs. 4"
+         },
+         {
+          "t": "God's mercy outweighs any sin",
+          "l": "No sin is too great to be forgiven, and even the wish to repent counts as repentance.",
+          "q": "Thy malice may be measured, but God's mercy cannot be defined",
+          "p": "Part. 3, Sec. 4, Mem. 2, Subs. 6"
+         },
+         {
+          "t": "Mercy answers despair",
+          "l": "However total despair feels, it springs from a troubled mind and harsh teaching, and it yields to trust in God's boundless mercy.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "True religion is love rightly ordered",
+        "l": "Right love of God comforts and frees, while both its excess and its defect torment and enslave.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Order love, and avoid idleness and solitude",
+      "l": "Across every form of love-melancholy the cure is the same: keep love in measure, aim it at a fit object, satisfy it lawfully through marriage or trust in mercy, and never be idle or alone.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Order and company cure what disorder caused",
+    "l": "Taken together, the parts show one disease with one remedy: since melancholy grows from misused bodies, passions and loves in a mad world, it yields to measure, work, company and faith, with doctor and divine working side by side.",
+    "k": "join",
+    "q": "Be not solitary, be not idle.",
+    "p": "Part. 3, Sec. 4, Mem. 2, Subs. 6",
+    "c": [
+     {
+      "t": "Doctor and divine must work together",
+      "l": "Melancholy afflicts both body and soul, so a cure needs both medical and spiritual care.",
+      "q": "A divine in this compound mixed malady can do little alone, a physician in some kinds of melancholy much less, both make an absolute cure.",
+      "p": "Democritus to the Reader"
+     },
+     {
+      "t": "Busyness is the plainest medicine",
+      "l": "Idleness feeds melancholy and work starves it, which is why Burton wrote his book.",
+      "q": "There is no greater cause of melancholy than idleness, no better cure than business",
+      "p": "Democritus to the Reader"
+     },
+     {
+      "t": "Body, soul and hands all need tending",
+      "l": "Because melancholy afflicts body and soul and thrives on idleness, its cure joins physic, faith and steady occupation.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ },
+ "slug": "the-anatomy-of-melancholy"
+}

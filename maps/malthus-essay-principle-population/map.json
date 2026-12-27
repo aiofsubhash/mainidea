@@ -1,0 +1,579 @@
+{
+ "slug": "malthus-essay-principle-population",
+ "title": "An Essay on the Principle of Population",
+ "author": "Thomas Robert Malthus",
+ "year": "1798",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #4239, text of the 1798 first edition. The text has no page numbers, so citations give the chapter (or the Preface)."
+ },
+ "tree": {
+  "t": "Population's pressure rules out a perfect society",
+  "l": "People can multiply far faster than food can grow, so most of humanity will always feel want, and no society can make everyone comfortable and carefree.",
+  "b": "Malthus wrote this essay to answer the hopeful thinkers of the 1790s, mainly William Godwin and the Marquis de Condorcet. They believed reason and better institutions could make humanity endlessly better.\n\nHis reply is one simple law. Population, left alone, multiplies, while food can only be added bit by bit. Since everyone must eat, something always holds numbers down to the food supply, and that something is **misery** (hunger, disease, early death) or **vice** (things he counts as moral wrongs). Every scheme of perfect equality runs into this wall.\n\nHe tests the law against history, uses it to criticise England's welfare laws, and ends with a theology: the pressure exists to wake human minds into effort.",
+  "q": "Consequently, if the premises are just, the argument is conclusive against the perfectibility of the mass of mankind.",
+  "p": "Ch. 1",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The essay grew out of an argument with a friend about Godwin, at a time when the French Revolution had people dreaming of a perfected society.",
+    "k": "context",
+    "b": "In 1798 Europe was split between defenders of the old order and 'speculative philosophers' who expected unlimited human progress. Malthus says each side sneered at the other instead of meeting its arguments.\n\nThe essay started as notes for a friend after a talk about Godwin's book *The Enquirer*. Malthus says the core idea was not new (Hume, Adam Smith and Robert Wallace had touched it) but had never been answered. Reading Richard Price's population tables turned his hunch into conviction. He wrote fast, published anonymously, and promised to change his mind if anyone solved the difficulty.",
+    "q": "he will gladly retract his present opinions and rejoice in a conviction of his error.",
+    "p": "Preface"
+   },
+   {
+    "t": "Two powers that grow at different speeds",
+    "l": "Population can multiply but food can only be added to, and since people must eat, the gap has to be closed somehow.",
+    "b": "This is the engine of the whole book. A **geometrical ratio** means growth by multiplying (1, 2, 4, 8, 16). An **arithmetical ratio** means growth by adding (1, 2, 3, 4, 5). However generous you are to the second, the first wins quickly.",
+    "q": "Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio.",
+    "p": "Ch. 1",
+    "c": [
+     {
+      "t": "Two fixed laws of human nature",
+      "l": "People need food, and the sexual attraction between men and women is not going away.",
+      "b": "Malthus calls these his two postulates, the starting assumptions he asks readers to grant. No one claims humans will stop needing to eat. Godwin did guess that sexual passion might fade, but Malthus notes there has been no sign of that in thousands of years, and a few exceptions don't make a trend.",
+      "q": "These two laws, ever since we have had any knowledge of mankind, appear to have been fixed laws of our nature",
+      "p": "Ch. 1"
+     },
+     {
+      "t": "Unchecked, people double every 25 years",
+      "l": "Where food is plentiful and marriage is easy, as in the young United States, population doubles about every 25 years.",
+      "b": "No country has ever let population grow with total freedom, because fear of poverty always delays some marriages. America came closest, with cheap land and early marriage, so Malthus takes its doubling time as a cautious rule. In some frontier areas it was even faster.",
+      "q": "the population has been found to double itself in twenty-five years.",
+      "p": "Ch. 2",
+      "e": "Start with 1 million people and doubling every 25 years gives 16 million in a century."
+     },
+     {
+      "t": "Food can only be added, not multiplied",
+      "l": "Even with the best farming, a country can at most add the same amount of food every 25 years, which falls ever further behind.",
+      "b": "Malthus is deliberately generous. He grants that Britain might double its harvest in 25 years by breaking new land. After that, he allows it to add the same amount again each 25 years, which he thinks is already far beyond reality. Even so the numbers fall apart.\n\nAcross the whole world after 225 years, population would stand to food as 512 to 10.",
+      "q": "The most enthusiastic speculator cannot suppose a greater increase than this.",
+      "p": "Ch. 2",
+      "e": "Britain at 7 million: after one century population could reach 112 million, but food would only feed 35 million, leaving 77 million unprovided for."
+     },
+     {
+      "t": "Rich new land only delays the squeeze",
+      "l": "In empty fertile countries food can keep up for a while, but only by using up a stock that runs out.",
+      "b": "Malthus compares fresh land to a big reservoir fed by a small stream. A growing population can draw more water each year, but that empties the reservoir sooner. Once all the good land is taken, only the slow stream of improvement on old land remains, while population could keep multiplying.",
+      "q": "the power of the earth to afford a yearly increase of food may be compared to a great reservoir of water, supplied by a moderate stream.",
+      "p": "Ch. 6"
+     },
+     {
+      "t": "A check must bear down constantly on someone",
+      "l": "Because numbers cannot outgrow food, a strong and constant force must hold population back, and it lands hard on many people.",
+      "k": "join",
+      "b": "The two fixed laws give the drive to multiply and the need to eat. The doubling rate shows how strong that drive is, the adding rate shows how weak food growth is, and the reservoir shows that even new land is no escape. Put together, the two powers must be kept equal in effect, and the only way is a permanent **check**, a pressure that holds numbers down. The rest of the book asks what that check is and who feels it.",
+      "q": "This difficulty must fall somewhere and must necessarily be severely felt by a large portion of mankind.",
+      "p": "Ch. 1"
+     }
+    ]
+   },
+   {
+    "t": "Numbers are held down by misery and vice",
+    "l": "Population is kept level with food in two ways: people avoid having families they can't feed, or children and the poor die early.",
+    "b": "For plants and animals the check is simple: waste of seed, sickness and early death. Humans can think ahead, which adds a second kind of check. Malthus names them the **preventive check** (fewer births) and the **positive check** (more deaths).",
+    "q": "Among plants and animals its effects are waste of seed, sickness, and premature death. Among mankind, misery and vice.",
+    "p": "Ch. 1",
+    "c": [
+     {
+      "t": "Foresight delays marriage",
+      "l": "The preventive check: people put off marrying because they can see that a family would drag them down.",
+      "b": "Reason asks a man whether he can feed the children he would have, whether he will lose his rank, work harder, or end up on charity. In every civilised country these fears stop many people from marrying young. Malthus walks through English society class by class.",
+      "q": "a foresight of the difficulties attending the rearing of a family acts as a preventive check",
+      "p": "Ch. 4",
+      "c": [
+       {
+        "t": "Gentlemen fear sinking a rank",
+        "l": "An educated man on a modest income knows marriage would push his wife and himself down among small farmers and tradesmen.",
+        "b": "Even the rich sometimes skip marriage to keep their pleasures, which Malthus calls trivial. Lower down the reasons get serious. A man just able to live as a gentleman cannot ask a woman raised in that world to drop two or three steps down the ladder, where education ends."
+       },
+       {
+        "t": "Young tradesmen wait for a footing",
+        "l": "Sons of farmers and tradesmen are told not to marry until they have a farm or business, which may come late in life.",
+        "b": "Farms are scarce and competition in every trade is fierce, so not everyone can succeed. Waiting for security means many marry late or never."
+       },
+       {
+        "t": "Labourers fear watching children starve",
+        "l": "A worker who lives decently alone hesitates to split his small wage among a wife and children.",
+        "b": "He would accept harder food and work for the woman he loves. But with a large family and any bad luck, no thrift could stop his children going hungry or him having to beg help from the parish, which costs him his independence.",
+        "q": "The labourer who earns eighteen pence a day and lives with some degree of comfort as a single man, will hesitate a little before he divides that pittance among four or five",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Servants fear losing their comfort",
+        "l": "House servants live almost as well as their masters, and marriage would leave them with no skills and nowhere to go.",
+        "b": "Without capital, trade or the strength for daily labour, a married servant's likely future is running a poor alehouse. So most stay single where they are.",
+        "q": "their only refuge seems to be a miserable ale-house",
+        "p": "Ch. 4"
+       },
+       {
+        "t": "Restraint reaches every class, and breeds vice",
+        "l": "The fear of a family works on everyone from top to bottom, and the delayed marriages it causes lead to vice.",
+        "k": "join",
+        "b": "Each class has its own fear: losing rank, lacking a start, seeing children starve, losing comfort. Together they hold back births across the whole country, which is why old states grow slowly. But Malthus adds a cost. Restrained marriage 'almost necessarily' produces vice, by which he means sex outside marriage and similar wrongs, so this check is not painless either.",
+        "q": "the preventive check to population in this country operates, though with varied force, through all the classes of the community.",
+        "p": "Ch. 4"
+       }
+      ]
+     },
+     {
+      "t": "Hunger kills the children of the poor",
+      "l": "The positive check: among the poorest, bad food, crowded homes and hard work kill many children and stunt the rest.",
+      "b": "Death records show that a far greater share of dying children belong to families who cannot feed or care for them properly. Malthus points to country boys who look fourteen at eighteen, and young ploughmen with no calves on their legs, signs of too little food.",
+      "q": "The sons and daughters of peasants will not be found such rosy cherubs in real life as they are described to be in romances.",
+      "p": "Ch. 5",
+      "e": "A labourer's wife with six children, sometimes without bread, cannot always give each child the food and care needed to survive."
+     },
+     {
+      "t": "The poor swing between ease and distress",
+      "l": "Population and food chase each other in a cycle, so the condition of the poor keeps rising and falling.",
+      "b": "Malthus describes an **oscillation**, a repeated back-and-forth movement, driven by the constant urge to marry.",
+      "q": "the same retrograde and progressive movements with respect to happiness are repeated.",
+      "p": "Ch. 2",
+      "c": [
+       {
+        "t": "Crowding cuts wages and raises prices",
+        "l": "When population grows before food does, the same food is shared among more people, wages fall and prices climb.",
+        "b": "Food that fed seven million must now feed seven and a half or eight. More workers compete for the same jobs, so pay drops while bread gets dearer. Workers labour harder for the same living, and marriage stalls."
+       },
+       {
+        "t": "Cheap labour brings new land under the plough",
+        "l": "Plentiful cheap workers tempt farmers to clear and improve more land, until food catches up and times ease again.",
+        "b": "Once food and people are back in balance, workers feel comfortable, marriages pick up, and the cycle starts over."
+       },
+       {
+        "t": "History misses the swing",
+        "l": "We rarely see the cycle because history books describe the upper classes, and because money wages hide real losses.",
+        "b": "A proper record would track marriages, child deaths and the real price of labour among the poor over a lifetime. The biggest disguise is the gap between **nominal** wages (the money paid) and **real** wages (what that money buys). Pay often stays the same while food prices creep up.\n\nMalthus also blames the rich, who can easily combine to keep wages down while the poor cannot, then pretend a raise in a bad year is charity.",
+        "q": "the histories of mankind that we possess are histories only of the higher classes.",
+        "p": "Ch. 2"
+       },
+       {
+        "t": "A hidden pulse in every old state",
+        "l": "Every long-settled country has this irregular rhythm of hardship and relief, even if nobody notices it.",
+        "k": "join",
+        "b": "Crowding brings distress, distress brings cheap labour and new farming, new farming brings relief, and relief brings more births. Wars, harvests, poor laws and new machines make the timing irregular, and wage illusions hide it. Still, the check never stops working: it just pulses.",
+        "q": "Yet that in all old states some such vibration does exist",
+        "p": "Ch. 2"
+       }
+      ]
+     },
+     {
+      "t": "Famine is nature's last resort",
+      "l": "If vice and disease don't hold numbers down, famine finally does.",
+      "b": "Malthus pictures the checks as an army. Vices go first and often finish the job. Next come sickly seasons, epidemics and plague. If those still fall short, famine arrives. Countries rarely reach famine, he says, because the quieter checks usually work first.",
+      "q": "Should success be still incomplete, gigantic inevitable famine stalks in the rear, and with one mighty blow levels the population with the food of the world.",
+      "p": "Ch. 7"
+     },
+     {
+      "t": "Every check is misery or vice",
+      "l": "Whatever form it takes, delayed marriage, early death, war, disease, bad cities, every brake on population counts as misery or vice.",
+      "k": "join",
+      "b": "Besides the preventive and positive checks Malthus lists cruel customs toward women, big unhealthy cities, harmful factory work, luxury, plague and war. Delayed marriage feeds vice, poverty feeds early death, oscillation spreads both, and famine is the backstop. He calls misery a necessary result of the law and vice only a highly probable one, since virtue means resisting temptation.",
+      "q": "All these checks may be fairly resolved into misery and vice.",
+      "p": "Ch. 5"
+     }
+    ]
+   },
+   {
+    "t": "Every stage of history shows the same law",
+    "l": "Hunters, herders, old nations and new colonies all show population rising with food and held down by misery and vice.",
+    "b": "Malthus reviews each 'state' in which humans have lived to test three claims: population is limited by food, it always rises when food rises, and it is kept level by misery and vice.",
+    "q": "experience, the true source and foundation of all knowledge, invariably confirms its truth.",
+    "p": "Ch. 1",
+    "c": [
+     {
+      "t": "Hunters stay few because food is scarce",
+      "l": "Hunting peoples are thinly spread because game is scarce, and their numbers jump as soon as they get easier food.",
+      "b": "When a North American Indian family settled near Europeans and farmed, one woman might raise five or six children, compared with one or two surviving in the hunting life. The misery falls hardest on women, worn down by constant travel and labour, and on the old and young. Malthus warns against judging such a society by its strong young warriors, who are the lucky survivors.",
+      "q": "putting vice out of the question among savages, misery is the check that represses the superior power of population",
+      "p": "Ch. 3"
+     },
+     {
+      "t": "Hungry herders flooded the Roman world",
+      "l": "Herding tribes grew fast, ran out of pasture, and poured south in search of food, toppling empires.",
+      "b": "Herds gave plenty of food and let whole tribes move together, so numbers rose quickly. When the land around them was exhausted, young groups were pushed out to win new land by the sword. Malthus says leaders like Attila and Genghis Khan fought for glory, but the real force behind the great invasions of China, Persia and Rome was a population beyond its food.",
+      "q": "Want was the goad that drove the Scythian shepherds from their native haunts, like so many famished wolves in search of prey.",
+      "p": "Ch. 3"
+     },
+     {
+      "t": "Settled Europe grows slowly under both checks",
+      "l": "Modern Europe holds more people than in Caesar's time only because it grows more food, and it now grows very slowly.",
+      "b": "Population tracks the food a land is made to produce. European states now take three or four centuries to double, not because desire has faded, but because the preventive and positive checks are at work.\n\nMalthus corrects Hume: many unmarried people suggest a country is full, not empty. China, with early marriage and an old, fully farmed land, must be kept level by famines and the exposure of infants.",
+      "q": "population constantly bears a regular proportion to the food that the earth is made to produce.",
+      "p": "Ch. 4"
+     },
+     {
+      "t": "Plentiful land makes colonies explode",
+      "l": "New colonies with cheap fertile land grow astonishingly fast, even under bad government.",
+      "b": "Spanish colonies grew quickly despite tyranny, heavy taxes and greedy governors. The English colonies in North America grew fastest of all, adding liberty, equal division of land and almost no taxes. New England went from 21,200 settlers in 1643 to half a million by 1760. Farming backcountry settlements doubled in 15 years, while crowded seaports barely grew.",
+      "q": "A plenty of rich land, to be had for little or nothing, is so powerful a cause of population as to overcome all other obstacles.",
+      "p": "Ch. 6"
+     },
+     {
+      "t": "Old countries refill fast after disaster",
+      "l": "After war, plague or earthquake, an old country briefly acts like a new colony and its numbers bounce back.",
+      "b": "With fewer mouths, food is suddenly plentiful, marriage is encouraged, and the gap fills. Flanders recovered from war after war, the Palatinate rose again after Louis XIV's devastation, and Naples stays crowded under Vesuvius. This shows the main thing holding numbers down is lack of room and food, not vice.",
+      "q": "The effects of the dreadful plague in London in 1666 were not perceptible fifteen or twenty years afterwards.",
+      "p": "Ch. 7"
+     },
+     {
+      "t": "Only food counts as a measure",
+      "l": "Short runs of birth and death figures mislead; the only sure sign of lasting growth is more food.",
+      "b": "Malthus draws on the German statistician Süssmilch's tables for Prussian provinces. They show births racing ahead after plagues, followed by sickly years when numbers outran food and housing. So a few years of births over deaths says little about the long run.\n\nA country can squeeze in more people only by getting them used to eating less, as in parts of China and India, which makes any bad harvest deadly.",
+      "q": "The only true criterion of a real and permanent increase in the population of any country is the increase of the means of subsistence.",
+      "p": "Ch. 7"
+     },
+     {
+      "t": "The three claims hold everywhere",
+      "l": "In every age and place, food limits population, more food means more people, and misery and vice keep numbers level.",
+      "k": "join",
+      "b": "Hunters show the limit, herders and colonies show growth whenever food expands, Europe shows the slow grind of the checks, disasters show the rebound, and the tables show that food is the real gauge. Malthus treats the three propositions as proven by experience.",
+      "q": "That population does invariably increase when the means of subsistence increase.",
+      "p": "Ch. 7"
+     }
+    ]
+   },
+   {
+    "t": "Money cannot make more food",
+    "l": "Giving the poor money only changes who gets the existing food; only growing more food helps them as a class.",
+    "b": "Malthus calls money a **patent**, a ticket that claims a share of the food supply. Printing more tickets, or moving them around, does not add a single loaf.",
+    "q": "I cannot by means of money raise a poor man and enable him to live much better than he did before, without proportionably depressing others in the same class.",
+    "p": "Ch. 5",
+    "c": [
+     {
+      "t": "Handing out money just bids up prices",
+      "l": "If every worker's pay were raised by charity, the extra money would push up food prices, not put more meat on tables.",
+      "b": "Scarce goods go to whoever bids most. If the rich lifted every labourer's wage from eighteen pence to five shillings, buyers would compete for the same meat and its price would soar. Workers might also feel rich and work less, leaving the country poorer.",
+      "q": "The transfer of three shillings and sixpence a day to every labourer would not increase the quantity of meat in the country.",
+      "p": "Ch. 5",
+      "e": "If you cut your own household's food and give it to a poor man, you help him without hurting anyone else; if you just hand him cash, he takes food from someone else."
+     },
+     {
+      "t": "Poor laws create the poor they feed",
+      "l": "England's welfare laws encouraged people to marry without means, so they increased the number of poor without increasing food.",
+      "b": "The **poor laws** were local systems of parish relief and workhouses. Nearly three million pounds a year went to them, yet distress remained, which people blamed on corrupt officials. Malthus says the real cause is that relief lets people start families they cannot support, spreading the same food thinner and dragging down workers who never asked for help. Food eaten in workhouses also shrinks everyone else's share.\n\nHe applies the same logic to Prime Minister Pitt's proposal to pay a shilling a week for each child beyond three.",
+      "q": "They may be said therefore in some measure to create the poor which they maintain",
+      "p": "Ch. 5"
+     },
+     {
+      "t": "Relief cost the poor their freedom",
+      "l": "In exchange for help that rarely ends want, the poor were bound by tyrannical rules and lost the habit of saving.",
+      "b": "The **settlement laws** let parishes push out families who might need support, even pregnant women, and blocked workers from moving to where jobs were. Malthus thinks relief also weakened the will to save and the shame of depending on others, which he saw as a needed spur. His harsh view: a man who marries without means of support harms all his fellow workers.",
+      "q": "We tell the common people that if they will submit to a code of tyrannical regulations, they shall never be in want.",
+      "p": "Ch. 5"
+     },
+     {
+      "t": "National wealth is not the poor's food",
+      "l": "A country can grow richer in goods while the food that actually sustains workers stays the same.",
+      "b": "Here Malthus politely disagrees with Adam Smith, who treated any rise in a nation's wealth as a rise in the funds that support labour. Malthus says what matters for workers is food, and wealth from factories and trade does not automatically become food.",
+      "q": "A distinction will in this case occur, between the number of hands which the stock of the society could employ, and the number which its territory can maintain.",
+      "p": "Ch. 16",
+      "c": [
+       {
+        "t": "Wages rise only on paper if food stands still",
+        "l": "If factories bid up wages but the food supply doesn't grow, prices rise to match and workers are no better off.",
+        "b": "Worse, more people move from healthy farm work into unhealthy, unstable factory jobs that depend on fashion and war.",
+        "q": "any general rise in the price of labour, the stock of provisions remaining the same, can only be a nominal rise",
+        "p": "Ch. 16"
+       },
+       {
+        "t": "Britain grew rich while labourers did not",
+        "l": "England's trade boomed for a century, but its workers gained little, because the growth was in goods, not food.",
+        "b": "Good land was turned over to fattening cattle for fine meat and keeping horses for pleasure, which feeds fewer people than grain. Cottages and farm jobs shrank. Rising poor rates show workers were no better fed. Applied to China, more export manufacturing would make the country richer and its poor worse off.",
+        "q": "The increasing wealth of the nation has had little or no tendency to better the condition of the labouring poor.",
+        "p": "Ch. 16"
+       },
+       {
+        "t": "Farm work feeds the state, trade feeds the trader",
+        "l": "Making lace can enrich the lacemaker, but growing food enriches the whole society.",
+        "b": "The French **economists** (the Physiocrats) called all manufacturing unproductive. Malthus agrees, for a different reason. A lacemaker eats food and leaves lace, while a farmer leaves more food. Even 200,000 men growing half the food they eat on poor land would leave the country more than if they made silks for the rich.",
+        "q": "A capital employed upon land may be unproductive to the individual that employs it and yet be highly productive to the society.",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "Europe put the towns before the fields",
+        "l": "By favouring city trades over farming, Europe left land idle and grew old before its time.",
+        "k": "join",
+        "b": "Paper wage rises, Britain's experience and the lace example all show that only more food lifts the poor. The natural order would be to farm the soil well first and let trade grow from the surplus. Europe reversed it, paying artisans more than farm workers and letting inheritance customs keep land expensive. A different policy could have made Europe more populous and no more crowded.",
+        "q": "By encouraging the industry of the towns more than the industry of the country, Europe may be said, perhaps, to have brought on a premature old age.",
+        "p": "Ch. 17"
+       }
+      ]
+     },
+     {
+      "t": "Palliatives, not cures",
+      "l": "Malthus proposes scrapping the parish laws, rewarding farming and keeping only harsh last-resort workhouses, while admitting nothing can end want.",
+      "b": "His plan:\n- Abolish the parish laws so workers can move freely to where wages are higher.\n- Pay premiums for clearing new land and favour tillage over grazing and farming over manufacture.\n- Set up county workhouses for extreme distress, open to anyone, with hard fare and work, and a place where anyone can do a day's work for market pay.\n\nHe also favours spreading property more widely, since more owners means fewer people with nothing but their labour. These only soften the pressure.",
+      "q": "To prevent the recurrence of misery, is, alas! beyond the power of man.",
+      "p": "Ch. 5"
+     },
+     {
+      "t": "Grow food and free labour; policy can do no more",
+      "l": "The only real help for the poor is more food and a free market for their work, and even that only eases the pressure.",
+      "k": "join",
+      "b": "Handouts raise prices, poor laws multiply the poor and chain them, and trade wealth does not feed workers. What remains is the slow path of raising real food output and letting workers sell their labour freely. A nation's happiness depends on how fast food grows compared with people, which is why new colonies are happiest.",
+      "q": "countries are populous according to the quantity of human food which they produce, and happy according to the liberality with which that food is divided",
+      "p": "Ch. 7"
+     }
+    ]
+   },
+   {
+    "t": "The dreams of perfect society fail",
+    "l": "Godwin's and Condorcet's visions of equality and endless progress ignore the population law and rest on hopeful guesses.",
+    "b": "Godwin's *Political Justice* imagined a society run by reason and benevolence, without property or marriage. Condorcet sketched humanity's march to perfection and even to near-endless life. Malthus admires both and says they fail.",
+    "q": "The whole is little better than a dream, a beautiful phantom of the imagination.",
+    "p": "Ch. 10",
+    "c": [
+     {
+      "t": "The squeeze is here now, not in the far future",
+      "l": "Reformers admit population might one day be a problem, but Malthus says it has been pressing on people throughout history.",
+      "b": "Wallace thought trouble would come only when the whole earth was farmed like a garden. Condorcet described the coming swing between good and evil well, but placed it in a distant age. Godwin said myriads of centuries could pass first. Malthus answers that at every stage of farming, people outgrow food, so the difficulty is immediate.",
+      "q": "the period when the number of men surpass their means of subsistence has long since arrived",
+      "p": "Ch. 8"
+     },
+     {
+      "t": "Godwin's paradise would collapse within thirty years",
+      "l": "Even if a perfect equal society were set up, population growth would wreck it within a generation.",
+      "b": "Malthus runs a thought experiment: grant Godwin everything, then watch what the population law does.",
+      "q": "not thirty years could elapse before its utter destruction from the simple principle of population.",
+      "p": "Ch. 10",
+      "c": [
+       {
+        "t": "Imagine every cause of vice removed",
+        "l": "Picture Britain with no war, no slums, equal shares of work and food, and free unions with children cared for by all.",
+        "b": "People live in airy hamlets, share farm work and eat a frugal diet. With no fear of supporting children, Malthus thinks hardly any woman would reach 23 without a family. Nothing could encourage population more.",
+        "q": "I cannot conceive a form of society so favourable upon the whole to population.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Numbers outrun the harvest",
+        "l": "Within 50 years there would be 28 million people sharing food for 21 million, and kindness would give way to self-protection.",
+        "b": "Even granting that the harvest doubles in 25 years and then grows by the same amount again, the gap opens. Hunger returns, corn is picked unripe or hidden, sick children go short, and the hateful passions Godwin blamed on institutions come back without any institution to cause them.",
+        "q": "The spirit of benevolence, cherished and invigorated by plenty, is repressed by the chilling breath of want.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Property and marriage get reinvented",
+        "l": "To survive, the community would make secure private property and a rule that each man feeds his own children.",
+        "b": "A convention would decide that land must be divided and stock protected, because insecurity ruins harvests. It would make each father responsible for his children as a natural check on births. Malthus even traces the harsher shame placed on unchaste women to this need, while calling that double standard unjust.",
+        "q": "When these two fundamental laws of society, the security of property, and the institution of marriage, were once established, inequality of conditions must necessarily follow.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Owners and workers return",
+        "l": "Latecomers born into a world already owned must sell their labour for food, recreating classes driven by self-love.",
+        "b": "Owners with spare food would hire those willing to work. When many compete for that spare food, wages are low and families suffer; when it grows fast, workers live well. The utopia becomes an ordinary society.",
+        "q": "a society divided into a class of proprietors, and a class of labourers, and with self-love the main-spring of the great machine.",
+        "p": "Ch. 10"
+       },
+       {
+        "t": "Nature, not institutions, makes our vices",
+        "l": "Bad laws and property rules are surface causes; the deep cause of want and vice is the law of population.",
+        "k": "join",
+        "b": "The ideal setup, the race of numbers past food, the reinvention of property and marriage, and the return of classes together show that Godwin had the causes upside down. He blamed nearly all evil on human institutions. The experiment shows institutions emerge from nature's pressure and, if anything, soften it.",
+        "q": "they are mere feathers that float on the surface",
+        "p": "Ch. 10"
+       }
+      ]
+     },
+     {
+      "t": "No reason to expect human nature to change",
+      "l": "Hopes that passion will fade or life will become endless are guesses with no evidence behind them.",
+      "b": "Godwin and Condorcet escape the population problem by predicting changes in human nature itself. Malthus says a philosophical guess must rest on signs in past experience.",
+      "q": "we are thrown upon a wide field of uncertainty, and any one supposition is then just as good as another.",
+      "p": "Ch. 12",
+      "c": [
+       {
+        "t": "Guesses need evidence",
+        "l": "You can't disprove a wild prediction, but you shouldn't believe it until you see signs that it's starting.",
+        "b": "If someone says humans will become ostriches, they should first show necks lengthening and hair turning to feathers. Malthus says the only difference between a philosopher's guess and the visions of the self-styled prophet Richard Brothers is that one rests on observation. There's no more sign of earthly immortality than of people growing four eyes and four hands.",
+        "q": "A writer may tell me that he thinks man will ultimately become an ostrich. I cannot properly contradict him.",
+        "p": "Ch. 1"
+       },
+       {
+        "t": "An unknown limit is still a limit",
+        "l": "Just because we can't say exactly where improvement stops doesn't mean it never stops.",
+        "b": "Breeders shrank the heads and legs of Leicester sheep and gardeners enlarged flowers, and nobody knows the exact limit. But we can be sure a carnation will never reach the size of a cabbage. Condorcet's mistake was to call progress 'indefinite' merely because its end is unknown.",
+        "q": "a careful distinction should be made, between an unlimited progress, and a progress where the limit is merely undefined.",
+        "p": "Ch. 9",
+        "e": "However long you breed sheep for small heads, their heads will never become as small as a rat's."
+       },
+       {
+        "t": "Sexual love is not fading",
+        "l": "There is no sign the passion between the sexes is weakening, and it is compatible with reason and virtue anyway.",
+        "b": "Godwin hoped reason would make sex seem trivial. Malthus defends virtuous love, mixed with friendship, as one of life's great pleasures. Reason should guide pleasures and curb their abuse, not wipe them out. Even if great thinkers felt less passion, the whole mass of people would have to surpass today's best minds before population changed.",
+        "q": "the pleasures of pure love will bear the contemplation of the most improved reason, and the most exalted virtue.",
+        "p": "Ch. 11"
+       },
+       {
+        "t": "Mind cannot make the body immortal",
+        "l": "Excitement can make us ignore fatigue or pain for a while, but it doesn't actually cure the body.",
+        "b": "Godwin noted that a man fired by a strong motive walks twenty miles without feeling tired. Malthus replies that stimulants distract attention rather than undo fatigue: double the motive and set another twenty miles, and muscle decides. He feels stiff the next morning either way, and his toothache keeps hurting while he writes. He adds that Godwin and Condorcet, after rejecting religion's promise of life after death, invented a narrower earthly immortality, a sign of the soul's longing to live on.",
+        "q": "the length of his walk will ultimately depend upon muscle and not mind.",
+        "p": "Ch. 12"
+       },
+       {
+        "t": "Without steady laws, reasoning collapses",
+        "l": "If we assume nature's laws may change with no sign of it, all science turns into fantasy.",
+        "k": "join",
+        "b": "Demanding evidence, telling 'unknown limit' from 'no limit', noting that passion and mortality show no trend: all rest on one principle. Knowledge works by assuming causes keep producing the same effects. Abandon that and Newton's theory stands no higher than Descartes's wild guesses. So the reformers' conjectures don't extend science; they undermine it.",
+        "q": "The constancy of the laws of nature and of effects and causes is the foundation of all human knowledge",
+        "p": "Ch. 9"
+       }
+      ]
+     },
+     {
+      "t": "Reason alone does not rule people",
+      "l": "Humans are bodies as well as minds, so knowing what's right doesn't guarantee doing it.",
+      "b": "Godwin treated people as purely rational, so truth, clearly explained, would always win. Malthus says that's like calculating a falling body's speed in a vacuum and ignoring air. Hunger, drink and desire act as **disturbing forces**, like the sun's pull on the moon's orbit.\n\nSo punishment still has uses (restraint and example), some truths can only be learned by experience, and Godwin's chain ending in 'man is perfectible' breaks. Since temptations from want never vanish, vice in the mass of people will persist, as surely as dice won't roll sixes a hundred times running.",
+      "q": "A truth may be brought home to his conviction as a rational being, though he may determine to act contrary to it, as a compound being.",
+      "p": "Ch. 13"
+     },
+     {
+      "t": "Chasing an impossible ideal does harm",
+      "l": "Steering by a perfect but unreachable model wastes effort and causes suffering instead of getting the good that's actually reachable.",
+      "b": "A young painter learns more from a simple picture than a flawless one. Godwin's ideal society is as different from real ones as a being without food or sleep is from a human, so improving real society never brings us closer. Using it as a guide leads to wrong judgements about everyday conduct.",
+      "q": "A mariner guided by such a polar star is in danger of shipwreck.",
+      "p": "Ch. 15",
+      "c": [
+       {
+        "t": "A miser helps nobody",
+        "l": "Godwin preferred the miser to the spender, but hoarding wealth throws workers out of jobs.",
+        "b": "Adam Smith's frugal man saves and invests, putting people to work. Godwin's miser locks money in a chest. If many spenders turned misers, a million workers would lose their means of claiming food.",
+        "q": "he locks up the power of producing them, which is virtually the same.",
+        "p": "Ch. 15"
+       },
+       {
+        "t": "Benevolence softens self-love, it can't replace it",
+        "l": "Kindness is noble, but a society can't run on everyone calculating the general good before every act.",
+        "b": "Malthus thinks benevolence grows out of self-love and exists to smooth its rough edges, the way nature often pairs one general law with another that corrects it. If everyone acted only after working out the greatest good, the wise would freeze and the ignorant would blunder.",
+        "q": "The proper office of benevolence is to soften the partial evils arising from self-love, but it can never be substituted in its place.",
+        "p": "Ch. 15"
+       },
+       {
+        "t": "Fair exchange beats charity",
+        "l": "Hard work traded for wages is less degrading than living on someone's gifts, which breeds power on one side and dependence on the other.",
+        "b": "Since more will always want than can be supplied, a giver must pick favourites, creating gratitude and subjection. Trade and manufacturing, Malthus notes, brought England liberty, because the poor could offer labour to great lords instead of relying on their bounty. Agreements to cap working hours would also fail, since fathers of big families would want to trade extra work for food.",
+        "q": "The poor man walks erect in conscious independence; and the mind of his employer is not vitiated by a sense of power.",
+        "p": "Ch. 15"
+       },
+       {
+        "t": "Show the way to a lesser good",
+        "l": "The real benefactor points out a practical improvement that can be made now, rather than painting a perfect world.",
+        "k": "join",
+        "b": "The miser, the misplaced faith in pure benevolence and the praise of charity over exchange are all errors that come from fixing on the ideal. Malthus wishes Godwin had used his eloquence to praise those who employ the poor in bringing new land into cultivation, which would truly help them.",
+        "q": "he is a much greater benefactor to mankind, who points out how an inferior good may be attained",
+        "p": "Ch. 15"
+       }
+      ]
+     },
+     {
+      "t": "People can improve, but not without limit",
+      "l": "Humanity can always get somewhat better, as a gardener's flower can, but pushing too hard can wreck the whole.",
+      "k": "join",
+      "b": "The present pressure, the thirty-year collapse, the lack of evidence for changed nature, the power of the passions and the danger of false ideals all lead here. Like a florist's carnation, humanity is never at its peak, but trying to boost one quality can ruin another. Richer soil makes a bigger bloom that bursts its calyx, the green cup holding the petals. Malthus reads the French Revolution this way.\n\nThe poor may be better taught, better governed, even given more leisure, but never so much food that all can marry young with confidence.",
+      "q": "the forcing manure used to bring about the French Revolution, and to give a greater freedom and energy to the human mind, has burst the calyx of humanity",
+      "p": "Ch. 14"
+     }
+    ]
+   },
+   {
+    "t": "Want exists to form the mind",
+    "l": "Malthus concludes that this hard law is God's way of rousing sluggish matter into thinking, feeling minds.",
+    "k": "join",
+    "b": "The principle of population, the checks it forces, the evidence of history, the failure of relief and the collapse of utopias all show that pressure from want can never be removed. The last two chapters ask why a good God would build the world this way.\n\nMalthus's answer is a **theodicy**, an explanation of why evil exists. The world is not a test of finished souls but a furnace in which minds are made, and needs, sorrows and puzzles are the tools.",
+    "q": "the mighty process of God, not for the trial, but for the creation and formation of mind",
+    "p": "Ch. 18",
+    "c": [
+     {
+      "t": "Life is a workshop for minds, not a test",
+      "l": "We start as inert matter, and life's experiences gradually shape us into minds.",
+      "b": "A 'state of trial' suggests souls already formed and a God who doesn't know how they will turn out, which clashes with His foreknowledge. A baby doesn't look like a finished soul held back by weak organs. Mind and body seem to grow together. Malthus insists we reason from nature up to God, not from imagined divine power down to how nature should be.",
+      "q": "The original sin of man is the torpor and corruption of the chaotic matter in which he may be said to be born.",
+      "p": "Ch. 18"
+     },
+     {
+      "t": "Bodily needs wake the mind",
+      "l": "Hunger and cold are the first things that rouse people to think and act; without them most would sink into idleness.",
+      "b": "A savage would sleep forever under his tree if not driven by hunger. Following Locke, Malthus says avoiding pain moves us more than chasing pleasure. Where nature gives food freely, people are not the sharpest. Younger brothers, who must make their way, often show more talent than heirs.",
+      "q": "evil seems to be necessary to create exertion, and exertion seems evidently necessary to create mind.",
+      "p": "Ch. 18"
+     },
+     {
+      "t": "Fixed laws make effort worthwhile",
+      "l": "Because God acts through steady general laws, people can expect effort to pay off, and that builds reason and skill.",
+      "b": "If God kept changing the rules, farmers couldn't plan, inventors couldn't build and scientists couldn't discover. The cost is that general laws sometimes cause local harm, since the same law that fills an empty land quickly must press on an old one.",
+      "q": "To this constancy we owe the immortal mind of a Newton.",
+      "p": "Ch. 18"
+     },
+     {
+      "t": "Population pressure peoples and tills the earth",
+      "l": "The drive to multiply beyond food forces humans to cultivate the land and refills the world after every disaster.",
+      "b": "Even with this spur, cultivation goes slowly, so a weaker one would not have worked. The same force ensures a conqueror or plague can't empty the earth for good.\n\nIt also creates rich and poor. Malthus thinks the middle ranks are best for the mind, like the trunk of an oak, but a tree needs roots and branches too. Government should enlarge the middle, not abolish the extremes, because hope of rising and fear of falling drive effort.",
+      "q": "Had population and food increased in the same ratio, it is probable that man might never have emerged from the savage state.",
+      "p": "Ch. 18"
+     },
+     {
+      "t": "Sorrow and evil build the heart",
+      "l": "Suffering teaches sympathy, and seeing wrongdoing is what makes us truly love goodness.",
+      "b": "Unbroken prosperity tends to make people worse. Sorrow softens the heart and awakens kindness, which Malthus ranks above talent. A being shown only good would choose it blindly; one who has seen evil and recoiled from it has a firmer, tested virtue.",
+      "q": "It seems highly probable that moral evil is absolutely necessary to the production of moral excellence.",
+      "p": "Ch. 19"
+     },
+     {
+      "t": "Mysteries keep thinking alive",
+      "l": "Nature's endless variety and the unanswered deep questions give the mind a permanent reason to keep inquiring.",
+      "b": "Great minds are formed by original thinking, not by soaking up answers. If a revelation cleared up every mystery, curiosity would die. Malthus applies this to scripture: its doubts and difficulties fit human growth, and overwhelming proof of eternal punishment would make everyone behave the same out of fear, so virtue would mean nothing.",
+      "q": "If the subjects of human inquiry were once exhausted, mind would probably stagnate",
+      "p": "Ch. 19"
+     },
+     {
+      "t": "Evil is there to be fought",
+      "l": "Hardship exists to make us act, so the right response is to work to reduce it, not to give up.",
+      "k": "join",
+      "b": "The awakening of mind from matter, the spur of needs, the reliability of laws, the pressure of numbers, the lessons of sorrow and the lure of mystery all serve one end: activity. That is the point the whole essay reaches.",
+      "q": "Evil exists in the world not to create despair but activity.",
+      "p": "Ch. 19",
+      "c": [
+       {
+        "t": "Failed souls perish, they aren't tortured",
+        "l": "Malthus thinks minds that come out badly formed simply cease to exist, rather than suffering forever.",
+        "b": "Given how many temptations nature imposes, eternal torment would contradict God's goodness. The Gospel's contrast of life and death fits better: well-formed minds gain immortality, misshapen ones return to dust. Life itself is mostly a blessing, so the pain of the process is small next to the good it makes.",
+        "q": "those which come out misshapen … should perish and be condemned to mix again with their original clay.",
+        "p": "Ch. 19"
+       },
+       {
+        "t": "The burden shifts with effort, so hope survives",
+        "l": "Because hardship grows or shrinks with how hard people work, there's always reason to try to throw it off.",
+        "b": "If evil were fixed and unaffected by effort, it would breed despair, not action. Its constant variation keeps people striving.",
+        "q": "The continual variations in the weight and in the distribution of this pressure keep alive a constant expectation of throwing it off.",
+        "p": "Ch. 19"
+       },
+       {
+        "t": "Face the truth, then work",
+        "l": "Hiding the population problem helps no one; reformers must know the obstacle to aim at what can actually be done.",
+        "b": "Malthus admits his conclusion is discouraging. But aiming at the impossible exhausts effort and brings the weight crashing back, like Sisyphus's rock. Plenty remains to be done apart from this one obstacle.",
+        "q": "the most baleful mischiefs may be expected from the unmanly conduct of not daring to face truth because it is unpleasing.",
+        "p": "Ch. 17"
+       },
+       {
+        "t": "Fight evil within your own reach",
+        "l": "Each person's duty is to remove evil from their own life and from as many others as they can influence.",
+        "k": "join",
+        "b": "Since evil won't be abolished, cannot be ignored, and still yields to effort, what's left is personal duty. Working against it, wisely and well, is how a person improves their own mind and does what Malthus believes the Creator intends.",
+        "q": "It is not only the interest but the duty of every individual to use his utmost efforts to remove evil from himself and from as large a circle as he can influence",
+        "p": "Ch. 19"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

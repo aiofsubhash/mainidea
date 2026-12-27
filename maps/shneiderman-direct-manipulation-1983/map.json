@@ -1,0 +1,314 @@
+{
+ "slug": "shneiderman-direct-manipulation-1983",
+ "title": "Direct Manipulation: A Step Beyond Programming Languages",
+ "author": "Ben Shneiderman",
+ "year": "1983",
+ "kind": "article",
+ "themes": [
+  "Design and products",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "IEEE Computer, August 1983, pages 57 to 69 (printed journal page numbers)"
+ },
+ "tree": {
+  "t": "Let people act directly on visible objects",
+  "l": "Computers delight people when they show the thing you care about and let you change it with quick, physical, undoable actions instead of typed commands.",
+  "b": "Shneiderman gives a name, **direct manipulation**, to a style of software he saw winning devoted fans in the early 1980s. The screen shows the *object of interest*, such as a page of text, a spreadsheet or a spaceship. You act on it with a pointer, a joystick or a labeled button, and you see the result at once.\n\nHe argues that this style beats command languages, where you must type exact codes from memory. He backs the claim with examples, a list of design principles, a theory of memory and findings from the psychology of learning. He also names its limits.",
+  "q": "Direct manipulation systems offer the satisfying experience of operating on visible objects. The computer becomes transparent, and users can concentrate on their tasks.",
+  "p": 57,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "In 1983 most people used computers by typing terse commands, and Shneiderman set out to explain why a few systems felt so different.",
+    "k": "context",
+    "b": "Shneiderman was an associate professor at the University of Maryland and head of its new Laboratory for Human-Computer Interaction. Part of the article grew out of his keynote at an NYU symposium on user interfaces.\n\nHis method was simple. He talked with enthusiastic users and studied the systems they loved. At the time, line editors and command languages were the norm. The Xerox Star had shown a graphical office, and Apple's Lisa had just been announced.\n\nThe article opens with a line from Leibniz: a symbol is most useful when it pictures the thing it stands for, because then the labor of thought shrinks."
+   },
+   {
+    "t": "User delight is the evidence",
+    "l": "Some systems win glowing enthusiasm while most get grudging acceptance or hostility, and that gap needs explaining.",
+    "b": "The fans of these systems reported a cluster of feelings:\n\n- mastery of the system and competence at their task\n- ease of learning at first, and ease of picking up advanced features later\n- confidence that they would not forget how to use it\n- enjoyment\n- eagerness to show it off to beginners\n- a wish to explore its more powerful parts\n\nNot every user felt all of these. Together they paint what Shneiderman calls the truly pleased user, and his whole article asks which design features produce that state.",
+    "e": "A secretary who switches from a line editor to a full-screen word processor and starts showing colleagues what it can do."
+   },
+   {
+    "t": "The same features recur in very different systems",
+    "l": "Editors, spreadsheets, map browsers, games and design tools all share a few traits that make users love them.",
+    "c": [
+     {
+      "t": "Display editors beat line editors",
+      "l": "Seeing a whole page in its final printed form, and editing it in place, makes writing faster and calmer than issuing line commands.",
+      "b": "A **line editor** shows one line of text at a time, and you change it by typing commands. A **display editor** shows 24 to 66 lines on screen in the form they will print.\n\nShneiderman lists what makes display editors better: a full view of the text, no clutter of formatting codes, a visible cursor, arrow keys or a mouse to move it, buttons labeled INSERT or DELETE, immediate display of every change, high speed, and easy correction. One study found display editors took about half the time of line editors and less training as well.",
+      "e": "Shneiderman compares the one-line-at-a-time view of a line editor to seeing the world through a narrow cardboard tube."
+     },
+     {
+      "t": "Spreadsheets let changes ripple instantly",
+      "l": "Visicalc showed a familiar accountant's worksheet where changing one number updated everything that depended on it, right before your eyes.",
+      "b": "Visicalc was written by a Harvard MBA student who was tired of redoing calculations by hand. You did not write a program step by step. You declared that one column is the sum of others, and from then on the sheet kept itself up to date.\n\nBecause it looked like a paper worksheet, novices understood it quickly. Its distributor summed up the appeal in two words: \"It jumps.\" Users loved watching a change spread across the screen.",
+      "e": "Raising next month's income in a home budget and watching the leisure money row update at once."
+     },
+     {
+      "t": "Zooming through information spaces",
+      "l": "Spatial data systems let you glide over a map or a floor plan and zoom in on what you want, so a wrong turn costs almost nothing.",
+      "b": "These systems trace back to an idea of Nicholas Negroponte at MIT. A user might start with a map of the world, zoom in on the Pacific, then on a convoy, then on one ship and its captain. Another version showed icons for parts of a company, such as personnel or schedules, and let users fly into each.\n\nSuccess depends on choosing icons and layouts that feel natural. Even anxious users enjoyed gliding over data with a joystick, and soon asked for more.",
+      "q": "The lost effort is minimal, and no stigma is attached to the error.",
+      "p": 61
+     },
+     {
+      "t": "Video games as the purest case",
+      "l": "Arcade games are the most successful direct manipulation systems, teaching millions of people without a manual.",
+      "c": [
+       {
+        "t": "Learn by watching, master over hours",
+        "l": "Thirty seconds of watching someone play Pong made you a novice, yet experts could spend many hours getting better.",
+        "b": "Games let you learn by analogy, because the field of play is a simplified version of reality. A demo running on the screen gives the general idea, and a few minutes beside a skilled player teaches the basics. Plenty of depth remains for experts.\n\nThe commands are physical: press a button, push a joystick, turn a knob. If your spaceship drifts too far left, you just move it right. Shneiderman says these lessons apply to office systems too.",
+        "q": "Since there is no syntax, there are no syntax error messages.",
+        "p": 61,
+        "e": "Arcade designers learned that Centipede's trackball and single button kept beginners playing, while Defender's five buttons and joystick made most of them give up within seconds."
+       },
+       {
+        "t": "Continuous scores beat machine praise",
+        "l": "A visible running score motivates more than messages like \"Very good!\", because people prefer to judge their own progress.",
+        "b": "Every game Shneiderman saw kept a score on screen, and the top ten players got their initials displayed. That lets players compete with themselves, with friends or with the best.\n\nStudies by Malone and by Shneiderman's group with schoolchildren found the score very valuable. Canned praise worked worse, since the same score means different things to different people. Users can even feel such praise is annoying or dishonest."
+       },
+       {
+        "t": "Work is not a game",
+        "l": "Players want challenge and surprise, but people doing a job want predictable systems that leave them in charge.",
+        "b": "Gamers seek entertainment and the thrill of mastery. People using an application care about their task and may resent being forced to learn the system's quirks.\n\nGames throw in random events to challenge you. A work system should behave predictably. Game players fight the machine. Application users want to feel that they are steering it.",
+        "q": "users apparently prefer a strong internal locus of control, which gives them the sense of being in charge.",
+        "p": 62
+       },
+       {
+        "t": "Borrow the feel, drop the fight",
+        "l": "Games show how to make systems learnable and gripping, but work tools should keep the direct feel without the randomness and competition.",
+        "k": "join",
+        "b": "Learning by watching, physical commands and visible progress carry over well to office tools. The challenge and surprise that make games fun do not, and the last idea marks where the two must part."
+       }
+      ]
+     },
+     {
+      "t": "Designers try alternatives in minutes",
+      "l": "Computer-aided design and plant control let people move parts on a picture and instantly test many options.",
+      "b": "In circuit design, an engineer moves resistors on a schematic with a light pen, and the computer then reports currents, costs and problems. Car body and newspaper layout designers can try many versions quickly.\n\nHoneywell's process control system shows a refinery or power plant as a colored diagram, with red lines for sensor values out of range. One button press zooms into the trouble spot, and another goes down to single valves. Shneiderman traces the pleasure of these tools to manipulating the object directly and generating many alternatives fast.",
+      "q": "The design's basic strategy precludes the necessity of recalling complex commands in once-a-year emergency conditions.",
+      "p": 62
+     },
+     {
+      "t": "Driving a car is the model case",
+      "l": "You turn left by turning the wheel left and watching the road, not by typing a command and then checking where you ended up.",
+      "b": "Shneiderman calls driving his favorite example. The scene is in full view through the windshield, the response is immediate, and the moving scene lets you refine the turn as you go.\n\nHe sets this against the office software of his day, which made people work the clumsy way.",
+      "q": "…trying to turn by issuing a LEFT 30 DEGREES command and then issuing another command to check your position",
+      "p": 62
+     },
+     {
+      "t": "Visible object, physical action, instant feedback",
+      "l": "Across editors, spreadsheets, games and cars, the delight comes from seeing the object and steering it directly, with results shown at once.",
+      "k": "join",
+      "b": "Each example adds a piece. Editors show the final form, and spreadsheets show changes rippling through. Map browsers make wrong turns cheap, and games teach without syntax. Design tools invite many tries. Driving shows the whole loop of act, see and adjust.\n\nMore systems fit the pattern: robots taught by guiding their arm, Query-by-Example where you fill in a sample table, and the Xerox Star, where you drag a document icon onto a printer icon to print it."
+     }
+    ]
+   },
+   {
+    "t": "Four principles define the style",
+    "l": "Direct manipulation comes down to a visible object, physical actions, fast reversible steps, and learning in layers.",
+    "b": "Each example had flaws. Shneiderman chose to build an integrated portrait of what they got right rather than criticize them one by one.",
+    "c": [
+     {
+      "t": "Keep the object of interest in view",
+      "l": "The thing you are working on stays on screen all the time, so you never have to imagine its current state.",
+      "q": "Continuous representation of the object of interest.",
+      "p": 64,
+      "b": "This is what a display editor, a spreadsheet grid or a game screen give you. You see the text, the numbers or the ship instead of remembering it."
+     },
+     {
+      "t": "Replace syntax with physical actions",
+      "l": "Point, drag, push or press a labeled button instead of typing coded commands you must remember exactly.",
+      "b": "A command like UP 6 forces you to turn a physical wish into correct grammar. Arrow keys, a mouse, a joystick or a touch screen skip that step. Labeled buttons act as a permanent menu, so you do not have to memorize anything."
+     },
+     {
+      "t": "Make actions rapid, small and reversible",
+      "l": "Each step is quick, changes a little, shows its effect at once, and can be undone easily.",
+      "b": "Speed creates what Shneiderman calls a thrilling sense of power, and it cuts the number of commands needed. Reversibility means every action has a natural opposite, or there is an UNDO command. Research by Carroll showed that matched pairs of operations are easy to learn.",
+      "q": "A useful design strategy is to include natural inverse operations for each operation.",
+      "p": 59,
+      "e": "Backspacing over a typo, or moving the spaceship back right after it drifted too far left."
+     },
+     {
+      "t": "Learn in layers",
+      "l": "Beginners can do useful work with a few commands, become experts at that level, then grow into more features.",
+      "b": "Shneiderman calls this a **layered or spiral approach**. Novices master a small, useful set first. The good feeling of success encourages them to add features gracefully, step by step, instead of facing everything at once.\n\nSome editors offer basic work through 10 to 15 labeled buttons, with one special button as the gateway to rarer features."
+     },
+     {
+      "t": "Novices start fast, experts fly",
+      "l": "Together the four principles serve every kind of user: beginners learn quickly, experts work fast, and occasional users remember.",
+      "k": "join",
+      "b": "With the object in view, novices can learn from a short demonstration. Physical actions and fast steps let experts work very rapidly and even define new functions. Layered learning, plus meaning anchored in what users can see, helps intermittent users keep what they learned.\n\nBecause every result is visible and reversible, error messages are rarely needed. Users can see at once whether an action helps, and if not, they just change course."
+     }
+    ]
+   },
+   {
+    "t": "Why it works: syntax versus meaning",
+    "l": "People store two kinds of computer knowledge, fragile command codes and lasting concepts, and direct manipulation needs mostly the second.",
+    "b": "Shneiderman's **syntactic/semantic model** began in his experiments on programmers. It splits long-term knowledge of a system into **syntax**, the exact form of commands, and **semantics**, what the operations mean and do.",
+    "c": [
+     {
+      "t": "Syntax is arbitrary and fragile",
+      "l": "Exact command forms differ from system to system, must be memorized by rote, and fade quickly unless used often.",
+      "b": "Syntax covers which separator to type (space, comma, slash), how to say \"insert after line 3\", or which key erases a character. None of it follows from logic, so it can only be memorized, and it clashes across systems.",
+      "q": "Syntactic knowledge is arbitrary, relatively volatile unless frequently rehearsed, and acquired by rote memorization.",
+      "p": 65,
+      "e": "In one text editor \"K\" keeps a file, and in another \"K\" kills it."
+     },
+     {
+      "t": "Meaning is structured and lasting",
+      "l": "Concepts like inserting, deleting or moving a sentence form a hierarchy that is shared across systems and stays in memory.",
+      "b": "Semantic knowledge runs from low-level functions (move the cursor, delete) up to high-level tasks (move a sentence to another paragraph). An expert breaks a high-level task into smaller steps, top down, until it reaches commands.\n\nThese concepts are learned through explanation, analogy and example. They hook onto familiar ideas, so they last. They are also largely independent of any one system. Shneiderman used half a dozen editors in a week and noticed that his thinking stayed the same while the syntax kept changing."
+     },
+     {
+      "t": "Novices cling to syntax, experts think in tasks",
+      "l": "Beginners use command names as cues to recall what they do, while experienced users think in terms of the problem itself.",
+      "b": "A novice may understand every command and still not see how to move a sentence. With experience, users think more and more in high-level, system-independent terms.\n\nThe model has a practical lesson for manuals. Organize them by the tasks users actually do, then show the commands, then the exact syntax. Alphabetical command-by-command manuals are hard for beginners, because nothing in them connects to familiar concepts."
+     },
+     {
+      "t": "Acting in the problem domain cuts out translation",
+      "l": "Direct manipulation lets you act on the task itself, so you skip turning your intention into a string of coded commands.",
+      "k": "join",
+      "b": "Syntax is the fragile layer, and meaning is the durable one. Novices get stuck in the first, and experts live in the second. Direct manipulation removes most of the fragile layer.\n\nThe object is displayed, so each action happens directly in the high-level problem domain and shows a visible result. Little breaking down into commands is needed. Shneiderman says this closeness between the problem and the action reduces the user's problem-solving load and stress."
+     }
+    ]
+   },
+   {
+    "t": "Pictures and actions fit how minds grow",
+    "l": "Psychology shows that the right visual or physical representation makes problems easier to solve, learn and remember.",
+    "c": [
+     {
+      "t": "Good representations unlock problems",
+      "l": "Drawing a picture or handling objects often turns a hard problem into an easy one.",
+      "b": "Polya advised drawing a picture to solve math problems. Montessori taught arithmetic with beads and sticks, and Bruner extended physical models to harder topics like factoring polynomials.\n\nIn an experiment by Carroll, Thomas and Malhotra, people given a spatial version of a problem solved it faster and more often than people given the same problem laid out in time order.",
+      "e": "Algebra students sketching a word problem before writing any equations."
+     },
+     {
+      "t": "Understanding structure beats memorizing formulas",
+      "l": "People who saw why a formula works kept it and applied it better than people who only memorized it.",
+      "b": "Wertheimer taught some people the parallelogram area formula, area equals height times base, by rote. They calculated quickly at first. Others learned to cut a triangle off one end and move it to the other end, making a rectangle. They remembered it longer and used it better in new situations.\n\nIn geometry, too, a diagram suggests proof strategies that are hard to pull out of axioms alone."
+     },
+     {
+      "t": "Microworlds make math visible",
+      "l": "Papert's Logo lets children drive an on-screen turtle that draws, so geometry becomes something they can see and fix.",
+      "b": "Logo was shaped by Jean Piaget's theory of child development. Children get rapid feedback, see what happened, spot and repair errors quickly, and feel creative satisfaction. These are the same benefits direct manipulation promises adults."
+     },
+     {
+      "t": "Concrete before abstract",
+      "l": "Children handle physical actions on objects years before they can handle symbols, and vision and action evolved before language.",
+      "b": "Piaget described four stages: sensorimotor (birth to about 2), preoperational (2 to 7), concrete operational (7 to 11), and formal operations (from about 11), when children start manipulating symbols. Math and programming demand that late, abstract stage, which is why they are hard.\n\nShneiderman adds that action and visual skills appeared well before language in human evolution. Psychologists have long known that spatial relations are grasped faster from pictures than from words."
+     },
+     {
+      "t": "Lowering the level of abstraction",
+      "l": "Direct manipulation moves computer work back to the concrete stage, which makes tasks easier for children and adults alike.",
+      "k": "join",
+      "b": "Pictures unlock problems, structure beats rote, and microworlds give instant visible feedback. Concrete thinking comes first in growth and in evolution.\n\nTogether these say the same thing: command languages ask for formal symbol juggling, while direct manipulation lets people work in the earlier, sturdier modes of seeing and doing."
+     }
+    ]
+   },
+   {
+    "t": "Graphics are not automatically better",
+    "l": "Pictures and icons can fail, confuse or waste space, so a visual interface is only as good as its representation.",
+    "c": [
+     {
+      "t": "Content matters more than pictures",
+      "l": "In studies, detailed flowcharts did not help programmers, but the right information in graphic form did.",
+      "b": "Shneiderman's own experiments found that people given detailed flowcharts did no better at understanding, debugging or changing programs than people given only the code. Diagrams of data structures, though, consistently beat diagrams of control flow.\n\nGraphics help most when objects have many relationships and the picture is more compact than the details. The wrong information, or clutter, makes things worse."
+     },
+     {
+      "t": "Icons must be learned too",
+      "l": "An icon that seems obvious to its designer can take as long to learn as a word.",
+      "e": "Airport signs and international computer terminals that use icons instead of words, whose meaning is not always clear."
+     },
+     {
+      "t": "Pictures can mislead",
+      "l": "Users may quickly grasp what a picture stands for, then wrongly guess what they are allowed to do with it.",
+      "b": "An analogy gets users in fast, but it also sets expectations. If the screen looks like a familiar thing, users assume it behaves like one. Designers must choose both the picture and the operations carefully, and test them."
+     },
+     {
+      "t": "Icons eat screen space",
+      "l": "A list of 50 names can serve an experienced user better than 10 icons with cut-off labels.",
+      "b": "Shneiderman suggests judging icons on two counts: first, how well they show static information about objects and their relationships, and second, how well they support selecting, moving and deleting."
+     },
+     {
+      "t": "Pick simple, inviting metaphors",
+      "l": "Use one simple metaphor with few concepts and a pleasant tone, and do not mix metaphors from two sources.",
+      "b": "Mixing metaphors from two sources adds complexity, and complexity breeds confusion. The feeling a metaphor carries matters too: it should invite users in, not put them off.",
+      "e": "Shneiderman cites sewage disposal as an unpleasant, inappropriate metaphor for an electronic message system."
+     },
+     {
+      "t": "Test the representation with real users",
+      "l": "Since users may not share the designer's picture of the system, every representation needs ample testing to refine it.",
+      "k": "join",
+      "b": "Each problem points the same way. Content, learnability, accuracy, space and tone are all things a designer can get wrong without noticing, because the designer already knows what the picture means. Only testing with users reveals the gaps.",
+      "q": "Choosing the right representations and operations is not easy. Simple metaphors, analogies, or models with a minimal set of concepts seem most appropriate.",
+      "p": 64
+     }
+    ]
+   },
+   {
+    "t": "Most tasks can be given a visible world",
+    "l": "Shneiderman sketches how address books, file systems, bookings and lessons could all become things you see and handle.",
+    "c": [
+     {
+      "t": "Familiar objects on screen",
+      "l": "An address list can look like a spinning Rolodex, and a library catalog like a wall of drawers you open with a hand-shaped cursor.",
+      "b": "His group built an electronic Rolodex on an Apple II as a student project. Pushing the joystick forward spins the cards, pushing further spins them faster, and pulling back reverses. You edit a card by typing over it and delete it by blanking it out. You search by typing a zip code in its field plus a question mark.\n\nA checkbook register and a card catalog could work the same way, with found cards copied into a notebook on screen."
+     },
+     {
+      "t": "Even abstract systems can be pictured",
+      "l": "Things with no physical form, like computer files, can be shown as objects you drag to a picture of a printer or tape drive.",
+      "b": "Shneiderman imagines replacing a job control language, a cryptic way of telling a computer what to run, with a constantly visible file directory. You create a file by typing its name in a free slot, delete it by blanking it, and copy it by dragging it onto a device. Nested folders open with a ZOOM button, and UNZOOM backs out of a wrong path."
+     },
+     {
+      "t": "Maps, calendars, shelves and curves",
+      "l": "Book flights on a map and seat plan, count stock on pictured shelves, and learn algebra by bending curves.",
+      "b": "Airline booking could use a map for cities, a calendar for the date, a clock for the time, and the plane's seating plan with taken seats crossed out. Students could bend a curve and watch how the equation's coefficients, its crossing points and its derivative respond.",
+      "q": "Why not take inventory by showing the aisles of the warehouse with the appropriate number of boxes on each shelf?",
+      "p": 67
+     },
+     {
+      "t": "The craft is finding the right model of reality",
+      "l": "The trick in building such a system is inventing a fitting picture of the task, and the designer's imagination sets the limits.",
+      "k": "join",
+      "b": "Familiar objects, pictured abstractions and everyday tools like maps all show how far the idea can reach. Shneiderman admits it was hard at first to think of information problems visually. With practice it became natural, until complex notation for a visual process seemed odd.\n\nHe concedes the approach may not suit some complex applications. Since many designs are possible, careful design and experimental testing must separate the clear ones from the quirky ones."
+     }
+    ]
+   },
+   {
+    "t": "Anxiety recedes, satisfaction flows in",
+    "l": "When actions are simple, undoable and easy to remember, people stop fearing the computer and start enjoying it.",
+    "k": "join",
+    "b": "This is what all the parts add up to. The examples show the delight, and the four principles name its source. The syntax and meaning model and the psychology of learning explain why it works. The limits and sketches show how to extend it with care.\n\nThe common result is emotional as much as practical. Direct manipulation is comprehensible, natural, rapid and even enjoyable, and that changes how people feel about computers.",
+    "q": "…retention easy, then anxiety recedes and satisfaction flows in.",
+    "p": 68,
+    "c": [
+     {
+      "t": "The tool disappears",
+      "l": "When the screen shows the real state of things, users think about their task, not about the computer.",
+      "b": "Others had circled the same idea. Don Hatfield of IBM used the phrase \"What you see is what you get.\" Harold Thimbleby pushed it to \"What you see is what you have got\": the display should show the current state, any errors, and the sensible next actions.\n\nTed Nelson spoke of **virtuality**, a representation of reality you can handle. Chris Rutkowski called it **transparency**, where the tool seems to vanish. Alan MacDonald hoped **visual programming** would let end users build their own applications."
+     },
+     {
+      "t": "Safe to try, safe to fail",
+      "l": "Because the system is understandable and mistakes are easy to undo, users explore instead of worrying.",
+      "b": "Shneiderman stresses that easy reversal lowers fear of making mistakes or destroying a file. A wrong move means backing up, not reading an error message. That safety is what turns nervous beginners into eager explorers who ask for more power."
+     },
+     {
+      "t": "Confidence from control and prediction",
+      "l": "Users gain mastery because they start each action, feel in control, and can predict how the system will respond.",
+      "b": "This is the feeling the enthusiasts described at the start: confidence that they will keep their mastery over time. It comes from a system that waits for the user, behaves predictably, and shows every result at once."
+     },
+     {
+      "t": "A step beyond programming languages",
+      "l": "Tasks that once needed tedious command or programming languages can become lively systems that are quicker to learn, faster to use and more satisfying.",
+      "k": "join",
+      "b": "An invisible tool, safety and a sense of control are the three things command languages failed to give ordinary users. Direct manipulation supplies all three. That is why Shneiderman sees it as the next stage after programming languages, not just a nicer skin on them.\n\nHe asks for careful experiments to measure what each feature contributes and where it fails. He also notes that the model of the mind behind it needs refining. But he urges designers not to wait for the research, and to start exploring the approach now."
+     }
+    ]
+   }
+  ]
+ }
+}

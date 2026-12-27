@@ -1,0 +1,450 @@
+{
+ "slug": "principles-of-orchestration",
+ "title": "Principles of Orchestration",
+ "author": "Nikolay Rimsky-Korsakov",
+ "year": "1913",
+ "kind": "book",
+ "themes": [
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Project Gutenberg text of Edward Agate's 1922 English translation, edited by Maximilian Steinberg (Dover reprint). The text has no page markers, so citations give the preface, chapter and section."
+ },
+ "tree": {
+  "t": "Orchestration is composing, not decorating",
+  "l": "Rimsky-Korsakov argues that how music is spread across instruments is part of the music itself, and that the teachable part of it rests on clean part-writing, balanced tone and knowing what each instrument is good at.",
+  "b": "This is a working composer's handbook, not a catalogue of instruments. It goes element by element: the instruments, then melody, then harmony, then the whole orchestra, then voices.\n\nTwo ideas run through all of it. First, colour is not paint added to a finished drawing. It is born with the piece. Second, the part that can be taught is mostly about **handling the parts** (the separate lines of music) so that every chord is balanced and every line can be heard.",
+  "q": "To orchestrate is to create, and this is something which cannot be taught.",
+  "p": "Preface (1891)",
+  "c": [
+   {
+    "t": "A treatise finished by death",
+    "k": "context",
+    "l": "Rimsky-Korsakov worked on this book on and off for 35 years and died the night he finished its first chapter.",
+    "b": "In 1873 and 1874 he drafted a huge technical manual covering acoustics and every maker's system of keys and valves. He dropped it: there were too many systems, and a student only wants to know which instrument to use and what it can do.\n\nHe came back to the book in 1891 and again in 1905, now planning it around tone colours and how they combine. He finished Chapter I on 20 June 1908 and died that night. His pupil Maximilian Steinberg completed the book from the 1905 outline. Rimsky-Korsakov had decided to draw every example from his own works, partly because they covered every way of scoring and came from one general principle.",
+    "q": "I soon realised that I had gone too far.",
+    "p": "Editor's Preface (quoting the Memoirs)"
+   },
+   {
+    "t": "Colour belongs to the music itself",
+    "l": "The way a piece sounds in the orchestra is part of its idea, so scoring cannot be bolted on afterwards from a rulebook.",
+    "c": [
+     {
+      "t": "Scoring is born with the work",
+      "l": "A real composer imagines the music already in orchestral colours, so praising a piece as 'well orchestrated' misses the point.",
+      "b": "He calls it a mistake to praise someone for scoring well, as if scoring were a separate skill. Orchestration is part of the soul of the work. Saying a piece is well orchestrated is like saying a painting is well drawn in colours.",
+      "q": "Could the essence of Wagner's music be divorced from its orchestration?",
+      "p": "Preface (1891)",
+      "e": "You can't picture a Wagner overture played by a brass band without losing what makes it that piece."
+     },
+     {
+      "t": "A gift for colour is not knowledge",
+      "l": "Some great composers knew the orchestra perfectly yet never wrote brilliant colour, because their minds did not ask for it.",
+      "b": "Brahms is his example. Brahms was not ignorant of orchestration, yet his works show no brilliant tone or picturesque fancy. That is a matter of temperament, not skill.",
+      "q": "The truth is that his thoughts did not turn towards colour; his mind did not exact it.",
+      "p": "Preface (1891)"
+     },
+     {
+      "t": "Rules teach the trade, not the poetry",
+      "l": "A textbook can show how to build a well-sounding chord or lift a melody clear, but not how to orchestrate poetically.",
+      "b": "He compares it to a harmony or counterpoint handbook. It hands you material and sound methods, but it never gives you the talent to compose. In the same way, this book promises balanced chords, clear melodies and correct movement of parts. It does not promise art.\n\nThe composer who does have the secret of colour should not cheapen it into a set of formulas learned by heart."
+     },
+     {
+      "t": "Scoring others' music is still creative",
+      "l": "Finishing another composer's sketches is real creative work, but arranging music never meant for orchestra is the lowest kind.",
+      "b": "If you orchestrate from a composer's rough directions, you should enter his spirit and develop his intentions. That is creative, even though your own personality comes second.\n\nTurning a piano piece into an orchestral one is different. The music was never imagined in those colours.",
+      "q": "this is the lowest form of instrumentation, akin to colour photography",
+      "p": "Preface (1891)"
+     },
+     {
+      "t": "Learn with score in hand",
+      "l": "Without a teacher, the way in is to read full scores while listening to an orchestra, moving from simple scoring to complex.",
+      "c": [
+       {
+        "t": "Students fall in love in stages",
+        "l": "Beginners worship percussion, then the harp, then woodwind and stopped horns, before finally seeing that the strings matter most.",
+        "b": "He lists four phases. First comes faith in percussion. Then a passion for the harp in every chord. Then woodwind and horns, often muted or plucked. Last comes the mature view. A student working alone should try to skip the first three.",
+        "q": "the more advanced period, when he has come to recognise that the string group is the richest and most expressive of all.",
+        "p": "Preface (1891)"
+       },
+       {
+        "t": "Modern scores teach better than classics",
+        "l": "Recent composers like Wagner, Berlioz, Glinka and Liszt give clearer models than Gluck, Mozart or Haydn, whose idiom now sounds foreign.",
+        "b": "Classical music, he says, has negative value for learning to score. Beethoven stands apart. He is full of bold leaps of orchestral imagination, but his trumpets stick out, his horn parts are awkward, and a student copying him will trip over contradictions.",
+        "q": "his technique, viewed in detail, remains much inferior to his titanic conception.",
+        "p": "Preface (1891)"
+       },
+       {
+        "t": "His own works, flaws included",
+        "l": "He uses his own scores so he can say honestly what worked and what did not, since only the author knows his real intentions.",
+        "b": "Commentators, he complains, read too much philosophy into simple facts. They also defend careless passages just because a famous name wrote them. He planned to point out his own faulty passages. Steinberg records two: a brass theme too weak in *Tsar Saltan*, and a counter-melody buried in *The Golden Cockerel*.",
+        "q": "endeavouring to show, in all sincerity, what is successful and what is not.",
+        "p": "Preface to the last edition"
+       },
+       {
+        "t": "Principles, then the ear",
+        "l": "The book gives the general rules, and real mastery comes from checking them against full scores and live sound.",
+        "k": "join",
+        "b": "The phases warn you what to outgrow. Modern scores show you good models. His own candid examples show you why something works or fails. Again and again the book ends a section by sending the reader back to full scores and the orchestra itself."
+       }
+      ]
+     },
+     {
+      "t": "Colour comes from the composer's mind",
+      "l": "Because colour is imagined along with the music, a book can only supply the craft that lets that imagination sound right.",
+      "k": "join",
+      "b": "Scoring belongs to the work. The gift for colour is a matter of temperament. Rules give the trade but not the poetry. Even arranging is judged by how faithfully it serves a musical mind. Learning by ear trains that mind. Everything else in the book is the craft such a mind needs."
+     }
+    ]
+   },
+   {
+    "t": "Every group has its own character and job",
+    "l": "Strings, woodwind, brass and the plucked or struck instruments each do different work, and good scoring starts from knowing what each does best.",
+    "c": [
+     {
+      "t": "Strings are the richest, most expressive group",
+      "l": "Bowed strings can sing, shade every nuance and play chords, so they are the backbone of the orchestra.",
+      "c": [
+       {
+        "t": "Endless ways to bow",
+        "l": "Strings have more ways of making sound than any other group, from smooth legato to bouncing and hammered strokes, at every loudness.",
+        "b": "Bowing styles include legato (smooth), staccato (detached), spiccato (bouncing), martellato (hammered), and down-bow and up-bow, at any dynamic. Because strings can also play double notes and chords, and can split into several parts (*divisi*), they are harmonic as well as melodic instruments."
+       },
+       {
+        "t": "Each string has a voice",
+        "l": "The violin's top string is brilliant, the viola's is nasal and biting, the cello's top string has a warm 'chest voice'.",
+        "b": "Nobility, warmth and evenness of tone are common to all strings. Each string still has its own character. The lowest covered strings are rather harsh. Notes far above the soprano voice on the violin, or below the bass voice on the double bass, lose warmth and expression. Open strings are louder but less expressive than stopped ones.",
+        "e": "A love theme placed on the cello's A string sounds like a tenor singing at full heart."
+       },
+       {
+        "t": "Harmonics, mutes and bow position change colour",
+        "l": "Harmonics sound cold and glassy, mutes dull the tone, and bowing near the bridge or over the fingerboard makes it metallic or veiled.",
+        "b": "Harmonics are ornaments. They are weak, so nothing should cover them, and their flute-like sound links strings to woodwind. Muted strings turn dull when soft and hissing when loud. *Sul ponticello* (near the bridge) sounds metallic. *Sul tasto* (over the fingerboard) sounds veiled. *Col legno* (with the wood of the bow) clicks like a xylophone."
+       },
+       {
+        "t": "A whole orchestra within the orchestra",
+        "l": "Since strings can carry melody and harmony at once in endless shades, a medium-sized string section is the base to write for.",
+        "k": "join",
+        "b": "The many bowings, the distinct voice of each string and the special colours together make strings unusually rich in resource. He advises writing for a medium body, about 12 first violins down to 4 to 6 basses. A larger orchestra then only improves the piece, and a smaller one does less harm. Any extra weight should sit with the first violins, who carry the tune."
+       }
+      ]
+     },
+     {
+      "t": "Woodwind offers vivid contrasts of colour",
+      "l": "Flutes, oboes, clarinets and bassoons differ sharply in tone and register, unlike the subtle shades within the strings.",
+      "c": [
+       {
+        "t": "Each instrument has a most expressive range",
+        "l": "Every wind instrument has a stretch of notes where it can best swell, fade and shape a phrase. Outside it, it gives colour rather than feeling.",
+        "b": "His term is the 'scope of greatest expression'. The piccolo and double bassoon, at the two edges of the orchestra, have no such range. They are colourful but not expressive. The idea helps you choose which instrument should carry an emotional line.",
+        "q": "I am probably the originator of the term \"scope of greatest expression\".",
+        "p": "Ch. I, Wood-wind"
+       },
+       {
+        "t": "Two families: nasal-dark and bright",
+        "l": "Oboes and bassoons are nasal and dark, while flutes and clarinets are bright with a 'chest voice' quality.",
+        "b": "Each has four registers: low, middle, high and very high. Neighbouring registers blend smoothly, but a leap between them changes power and quality a lot. Flutes and clarinets are the most agile. The clarinet can fade to a breath. The double-reed oboe and bassoon suit crisper staccato and gentler singing lines."
+       },
+       {
+        "t": "Each timbre suggests a mood",
+        "l": "The flute is cool and graceful, the oboe naive or plaintive, the clarinet pliable, and the bassoon mocking in major and sickly in minor.",
+        "b": "He insists these labels describe artistic fitness, not flaws. He also admits that a single timbre cannot create a mood on its own. Melody, harmony, rhythm and dynamics matter more. When a melody's character matches its instrument, success is almost certain. A deliberate mismatch can serve grotesque or eccentric effects.",
+        "e": "A sad phrase high in the soprano range would never go to bassoons, which would sound strained there."
+       },
+       {
+        "t": "Special instruments stretch the range",
+        "l": "Piccolo and small clarinet extend upward, double bassoon downward, and English horn and bass clarinet add their own colours.",
+        "b": "The English horn is dreamy and sweet. The bass clarinet is darker and cannot sound joyful. The bass flute is cold and crystalline. Wind players must also breathe, so their parts need small rests that string parts do not."
+       },
+       {
+        "t": "Less supple than strings, more colourful",
+        "l": "Woodwind cannot match the strings for stamina or nuance, but each instrument brings a sharply defined colour.",
+        "k": "join",
+        "b": "The expressive ranges, the two families, the moods and the extension instruments all point to one use. Woodwind is a palette of distinct characters, best used where a particular colour is wanted, rather than as a tireless foundation."
+       }
+      ]
+     },
+     {
+      "t": "Brass brings power, not passion",
+      "l": "Trumpets, horns, trombones and tuba add weight and brilliance but are less agile and less tender than woodwind.",
+      "c": [
+       {
+        "t": "A horn is half a trumpet",
+        "l": "When loud, one trumpet equals one trombone, one tuba or two horns, so horns need double numbers or louder markings to balance.",
+        "b": "When soft, all brass are about equal. When loud, horns are half as strong, so mark horns one dynamic level above the rest. Brass swells beautifully from very soft to very loud and back. Soft brass sounds sweet; very loud brass sounds hard and 'crackling'.",
+        "e": "If trumpets and trombones are marked pp, write the horns p."
+       },
+       {
+        "t": "Fanfares and plain tunes suit brass",
+        "l": "Brass grew out of the natural notes of trumpet calls, so fanfares and simple diatonic melodies fit it best.",
+        "b": "Valves now let brass play in any key, but rousing major tunes and gloomy minor ones still suit them best. Chromatic, winding melodies suit them less. The horn is the exception: soft and poetic, it can take a wider range of melody.",
+        "q": "As a general rule, brass instruments lack the capacity to express passion or geniality.",
+        "p": "Ch. II, Melody in the brass"
+       },
+       {
+        "t": "Stopped and muted brass sound distant",
+        "l": "Putting a hand or mute in the bell deadens the tone toward an oboe-like sound and makes the brass seem far away.",
+        "b": "Only trumpets, cornets and horns can be stopped by hand. Loud stopped notes turn wild and crackling, soft ones tender and dull. This is why a muted brass phrase makes a good echo."
+       },
+       {
+        "t": "Energy, simplicity and eloquence",
+        "l": "Brass works best for strong, plain, noble statements and for crowning climaxes, not for intimate feeling.",
+        "k": "join",
+        "b": "Its loudness ratios tell you how to balance it. Its fanfare origins tell you what tunes it suits. Muting adds a far-off colour. Together they make brass the orchestra's source of force and ceremony."
+       }
+      ]
+     },
+     {
+      "t": "Plucked and struck sounds are for colour",
+      "l": "Pizzicato, harp, drums, bells and other short-lived sounds decorate and give rhythm rather than carrying the argument.",
+      "c": [
+       {
+        "t": "The harp plays broken chords",
+        "l": "The harp mostly accompanies with arpeggiated chords and is mainly diatonic, because its sharps and flats depend on pedals.",
+        "b": "Fast figures stay clear only in the upper strings, since low strings ring on and blur. Glissandi sound clean only high and soft. Quick changes of key are hard, though two harps can take turns. It is never powerful: three or four in unison are needed against a loud orchestra."
+       },
+       {
+        "t": "Pizzicato, celesta and bells add sparkle",
+        "l": "Plucked strings, celesta, glockenspiel and xylophone give bright touches but little expression.",
+        "b": "Pizzicato has a small expressive range and cannot go as fast as bowing. The celesta, first used by Tchaikovsky, is replacing the piano in the orchestra. Glockenspiel and xylophone cut through everything. Kettle-drums are the one percussion instrument tuned to notes that is essential everywhere, and they can play anything from thunder to a whisper."
+       },
+       {
+        "t": "Untuned percussion is pure rhythm",
+        "l": "Triangle, tambourine, cymbals, bass drum and gong add no melody or harmony, only rhythm and ornament.",
+        "b": "He sorts them into high (triangle, castanets, little bells), middle (tambourine, rod, side drum, cymbals) and deep (bass drum, gong). Match their height to the harmony they join. Their strokes should fall on strong beats or accents.",
+        "q": "They have no intrinsic musical meaning, and are just mentioned by the way.",
+        "p": "Ch. I, Percussion instruments producing indefinite sounds"
+       },
+       {
+        "t": "Ornament, not argument",
+        "l": "Instruments that cannot sustain a note serve colour and rhythm, so they should be used sparingly against the sustaining groups.",
+        "k": "join",
+        "b": "The harp's broken chords, the sparkle of bells and the beat of drums all decorate a texture carried by strings, woodwind and brass. Plucked strings blend very well with percussion. Both blend better with wind than with bowed strings."
+       }
+      ]
+     },
+     {
+      "t": "Strings first, percussion last",
+      "l": "Ranked by expression and by how long you can listen without tiring, the groups run strings, woodwind, brass, plucked, then percussion.",
+      "k": "join",
+      "b": "The three sustaining groups carry melody, harmony and rhythm. The rest add colour. Woodwind is the go-between: it thickens strings and softens brass. Strings and brass stay apart. Certain instruments bridge the groups. Bassoon and horn link woodwind to brass. String harmonics link to the flute. The viola resembles the bassoon and the low clarinet.",
+      "q": "We can listen to strings for an almost indefinite period of time without getting tired",
+      "p": "Ch. I, Comparison of resonance"
+     }
+    ]
+   },
+   {
+    "t": "A melody must stand out from its setting",
+    "l": "Whatever the tune, it must be heard clearly above its accompaniment, and the best ways are choice of register and colour, not just loudness.",
+    "q": "melody should always stand out in relief from the accompaniment.",
+    "p": "Ch. II, Melody",
+    "c": [
+     {
+      "t": "Natural means beat loud markings",
+      "l": "You can push a melody forward with dynamics, but better to do it with contrasting timbre, doubling, or by placing it above other parts.",
+      "b": "A tune at the top of the orchestra stands out by position alone, and one at the bottom does somewhat. In the middle it needs help: a different colour, extra instruments on the line, or crossing parts, such as cellos placed above the violas and violins."
+     },
+     {
+      "t": "Double the extremes at the octave",
+      "l": "Very high melodies should be doubled an octave below, and very low ones an octave above, to give them body.",
+      "b": "Violins high on the E string thin out and sound isolated from the ensemble unless doubled. Octave doubling gives expression, fullness and firmness. The same holds in the wind: the piccolo is doubled by the flute, oboe or clarinet below, and the double bassoon by the bassoon above.",
+      "e": "For a very high violin tune, he suggests one or two desks on the top octave and the rest an octave lower, which softens the shrillness."
+     },
+     {
+      "t": "Keep the natural order of register",
+      "l": "Woodwind sounds most natural stacked flute, oboe, clarinet, bassoon from top to bottom. Reversing it sounds forced.",
+      "b": "Put a bassoon above a clarinet, or a flute below the others, and each instrument ends up in the wrong part of its range. The relationship between their tones then breaks. The same order guides thirds, sixths and octaves. He allows exceptions for special effects but warns students against them.",
+      "e": "In the Spanish Capriccio he gives the upper line of sixths to cellos over violins, an original colour precisely because it breaks the rule."
+     },
+     {
+      "t": "Mixing timbres buys power, costs character",
+      "l": "Doubling a melody on different instruments makes it fuller and sweeter but blurs each instrument's individual voice.",
+      "b": "Phrases that need varied, personal expression belong to single instruments. A soloist is freer than a doubled pair. Mixtures suit loud and broad passages. He also dislikes doubling the whole woodwind just to match swollen string sections in ever bigger halls.",
+      "q": "Individual timbres lose their characteristics when associated with others.",
+      "p": "Ch. II, Combination in unison"
+     },
+     {
+      "t": "Some groups blend, others stay apart",
+      "l": "Strings and woodwind always combine well, but strings and brass played together are each heard separately.",
+      "b": "Wind on a string line adds body, and the strings soften the wind. Pair instruments of matching registers: violins with flute or oboe, violas with English horn or clarinet, cellos with bassoon. Of string and brass pairings, horn with cellos blends best. All three groups together give a full, even tone.",
+      "q": "The strings do not blend so well with the brass, and when the two groups are placed side by side, each is heard too distinctly.",
+      "p": "Ch. I, Comparison of resonance"
+     },
+     {
+      "t": "Clear melody comes from choosing, not piling on",
+      "l": "A tune stands out when its register, colour and doublings are chosen to suit it, not when more instruments are added.",
+      "k": "join",
+      "b": "Natural means give relief. Octave doubling rescues the extremes. Natural register order keeps the colours related. Restraint in mixing keeps character. Knowing which groups blend tells you which doublings work. Each of these is a decision about fit rather than force."
+     }
+    ]
+   },
+   {
+    "t": "Balance comes from part-writing, not instruments",
+    "l": "A chord sounds good in the orchestra when its parts are well spaced and well led, and swapping instruments cannot fix bad voice-leading.",
+    "c": [
+     {
+      "t": "Bad parts sound bad on anything",
+      "l": "If the lines move badly, no choice of instruments will save the sound, and if they move well, almost any group will sound fine.",
+      "b": "He attacks the idea that orchestration is just picking instruments. A badly sounding passage is often purely a part-writing fault. The composer should settle exactly how many harmonic parts there are before scoring. Changes from four parts to three, or to unison, should coincide with a new idea.",
+      "q": "No perfection in resonance can accrue from faulty progression of parts.",
+      "p": "Ch. III, General observations"
+     },
+     {
+      "t": "Most harmony is four parts, doubled",
+      "l": "Chords that seem to have six or eight parts are usually four real parts with some lines doubled an octave up.",
+      "b": "The upper three parts may be doubled in the octave above. The bass is doubled only below. In widely spaced chords only the top two parts may be doubled. Some harmony rules still apply: no consecutive octaves between upper parts, and never double the bass note of an inverted dominant chord in an upper voice."
+     },
+     {
+      "t": "Space chords like the harmonic series",
+      "l": "Put wide intervals at the bottom and close ones at the top, as nature's overtones do, and never leave a hole in the middle.",
+      "b": "Octaves and sixths go low, fifths and fourths in the middle, thirds and seconds on top. The bass should rarely be more than an octave below the next part. When outer parts spread apart, new parts should fill the middle. When they come together, those parts drop out one by one.",
+      "q": "Nothing is worse than writing chords, the upper and lower parts of which are separated by wide, empty intervals",
+      "p": "Ch. III, Distribution of notes in chords"
+     },
+     {
+      "t": "Overlay, cross or enclose",
+      "l": "Woodwind pairs can be stacked in order, interlocked, or have one pair placed inside another, each with its own uses.",
+      "b": "Stacking (overlaying) follows the normal register order and is the safest. Crossing and enclosure disturb it. They work when the colours suit the registers, such as bassoons inside horns, but not horns inside bassoons. Give stationary parts one colour and moving parts another. Give consonant intervals to like instruments and dissonant ones to unlike instruments, especially with the piercing oboe."
+     },
+     {
+      "t": "Weigh each part's loudness",
+      "l": "Each note of a chord must carry equal weight, so weaker instruments are doubled or marked louder, and doubling stays consistent.",
+      "b": "Horns are doubled against trumpets and trombones. Within a passage, keep the same parts doubled or undoubled throughout, unless one is meant to stand out. Sustained chords need careful balance; short, detached ones forgive more. In a full wind chord the octaves support each other, and judicious dynamics fix what spacing cannot."
+     },
+     {
+      "t": "Even resonance across every chord",
+      "l": "Good harmony sounds full and even because sound part-writing, natural spacing and weighted dynamics all work together.",
+      "k": "join",
+      "b": "Correct lines come first. Four real parts with sensible doubling give the skeleton. Natural spacing gives the shape. Overlaying, crossing and enclosure give the colours. Dynamic weighting evens out the result. He notes that a well-distributed passage will sound equally well on strings, woodwind or brass."
+     }
+    ]
+   },
+   {
+    "t": "The orchestra is shaped across time",
+    "l": "Beyond single chords and tunes, scoring a whole piece means varying colour, building and releasing tension, and saving forces for when they count.",
+    "c": [
+     {
+      "t": "One idea, many scorings",
+      "l": "A simple idea can be scored many ways and often changes colour each time it returns, while complex ideas allow only a few.",
+      "b": "His example is a fanfare over string tremolo. The tremolo goes to strings and the fanfare to trumpet, never the reverse. Then come questions of range, how many trumpets, and whether woodwind should hold the harmony. The best way to vary a returning idea is to adapt the music itself: move it to other octaves, change key, extend its range, alter details, or change its dynamics.",
+      "e": "A fanfare too low for trumpets goes to horns; too high, to oboes and clarinets together, which sound closest to a trumpet."
+     },
+     {
+      "t": "Build crescendos by adding groups",
+      "l": "Long crescendos add strings, then woodwind, then brass, and diminuendos remove them in reverse order.",
+      "b": "Short swells come from players' own dynamics. Long ones combine dynamics with adding instruments. A new group entering softly and growing faster makes the change of colour feel tense. Spreading the outer parts apart while filling the middle gives a crescendo of space as well as of volume. In his opera *Mlada* such a widening scoring accompanies a ghost's appearance."
+     },
+     {
+      "t": "Timbre can soften clashing notes",
+      "l": "Passing notes that would grate against the harmony sound acceptable when melody and accompaniment have very different colours.",
+      "b": "The biggest contrast is voice against orchestra, then between the main groups. Woodwind against brass is a smaller contrast, so there the harmony should sit an octave away and be quieter. He warns that some post-Wagnerian composers lean on this too far and produce painful discords.",
+      "q": "The greater the dissimilarity in timbre between the harmonic basis on the one hand and the melodic design on the other, the less discordant the notes extraneous to the harmony will sound.",
+      "p": "Ch. IV, Tone quality as a harmonic force"
+     },
+     {
+      "t": "Spend colour sparingly",
+      "l": "The ear tires of full orchestra, so heavy brass and percussion should rest long and return at moments that matter.",
+      "b": "Trombones and tuba may be silent for long stretches. Percussion is used rarely and seldom all at once. A group that has been silent gains fresh interest when it returns. It should re-enter very soft or very loud: re-entering at moderate volume sounds dull. For the same reason, don't begin or end a piece mezzo-forte.",
+      "q": "Neither musical feeling nor the ear itself can stand, for long, the full resources of the orchestra combined together.",
+      "p": "Ch. IV, Economy in orchestral colour"
+     },
+     {
+      "t": "Colour must serve the form",
+      "l": "Every scoring choice depends on whether a passage continues, contrasts with, or crowns what comes before and after.",
+      "k": "join",
+      "b": "Varying a returning idea, shaping a crescendo, using contrast to soften clashes and rationing the heavy instruments all depend on knowing where a passage stands in the whole. A composer must know what he intends. Bold effects need a reason, not just a wish.",
+      "q": "the will to achieve is not sufficient; there are certain things which should not be achieved",
+      "p": "Ch. IV, Different ways of orchestrating the same music"
+     }
+    ]
+   },
+   {
+    "t": "With singers, the voice must be heard",
+    "l": "In opera the orchestra must leave room for the singer and the words, supporting the voice without burying it.",
+    "c": [
+     {
+      "t": "Keep accompaniment transparent",
+      "l": "Strings disturb the voice least, then woodwind, then brass, and long held notes cover a singer more than short ones.",
+      "b": "Plucked strings with harp make an ideal setting. Strings doubled by wind, horns doubled by wind, drum rolls, and long double-bass notes all threaten the voice. Save big orchestral outbursts for the singer's pauses. But don't water down the orchestra against the music's feeling just to let the voice through.",
+      "q": "unequal struggles between voice and orchestra are most inartistic",
+      "p": "Ch. V, General remarks"
+     },
+     {
+      "t": "Double the voice only now and then",
+      "l": "Instruments may double a singer's line for a phrase, but constant doubling takes away the singer's freedom and blurs the voice.",
+      "b": "Women's voices are best doubled by violins, violas, clarinets and oboes. Men's are best doubled by violas, cellos, bassoons and horns. Trumpets and trombones overpower the voice. Doubling works only in strict time. Climaxes outside the voice's normal range should be supported by the orchestra in the voice's own register.",
+      "q": "it replaces by a mixed timbre the rare characteristic qualities of the human voice.",
+      "p": "Ch. V, Doubling voices in the orchestra"
+     },
+     {
+      "t": "Recitative needs room for the words",
+      "l": "Speech-like singing is best carried by light held chords or tremolo, with changes placed where the voice is silent.",
+      "b": "Free-rhythm recitative needs a simple accompaniment so the conductor can follow the singer. Busier accompaniment means the singer must keep strict time. Words that need emphasis become more song-like and should be reinforced."
+     },
+     {
+      "t": "A chorus can take heavier scoring",
+      "l": "Because a chorus is stronger than a soloist, it can be doubled and scored almost like instruments, heaviest for mixed chorus and lightest for women.",
+      "b": "Too delicate an accompaniment actually weakens a chorus. Repeated notes needed for the words need not be copied in the orchestra. A solo voice stands out best against a chorus of the opposite sex. Against a same-voiced chorus, the soloist should sing higher and louder, near the footlights, with the chorus soft and further back."
+     },
+     {
+      "t": "Write for breath, vowels and real singers",
+      "l": "Good vocal lines mix note lengths, leave places to breathe, suit vowels to high notes, and don't demand superhuman voices.",
+      "b": "A melody needs at least three note values. Breaths can't fall inside a word. Small words like 'who' or 'he' shouldn't be held. Women find 'a' easiest on high notes, men 'o'. Voices are far less agile than instruments: scales and thirds are easy, big quick leaps and chromatic runs are hard. He criticises Wagner's heroic roles for wearing singers out, and prefers sensible ranges and orchestration that never drowns them.",
+      "q": "is to exact something little short of the miraculous.",
+      "p": "Ch. VI, Colour and character of voices"
+     },
+     {
+      "t": "Voice first, orchestra second",
+      "l": "The voice is heard as something apart, so vocal writing must be correct on its own and the orchestra must serve it.",
+      "k": "join",
+      "b": "Transparency, sparing doubling, room for words, weight scaled to the chorus and singable lines all follow from one fact: the listener hears the voice separately from the instruments. A vocal mistake therefore cannot hide in the orchestra.",
+      "q": "a composer may never rely on the orchestra to fill up an empty space or correct a fault in the handling of voices.",
+      "p": "Ch. VI, Duet"
+     }
+    ]
+   },
+   {
+    "t": "Only what is well written can be well orchestrated",
+    "l": "In the end, good sound comes from good writing: practical parts for real players, balanced chords, and lines that move correctly.",
+    "k": "join",
+    "b": "This is what the earlier parts add up to. Colour belongs to the music. Each group has its job. Melodies need relief. Chords need balanced parts. The whole needs economy. Voices need room. All of these are ways of writing well, which he states outright when discussing voices. The editor also reports his favourite maxim: good orchestration means proper handling of parts.",
+    "q": "only that which is well written can be well orchestrated",
+    "p": "Ch. V, General remarks",
+    "c": [
+     {
+      "t": "No tone is ugly in itself",
+      "l": "Every orchestral sound has an artistic use somewhere, so the question is always where a sound fits, not whether it is good.",
+      "b": "This is his first axiom. Words like 'thick', 'shrill' or 'dry' describe fitness, not faults. Only sounds with no musical meaning count as useless.",
+      "q": "In the orchestra there is no such thing as ugly quality of tone.",
+      "p": "Preface (1891)"
+     },
+     {
+      "t": "Easy to play sounds best",
+      "l": "A piece has the best chance when the parts lie well for the players.",
+      "b": "This is his second axiom. Glazunov sorted scoring into three classes: it sounds good at sight and magnificent after a few rehearsals; it works only with great care from everyone; or it never sounds good. The aim is the first."
+     },
+     {
+      "t": "Write for the orchestra that will play",
+      "l": "Score for the actual size and instruments of the orchestra performing, not for an imaginary ideal one.",
+      "b": "This is his third axiom. Too few first violins wreck the balance with the wind. Swollen orchestras in giant halls need a different kind of music altogether. He wants limits on both.",
+      "q": "I am convinced that, artistically speaking, a limit should be set to the size of both concert room and orchestra.",
+      "p": "Ch. II, Combination in unison"
+     },
+     {
+      "t": "Correct parts carry performers through",
+      "l": "When parts move correctly and dissonances are prepared, even strange, sudden modulations become singable and playable.",
+      "b": "Singers know this well. He doubts a hard modulation in *Sadko* could be sung if written any other way.",
+      "q": "Careful endeavour on the part of a composer is better than useless struggle inflicted upon the performer.",
+      "p": "Ch. VI, Chorus"
+     },
+     {
+      "t": "Good scoring is good composition, made audible",
+      "l": "Respecting every sound, the players, the real orchestra and correct lines is what lets a composer's imagined colours actually sound.",
+      "k": "join",
+      "b": "Accepting every timbre widens the palette. Playable parts and a realistic orchestra make performance reliable. Correct part-writing makes even bold harmony work. Together they make up the craft this book can teach. The poetry is left to the composer, as the preface promised."
+     }
+    ]
+   }
+  ]
+ }
+}

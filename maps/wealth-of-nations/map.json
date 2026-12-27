@@ -1,0 +1,735 @@
+{
+ "slug": "wealth-of-nations",
+ "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+ "author": "Adam Smith",
+ "year": "1776",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #3300. It has no page numbers, so citations give book and chapter."
+ },
+ "tree": {
+  "t": "Wealth is what labour yields, and liberty grows it",
+  "l": "A country is rich not because it hoards gold but because its people make plenty of useful things, and they make the most when they are free to specialise, save and trade.",
+  "b": "Smith opens by defining a nation's wealth as its **annual produce**: everything its people make each year, or buy from abroad with what they make. How well off a nation is depends on that produce divided by the number of people who share it.\n\nThe produce grows for two reasons. One is the skill with which labour is applied, which mostly comes from dividing work into specialised tasks. The other is the share of people doing useful work, which depends on how much **capital** (saved stock) there is to employ them.\n\nThe rest of the book shows how prices, wages, profits and rents arise from this, how European policy twisted the natural order, why the 'mercantile system' of hoarding gold and protecting trades is mistaken, and what the state should do and pay for.",
+  "q": "The annual labour of every nation is the fund which originally supplies it with all the necessaries and conveniencies of life which it annually consumes",
+  "p": "Introduction",
+  "e": "A poor farmer in a busy trading country can own a wool coat that thousands of strangers helped to make. No hunting tribe could ever have made that coat for itself.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Smith wrote in the 1770s against the ruling belief that wealth means gold and that trade is a contest between nations.",
+    "k": "context",
+    "b": "The book was written while Britain argued over its American colonies. Smith mentions the 'present disturbances' and the continental congress as events still unfolding.\n\nIts two targets are the **mercantile system**, the merchants' doctrine that a nation grows rich by piling up gold and selling more than it buys, and the French **Economists** (Quesnay's followers), who held that only farming creates new value. Smith praises the French school as the best attempt so far while rejecting its central error. He draws on Hume often and treats Scotland, England, Holland, France, China and the colonies as his laboratory."
+   },
+   {
+    "t": "Splitting up work multiplies what people make",
+    "l": "When each worker does one small task instead of the whole job, the same people produce vastly more.",
+    "b": "The first and biggest cause of rising productivity is the **division of labour**. Smith shows it at work inside a factory, explains why it happens, shows what limits it, and shows how money keeps it running.",
+    "c": [
+     {
+      "t": "Ten pin-makers make 48,000 pins a day",
+      "l": "A small workshop that splits pin-making into eighteen steps turns out thousands of pins per worker, where one person alone could hardly make twenty.",
+      "b": "One man draws the wire, another straightens it, a third cuts it, and so on. Ten poor workmen with poor machinery made about twelve pounds of pins a day, over 48,000 pins, or 4,800 each. Working alone and untrained, each could make perhaps one.\n\nPins are a trifling trade, but they make the effect easy to see because the whole process fits in one room. In big industries the same splitting happens across many workshops, so people notice it less.",
+      "q": "the important business of making a pin is, in this manner, divided into about eighteen distinct operations",
+      "p": "Book I, ch. 1"
+     },
+     {
+      "t": "Three ways specialising raises output",
+      "l": "Doing one task makes workers faster, saves the time lost switching jobs, and leads them to invent machines.",
+      "b": "Smith names exactly three causes for the jump in output.",
+      "c": [
+       {
+        "t": "Repetition builds dexterity",
+        "l": "Someone who does one simple job all day becomes astonishingly quick at it.",
+        "b": "A smith who rarely makes nails turns out two or three hundred a day, and bad ones. A smith who often makes nails manages eight hundred to a thousand. Boys who had never done anything but make nails could each make over 2,300 a day.",
+        "e": "A typist who types all day reaches speeds a casual typist cannot imagine."
+       },
+       {
+        "t": "Switching tasks wastes time",
+        "l": "Moving between jobs means walking, changing tools and a slow warm-up before the mind settles to the new work.",
+        "b": "A country weaver who also farms loses time going between loom and field. Even in one room, people dawdle when they change tasks. Smith thinks constant switching breeds a habit of half-hearted, sauntering work.",
+        "q": "A man commonly saunters a little in turning his hand from one sort of employment to another.",
+        "p": "Book I, ch. 1"
+       },
+       {
+        "t": "Focused workers invent machines",
+        "l": "A person whose whole attention is on one small task is likely to find a cleverer way to do it.",
+        "b": "Many machines in subdivided trades were invented by ordinary workmen trying to ease their own job. Later, machine-makers and 'philosophers', whose trade is observing, add more inventions, and science itself splits into specialties.",
+        "q": "One of the greatest improvements that has been made upon this machine, since it was first invented, was in this manner the discovery of a boy who wanted to save his own labour.",
+        "p": "Book I, ch. 1",
+        "e": "The boy minding an early steam engine tied a string from the valve to another part of the machine so it opened by itself, and he could go and play."
+       },
+       {
+        "t": "Narrow focus turns into ingenuity",
+        "l": "Skill, saved time and invention together mean each specialised worker gets more done with less effort every year.",
+        "k": "join",
+        "b": "Dexterity makes each motion faster, saved switching time adds more working minutes, and invention multiplies what each minute achieves. The three compound, so the gain is not a few per cent but many hundredfold."
+       }
+      ]
+     },
+     {
+      "t": "Specialising grows from the urge to trade",
+      "l": "Nobody planned the division of labour; it grew slowly out of the human habit of swapping one thing for another.",
+      "b": "Smith says division of labour is not the product of anyone's wisdom. It follows from a **propensity to truck, barter, and exchange**, found in all people and in no animal. No one ever saw a dog fairly swap one bone for another.",
+      "c": [
+       {
+        "t": "Bargains appeal to self-interest",
+        "l": "We get what we need from others by offering them something they want, not by begging for their kindness.",
+        "b": "People need the help of huge numbers of others, but a whole life is too short to win the friendship of more than a few. So we make offers: give me this and you shall have that. A hunter who makes good bows trades them for meat, finds that pays better than hunting, and becomes a bow-maker.",
+        "q": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+        "p": "Book I, ch. 2"
+       },
+       {
+        "t": "Talents are mostly made, not born",
+        "l": "A philosopher and a street porter start out nearly alike; their different jobs create most of the difference between them.",
+        "b": "For their first six or eight years the two children look much the same. Then they enter different occupations, and the gap widens until the philosopher's vanity will barely admit any likeness. Without exchange, everyone would do the same work and no great difference of talent could arise.",
+        "q": "The difference of natural talents in different men, is, in reality, much less than we are aware of",
+        "p": "Book I, ch. 2"
+       },
+       {
+        "t": "Exchange pools everyone's talents",
+        "l": "Because people trade, each person's special skill becomes useful to all, which never happens among animals.",
+        "k": "join",
+        "b": "Self-interested bargaining pushes each person into one line of work, and that work builds a distinct talent. Exchange then puts all those talents into a common stock that anyone can draw on. A mastiff's strength never helps a greyhound, but a porter and a philosopher serve each other daily."
+       }
+      ]
+     },
+     {
+      "t": "The size of the market caps specialisation",
+      "l": "A person can only specialise if there are enough buyers for everything they make, so small markets keep people as jacks-of-all-trades.",
+      "b": "A porter can only make a living in a big town. In the remote Highlands every farmer must be his own butcher, baker and brewer, and a nailer making 300,000 nails a year could not sell one day's output.\n\nWater transport widens markets enormously. A ship with eight men carries as much between London and Leith as fifty wagons, a hundred men and four hundred horses. That is why industry first grew along coasts and rivers, and why the earliest rich civilisations, Egypt, Bengal and eastern China, sat on navigable rivers and canals.",
+      "q": "the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+      "p": "Book I, ch. 3"
+     },
+     {
+      "t": "Money keeps exchange flowing",
+      "l": "Money solves the problem that the person with what you want may not want what you have.",
+      "b": "The butcher has spare meat, but the brewer and baker have only beer and bread, which he does not need. So people learned to keep some commodity everyone would accept: cattle, salt, shells, dried cod, tobacco, even nails. Metals won because they last and can be divided and rejoined without loss.\n\nStamped coins saved the trouble of weighing and testing metal. But rulers have repeatedly shrunk the metal in coins to pay their debts in name only, which cheats every creditor.",
+      "q": "the avarice and injustice of princes and sovereign states, abusing the confidence of their subjects, have by degrees diminished the real quantity of metal, which had been originally contained in their coins.",
+      "p": "Book I, ch. 4"
+     },
+     {
+      "t": "Plenty spreads down to the poorest",
+      "l": "Because everyone specialises and trades, even an ordinary labourer enjoys goods that took thousands of people to make.",
+      "k": "join",
+      "b": "The pin factory shows how much specialising multiplies output. The trading instinct explains why it happens, the market sets how far it can go, and money lets it run smoothly. Together they produce a surplus in every trade, which people exchange, so plenty spreads through all ranks.\n\nThe day-labourer's coarse wool coat needed shepherds, sorters, dyers, spinners and weavers, plus sailors and miners and the makers of all their tools.",
+      "q": "that universal opulence which extends itself to the lowest ranks of the people",
+      "p": "Book I, ch. 1"
+     }
+    ]
+   },
+   {
+    "t": "Prices steer labour where it is wanted",
+    "l": "Once people trade, prices form, and they keep pulling production toward what buyers actually want.",
+    "b": "Smith next asks what rules govern exchange: what measures value, what a price is made of, and why actual prices move around a central level.",
+    "c": [
+     {
+      "t": "Useful and pricey are different things",
+      "l": "Water is vital but cheap; diamonds are nearly useless but buy a fortune.",
+      "b": "Smith separates **value in use** (how useful something is) from **value in exchange** (how much else it can buy). The two often point in opposite directions, so the price of a thing tells you nothing directly about how much it matters to life.",
+      "q": "Nothing is more useful than water; but it will purchase scarce any thing",
+      "p": "Book I, ch. 4"
+     },
+     {
+      "t": "Labour is the real measure of value",
+      "l": "What a thing really costs is the toil and trouble of getting it; money is only its nominal price.",
+      "b": "Being rich means being able to command other people's labour. Gold and silver change in value: American mines cut their worth to about a third in the sixteenth century, so a money price means different things in different eras. Labour, Smith argues, always costs the worker the same sacrifice of ease and liberty.\n\nIn practice he uses corn prices as the best stand-in across centuries and silver from year to year. Day to day, in one place, money price is all a merchant needs.",
+      "q": "Labour was the first price, the original purchase money that was paid for all things.",
+      "p": "Book I, ch. 5",
+      "e": "College rents fixed partly in corn kept their value; the parts fixed in money sank to about a quarter of their old worth."
+     },
+     {
+      "t": "Every price splits into wages, profit and rent",
+      "l": "The price of almost any good pays the workers, the owner of the capital, and the owner of the land.",
+      "b": "Among early hunters, labour alone set exchange rates: if a beaver takes twice the work of a deer, it is worth two deer. Once some people own capital, part of the value workers add goes to the employer as **profit**, which depends on how much capital is risked, not on the work of supervising. Once land is private, landlords take **rent**, even for wild produce.\n\nFollow any product back, such as bread through baker, miller and farmer, and every penny ends up as wages, profit or rent. The whole yearly produce of a country divides the same way.",
+      "q": "Wages, profit, and rent, are the three original sources of all revenue, as well as of all exchangeable value.",
+      "p": "Book I, ch. 6"
+     },
+     {
+      "t": "Market prices gravitate to natural prices",
+      "l": "If a good sells above its normal cost, more gets made and the price falls; if below, less gets made and it rises.",
+      "b": "The **natural price** is just enough to pay the usual wages, profit and rent for bringing a good to market. The **market price** depends on how much is supplied compared with **effectual demand**, meaning buyers willing to pay the natural price (a poor man's wish for a coach does not count).\n\nShortage makes buyers bid up the price; glut makes sellers cut it, faster for perishables like oranges than for old iron. Each time, owners of land, labour and capital move in or out until supply matches demand. Crops swing more than cloth because harvests vary.",
+      "q": "The natural price, therefore, is, as it were, the central price, to which the prices of all commodities are continually gravitating.",
+      "p": "Book I, ch. 7"
+     },
+     {
+      "t": "Monopoly holds prices up",
+      "l": "Secrets, rare soils and legal privileges can keep a price above its natural level for years or centuries.",
+      "b": "A trader who finds a distant market paying high prices keeps it quiet. A dyer with a cheap secret recipe can profit for life. Rare vineyards earn rents nothing can compete away. Monopolies granted by law, and the privileges of guilds and apprenticeship rules, do the same by keeping the market understocked.\n\nPrices stay high only as long as the obstacle lasts, and rarely stay below natural levels for long.",
+      "q": "The price of monopoly is upon every occasion the highest which can be got.",
+      "p": "Book I, ch. 7"
+     },
+     {
+      "t": "Prices are a self-correcting signal",
+      "l": "Without any planner, prices keep moving labour and capital toward what people want, unless monopoly blocks them.",
+      "k": "join",
+      "b": "Use and exchange value differ, so something must set exchange value: labour measures it, and wages, profit and rent compose it. Gaps between market and natural price then act as a signal that pulls resources in or pushes them out. Monopoly is the one force that jams this signal. That is why the later arguments about policy keep returning to monopoly."
+     }
+    ]
+   },
+   {
+    "t": "Growth decides how the produce is shared",
+    "l": "Who gets what, workers, owners or landlords, depends mostly on whether a country's wealth is growing, standing still or shrinking.",
+    "b": "Smith studies each of the three shares: wages, profit and rent. Then he asks how each order's interest lines up with the public good.",
+    "c": [
+     {
+      "t": "Wages rise with growing wealth",
+      "l": "Workers do best not where a country is richest but where it is getting richer fastest.",
+      "b": "Wages are set by a contract between parties whose interests clash, but the state of the economy decides who wins.",
+      "c": [
+       {
+        "t": "Masters usually win wage disputes",
+        "l": "Employers are fewer, can wait longer, and are allowed by law to combine, while workers are not.",
+        "b": "Parliament has acts against workers combining to raise wages and none against masters combining to lower them. A landlord or merchant can live a year or two on his stock; few workers can last a month without work. Workers' strikes are loud and often violent, and usually end in the punishment of their leaders. Masters combine silently all the time.",
+        "q": "Masters are always and everywhere in a sort of tacit, but constant and uniform, combination, not to raise the wages of labour above their actual rate.",
+        "p": "Book I, ch. 8"
+       },
+       {
+        "t": "Wages follow growth, not size",
+        "l": "A fast-growing country has more jobs than workers, so employers must bid wages up.",
+        "b": "England is richer than North America, but American wages are far higher, because the colonies' wealth and population double every twenty or twenty-five years. China is rich but has stood still for centuries, so its labourers are miserably poor. Where the funds for paying labour shrink, as in Bengal under the East India Company, people starve.",
+        "q": "It is not the actual greatness of national wealth, but its continual increase, which occasions a rise in the wages of labour.",
+        "p": "Book I, ch. 8"
+       },
+       {
+        "t": "Good pay helps society",
+        "l": "High wages are fair to the people who feed and clothe everyone, and they make workers healthier and harder-working.",
+        "b": "Most of society are workers, so what improves their lot cannot harm the whole. Good wages let families raise more children, who would otherwise die young. Well-fed, hopeful workers are more diligent; if anything, piece-rates make them overwork. The progressive state is 'cheerful and hearty', the stationary dull, the declining melancholy.",
+        "q": "No society can surely be flourishing and happy, of which the far greater part of the members are poor and miserable.",
+        "p": "Book I, ch. 8"
+       },
+       {
+        "t": "Workers' fortunes ride on growth",
+        "l": "Whatever their bargaining weakness, workers prosper whenever demand for labour keeps rising.",
+        "k": "join",
+        "b": "Masters' advantage pushes wages toward bare subsistence, but growth forces masters to compete for hands and breaks their silent combination. Since good pay is also healthy for society, a growing economy is the real friend of the labouring poor."
+       }
+      ]
+     },
+     {
+      "t": "Profits fall as capital piles up",
+      "l": "More capital means more competition between owners, so the rate of profit drops in rich countries and soars in ruined ones.",
+      "b": "Interest rates track profits: they fell in England from ten per cent to about three or four as wealth grew. Holland trades on the lowest profits in Europe. In ruined Bengal, money lends at forty to sixty per cent. Smith adds that merchants blame high wages for high prices but stay silent about their own profits, which compound through each stage of production.",
+      "q": "it is naturally low in rich, and high in poor countries, and it is always highest in the countries which are going fastest to ruin",
+      "p": "Book I, ch. 11"
+     },
+     {
+      "t": "Pay differences balance out the job",
+      "l": "Wages differ between jobs mainly to make up for their downsides, so the whole package tends to even out.",
+      "b": "Under free choice of work, no job can stay much better or worse overall, because people would crowd in or leave. Money pay differs to offset other features.",
+      "c": [
+       {
+        "t": "Five things set a job's pay",
+        "l": "Unpleasantness, cost of training, irregular work, trust required and chance of success all push wages up or down.",
+        "b": "A collier earns more than a smith because his work is dirtier and more dangerous. An executioner is well paid because the job is detested. Masons earn more because frost and rain stop their work. Goldsmiths and lawyers are trusted with precious things. A trained person is like an expensive machine whose earnings must repay its cost. Of the five, only unpleasantness and risk affect profits."
+       },
+       {
+        "t": "People overrate their luck",
+        "l": "Because everyone thinks they will win, risky careers like law or soldiering are crowded and underpaid.",
+        "b": "Lotteries sell tickets for more than they are worth; most houses go uninsured. Young men enlist at the start of wars dreaming of glory, for less than labourers' pay. Twenty law students fail for each one who succeeds, so law as a whole is under-rewarded. Smugglers, the boldest gamblers, end up bankrupt.",
+        "q": "The chance of gain is by every man more or less over-valued, and the chance of loss is by most men under-valued",
+        "p": "Book I, ch. 10"
+       },
+       {
+        "t": "Net advantages even out under freedom",
+        "l": "Allowing for all these factors, free movement equalises how good jobs really are, though not their pay.",
+        "k": "join",
+        "b": "The five circumstances explain the visible gaps in pay, and the human taste for gambling shifts them further. Under freedom these still balance out in the total of advantages, as long as jobs are well known, in a normal state, and people's main work. What breaks the balance is policy, which Smith takes up as the obstacles of guilds and settlement laws."
+       }
+      ]
+     },
+     {
+      "t": "Rent is what landlords can extract",
+      "l": "Rent is not a reward for improving land; it is whatever is left after the farmer gets his normal costs and profit.",
+      "b": "Landlords charge rent even for seaweed on rocks no one improved. Rent is the **effect** of a high price, not its cause: wages and profit raise prices, while high prices create rent. Food always yields rent, because land grows more food than its workers eat. Other produce, such as stone, timber, mines and metals, yields rent only when there is enough demand.\n\nGood roads and canals, which widen markets, are the greatest of improvements.",
+      "q": "the landlords, like all other men, love to reap where they never sowed, and demand a rent even for its natural produce.",
+      "p": "Book I, ch. 6"
+     },
+     {
+      "t": "Trust landlords and workers, suspect merchants",
+      "l": "Landowners' and workers' interests rise and fall with society's, but merchants gain from narrowing competition, so their proposals need scrutiny.",
+      "k": "join",
+      "b": "Wages grow with a growing economy, and rent rises with every improvement. Profit, by contrast, is highest in ruined countries. So landlords and workers share society's interest, though landlords are often too idle and workers too pressed to understand it. Merchants and manufacturers know their own interest well, and it is always to widen the market and narrow the competition.",
+      "q": "The proposal of any new law or regulation of commerce which comes from this order, ought always to be listened to with great precaution",
+      "p": "Book I, ch. 11"
+     }
+    ]
+   },
+   {
+    "t": "Saved capital sets labour to work",
+    "l": "Output grows only when people save part of what they earn and invest it in employing productive workers.",
+    "b": "Book II explains capital: what it is, why it must come first, which labour it supports, how it grows, and how banking and different uses of capital change how much work it sets going.",
+    "c": [
+     {
+      "t": "A stock must be saved before work can be divided",
+      "l": "A weaver can only spend months on one cloth if someone has stored up food, tools and materials to carry him until it sells.",
+      "b": "In a primitive state, people hunt when hungry and need no stock. Once work is divided, a worker lives on others' output until his own sells, so stock must exist first. Smith splits a society's stock into goods kept for **consumption**, **fixed capital** (machines, useful buildings, improved land, and workers' acquired skills) and **circulating capital** (money, provisions, materials, unsold goods).",
+      "q": "As the accumulation of stock must, in the nature of things, be previous to the division of labour, so labour can be more and more subdivided in proportion only as stock is previously more and more accumulated.",
+      "p": "Book II, Introduction"
+     },
+     {
+      "t": "Some labour leaves a lasting product",
+      "l": "A manufacturer's work ends up in goods that can be sold later; a servant's or soldier's work vanishes the moment it is done.",
+      "b": "Smith calls labour that adds value to a lasting, saleable thing **productive** and labour whose service perishes at once **unproductive**. Unproductive labour can be useful or honourable: kings, judges, armies, churchmen, lawyers, physicians, actors and musicians all fall here. But all are paid from the produce of productive work, so the more of the yearly produce goes to them, the less is left to grow next year's output.",
+      "q": "Like the declamation of the actor, the harangue of the orator, or the tune of the musician, the work of all of them perishes in the very instant of its production.",
+      "p": "Book II, ch. 3"
+     },
+     {
+      "t": "Thrift, not effort, grows capital",
+      "l": "Working hard produces things, but only saving turns them into capital that employs more people.",
+      "b": "Saving is not hoarding: what is saved is spent too, but on productive workers instead of idle guests and servants.",
+      "c": [
+       {
+        "t": "Saving creates a lasting fund",
+        "l": "Whatever a frugal person saves becomes a permanent fund to employ workers, year after year.",
+        "b": "Saving changes who consumes, not how much. A prodigal spends his forefathers' savings on idleness and impoverishes his country. A frugal man founds, in effect, a perpetual workhouse fund, guarded by every future owner's own interest.",
+        "q": "Parsimony, and not industry, is the immediate cause of the increase of capital.",
+        "p": "Book II, ch. 3"
+       },
+       {
+        "t": "The urge to better one's lot never stops",
+        "l": "The pull to spend is occasional, but the wish to improve one's situation is steady and lifelong, so most people save.",
+        "b": "Few bankrupt, perhaps one trader in a thousand. Over a lifetime most people's frugality outweighs their extravagance. This effort, Smith says, works like the hidden force of life in a body, restoring health despite both disease and bad doctors.",
+        "q": "a desire which, though generally calm and dispassionate, comes with us from the womb, and never leaves us till we go into the grave.",
+        "p": "Book II, ch. 3"
+       },
+       {
+        "t": "Lasting goods are wiser spending",
+        "l": "Money spent on houses, furniture and books builds up over time, while money spent on feasts and servants leaves nothing.",
+        "b": "Durable spending accumulates, later serves poorer families, and is easy to cut back without shame. A Seymour family seat became an inn; James I's marriage bed ended up in an alehouse. Feasts waste half their food and employ unproductive hands."
+       },
+       {
+        "t": "Private thrift outruns public waste",
+        "l": "Nations are never ruined by private spendthrifts, only sometimes by spendthrift governments, and private saving usually makes up even for that.",
+        "k": "join",
+        "b": "Saving builds the fund, the lifelong urge to improve keeps most people saving, and durable spending adds to the stock. That is why England kept growing through fires, plague, wars and huge public debts. It is impertinent for kings to police private spending through luxury laws.",
+        "q": "They are themselves always, and without any exception, the greatest spendthrifts in the society.",
+        "p": "Book II, ch. 3"
+       }
+      ]
+     },
+     {
+      "t": "Sound banking frees idle gold",
+      "l": "Paper money replaces costly gold and silver in daily trade, freeing that metal to buy tools and materials, if banks lend prudently.",
+      "b": "Money is 'the great wheel of circulation': it moves goods but is not itself part of anyone's real income.",
+      "c": [
+       {
+        "t": "Paper replaces an expensive machine",
+        "l": "If notes do the work of coins, the spare gold can be sent abroad to buy things that put people to work.",
+        "b": "A bank with a hundred thousand pounds of notes out may need only twenty thousand in coin. The surplus coin goes abroad and buys materials, tools and provisions. Scotland's banks cut its gold and silver by half while its trade grew. The money is like a mill-owner replacing costly machinery with cheaper machinery."
+       },
+       {
+        "t": "Banks should lend only short-term working cash",
+        "l": "A bank is safe if it only advances what a trader would otherwise keep idle in cash, repaid quickly from real sales.",
+        "b": "Discounting a real bill, drawn by a real creditor on a real debtor, works like a pond fed as fast as it drains. Long-term loans for building forges or improving land should come from private lenders on mortgage, not banks. The Scottish banks watched whether each customer's repayments matched their advances."
+       },
+       {
+        "t": "Excess notes rush back as demands for gold",
+        "l": "Paper beyond what trade needs cannot stay in circulation and returns to the bank, draining its coffers.",
+        "b": "Projectors raised money by 'drawing and redrawing' bills between Edinburgh and London at over eight per cent a year. A new Scottish bank (the Ayr bank in history) lent freely for land improvements, issued notes that came straight back, and collapsed within about two years with heavy losses. John Law's similar idea led to the Mississippi scheme."
+       },
+       {
+        "t": "A road through the air, with risks",
+        "l": "Prudent banking turns idle money into working capital, like turning highways into fields, but the economy then hangs on fragile wings.",
+        "k": "join",
+        "b": "Replacing metal frees capital, the short-term lending rule keeps it safe, and overissue shows what happens when the rule is broken. Smith supports free competition between many banks, which makes each more careful, with two limits: no very small notes, and notes payable on demand. He compares this to requiring fire walls between houses, a fair limit on liberty.",
+        "q": "a sort of waggon-way through the air",
+        "p": "Book II, ch. 2"
+       }
+      ]
+     },
+     {
+      "t": "Some uses of capital employ more labour",
+      "l": "The same capital puts more people to work in farming than in manufacturing, and more in home trade than in distant trade.",
+      "b": "In farming, nature works alongside man and produces rent on top of wages and profit. Manufacturing employs more than wholesale trade. Within trade, home trade replaces two domestic capitals in each round trip and returns several times a year; foreign trade of consumption replaces one; carrying trade between foreign countries replaces none. American colonies grew fast by putting almost all capital into land.",
+      "q": "Of all the ways in which a capital can be employed, it is by far the most advantageous to society.",
+      "p": "Book II, ch. 5",
+      "e": "Capital sending Scottish goods to London and English corn back supports two sets of British workers per trip; a Dutch ship carrying Polish corn to Portugal supports neither country's workers in Holland."
+     },
+     {
+      "t": "Capital decides how much work gets done",
+      "l": "Since saved capital pays productive workers, growth depends on saving it and putting it where it employs the most.",
+      "k": "join",
+      "b": "Stock must exist before work is divided. It supports productive labour, grows through thrift, can be stretched by sound banking, and employs more or less depending on where it goes. So a nation's wealth grows exactly as fast as capital is saved and well placed, which sets up Smith's question of why Europe placed it so oddly."
+     }
+    ]
+   },
+   {
+    "t": "Europe grew in the wrong order",
+    "l": "Naturally, wealth would flow first into farming, then manufacturing, then foreign trade, but in Europe history ran backwards.",
+    "b": "Book III is economic history: what the natural course would be, what feudal institutions did to the land, how towns broke free, and how trade finally reached the countryside.",
+    "c": [
+     {
+      "t": "The natural path starts with farming",
+      "l": "Left alone, people would invest first in land, then in local crafts, and only last in risky trade with distant places.",
+      "b": "Town and country gain from each other: the country feeds the town, the town supplies goods. Food must come before luxuries, and people prefer land, which they can see and control, over capital trusted to winds and foreign strangers. In America, a craftsman with a little stock buys land and becomes a planter.",
+      "q": "According to the natural course of things, therefore, the greater part of the capital of every growing society is, first, directed to agriculture, afterwards to manufactures, and, last of all, to foreign commerce.",
+      "p": "Book III, ch. 1"
+     },
+     {
+      "t": "Feudal rules starved the land",
+      "l": "After Rome fell, a few lords held huge estates under rules that blocked improvement for centuries.",
+      "b": "Germanic chiefs seized the land, and laws kept it in big blocks while the people who worked it had no reason to improve it.",
+      "c": [
+       {
+        "t": "Primogeniture and entails froze estates",
+        "l": "Land passed whole to eldest sons and could not be sold off, so it stayed with great lords who rarely improved it.",
+        "b": "Undivided inheritance made sense when an estate was a little principality needing defence. Long after, it remained for family pride. Great proprietors spent on ornament rather than profit, and estates held by the same family since feudal times still lag behind small owners' farms.",
+        "q": "the supposition that every successive generation of men have not an equal right to the earth",
+        "p": "Book III, ch. 2"
+       },
+       {
+        "t": "Slaves and sharecroppers had no stake",
+        "l": "Workers who could own nothing, or who lost half of any gain, had no reason to work harder or improve.",
+        "b": "A slave's only interest is to eat much and work little. Metayers, who split the crop equally with the landlord, would never invest their own savings. The pride of man makes him prefer slaves wherever crops like sugar and tobacco can bear the cost.",
+        "q": "the work done by slaves, though it appears to cost only their maintenance, is in the end the dearest of any.",
+        "p": "Book III, ch. 2"
+       },
+       {
+        "t": "Insecure tenants would not invest",
+        "l": "Farmers who could be evicted, taxed at will or forced into service had no reason to improve land.",
+        "b": "Farmers who paid fixed rents came only slowly, and their leases were long precarious. England's action of ejectment and its freehold vote made yeomen secure and respected. France's taille taxed farmers on the stock they appeared to have, so they hid it. Bans on exporting corn and laws against corn dealers hurt further.",
+        "q": "Those laws and customs, so favourable to the yeomanry, have perhaps contributed more to the present grandeur of England, than all their boasted regulations of commerce taken together.",
+        "p": "Book III, ch. 2"
+       },
+       {
+        "t": "No one on the land could profit from improving it",
+        "l": "Lords lacked the habit, and workers lacked the security, so the countryside stagnated.",
+        "k": "join",
+        "b": "Frozen estates removed the owners most likely to improve, servile labour removed the workers' motive, and insecure tenure removed the farmers'. With every route to improvement blocked, capital could not flow to the land first, as the natural order would have it."
+       }
+      ]
+     },
+     {
+      "t": "Towns won freedom first",
+      "l": "Kings, who feared the lords, gave towns self-government, and secure townspeople began to work for more than survival.",
+      "b": "Townspeople began as near-serfs paying tolls. Kings let them farm their own taxes for a fixed rent forever and gave them councils, walls and militias, because both feared the barons. Secure people work to better their condition, so wealth and industry grew in towns while the country stayed violent. Italian cities grew rich supplying the Crusades.",
+      "q": "if he could conceal himself there from the pursuit of his lord for a year, he was free for ever.",
+      "p": "Book III, ch. 3"
+     },
+     {
+      "t": "Luxuries ended the lords' power",
+      "l": "When trade offered lords things to buy, they spent their rents on themselves and dismissed the retainers who had made them powerful.",
+      "b": "With nothing to buy, a lord could only spend his surplus feeding hundreds of dependants, who had to obey him. That was the real root of baronial power, older than feudal law. Once towns offered trinkets, lords spent on themselves, sent retainers away, and granted long leases for higher rents. Tenants became independent, and regular government reached the countryside.",
+      "q": "For a pair of diamond buckles, perhaps, or for something as frivolous and useless, they exchanged the maintenance … of 1000 men for a year",
+      "p": "Book III, ch. 4"
+     },
+     {
+      "t": "A revolution no one intended",
+      "l": "Vain lords and penny-chasing merchants together freed Europe's countryside without either meaning to.",
+      "k": "join",
+      "b": "Because feudal rules blocked the natural path, wealth grew first in free towns. Their trade then tempted lords into vanity spending, which dissolved their power and finally let capital reach the land. The order was backwards, so it was slow and uncertain. Wealth from trade alone can vanish, as the Hanse towns did; wealth fixed in improved land lasts.",
+      "q": "A revolution of the greatest importance to the public happiness, was in this manner brought about by two different orders of people, who had not the least intention to serve the public.",
+      "p": "Book III, ch. 4"
+     }
+    ]
+   },
+   {
+    "t": "The mercantile system misdirects capital",
+    "l": "The policy of hoarding gold and protecting favoured trades rests on a confusion and serves merchants at everyone else's cost.",
+    "b": "Book IV examines the two big theories that guided policy: the merchants' commercial system and the French agricultural system. Most of it dismantles the first.",
+    "c": [
+     {
+      "t": "Wealth is goods, not gold",
+      "l": "Money is valuable only for what it buys, so piling up gold does not make a nation rich.",
+      "b": "Because money is both the tool of trade and the measure of value, people confuse it with wealth. Merchants persuaded rulers that foreign trade enriches a country by bringing in gold, and policy shifted to watching the 'balance of trade'.",
+      "q": "It would be too ridiculous to go about seriously to prove, that wealth does not consist in money, or in gold and silver; but in what money purchases, and is valuable only for purchasing.",
+      "p": "Book IV, ch. 1",
+      "c": [
+       {
+        "t": "Gold is a utensil like pots and pans",
+        "l": "A country needs only as much gold as its trade uses, just as a kitchen needs only as many pots as it cooks with.",
+        "b": "A nation that can pay for wine always gets wine, and the same holds for gold. Extra gold cannot be kept in, because it is so easy to move; Spain's harsh laws could not hold its silver. Wars are paid for with goods, not hoards: Britain's last war cost far more than all its coin.",
+        "q": "Money, therefore, necessarily runs after goods, but goods do not always or necessarily run after money.",
+        "p": "Book IV, ch. 1"
+       },
+       {
+        "t": "Free trade benefits both sides",
+        "l": "When trade is unforced, both countries gain, whatever the so-called balance says.",
+        "b": "Gain means a larger yearly produce, not more gold. A neighbour's wealth is a better market for us, as a rich man is a better customer. France could be eight times the market the colonies were, yet jealousy and hostility block that trade.",
+        "q": "Nothing, however, can be more absurd than this whole doctrine of the balance of trade",
+        "p": "Book IV, ch. 3"
+       },
+       {
+        "t": "The real balance is produce against consumption",
+        "l": "A nation grows richer when it produces more than it consumes, whatever its trade figures show.",
+        "k": "join",
+        "b": "Since gold is just a utensil and trade benefits both sides, the only balance that matters is whether the yearly produce exceeds yearly consumption. That one decides whether capital grows or shrinks, and it would exist even in a country with no foreign trade."
+       }
+      ]
+     },
+     {
+      "t": "Import barriers turn capital to worse uses",
+      "l": "Protecting a home industry cannot add to total industry; it only pushes capital away from where it would earn the most.",
+      "b": "A country's industry is limited by its capital. Regulation can only redirect it, and usually into a worse channel.",
+      "c": [
+       {
+        "t": "Self-interest serves the public unintentionally",
+        "l": "Seeking his own gain, an investor prefers home industry and its most valuable output, which happens to maximise the nation's income.",
+        "b": "Capitalists prefer to keep capital near home where they can watch it, so they favour domestic industry without being forced to. Each aims at the most valuable product for his own profit, and a society's income is just the sum of those values. Smith has 'never known much good done by those who affected to trade for the public good'.",
+        "q": "led by an invisible hand to promote an end which was no part of his intention",
+        "p": "Book IV, ch. 2"
+       },
+       {
+        "t": "Never make what is cheaper to buy",
+        "l": "A tailor buys his shoes and a shoemaker buys his clothes; a nation should do the same.",
+        "b": "Grapes can be grown in Scotland under glass at thirty times the cost of imported wine. The absurdity is the same, only smaller, for any protected industry that costs more than buying abroad. Whether an advantage is natural or acquired makes no difference.",
+        "q": "What is prudence in the conduct of every private family, can scarce be folly in that of a great kingdom.",
+        "p": "Book IV, ch. 2"
+       },
+       {
+        "t": "Protection shrinks a nation's income",
+        "l": "Each protective law moves industry from more valuable to less valuable work, so national income falls instead of rising.",
+        "k": "join",
+        "b": "Left alone, self-interest already steers capital to its most valuable home use, and buying what is cheaper abroad frees industry for what a country does best. A monopoly overrides both. It might create an industry sooner, but by cutting income it slows the saving that would have built capital anyway."
+       }
+      ]
+     },
+     {
+      "t": "Bounties and corn laws backfire",
+      "l": "Paying exporters and restricting the grain trade raise food prices and cause the shortages they claim to prevent.",
+      "b": "A bounty forces a losing trade and taxes people twice: once to pay it, again through higher home prices. The corn bounty raised only the money price of corn, which lowers the value of silver, as Spain's ban on exporting gold did. The inland corn dealer, hated in famines, actually rations supply like a ship's captain. Free corn trade is the best cure for dearth and prevention of famine.",
+      "q": "a famine has never arisen from any other cause but the violence of government attempting, by improper means, to remedy the inconveniencies of a dearth.",
+      "p": "Book IV, ch. 5"
+     },
+     {
+      "t": "Colonial monopoly hurts the mother country",
+      "l": "Trade with colonies is good, but forcing it into one nation's hands costs that nation more than it gains.",
+      "b": "Colonies thrive on plenty of good land and freedom to manage their own affairs. Europe's policy gets credit only for breeding their founders. Its monopolies held them back.",
+      "c": [
+       {
+        "t": "Colony trade helps; the monopoly harms",
+        "l": "The monopoly drags capital into slow, distant trade and raises profits, which undercuts British goods everywhere else.",
+        "b": "Shutting out foreigners raises profits in colony trade, pulling British capital from near, quick European trade into distant, slow and roundabout trade. Higher profits raise prices on all British goods. One swollen artery of trade makes the economy fragile, which is why a rupture with America terrified merchants more than an armada.",
+        "q": "The former are always and necessarily beneficial; the latter always and necessarily hurtful.",
+        "p": "Book IV, ch. 7"
+       },
+       {
+        "t": "An empire built to make customers",
+        "l": "Britain fought and paid for an empire mainly so its merchants could have captive buyers.",
+        "b": "Shopkeepers petitioned Parliament to confine colonists to buying from them, and the Navigation Act did it. The cost of defending the colonies, including a war of over ninety millions, is in effect a bounty to support that monopoly. Smith suggests parting as friends with a trade treaty, or giving colonies seats in Parliament in proportion to their taxes.",
+        "q": "To found a great empire for the sole purpose of raising up a people of customers, may at first sight, appear a project fit only for a nation of shopkeepers.",
+        "p": "Book IV, ch. 7"
+       },
+       {
+        "t": "Merchant companies make terrible rulers",
+        "l": "A trading company that governs a country profits by buying cheap and selling dear, the opposite of a ruler's interest.",
+        "b": "The Dutch burned spices and uprooted trees to keep prices up. East India Company servants ordered fields ploughed from poppies to rice and back for their private profit. Each servant wanted to leave with a fortune and did not care if the country were 'swallowed up by an earthquake'. Smith blames the system, not the men.",
+        "q": "Such exclusive companies, therefore, are nuisances in every respect",
+        "p": "Book IV, ch. 7"
+       },
+       {
+        "t": "Empire gave Britain the costs, others the gains",
+        "l": "Every colonising nation kept the burden of defending its colonies while sharing their trade benefits with everyone.",
+        "k": "join",
+        "b": "The monopoly distorts British capital, the empire was built to protect it, and company rule ruined the lands it governed. Together they mean Britain derived nothing but loss from its dominion, while countries such as Germany sold the colonies their linen."
+       }
+      ]
+     },
+     {
+      "t": "The French Economists err the other way",
+      "l": "Quesnay's school was right that wealth is yearly produce and liberty its best friend, but wrong that only farming creates value.",
+      "b": "Reacting against Colbert's favour to towns, the **Physiocrats** called manufacturers and merchants a 'barren class'. Smith answers that a marriage producing two children is not barren just because one producing three is more fruitful; artisans' work does create lasting value. Systems that restrain trade to help farming end up hurting farming, by shrinking its home market.",
+      "q": "is perhaps the nearest approximation to the truth that has yet been published upon the subject of political economy",
+      "p": "Book IV, ch. 9"
+     },
+     {
+      "t": "A few narrow exceptions",
+      "l": "Some protection can be justified for defence, to match a home tax, or as a temporary bargaining move.",
+      "b": "The Navigation Act hurts trade but weakens Holland's navy, and defence matters more than opulence. Imports may be taxed equally to match a domestic excise. Retaliation is worth it only if it will win repeal. These are the only cases Smith allows.",
+      "q": "As defence, however, is of much more importance than opulence, the act of navigation is, perhaps, the wisest of all the commercial regulations of England.",
+      "p": "Book IV, ch. 2"
+     },
+     {
+      "t": "Consumption, not production, is the point",
+      "l": "Production exists to serve consumers, but the mercantile system serves producers, especially the merchants who designed it.",
+      "k": "join",
+      "b": "Taking gold for wealth led to import barriers, bounties, colonial monopoly and exclusive companies, and every one taxes consumers to raise producers' profits. The architects were merchants and manufacturers, not consumers. Even the farming lobby's copycat laws failed to help farmers. The fault is preferring any producer over the consumer.",
+      "q": "Consumption is the sole end and purpose of all production; and the interest of the producer ought to be attended to, only so far as it may be necessary for promoting that of the consumer.",
+      "p": "Book IV, ch. 8"
+     }
+    ]
+   },
+   {
+    "t": "The state pays for what markets will not",
+    "l": "Government must fund defence, justice and public works, and Smith shows how to pay for them fairly and with the right incentives.",
+    "b": "Book V treats the sovereign's spending and revenue, using the same reasoning about incentives as the rest of the book.",
+    "c": [
+     {
+      "t": "Defence grows costly as nations civilise",
+      "l": "As people turn to trades and lose leisure for military exercise, the state must pay a professional standing army.",
+      "b": "Among hunters and shepherds everyone is a warrior at no cost to anyone. Craftsmen lose their income the moment they leave the workshop, and war becomes a complex art, which by the division of labour must become a separate trade. A trained standing army beats any militia: Philip's Macedonians beat the Greek republics, and Hannibal's veterans crushed Roman militia. Firearms give rich nations the advantage over poor ones.",
+      "q": "It is only by means of a standing army, therefore, that the civilization of any country can be perpetuated, or even preserved, for any considerable time.",
+      "p": "Book V, ch. 1"
+     },
+     {
+      "t": "Justice arises to protect property",
+      "l": "Government grows up with large property, mainly to guard it, and judges must be independent of the executive.",
+      "b": "Where there is little property, little government is needed. Wealth breeds inequality and envy, so owners need a magistrate's protection. Authority rests on age, personal qualities, fortune and birth, and fortune and birth weigh most among shepherds. Early justice was a source of revenue and corruption. Judges need fixed pay or regulated fees, and freedom from political removal.",
+      "q": "Civil government, so far as it is instituted for the security of property, is, in reality, instituted for the defence of the rich against the poor, or of those who have some property against those who have none at all.",
+      "p": "Book V, ch. 1"
+     },
+     {
+      "t": "Public works and schools, run with incentives",
+      "l": "Roads, canals and education should be paid for as far as possible by those who use them, so providers keep working well.",
+      "b": "The third duty covers works and institutions no private person could profit from.",
+      "c": [
+       {
+        "t": "Tolls make users pay for roads",
+        "l": "Charging carts by weight pays for roads in proportion to wear and ensures roads are built only where traffic needs them.",
+        "b": "A canal's tolls given to its engineer's family keep it repaired. French ministers build grand highways for courtiers to admire and neglect cross-roads. Local works should be locally funded, as London's paving is. Smith warns against turning turnpike tolls into general revenue, which would tax the poor's bulky goods.",
+        "e": "The Languedoc canal stayed in good repair because its tolls belonged to the family of Riquet, who built it."
+       },
+       {
+        "t": "Salaried teachers stop teaching",
+        "l": "Teachers paid regardless of students' approval neglect their duty; those paid by fees teach well.",
+        "b": "Endowments, graduation privileges and scholarships tie students to colleges regardless of merit. Discipline serves the masters' ease. The best-taught subjects, such as fencing, dancing, reading and accounting, are those with no public institution. Rich universities shelter outdated systems. Women's education, with no institutions, contains nothing useless.",
+        "q": "In the university of Oxford, the greater part of the public professors have, for these many years, given up altogether even the pretence of teaching.",
+        "p": "Book V, ch. 1"
+       },
+       {
+        "t": "Specialisation can numb workers' minds",
+        "l": "A life spent on one or two simple operations can leave a worker ignorant and dull, so the public should fund basic schooling.",
+        "b": "The same division of labour that creates wealth deprives the labouring poor of chances to think, judge or fight. Smith proposes parish schools, partly paid by fees so masters stay diligent, teaching reading, writing, arithmetic and some geometry and mechanics, plus small prizes and a test before entering a trade. An instructed people is less prone to superstition and faction.",
+        "q": "generally becomes as stupid and ignorant as it is possible for a human creature to become.",
+        "p": "Book V, ch. 1"
+       },
+       {
+        "t": "Fund services so effort is rewarded",
+        "l": "Public works and schools work best when providers' income depends on serving the people who use them.",
+        "k": "join",
+        "b": "Tolls tie roads to traffic, fees tie teachers to their pupils, and only basic schooling, needed to offset the dulling effect of specialised work, justifies wider public help. The common rule is that whoever provides a service should depend on those who benefit."
+       }
+      ]
+     },
+     {
+      "t": "Many small sects breed tolerance",
+      "l": "If the state favoured no church, hundreds of small sects would compete and learn moderation from one another.",
+      "b": "Clergy who depend on their hearers are zealous; endowed clergy grow idle and call on the magistrate to persecute rivals. One or two dominant sects are dangerous. Many small ones would grow candid and moderate, as in Pennsylvania. Small sects also enforce strict morals on poor city dwellers; the state can soften that rigour by promoting science among the middle ranks and allowing public entertainments. Smith praises Scotland's modestly paid Presbyterian clergy.",
+      "q": "Science is the great antidote to the poison of enthusiasm and superstition",
+      "p": "Book V, ch. 1"
+     },
+     {
+      "t": "Taxes should be fair, certain and cheap",
+      "l": "Smith's four rules: tax by ability, make the bill clear, collect it conveniently, and waste as little as possible in collecting.",
+      "b": "Every tax comes out of rent, profit or wages, and many do not fall where they were intended.",
+      "c": [
+       {
+        "t": "Four maxims of taxation",
+        "l": "Taxes should match ability to pay, be certain, be convenient to pay, and cost little to collect.",
+        "b": "Taxes fail the fourth rule when collectors eat the proceeds, when they discourage industry, when they tempt people into smuggling and then ruin them, or when inspections cause vexation. Arbitrary taxes put people at the mercy of the collector.",
+        "q": "a very considerable degree of inequality … is not near so great an evil as a very small degree of uncertainty.",
+        "p": "Book V, ch. 2"
+       },
+       {
+        "t": "Taxes on necessities hit the rich",
+        "l": "Taxing wages or basic goods forces wages up, so the cost lands on employers, landlords and consumers, with extra on top.",
+        "b": "A tax of a fifth on wages raises them by a quarter. Taxes on salt, leather, soap and candles work the same way and pile up through every stage of production. Taxes on luxuries like tobacco, tea or porter do not raise wages and act like sumptuary laws on the poor."
+       },
+       {
+        "t": "Ground rents are the best tax base",
+        "l": "Taxing the rent of land under houses discourages no industry, since that value comes from good government, not from the owner's effort.",
+        "b": "Ground rent above farm value exists because the state protects the people who crowd onto a spot. Taxing it cannot raise house rents and falls wholly on the owner. Smith also prefers a land tax that varies with actual rent, recorded in a public register of leases.",
+        "q": "Ground-rents are a still more proper subject of taxation than the rent of houses.",
+        "p": "Book V, ch. 2"
+       },
+       {
+        "t": "Tax what can bear it without harming industry",
+        "l": "The best taxes are clear, cheap to collect, and fall on revenue that no one earned by effort.",
+        "k": "join",
+        "b": "The maxims set the standard, the analysis of necessities shows where badly chosen taxes really land, and ground rents meet the standard best. Smith applies all three to customs, proposing duties on a few common goods collected through bonded warehouses, and to France's tax farms, which he calls the worst method."
+       }
+      ]
+     },
+     {
+      "t": "Public debt slowly ruins nations",
+      "l": "Borrowing makes wars painless and endless, destroys capital, and has almost never been repaid except by disguised bankruptcy.",
+      "b": "Commercial states can borrow, so governments stop saving. Short-term borrowing turned into perpetual funding. Britain repaid about ten millions in eleven years of peace and borrowed over a hundred millions in seven years of war. Funding converts productive capital into revenue spent on unproductive hands. Paying war costs within the year would make wars shorter and rarer. The usual way out has been debasing the coin, as Rome did.",
+      "q": "When national debts have once been accumulated to a certain degree, there is scarce, I believe, a single instance of their having been fairly and completely paid.",
+      "p": "Book V, ch. 3"
+     },
+     {
+      "t": "Pay for services by results, from those who benefit",
+      "l": "Each public expense should fall on those it serves where possible, with providers' rewards tied to performance.",
+      "k": "join",
+      "b": "Defence and the sovereign's dignity serve everyone, so everyone pays by ability. Justice can be funded by court fees, roads by tolls, schools and churches by users. Taxes should follow the four maxims, and debt should be avoided. Smith ends by urging Britain either to make the colonies contribute or to give up 'this golden dream' of empire.",
+      "q": "Public services are never better performed, than when their reward comes only in consequence of their being performed, and is proportioned to the diligence employed in performing them.",
+      "p": "Book V, ch. 1"
+     }
+    ]
+   },
+   {
+    "t": "Natural liberty: a system that runs itself",
+    "l": "Take away all favours and restraints, and a simple order appears in which people pursue their own interest within justice and the state keeps to a few duties.",
+    "k": "join",
+    "b": "Everything in the book feeds this conclusion. Division of labour and saved capital create the wealth. Prices steer it. Growth shares it out, with workers doing best when it grows fastest. Feudal rules and mercantile monopolies are the obstacles. Book V shows how the remaining public duties should be paid for.",
+    "q": "Every man, as long as he does not violate the laws of justice, is left perfectly free to pursue his own interest his own way",
+    "p": "Book IV, ch. 9",
+    "c": [
+     {
+      "t": "Let labour and capital move freely",
+      "l": "People should be free to take any job in any place, because each person's labour is their most basic property.",
+      "b": "In Europe, policy blocked the free movement that would equalise jobs.",
+      "q": "The property which every man has in his own labour, as it is the original foundation of all other property, so it is the most sacred and inviolable.",
+      "p": "Book I, ch. 10",
+      "c": [
+       {
+        "t": "Guilds and apprenticeships restrict entry",
+        "l": "Long apprenticeships and trade corporations keep newcomers out to hold up prices, and do not even guarantee good work.",
+        "b": "Seven-year apprenticeships teach idleness, while watchmaking could be taught in weeks. Hallmarks protect buyers better. Corporations let towns overcharge the countryside. The real discipline on a workman is fear of losing customers, which is why good work was found in the suburbs.",
+        "q": "People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public, or in some contrivance to raise prices.",
+        "p": "Book I, ch. 10"
+       },
+       {
+        "t": "Settlement laws trap the poor",
+        "l": "England's poor laws let parishes remove any newcomer who might need relief, so workers could not move to where jobs were.",
+        "b": "Under the settlement acts, a healthy family man could be removed on a churchwarden's whim. That explains sudden wage gaps between neighbouring English parishes, which Scotland lacks. Smith calls removing a man who has committed no crime a plain violation of natural liberty.",
+        "q": "it is often more difficult for a poor man to pass the artificial boundary of a parish, than an arm of the sea, or a ridge of high mountains",
+        "p": "Book I, ch. 10"
+       },
+       {
+        "t": "Free movement evens out wages and profits",
+        "l": "Without guilds and parish barriers, people would flow to better jobs and the advantages of all employments would level out.",
+        "k": "join",
+        "b": "Guilds block entry to trades and settlement laws block moving between places. Remove both, along with the apprenticeship statute, and a laid-off weaver could shift to a similar trade or another parish, as 100,000 discharged soldiers did after the last war."
+       }
+      ]
+     },
+     {
+      "t": "Statesmen should not direct private capital",
+      "l": "No ruler can know better than individuals where their capital should go, and trying is dangerous presumption.",
+      "b": "Each person on the spot judges the best use of his own capital better than any lawgiver. A ruler who tries takes on a task beyond any human wisdom, and loads himself with needless cares.",
+      "q": "would nowhere be so dangerous as in the hands of a man who had folly and presumption enough to fancy himself fit to exercise it",
+      "p": "Book IV, ch. 2"
+     },
+     {
+      "t": "Security of property is what industry needs",
+      "l": "If people know they will keep what they earn, a country prospers despite many foolish regulations.",
+      "b": "Britain grew rich not because of its corn laws or monopolies but in spite of them, because the Revolution made property secure. Spain and Portugal stay poor because industry there is neither free nor secure.",
+      "q": "That security which the laws in Great Britain give to every man, that he shall enjoy the fruits of his own labour, is alone sufficient to make any country flourish, notwithstanding these and twenty other absurd regulations of commerce",
+      "p": "Book IV, ch. 5"
+     },
+     {
+      "t": "Restore freedom gradually",
+      "l": "Industries built up behind protection should be opened slowly, so workers and owners have time to adjust.",
+      "b": "Sudden free trade could throw thousands out of work, and owners of fixed capital would lose heavily. Smith expects less disruption than feared, since exported goods would keep the home market and workers can switch trades. Still, changes should come slowly and with long warning, and no new monopolies should be created. Full free trade in Britain is as unlikely as Utopia, because private interests oppose it.",
+      "q": "Humanity may in this case require that the freedom of trade should be restored only by slow gradations, and with a good deal of reserve and circumspection.",
+      "p": "Book IV, ch. 2"
+     },
+     {
+      "t": "Freedom within justice, with a small state",
+      "l": "With people free to move, invest and keep their earnings, the sovereign is left with just three plain duties.",
+      "k": "join",
+      "b": "Free movement of labour, capital left to its owners, secure property and patient reform together remove the tasks rulers cannot do well. What remains is defence, justice, and the public works and institutions no individual could profit from providing.",
+      "q": "the sovereign has only three duties to attend to; three duties of great importance, indeed, but plain and intelligible to common understandings",
+      "p": "Book IV, ch. 9"
+     }
+    ]
+   }
+  ]
+ }
+}

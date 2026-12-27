@@ -1,0 +1,878 @@
+{
+ "slug": "the-principles-of-psychology-vol-1",
+ "title": "The Principles of Psychology, Volume 1",
+ "author": "William James",
+ "year": "1890",
+ "kind": "book",
+ "themes": [
+  "Mind and consciousness",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #57628 (Henry Holt 1918 printing). The text has no page markers, so citations give the preface or chapter number."
+ },
+ "tree": {
+  "t": "Mind is a choosing stream tied to the brain",
+  "l": "James argues that mental life is a continuous, personal flow of thought that depends on brain processes and keeps picking out what matters to it.",
+  "b": "The book studies minds the way physics studies matter. It takes thoughts, the brain, and a known world as given, and maps how they go together.\n\nJames rejects both of the old schools. One puts a hidden Soul behind the scenes doing the work. The other builds the mind from little 'ideas' that glue themselves together. What remains is the passing thought itself: whole, owned, always changing, and always singling some things out from the rest.",
+  "q": "psychology when she has ascertained the empirical correlation of the various sorts of thought or feeling with definite conditions of the brain, can go no farther",
+  "p": "Preface",
+  "c": [
+   {
+    "t": "A classroom treatise twelve years in the making",
+    "l": "The book grew out of James's Harvard psychology course and came out in 1890, after several chapters had first appeared in journals.",
+    "k": "context",
+    "b": "James admits the result is far too long, at fourteen hundred pages, and tells beginners which chapters to skip. The only originality he claims is his strictly 'positivistic' stance: describe how thoughts go with brain states, and leave the deeper puzzles to metaphysics.\n\nHe thanks Mill, Lotze, Renouvier, Hodgson and Wundt for inspiration, and Chauncey Wright, Charles Peirce and Josiah Royce for companionship. He offers no closed system, only a mass of descriptive detail that opens onto unanswered questions.",
+    "q": "the best mark of health that a science can show is this unfinished-seeming front.",
+    "p": "Preface"
+   },
+   {
+    "t": "Psychology is a natural science of minds",
+    "l": "Psychology studies particular minds living in real space and time, and treats them as objects in a world of other objects.",
+    "b": "For the psychologist, 'Mind' is only a class name for minds. An Absolute Mind, or a mind outside time, is not his business. He assumes, as the botanist or chemist does, that he can know his objects, and he reports on them as honestly as he can.",
+    "c": [
+     {
+      "t": "Find the conditions of mental life, not its essence",
+      "l": "The job is to trace when and why feelings, memories and choices happen, rather than explaining them by a faculty or a soul.",
+      "b": "Saying we remember because the soul has a 'faculty of memory' explains nothing. Why do we remember yesterday better than last year? Why does repetition help, and why do fevers revive long-forgotten things? Answering these means finding the conditions under which memory works.",
+      "q": "the faculty does not exist absolutely, but works under conditions",
+      "p": "Ch. I",
+      "c": [
+       {
+        "t": "Both rival schools must admit the brain",
+        "l": "Soul theorists and idea theorists alike have to grant that the brain helps decide how memory and thought work.",
+        "b": "The spiritualist explains the mind by a Soul and its faculties. The associationist builds it from separate ideas, the way a house is built from bricks. Neither can explain the effects of a blow on the head, a few ounces of alcohol, or a whiff of chloroform. Brain laws are a co-determinant of what the mind does.",
+        "q": "The spiritualist and the associationist must both be 'cerebralists'",
+        "p": "Ch. I"
+       },
+       {
+        "t": "Mind shows itself in fixed ends, varied means",
+        "l": "We credit something with a mind when it pursues a goal and switches methods when one is blocked.",
+        "b": "Iron filings press forever against a card that separates them from the magnet. A beheaded frog whose right foot is cut off will often wipe acid away with its left. Sticks and stones never move for the sake of anything, which is why we call them senseless.",
+        "q": "With the filings the path is fixed; whether it reaches the end depends on accidents. With the lover it is the end which is fixed, the path may be modified indefinitely.",
+        "p": "Ch. I",
+        "e": "A frog under an inverted jar of water does not butt its nose against the glass forever. It swims down and finds its way around the rim to the air."
+       },
+       {
+        "t": "Psychology must take in brain, body and conduct",
+        "l": "Because the mind is shaped by the brain and shows itself in purposeful action, psychology has to include physiology and behavior too.",
+        "k": "join",
+        "b": "The brain conditions that both schools must admit come before the mind; the goal-seeking acts that reveal mind come after it. Together they mean a psychology of the mind alone, detached from its surroundings, is too narrow. Spencer's vague formula, mind as 'the adjustment of inner to outer relations', is fertile because it puts the mind back among its concrete relations.",
+        "q": "no mental modification ever occurs which is not accompanied or followed by a bodily change",
+        "p": "Ch. I"
+       }
+      ]
+     },
+     {
+      "t": "Introspection first, checked by experiment and comparison",
+      "l": "Looking into our own minds is the main method. It errs like any observation, so lab measurement and comparisons with animals, children and the ill help correct it.",
+      "b": "Comte claimed the mind cannot watch itself. Mill replied that we observe a mental state the moment after, in fresh memory. A feeling can only be named once it is already passing, and naming it changes it.\n\nThe German experimenters lay siege to the mind with prisms, pendulums and chronographs, averaging many trials to cancel error. The comparative method draws on savages, infants, madmen and the deaf and blind, but readily lets the observer's prejudices creep in. In the end only a consistent system of results can vouch for any single observation.",
+      "q": "introspection is difficult and fallible; and that the difficulty is simply that of all observation of whatever kind",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "Beware words and the psychologist's own viewpoint",
+      "l": "Language lacks names for many inner states, and it tempts us to credit the mind we study with what only the psychologist knows.",
+      "b": "Because there is no word for many inner states, we overlook them. And because we name thoughts after their objects, we assume a thought of many things must be many little thoughts.\n\nThe worse trap is the 'psychologist's fallacy'. The psychologist knows both the thought and its object, and he slips into assuming the thought knows its object the way he does, or knows itself the way he knows it.",
+      "q": "The great snare of the psychologist is the confusion of his own standpoint with that of the mental fact about which he is making his report.",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "Describe thoughts, leave deeper theory for later",
+      "l": "Psychology should state how thoughts go with brain states and stop there, treating the soul and mind-atoms as questions for metaphysics.",
+      "k": "join",
+      "b": "Studying conditions rather than essences, using fallible but self-correcting methods, and watching for verbal traps all lead to the same modest posture. Psychology describes and correlates. It must one day be overhauled by a metaphysics that knows what it is doing, but half-awake metaphysics smuggled into science spoils both.",
+      "q": "Metaphysics fragmentary, irresponsible, and half-awake, and unconscious that she is metaphysical, spoils two good things when she injects herself into a natural science.",
+      "p": "Preface"
+     }
+    ]
+   },
+   {
+    "t": "The brain is the immediate condition of thought",
+    "l": "Every mental event depends on what is happening in the brain, so psychology has to know how the brain works.",
+    "b": "James treats this as the book's postulate, which the rest of the volume will confirm. Cut the nerves to a limb and its experiences vanish from the mind. Injure the brain and consciousness is abolished or altered, even if every other organ is ready to do its part.",
+    "q": "The fact that the brain is the one immediate bodily condition of the mental operations is indeed so universally admitted nowadays that I need spend no more time in illustrating it",
+    "p": "Ch. I",
+    "c": [
+     {
+      "t": "The hemispheres let us act on absent things",
+      "l": "Lower brain centres react to what is present; the cerebral hemispheres let an animal respond to remembered and expected things.",
+      "b": "A frog reduced to its spinal cord still wipes acid off its skin. Without its hemispheres it hops and swims, but it shows no hunger and no fear and lets a fly crawl over its nose. The intact frog hunts, escapes in varied ways, and becomes unpredictable. The hemispheres seem to be the seat of memory, storing past experience as images of distant good and evil.",
+      "q": "the one obeys absent, the other only present, objects",
+      "p": "Ch. II",
+      "c": [
+       {
+        "t": "Prudence grows with the hemispheres",
+        "l": "Weighing motives, waiting and choosing all depend on the hemispheres, and the higher the animal, the more of its acts they control.",
+        "b": "A fish that bites the hook again as soon as it is thrown back pays for its lack of a 'loop-line' through memory. A brainless pigeon will starve on a heap of corn. Among humans there is a ladder of foresight running from the tramp who lives hour to hour up to the philosopher and saint whose cares are for humanity and eternity.",
+        "q": "Prudence, in a word, is for such a creature an impossible virtue.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "A switchboard, but not a blank one",
+        "l": "Meynert pictured the hemispheres as a switchboard that only reconnects inborn reflexes, but the facts show they have instincts of their own and teach themselves.",
+        "b": "In Meynert's scheme, a baby reaches for a candle, gets burned, and the hemispheres register the chain, so next time the sight of the flame calls up the pain and the hand pulls back. It is like a telephone exchange swapping 'partners' between sensations and movements. Better experiments show brainless frogs and pigeons behaving with some spontaneity, while in monkeys and humans cortical damage causes lasting paralysis. The hemispheres carry native emotions and instincts.",
+        "q": "Wider and completer observations show us both that the lower centres are more spontaneous, and that the hemispheres are more automatic, than the Meynert scheme allows.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Every nerve centre was once an organ of choice",
+        "l": "All centres begin by feeling, preferring and seeking ends; evolution pushes the lower ones toward automatism and the higher ones toward intellect.",
+        "k": "join",
+        "b": "Prudence shows the hemispheres doing what lower centres cannot, and the corrected switchboard shows the difference is one of degree. Put together, every centre is at bottom an intelligent organ. Functions that can safely become uniform sink toward the spinal cord, and functions needing delicate adaptation move up into the growing hemispheres.",
+        "q": "All nervous centres have then in the first instance one essential function, that of 'intelligent' action.",
+        "p": "Ch. II"
+       }
+      ]
+     },
+     {
+      "t": "Functions are localized, faculties are not",
+      "l": "Movement, sight, hearing and touch map onto regions of the cortex, but complex abilities like speech use much of the brain.",
+      "c": [
+       {
+        "t": "The cortex has motor and sensory zones",
+        "l": "Movements leave the brain from the area around the fissure of Rolando, vision depends on the occipital lobes, and hearing on the temporal lobes.",
+        "b": "The evidence comes from electric stimulation, removal of tissue, degeneration of nerve tracts, and human brain disease. The experimenters quarreled bitterly; James notes that localization 'seems to have a peculiar effect on the temper' of those who study it.\n\nHe adds a point of logic. Losing a function after an operation does not prove the removed part was its seat, but keeping the function proves it was not.",
+        "e": "A dog with its fore-paw motor area removed can still jump and bite as hard as before, but stands with the paw folded under and can no longer 'give the paw' on command."
+       },
+       {
+        "t": "Aphasia shows speech is many linked centres",
+        "l": "Broca's and Wernicke's cases show speech breaking in different ways depending on which centre, or which link between centres, is damaged.",
+        "b": "Damage to the lowest left frontal convolution leaves a patient able to laugh and sing but not to speak. Temporal damage brings word-deafness. Mental blindness is a loss of links between what we see and its meaning: one patient called a clothes-brush a pair of spectacles and an apple a portrait of a lady.",
+        "q": "There is no 'centre of Speech' in the brain any more than there is a faculty of Speech in the mind.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Lost functions return in two ways",
+        "l": "After brain injury, functions come back partly because shock from the wound wears off and partly because the remaining parts learn new routes.",
+        "b": "Goltz and Brown-Sequard stressed inhibition: the irritated wound temporarily suppresses distant parts. But taking out the matching centre on the other side does not bring the old paralysis back, which suggests some parts take on new duties. A current has to run out somewhere, and once it hits its old exit by chance, the satisfaction fixes the new path.",
+        "q": "both the vicarious theory and the inhibition theory are true in their measure",
+        "p": "Ch. II"
+       },
+       {
+        "t": "The cortex is a field of currents, sensory and motor at once",
+        "l": "Brain regions are best seen as places where currents flow in from the senses and out to the muscles, with consciousness riding along.",
+        "k": "join",
+        "b": "Mapped zones, speech built from linked centres, and recovery by new routes all point to one picture. The so-called motor centre is only the mouth of a funnel through which currents from elsewhere pour. Consciousness is mostly of things seen when the stream is strongest in the occipital lobes, of things heard when it is strongest in the temporal lobes. For personal consciousness, the cortex is the sole organ.",
+        "q": "The whole cortex, inasmuch as currents run through it, is both.",
+        "p": "Ch. II"
+       }
+      ]
+     },
+     {
+      "t": "Brain work shows in summing, timing, blood and heat",
+      "l": "Weak stimuli add up, nerve reactions take measurable time, and blood and heat rise in the active brain, while popular phosphorus myths add nothing.",
+      "b": "Summation: several stimuli, each too weak on its own, together trigger a discharge. We use this when we try many cues to recall a name.\n\nReaction time, the gap between a signal and a response, runs about one to three tenths of a second. James argues the fastest reactions are prepared reflexes, not acts of perception and will. Mosso's balanced table tipped toward the head the moment a subject began to think. Blood follows brain activity rather than causing it. As for 'no phosphorus, no thought', one could just as well say 'no water, no thought'.",
+      "q": "The reaction whose time is measured is, in short, a reflex action pure and simple, and not a psychic act.",
+      "p": "Ch. III",
+      "e": "Street hawkers stand in a row because a passer-by will often buy from the last one what he refused to buy from the first."
+     },
+     {
+      "t": "Habit is the brain's plasticity at work",
+      "l": "Living nerve tissue gives way to repeated currents but keeps the new shape, so what we do often becomes easy and automatic.",
+      "b": "Plasticity means a structure weak enough to yield to an influence but strong enough not to yield all at once. A coat comes to fit the body, a lock works better with use, and paper folds more easily along an old crease. A current that has once run through a path makes that path easier to run through again.",
+      "q": "an organ in which currents pouring in from the sense-organs make with extreme facility paths which do not easily disappear",
+      "p": "Ch. IV",
+      "c": [
+       {
+        "t": "Habit frees the mind by running chains on its own",
+        "l": "In a practiced action, the feeling of each movement triggers the next, so attention can be somewhere else.",
+        "b": "A learner chooses each step against wrong alternatives. An expert starts the chain with a single cue and it runs off by itself. That is why we wind our watch on taking off a waistcoat in the daytime, and why James, back in Paris after ten years, found himself climbing the stairs to his old lodging.",
+        "q": "habit diminishes the conscious attention with which our acts are performed",
+        "p": "Ch. IV",
+        "e": "Few people can say which sock they put on first, yet the hand never makes a mistake."
+       },
+       {
+        "t": "Habit is the flywheel of society",
+        "l": "Habit keeps people in their trades, classes and characters, and by about thirty most characters have set like plaster.",
+        "b": "Habit keeps the fisherman at sea through winter and the miner in his darkness. Professional mannerisms settle on the young doctor or minister by twenty-five. Personal habits like accent and manners are fixed even earlier, before twenty.",
+        "q": "Habit is thus the enormous fly-wheel of society, its most precious conservative agent.",
+        "p": "Ch. IV",
+        "e": "A joker shouts 'Attention!' at a discharged veteran carrying home his dinner, and the man drops his hands and loses his mutton and potatoes in the gutter."
+       },
+       {
+        "t": "Rules for building a good habit",
+        "l": "Start strongly, allow no exceptions, act on every resolution at once, and exercise effort a little each day.",
+        "b": "- Launch the new habit with as strong an initiative as possible, for example by making a public pledge.\n- Never allow a lapse until the habit is rooted; one slip undoes many turns of the ball of string.\n- Act at the first chance on every resolve. Good feelings that never turn into deeds weaken future resolve, as with Rousseau preaching motherly nursing while sending his own children to the foundling hospital.\n- Do something hard for no reason every day or two, like paying insurance against the day of need.",
+        "q": "Never suffer an exception to occur till the new habit is securely rooted in your life.",
+        "p": "Ch. IV",
+        "e": "After being moved at a concert, do something with the feeling, even if it is only speaking kindly to your aunt."
+       },
+       {
+        "t": "We are spinning our own fates",
+        "l": "Every act leaves a trace, so vice and expertise both pile up silently, and steady daily work reliably makes a person competent.",
+        "k": "join",
+        "b": "Chains of action that run themselves, characters that set, and deliberately built habits all come from the same fact: the nervous system grows to the way it is used. Rip Van Winkle may say 'I won't count this time', but down among his nerve-cells the molecules are counting it. The good side is that a young person who keeps faithfully busy will wake one morning to find themselves one of the competent ones of their generation.",
+        "q": "We are spinning our own fates, good or evil, and never to be undone.",
+        "p": "Ch. IV"
+       }
+      ]
+     },
+     {
+      "t": "A plastic web of paths underlies all thought",
+      "l": "Taken together, the brain is tissue in which currents run along paths, the most worn paths win, and new paths form with use.",
+      "k": "join",
+      "b": "The hemispheres add long loops through memory. Localized regions are linked by tracts. Weak currents sum, and recovery after injury means currents finding new exits. Habit shows such paths deepening with use. This single picture of currents and paths is what James later uses to explain association and memory.",
+      "c": []
+     }
+    ]
+   },
+   {
+    "t": "Consciousness is a real, whole agent",
+    "l": "Feelings are not idle side-effects of brain work, and they are not built out of tiny feeling-atoms; each thought is a whole that can make a difference.",
+    "c": [
+     {
+      "t": "The automaton theory rests on taste, not proof",
+      "l": "Huxley and Clifford said feelings are like a steam-whistle that changes nothing in the engine, but their case is really a preference for tidy physics.",
+      "b": "If reflexes are mechanical, why not say the hemispheres are just a bigger reflex machine, with feeling as a melody floating off it? But arguments from continuity cut both ways: you can level down to machinery or level up to dim feeling in the spinal cord.\n\nIt is hard to imagine an idea of a beefsteak binding two molecules together, but since Hume it has been just as hard to imagine anything binding them. James calls pressing the theory on a priori grounds an 'unwarrantable impertinence' in the present state of psychology.",
+      "q": "We are conscious automata.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Consciousness loads the dice of an unstable brain",
+      "l": "A complex brain can respond to tiny cues but behaves erratically; consciousness, by favoring some outcomes, steers it toward the creature's interests.",
+      "b": "A low brain does a few things perfectly. A high brain does many things at the slightest hint, which also makes it hit-or-miss, like dice thrown forever on a table. Consciousness is always selecting and emphasizing. If it works on the brain at all, it would load those dice.",
+      "q": "The brain is an instrument of possibilities, but of no certainties.",
+      "p": "Ch. V",
+      "c": [
+       {
+        "t": "Feeling is strongest where choice is hardest",
+        "l": "Consciousness flares when nervous action hesitates and fades in smooth habit, just as you would expect from a steering organ.",
+        "b": "Habitual acts are in no danger of going astray, so they need no outside help. Before a dangerous leap, consciousness is agonizingly intense. If feeling did nothing, this distribution would be meaningless.",
+        "q": "Consciousness, for example, is only intense when nerve-processes are hesitant.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Pleasure tracks what helps us",
+        "l": "Pleasures usually go with beneficial experiences and pains with harmful ones, which makes sense only if feelings affect action.",
+        "b": "Natural selection would weed out a creature that enjoyed suffocation only if that enjoyment made it hold its head under water. If feelings had no effect, nothing would stop burning from feeling delightful and breathing from feeling agonizing.",
+        "q": "pleasures are generally associated with beneficial, pains with detrimental, experiences",
+        "p": "Ch. V"
+       },
+       {
+        "t": "With consciousness, real ends enter the world",
+        "l": "Without a mind, survival is only a possible outcome; with one, it becomes a goal the organs must serve.",
+        "k": "join",
+        "b": "Feeling peaking at moments of choice, and pleasure lining up with benefit, are both what a steering organ would produce. Physically, survival is only an onlooker's 'if'. Once a consciousness appears, it becomes a 'shall'. Every actual consciousness feels itself to be a fighter for ends, with knowing mostly in the service of those ends.",
+        "q": "Real ends appear for the first time now upon the world's stage.",
+        "p": "Ch. V"
+       }
+      ]
+     },
+     {
+      "t": "Feelings cannot add themselves together",
+      "l": "The idea that big feelings are sums of tiny unfelt ones, 'mind-dust', makes no sense, because many feelings side by side never make one feeling of them all.",
+      "b": "Evolutionists who want unbroken continuity must put consciousness into every atom of the original nebula and let it pile up into minds. Spencer argued that a musical tone is built from rapid separate shocks. James answers that the fusing can happen in the nerves, which produce one simple process in the cortex that corresponds to one simple feeling.",
+      "c": [
+       {
+        "t": "Twelve men, twelve words, no sentence",
+        "l": "A whole needs some one thing for the parts to act on; separate feelings stay separate.",
+        "b": "All the combinations we know are effects that units produce on something outside themselves. Water's new properties are simply its atoms' combined effects on our senses. In the same way, the taste of lemonade does not contain the taste of lemon and the taste of sugar. It is a new taste that resembles both.",
+        "q": "Take a sentence of a dozen words, and take twelve men and tell to each one word.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "There are no unconscious ideas",
+        "l": "Ten supposed proofs of unconscious thinking are better explained by quick forgetting, split-off consciousness, or brain processes with no idea attached.",
+        "b": "Leibniz said we must hear each wave to hear the sea. That is the fallacy of division: one ounce does not move a balance at all, and its movement begins only with the full pound. When attention later finds new elements in a sound, or we realize we have been in love for weeks, what happens is a new feeling about the same object, not an old feeling becoming conscious.",
+        "q": "There is only one 'phase' in which an idea can be, and that is a fully conscious condition.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Each thought is a new, integral fact",
+        "l": "A complex state of mind is a single new psychic fact, not a bundle of older pieces, even when it knows many things.",
+        "k": "join",
+        "b": "If feelings cannot combine without something for them to act on, and there are no hidden unconscious pieces to do the combining, then each state of mind is simply itself. It may emerge when certain brain conditions come together, but it emerges as a new whole, not as an assembled sum.",
+        "q": "Atoms of feeling cannot compose higher feelings, any more than atoms of matter can compose physical things!",
+        "p": "Ch. VI"
+       }
+      ]
+     },
+     {
+      "t": "Whole thought goes with whole brain state",
+      "l": "The safest formula pairs each total state of consciousness with the brain's total activity at that moment, and leaves how the two connect a mystery.",
+      "b": "Even this is not tidy, because 'the entire brain' is not a single physical fact. Physically there are only molecules. A 'pontifical cell' or a Soul that brain events act on would solve the logic but not the physiology. James finds the Soul the line of least logical resistance, yet he sets it aside for the book and keeps to bare correlation. He refuses to make a comfort of defeat by worshipping 'the Unknowable'.",
+      "q": "Better live on the ragged edge, better gnaw the file forever!",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Speak of ideas as causes",
+      "l": "Since nothing is gained by breaking with common sense, psychology may treat feelings as forces that strengthen or check brain currents.",
+      "k": "join",
+      "b": "The case for automatism is a matter of taste; consciousness looks like a steering organ; and each thought is a real whole that matches a whole brain state. So feelings can be treated as causes in their own right. They create nothing new, but they tip the balance among currents already there, and that is what the later chapters on attention and will rely on.",
+      "q": "The feelings can produce nothing absolutely new, they can only reinforce and inhibit reflex currents which already exist",
+      "p": "Ch. V"
+     }
+    ]
+   },
+   {
+    "t": "Thought flows as a personal, changing stream",
+    "l": "Start from the plain fact that thinking goes on, and you find it owned, always changing, unbroken, and about things beyond itself.",
+    "b": "Most books start from simple sensations and build upward. James says nobody ever had a simple sensation by itself, since these are products of trained attention. If English allowed it, we would say 'it thinks' the way we say 'it rains'.",
+    "q": "The first fact for us, then, as psychologists, is that thinking of some sort goes on.",
+    "p": "Ch. IX",
+    "c": [
+     {
+      "t": "Every thought is somebody's thought",
+      "l": "Thoughts come grouped into personal minds, and no thought ever directly sees a thought in another person's mind.",
+      "b": "The basic psychic fact is not 'thought' but 'my thought'. Even the split-off consciousness of hysterics takes personal form. Janet's patient Lucie had a hidden self that answered whispered questions in writing and, once asked, chose the name 'Adrienne'.",
+      "q": "The breaches between such thoughts are the most absolute breaches in nature.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "No state of mind ever comes back the same",
+      "l": "We meet the same objects again, but our feeling of them is never identical, because the brain and our whole history have changed.",
+      "b": "What comes back is the same object, not the same sensation. A painter must paint sunlit grass bright yellow and shaded grass dark brown, yet we call it all the same green. Moods, age and fatigue alter how things feel, and every brain state carries traces of everything that came before.",
+      "q": "A permanently existing 'idea' or 'Vorstellung' which makes its appearance before the footlights of consciousness at periodical intervals, is as mythological an entity as the Jack of Spades.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "Thought feels continuous within each mind",
+      "l": "Within one mind there are no felt breaks; even time gaps and sudden contrasts are bridged.",
+      "c": [
+       {
+        "t": "Gaps and shocks don't cut the stream",
+        "l": "After sleep we rejoin our own past by its familiar warmth, and a thunderclap is heard as breaking a silence, not as a fresh start.",
+        "b": "When Peter and Paul wake in the same bed, each reaches back only to his own stream. Objects come and go in jolts, but the thought of them does not break, any more than a bamboo joint is a break in the wood.",
+        "q": "what we hear when the thunder crashes is not thunder pure, but thunder-breaking-upon-silence-and-contrasting-with-it",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Transitive parts carry feelings of relation",
+        "l": "Thought alternates between resting places and quick flights, and the flights are real feelings of relation, such as 'and', 'if' and 'but'.",
+        "b": "Like a bird's life, the stream is made of flights and perchings. The flights are hard to catch: stopping one is like trying to see a snowflake crystal in a warm hand. Sensationalists therefore denied that feelings of relation exist, and intellectualists handed relations over to a superior 'pure Thought'. Both were wrong.",
+        "q": "We ought to say a feeling of and, a feeling of if, a feeling of but, and a feeling of by, quite as readily as we say a feeling of blue or a feeling of cold.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "A fringe of dim relations surrounds every image",
+        "l": "Each definite image comes surrounded by a faint sense of where it came from, where it is heading, and how it fits.",
+        "b": "Traditional psychology talks as if a river were nothing but pailfuls and spoonfuls of water. Between them flows free water. James calls the faint influence of dawning and dying brain processes the 'fringe', or psychic overtone. It gives each image its meaning, as overtones give each instrument its voice.",
+        "q": "It is just this free water of consciousness that psychologists resolutely overlook.",
+        "p": "Ch. IX",
+        "c": [
+         {
+          "t": "An absence can be an intense feeling",
+          "l": "The gap left by a forgotten name is not empty: it has a shape, rejects wrong names, and feels different for each name.",
+          "b": "It beckons in a direction and makes us tingle when we are close. The blank rhythm of a forgotten verse can dance in the mind, waiting for its words.",
+          "q": "The feeling of an absence is toto cœlo other than the absence of a feeling.",
+          "p": "Ch. IX",
+          "e": "Vainly trying to recall the name Spalding feels quite unlike vainly trying to recall the name Bowles."
+         },
+         {
+          "t": "We feel meaning before the words arrive",
+          "l": "The intention to say something is a definite state, and a reader senses the grammar to come, which lets grammatical nonsense slip by and makes slips easy to catch.",
+          "b": "A listener half asleep will still correct 'casualty' for 'causality'. A sentence about birds making the air 'moist, cool, and pleasant' passes unnoticed because the vocabulary and grammar fit. Hegel's darker passages may owe their felt rationality to the same thing.",
+          "q": "One may admit that a good third of our psychic life consists in these rapid premonitory perspective views of schemes of thought not yet articulate.",
+          "p": "Ch. IX"
+         },
+         {
+          "t": "Give the vague its place",
+          "l": "Psychology must accept these vague, nameless feelings as real and important parts of the mind.",
+          "k": "join",
+          "b": "The shaped gap of a forgotten name and the felt shape of a sentence still to come both show that much of the mind is direction and tendency, not definite images. A psychology that counts only clear images misses most of what thinking actually is.",
+          "q": "It is, in short, the re-instatement of the vague to its proper place in our mental life which I am so anxious to press on the attention.",
+          "p": "Ch. IX"
+         }
+        ]
+       },
+       {
+        "t": "Only the conclusion matters, not the imagery",
+        "l": "What counts in a train of thinking is its conclusion; the imagery that leads there, whether words, pictures or other signs, can differ wildly between thinkers.",
+        "b": "Thought is a kind of algebra. We operate on signs without filling them in. One man who could picture nothing of his breakfast table still managed it perfectly through words. The deaf-mute Ballard, before he had any language, puzzled over how the world came into being, thinking in images alone.",
+        "q": "For the important thing about a train of thought is its conclusion.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "A stream, not a chain",
+        "l": "Consciousness is best described as a stream of thought, not a train of separate pieces.",
+        "k": "join",
+        "b": "Gaps are bridged, flights carry felt relations, a fringe binds each image to its neighbors, and conclusions matter more than the stepping stones. 'Chain' and 'train' are therefore the wrong metaphors. 'River' or 'stream' fit, and James names it the stream of thought.",
+        "q": "It is nothing jointed; it flows.",
+        "p": "Ch. IX"
+       }
+      ]
+     },
+     {
+      "t": "Thought knows objects beyond itself",
+      "l": "Thought seems to deal with things independent of it, and our belief in an outer reality comes from many thoughts meeting the same thing.",
+      "b": "A brand-new taste in the throat is just 'that taste' until a doctor says 'now you know what heartburn is', and it becomes something that exists outside you. Under ether, people report objects present but no self.",
+      "q": "Sameness in a multiplicity of objective appearances is thus the basis of our belief in realities outside of thought.",
+      "p": "Ch. IX",
+      "c": [
+       {
+        "t": "The object is the whole thought content",
+        "l": "The true object of a thought is everything it thinks, exactly as it thinks it, not just its main topic.",
+        "b": "Saying the thought is 'about Columbus' either leaves out its content or adds things it did not contain. 'He was a daring genius' is not, for that moment, fully Columbus at all.",
+        "q": "the Object of your thought is really its entire content or deliverance, neither more nor less.",
+        "p": "Ch. IX",
+        "e": "The object of the thought 'Columbus discovered America in 1492' is the whole Columbus-discovered-America-in-1492, not Columbus or America alone."
+       },
+       {
+        "t": "Acquaintance versus knowledge-about",
+        "l": "There are two kinds of knowing: bare acquaintance, like seeing blue, and knowledge about a thing, which grasps its relations.",
+        "b": "Many languages mark the difference, as German does with kennen and wissen. Acquaintance cannot be passed on in words: you cannot describe blue to a blind man. The difference between the two comes down mostly to whether a fringe of relations is present.",
+        "q": "Through feelings we become acquainted with things, but only by our thoughts do we know about them.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Knowing need not include knowing oneself",
+        "l": "A thought can know an object without also thinking of itself as the knower; that reflective step comes later.",
+        "k": "join",
+        "b": "If the object is the full content of a thought, and acquaintance can be bare, then nothing requires the self to appear in every act of knowing. Kant, Hamilton and Green said every knowing must know that it knows. James calls that the psychologist's fallacy: we can dream without dreaming that we dream.",
+        "q": "thought may, but need not, in knowing, discriminate between its object and itself.",
+        "p": "Ch. IX"
+       }
+      ]
+     },
+     {
+      "t": "What is thought together is thought in one pulse",
+      "l": "Even a complex object like 'the pack of cards is on the table' is known in one undivided state, which shifts its emphasis word by word.",
+      "k": "join",
+      "b": "Owned, never repeating, continuous and fringed, each moment of the stream holds its whole object at once. Associationists say a complex thought is many ideas fused. Their opponents say an Ego must tie the ideas together. Both start from the same false idea of separate pieces.\n\nAs the sentence is spoken, each word is suffused with the whole meaning, so the cards are most prominent at one moment and the table at another, while the whole object is present throughout.",
+      "q": "There is no manifold of coexisting ideas; the notion of such a thing is a chimera.",
+      "p": "Ch. IX"
+     }
+    ]
+   },
+   {
+    "t": "The self is a known me and a knowing I",
+    "l": "The self has two sides: the 'me', everything we count as ours, and the 'I', the present thought that knows and claims it.",
+    "c": [
+     {
+      "t": "The me is all a person can call his own",
+      "l": "In its widest sense, a person's self includes their body, mind, clothes, family, home, reputation and bank account.",
+      "b": "All of these stir the same kind of emotions. When they thrive we feel triumphant, and when they dwindle we feel cast down. The line between 'me' and 'mine' is hard to draw.",
+      "q": "a man's Self is the sum total of all that he CAN call his",
+      "p": "Ch. X",
+      "c": [
+       {
+        "t": "Body, clothes, family and home form the material self",
+        "l": "Our body is the innermost part of our material self, followed by our clothes, close family, home and the property we collect.",
+        "b": "Few people would choose a beautiful body in shabby clothes over an ugly one always spotlessly dressed. Possessions soaked in our own labor feel most like us, and losing them shrinks the personality itself.",
+        "e": "A scholar whose lifelong manuscript is suddenly destroyed feels personally annihilated."
+       },
+       {
+        "t": "We have as many social selves as recognizers",
+        "l": "Each person or group who holds an image of us carries one of our selves, and we show a different side to each.",
+        "b": "The youth who is demure with his teachers swaggers like a pirate among his friends. 'Honor' is our image within our own set: a priest may not flee a cholera-stricken city when a layman may. Being completely ignored by everyone would be a punishment worse than torture.",
+        "q": "a man has as many social selves as there are individuals who recognize him",
+        "p": "Ch. X"
+       },
+       {
+        "t": "The innermost self feels like motions in the head",
+        "l": "The spiritual self is our faculties and dispositions; when James watched its active core closely, it felt mostly like adjustments of the eyes, throat and breath.",
+        "b": "This core is what welcomes or rejects, attends or refuses. James found attending felt like eye adjustments, remembering like a rolling up and out of the eyeballs, and assent like the opening of the glottis. He offers this as a possibility drawn from his own introspection, not as a settled conclusion.",
+        "q": "the 'Self of selves,' when carefully examined, is found to consist mainly of the collection of these peculiar motions in the head or between the head and throat",
+        "p": "Ch. X"
+       },
+       {
+        "t": "We must stake ourselves on one self",
+        "l": "Not every possible self fits into one life, so we pick one, and only its failures really hurt.",
+        "k": "join",
+        "b": "Material, social and spiritual selves compete. A man cannot be a millionaire, a philosopher, a lady-killer and a saint at once. Men rank these selves with the body at the bottom, the spiritual self at the top, and the social selves in between. James, having staked himself on psychology, is mortified to be beaten at it but untroubled by his ignorance of Greek.",
+        "q": "So the seeker of his truest, strongest, deepest self must review the list carefully, and pick out the one on which to stake his salvation.",
+        "p": "Ch. X"
+       }
+      ]
+     },
+     {
+      "t": "Self-esteem is success divided by pretensions",
+      "l": "How we feel about ourselves depends on what we have backed ourselves to be, so lowering our claims helps as much as succeeding.",
+      "b": "James writes it as a fraction: self-esteem equals success over pretensions. A man can be ashamed to death at being only the second-best boxer in the world, while a weakling who never tried feels no shame at all.",
+      "q": "So our self-feeling in this world depends entirely on what we back ourselves to be and do.",
+      "p": "Ch. X",
+      "c": [
+       {
+        "t": "Giving up claims brings relief",
+        "l": "Letting go of a pretension feels as good as having it met, and people turn to this when struggle never ends.",
+        "b": "A man who lost every penny in the Civil War rolled in the dust and said he had never felt so free. Many Bostonians would be happier if they could give up pretending to love symphonies.",
+        "q": "To give up pretensions is as blessed a relief as to get them gratified",
+        "p": "Ch. X",
+        "e": "The happy day when we stop trying to look young, or slender."
+       },
+       {
+        "t": "Narrow selves exclude, wide selves embrace",
+        "l": "The Stoic protects himself by disowning whatever he cannot control; sympathetic people widen their self to include the good of others.",
+        "b": "Epictetus says the tyrant may kill him but cannot make him die groaning. Narrow people treat those they cannot influence as if they did not exist. Expansive people feel they share in the strength of dray-horses and the happiness of the young. Marcus Aurelius says 'O Universe, I wish all that thou wishest.'"
+       },
+       {
+        "t": "The highest social self appeals to an ideal judge",
+        "l": "When we defy our family or our set for conscience's sake, we lean on the approval of better, possibly ideal, judges.",
+        "b": "All progress in the social self replaces lower tribunals with higher ones. The highest is an ideal companion. That is why people pray: the innermost empirical self is social, and it can find its only adequate companion in an ideal world.",
+        "q": "This judge is God, the Absolute Mind, the 'Great Companion.'",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Self-love loves things, not a pure ego",
+        "l": "What we cherish in 'self-love' is our body, our reputation and our powers, objects that instinct makes interesting, not some bare principle of identity.",
+        "k": "join",
+        "b": "Lowering claims, narrowing or widening the self, and appealing to an ideal judge all shift which objects count as 'me'. That shows the warmth of self-regard attaches to objects. A baby is the most complete egoist without any thought of a pure ego, and sympathetic instincts are as primitive as selfish ones, only fewer.",
+        "q": "he identifies himself with this body because he loves it, and that he does not love it because he finds it to be identified with himself",
+        "p": "Ch. X"
+       }
+      ]
+     },
+     {
+      "t": "Personal identity is warmth plus continuity",
+      "l": "We judge past selves to be ours because they arrive with the same warm bodily feeling and connect without a break to the present.",
+      "b": "It is like a rancher sorting cattle from the open prairie by his brand. Stories of our infancy feel foreign because no warmth or continuous memory joins them to us now.",
+      "q": "The sense of our own personal identity, then, is exactly like any one of our other perceptions of sameness among phenomena.",
+      "p": "Ch. X",
+      "c": [
+       {
+        "t": "Each thought inherits its predecessor's title",
+        "l": "The present thought takes up the thought just past, with everything that thought owned, like an heir, so ownership never lapses.",
+        "b": "Kant imagined elastic balls passing on both their motion and their consciousness of it. The present thought is the hook from which the chain of past selves hangs. What it appropriates most directly is the feeling of the body and the adjustments in the head.",
+        "q": "Who owns the last self owns the self before the last, for what possesses the possessor possesses the possessed.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Soul, bundle and Ego all fail",
+        "l": "The Soul explains nothing, Hume's bundle denies real ties between experiences, and Kant's transcendental Ego is emptier still.",
+        "b": "The Soul only repeats the mental facts and labels them as its source; its promise of immortality is not one anybody wants. Hume said the self is nothing but diversity, as the Soul theorists said it is nothing but unity, yet similarity and continuity are real ties. Kant's Ego has no properties and explains nothing; his successors spell it in capitals.",
+        "q": "My final conclusion, then, about the substantial Soul is that it explains nothing and guarantees nothing.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "The passing thought is the thinker",
+        "l": "No agent behind the stream is needed: the present judging thought itself does the knowing and owning.",
+        "k": "join",
+        "b": "If ownership passes from thought to thought, and the rival theories add nothing we can check, then the verifiable thinker is just the current pulse of thought. A soul or an absolute mind may exist, but psychology does not need one to describe the facts.",
+        "q": "The passing Thought then seems to be the Thinker",
+        "p": "Ch. X"
+       }
+      ]
+     },
+     {
+      "t": "The me can change, split and alternate",
+      "l": "Memory loss, insanity, hypnosis and illness show the me rearranging, and sometimes one brain hosts several selves.",
+      "b": "False memories creep in through the stories we tell. In insanity, new bodily feelings can make the old me feel taken over by a stranger. One patient called herself 'the rat' and her real self 'the good woman'.",
+      "c": [
+       {
+        "t": "One mind can split into mutually ignorant parts",
+        "l": "In hysterics, a hidden consciousness can feel, see and write while the main self knows nothing about it.",
+        "b": "Janet whispered orders to patients busy in conversation, and their hands obeyed and wrote answers. A hand that seemed numb sensed compass points accurately when asked through writing. So a person's sincere report that they felt nothing does not prove nothing was felt.",
+        "q": "the total possible consciousness may be split into parts which coexist but mutually ignore each other",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Some people live as alternating persons",
+        "l": "People like Mary Reynolds and Ansel Bourne switched between selves that kept separate memories.",
+        "b": "Mary Reynolds woke one morning without memory, cheerful instead of melancholy, and afterward alternated between the two states for years. The preacher Ansel Bourne vanished and kept a shop as 'A. J. Brown' for two months. Under hypnosis James recovered the Brown memories but could not merge the two selves.",
+        "q": "Mr. Bourne's skull to-day still covers two distinct personal selves.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Mediums may host foreign-seeming controls",
+        "l": "In trance, some people speak or write as another person, and James urges scientists to study this rather than dismiss it.",
+        "b": "Most 'controls' speak a vague optimistic philosophy or play slangy 'Indians'. One medium James knew seemed to know facts about strangers she had never met. In the Watseka case, a girl lived for months as a neighbor's dead daughter.",
+        "q": "I am persuaded that a serious study of these trance-phenomena is one of the greatest needs of psychology",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Brain systems can slip out of gear",
+        "l": "The likely explanation is that whole systems of brain paths can be cut off from one another, each carrying its own consciousness.",
+        "k": "join",
+        "b": "Split hysterics, alternating persons and mediums all require that sets of well-organized paths stop working together, sometimes one after another and sometimes at the same time. Myers suggested the two hemispheres. James thinks the systems are more finely interwoven than that and offers no detailed theory.",
+        "c": []
+       }
+      ]
+     },
+     {
+      "t": "Call the known person me and the knower I",
+      "l": "Personality always involves an objective person who is known, and a passing subjective thought that knows it.",
+      "k": "join",
+      "b": "The me is a shifting collection of material, social and spiritual objects, charged with self-feeling, held together by warmth and continuity, and capable of splitting. The I is the present thought that judges and appropriates them. The old schools need never have quarreled if associationists had admitted the unity of each pulse of thought and their rivals had allowed that perishing pulses can remember.",
+      "q": "Hereafter let us use the words ME and I for the empirical person and the judging Thought.",
+      "p": "Ch. X"
+     }
+    ]
+   },
+   {
+    "t": "Meanings, differences and links build knowledge",
+    "l": "Beyond the bare stream, the mind holds fixed meanings, tells things apart, links them, and keeps hold of time and the past.",
+    "c": [
+     {
+      "t": "We can mean the same thing again",
+      "l": "The mind can intend to think of the same thing on different occasions, and know that it is doing so.",
+      "b": "James calls this the principle of constancy in the mind's meanings, the keel and backbone of thinking. It is a fact about our intentions, not a claim that the world really repeats itself.",
+      "q": "the mind can always intend, and know when it intends, to think of the Same.",
+      "p": "Ch. XII",
+      "c": [
+       {
+        "t": "Conceptions never change, they get replaced",
+        "l": "New knowledge comes from forming new conceptions and comparing them with old ones, not from one conception growing into another.",
+        "b": "Thirteen does not 'develop' into a prime number. We compare thirteen with the multiples of smaller numbers and find it differs from them all. Hegelians who speak of a concept unfolding are describing this badly.",
+        "q": "Conceptions form the one class of entities that cannot under any circumstances change.",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "Abstract and universal meanings are real",
+        "l": "We can mean 'color' without any particular color, or 'man' meaning all men, because the meaning rides in the fringe, not in the image.",
+        "b": "Berkeley denied abstract ideas, and Mill's version gives the case away. The same picture can mean Jones or Man in general. The universal-worship of Plato's successors, on the other hand, is sentimental: the things of worth are particular and concrete.",
+        "q": "The sense of our meaning is an entirely peculiar element of the thought.",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "Conceiving serves partial purposes",
+        "l": "Fixing meanings is a tool that sifts the world's flow for the conceiver's own aims.",
+        "k": "join",
+        "b": "Because conceptions stay fixed and can pick out any abstract or universal aspect, they act like a sieve laid over experience. Facts caught in it take on all the relations of the conception they match. What gets caught depends on what we want.",
+        "q": "This whole function of conceiving, of fixing, and holding fast to meanings, has no significance apart from the fact that the conceiver is a creature with partial purposes and private ends.",
+        "p": "Ch. XII"
+       }
+      ]
+     },
+     {
+      "t": "We start in confusion and learn to split it apart",
+      "l": "Impressions that arrive together fuse into one undivided object until experience teaches us to tell their parts apart.",
+      "b": "The associationists treated simple sensations as the starting point. James, following Martineau, says they are late products of analysis. All things fuse that can fuse, and nothing separates except what must.",
+      "q": "The baby, assailed by eyes, ears, nose, skin, and entrails at once, feels it all as one great blooming, buzzing confusion",
+      "p": "Ch. XIII",
+      "c": [
+       {
+        "t": "Likeness and difference are ultimate",
+        "l": "Not every difference is an addition: blue is not yellow plus something, and differences can be ranked in series.",
+        "b": "Reducing all difference to more or less of identical units is mind-dust theory again. We feel differences of kind directly, and we feel that some are bigger than others. Sameness is simply likeness at its extreme.",
+        "q": "the more than the more is more than the less",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "We can pick out only what we have met separately",
+        "l": "To analyze a compound we need a separate image of each part, and parts that turn up with changing companions come loose from them.",
+        "b": "If all cold things were wet, we would never tell cold from wet. Overtones become audible once you have heard them alone first. A quality met now with one thing and now with another becomes dissociated from both, and we extend its direction toward an ideal pure form.",
+        "q": "Only such elements as we are acquainted with, and can imagine, separately, can be discriminated within a total sense-impression.",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "Practice and interest sharpen discrimination",
+        "l": "Experts detect tiny differences because each term gains different associations and past larger differences guide them, while useless differences go unnoticed.",
+        "b": "Laura Bridgman recognized hands she had shaken a year earlier. Helmholtz showed we never notice the blind spot, floaters in the eye, or double images, because they tell us nothing about things. Few people notice they are half blind in one eye.",
+        "e": "Claret and burgundy blur together at first, until each flavor brings up its own name, table and occasion."
+       },
+       {
+        "t": "Fechner's measuring law adds nothing",
+        "l": "Weber's rough rule, that a noticeable increase is a fixed fraction of the stimulus, holds up, but Fechner's attempt to measure sensations in units fails.",
+        "b": "A louder sound does not contain the softer ones as parts, so a sensation is not a sum of units. James suggests Weber's law is probably a kind of friction in the nerves, and mocks the 'imperishable glory' critics still grant Fechner.",
+        "q": "the proper psychological outcome is just nothing",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "Experience grows by splitting as well as joining",
+        "l": "Knowledge advances both by breaking wholes into parts and by linking separate things into new wholes.",
+        "k": "join",
+        "b": "Ultimate likeness and difference, analysis based on separate acquaintance, and refinement by practice and interest all show the splitting side, which the associationist school almost ignored. Association, the joining side, comes next.",
+        "q": "The truth is that Experience is trained by both association and dissociation",
+        "p": "Ch. XIII"
+       }
+      ]
+     },
+     {
+      "t": "Things, not ideas, are associated",
+      "l": "What leads one thought to the next is the brain's habit, which recalls objects that were met together.",
+      "b": "The thing that does the causing is a link between brain processes. The thing linked is objects thought of. Reason does not run our trains of thought: why else would the answer to a problem arrive years later, prompted by a lady's bonnet in the street?",
+      "q": "it is THINGS, not ideas, which are associated in the mind.",
+      "p": "Ch. XIV",
+      "c": [
+       {
+        "t": "One law: brain processes that fired together fire again",
+        "l": "When two brain processes have been active together, one tends to rouse the other, and the processes that win are those pushed by many converging currents.",
+        "b": "Reciting 'I, the heir of all the ages', we go on to 'in' and not to the other line's 'one', because all the earlier words push toward 'in'. James recalls students' names by first recalling where they sit.",
+        "q": "When two elementary brain-processes have been active together or in immediate succession, one of them, on reoccurring, tends to propagate its excitement into the other.",
+        "p": "Ch. XIV"
+       },
+       {
+        "t": "Total, mixed and similarity recall differ in scope",
+        "l": "Recall may revive a whole scene, follow one interesting part, or pivot on a tiny shared quality, which gives association by similarity.",
+        "b": "Miss Bates in Jane Austen's Emma recites every detail. Most of us jump from a clock to its broken gong, to the jeweller, to gold, to a Senate bill. When the operative part shrinks to a single quality, such as roundness, the moon leads to a football. Similarity is not a separate force; it is what this narrowing produces.",
+        "q": "The similarity of two things does not exist till both things are there",
+        "p": "Ch. XIV"
+       },
+       {
+        "t": "Interest, recency, vividness and mood choose the next thought",
+        "l": "Of all the possible associates, the one that comes is usually the one that interests us, or that is recent, vivid, or in tune with our mood.",
+        "b": "'Swallow' calls up a bird for an ornithologist and swallowing for a throat doctor. James saw Goring's book and thought of suicide because he had just heard Goring had drowned himself. 'Tooth' calls up the dentist's chair rather than this morning's brushing.",
+        "q": "the prepotent items are those which appeal most to our INTEREST",
+        "p": "Ch. XIV"
+       },
+       {
+        "t": "In voluntary thought we only select",
+        "l": "When we search for a forgotten fact or the solution to a problem, the will cannot summon ideas; it only dwells on the promising ones until they pull in the answer.",
+        "b": "We hover near the gap, as we search a room for a lost object, letting associates pile up until their combined push breaks through. Mill's methods of inquiry help collect cases, but discovery still depends on the brain shooting the right way.",
+        "q": "All that the will does is to emphasize and linger over those which seem pertinent, and ignore the rest.",
+        "p": "Ch. XIV"
+       },
+       {
+        "t": "Genius is focused association by similarity",
+        "l": "Brains whose activity concentrates on small shared qualities leap across fields, and that is what marks genius off from routine thinking.",
+        "k": "join",
+        "b": "One habit law, recall of different scope, selection by interest, and voluntary lingering together explain the order of thought. What remains unexplained is why some brains focus on fine points of likeness. Watt saw that expanding steam is like a muscle or a waterfall, a moving force.",
+        "q": "Whatever the difference may be, it is what separates the man of genius from the prosaic creature of habit and routine thinking.",
+        "p": "Ch. XIV"
+       }
+      ]
+     },
+     {
+      "t": "We feel a few seconds of time directly",
+      "l": "Our immediate sense of time covers a short stretch, the 'specious present', with an earlier and a later end.",
+      "b": "A strict instant is an abstraction we never actually feel. What we feel is a short block of duration, within which we notice what came first and what came after.",
+      "q": "the practically cognized present is no knife-edge, but a saddle-back",
+      "p": "Ch. XV",
+      "c": [
+       {
+        "t": "The felt present spans about a dozen seconds",
+        "l": "From the shortest felt interval, about a five-hundredth of a second, up to roughly twelve seconds of grouped beats, we take in durations at a glance.",
+        "b": "Grouping clicks into rhythm stretches the span: forty clicks can be grasped as eight groups of five. Many observers judge an interval of about three quarters of a second most accurately."
+       },
+       {
+        "t": "Empty time is never felt as empty",
+        "l": "We sense time passing only through changes such as breath, pulse and passing words, and longer times are known through symbols and dates.",
+        "b": "Time full of interesting events seems short while it passes and long in memory; empty time is the reverse. The years shorten as we age because routine leaves memories with no content. Boredom is attention to time itself.",
+        "q": "we can no more intuit a duration than we can intuit an extension, devoid of all sensible content",
+        "p": "Ch. XV"
+       },
+       {
+        "t": "A succession of feelings is not a feeling of succession",
+        "l": "To know that one thing came after another, the mind must hold both in a single present thought.",
+        "b": "James's guess is that brain processes overlap: dying processes from just before blend with the current one, and the amount of overlap is felt as duration. A newly created man with such fading processes would feel he had already existed for a moment, as Adam was given a navel.",
+        "q": "A succession of feelings, in and of itself, is not a feeling of succession.",
+        "p": "Ch. XV"
+       },
+       {
+        "t": "The specious present is the model of all time",
+        "l": "Every longer or shorter time we imagine is built by adding or dividing this directly felt stretch.",
+        "k": "join",
+        "b": "The short span we feel, the changes that fill it, and the overlap that holds earlier and later together make up our only direct grip on time. Years and centuries are symbolic extensions of that grip, and Kant's infinite intuited time has nothing to support it.",
+        "q": "the original paragon and prototype of all conceived times is the specious present",
+        "p": "Ch. XV"
+       }
+      ]
+     },
+     {
+      "t": "Memory is a past event believed in as mine",
+      "l": "Remembering means thinking of an event in my own past, set among its surroundings and dated, with a feeling of belief attached.",
+      "b": "Primary memory is the just-past moment that has never left consciousness. Memory proper brings back something that had dropped out of it. An image that merely recurs is not a memory, any more than a clock striking today remembers yesterday's strokes.",
+      "q": "the object of memory is only an object imagined in the past (usually very completely imagined there) to which the emotion of belief adheres",
+      "p": "Ch. XVI",
+      "c": [
+       {
+        "t": "Retention is just brain paths",
+        "l": "Keeping something in memory is not storing an idea somewhere; it is the existence of brain paths that let a cue call the thing up.",
+        "b": "We search for a forgotten fact the way we search a house for a lost object, looking near its associates. The knot in a handkerchief works by linking the errand to something we are sure to see.",
+        "q": "When slumbering, these paths are the condition of retention; when active, they are the condition of recall.",
+        "p": "Ch. XVI"
+       },
+       {
+        "t": "Good memory means many links, not better tissue",
+        "l": "Native retentiveness cannot be trained, so improving memory means thinking about facts more and linking them into systems.",
+        "b": "Cramming fails because facts learned in a hurry form few links. James memorized Paradise Lost for a month and then found he learned Victor Hugo no faster than before. Actors get better at studying a part, not at sheer retention.",
+        "q": "the more other facts a fact is associated with in the mind, the better possession of it our memory retains",
+        "p": "Ch. XVI",
+        "e": "A college athlete who is a dunce at his books recalls every sporting record, because he constantly compares and arranges them."
+       },
+       {
+        "t": "Forgetting is part of remembering",
+        "l": "If we kept everything, recalling a day would take a day, so leaving most details out is what makes memory usable.",
+        "b": "Ebbinghaus, learning lists of nonsense syllables, found more than half the work lost within an hour, and only about four fifths after a month. Remembered times are foreshortened by everything they leave out.",
+        "q": "one condition of remembering is that we should forget",
+        "p": "Ch. XVI"
+       },
+       {
+        "t": "Memory is association plus an owned, dated setting",
+        "l": "To remember, the brain must revive an event together with its surroundings, and the mind must place it in its own past.",
+        "k": "join",
+        "b": "Paths make recall possible, richly linked facts make it reliable, and forgetting keeps it manageable. The setting is what turns a revived image into a memory: a picture first feels vaguely familiar, then clicks into place as a copy of a Fra Angelico seen in Florence years ago.",
+        "c": []
+       }
+      ]
+     },
+     {
+      "t": "One great mystery: brain processes yield knowing",
+      "l": "All these operations run on habit-worn brain paths, but why paths give rise to knowledge at all is one mystery, not many.",
+      "k": "join",
+      "b": "Fixed meanings, discrimination, association, the felt present and memory all rest on the same physical base of paths and overlapping currents. Some writers locate the deep puzzle only in memory, or only in relating. James says it is the same puzzle everywhere, so psychology's task is simply to find which brain processes go with which kinds of knowing.",
+      "q": "why not 'pool' our mysteries into one great mystery, the mystery that brain-processes occasion knowledge at all?",
+      "p": "Ch. XVI"
+     }
+    ]
+   },
+   {
+    "t": "Each mind carves its world by choosing",
+    "l": "At every level, from the senses to ethics, consciousness picks out a few things from a chaos and lets the rest go, so each mind lives in a world it partly selected.",
+    "k": "join",
+    "b": "This is the stream's fifth character and the thread joining the whole book. A science of minds, a brain of competing paths, consciousness as a fighter for ends, a stream with interest-laden fringes, a self staked on chosen selves, and knowing by selected sames all come down to selection. The mind works on its data as a sculptor works on stone.",
+    "q": "Other minds, other worlds from the same monotonous and inexpressive chaos!",
+    "p": "Ch. IX",
+    "c": [
+     {
+      "t": "The senses already select",
+      "l": "Each sense organ responds to a narrow band of physical motion and ignores the rest, turning a featureless continuum into a world of sharp contrasts.",
+      "b": "There is probably no sharp break in nature between violet and ultra-violet light. What we call 'things' are groups of qualities that happen to interest us. We even choose one view, a square table seen from above, as an object's 'true' shape.",
+      "q": "what are our very senses themselves but organs of selection?",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "Attention takes one of several possible objects",
+      "l": "Attention is the mind taking hold, clearly and vividly, of one object or train of thought out of several, and letting the others go.",
+      "b": "English empiricists ignored attention because it spoils the story of a passive mind stamped by experience. But dogs raised among the Vatican statues would never become art critics. They would become experts in the smells at the bases of the pedestals. The opposite of attention is the dazed, scattered state of distraction.",
+      "q": "It is the taking possession by the mind, in clear and vivid form, of one out of what seem several simultaneously possible objects or trains of thought.",
+      "p": "Ch. XI",
+      "c": [
+       {
+        "t": "We can attend to only a little at once",
+        "l": "One complex object fills each pulse of thought; with practice, two or three very habitual tasks can run side by side.",
+        "b": "Most people can see about six marbles at a glance unless they group them. Paulhan recited one poem while writing another, but only easy, different tasks combine well."
+       },
+       {
+        "t": "Attention is passive or voluntary, immediate or derived",
+        "l": "We attend because something is strong or interesting in itself, because it is linked to something interesting, or by effort for the sake of a further interest.",
+        "b": "Children's attention flies to any vivid stimulus. Schoolboys perk up the moment the teacher starts an anecdote. Archimedes did not notice Syracuse falling around him. Geniuses seem to attend for hours, but their flowing ideas do it for them.",
+        "q": "But it is their genius making them attentive, not their attention making geniuses of them.",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "Attending sharpens perception, memory and speed",
+        "l": "What we attend to we perceive more clearly, tell apart better, remember better and respond to faster.",
+        "b": "Painters can warm or cool a scene by attending to its reds or its blues. Expectant attention shortens reaction times, sometimes to nothing, when the movement is fully prepared. Over a lifetime these choices add up to a whole universe.",
+        "q": "each of us literally chooses, by his ways of attending to things, what sort of a universe he shall appear to himself to inhabit.",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "Attention is organ adjustment plus inner preparation",
+        "l": "Attending means adjusting the sense organs and forming an inner image of what we expect, which goes out to meet the impression.",
+        "b": "Lewes called the image 'preperception'. We see the overtone once we have heard it alone, and we read 'paddle your own canoe' in 'pas de lieu Rhone que nous' once it has been pointed out. Habitual noises such as a ticking clock or a mill fall out of notice because they lead nowhere.",
+        "q": "The image in the mind is the attention",
+        "p": "Ch. XI",
+        "e": "A lover hears a faint tap on the window that would never be noticed if it were not a signal."
+       },
+       {
+        "t": "Sustained attention is renewed choice",
+        "l": "Voluntary attention lasts only seconds and has to be brought back again and again, which is the root of judgment, character and will.",
+        "k": "join",
+        "b": "Limited span, the different kinds of interest, attention's effects and its preparatory images all mean attention must keep being renewed. An object we stare at without change disappears, so we keep attention by asking new questions about the object. Education should knit new material onto interests the pupil already has.",
+        "q": "the faculty of voluntarily bringing back a wandering attention, over and over again, is the very root of judgment, character, and will.",
+        "p": "Ch. XI"
+       }
+      ]
+     },
+     {
+      "t": "Reasoning, art and ethics are selection too",
+      "l": "Reasoning picks the right part of a problem, art leaves out whatever clashes, and ethics chooses which interest, and which self, will rule.",
+      "b": "Four travelers in Europe come home with four different Europes: pictures, prices, theatres, or their own broodings. A genius sticks his bill in at the right point. In a moral crisis the choice is between possible future characters.",
+      "q": "The problem with the man is less what act he shall now choose to do, than what being he shall now resolve to become.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "A little more attention may decide a life",
+      "l": "If the effort to attend is a real force, its margin of a second decides which ideas win, which acts follow, and who we become.",
+      "k": "join",
+      "b": "Senses that filter, attention that must keep choosing, and reasoning and ethics that select all point here. The mechanist says the effort is a by-product, like the feeling of a river's eddy. James grants that this is possible but not proven, and for ethical reasons he sides with effort as a cause. If it is, history and our lives really are being decided moment by moment.",
+      "q": "the whole drama of the voluntary life hinges on the amount of attention, slightly more or slightly less, which rival motor ideas may receive.",
+      "p": "Ch. XI"
+     }
+    ]
+   }
+  ]
+ }
+}

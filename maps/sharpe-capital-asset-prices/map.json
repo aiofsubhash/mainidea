@@ -1,0 +1,303 @@
+{
+ "slug": "sharpe-capital-asset-prices",
+ "title": "Capital Asset Prices With and Without Negative Holdings",
+ "author": "William F. Sharpe",
+ "year": "1990",
+ "kind": "talk",
+ "themes": [
+  "Science and thinking",
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Nobel Lecture, December 7, 1990, as printed in Economic Sciences 1990 (printed page numbers 312 to 332)"
+ },
+ "tree": {
+  "t": "Fewer trading frictions mean better-shared risk",
+  "l": "Sharpe argues that markets share risk best when anyone can hold any position, that real limits like bans on short selling pull markets away from that ideal, and that inventions like stock index futures pull them back toward it.",
+  "b": "The lecture has three steps. First, Sharpe lays out the Capital Asset Pricing Model (CAPM), an ideal world with no trading costs or rules, where risk ends up with the people best able to carry it.\n\nSecond, he removes one freedom, the ability to hold a *negative* amount of an asset (to borrow money or sell short), and shows how the model's clean results start to bend.\n\nThird, he shows how a real invention, the stock index futures contract, gives back much of that lost freedom. The general lesson: every cost or constraint on trading moves an economy further from sharing risk well.",
+  "q": "The greater the costs and constraints associated with the purchase and sale of securities, the farther will an economy be from the goal of allocating risk to those most able and willing to bear it.",
+  "p": 330,
+  "c": [
+   {
+    "t": "A Nobel lecture on a 25-year-old model",
+    "l": "Sharpe gave this talk on receiving the 1990 Nobel Prize in economics, honoring the CAPM he had developed in the early 1960s.",
+    "b": "Sharpe built the CAPM in his 1961 thesis and his 1964 paper. John Lintner and Jan Mossin reached similar results independently, and Sharpe credits them. Over the next 25 years others extended the model to cover inflation, taxes, the absence of a safe asset, transaction costs, limits on short selling and more. Rival models also appeared, most notably Stephen Ross's Arbitrage Pricing Theory.\n\nSharpe adds a joke about himself: a key proof in his first CAPM paper sat in a footnote, so he puts most formulas in footnotes again here.",
+    "q": "a subject with which I have been associated for over 25 years",
+    "p": 312,
+    "k": "context"
+   },
+   {
+    "t": "The CAPM: a frictionless benchmark",
+    "l": "In a world with no trading limits, prices settle so that an asset's expected reward depends only on how much it moves with the whole market.",
+    "b": "The CAPM imagines many investors with the same information, each building the best portfolio for their own taste for risk. They trade until supply equals demand. The model then asks what prices, and so what expected returns, must hold in that balance.\n\nThe answers are strikingly simple, and they become the yardstick for everything else in the lecture.",
+    "c": [
+     {
+      "t": "Prices emerge from many optimizing investors",
+      "l": "The CAPM describes how markets set prices, but it gets there by assuming each investor follows the best rules for choosing a portfolio.",
+      "b": "Economists split theories into *normative* (how you should act) and *positive* (how the world works). Harry Markowitz's portfolio theory is normative: it tells one person how to invest. The CAPM is positive: it explains market prices.\n\nBut positive models usually rest on normative ones. The CAPM assumes everyone follows Markowitz, then adds up their choices to find a market balance (an *equilibrium*).\n\nSharpe also contrasts *utility-based* models, which assume a lot about what investors want, with *arbitrage-based* models, which assume only that no free money is left lying around. The CAPM is utility-based, so it says more, at the cost of stronger assumptions.",
+      "q": "This is clearly the case with the CAPM, which explicitly assumes that investors follow the prescriptions of Markowitz’ portfolio theory.",
+      "p": 314
+     },
+     {
+      "t": "Investors weigh expected return against variance",
+      "l": "Each investor wants a high average return but dislikes how widely results can swing, and each trades one for the other at a personal rate.",
+      "b": "**Expected return** is the average result you would anticipate. **Variance** measures how spread out the possible results are, so it stands for risk.\n\nEach investor has a **risk tolerance**: how much extra variance they would accept for a bit more expected return. Dividing variance by risk tolerance gives a *risk penalty*. Subtract it from expected return and you get a risk-adjusted score, the safe return that would feel just as good.\n\nThe model looks only one period ahead and only at these two numbers. That is very simple, but it captures much of what investors care about and is easy to build on.",
+      "q": "It is a highly parsimonious characterization of investors’ goals",
+      "p": 315,
+      "e": "A retiree might accept a slightly lower average return for much smaller swings, while a young saver might accept big swings for a higher average."
+     },
+     {
+      "t": "Every holding earns the same marginal payoff",
+      "l": "In a best portfolio, moving one more dollar from any asset to any other cannot make the investor happier.",
+      "b": "If one asset gave more satisfaction per extra dollar than another, you could shift money toward it and do better. So at the best mix, the extra benefit (*marginal utility*) of every asset is equal.\n\nWhat counts for an asset is its *covariance* with the investor's portfolio: how much it moves together with everything else held. An asset that rises when the rest falls lowers overall risk.\n\nWhen all investors' conditions are averaged, weighted by wealth, two group-level quantities appear: society's average risk tolerance, and each asset's covariance with the **market portfolio**, which holds every security in proportion to its total value."
+     },
+     {
+      "t": "Expected return rises in a straight line with beta",
+      "l": "In equilibrium, an asset's expected return equals a base rate plus a fixed reward times its beta, its sensitivity to the whole market.",
+      "b": "**Beta** measures how much an asset tends to move when the market moves. A beta of 1 moves with the market; 2 moves twice as much; 0 does not track it at all.\n\nThe CAPM says expected returns line up on a straight line against beta. Drawn as a graph, this is the **security market line**. Because portfolios are just averages of their parts, the same line holds for any portfolio too. Many consider this the model's most important single result.",
+      "c": [
+       {
+        "t": "Only market risk is rewarded",
+        "l": "An asset earns extra return for the risk it shares with the market, not for its total ups and downs.",
+        "b": "Part of an asset's risk comes from the economy as a whole, and part is unique to it. The unique part can be spread away by holding many assets, so the market does not pay you for carrying it. Only the shared, market part earns a premium. This overturns a common belief that riskier assets in general pay more.",
+        "q": "It shows that expected returns will be linearly related to market risk, but not, as often believed, to total risk",
+        "p": 319,
+        "e": "A small drug company betting on one trial can swing wildly, yet if those swings have nothing to do with the economy, investors expect little extra return for holding it."
+       },
+       {
+        "t": "The price of risk falls as society tolerates more",
+        "l": "The extra return the market pays for each unit of risk is lower when investors as a group are braver.",
+        "b": "Applying the line to the market portfolio itself (whose beta is exactly 1) gives the **risk premium**: how much more the market is expected to earn than the base rate. Per unit of variance, this premium is inversely related to society's wealth-weighted risk tolerance. If investors become more willing to bear risk, they bid up risky assets and the reward for risk shrinks.",
+        "q": "As the equation shows, it is inversely related to societal risk tolerance.",
+        "p": 319
+       },
+       {
+        "t": "With a safe asset, the base rate is the riskless rate",
+        "l": "If anyone can lend or borrow at a safe interest rate, the line starts at that rate when beta is zero.",
+        "b": "In general the line starts at the expected return on a *zero-beta* portfolio, one unconnected to the market, as Fischer Black showed. If a riskless asset exists and investors can hold it in positive or negative amounts (lend or borrow freely), that starting point equals the riskless interest rate. Sharpe assumes this from here on, which is exactly the freedom he later takes away."
+       },
+       {
+        "t": "The model fits any pattern of returns",
+        "l": "The CAPM does not assume how returns are generated, so it is compatible with factor models and the Arbitrage Pricing Theory.",
+        "b": "People often confuse the CAPM with *factor models*, which say each asset's return is driven by a few common forces plus an independent leftover. Sharpe's own early single-index model was of this kind.\n\nThe CAPM makes no such assumption. Its *characteristic line* (an asset's return plotted against the market's) only pins down the intercept, not how the leftovers relate across assets. The Arbitrage Pricing Theory says returns line up with factor sensitivities but not by how much; adding CAPM assumptions supplies the signs and sizes.",
+        "q": "As can be seen, the CAPM makes no assumptions about the “return generating process”.",
+        "p": 320
+       },
+       {
+        "t": "One line prices every asset and project",
+        "l": "Because the reward depends only on market risk, any investment can be judged by comparing its return with what the line offers at its beta.",
+        "b": "The three pieces combine: the line rewards only market risk, its slope is set by society's risk tolerance, and its start is the riskless rate. Together they give a single, simple test. Companies and governments can decide whether a project is worth it by comparing its expected return with the market return for projects of similar beta, that is, similar sensitivity to the economy.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The market portfolio is efficient",
+      "l": "Simply holding everything in proportion to its market value is the best possible portfolio for an investor with average risk tolerance.",
+      "b": "Markowitz called a portfolio **efficient** if it would be the best choice for some investor with some non-negative risk tolerance. Comparing the individual and aggregate conditions shows that an investor whose risk tolerance equals society's average satisfies every optimality condition by holding the market portfolio. So the market portfolio is efficient.",
+      "q": "More specifically, the market portfolio will be optimal for an investor with the average (societal) risk tolerance.",
+      "p": 321
+     },
+     {
+      "t": "Two funds serve everyone",
+      "l": "Every investor's best portfolio is just a mix of the safe asset and the market portfolio, in different proportions.",
+      "b": "Under CAPM conditions, any two efficient portfolios can be blended to produce every other efficient one. This is the *two-fund separation theorem*, named after James Tobin. Natural choices are the lowest-risk portfolio and the market portfolio.\n\nWhen a riskless asset exists, the lowest-risk portfolio is just that asset. Cautious investors lend (hold some safe asset plus the market). Bold investors, with above-average risk tolerance, borrow to hold more than 100% in the market. Since the market already contains safe assets, only very bold investors actually need to borrow.",
+      "q": "Thus all investors will hold combinations of the riskless asset and the market portfolio.",
+      "p": 321,
+      "e": "A cautious saver might keep 60% in a broad index fund and 40% in government bonds; a daring one might borrow to put 130% in the same index fund."
+     },
+     {
+      "t": "Hold the market, then lend or borrow",
+      "l": "In the frictionless ideal, everyone owns the same market portfolio, adjusts risk only by lending or borrowing, and risk ends up spread efficiently.",
+      "b": "The parts lock together into three key implications:\n\n- From the trade-off of return against variance and equal marginal payoffs, the **market portfolio is efficient**.\n- From two-fund separation, **every efficient portfolio is the market plus lending or borrowing**.\n- From aggregation, **expected return is a straight line in beta**.\n\nIn practice this means index funds are a natural way to invest and the security market line is a natural cost-of-capital test. Given how wealth is distributed, risk is shared as well as it can be.",
+      "q": "In the frictionless world of the CAPM, each investor chooses a portfolio that maximizes his or her utility.",
+      "p": 322,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Negative holdings are a real-world friction",
+    "l": "The CAPM assumes anyone can hold negative amounts of assets, but in real markets borrowing and short selling are costly or restricted.",
+    "b": "A *negative holding* means owing an asset instead of owning it. For the safe asset, that is borrowing money. For a stock, it is a short sale. Sharpe picks this one restriction as a typical example of the many costs and rules that keep real markets from the ideal.",
+    "c": [
+     {
+      "t": "Short selling means selling a borrowed share",
+      "l": "To short a stock you borrow a share, sell it, and promise to give a share back later.",
+      "b": "If you can use the cash from the sale however you like, a short sale really is a negative holding. But in many countries the cash is *impounded*: held as collateral, often earning little or no interest. Then the short position is worse than a true negative holding, because the seller loses the use of the money.",
+      "q": "A “short position” is achieved by borrowing an asset such as a share of stock, with a promise to repay in kind, typically on demand.",
+      "p": 322
+     },
+     {
+      "t": "Rules and customs block short positions",
+      "l": "Some investors are forbidden from shorting, and exchanges add their own limits.",
+      "b": "Some institutions, such as pension funds, are barred from short selling by explicit rules or by fear of being sued for breaking their duty of care to clients (*fiduciary standards*). Exchanges may also forbid a short sale right after a stock's price has dropped.",
+      "q": "exchanges may not allow a short sale following a previous decline in the price of the security in question.",
+      "p": 323
+     },
+     {
+      "t": "In the ideal, only borrowing is ever needed",
+      "l": "Even though the CAPM allows any negative position, in its equilibrium the only one people take is borrowing to buy more of the market.",
+      "b": "Arbitrage-based theories need short positions to work, though they cannot say who will hold them. The CAPM is sharper. Since everyone holds the market plus lending or borrowing, nobody shorts individual stocks in equilibrium. The only negative holding is borrowing at the safe rate by investors bolder than average, to buy extra market portfolio.",
+      "q": "While the CAPM assumes that investors can take negative positions in any asset, it implies that in equilibrium the only such positions taken will involve the minimum-variance portfolio.",
+      "p": 323
+     },
+     {
+      "t": "Collateral is charged position by position",
+      "l": "Real lending rules demand separate security for each short position and ignore how diversification lowers overall risk.",
+      "b": "With perfect, free monitoring, the only sensible rule would be that an investor's overall portfolio can always cover what it owes. But information is uneven and checking is costly, so brokers ask for separate collateral on each position. A diversified short book, which is much safer as a whole, is treated as a pile of separate risky bets, making it expensive.",
+      "q": "institutional arrangements for short selling have traditionally required the posting of separate collateral for each position, with little if any consideration given to the effects of diversification at the portfolio level.",
+      "p": 323
+     },
+     {
+      "t": "The pinch falls on bold investors seeking leverage",
+      "l": "The friction that matters most is that high risk-tolerance investors find it hard and costly to borrow money to buy a market-like portfolio.",
+      "b": "Put together: short sales are hampered by impounded cash and outright bans; the CAPM says the only negative position people really need is borrowing to buy the market; and position-by-position collateral makes that borrowing expensive. So the real damage is to the investors who should, in the ideal, be borrowing to carry extra market risk. To see how much this matters, Sharpe studies the extreme case where no negative holdings at all are allowed.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Without negative holdings, the CAPM bends",
+    "l": "If nobody may borrow or short, the clean CAPM results no longer hold exactly, though they may hold roughly.",
+    "b": "Sharpe keeps every CAPM assumption but adds one rule: every investor must hold zero or more of every asset. Each investor now solves a harder problem (a *quadratic programming* problem, solvable with Markowitz's critical line algorithm), and the aggregate picture changes.",
+    "c": [
+     {
+      "t": "Some assets sit at zero",
+      "l": "With the no-shorting rule, an investor may leave some assets out entirely, and those assets offer less than the ones held.",
+      "b": "Assets the investor holds must still all have equal marginal payoff. Assets left out, stuck at their floor of zero, must have marginal payoff no higher than that. Otherwise the investor would move money into them. These are the *Kuhn-Tucker conditions*, the general rules for optimizing under such limits. Each left-out asset gets a positive gap measuring how much the zero floor binds.",
+      "q": "Each of the securities out of the portfolio must have a marginal utility less than (or equal to) that of the securities in the portfolio.",
+      "p": 324
+     },
+     {
+      "t": "Left-out assets plot below the line",
+      "l": "The security market line becomes a ceiling: only assets everyone holds sit on it, and the rest fall beneath.",
+      "b": "Averaging the conditions across investors gives the CAPM line plus one extra term, the weighted average of those gaps. An asset held by every investor has no gap and sits on the line. An asset left out by even one investor plots below it, and the more investors who exclude it, the lower it is likely to fall. So there may be no exact straight-line link between expected return and beta. The risk premium itself also depends on how much the constraints bind.",
+      "q": "However, in this case the line serves as an upper boundary.",
+      "p": 326
+     },
+     {
+      "t": "Diverse risk appetites drive the gap",
+      "l": "The distortion grows with how much investors differ in risk tolerance, and vanishes if they are all alike.",
+      "b": "If everyone had the same risk tolerance, everyone would just hold the market, nobody would want to borrow or short, and the CAPM would hold exactly. The more risk tolerances vary, the more likely some gaps are positive. But influence depends on wealth as well as risk tolerance, so unless the wealthiest investors differ a lot, the gaps may be tiny and results close to the CAPM.",
+      "q": "In the special case in which all investors have the same risk tolerance, everyone will choose to hold the market portfolio",
+      "p": 325
+     },
+     {
+      "t": "Borrowing bans lift the zero-beta rate",
+      "l": "When bold investors cannot borrow, the line's starting point rises at or above the safe interest rate.",
+      "b": "Safe assets still exist and sit inside the market portfolio, but nobody may borrow them. For an investor whose borrowing limit binds, the inner value of extra wealth exceeds the riskless rate. Averaged across investors, the line's starting point (the zero-beta rate) is at least as high as the riskless rate, and higher if many are blocked.",
+      "e": "Someone eager to invest more but barred from borrowing values each extra dollar more than the bank's interest rate suggests."
+     },
+     {
+      "t": "The market may be inefficient, two funds not enough",
+      "l": "Without a straight-line link to beta, holding the market may no longer be best for anyone, and two funds can no longer build every good portfolio.",
+      "b": "For the market portfolio to be efficient, expected returns must line up exactly with beta. The gaps can break that, so the market portfolio may be inefficient, though only slightly if the gaps are small.\n\nMarkowitz showed that with no-shorting limits the set of efficient portfolios is made of straight pieces joined at corners. Within one piece, two portfolios can be blended to make the rest, but no single pair covers all of them.",
+      "q": "Hence two-fund separation may not strictly apply in this case.",
+      "p": 327
+     },
+     {
+      "t": "Risk is shared less well, perhaps only slightly",
+      "l": "Banning negative holdings undoes all three CAPM implications and lowers how efficiently the economy spreads risk, so easing the ban helps.",
+      "b": "Each part breaks one pillar of the benchmark. Zero floors and gaps break the straight line in beta. The lifted zero-beta rate and the gaps can make the market portfolio inefficient. The piecewise frontier breaks two-fund separation.\n\nConsequences: choosing portfolios gets harder, cost-of-capital estimates need more than a beta, and overall welfare may be lower. The departures might be small even in this extreme case, but anything that makes negative positions easier improves how risk is shared.",
+      "q": "All these implications suggest a diminution in the efficiency with which risk can be allocated in an economy.",
+      "p": 327,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Stock index futures restore the missing position",
+    "l": "A stock index futures contract lets bold investors effectively borrow to buy a diversified portfolio, the very move the CAPM says they should make.",
+    "b": "This financial innovation came after the CAPM. Sharpe uses it as his prime example of practice reducing a real-world impediment.",
+    "c": [
+     {
+      "t": "Futures are forward deals reset every day",
+      "l": "A futures contract is a standard promise to trade at a set price later, with gains and losses settled in cash each day.",
+      "b": "A *forward contract* fixes today the price for delivering something on a future date. A *futures contract* standardizes this and resets the price every trading day to the latest market price, with the loser paying the winner the difference (*marking to market*). The seller is *short*, the buyer *long*.\n\nBecause losses are settled daily, collateral (*margin*) only has to cover one day's move, often 10% to 20% of the position. A clearing house guarantees both sides, so contracts can change hands freely. A stock index future covers a fixed basket of stocks and usually settles in cash rather than shares.",
+      "q": "A futures contract is a standardized forward contract with the further provision that the delivery price be reset at the end of each trading day",
+      "p": 328
+     },
+     {
+      "t": "Index contracts package diversification",
+      "l": "Like index funds, an index future gives you a whole basket of stocks at once, cutting the cost of spreading risk.",
+      "b": "Mutual funds, unit trusts, index funds, index options and index futures all bundle many securities into one package. That makes diversification cheap. Sharpe reads their rapid growth as partly a sign of how financial economics has shaped the way modern economies carry risk."
+     },
+     {
+      "t": "Buying futures is borrowing to buy the market",
+      "l": "A long futures position works almost like borrowing at a safe rate to buy a diversified stock portfolio.",
+      "b": "Buying the contract is, in effect, buying the stocks with borrowed money, while the seller lends money and goes short the stocks. If the buyer posts safe bonds equal to the full position as margin, the result is like simply owning the stocks. Post less, and it is like a leveraged purchase. The borrowing limit is high enough for nearly everyone. No single contract covers the whole market, but contracts on stocks, bonds and more can be combined to approximate it.",
+      "q": "It is striking that a levered holding of a highly diversified portfolio (i.e. the market portfolio) is precisely the optimal investment strategy for high risk tolerance investors in the simple setting of the original CAPM.",
+      "p": 329
+     },
+     {
+      "t": "The seller is really a lender",
+      "l": "The futures seller looks like a short seller, but usually owns the stocks too, so on balance is just lending money safely.",
+      "b": "Short positions seem to contradict the CAPM, which predicts nobody shorts stocks. But a typical seller also owns the stocks in the index, so the futures position hedges them. Their net position is nearly riskless, like holding a safe asset. They assemble the basket cheaply and let others buy or sell it without trading hundreds of stocks one by one.",
+      "q": "In effect, he or she loans money to the high risk-tolerance investor to enable the latter to purchase added amounts of risky securities.",
+      "p": 330
+     },
+     {
+      "t": "Less margin, cheaper bookkeeping",
+      "l": "One contract on a whole basket needs less collateral and less paperwork than many contracts on single stocks.",
+      "b": "This directly fixes the position-by-position collateral problem: margin is set on the diversified basket, which is less risky than its parts taken separately. The contracts also gain economies of scale in trading and record-keeping.",
+      "q": "Futures contracts written on diversified portfolios require less margin than would a set of contracts on individual securities, each with its own required margin.",
+      "p": 330
+     },
+     {
+      "t": "Futures pull real markets toward the CAPM",
+      "l": "By giving constrained investors a cheap way to lever up on the market, index futures may make real markets behave more like the ideal model.",
+      "b": "The daily-reset design makes collateral cheap, the basket makes diversification cheap, the long side acts as borrowing to buy the market, the hedged short side acts as safe lending, and basket-level margin removes the per-position penalty. Together they give high risk-tolerance investors back the one negative position the CAPM says they need. If so, risk is allocated more efficiently across the economy.",
+      "q": "Hence, the existence of such contracts may well bring actual capital markets closer to those of this simple equilibrium theory.",
+      "p": 330,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Theory and practice converge to share risk better",
+    "l": "As theorists, researchers and practitioners strip away trading frictions, real markets move toward the simple theory and society gains.",
+    "b": "The CAPM sets the ideal. The study of negative holdings shows how one friction damages it. Index futures show how practice can repair it. The broader point is that this is one case of a general process, in which better ideas and better tools steadily remove obstacles to sharing risk.",
+    "c": [
+     {
+      "t": "Short selling stands for many frictions",
+      "l": "Limits on negative holdings are just one example of the many costs and rules that keep markets from spreading risk well.",
+      "b": "Theorists have adapted the CAPM for taxes, transaction costs, segmented markets and more. Meanwhile, new instruments and institutions have been removing such frictions, helping to *complete the markets*: to let investors hold the risk positions they actually want. Sharpe's single case of no shorting and index futures is meant to stand in for all of this.",
+      "q": "Many of the financial instruments and institutions developed in the last decade serve to better “complete the markets”",
+      "p": 313
+     },
+     {
+      "t": "Economics changes what it studies",
+      "l": "Financial theory does not just describe markets; it reshapes them, as people act on what it teaches.",
+      "b": "Theory leads to measurement, and measurement changes behavior. Finance as a field, and as a practice, has changed radically in three decades, with an unprecedented burst of new instruments, markets and institutions.",
+      "q": "More than most sciences, economics not only analyzes reality, it also alters it.",
+      "p": 327
+     },
+     {
+      "t": "Markets teach, so wait before regulating",
+      "l": "People misuse new financial tools at first, but markets correct them, so it is usually better to let competition work than to regulate early.",
+      "b": "With innovation moving so fast, some people and organizations have misunderstood new instruments. Those who do not learn finance in school learn it from losses. Over time, Sharpe argues, financial systems correct themselves and participants use new tools to raise overall welfare, not just to move wealth around.",
+      "q": "Markets are effective although sometimes cruel teachers.",
+      "p": 328
+     },
+     {
+      "t": "Technology and competition cut frictions too",
+      "l": "Faster computers, better communication and global competition helped drive innovation, alongside the ideas of financial economics.",
+      "b": "Sharpe grants that computing and communication advances, and the weakening of monopoly power of firms and governments under global competition, made much innovation possible. Still, he credits the science itself, with index futures as a clear case.",
+      "q": "Nonetheless, I cannot help but believe that discoveries in the science of financial economics have had a major influence.",
+      "p": 328
+     },
+     {
+      "t": "Real markets drift toward the simple theory",
+      "l": "Because frictions keep falling, real capital markets come closer to the CAPM's ideal, and risk goes more to those able and willing to bear it.",
+      "b": "Each part supplies a force: frictions are many but shrinking, theory reshapes practice, markets correct mistakes, and technology lowers costs. The outcome is a two-way convergence. Theory first idealized markets; now markets are being rebuilt to look more like the theory. What matters most is not neatness but welfare: risk is spread among people more efficiently.",
+      "q": "the combined efforts of theoreticians, empiricists and practitioners are increasing the efficiency with which risk is allocated among individuals, leading to improvements in social welfare.",
+      "p": 330,
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ }
+}

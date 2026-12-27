@@ -1,0 +1,620 @@
+{
+ "slug": "ricardo-principles-political-economy-taxation",
+ "title": "On the Principles of Political Economy and Taxation",
+ "author": "David Ricardo",
+ "year": "1817",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #33310, from the 1817 John Murray first edition. The text has no page markers, so citations give the chapter (Preface, Ch. I to XXIX, with a note number where relevant)."
+ },
+ "tree": {
+  "t": "Dearer food decides who gets what",
+  "l": "Ricardo argues that goods are priced by the labour it takes to make them, and that as a growing nation farms ever poorer land, landlords take a rising share while profits shrink, unless cheap food and free trade step in.",
+  "b": "The yearly product of a country is split three ways: **rent** to landowners, **profit** to the owners of capital, and **wages** to workers. Ricardo's question is what decides the size of each share, and how the shares shift as a nation grows.\n\nHis answer runs through the whole book. Value comes from labour. Rent is not a reward for nature's generosity but a toll that appears when good land runs out. Wages are pinned to the cost of the worker's food, so when food gets harder to grow, wages rise in money and profits fall. Taxes, trade and money are then read through this one lens.",
+  "q": "To determine the laws which regulate this distribution, is the principal problem in Political Economy",
+  "p": "Preface",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Ricardo wrote after the long French wars, building on a new theory of rent from 1815 and arguing openly with Adam Smith and J. B. Say.",
+    "k": "context",
+    "b": "In 1815 Malthus, and separately an Oxford fellow, published what Ricardo calls \"the true doctrine of rent\". Ricardo thought that without it nobody could understand how growing wealth affects profits and wages, or who really pays a tax.\n\nThe book came out in London in 1817. Britain had just lived through years of war, heavy borrowing, paper money that was not convertible into gold (from 1797), and fierce debate over duties on imported corn. Ricardo praises Smith and Say throughout but spends much of the book correcting them.",
+    "q": "Adam Smith, and the other able writers to whom I have alluded, not having viewed correctly the principles of rent, have, it appears to me, overlooked many important truths",
+    "p": "Preface"
+   },
+   {
+    "t": "Labour, not usefulness, fixes value",
+    "l": "Things trade at rates set by how much labour, direct and indirect, it takes to produce them.",
+    "b": "Ricardo means **exchangeable value**: how much of one thing you get for another. He limits the rule to goods that can be made in more or less any quantity under free competition, which is nearly everything people buy.",
+    "c": [
+     {
+      "t": "Usefulness is needed but measures nothing",
+      "l": "Something must be useful to have value at all, but how useful it is does not set its price.",
+      "b": "Water and air are vital yet usually free; gold is far less useful yet buys a great deal. Usefulness is a condition, not a measure.\n\nA small class of goods gets its value from **scarcity** alone: rare statues, old coins, wines from one small vineyard. No labour can add to them, so their price follows the wealth and tastes of buyers. Ricardo sets these aside.",
+      "q": "Utility then is not the measure of exchangeable value, although it is absolutely essential to it.",
+      "p": "Ch. I",
+      "e": "A bottle of tap water and a gold ring: one keeps you alive, the other costs a month's wages."
+     },
+     {
+      "t": "All the labour behind a good counts",
+      "l": "A good's value includes the labour that went into its tools, transport and materials, not just the final work.",
+      "b": "Even a hunter needs a weapon, so a beaver's value includes the labour of making the bow. In a modern economy the chain is long: growing cotton, building the ship that carries it, spinning, weaving, building the factory, selling.\n\nCut labour anywhere in that chain and the good gets cheaper relative to things where no such saving was made.",
+      "q": "Economy in the use of labour never fails to reduce the relative value of a commodity",
+      "p": "Ch. I",
+      "e": "If a new loom halves the weaver's time, stockings fall in price; if a faster ship cuts freight, they fall a little too."
+     },
+     {
+      "t": "Labour put in, not labour bought",
+      "l": "Value follows the labour spent making a thing, not the amount of labour the thing can buy, and no perfect yardstick of value exists.",
+      "b": "Smith sometimes measured value by how much labour or corn a good could command in the market. Ricardo says that is a moving target: wages themselves change with the price of food, so labour commanded varies as much as anything else.\n\nAn ideal standard would be a good that always took exactly the same labour to make. None exists. Still, thinking about what such a standard would need helps separate a change in a good from a change in the ruler used to measure it.",
+      "q": "Of such a commodity we have no knowledge, and consequently are unable to fix on any standard of value.",
+      "p": "Ch. I",
+      "e": "If machines make shoes four times faster, shoes fall sharply in labour terms, yet a worker's wage soon adjusts so he does not end up with four pairs."
+     },
+     {
+      "t": "Long-lived capital bends the labour rule",
+      "l": "When trades use different mixes of machines and wages, a change in wages shifts their relative prices a little, apart from labour.",
+      "b": "This is Ricardo's main qualification to his own theory.",
+      "c": [
+       {
+        "t": "Capital differs in how long it lasts",
+        "l": "Some capital is used up fast, like food and wages, and some lasts years, like buildings and engines.",
+        "b": "Quick-wearing capital is **circulating**; slow-wearing capital is **fixed**. A brewer has a lot of fixed capital, a shoemaker mostly pays wages. Two trades with equal capital can split it very differently, and fixed capital itself can last ten years or a hundred.",
+        "e": "A steam engine outlasts a ship, a ship outlasts a worker's coat, and the coat outlasts his dinner."
+       },
+       {
+        "t": "Machine-made goods get cheaper when wages rise",
+        "l": "A rise in wages lowers the price of goods made mostly by durable machines, relative to goods made mostly by hand.",
+        "b": "Higher wages mean lower profits. A good made by a long-lasting machine carries a big profit charge on that machine, so when the profit rate falls, its price falls. In Ricardo's arithmetic, a wage rise under 7% cuts the price of goods made by a 100-year machine by 68%.\n\nThis also explains why higher wages push owners toward machinery: the machine was built by fewer men than it replaces.",
+        "q": "Neither machines nor any other commodities are raised in price, but all commodities which are made by machines fall, and fall in proportion to their durability.",
+        "p": "Ch. I",
+        "e": "A hat maker indifferent between 100 workers and a one-year machine switches to the machine the moment wages rise 10%."
+       },
+       {
+        "t": "Higher wages never lift all prices",
+        "l": "Contrary to common belief, a general rise in wages cannot raise the prices of goods; it only lowers profits.",
+        "b": "If wages rise everywhere, every producer is hit alike, so none can gain by raising prices against the others. The extra wage is paid out of profit. Only more labour, or cheaper money, raises a price permanently.",
+        "q": "It appears too that no commodities whatever are raised in absolute price, merely because wages rise",
+        "p": "Ch. I"
+       },
+       {
+        "t": "Labour still rules, with a small correction",
+        "l": "Capital modifies the labour rule but does not overturn it: labour sets prices, wages only nudge them.",
+        "b": "Different capital mixes explain why wage changes move some prices up and others down. But the big, lasting changes in value still come from changes in the labour needed. This lets Ricardo keep labour as the anchor for everything that follows.",
+        "q": "introduces a considerable modification to the rule, which is of universal application in the early states of society",
+        "p": "Ch. I",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Market prices orbit the natural price",
+      "l": "Day-to-day prices wander with supply and demand, but competition keeps pulling them back to the cost of production.",
+      "c": [
+       {
+        "t": "Capital chases the higher profit",
+        "l": "Owners move money from less profitable trades to more profitable ones, which evens out profits and prices.",
+        "b": "A manufacturer rarely shuts down and moves trades. He simply hires fewer workers and borrows less from bankers, while a rival in a booming trade borrows more. Capital slides from one use to another through credit.\n\nSome trades keep a lower money profit because they are safer or more pleasant; the gap stays stable.",
+        "q": "This restless desire on the part of all the employers of stock, to quit a less profitable for a more advantageous business, has a strong tendency to equalize the rate of profits of all",
+        "p": "Ch. IV",
+        "e": "A fashion for silk raises silk prices; mills hire, wool mills lay off, and both prices drift back to normal."
+       },
+       {
+        "t": "Supply and demand rule only briefly",
+        "l": "A shift in demand moves a price for a while, but lasting prices follow the cost of making the good.",
+        "b": "Ricardo attacks the near-axiom that price depends only on the ratio of supply to demand. If farming got 50% easier, bread would fall 50% even though people would not eat much more of it.",
+        "q": "It is the cost of production which must ultimately regulate the price of commodities, and not, as has been often said, the proportion between the supply and demand",
+        "p": "Ch. XXVIII"
+       },
+       {
+        "t": "Monopoly goods follow buyers' wishes",
+        "l": "When supply cannot grow at all, price is set only by how much buyers want and can pay.",
+        "b": "A monopoly price is the highest buyers will pay. It fits rare wines and famous paintings, not corn, which more capital can always increase.",
+        "q": "The exchangeable value therefore of a commodity which is at a monopoly price, is no where regulated by the cost of production.",
+        "p": "Ch. XV"
+       },
+       {
+        "t": "Natural price is the anchor",
+        "l": "Because capital flows freely, the cost of production is where ordinary prices settle, with scarce goods the exception.",
+        "b": "Capital movement drags market prices toward cost; demand matters only for the short run or for goods that cannot be multiplied. So Ricardo can reason about natural prices and ignore the noise.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Value is not riches",
+      "l": "A country can have more things without having more value, because value measures difficulty and riches measure plenty.",
+      "b": "Smith defined riches as the necessaries, conveniences and amusements a person can enjoy. Ricardo holds him to it. If machines let a million workers make twice as many goods, riches double but value stays the same, since the same labour was used. Old stocks even lose value.\n\nConfusing the two leads to absurdities, like thinking a country gets richer when something becomes scarce. Natural forces such as wind and water add to riches but add nothing to exchange value, because they work for free.",
+      "q": "Value then essentially differs from riches, for value depends not on abundance, but on the difficulty or facility of production.",
+      "p": "Ch. XVIII",
+      "e": "If one man owned all the water, he would grow rich, but everyone else would be poorer by exactly what they paid him."
+     },
+     {
+      "t": "Value measures difficulty, not plenty",
+      "l": "Put together, these ideas make value a measure of how hard things are to produce, separate from how useful or abundant they are.",
+      "b": "Usefulness is a precondition, total labour sets the ratio, capital adds a small wrinkle, competition pulls prices to cost, and riches are a different thing altogether. This gives Ricardo a measuring rod he can use to track the shares of rent, profit and wages.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Rent is a toll on scarce good land",
+    "l": "Rent appears only because the best land is limited, and it equals how much better a field is than the worst one in use.",
+    "c": [
+     {
+      "t": "Rent pays for the soil itself",
+      "l": "Strictly, rent is the payment for the land's natural powers, not for buildings, drains or anything capital has added.",
+      "b": "In everyday speech \"rent\" covers everything a farmer pays a landlord. Ricardo separates the part paid for the soil from the part that is really profit on the landlord's improvements. Smith blurred them: payment for cutting a Norway forest or working a coal mine is payment for the timber or coal removed, not for the soil's lasting powers.",
+      "q": "Rent is that portion of the produce of the earth, which is paid to the landlord for the use of the original and indestructible powers of the soil.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "The worst land in use sets rent",
+      "l": "Each field's rent is the extra it yields over the poorest land or capital that pays no rent at all.",
+      "c": [
+       {
+        "t": "Abundant land pays no rent",
+        "l": "When good land is plentiful and free to take, nobody pays to use it, just as nobody pays for air.",
+        "b": "In a newly settled country the whole crop goes to the farmer as profit. Rent exists only because land differs in quality and is limited in amount.",
+        "q": "On the common principles of supply and demand, no rent could be paid for such land, for the reason stated, why nothing is given for the use of air and water",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Poorer fields create rent on better ones",
+        "l": "When a growing population forces poorer land into use, rent starts on the better land, equal to the difference in yield.",
+        "b": "Competition ensures there cannot be two rates of profit on farming capital. So the surplus of the better field over the worst one goes to its owner.",
+        "e": "Fields yielding 100, 90 and 80 bushels for equal work: once the 80 field is farmed, the 90 field pays 10 in rent and the 100 field pays 20."
+       },
+       {
+        "t": "Extra capital on old land does the same",
+        "l": "Putting a second and third dose of money into the same land, each yielding less, also creates rent.",
+        "b": "Often it pays better to farm existing land harder than to break new land. The last dose pays no rent; every earlier, more productive dose pays the difference.",
+        "e": "A farmer gets 100 bushels from his first £1000 and 85 from his second; at the next lease the landlord can claim 15."
+       },
+       {
+        "t": "Mines follow the same law",
+        "l": "The poorest mine worked pays no rent, and richer mines pay the difference.",
+        "b": "Metals are got by labour like anything else, so their value too rests on the labour at the worst mine in use. Ricardo faults Smith for saying the richest coal mine sets the price.",
+        "q": "The return for capital from the poorest mine paying no rent, would regulate the rent of all the other more productive mines.",
+        "p": "Ch. III"
+       },
+       {
+        "t": "Rent is the gap over the margin",
+        "l": "Whether across fields, doses of capital or mines, rent always equals the extra produce over the last, rent-free use.",
+        "b": "Each case shows the same mechanism: the least productive unit that still has to be used earns only normal profit, and everything above it becomes rent. Widen the gaps and rent rises; narrow them and it falls.",
+        "q": "rent is always the difference between the produce obtained by the employment of two equal quantities of capital and labour",
+        "p": "Ch. II",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Rent follows price, never causes it",
+      "l": "Corn is dear because the last bushel costs a lot of labour to grow, and rent is the result of that dearness.",
+      "b": "The price of corn is set on the land, or by the capital, that pays no rent. Rent is therefore not part of the cost of corn. If landlords gave up all their rent, bread would cost the same; some farmers would just live like gentlemen.\n\nThe same holds for every good: price is set by the producer working under the worst conditions that demand makes necessary, not by the lucky ones. Rising rent is a sign of growing wealth and population, never its cause.",
+      "q": "Corn is not high because a rent is paid, but a rent is paid because corn is high",
+      "p": "Ch. II",
+      "e": "A charity workshop with free materials cannot set the price of shirts; the ordinary shirt maker's costs do."
+     },
+     {
+      "t": "Farming improvements cut rents",
+      "l": "Anything that lets the same food be grown on less land, or with less capital, lowers rent, at least for a long while.",
+      "b": "Better crop rotation or manure means poorer land can be dropped, so the margin moves to better land and rents fall. Better ploughs and threshing machines lower money rents and may cut corn rents too, if the saving falls mainly on the least productive dose of capital.\n\nCheaper food raises profits, which fuels saving, more workers, more demand for corn, and eventually higher rents again. But that takes years.",
+      "q": "whatever diminishes the inequality in the produce obtained from successive portions of capital employed on the same or on new land, tends to lower rent",
+      "p": "Ch. II",
+      "e": "Adding turnips to the rotation lets sheep and corn share fields, so the poorest pasture goes out of use."
+     },
+     {
+      "t": "Rent moves wealth, it does not make it",
+      "l": "Higher rent shifts value from consumers to landlords but adds nothing to the nation's stock of useful things.",
+      "b": "Against Malthus, Ricardo sides with Buchanan: when corn goes from £4 to £5 a quarter, the same corn is worth more, but nobody has more bread. The landlord gains doubly from hard farming: he gets a bigger share, and each bushel of it buys more.\n\nA country with better land, producing the same food with no rent at all, would be stronger, not weaker.",
+      "q": "Rent then is a creation of value, but not a creation of wealth",
+      "p": "Ch. XXIX"
+     },
+     {
+      "t": "Rent grows from nature's stinginess",
+      "l": "Together these show that rent rises not because land is generous, but because good land runs out and the last harvests come hard.",
+      "b": "Rent is defined as payment for the soil, sized by the gap over the worst land, caused by high prices rather than causing them, reduced by improvement, and a pure transfer. Smith praised land for yielding a rent; Ricardo calls that an imperfection. If air and steam came in grades and could be owned, they would earn rent too.",
+      "q": "The labour of nature is paid, not because she does much, but because she does little.",
+      "p": "Ch. II, note 7",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Wages and profits pull against each other",
+    "l": "What workers and capitalists share is fixed by the labour on rent-free land, so one can only rise if the other falls.",
+    "c": [
+     {
+      "t": "Wages gravitate to customary subsistence",
+      "l": "Labour has a natural price, enough to keep the workforce the same size, and market wages keep returning to it.",
+      "c": [
+       {
+        "t": "Natural wage keeps numbers steady",
+        "l": "The natural wage is what lets workers live and raise just enough children to keep their numbers level.",
+        "b": "It depends on the price of food and necessaries, not on the number of coins paid. Dearer bread raises it; cheaper bread lowers it. Over time it tends to rise, because food gets harder to grow, while manufactures tend to get cheaper.",
+        "q": "The natural price of labour is that price which is necessary to enable the labourers, one with another, to subsist and to perpetuate their race, without either increase or diminution.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Custom decides what counts as subsistence",
+        "l": "What a worker treats as the bare minimum differs by country and era, set by habit rather than biology.",
+        "b": "An English labourer would call potatoes and a mud cabin starvation wages; elsewhere they are normal. Where wants are fewest, people are most exposed to famine, since they have nothing to cut back. Ricardo's cure for poverty in Ireland or Poland is to stimulate effort and create new wants, not to shrink the population.",
+        "q": "It essentially depends on the habits and customs of the people.",
+        "p": "Ch. V",
+        "e": "Many comforts in an English cottage would once have been luxuries."
+       },
+       {
+        "t": "Population pulls market wages back",
+        "l": "When wages run high, families grow, more workers appear, and wages fall back toward the natural level.",
+        "b": "The **market wage** is set by supply and demand for workers. Above the natural rate, workers flourish and raise bigger families; below it, hardship thins their numbers. Because people cannot be produced in a year, the adjustment is slow.",
+        "e": "If capital doubles faster than population can, wages stay high for a generation."
+       },
+       {
+        "t": "Wages hover at customary subsistence",
+        "l": "Market wages can run above the natural rate in a growing economy, but population growth keeps dragging them back to what custom deems enough.",
+        "b": "The natural wage gives the target, custom sets its level, and population supplies the pull. In a steadily growing society the market rate may stay above for an indefinite time, as each new increase of capital renews the demand.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Dearer food leaves workers worse off",
+      "l": "When corn rises, money wages rise too, but not enough, so the worker gets less food while the landlord gets more.",
+      "b": "Rent and wages both rise in money as society grows, but very differently. The landlord gets more corn and each bushel buys more. The worker gets more coins and less bread, and finds it harder to keep his wage above the natural rate.",
+      "q": "While the price of corn rises 10 per cent., wages will always rise less than 10 per cent., but rent will always rise more",
+      "p": "Ch. V",
+      "e": "A worker paid £24, six quarters of wheat at £4, gets perhaps £25 when wheat hits £5, which buys only five."
+     },
+     {
+      "t": "A fixed fund splits into wages and profits",
+      "l": "On the land that pays no rent, the crop always sells for the same total value, so higher wages must come out of profit.",
+      "b": "Ricardo's example: ten men on the worst land produce a crop worth £720. As poorer land comes in, that crop is fewer bushels but each sells for more, so it is still £720. Whatever is not paid in wages is profit. Manufacturers face the same squeeze, since their goods do not rise in price.\n\nFarmers do not pay rent out of their profits either; rising rent falls on the consumer.",
+      "q": "profits would be high or low, exactly in proportion as wages were low or high",
+      "p": "Ch. I",
+      "e": "At £4 wheat the farmer keeps £480 of £720; at £5 2s 10d, wages take £274 and he keeps under £446."
+     },
+     {
+      "t": "Capital can always find a use",
+      "l": "There can be no general glut, because people produce in order to buy, so demand is limited only by production.",
+      "b": "Ricardo follows Say: goods are bought with goods, money being only the go-between. One good may be overproduced, never everything at once, because human wants for comforts and ornaments have no limit. Smith blamed falling profit on competition among capitals; Ricardo says the only lasting cause is rising wages from dearer food.",
+      "q": "Productions are always bought by productions, money is only the medium by which the exchange is effected.",
+      "p": "Ch. XIX",
+      "e": "Give a rich man £10,000 and he will spend it, invest it, or lend it; either way it becomes demand."
+     },
+     {
+      "t": "Leave wages to the market",
+      "l": "Laws that prop up wages or relieve the poor make everyone poorer and should be wound down slowly.",
+      "b": "Following Malthus, Ricardo says the poor laws remove the restraint on early marriage and reward imprudence, so the fund for the poor grows until it could swallow the nation's whole net income. He wants them gradually abolished, with the poor taught to rely on their own effort. Keeping relief parish by parish has at least kept costs down.",
+      "q": "Like all other contracts, wages should be left to the fair and free competition of the market, and should never be controlled by the interference of the legislature.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Profits rest on the cost of food",
+      "l": "Putting it together, the rate of profit depends on how much labour it takes to feed workers on the worst land in use.",
+      "b": "Wages track the price of necessaries, the wage and profit shares come out of one fixed fund, gluts cannot be the culprit, and meddling with wages backfires. So the profit rate hangs on food. Cheaper silks or velvets do nothing for profits, since workers do not buy them. Interest on loans follows the rate of profit, not the other way round.",
+      "q": "profits depend on high or low wages, wages on the price of necessaries, and the price of necessaries chiefly on the price of food",
+      "p": "Ch. V*",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Trade follows comparative, not absolute, advantage",
+    "l": "Countries gain by trading what they are relatively best at, even when one is better at everything.",
+    "c": [
+     {
+      "t": "Trade adds goods, not value",
+      "l": "Foreign trade gives a country more and cheaper things, but does not raise its total value or, by itself, the rate of profit.",
+      "b": "Unusual profits in a new trade soon draw capital in and fall back to normal. Trade raises the profit rate only if it makes workers' necessaries cheaper, which lowers wages. Cheap imported wine or silk leaves profits alone. The same is true of canals, roads and machinery at home.",
+      "q": "No extension of foreign trade will immediately increase the amount of value in a country, although it will very powerfully contribute to increase the mass of commodities, and therefore the sum of enjoyments.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Each country makes what costs it least",
+      "l": "Portugal can be better at both wine and cloth and still gain by making only wine and buying English cloth.",
+      "b": "Say cloth takes 100 English or 90 Portuguese workers a year, and wine takes 120 English or 80 Portuguese. Portugal is better at both, but its edge is bigger in wine. If each specialises, both end up with more cloth and wine than if each made both.",
+      "q": "Thus, England would give the produce of the labour of 100 men for the produce of the labour of 80.",
+      "p": "Ch. VI",
+      "e": "If one man is 20% better at hats and 33% better at shoes than another, both gain if he makes only shoes and the other only hats."
+     },
+     {
+      "t": "Capital stays home, so the rule differs",
+      "l": "Labour value sets prices within a country but not between countries, because capital rarely moves abroad.",
+      "b": "Capital flows quickly from London to Yorkshire, evening out profits, so 100 Englishmen's work cannot trade for 80 Englishmen's. Across borders, owners fear losing control of their money and dislike leaving home, so profits and labour values stay apart.",
+      "q": "These feelings, which I should be sorry to see weakened, induce most men of property to be satisfied with a low rate of profits in their own country",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Gold flows until trade is barter again",
+      "l": "Gold moves between countries until prices make the trade look exactly like a swap of goods for goods.",
+      "b": "Merchants settle with bills of exchange; only when bills do not balance does gold travel. As gold leaves one country and arrives in another, all prices there fall and rise until exporting stops paying. A country that improves its manufactures attracts gold, so its corn and labour cost more in money, without any loss to profits.",
+      "q": "It is thus that the money of each country is apportioned to it in such quantities only as may be necessary to regulate a profitable trade of barter.",
+      "p": "Ch. VI",
+      "e": "If England learns to make good wine, Portuguese wine stops coming, gold flows to England, and English cloth gets dearer until Portugal stops buying it."
+     },
+     {
+      "t": "Tied colonial trade helps one side only",
+      "l": "Forcing a colony to trade only with its mother country can benefit the mother country, but harms the colony and the world.",
+      "b": "Ricardo admits, against Smith, that a mother country may gain from restricting its colony, much as one country gains when another pays it an export bounty. But the general good is best served by letting capital go where it is most productive.",
+      "q": "As it is disadvantageous to a single consumer to be restricted in his dealings to one particular shop, so is it disadvantageous for a nation of consumers to be obliged to purchase of one particular country.",
+      "p": "Ch. XXIII"
+     },
+     {
+      "t": "Free trade puts labour where it yields most",
+      "l": "Together, these show that free trade spreads the world's work to its most productive uses, raising everyone's abundance.",
+      "b": "Trade adds goods rather than value; specialising by relative cost multiplies those goods; immobile capital is why the relative-cost rule applies; gold flows keep it working; and restrictions only shift gains while shrinking the total.",
+      "q": "This pursuit of individual advantage is admirably connected with the universal good of the whole.",
+      "p": "Ch. VI",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Money's value depends on its quantity",
+    "l": "Money is a commodity like any other, and the less of it there is, the more each unit is worth.",
+    "c": [
+     {
+      "t": "Gold is valued by labour too",
+      "l": "Gold and silver are worth what they cost in labour to mine and bring to market, like everything else.",
+      "b": "Gold is a variable measure, changing with new mines and better methods, but it varies slowly. For most of the book Ricardo pretends it is fixed so that every price change can be blamed on the good, not the money.",
+      "q": "Gold is about fifteen times dearer than silver … solely because fifteen times the quantity of labour is necessary to procure a given quantity of it.",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "Excess, not debasement, depreciates money",
+      "l": "Even clipped coins or paper keep their full value if their quantity is limited enough.",
+      "b": "A circulation can never overflow: double the money and each unit is worth half. That is why debased coins held their value when scarce, and why a state charging a fee for coining can raise a coin above its metal. When gold and silver were both legal tender, the standard kept switching to whichever metal was cheaper; making gold the only legal tender for large sums fixed this.",
+      "q": "Depreciation, however, does not depend on a currency being the subsidiary or the main currency, it depends wholly on its being in excess of quantity.",
+      "p": "Ch. XXV",
+      "e": "Under King William a guinea bought 30 debased shillings; in 1774, with fewer of them about, it bought only 21."
+     },
+     {
+      "t": "Convertible paper is the ideal currency",
+      "l": "A currency of paper, kept exactly as valuable as the gold it stands for, is the best kind.",
+      "b": "Paper replaces costly gold with something nearly free, so the gold can be swapped for food, tools and materials. Since issuers always abuse unlimited power, the check should be a duty to pay notes in gold coin or bullion on demand.",
+      "q": "A currency is in its most perfect state when it consists wholly of paper money, but of paper money of an equal value with the gold which it professes to represent.",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "The state, not a bank, should issue",
+      "l": "If a bank issues the paper and lends it to the government, the public pays interest it would save if the state issued it.",
+      "b": "For national wealth it does not matter who issues well-regulated paper. For taxpayers it does: a million in bank notes lent to government at 7% costs £70,000 a year forever. Independent commissioners answerable to Parliament, like those running the sinking fund, could manage issue safely.",
+      "q": "the public would have a direct interest that the issuers should be the state, and not a company of merchants or bankers",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "Banks cannot set the rate of interest",
+      "l": "The interest rate is fixed by what capital can earn, not by how much money a bank lends or at what rate.",
+      "b": "When the Bank lends below the market rate it is besieged with borrowers; above it, nobody comes. Cheap bank loans merely hand a subsidy to the favoured traders, like an office selling half the clothiers their wool below market price.",
+      "q": "it is not regulated by the rate at which the Bank will lend, whether it be 5, 4, or 3 per cent., but by the rate of profits",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "The exchange rate reveals paper's fall",
+      "l": "If a currency buys less foreign money than its gold content should, it has lost value, whatever people claim.",
+      "b": "Ricardo answers critics of the depreciation thesis. During the paper money years, £130 in English notes bought only a £100 bill on Hamburg, though £130 in gold could have been shipped there for £5 and fetched £125. That gap proves the notes were worth less than gold pounds.",
+      "e": "Forcing too much money to stay in one country, whether paper or metal, always shows up as an unfavourable exchange."
+     },
+     {
+      "t": "Money changes prices, not real shares",
+      "l": "Changes in money's value move all prices together and leave the real division between rent, profit and wages untouched.",
+      "b": "Money is valued by labour, depreciates only through excess, works best as limited convertible paper, and cannot dictate interest. So money is a veil: Ricardo always separates a change in the money from a change in the goods, and judges shares by labour, not by sums of pounds.",
+      "q": "The variation in the value of money, however great, makes no difference in the rate of profits",
+      "p": "Ch. I",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Every tax lands where the margin sends it",
+    "l": "Who really pays a tax depends on rent, wages and profit, not on whom the law names.",
+    "c": [
+     {
+      "t": "Taxes are a draw on the national product",
+      "l": "Taxes are a share of the yearly produce handed to the state, and they harm most when they eat into capital.",
+      "c": [
+       {
+        "t": "Behaviour decides capital or income",
+        "l": "A tax hits capital or income depending on whether people cut their spending to pay it, not on what it is levied on.",
+        "b": "Most people pay taxes out of income because they want to keep their wealth. Wartime Britain, despite huge spending, grew its capital because people produced and saved more.",
+        "q": "Taxes are not necessarily taxes on capital, because they are laid on capital; nor on income, because they are laid on income.",
+        "p": "Ch. VII",
+        "e": "Pay £100 tax out of £1000 and spend £900, and it is an income tax; keep spending £1000, and it comes out of capital."
+       },
+       {
+        "t": "Transfer taxes eat capital",
+        "l": "Taxes on inheritances and property sales tend to come out of capital and block property reaching those who would use it best.",
+        "b": "An heir treats a £1000 legacy taxed £100 as just £900 and saves nothing extra, so national capital shrinks. Stamp duties on land sales also slow land passing into productive hands.",
+        "q": "there cannot be too much facility given to the conveyance and exchange of all kinds of property",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Only net income can pay taxes",
+        "l": "A nation's power to pay taxes and support armies depends on rent plus profit, not on how many people work.",
+        "b": "Against Smith, Ricardo says a big gross product means nothing if the surplus is the same. If five million can feed ten million, the extra food is the net revenue; needing seven million to produce it adds not one soldier.",
+        "q": "the power of paying taxes, is in proportion to the net, and not in proportion to the gross revenue.",
+        "p": "Ch. XXIV"
+       },
+       {
+        "t": "Tax revenue, never capital",
+        "l": "These points add up to one rule: governments should design taxes to fall on spending power, not on the stock that funds future production.",
+        "b": "Since behaviour decides whether capital is hit, transfer taxes hit it most, and only net income truly bears taxes, the aim is to tax the surplus while leaving productive capital whole.",
+        "q": "never to lay such taxes as will inevitably fall on capital",
+        "p": "Ch. VII",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Land taxes pass through the margin",
+      "l": "Because some farming pays no rent, most taxes on land or crops end up in the price, not the landlord's pocket.",
+      "c": [
+       {
+        "t": "Crop taxes and tithes fall on consumers",
+        "l": "A tax on corn or the church's tithe raises corn's price, since the farmer on rent-free land must recover it somehow.",
+        "b": "These taxes also raise wages, so part of the burden falls on employers' profits while landlords and fundholders escape. Tithes, a tenth of the gross crop, become a heavier and heavier share of the net product as farming gets harder.",
+        "q": "A tax on raw produce would not be paid by the landlord; it would not be paid by the farmer; but it would be paid, in an increased price, by the consumer.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "A tax on pure rent stays put",
+        "l": "A tax on rent in the strict sense falls entirely on landlords and does not raise prices.",
+        "b": "The rent-free land is untaxed, so its farmer cannot raise his price, and the landlord cannot push the tax on. Taxing the part of \"rent\" that is really profit on buildings would instead pass to consumers.",
+        "q": "A tax on rent would affect rent only; it would fall wholly on landlords, and could not be shifted to any class of consumers.",
+        "p": "Ch. VIII*"
+       },
+       {
+        "t": "A flat tax per acre overcharges",
+        "l": "The same tax on every acre raises corn's price by the worst land's burden, handing a windfall to owners of better land.",
+        "b": "It breaks Smith's maxim that a tax should take as little as possible beyond what reaches the treasury. France's old taille worked this way, enriching untaxed landholders.",
+        "e": "If £100 on land yielding 1000 quarters lifts corn 2s, land yielding 2000 quarters gains £200 in price and pays only £100 in tax."
+       },
+       {
+        "t": "Smith missed the no-rent land",
+        "l": "Smith thought all land taxes hit rent because he overlooked capital on land that pays none.",
+        "b": "The three cases share one cause: the farmer at the margin pays no rent, so any tax on him must be paid in price. Only a tax on true rent stays with the landlord. Say and Buchanan made the same mistake by treating corn as a monopoly good.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Wage taxes come out of profits",
+      "l": "Taxing wages or workers' necessaries raises wages, so employers pay through lower profits, not higher prices.",
+      "b": "Workers cannot bear much tax because they live near subsistence; their wages must rise or the workforce would shrink. Since a wage rise cannot raise all prices, profits absorb it. Smith claimed such taxes are paid four or five times over in prices; Ricardo replies the public can never pay more than the treasury gets, unless someone else pockets the difference.",
+      "q": "a tax on wages is in fact a tax on profits",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "Luxury taxes are easy but unreliable",
+      "l": "Taxes on luxuries are paid from income without touching capital, but people can dodge them by doing without.",
+      "b": "Luxury taxes hide in the price, so payers barely notice. But they never reach capital when an emergency needs it, and their yield is uncertain: raise the rate and many stop buying. A miser on £10,000 a year spending £300 escapes them, while taxes on profits catch everyone.",
+      "q": "A man intent on saving will exempt himself from a tax on wine, by giving up the use of it.",
+      "p": "Ch. XIV",
+      "e": "A man pays 3 shillings more a bottle but quits wine at 4."
+     },
+     {
+      "t": "Slow-to-shrink goods tax their holders",
+      "l": "When a taxed good's supply cannot fall fast, like gold or houses, the tax falls on owners until supply shrinks.",
+      "b": "A tax on house rents may push rents down, hitting ground landlords. A tax on gold falls on holders of money until less is mined. If Spain alone owned the mines, a gold tax would be paid mostly by the better use of capital freed from mining. Ricardo rejects singling out ground rents for tax, as it would breach equal treatment and the security of property.",
+      "q": "The tax would fall upon him, whose property consisted of money, and would continue to do so till its quantity were reduced",
+      "p": "Ch. XI"
+     },
+     {
+      "t": "War debt's cost is the capital spent",
+      "l": "A war loan destroys the capital spent; the yearly interest only moves money from taxpayers to lenders.",
+      "b": "Cancelling the debt would not make the nation richer, just take from one person to give to another, and would break faith with creditors. But borrowing makes people feel richer than they are: they save only the interest, not the principal. Ricardo would pay the debt off, even by a one-time levy on property, and wants a real sinking fund from surplus revenue.",
+      "q": "It is a system which tends to make us less thrifty, to blind us to our real situation.",
+      "p": "Ch. XV",
+      "e": "A man with £10,000 who owes £100 a year toward debt interest is really worth £8,000."
+     },
+     {
+      "t": "Taxation is a choice of evils",
+      "l": "Every tax checks production somewhere, so the best tax policy is to spend little and spread the burden fairly.",
+      "b": "Taxes drain the product, land taxes pass to consumers, wage taxes hit profits, luxury taxes can be dodged, some taxes linger on holders, and debt hides the cost. No form escapes harm; what matters is the total and fair sharing. Ricardo endorses Say: the best tax is the smallest one.",
+      "q": "Taxation under every form presents but a choice of evils",
+      "p": "Ch. VIII",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Cheap food serves all but landlords",
+    "l": "Since dear food enriches only landlords and squeezes everyone else, a nation should keep food cheap by improving farming and importing grain freely.",
+    "b": "This is where the book's parts meet. Labour value shows that hard farming raises corn's price; rent theory shows landlords pocket that rise; the wage and profit split shows profits shrink; trade and money show imports are safe; tax analysis shows burdens pass through the same channels.",
+    "c": [
+     {
+      "t": "Profits gravitate downward",
+      "l": "As population grows and poorer land is farmed, the rate of profit tends steadily to fall.",
+      "q": "The natural tendency of profits then is to fall",
+      "p": "Ch. V*",
+      "c": [
+       {
+        "t": "Each new dose of capital earns less",
+        "l": "Total profits grow with capital at first, but eventually even the total shrinks as the rate keeps falling.",
+        "b": "Adding capital still raises the nation's output and value, but the new value goes to rent. Past a point, more capital means less profit overall.",
+        "e": "7% on £1,000,000 is £70,000; add £100,000 and let the rate drop to 6%, and profits fall to £66,000."
+       },
+       {
+        "t": "Saving stops before profit reaches zero",
+        "l": "Long before profits vanish, they become too small to repay the risk and trouble of investing, so accumulation halts.",
+        "b": "Nobody saves except to earn. The farmer's capital also rises in price as produce rises, so the real profit rate falls faster than the money figures suggest.",
+        "q": "The farmer and manufacturer can no more live without profit, than the labourer without wages.",
+        "p": "Ch. V*"
+       },
+       {
+        "t": "Landlords end up with nearly everything",
+        "l": "At the limit, almost the whole net product goes to landowners and tax collectors, with nothing left for profit.",
+        "b": "Ricardo's example: if corn reached £20 a quarter, the land that once grew 180 quarters with ten men would need the same ten men for each 36, and 144 quarters would go to rent while wages took the rest.",
+        "e": "At £20 corn the crop sells for £3600: £2880 rent, £720 wages, nothing for the farmer."
+       },
+       {
+        "t": "Growth ends in a stationary state",
+        "l": "Left alone, diminishing harvests lead to a halt where capital and population stop growing.",
+        "b": "Falling rates, vanishing motive to save, and the landlord's swelling share all point the same way: a ceiling set by the land's limited powers. Ricardo hopes Britain is far from it.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Improvements and imports hold off the fall",
+      "l": "Better farming and cheap foreign corn lower the cost of food, which cuts wages and lifts profits again.",
+      "b": "A small fertile country that imports food freely can pile up capital without much fall in profits or rise in rent. A large poor country that bans imports sees profits drop fast with modest growth.",
+      "q": "This tendency, this gravitation as it were of profits, is happily checked at repeated intervals by the improvements in machinery",
+      "p": "Ch. V*"
+     },
+     {
+      "t": "The landlord gains when others lose",
+      "l": "Anything that makes corn harder to grow raises rent, so the landlord's interest runs against consumers, workers and manufacturers.",
+      "b": "Dealings between landlord and public are not like trade, where both sides gain: one side's gain is the other's loss. Smith missed this because he confused a fall in money's value, which hurts nobody in particular, with a rise in corn's real value, which benefits only landlords.",
+      "q": "The interest of the landlord is always opposed to that of the consumer and manufacturer.",
+      "p": "Ch. XXII"
+     },
+     {
+      "t": "Corn bounties and bans misdirect capital",
+      "l": "Paying farmers to export corn or banning imports pushes capital into worse uses and permanently helps only landlords.",
+      "b": "A bounty lowers corn's price abroad, not at home, once enough capital flows into farming. For manufacturers any gain is temporary, since home competition brings prices back down. For landlords it is lasting, because extra demand forces poorer land into use and raises the natural price of corn. Smith drew exactly the opposite conclusion.",
+      "q": "It is the worst species of taxation, for it does not give to the foreign country all that it takes away from the home country",
+      "p": "Ch. XX",
+      "e": "A 10s bounty keeps English corn at £4 and cuts French corn from £3 15s to £3 10s: England pays 10s, France gains 5s, and 5s is lost to the world."
+     },
+     {
+      "t": "Open the ports, gradually",
+      "l": "Britain should admit that protection was a mistake and return step by step to fully free trade.",
+      "q": "It would be much wiser to acknowledge the errors which a mistaken policy has induced us to adopt, and immediately to commence a gradual recurrence to the sound principles of an universally free trade.",
+      "p": "Ch. XX",
+      "c": [
+       {
+        "t": "A falling duty eases war-built farming",
+        "l": "Farmers who grew corn when war cut off imports deserve a shrinking duty for a few years so they can pull out slowly.",
+        "b": "Sudden shifts in trade, like the end of a war, cause real distress, and fixed capital is hard to move. If farmers who fed the nation in an emergency faced ruin afterwards, capital would shun farming and consumers would pay a risk premium in future crises.",
+        "q": "The best policy of the state would be, to lay a tax, decreasing in amount from time to time, on the importation of foreign corn, for a limited number of years",
+        "p": "Ch. XVII"
+       },
+       {
+        "t": "Sunk capital is no argument",
+        "l": "That some farm investment cannot be recovered is no more reason to ban cheap corn than old machines are a reason to ban new ones.",
+        "b": "Drains and fences are stuck in the land, but cattle, carts and stores can be sold. A farmer abandons only what he must, because the rest earns more elsewhere. Even if nothing could move, cheap corn would shift income from rent to profit, the productive class.",
+        "e": "A factory owner whose machines are outclassed scraps them; nobody tells him to keep the old ones to protect their value."
+       },
+       {
+        "t": "More production means more happiness",
+        "l": "The point of commerce is to produce more, and though some lose in the change, the nation as a whole is better off.",
+        "b": "A falling duty softens the transition, and sunk capital is no reason to refuse it. What remains is the deepest line of the book: wealth grows most painlessly when the same labour yields more, through better methods and freer exchange, rather than through scarcity, protection or privation.",
+        "q": "the end of all commerce is to increase production, and that by increasing production, though you may occasion partial loss, you increase the general happiness",
+        "p": "Ch. XVII",
+        "k": "join"
+       }
+      ],
+      "k": "join"
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "slug": "turing-computing-machinery-and-intelligence",
+ "title": "Computing Machinery and Intelligence",
+ "author": "A. M. Turing",
+ "year": "1950",
+ "kind": "paper",
+ "themes": [
+  "Mind and consciousness",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Mind 49 (1950) reprint; page numbers are PDF page indexes of the reprint, not the journal's printed pages 433 to 460"
+ },
+ "tree": {
+  "t": "Machines may well think; test them by conversation",
+  "l": "Turing swaps the vague question 'Can machines think?' for a concrete test, whether a computer can pass as a human in a typed conversation, and argues there is no good reason it can't.",
+  "b": "Turing thinks arguing over what 'think' really means goes nowhere. So he proposes a game anyone could run. Then he shows that one kind of machine, the digital computer, is enough to play it.\n\nHe answers every objection he can find. He ends with a practical plan: don't program an adult mind, build a child machine and teach it.",
+  "q": "The original question, \"Can machines think?\" I believe to be too meaningless to deserve discussion.",
+  "p": 8,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Turing wrote this in 1950 for a philosophy journal, while real stored-program computers like the Manchester machine were just starting to run.",
+    "b": "Turing had already proved in 1937 that there are questions no machine can answer, a result he discusses here himself. He had also written programs for the Manchester computer, and he mentions experiments he ran on it.\n\nSo he wrote both as the logician who knew the limits of machines and as a working programmer.",
+    "k": "context"
+   },
+   {
+    "t": "Replace the question with a game",
+    "l": "Instead of defining 'think', Turing asks whether a machine can fool a questioner in a typed guessing game as often as a person can.",
+    "c": [
+     {
+      "t": "Defining words by common usage is absurd",
+      "l": "If 'think' means whatever most people mean by it, the answer would come from an opinion poll, which is silly.",
+      "b": "Everyday meanings of 'machine' and 'think' are fuzzy and full of prejudice. Turing wants a question in words clear enough that it can actually be answered.",
+      "q": "it is difficult to escape the conclusion that the meaning and the answer to the question, \"Can machines think?\" is to be sought in a statistical survey such as a Gallup poll. But this is absurd.",
+      "p": 1
+     },
+     {
+      "t": "The imitation game",
+      "l": "A questioner chats by typewriter with two hidden players and must guess which is which, while one player tries to trick him.",
+      "b": "In the original version a man (A) and a woman (B) hide in another room. The questioner (C) must tell which is the woman. The man tries to mislead. The woman tries to help, but her protests count for nothing, because he can say the same things.\n\nThen Turing puts a machine in the man's seat. Does the questioner guess wrong as often as before? That question replaces 'Can machines think?'",
+      "q": "What will happen when a machine takes the part of A in this game?",
+      "p": 1,
+      "e": "Asked about hair length, the man replies 'My hair is shingled, and the longest strands are about nine inches long.'"
+     },
+     {
+      "t": "The test judges mind, not body",
+      "l": "Typed answers hide looks, voice and strength, so the machine is judged only on what it says.",
+      "b": "Nobody would make a machine more of a thinker by dressing it in artificial skin. The questioner can't see, touch or hear the players, and can't demand physical feats.\n\nQuestions and answers can still cover almost any field: poetry, arithmetic, chess.",
+      "q": "We do not wish to penalise the machine for its inability to shine in beauty competitions, nor to penalise a man for losing in a race against an aeroplane.",
+      "p": 2,
+      "e": "Asked for a sonnet on the Forth Bridge, a player can just say 'Count me out on this one. I never could write poetry.'"
+     },
+     {
+      "t": "The test is stacked against the machine",
+      "l": "A machine might think in an un-human way and still fail, but if it passes anyway, that worry disappears.",
+      "b": "A human pretending to be a machine would be caught at once by slow, sloppy arithmetic. So the game asks the machine to be human, not just intelligent. Turing grants that this objection is strong. But passing would answer it, and he assumes the machine's best plan is simply to give the answers a person would give.",
+      "q": "May not machines carry out something which ought to be described as thinking but which is very different from what a man does?",
+      "p": 2
+     },
+     {
+      "t": "A fair, sharp test of intellect alone",
+      "l": "The game turns a vague debate into an experiment that measures only intellectual ability, and errs on the side of strictness.",
+      "b": "Dropping usage polls makes the question answerable. Hiding the body makes it about mind. Admitting the bias against the machine makes success count for more. What is left is a behavioural yardstick that any skeptic can watch being applied.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "One digital computer can stand in for any machine",
+    "l": "Turing narrows 'machine' to digital computers, then shows this isn't really a narrowing, because one such computer can imitate all the others.",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Charles Babbage designed a digital computer, the Analytical Engine, in the 1830s, but it was never built.",
+      "b": "Babbage had all the key ideas. His machine would have used wheels and cards, faster than a person but about a hundred times slower than the Manchester computer. Turing uses it to make a point: the idea of a computer doesn't depend on electronics.",
+      "k": "context"
+     },
+     {
+      "t": "A computer is a clerk following a rulebook",
+      "l": "A digital computer does what a human calculator does when strictly following written rules, using a store, a working unit and a control.",
+      "b": "Picture a person with a book of rules and unlimited paper. The **store** is the paper and the rulebook. The **executive unit** does each sum. The **control** makes sure the instructions are obeyed in the right order.\n\nWriting such a rule table for a machine is called **programming**.",
+      "q": "The human computer is supposed to be following fixed rules; he has no authority to deviate from them in any detail.",
+      "p": 4
+     },
+     {
+      "t": "Jumps and loops let rules repeat",
+      "l": "Instructions like 'if this spot holds 0, go to that instruction' let a machine repeat the same steps until a condition is met.",
+      "b": "Numbered instructions normally run in order. Jump instructions let the same short list run over and over without new orders each time. Turing also mentions machines with a random element, like a die throw, which some call free will, a phrase he avoids.",
+      "e": "Instead of reminding Tommy every morning to check the cobbler for her shoes, Mother pins up one note telling him to check, and to tear the note down once he has the shoes."
+     },
+     {
+      "t": "Electricity is a shallow likeness to the brain",
+      "l": "Computers and nerves both use electricity, but that doesn't matter, since a purely mechanical computer would be equivalent.",
+      "b": "Electricity shows up in both because it carries signals fast. Nerves also rely on chemistry, and some computers store data as sound. If we want real likenesses between brains and computers, we should look at what they do mathematically, not what they are made of.",
+      "q": "The feature of using electricity is thus seen to be only a very superficial similarity.",
+      "p": 6
+     },
+     {
+      "t": "Discrete-state machines are predictable",
+      "l": "Machines that click between clearly separate states can be described by a table, and small errors don't grow into big ones.",
+      "b": "A light switch is treated as either on or off, even though it passes through in-between positions. Machines thought of this way are **discrete-state machines**. Unlike the weather, where a tiny nudge can change everything a year later, knowing their state roughly means you can predict them for any number of steps.\n\nA real computer has an astronomical number of states. The Manchester machine had about 10 to the power 50,000.",
+      "q": "reasonably accurate knowledge of the state at one moment yields reasonably accurate knowledge any number of steps later.",
+      "p": 7,
+      "e": "A wheel clicking between three positions, with a lamp lit in one of them, is a tiny discrete-state machine."
+     },
+     {
+      "t": "Universal machines can mimic any other",
+      "l": "Given enough memory and speed, a digital computer can be programmed to copy any discrete-state machine, so all computers are equivalent in principle.",
+      "b": "Since a discrete-state machine is just a table, a computer can calculate what it would do next. So you don't need a new machine for each task, just a new program.",
+      "q": "considerations of speed apart, it is unnecessary to design various new machines to do various computing processes.",
+      "p": 8
+     },
+     {
+      "t": "The question shrinks to one computer",
+      "l": "'Can machines think?' becomes: can one particular computer, with enough memory, speed and the right program, win the imitation game?",
+      "b": "The clerk picture says what computers do. Loops make them practical. The electricity point clears away a red herring. Predictability makes them tractable. Universality means any one of them is as good as any other. Put together, the whole question rests on programming and memory, not on inventing new hardware.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Turing's fifty-year bet",
+    "l": "Turing predicts that by about 2000, computers will fool an average questioner 30% of the time in five minutes, and people will talk freely of machines thinking.",
+    "b": "His exact guess: with about 10^9 units of storage, an average interrogator would have no more than a 70% chance of naming the machine correctly after five minutes of questions.\n\nHe states this openly as a guess. Science doesn't only march from proven fact to proven fact. Clearly labelled guesses are valuable because they point to research worth doing.",
+    "q": "I believe that at the end of the century the use of words and general educated opinion will have altered so much that one will be able to speak of machines thinking without expecting to be contradicted.",
+    "p": 8
+   },
+   {
+    "t": "No objection to machine thought holds up",
+    "l": "Turing goes through nine arguments against thinking machines and finds that each is wishful, unproven, or answerable by the game itself.",
+    "c": [
+     {
+      "t": "Some objections are just wishes",
+      "l": "Two objections come from religion and fear rather than evidence, and say more about human pride than about machines.",
+      "c": [
+       {
+        "t": "The theological objection is arbitrary",
+        "l": "'Only humans have souls, so only humans think' draws an odd line, and even limits what God could do.",
+        "b": "Turing rejects it but answers in its own terms. The gap between living and non-living things seems bigger than the gap between humans and animals. Surely God could give a soul to an elephant, or a machine, if he chose. Building such machines would no more steal his power than having children does.\n\nHe adds that religious texts were once used against Copernicus, and those arguments now look futile.",
+        "q": "I am not very impressed with theological arguments whatever they may be used to support.",
+        "p": 9
+       },
+       {
+        "t": "The heads-in-the-sand objection",
+        "l": "'Thinking machines would be too dreadful, so let's hope they're impossible' is a feeling, not an argument.",
+        "b": "Few say it this plainly, but many feel it, intellectuals most of all, since they rest human superiority on the power of thought. Turing thinks it deserves comfort, not a reply.",
+        "q": "We like to believe that Man is in some subtle way superior to the rest of creation.",
+        "p": 9
+       },
+       {
+        "t": "Pride is not evidence",
+        "l": "Both objections protect a sense that humans are special, and neither offers a reason that bears on what machines can do.",
+        "b": "The theological view gives humans a unique soul. The fearful view hopes they keep their top spot. Each assumes the answer it wants. People who hold them, Turing notes, would probably not accept any test at all.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Claimed limits of machines don't separate them from us",
+      "l": "Arguments that machines must fail somewhere either apply to humans too, or rest on looking at too few machines.",
+      "c": [
+       {
+        "t": "The mathematical objection",
+        "l": "Logic proves each machine has questions it can't answer, but nobody has shown humans escape such limits.",
+        "b": "Results by Gödel, Church, and Turing himself show that any such machine will answer some specially built yes-or-no questions wrongly, or never answer. Spotting its mistake feels like a win for us.\n\nBut humans give wrong answers all the time. And a win over one machine is not a win over all of them, since another machine may answer that very question.",
+        "q": "There would be no question of triumphing simultaneously over all machines.",
+        "p": 11
+       },
+       {
+        "t": "Lists of things machines can't do",
+        "l": "'A machine could never be kind, fall in love, make mistakes or learn' is a guess drawn from the small, dumb machines people have seen.",
+        "b": "People generalise from the crude machines around them, much as children decide everyone speaks English. Many limits come from tiny memories.\n\nTuring takes some apart. On **mistakes**, he separates errors of functioning (a fault in the hardware) from errors of conclusion (typing a false sentence). Machines can certainly make the second kind, and a game-playing machine would add arithmetic slips on purpose. Machines can also be their own subject matter, for example by helping write their own programs. Many of these objections are the consciousness argument in disguise.",
+        "q": "Many of these limitations are associated with the very small storage capacity of most machines.",
+        "p": 12
+       },
+       {
+        "t": "The nervous system is continuous",
+        "l": "Brains are not discrete-state machines, but in a typed game a digital computer can give answers just as plausible.",
+        "b": "A **differential analyser** is a non-digital calculating machine. A computer can't predict its exact output, but it can give the right sort of answer, for instance by picking values near 3.14 with sensible odds when asked for pi. The questioner can't tell the difference."
+       },
+       {
+        "t": "No rulebook covers all of life",
+        "l": "We can't write rules for every situation, but that doesn't prove no hidden laws govern our behaviour.",
+        "b": "The argument confuses **rules of conduct** (precepts we consciously follow, like 'stop at red') with **laws of behaviour** (natural laws of the body, like 'pinch him and he squeaks'). Lacking the first proves nothing about the second, and we can never be sure we have searched long enough for them.\n\nTuring wrote a small program for the Manchester computer and defied anyone to work out its rules just from its replies.",
+        "q": "we certainly know of no circumstances under which we could say, \"We have searched enough. There are no such laws.\"",
+        "p": 16
+       },
+       {
+        "t": "Limits are shared or unproven",
+        "l": "Every proposed boundary either binds humans as well, disappears inside the game, or rests on a sample of machines far too small.",
+        "b": "The logic limit hits each machine but not all machines, and humans err too. The disability lists come from crude machines. Continuity and informality don't show up in typed answers or don't prove what they claim. None draws a principled line between minds and computers.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The consciousness objection leads to solipsism",
+      "l": "If only feeling your own thoughts proves thinking, then you can't know anyone else thinks either.",
+      "c": [
+       {
+        "t": "Inner feeling can't be checked from outside",
+        "l": "The neurologist Jefferson demanded a machine that writes a sonnet because it feels, but taken strictly, that standard rules out other people too.",
+        "b": "The extreme form of this view is **solipsism**: only I know that I think. It might be logical, but it makes talking about minds impossible. So we normally just assume others think.",
+        "q": "instead of arguing continually over this point it is usual to have the polite convention that everyone thinks.",
+        "p": 11
+       },
+       {
+        "t": "The oral exam already tests understanding",
+        "l": "We check whether a student truly understands, or just learned by rote, by questioning them, which is the imitation game without the second player.",
+        "b": "Turing imagines quizzing a machine about its sonnet: why 'summer's day' and not 'winter's day'? If it answered with sustained good sense, nobody would call it a cheap trick like a recording switched on at the right moment.",
+        "q": "Yes, but nobody wants to be compared to a winter's day.",
+        "p": 11
+       },
+       {
+        "t": "Accept the test or accept solipsism",
+        "l": "Most people pressing the consciousness point would rather accept the game than deny that other humans think.",
+        "b": "Since feelings are hidden in everyone, and we already judge understanding by questioning, behaviour is the only evidence we ever use. Turing grants that consciousness holds real mysteries, but says they don't need solving to answer this question.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Machines can surprise us",
+      "l": "Ada Lovelace said a machine only does what we order it to, but even machines doing exactly that constantly surprise their makers.",
+      "c": [
+       {
+        "t": "Lady Lovelace's objection",
+        "l": "Lovelace wrote that Babbage's Engine 'has no pretensions to originate anything', and critics add that machines never do anything new.",
+        "b": "Turing notes that Lovelace only lacked evidence the Engine could originate. Being universal, it might have had that power in principle. As for 'nothing new', who can be sure their own original work isn't just the growth of what they were taught? The sharper version is that machines never take us by surprise.",
+        "q": "Machines take me by surprise with great frequency.",
+        "p": 15
+       },
+       {
+        "t": "We don't see all consequences at once",
+        "l": "The objection assumes that knowing a fact means instantly knowing everything that follows from it, which is false.",
+        "b": "Philosophers and mathematicians often make this useful but wrong assumption. Forget that it is wrong, and working out consequences looks worthless. In fact surprises come from the gap between knowing the rules and seeing where they lead.",
+        "q": "This is the assumption that as soon as a fact is presented to a mind all consequences of that fact spring into the mind simultaneously with it.",
+        "p": 15,
+        "e": "Turing guesses 'the voltage here is probably the same as there', forgets the guess, and is surprised when the experiment comes out differently."
+       },
+       {
+        "t": "Following rules can still produce the new",
+        "l": "Because consequences take work to see, a machine obeying exact orders can still do things its makers didn't foresee.",
+        "b": "Lovelace's lack of evidence was not proof. Surprise comes from unworked-out consequences. So 'it only does what we tell it' doesn't mean 'it does only what we expect'. Turing returns to this under learning machines.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Telepathy would only need a sealed room",
+      "l": "Turing finds the evidence for extrasensory perception strong, but says the fix is to put the players in a telepathy-proof room.",
+      "b": "Writing in 1950, Turing believed the statistics for telepathy were overwhelming and called this a strong argument. A telepathic human might guess cards better than a machine, though a questioner's mind-over-matter might also sway the machine's random guesses. Shielding the players restores a fair test.",
+      "q": "With ESP anything may happen.",
+      "p": 17
+     },
+     {
+      "t": "The way is clear, but unproven",
+      "l": "With every objection answered or set aside, nothing rules out thinking machines, though nothing yet proves them either.",
+      "b": "Wishful objections carry no weight. Claimed limits apply to us too. Consciousness either accepts the test or collapses into solipsism. Surprise is real. ESP needs only a sealed room. Turing admits he has no knock-down positive proof, which is why he spent so long on the negative case.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Build a child machine and educate it",
+    "l": "The practical route to a thinking machine is to program something like a child's mind and then teach it, instead of hand-coding an adult mind.",
+    "b": "Writing an adult mind by hand would take enormous labour. A child's brain has little built-in machinery, and learning fills it up. Learning also answers Lovelace: a taught machine does things its teacher never spelled out.",
+    "q": "Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child's?",
+    "p": 19,
+    "k": "join",
+    "c": [
+     {
+      "t": "The bottleneck is programming, not hardware",
+      "l": "Computers will soon have enough memory and speed; the hard part is writing the program, and doing that by hand is far too slow.",
+      "b": "Turing guesses the brain stores 10^10 to 10^15 binary digits, mostly visual memory, and that 10^9 would do for the game. Machine parts already run about a thousand times faster than nerve cells.\n\nBut at his own pace of about a thousand digits of program a day, sixty people would need fifty years, if nothing were thrown away. A faster method is needed.",
+      "q": "As I have explained, the problem is mainly one of programming.",
+      "p": 18
+     },
+     {
+      "t": "Grow the mind like a child's",
+      "l": "An adult mind comes from its starting state, its education and its other experience, so start with a simple child program and teach it.",
+      "c": [
+       {
+        "t": "A child's brain is a blank notebook",
+        "l": "A newborn mind probably has little built-in machinery and lots of empty space, so it should be easy to program.",
+        "b": "Turing names three ingredients of an adult mind: its state at birth, its education, and its other experience. If the birth state is simple, the hard part becomes teaching, which might take about as long as teaching a human child.",
+        "q": "Rather little mechanism, and lots of blank sheets.",
+        "p": 19
+       },
+       {
+        "t": "Improve child machines like evolution, only faster",
+        "l": "Try a child machine, see how well it learns, change it, and keep the better versions, with the experimenter playing natural selection.",
+        "b": "The machine's design is like heredity, changes to it are like mutations, and the experimenter's judgement is like natural selection. It should go faster than evolution because the experimenter can see why a design is weak and make targeted changes instead of random ones.",
+        "q": "Natural selection = judgment of the experimenter",
+        "p": 19
+       },
+       {
+        "t": "Two linked problems: the child and its schooling",
+        "l": "The task splits into designing a good child program and finding a good way to teach it, and the two have to be refined together.",
+        "b": "A blank-notebook mind makes the starting program small. Evolution-style trial and error finds which design learns best. Neither can be settled alone, since you only judge a child machine by how well it is taught.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Teach with rewards plus a language",
+      "l": "Rewards and punishments can shape a machine, but real teaching also needs a neutral channel for giving instructions.",
+      "c": [
+       {
+        "t": "Rewards and punishments shape behaviour",
+        "l": "Make the machine less likely to repeat what came just before a punishment, and more likely to repeat what came before a reward.",
+        "b": "This doesn't assume the machine feels anything. The signals simply change the odds of actions. Turing tried this on a child machine and taught it a few things, though he calls his method too unorthodox to count as a real success."
+       },
+       {
+        "t": "Rewards alone carry too little information",
+        "l": "Each reward or punishment tells the pupil only one thing, so teaching by them alone would be slow and painful.",
+        "b": "A child learning a poem by Twenty Questions, with a blow for every 'no', would be very sore by the end. The fix is to use rewards to teach the machine to obey orders in some symbolic language, then send lessons through that language.",
+        "q": "It is necessary therefore to have some other \"unemotional\" channels of communication.",
+        "p": 20
+       },
+       {
+        "t": "Two-way talk is enough for education",
+        "l": "A machine without legs or eyes can still be taught, as long as teacher and pupil can communicate somehow.",
+        "b": "Rewards bootstrap obedience. Language carries the content. Together they make the machine teachable without a human body. Helen Keller, who was deaf and blind, shows that education works through any channel that runs both ways.",
+        "q": "education can take place provided that communication in both directions between teacher and pupil can take place by some means or other.",
+        "p": 20,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Choosing which step to take makes reasoning brilliant",
+      "l": "A machine could have logic built in, but its quality depends on rules about which of many valid steps to try next.",
+      "b": "Its store would hold statements tagged as proven facts, guesses, or things the teacher said. Some are **imperatives**, which make the machine act once they count as established. For example, 'Teacher says do your homework' plus 'Everything teacher says is true' leads to homework getting started.\n\nAt every point many logical moves are allowed. Rules for choosing among them, some taught and some found by the machine itself, separate a clever reasoner from a plodding one.",
+      "q": "These choices make the difference between a brilliant and a footling reasoner, not the difference between a sound and a fallacious one.",
+      "p": 21
+     },
+     {
+      "t": "A learning machine outgrows its teacher's grasp",
+      "l": "Once a machine learns, its teacher no longer knows exactly what is going on inside it, which is what makes it more than a calculator.",
+      "c": [
+       {
+        "t": "Learned rules change, deep rules don't",
+        "l": "A machine's basic operating rules stay fixed, but the rules it learns are temporary and can be rewritten.",
+        "b": "This clears up the puzzle of how a rule-bound machine can change its rules. Turing compares it to the US Constitution, which stays fixed while ordinary laws come and go.",
+        "q": "the rules which get changed in the learning process are of a rather less pretentious kind, claiming only an ephemeral validity.",
+        "p": 21
+       },
+       {
+        "t": "The teacher can't see inside",
+        "l": "A teacher can roughly predict a taught machine's behaviour without knowing its inner state, unlike a programmer tracing a calculation.",
+        "b": "Ordinary programming means struggling to know the machine's exact state at each step. A taught machine reverses this. So the claim that a machine does only what we know how to tell it looks strange.",
+        "q": "An important feature of a learning machine is that its teacher will often be very largely ignorant of quite what is going on inside",
+        "p": 21
+       },
+       {
+        "t": "Human fallibility comes for free",
+        "l": "Learned skills are never perfectly certain, so a taught machine will naturally make human-like slips without special coaching.",
+        "b": "This handles the worry that the machine's perfect accuracy would give it away.",
+        "q": "Processes that are learnt do not produce a hundred per cent certainty of result; if they did they could not be unlearnt.",
+        "p": 21
+       },
+       {
+        "t": "Randomness helps the search",
+        "l": "Learning is a search for behaviour that satisfies the teacher, and trying options at random often beats checking them in order.",
+        "b": "Checking in order can get stuck in a long stretch with no answers. Random tries don't need a record of what has been tried, and repeats hardly matter when there are many good answers. Evolution uses the random method too, since it couldn't keep track anyway.",
+        "q": "Since there is probably a very large number of satisfactory solutions the random method seems to be better than the systematic.",
+        "p": 22,
+        "e": "To find a number between 50 and 200 equal to the square of the sum of its digits, you can count up from 51 or just try numbers at random."
+       },
+       {
+        "t": "Intelligence is a slight departure from discipline",
+        "l": "Intelligent behaviour sits just off strict computation: loose enough to adapt and surprise, but not so loose it becomes random noise.",
+        "b": "Changeable learned rules let it adapt. Opacity means it goes beyond what the teacher specified. Fallibility makes it human-like. Randomness helps it find good behaviour. Together they mark a narrow band between rigid calculation and chaos, which is where Turing places intelligence.",
+        "q": "Intelligent behaviour presumably consists in a departure from the completely disciplined behaviour involved in computation, but a rather slight one, which does not give rise to random behaviour, or to pointless repetitive loops.",
+        "p": 21,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Only the experiment will settle it",
+      "l": "The bottleneck, the child design, the teaching and the self-outgrowing learner all point one way: build learning machines and see.",
+      "b": "Programming is the hard part. Growing a child mind makes it manageable. Rewards plus language make the machine teachable. Good step-choosing rules make it a strong reasoner. Learning takes it beyond what its teacher specified. Turing's analogies can only make this plausible, so the real answer has to come from doing it.",
+      "k": "join",
+      "c": [
+       {
+        "t": "Supercritical minds breed ideas",
+        "l": "Most minds answer an idea with less than one idea back, but a few, like a big enough atomic pile, set off a chain reaction.",
+        "b": "Can a machine be made supercritical, so that one idea sets off a growing cascade? Turing poses this as the question, not the answer. Animal minds seem firmly subcritical.",
+        "q": "An idea presented to such a mind that may give rise to a whole \"theory\" consisting of secondary, tertiary and more remote ideas.",
+        "p": 18
+       },
+       {
+        "t": "Peel the onion of the mind",
+        "l": "Each time we explain part of the mind mechanically we call it a mere outer skin, but maybe there's no 'real' mind at the core.",
+        "b": "If stripping away mechanical layers ends at an empty skin, the whole mind is mechanical, though not a discrete-state machine. Turing calls these two analogies 'recitations tending to produce belief', not proofs.",
+        "q": "Proceeding in this way do we ever come to the \"real\" mind, or do we eventually come to the skin which has nothing in it?",
+        "p": 18
+       },
+       {
+        "t": "Start building, by more than one route",
+        "l": "Since nobody knows the best path, try both abstract tasks like chess and a machine with senses taught English like a child.",
+        "b": "The analogies make thinking machines plausible but can't prove them. What's left is engineering and teaching. Turing hopes machines will eventually compete with people in all purely intellectual fields. Whether to begin with chess or with eyes, ears and language is unclear, so he says try both.",
+        "q": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+        "p": 22,
+        "k": "join"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

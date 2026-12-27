@@ -1,0 +1,690 @@
+{
+ "slug": "interpretation-of-dreams",
+ "title": "The Interpretation of Dreams",
+ "author": "Sigmund Freud",
+ "year": "1899",
+ "kind": "book",
+ "themes": [
+  "Mind and consciousness",
+  "Mental health and therapy"
+ ],
+ "source": {
+  "label": "A. A. Brill's 1913 translation of the third German edition (Project Gutenberg text). The text carries no page markers, so citations give chapter and section."
+ },
+ "tree": {
+  "t": "Every dream is a disguised wish fulfilled",
+  "l": "Read the right way, every dream turns out to be a meaningful thought that shows one of your hidden wishes, usually one rooted in childhood, as already come true, dressed up so you won't recognize it.",
+  "b": "Freud's claim has three layers. Dreams are not random brain noise. They have a meaning. That meaning is always a wish acted out as if it had come true. And the wish is usually one we would rather not admit, so it reaches us only in disguise.\n\nThe book builds this step by step. It surveys what earlier writers got wrong, sets out a method for decoding dreams, and shows that decoded dreams fulfil wishes. It then explains why they are disguised, where their material comes from, and how the disguise is made. It ends with a model of the whole mind that dreams make visible.",
+  "q": "The dream is the (disguised) fulfilment of a (suppressed, repressed) wish.",
+  "p": "Ch. IV",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Freud, a Viennese nerve doctor, stumbled on dream interpretation while treating hysteria, and wrote the book partly as self-analysis after his father died.",
+    "k": "context",
+    "b": "In the 1890s Freud was treating patients with hysterical phobias and obsessions, using a method he took from his colleague Joseph Breuer. The method traced each symptom back to the memories behind it, and the symptom often faded. When asked to say everything that came to mind, patients kept bringing up their dreams.\n\nHe tested the method mostly on his own dreams. That meant exposing his ambitions, quarrels and family life in print. Only after finishing did he see the book as his reaction to his father's death in 1896. Psychiatrists and philosophers largely ignored it at first, and it took nine years to sell out the first edition.",
+    "q": "It proved to be for me a part of my self-analysis, a reaction to the death of my father",
+    "p": "Preface to the second edition"
+   },
+   {
+    "t": "Science had dismissed dreams as noise",
+    "l": "Before Freud, writers had piled up observations about dreams but agreed on almost nothing, and the doctors mostly treated dreams as meaningless brain sputter.",
+    "b": "Freud opens with a long survey of earlier writing on dreams, organized by question rather than by author. Every author started over from scratch, so nothing accumulated. The survey collects real facts, but it also shows the theories pulling in opposite directions.",
+    "q": "notwithstanding the effort of several thousand years, little progress has been made in the scientific understanding of dreams.",
+    "p": "Ch. I",
+    "c": [
+     {
+      "t": "Dreams reach memories waking life lost",
+      "l": "Dreams can bring back things you've completely forgotten, from childhood or from a glance days ago, which shows the mind keeps far more than it can recall.",
+      "b": "Writers had noticed three odd things about memory in dreams. Dreams prefer the last few days. They pick trivial details over important ones. And they dig up childhood scenes the waking mind has lost. Freud will later explain all three.",
+      "q": "nothing which we have once psychically possessed is ever entirely lost",
+      "p": "Ch. I (b)",
+      "e": "The philosopher Delbœuf dreamed the Latin name of a fern he didn't know. Sixteen years later he found it, in his own handwriting, in a small album of dried plants he had labelled for a friend's sister."
+     },
+     {
+      "t": "Body stimuli can't explain the picture chosen",
+      "l": "A noise or a cold knee can start a dream, but it never explains why the dream turned it into this particular story rather than another.",
+      "b": "The favourite scientific theory said dreams come from sensations during sleep: outside noises, flickers in the eye, signals from the organs. Experiments confirmed that a stimulus can show up in a dream. But the same stimulus produces wildly different dreams, and most of a dream's content has nothing to do with it.",
+      "q": "the stimulus influencing the senses during sleep does not appear in the dream at all in its true form, but is replaced by some other presentation which is in some way related to it",
+      "p": "Ch. I (c)",
+      "e": "Hildebrandt's alarm clock rang into three different dreams: church bells on a Sunday walk, sleigh bells on a winter ride, and a maid dropping a tower of plates."
+     },
+     {
+      "t": "Doctors saw dreams as half-asleep brain sputter",
+      "l": "The leading medical theory said a dream is just scattered brain cells waking up at random, useless and maybe even sick.",
+      "b": "On this 'partial waking' view, groups of cells come back online one at a time toward morning, and their uncoordinated firing produces nonsense. Dreams were compared to the ten fingers of someone who can't play music wandering over a keyboard. If that were true, there would be nothing to interpret.",
+      "q": "All the facts, as we see, urge us to characterise the dream as a physical process in all cases useless, in many cases even morbid.",
+      "p": "Ch. I (g)"
+     },
+     {
+      "t": "The experts contradicted each other everywhere",
+      "l": "Some said dreams cut us off from life, others that they continue it; some found them stupid and immoral, others wise, moral and poetic.",
+      "b": "On almost every question the literature split in two. Do dreams take us into another world or replay the day? Does the mind sleep or work at full power? Does conscience vanish in dreams, or do dreams reveal our true character? Philosophers tended to praise dreams and doctors to belittle them.",
+      "q": "series of contrasts which apparently shade off into contradictions",
+      "p": "Ch. I (a)"
+     },
+     {
+      "t": "Each camp held a fragment of the truth",
+      "l": "Freud's later answer is that every one of these clashing views had seen something real; what was missing was a key that fits them together.",
+      "k": "join",
+      "b": "The memory oddities, the role of body stimuli, the look of mental breakdown and the open contradictions are all genuine observations.\n\n- The memory facts become clues to how dreams choose material.\n- Body stimuli become raw material rather than causes.\n- The 'sputter' look becomes the result of disguise.\n- The contradictions dissolve once you separate the dream as remembered from the thoughts behind it.\n\nOnly two claims are rejected outright: that dreams are senseless, and that they are merely physical.",
+      "q": "we find the most varied and most contradictory conclusions of the authorities fitting into our structure",
+      "p": "Ch. VII (e)"
+     }
+    ]
+   },
+   {
+    "t": "Free association decodes a dream",
+    "l": "Freud's method: take the dream apart and, for each piece, report every thought that comes to mind without judging it; the hidden meaning emerges from these chains.",
+    "b": "This is the practical heart of the book. Instead of guessing what a dream means, you follow the dreamer's own associations from each fragment until they converge on a set of hidden thoughts.",
+    "c": [
+     {
+      "t": "Folk interpreters guessed or used codebooks",
+      "l": "People always believed dreams mean something, but read them either as a whole allegory or by looking each image up in a dream book, and neither can be tested.",
+      "b": "Symbolic interpretation reads the whole dream as a picture of something else, like Joseph reading Pharaoh's seven fat and seven lean cows as years of plenty and famine. It depends on a gifted interpreter's intuition. The 'cipher method' translates each image with a fixed key, such as letter means trouble and funeral means engagement, and nothing guarantees the key.\n\nFreud's point is that the common folk were right that dreams carry meaning, even though their methods were worthless.",
+      "q": "an ancient and stubbornly retained popular belief seems to have come nearer to the truth of the matter than the judgment of the science which prevails to-day.",
+      "p": "Ch. II",
+      "e": "Someone dreams of a letter and a funeral, opens a dream book, reads 'vexation' and 'engagement', and stitches these into a prediction."
+     },
+     {
+      "t": "A dream can be treated like a symptom",
+      "l": "Freud found dreams while treating hysteria: just as tracing a symptom back to its roots dissolved it, a dream could be traced back the same way.",
+      "b": "Patients told to report every thought linked to a symptom would bring up dreams as links in the same chain of memories. So Freud began treating a dream as one more symptom, with its roots to be traced.",
+      "q": "The next step was to treat the dream as a symptom, and to apply to it the method of interpretation which had been worked out for such symptoms.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Switch off the inner critic",
+      "l": "The dreamer must notice every passing thought and say it, even if it seems silly, trivial or embarrassing, because the critic is exactly what hides the answer.",
+      "b": "Freud contrasts reflection, with its frown, which throws out unwelcome ideas before they are noticed, with calm self-observation, which simply watches what comes. The patient lies back with eyes closed and is told to hold nothing back.\n\nThe state is like drifting off to sleep, when 'unwanted ideas' surface, except that attention stays alert. Freud quotes the poet Schiller advising a friend with writer's block to stop judging ideas at the door.",
+      "q": "the intelligence has withdrawn its watchers from the gates, the ideas rush in pell-mell",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Work piece by piece, not on the whole",
+      "l": "Ask about the whole dream and people draw a blank; ask about one fragment at a time and each yields its own stream of background thoughts.",
+      "b": "Like the cipher method, Freud treats the dream as something assembled from parts. Unlike it, the key comes from the dreamer, so the same image can mean different things for different people."
+     },
+     {
+      "t": "His own dreams were the best evidence",
+      "l": "Patients' dreams were tangled up with their illness, so Freud mostly analysed his own, at the price of exposing his ambitions, grudges and secrets.",
+      "b": "Using patients' dreams would invite the objection that neurotics dream differently, and each dream would need a long case history. His own dreams came from a roughly normal person living an ordinary professional life. He admits he sometimes broke off an analysis or disguised details to protect his privacy."
+     },
+     {
+      "t": "Free association is never really aimless",
+      "l": "When you drop your conscious goal, hidden goals take over, so even silly puns and sound-alike links lead somewhere real.",
+      "b": "Critics said you can reach any interpretation by wandering from idea to idea. Freud replies that thought never runs without a goal. Abandon the conscious one and unconscious ones steer. A pun or rhyme appears as a bridge when the censor has blocked the deeper, proper connection.\n\nSo every detail counts. Freud treats the dream report like a sacred text, down to its awkward wording. When a patient retells a dream, the spots where the words change mark the weak points of the disguise.",
+      "q": "Whenever one psychic element is connected with another through an obnoxious or superficial association, there also exists a correct and more profound connection between the two which succumbs to the resistance of the censor.",
+      "p": "Ch. VII (a)"
+     },
+     {
+      "t": "A dream turns out to have a meaning",
+      "l": "Followed patiently, the method shows a dream is a sensible piece of mental life that fits into your waking concerns, not a burst of random activity.",
+      "k": "join",
+      "b": "The parts combine into one result. The folk belief supplies the conviction that dreams mean something. The symptom method supplies the procedure. Silencing the critic and working fragment by fragment supply the material. Freud's own dreams supply the evidence. The guided nature of association guarantees the chains are not arbitrary. Together they deliver a meaningful dream thought every time.",
+      "q": "it will be found that the dream really has meaning, and is by no means the expression of fragmentary brain activity",
+      "p": "Ch. II"
+     }
+    ]
+   },
+   {
+    "t": "A dream shows a wish as fulfilled",
+    "l": "Once decoded, the dream turns out to be acting out something the dreamer wants, as if it had already happened.",
+    "b": "Freud's first full analysis yields a wish, and he then asks whether this is true of all dreams. He starts with dreams where the wish is plain to see.",
+    "c": [
+     {
+      "t": "Irma's injection pleads not guilty",
+      "l": "In Freud's model dream, a patient's lingering pain is blamed on everyone but him, which is exactly what he wished the day before.",
+      "b": "In July 1895 a colleague, Otto, remarked that Freud's patient Irma was 'better, but not altogether well.' Freud heard a reproach. That night he dreamed he examined Irma's throat, found strange patches, and a senior doctor confirmed an infection caused by a careless injection Otto had given with a dirty syringe.\n\nAnalysis showed every element working to clear Freud. Irma refused his solution, so it was her fault. The illness was physical, so it was outside his treatment. Otto had injected her rashly. The excuses even contradict one another.",
+      "q": "the content of the dream is thus the fulfilment of a wish; its motive is a wish",
+      "p": "Ch. II",
+      "e": "Like the man accused of returning a borrowed kettle damaged: he returned it whole, it already had holes, and he never borrowed it anyway."
+     },
+     {
+      "t": "Convenience dreams fake satisfying a need",
+      "l": "When thirsty at night, Freud dreamed of drinking, so he could keep sleeping; the dream stands in for the action.",
+      "b": "After salty food, Freud reliably dreamed of gulping cool water before waking thirsty. The dream tries to satisfy the need so he won't have to get up, though water dreamed of cannot quench real thirst.",
+      "q": "The dream substitutes itself for action, as elsewhere in life.",
+      "p": "Ch. III",
+      "e": "A sleepy medical student, called by his landlady to go to the hospital, dreamed he was already lying in a hospital bed, decided he needn't go, and slept on."
+     },
+     {
+      "t": "Children's dreams show wishes bare",
+      "l": "Small children dream openly of what they were denied the day before, which proves the basic pattern before any disguise sets in.",
+      "b": "Freud collects his own children's dreams. A boy disappointed on a hike dreams he reached the mountain hut. A little girl who cried leaving a boat dreams she is sailing on the lake. These dreams are dull because they need no decoding, and that is what makes them proof.",
+      "q": "The dreams of little children are simple fulfilments of wishes",
+      "p": "Ch. III",
+      "e": "His daughter Anna, nineteen months old, was kept without food for a day after vomiting, then called out in her sleep: 'Anna Feud, strawberry, huckleberry, omelette, pap!'"
+     },
+     {
+      "t": "Everyday speech already knows it",
+      "l": "Proverbs say the goose dreams of maize, and we say 'I never imagined it in my wildest dreams', treating dreams as where wishes come true.",
+      "b": "Freud notes that language reached his theory long before science did. The proverb about the goose contains the whole idea in one sentence."
+     },
+     {
+      "t": "Dreams speak wishes in the present tense",
+      "l": "Whether bare or hidden, a dream never says 'I wish'; it shows the wish as fact, here and now, though most adult dreams hide which wish it is.",
+      "k": "join",
+      "b": "Irma shows a complex adult dream serving a wish. Thirst and convenience dreams show the wish served openly. Children's dreams show the pattern in its pure form. Proverbs show people always half knew. Together they establish the pattern, but they also raise the question the next part answers: why don't most dreams look like wishes?"
+     }
+    ]
+   },
+   {
+    "t": "A censor disguises the wish",
+    "l": "Most dreams don't look like wishes because an inner censor forces the wish to dress up before it may be seen.",
+    "b": "The obvious objection is that many dreams are painful or frightening. Freud answers it by separating the dream's surface from what lies underneath, and explaining the gap as deliberate disguise.",
+    "c": [
+     {
+      "t": "The told dream hides the real one",
+      "l": "The dream you remember (manifest content) is a cover; the wish lives in the hidden dream thoughts (latent content) that analysis uncovers.",
+      "b": "The theory makes no claim about the surface story. A dream can look painful while the thoughts behind it fulfil a wish. Critics who point to nightmares, Freud says, have never analysed one.",
+      "q": "Let us contrast the manifest and the latent dream content.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Fake affection masks a hidden insult",
+      "l": "Freud dreamed a respected friend was his foolish uncle and felt warm love for him; the love was a decoy hiding the dream's real verdict that the friend was a simpleton.",
+      "b": "Freud had been proposed for a professorship but feared his Jewish background would block it, as it seemed to have blocked two Jewish colleagues. The dream turned one colleague into a simpleton and recalled a scandal about the other. If their failures had other causes, his own hopes survived.\n\nHis first reaction, 'that dream is nonsense', was itself resistance, the kind he would have challenged in a patient. The exaggerated affection in the dream ran opposite to the hidden thought, so it had to be a disguise.",
+      "q": "the disfigurement is here shown to be intended: it is a means of dissimulation.",
+      "p": "Ch. IV",
+      "e": "His little daughter calls an apple bitter before tasting it, because she doesn't want it."
+     },
+     {
+      "t": "A censor stands between two inner systems",
+      "l": "Like a political writer dodging a government censor, one inner system makes the wish and another, which controls entry to awareness, forces it into disguise.",
+      "b": "Freud assumes two mental forces. The first produces the wish. The second guards the gate to consciousness and lets nothing through without altering it to suit itself. Becoming conscious is then a separate act, as if consciousness were a sense organ perceiving material from elsewhere.\n\nPolitics gives a second picture. A ruler forced by public pressure to dismiss a hated official first heaps honours on him. The dream's affection for the friend works the same way.",
+      "q": "The stricter the domination of the censor, the more extensive becomes the disguise, and often the more humorous the means employed to put the reader back on the track of the real meaning.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Painful dreams still fulfil wishes",
+      "l": "Even dreams where a wish fails or something awful happens turn out, on analysis, to fulfil another, hidden wish.",
+      "b": "Patients regularly brought Freud dreams meant to refute him. Each, analysed, fit the theory after all.",
+      "q": "everyone has wishes which he would not like to tell to others, which he does not want to admit even to himself.",
+      "p": "Ch. IV",
+      "e": "A young woman dreamed her sister's only son lay dead. At the earlier funeral of another nephew she had seen the man she loved; the dream wished to see him again.",
+      "c": [
+       {
+        "t": "Some dreams wish the analyst wrong",
+        "l": "After Freud explained his theory, patients dreamed of wishes failing, which fulfilled the wish that Freud be mistaken.",
+        "b": "These 'counter-wish dreams' appeared reliably whenever a patient resisted treatment. Behind the wish to prove Freud wrong often lay a weightier wish, that some painful event he suspected had never happened.",
+        "q": "It was thus her wish that I should be in the wrong, and this wish the dream showed her as fulfilled.",
+        "p": "Ch. IV",
+        "e": "A patient who had escaped spending the summer near her mother-in-law dreamed she was travelling with her to their shared resort."
+       },
+       {
+        "t": "The failed supper protects a marriage",
+        "l": "A woman dreams she can't give a supper party; really she wished not to fatten a thin rival her husband admired.",
+        "b": "The day before, a lean friend her husband praised had said she wanted to gain weight and asked when she would be invited to dinner. The dream's failed supper fulfilled the wish never to feed her. The smoked salmon in the dream was the friend's favourite dish."
+       },
+       {
+        "t": "For some, suffering is the wish",
+        "l": "People with masochistic leanings can dream of humiliation or loss because, for them, that punishment is what's wanted.",
+        "b": "Freud calls this the second source of counter-wish dreams, easy to overlook because it is so obvious.",
+        "e": "A young man who had tormented his older brother as a boy dreamed the brother sold the business he hoped to run: a punishment he felt he deserved."
+       },
+       {
+        "t": "Unpleasant surface, wished-for core",
+        "l": "The displeasure in such dreams is the censor's reaction to a wish it disapproves of; the wish itself is still being served.",
+        "k": "join",
+        "b": "The wish to prove the doctor wrong, the jealous wife's hidden motive and the masochist's appetite for punishment all show the same structure. The unpleasant feeling is the same reluctance that stops us talking about these subjects. It doesn't rule out a wish, it points to one."
+       }
+      ]
+     },
+     {
+      "t": "Dream fear comes from elsewhere",
+      "l": "The terror in a nightmare isn't explained by its story, any more than a phobia's fear is explained by its object; it's repressed desire turned into anxiety.",
+      "b": "Freud's theory at the time was that neurotic anxiety is sexual desire ('libido') turned away from its object and converted into fear. An anxiety dream is what happens when the censor is wholly or partly overpowered. This also reveals the censor's purpose: to prevent fear and other painful feelings.",
+      "q": "In both cases the anxiety is only superficially attached to the idea which accompanies it and comes from another source.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Forgetting and doubt do the censor's work",
+      "l": "We forget dreams and doubt our memory of them mostly because the same resistance that disguised the dream keeps pushing it away.",
+      "b": "Fragments that suddenly return during analysis are always the most important ones, because they were most objectionable. Patients who 'forgot' a dream often recall it once a resistance is overcome. Doubt attaches to the faintest elements, which are often the direct offshoots of banished thoughts. So analysis should treat anything that possibly occurred in the dream as certain.",
+      "q": "Whatever disturbs the continuation of the work is a resistance.",
+      "p": "Ch. VII (a)",
+      "e": "Freud recovered a forgotten scrap of a train dream, his correcting 'from' to 'by', and it led straight to the dream's key."
+     },
+     {
+      "t": "Disguise is the censor's signature",
+      "l": "Put together: the wish is real, the disguise is deliberate, and whatever feels absurd, painful, forgotten or doubtful marks where the censor pressed hardest.",
+      "k": "join",
+      "b": "The manifest and latent split makes room for a hidden wish. The uncle dream proves the disguise is intentional. The two-system model names who does the disguising. Painful dreams, anxiety and forgetting are all explained as the censor at work. This yields the full formula at the top of the tree: a disguised fulfilment of a repressed wish.",
+      "q": "Dream disfigurement, then, turns out in reality to be an act of the censor.",
+      "p": "Ch. IV"
+     }
+    ]
+   },
+   {
+    "t": "Dreams build from yesterday and childhood",
+    "l": "Dream material comes from the day just past, from long-buried childhood, and from the sleeping body, each playing a distinct part.",
+    "b": "With the hidden thoughts now in hand, Freud returns to the puzzles of dream memory from the literature and solves them one by one.",
+    "c": [
+     {
+      "t": "Yesterday supplies the props",
+      "l": "Every dream contains something from the day before, often a trivial detail that secretly stands for something that mattered.",
+      "c": [
+       {
+        "t": "Every dream draws on the day before",
+        "l": "Freud found a link to the last day in every dream he examined; older material gets in only if something that day called it up.",
+        "b": "When an impression from several days back appeared, he always found it had been recalled on the dream day. He rejected the idea that dreams follow fixed biological cycles of days.",
+        "q": "the stimulus for every dream is to be found among those experiences “upon which one has not yet slept” for a night.",
+        "p": "Ch. V (a)"
+       },
+       {
+        "t": "A trivial image stands in for an important one",
+        "l": "In the botanical monograph dream, a book glimpsed in a shop window covered for a serious conversation the same evening, linked by a chain of associations.",
+        "b": "Freud dreamed he had written a monograph on a plant. The visible source was a book on cyclamen in a shop window. The real source was an hour's talk with an eye doctor friend about favours among colleagues and Freud's costly hobbies. Bridges such as a passer-by named Gärtner ('gardener'), a patient named Flora, and Freud's early essay on the coca plant joined the two.\n\nThe emphasis had shifted from the important impression to the indifferent one. This is displacement, the censor's tool.",
+        "q": "what has occupied our minds during the day also dominates our dream thoughts",
+        "p": "Ch. V (a)"
+       },
+       {
+        "t": "No dream is really innocent",
+        "l": "Dreams that look harmless, like tuning a piano, prove on analysis to carry serious, often sexual, wishes.",
+        "b": "Freud makes an exception only for children's dreams and brief reactions to sensations at night. Everything else is either plainly significant or disguised.",
+        "q": "The dream never concerns itself with trifles; we do not allow ourselves to be disturbed in our sleep by matters of slight importance.",
+        "p": "Ch. V (a)",
+        "e": "A reserved young woman dreamed her husband asked about tuning the piano and she said 'It won't pay.' The phrase led back to covering her figure and to old dissatisfaction with her shape."
+       },
+       {
+        "t": "Fresh impressions carry old concerns",
+        "l": "Recent trivia makes good cover: it is fresh and has few associations of its own, so weighty thoughts can borrow it unnoticed.",
+        "k": "join",
+        "b": "The day-before rule, the trivial stand-in and the absence of innocent dreams combine into one picture. Important thoughts need a harmless, recent carrier. Freud later explains that a repressed idea can only reach awareness by attaching itself to such a carrier, which has too few links of its own to alarm the censor."
+       }
+      ]
+     },
+     {
+      "t": "Childhood wishes give dreams their force",
+      "l": "Analysis keeps leading back to scenes and wishes from early childhood, which supply the energy behind present-day dream wishes.",
+      "b": "Freud's longing to visit Rome, played out in a series of dreams, traced back to his boyhood hero Hannibal. That in turn led to his father telling how a Christian had knocked his new cap into the mud, and how he had simply picked it up. Elsewhere, his father's remark when Freud was seven, 'That boy will never amount to anything', keeps returning in dreams that list his achievements.\n\nThe deeper the analysis, the more often a childhood wish sits at the bottom, beneath layers of later ones.",
+      "q": "the child with all its impulses lives on in the dream.",
+      "p": "Ch. V (b)",
+      "e": "A doctor's lifelong dream of a yellow lion turned out to be his favourite porcelain toy from early childhood, long forgotten."
+     },
+     {
+      "t": "Body sensations are clay, not cause",
+      "l": "A real noise, pain or need during sleep enters the dream only as material, which the dream reshapes to serve a wish.",
+      "b": "Freud keeps the facts behind the body theory but changes their role. A stimulus is like a rare stone brought to a sculptor: its shape influences the work, but the idea comes from the artist.",
+      "c": [
+       {
+        "t": "Stimuli get misread on purpose",
+        "l": "The sleeping mind could recognize a noise correctly, but it picks a reading that fits a wish and lets it keep sleeping.",
+        "b": "The old theories couldn't explain why a stimulus gets one interpretation rather than another. Freud's answer: the correct reading would mean waking up, so only readings compatible with sleep and with lurking wishes are allowed. The misreading is not an illusion but an excuse.",
+        "q": "The actual sensation is woven into the dream in order to deprive it of its reality.",
+        "p": "Ch. V (c)",
+        "e": "Napoleon, asleep in a carriage, turned an exploding bomb into a dream of an old battle, as if to say: it's only the cannon at Arcole, sleep on."
+       },
+       {
+        "t": "The riding dream denies a painful boil",
+        "l": "With a painful boil where it hurts most to ride, Freud dreamed he rode a horse with ease: the most emphatic denial of his pain.",
+        "b": "Freud couldn't ride and rarely dreamed of it. The dream effectively said: you have no boil, because nobody with a boil there could ride. The pain was stifled and he slept on. The dream also wove in a rivalry with a colleague who had replaced him with a patient.",
+        "q": "it is the most energetic denial of the suffering which is capable of being conceived.",
+        "p": "Ch. V (c)"
+       },
+       {
+        "t": "The dream is the guardian of sleep",
+        "l": "Both cases show one purpose: every dream also fulfils the wish to keep sleeping.",
+        "k": "join",
+        "b": "Misread stimuli and denied pain both keep the sleeper asleep. So alongside whatever particular wish a dream fulfils, it always serves the steady wish to sleep. In a sense, every dream is a dream of convenience.",
+        "q": "The dream is the guardian of sleep, not the disturber of it.",
+        "p": "Ch. V (c)"
+       }
+      ]
+     },
+     {
+      "t": "Typical dreams share childhood roots",
+      "l": "Some dreams nearly everyone has, like being naked in public or a loved one dying, and these come from childhood experiences we all share.",
+      "b": "Normally a dream can't be decoded without the dreamer's associations. Typical dreams are the exception, because they seem to draw on the same sources in everyone.",
+      "c": [
+       {
+        "t": "Naked dreams recall unashamed childhood",
+        "l": "Dreams of being embarrassingly underdressed while strangers don't care recall early childhood, when we ran around naked without shame.",
+        "b": "The wish is to exhibit, as small children happily do. The embarrassment is the censor objecting. The indifferent strangers are the wished-for opposite of the one intimate person the display was once meant for. The paralysis that stops you fleeing stages the conflict between wanting and forbidding.",
+        "q": "Paradise itself is nothing but a composite phantasy from the childhood of the individual.",
+        "p": "Ch. V (d)",
+        "e": "Andersen's 'The Emperor's New Clothes' grew from this dream, with the impostors as the dream and the emperor as the dreamer."
+       },
+       {
+        "t": "Sibling death dreams revive old rivalry",
+        "l": "Small children see brothers and sisters as rivals and wish them gone, and to a child 'dead' just means 'gone'; dreams can revive that wish.",
+        "b": "Freud separates dreams where you feel no grief, which hide some other wish, from dreams with real grief, which mean what they say: a wish for that person's death, held at some point in childhood. Children are frankly selfish, and adults who love their siblings may still carry those old wishes.",
+        "q": "The stork had better take it back again.",
+        "p": "Ch. V (d)",
+        "e": "A woman's recurring dream from age four: all her brothers, sisters and cousins sprouted wings and flew away, leaving her the only child."
+       },
+       {
+        "t": "Parent death dreams reveal the Oedipus wish",
+        "l": "Dreams of the same-sex parent dying echo a child's early love for one parent and rivalry with the other.",
+        "b": "Men mostly dream of their father's death and women of their mother's. Freud explains this as a sexual preference that awakens very early.",
+        "c": [
+         {
+          "t": "Children love one parent, rival the other",
+          "l": "Early on, the boy turns his love toward his mother and sees his father as a competitor; the girl does the reverse.",
+          "b": "Freud draws this from analyses of neurotic patients and from watching children. Neurotics, he argues, don't invent these feelings but show in exaggerated form what most children feel more faintly.",
+          "q": "the boy regards his father as a rival in love",
+          "p": "Ch. V (d)",
+          "e": "A girl not yet four announced: 'Now mother can go away; then father must marry me and I shall be his wife.'"
+         },
+         {
+          "t": "Oedipus Rex moves us because it is ours",
+          "l": "Sophocles' play still grips audiences, unlike invented fate tragedies, because Oedipus enacts a wish every child once had.",
+          "b": "Oedipus kills his father and marries his mother unknowingly, and the play slowly reveals this, much like an analysis. Modern 'fate tragedies' with arbitrary curses leave audiences cold. Freud concludes the power lies in the material itself. Jocasta even mentions that many men dream of sleeping with their mothers.",
+          "q": "His fate moves us only for the reason that it might have been ours",
+          "p": "Ch. V (d)"
+         },
+         {
+          "t": "Hamlet is the repressed version",
+          "l": "Hamlet can kill anyone except the man who did what he secretly wished, so guilt stalls his revenge: the same wish, kept hidden.",
+          "b": "In a footnote Freud reads Hamlet's famous hesitation this way. Hamlet acts decisively elsewhere, but his uncle killed his father and married his mother, realizing Hamlet's own childhood wish, so his urge for revenge turns into self-reproach. The difference between the plays reflects centuries of growing repression.",
+          "q": "In Oedipus the basic wish-phantasy of the child is brought to light and realised as it is in the dream; in Hamlet it remains repressed",
+          "p": "Ch. V (d), footnote"
+         },
+         {
+          "t": "A universal childhood wish",
+          "l": "The dreams and the lasting power of these legends suggest the wish belongs not just to neurotics but to most childhoods.",
+          "k": "join",
+          "b": "Childhood rivalry supplies the wish. Sophocles shows it fulfilled. Shakespeare shows it repressed. Together they suggest a near-universal pattern that we escape, if we escape it, only by withdrawing our early impulses and forgetting them.",
+          "q": "King Oedipus, who has struck his father Laius dead and has married his mother Jocasta, is nothing but the realised wish of our childhood.",
+          "p": "Ch. V (d)"
+         }
+        ]
+       },
+       {
+        "t": "Exam dreams are reassurance",
+        "l": "Dreams of re-sitting an exam come when we fear tomorrow, and pick an exam we actually passed, as if saying 'you worried then too, and it was fine'.",
+        "b": "A colleague observed that people dream only of exams they passed, never ones they failed. Freud failed legal medicine and never dreamed of it, but often dreamed of exams he scraped through. The anxiety comes from today's worries. The scene is a consolation.",
+        "e": "Freud's recurring exam dream is always history, a subject he passed only thanks to a kind professor."
+       },
+       {
+        "t": "Flying and falling replay childhood play",
+        "l": "Floating and falling dreams repeat the thrill of being swung and tossed by adults, with the holding hands left out.",
+        "b": "Freud rejects the idea that lung movements or skin sensations cause these dreams. The sensations are remembered from childhood games, which sometimes carried early sexual excitement, now turned into fear. What such dreams mean varies from dreamer to dreamer."
+       },
+       {
+        "t": "Shared dreams come from shared childhoods",
+        "l": "Because everyone passed through similar early experiences, certain dream scenes recur across dreamers with similar meanings.",
+        "k": "join",
+        "b": "Nakedness, sibling rivalry, parental rivalry, punishment and wild play are common stages of childhood. Each typical dream revives one of them in present-day dress, which is why these dreams, and the myths and stories built on them, feel so universal."
+       }
+      ]
+     },
+     {
+      "t": "Recent trigger, ancient wish",
+      "l": "A dream's surface links to something recent, while its depths reach back to the earliest experiences of life.",
+      "k": "join",
+      "b": "The day's impressions provide fresh, harmless carriers. Childhood provides the wish with real force. The body provides cheap, ready material. Typical dreams show the childhood layer most clearly. Together they give the dream its double structure: today on the surface, early childhood underneath.",
+      "q": "a connection with what has been recently experienced would form a part of the manifest content of every dream and a connection with what has been most remotely experienced, of its latent content",
+      "p": "Ch. V (b)"
+     }
+    ]
+   },
+   {
+    "t": "Dream-work translates thoughts into a picture puzzle",
+    "l": "The dream is a translation of the hidden thoughts into another language, a rebus of images that must be read sign by sign, not admired as a scene.",
+    "b": "Earlier writers judged dreams as if they were paintings and found them absurd. A rebus with a boat on a roof makes no sense as a landscape, but read as syllables it becomes a sentence. Freud calls the process that turns dream thoughts into dream images the 'dream-work', and identifies its methods.",
+    "q": "Now the dream is a picture-puzzle of this sort, and our predecessors in the field of dream interpretation have made the mistake of judging the rebus as an artistic composition.",
+    "p": "Ch. VI",
+    "c": [
+     {
+      "t": "Condensation packs many thoughts into few images",
+      "l": "A dream fills half a page; its hidden thoughts fill many, because each image fuses several thoughts at once.",
+      "b": "You can never be sure you have found every thought behind a dream, so the true degree of compression can't be measured. It isn't just omission, though. The dream actively builds new units.",
+      "q": "The dream is reserved, paltry, and laconic when compared with the range and copiousness of the dream thoughts.",
+      "p": "Ch. VI (a)",
+      "c": [
+       {
+        "t": "Each image is overdetermined",
+        "l": "Every element of the dream connects to many dream thoughts, and every thought appears in several elements; the images that win are crossroads of many paths.",
+        "b": "Freud compares it to electing candidates from a list: the elements with the most support from all sides make it into the dream.",
+        "q": "Every element of the dream content turns out to be over-determined",
+        "p": "Ch. VI (a)",
+        "e": "'Botanical' in the monograph dream connects to Gärtner the gardener, a patient named Flora, his wife's favourite flowers, a failed school botany test and his own favourite flower, the artichoke."
+       },
+       {
+        "t": "One dream person can be many people",
+        "l": "Dreams build collective figures, giving one person's name to another's features, or blending faces like overlaid photographs.",
+        "b": "A 'collective person' does things that belong to several people. A 'composite person' mixes their features. The shared trait linking them is often the hidden point. Freud compares one method to Galton's family photographs, where several faces printed on one plate make common features stand out.",
+        "e": "Irma in the injection dream stands for her friend, Freud's eldest daughter, a patient who died, and his wife."
+       },
+       {
+        "t": "Words get fused like things",
+        "l": "Dreams treat words as objects, mashing names and syllables into new words that pack several meanings.",
+        "b": "These coinages resemble the invented words of children and of some psychiatric patients.",
+        "q": "words are often treated as things by the dream",
+        "p": "Ch. VI (a)",
+        "e": "'Autodidasker' fuses author, autodidact, and the politicians Lasker and Lasalle, carrying Freud's worries about his sons' futures and his brother's marriage."
+       },
+       {
+        "t": "One image, many thoughts",
+        "l": "Through overlap, composite figures and coined words, the dream says a great deal in very little, which is why every element rewards digging.",
+        "k": "join",
+        "b": "Overdetermination picks the images that sit where many thoughts cross. Composite persons fold several people into one figure. Fused words do the same for names and phrases. Together they give the dream its compression and its intensity, and they explain why interpretation always finds more than it expected."
+       }
+      ]
+     },
+     {
+      "t": "Displacement shifts emphasis to the unimportant",
+      "l": "What matters most in the hidden thoughts may barely appear, while minor elements become the dream's centre; the censor moves the emphasis to throw us off.",
+      "b": "Normally the most vivid idea in the mind is the most important. Dreams break this rule: the importance of each idea is stripped away and handed to minor ones, so the dream is off-centre. Freud calls this a transvaluation of all psychic values.\n\nDisplacement is the censor's main tool, and the reason a dream no longer resembles its core.",
+      "q": "Dream displacement and dream condensation are the two craftsmen to whom we may chiefly attribute the moulding of the dream.",
+      "p": "Ch. VI (b)"
+     },
+     {
+      "t": "Thoughts are recast so they can be shown",
+      "l": "Dreams must show, not tell, so abstract ideas get swapped for concrete images, often via puns and figures of speech.",
+      "b": "Freud calls this 'regard for presentability': fitness to be pictured. An abstract idea is as hard to stage as a political editorial in a picture magazine, so the dream finds a concrete wording that can be drawn.",
+      "q": "Whatever is visual is capable of representation in the dream",
+      "p": "Ch. VI (d)",
+      "c": [
+       {
+        "t": "Abstract ideas become pictures and puns",
+        "l": "A dream takes figures of speech literally: a man who 'towers' above others stands on a tower, and 'secret love' becomes a lump of coal.",
+        "b": "Unlike symbolism, where the interpreter picks the key, these keys come from ordinary language, so a clever guess can sometimes solve such a dream without the dreamer's help.",
+        "e": "A dream of a hotel with dripping walls and damp beds meant 'superfluous', recast as everything overflowing with fluid."
+       },
+       {
+        "t": "Ready-made symbols come from shared culture",
+        "l": "Some images, like sticks for the male body and boxes for the female, recur with stable meanings, borrowed from folklore, jokes and language rather than invented by the dream.",
+        "b": "Freud lists many such sexual symbols, from stairs to hats, mainly in later editions. He hedges carefully. A symbol may mean exactly what it shows, a dreamer can make anything a symbol, and the dreamer's associations are still needed. It is not a return to the dream book.",
+        "q": "this symbolism does not belong peculiarly to the dream, but rather to unconscious thinking",
+        "p": "Ch. V (d)"
+       },
+       {
+        "t": "Dramatize what can be dramatized",
+        "l": "The dream prefers whichever version of a thought can be staged as a scene, and that choice also helps packing and disguise.",
+        "k": "join",
+        "b": "Literal puns and shared symbols are two sources of stageable wordings. Concrete words carry more associations than abstract ones, so the switch also creates overlaps for condensation and escapes the censor."
+       }
+      ]
+     },
+     {
+      "t": "Logic survives only in the dream's form",
+      "l": "Dreams can't say 'because', 'if' or 'either-or'; these relations get lost or show up only in how the dream is arranged.",
+      "b": "The hidden thoughts are full of conditions, arguments and objections. Under the dream-work they are broken up and pushed together like drifting ice, and the connecting words vanish.",
+      "q": "the dream has at its disposal no means for representing these logical relations among the dream thoughts.",
+      "p": "Ch. VI (c)",
+      "c": [
+       {
+        "t": "Closeness and sequence stand in for logic",
+        "l": "Things shown together belong together in the thoughts; cause shows up as a short opening dream followed by a main dream, or one image turning into another.",
+        "b": "Freud compares this to a painter grouping all the philosophers in one hall in The School of Athens. 'Either-or' can't be shown at all: both options appear side by side and should be read as 'and'.",
+        "q": "It reproduces logical connection in the form of simultaneousness",
+        "p": "Ch. VI (c)"
+       },
+       {
+        "t": "Dreams have no 'no', only reversals",
+        "l": "A dream can't negate; it merges opposites, turns things upside down, or shows something by its opposite, so any element may mean its reverse.",
+        "b": "Reversal serves both the wish ('if only it were the other way round') and the censor. When a dream won't yield, Freud suggests trying to reverse parts of it. Freud later revises his point slightly: being unable to do something in a dream can express a 'no'.",
+        "q": "the word “No” does not seem to exist for the dream.",
+        "p": "Ch. VI (c)",
+        "e": "A woman's dream twig, carried like the Annunciation lily but covered in red camellias, meant both sexual innocence and its loss."
+       },
+       {
+        "t": "Absurdity is the dream's way of mocking",
+        "l": "When a dream is deliberately nonsensical, the hidden thoughts contain the judgment 'that is nonsense', mockery and ridicule turned into a scene.",
+        "b": "Absurd dreams about a dead father are common because a child's old criticism of the father meets the strong piety that censors it. Like a fool in cap and bells, the dream can say dangerous things if they look ridiculous.",
+        "q": "the dream is made absurd if there occurs as one of the elements in the dream thoughts the judgment “That is nonsense,”",
+        "p": "Ch. VI (f)",
+        "e": "Freud dreamed Goethe had attacked a young acquaintance, an impossible reversal of a young critic attacking his friend's book."
+       },
+       {
+        "t": "Speeches, sums and judgments are copied",
+        "l": "Talk, arithmetic or reasoning in a dream isn't new thinking; it's lifted, often mangled, from things actually said or thought.",
+        "b": "Dream arithmetic only strings together numbers from the hidden thoughts, standing for times, ages or money. Speeches are stitched from remembered fragments. Even surprise or criticism within the dream usually comes ready-made from the dream thoughts.",
+        "q": "an act of judgment in the dream is nothing but the repetition of a prototype which it has in the dream thoughts.",
+        "p": "Ch. VI (f)",
+        "e": "In one dream Freud said 'Non vixit' ('he did not live') when he meant 'he is not alive'; the words came from an inscription on a monument he had seen."
+       },
+       {
+        "t": "The dream reproduces content, not relations",
+        "l": "Because the connecting words of thought vanish, interpretation must restore them, reading arrangement, reversal and absurdity as signs.",
+        "k": "join",
+        "b": "Closeness gives 'belongs together', sequence gives 'because', reversal stands in for 'no', absurdity for 'ridiculous', and copied speeches carry content without new reasoning. Together they show that the dream renders what the thoughts are about, while how they connect survives only in the dream's shape."
+       }
+      ]
+     },
+     {
+      "t": "Feelings stay true while ideas shift",
+      "l": "The emotions in a dream belong to the hidden thoughts, even when the images they're attached to have been swapped.",
+      "b": "This dissolves an old puzzle: why we feel nothing at horrors in dreams and terror at trifles. The feeling stays where it was; only the idea attached to it moved.",
+      "q": "presentation contents have undergone displacements and substitutions, while affects have remained unchanged",
+      "p": "Ch. VI (g)",
+      "c": [
+       {
+        "t": "Fear follows the real idea, not the image",
+        "l": "A woman dreams of three lions and feels no fear; they stand for her husband's polite, important boss, whom she had met and wasn't afraid of.",
+        "b": "The lions came from an English lesson ('the lion's greatest beauty is his mane'), a teacher named Miss Lyons, and a 'social lion' who had kissed her hand that day.",
+        "q": "of such stuff are all dream lions made when one is not afraid.",
+        "p": "Ch. VI (g)"
+       },
+       {
+        "t": "Feelings get muted or flipped",
+        "l": "Dreams often flatten strong feelings to calm, because opposing thoughts cancel out, or turn a feeling into its opposite.",
+        "b": "The dream censor suppresses feelings as a polite person hides contempt, and can even show the opposite emotion, like smiling while angry.",
+        "q": "It is like the peacefulness of a battlefield; there is no trace left of the tumult of battle.",
+        "p": "Ch. VI (g)",
+        "e": "His wife's joyful cry in Venice, 'There come the English warships!', became fright in a dream about his own death and his family's future."
+       },
+       {
+        "t": "Hidden sources swell a permitted feeling",
+        "l": "An acceptable feeling can let a forbidden one sneak in behind it, so dream emotions are often stronger than the visible reason.",
+        "b": "Freud compares it to someone gloating over a disliked person's deserved punishment: the permitted satisfaction lets old, hidden hatred out too. Neurotics' excessive reactions work the same way.",
+        "e": "In the 'Non vixit' dream, Freud's satisfaction at outliving friends drew on childhood rivalry with a nephew, hidden behind gladness at finding new friends."
+       },
+       {
+        "t": "The feeling is the reliable clue",
+        "l": "Since feelings survive disguise better than ideas, the emotion in a dream points to which hidden thought it truly belongs to.",
+        "k": "join",
+        "b": "Lion-fear shows feelings stay attached to the real thought. Muting and flipping show the censor can weaken or invert them. Swelling shows several sources can merge. In every case, analysis looks for the thought that fits the feeling.",
+        "q": "Here the affect is always in the right, at least as far as its quality goes",
+        "p": "Ch. VI (g)"
+       }
+      ]
+     },
+     {
+      "t": "Secondary revision tidies the dream into a story",
+      "l": "Our waking mind, still half-active, fills gaps and smooths the dream into something that seems coherent, often by reusing a ready-made daydream.",
+      "b": "This fourth factor is the only one resembling ordinary thinking. It wants things to make sense, as we misread a page to see the words we expect. Sometimes it borrows a whole daydream, which may explain Maury's long guillotine dream: a fantasy composed years before and touched off in an instant by the falling bedboard.\n\nThe rule follows: distrust a dream's apparent coherence and trace each element on its own.",
+      "q": "with its scraps and rags, it stops up the breaches in the structure of the dream.",
+      "p": "Ch. VI (h)"
+     },
+     {
+      "t": "The dream-work transforms, it doesn't think",
+      "l": "The hidden thoughts are fully rational; what makes dreams strange is a separate process that only condenses, displaces, pictures and patches them.",
+      "k": "join",
+      "b": "This settles the old debate about whether the mind works fully in sleep. The dream thoughts use all our mental powers. The dream-work is a different kind of process altogether.\n\n- Displacement gets past the censor.\n- Presentability turns thoughts into pictures.\n- Condensation gives images enough intensity.\n- Logic and feelings survive only in form.\n- Secondary revision adds a coherent surface.",
+      "q": "It does not in general think, calculate, or judge at all, but limits itself to transforming.",
+      "p": "Ch. VI (h)"
+     }
+    ]
+   },
+   {
+    "t": "Dreams reveal how the hidden mind works",
+    "l": "Explaining how dreams are made forces a model of the mind: an unconscious full of childhood wishes, a gatekeeper, and consciousness as a narrow window.",
+    "k": "join",
+    "b": "Everything so far adds up to this. Wish, censor, childhood material and dream-work can't be explained without new assumptions about the mind's structure. Freud sketches a 'psychic apparatus' made of systems, as in a telescope, careful not to tie it to brain anatomy.\n\nHe distinguishes the unconscious (Unc.), which can never become conscious directly, from what this translation calls the 'foreconscious' (Forec., usually 'preconscious'), whose contents can reach awareness once they pass the censor.",
+    "c": [
+     {
+      "t": "Dreaming runs the mind backward",
+      "l": "Normally excitation runs from perception to memory to action; in dreams, with the path to action closed, thoughts flow backward into vivid images.",
+      "b": "Freud's diagram runs from a perception system with no memory, through layers of memory traces, to the unconscious, the preconscious and finally movement. Waking thought runs forward. A dream runs back toward perception, so its thoughts are experienced as seen, not thought. Freud calls this 'regression'.\n\nThis explains why logical links get lost: they live in the later systems and are dropped on the way back. Vivid childhood memories pull the thoughts toward images, so a dream is partly a revival of an infantile scene in recent material.",
+      "q": "The structure of the dream thoughts is in the regression broken up into its raw material.",
+      "p": "Ch. VII (b)"
+     },
+     {
+      "t": "The motive power is an unconscious wish",
+      "l": "A daytime worry is like a business planner with an idea but no money; it needs an unconscious childhood wish as investor before it can produce a dream.",
+      "b": "Freud revises his earlier view that a wish's source doesn't matter. In adults, a conscious wish from the day only produces a dream if it awakens a related unconscious one. Those wishes never die. Like the Titans under their mountains, they stir whenever they get a chance.\n\nThe day's leftovers can be worries, plans or trivia. They provide the attachment points; the unconscious provides the energy.",
+      "q": "this capitalist, who supplies the psychic expenditure for the dream is invariably and indisputably a wish from the unconscious",
+      "p": "Ch. VII (c)",
+      "e": "Freud's worry about his friend Otto's health linked up with his old wish to become great, by identifying himself with a professor who had earned his title late."
+     },
+     {
+      "t": "Wishing began as hallucination",
+      "l": "A hungry baby recalls the image of being fed, at first almost seeing it; thinking is the slow detour we learned when hallucinating didn't feed us.",
+      "b": "Freud reconstructs the mind's beginnings. After a need was once satisfied, its next return revives the memory of satisfaction, and the shortest route is to re-experience it as a hallucination. That doesn't end hunger, so a second system learns to hold the image back and act on the world instead. Dreams keep the old short route alive, the way children keep bows and arrows long after adults gave them up.",
+      "q": "The dream is a fragment of the abandoned psychic life of the child.",
+      "p": "Ch. VII (c)"
+     },
+     {
+      "t": "Two modes: free flow and checked thought",
+      "l": "The primary process lets mental energy slide freely, condensing and displacing; the later secondary process holds it back so we can think realistically.",
+      "b": "Condensation, compromise images, pun-links and tolerated contradictions are not broken thinking. They are the primary process, which appears wherever thoughts are abandoned by the preconscious and filled with unconscious energy. Hysterical symptoms use exactly the same moves.\n\nRepression follows from the 'pleasure-pain principle'. The second system turns away from memories that would release pain, and some childhood wishes would now bring pain rather than pleasure, so they are kept out.",
+      "q": "it is just this transformation of affect that constitutes the nature of what we designate as “repression,”",
+      "p": "Ch. VII (e)"
+     },
+     {
+      "t": "Sleep makes the dream safe",
+      "l": "At night the censor relaxes but the doors to action are locked, so wishes can play out harmlessly as dreams; when a wish threatens too much, anxiety wakes us.",
+      "b": "It is cheaper to let the unconscious wish form a dream and then tame it with a little attention than to hold it down all night. The dream is a compromise serving both systems, a safety valve. Here Freud agrees with Robert's older idea that dreams relieve the mind.\n\nWhen the compromise fails and the wish releases anxiety, the dream breaks off and we wake. The guardian becomes the disturber. In psychosis the guard is overpowered while the doors to action stand open.",
+      "q": "Sleep guarantees the security of the fortress which is under guard.",
+      "p": "Ch. VII (c)"
+     },
+     {
+      "t": "Consciousness is only a sense organ",
+      "l": "Most mental life, even complex reasoning, happens unconsciously; consciousness is like an eye that perceives a small part of it.",
+      "b": "Following the psychologist Lipps, Freud makes the unconscious the larger circle containing the smaller conscious one. His new claim is that the unconscious works as two systems even in healthy people. Consciousness perceives the outside world and inner pleasure and pain. Thoughts gain access to it by linking with words. Inspiration, like Goethe's, often arrives finished from this unseen work.",
+      "q": "Properly speaking, the unconscious is the real psychic; its inner nature is just as unknown to us as the reality of the external world",
+      "p": "Ch. VII (f)"
+     },
+     {
+      "t": "Dreams are the royal road to the unconscious",
+      "l": "The machinery behind dreams is normal equipment, the same that produces neurotic symptoms, so dreams are the best way into the hidden mind.",
+      "k": "join",
+      "b": "Each part feeds the conclusion.\n\n- Regression explains why dreams are pictures.\n- The unconscious wish explains where their force comes from.\n- Infant hallucination explains why wishing takes this form.\n- The two processes explain the dream-work's strange moves.\n- Sleep explains why it is safe.\n- Consciousness as a sense organ explains why all this stays hidden.\n\nDreams are not illness, and they prove that repressed material lives on in everyone.",
+      "q": "the interpretation of dreams is the via regia to a knowledge of the unconscious in the psychic life.",
+      "p": "Ch. VII (e)",
+      "c": [
+       {
+        "t": "Symptoms are compromise wishes too",
+        "l": "A hysterical symptom, like a dream, fulfils an unconscious wish, but also a counter-wish, often for punishment, from the other system.",
+        "b": "Dreams are the first member of a family of formations, which includes neurotic symptoms. Understanding them solves the psychological part of psychiatry's problem.",
+        "q": "an hysterical symptom originates only where two contrasting wish-fulfilments, having their source in different psychic systems, are able to combine in one expression.",
+        "p": "Ch. VII (c)",
+        "e": "A patient's hysterical vomiting fulfilled a puberty fantasy of endless pregnancies, and also punished that wish by threatening to spoil her looks."
+       },
+       {
+        "t": "Judge people by deeds, not dreams",
+        "l": "Dreams reveal real hidden forces, but character shows in action; most impulses are stopped before they become deeds, so dreams deserve freedom.",
+        "b": "Freud declines to settle the moral question fully. He says only that human character is too complex for simple moral verdicts, and that it is instructive to see the 'much raked-up soil' our virtues grow from.",
+        "q": "the virtuous man contents himself with dreaming that which the wicked man does in actual life",
+        "p": "Ch. VII (f)",
+        "e": "A Roman emperor executed a subject for dreaming he killed him; Freud says he should first have asked what the dream meant."
+       },
+       {
+        "t": "Dreams show the past, not the future",
+        "l": "Dreams seem to look ahead only because they show a wish as fulfilled; that imagined future is shaped by the indestructible wishes of the past.",
+        "k": "join",
+        "b": "Symptoms show the same machinery outside sleep, and the ethics show how little a dream says about what someone will do. Both point the same way. The old belief in prophetic dreams contains a grain of truth, but what dreams really reveal is where we come from.",
+        "q": "this future, taken by the dreamer as present, has been formed into the likeness of that past by the indestructible wish.",
+        "p": "Ch. VII (f)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

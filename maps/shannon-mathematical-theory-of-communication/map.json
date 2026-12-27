@@ -1,0 +1,303 @@
+{
+ "slug": "shannon-mathematical-theory-of-communication",
+ "title": "A Mathematical Theory of Communication",
+ "author": "Claude E. Shannon",
+ "year": "1948",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Bell Labs reprint with corrections of the 1948 Bell System Technical Journal paper. Page numbers are the reprint's printed pages (1 to 55), which match the PDF index."
+ },
+ "tree": {
+  "t": "Information is measurable, and every channel has a hard limit",
+  "l": "Shannon shows that the information in any message can be counted in bits, and that any channel, even a noisy one, can carry messages almost perfectly as long as you send fewer bits per second than its capacity.",
+  "b": "Before this paper, engineers had many clever tricks for sending telegraph, phone and radio signals, but no single theory that said what was possible and what was not.\n\nShannon builds one. He treats a message as a choice among possibilities, measures that choice with a quantity he calls **entropy**, and gives every channel a number called its **capacity**. Then he proves two limits: data can be squeezed down to its entropy and no further, and it can be sent through noise with as few errors as you like, but only below capacity.",
+  "q": "Nature takes payment by requiring just that much uncertainty, so that we are not actually getting any more than C through correctly.",
+  "p": 22,
+  "e": "Your phone call survives a crackly line, and a zip file shrinks, because both stay inside limits this paper first calculated.",
+  "c": [
+   {
+    "t": "Built on Nyquist, Hartley and Wiener",
+    "l": "Shannon extended earlier Bell Labs work on counting messages, adding noise and the statistics of real messages, and drew heavily on Norbert Wiener's statistical view of signals.",
+    "b": "New methods like PCM (sending speech as pulses of numbers) and PPM traded bandwidth for clearer signals, which made engineers want a general theory.\n\nNyquist and Hartley had already suggested measuring information with a logarithm of the number of possible messages. Shannon's new ingredients were the effect of noise and the savings that come from the patterns in messages. He credits Wiener's work on filtering and prediction for much of the underlying philosophy.",
+    "q": "Communication theory is heavily indebted to Wiener for much of its basic philosophy and theory.",
+    "p": 34,
+    "k": "context"
+   },
+   {
+    "t": "Communication means picking one message from many",
+    "l": "To an engineer, sending a message is reproducing at one end a choice that was made at the other end, out of a set of things that could have been sent.",
+    "c": [
+     {
+      "t": "Meaning is irrelevant to the engineering",
+      "l": "Whether a message is a poem or nonsense does not matter for sending it; only which message was chosen matters.",
+      "b": "Messages usually mean something, but the wires and radios do not care. Shannon sets meaning aside on purpose, so the theory works the same for words, music, pictures or numbers.",
+      "q": "These semantic aspects of communication are irrelevant to the engineering problem.",
+      "p": 1
+     },
+     {
+      "t": "Five parts from source to destination",
+      "l": "Every communication system has a source, a transmitter, a channel, a receiver and a destination, with noise creeping in along the channel.",
+      "b": "- **Source**: produces the message (letters, a sound wave, a TV picture).\n- **Transmitter**: turns the message into a signal fit for the channel, such as dots and dashes, or sampled and coded speech.\n- **Channel**: the medium, such as a wire, a radio band or a light beam.\n- **Receiver**: undoes the transmitter's work.\n- **Destination**: the person or machine the message is for.\n\nA noise source disturbs the signal on its way.",
+      "e": "In a phone call, your voice is the source, the phone's microphone and circuits are the transmitter, the network is the channel, and the other phone's speaker is the receiver."
+     },
+     {
+      "t": "Design for every possible message",
+      "l": "Since nobody knows in advance which message will be sent, the system must work for the whole set of possible messages, not one in particular.",
+      "q": "A communication system is designed not for a particular speech function and still less for a sine wave, but for the ensemble of speech functions.",
+      "p": 34,
+      "b": "An **ensemble** is the set of all possible messages together with how likely each one is. This is why probability, not any single signal, sits at the heart of the theory."
+     },
+     {
+      "t": "Count choices with a logarithm",
+      "l": "The amount of information in a choice is the logarithm of the number of options, which makes two cards hold twice as much as one.",
+      "b": "Logarithms fit engineering: adding one on/off relay doubles the possible states but adds just one to the base 2 logarithm. They also match intuition, since two identical channels should carry twice as much as one, and they make the math simpler.\n\nUsing base 2 gives the unit called the **bit** (binary digit), a word suggested by John Tukey. A switch with two stable positions stores one bit. A decimal digit is about 3.32 bits.",
+      "e": "Ten coin flips have 1024 possible outcomes, and the base 2 logarithm of 1024 is 10, so they hold 10 bits."
+     },
+     {
+      "t": "Information is the size of the choice, in bits",
+      "l": "Putting these together, information is not about meaning but about how many messages could have been sent, counted in bits.",
+      "b": "Ignoring meaning frees the theory to cover every kind of message. Thinking of the system as five parts tells us where choices are made and where they get disturbed. Designing for the whole set of messages, and measuring that set with a logarithm, turns \"how much is being said\" into a number engineers can compute.",
+      "q": "The significant aspect is that the actual message is one selected from a set of possible messages.",
+      "p": 1,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Real sources follow statistical patterns",
+    "l": "Messages like English text are not random strings: some letters and words come far more often, and each symbol depends on the ones before it.",
+    "c": [
+     {
+      "t": "A source is a chance process",
+      "l": "A source can be modeled as a machine that picks each next symbol with probabilities that depend on what it has already produced.",
+      "b": "Mathematicians call this a **stochastic process**. Shannon uses a special kind, a **Markov process**: the machine is always in one of a few states, and each state has its own odds for the next symbol. The state stores what matters about the past.\n\nHe draws these as graphs: dots for states, arrows labeled with letters and probabilities.",
+      "q": "The states will correspond to the “residue of influence” from preceding letters.",
+      "p": 8
+     },
+     {
+      "t": "A ladder of approximations to English",
+      "l": "Random text made with real letter, pair, triple and word frequencies looks more and more like English at each step.",
+      "b": "Shannon builds sample texts:\n\n- **Zero order**: all letters equally likely, pure gibberish.\n- **First order**: letters at English frequencies, so lots of E and few Q.\n- **Second and third order**: each letter depends on the one or two before it, and word-like chunks appear.\n- **Word orders**: real words at real frequencies, then real word pairs.\n\nHe made some of these by opening a book at random, finding the last chosen letter, and copying whatever letter came after it.",
+      "e": "The second-order word sample contains \"attack on an English writer that the character of this\", which almost reads as a real phrase.",
+      "q": "It appears then that a sufficiently complex stochastic process will give a satisfactory representation of a discrete source.",
+      "p": 7
+     },
+     {
+      "t": "Ergodic sources look the same everywhere",
+      "l": "In an ergodic source, any long stretch of output has the same statistics as any other, so one long sample tells you about the whole source.",
+      "b": "This property lets Shannon swap \"averages over all possible messages\" for \"averages along one long message\". Letter counts in one long English book match English in general. Sources that are not ergodic are mixtures, like secretly picking one of several languages and then sticking to it.",
+      "q": "Roughly the ergodic property means statistical homogeneity.",
+      "p": 9
+     },
+     {
+      "t": "Structure makes the next symbol partly predictable",
+      "l": "Because real sources have steady statistical habits, much of what comes next can be guessed, and that guessable part is not new information.",
+      "b": "Modeling the source as a chance process gives the habits a precise form. The ladder of approximations shows those habits really capture a language. Ergodicity makes them measurable from samples. Together they set up the key question: how much of a message is truly fresh choice?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Entropy measures choice and uncertainty",
+    "l": "Shannon's entropy, minus the sum of p times log p over the outcomes, measures how uncertain you are about what comes next, and so how much information each symbol carries.",
+    "c": [
+     {
+      "t": "Three fair demands force one formula",
+      "l": "If a measure of uncertainty must change smoothly, grow with more equal options, and add up properly when a choice is split in stages, it can only be the entropy formula.",
+      "b": "The third rule says that choosing in two steps should give the same total uncertainty as choosing in one, with the second step weighted by how often it happens.\n\nShannon proves only this formula fits, up to a choice of unit. But he says the proof is just to make the definition plausible. The real test is whether it predicts what engineers can do. The formula matches entropy in statistical physics (Boltzmann's H), which is where the name comes from.",
+      "q": "The real justification of these definitions, however, will reside in their implications.",
+      "p": 11
+     },
+     {
+      "t": "Entropy peaks when all outcomes are equally likely",
+      "l": "Entropy is zero when you are certain of the outcome and largest when every outcome is equally likely.",
+      "b": "For a coin with odds p and 1 minus p, entropy is 0 bits when p is 0 or 1 and reaches its peak of 1 bit at a fair 50/50. Any change that makes the odds more even raises entropy.",
+      "e": "A trick coin that always lands heads tells you nothing when flipped. A fair coin tells you one full bit."
+     },
+     {
+      "t": "Knowing one thing never adds uncertainty about another",
+      "l": "Learning x can only lower or keep your uncertainty about y, and the uncertainty of the pair is the uncertainty of x plus what is left about y once x is known.",
+      "b": "**Conditional entropy** is the average uncertainty about y left over after you see x. The joint uncertainty of two events is never more than the sum of their separate uncertainties, and equals it only when they are independent. These rules later measure what noise destroys.",
+      "q": "The uncertainty of y is never increased by knowledge of x.",
+      "p": 12
+     },
+     {
+      "t": "Long messages act like equally likely ones",
+      "l": "For long messages, nearly all the probability sits on about 2 to the power HN typical sequences, each roughly equally likely, where H is entropy per symbol and N is length.",
+      "b": "This is a law-of-large-numbers effect. In a long message each symbol shows up close to its usual share of the time, so almost every message you will actually see has about the same probability. The rest are so rare they barely count.\n\nSo to describe a long message you need about H bits per symbol, no matter how you define \"reasonably probable\".",
+      "e": "In 1,000 flips of a coin that lands heads 90% of the time, you will almost surely get around 900 heads, never anything like 500."
+     },
+     {
+      "t": "English is about half redundant",
+      "l": "About half of what we write in English is forced by the language's patterns, and only half is free choice.",
+      "b": "**Redundancy** is one minus the ratio of a source's entropy to the most it could have with the same symbols. Shannon estimated English at roughly 50% by three routes: entropy of the approximations, asking people to restore deleted letters, and results from codebreaking.\n\nBasic English, with only 850 words, is very redundant. Joyce's Finnegans Wake is said to pack meaning tightly. Redundancy even explains crosswords: at zero redundancy any grid of letters would work, and near 50% large crosswords are just possible.",
+      "q": "This means that when we write English half of what we write is determined by the structure of the language and half is chosen freely.",
+      "p": 14
+     },
+     {
+      "t": "Entropy is the true rate a source makes information",
+      "l": "A source's entropy per symbol is how much genuinely new information it produces, after subtracting everything its patterns let you predict.",
+      "b": "The three rules show entropy is the right measure. The peak at even odds shows it tracks surprise. The conditional rules let it account for patterns, giving the entropy of a source as an average over its states. Typical sequences turn it into a count of how many bits a long message really needs. English's 50% redundancy shows how much of ordinary text is predictable rather than chosen.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Without noise, compression reaches entropy",
+    "l": "On a perfect channel, clever coding can shrink a source's messages down to its entropy, but never below it.",
+    "c": [
+     {
+      "t": "Every channel has a capacity",
+      "l": "A channel's capacity is how fast the number of possible signals grows over time, measured in bits per second.",
+      "b": "For a teletype sending any of 32 equal-length symbols, each symbol is 5 bits, so n symbols a second gives 5n bits a second. When symbols have different lengths and rules limit what can follow what, as in telegraphy where two spaces cannot sit side by side, capacity is the logarithm of the number of allowed signals of length T, divided by T, as T grows large.\n\nCapacity is the most the channel could carry. Whether it gets there depends on the source feeding it."
+     },
+     {
+      "t": "Give short codes to common messages",
+      "l": "Matching code length to probability, with short codes for frequent messages and long ones for rare messages, makes the average message shorter.",
+      "b": "Morse code already does this: E, the most common letter, is a single dot, while Q, X and Z are long. Shannon gives a method: sort messages by probability and give each one a code about as long as the logarithm of one over its probability. Robert Fano found almost the same method independently.",
+      "e": "With letters A, B, C, D at odds 1/2, 1/4, 1/8, 1/8, the code A=0, B=10, C=110, D=111 uses 1.75 bits per letter on average, exactly the source's entropy, instead of 2."
+     },
+     {
+      "t": "Coding matches source to channel like a transformer",
+      "l": "A good encoder makes the source look, from the channel's side, like the kind of input that uses the channel fully, much as a transformer matches a generator to its load.",
+      "b": "In electrical engineering, a transformer lets a generator deliver the most power to a load. Shannon's encoder plays the same role for statistics. Getting close to a perfect match usually needs long delays, so long blocks of messages can be paired with signal lengths that suit their probabilities.\n\nYou can also choose to use only some of what you know about a source, such as English letter frequencies but nothing else, and size the channel to that simpler source.",
+      "q": "The transducer which does the encoding should match the source to the channel in a statistical sense.",
+      "p": 17
+     },
+     {
+      "t": "Entropy H fits through capacity C at C/H symbols a second",
+      "l": "Shannon's first main theorem: a source with entropy H bits per symbol can be sent through a noiseless channel of capacity C at nearly C/H symbols per second, and never faster.",
+      "b": "Capacity tells you the channel's budget in bits. Short codes for common messages, matched to the channel like a transformer, let you spend almost exactly H bits per symbol. So the speed limit is capacity divided by entropy.\n\nThis is what justifies calling entropy \"information\": it is precisely what decides how much channel you need.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Noise sets a capacity, not a floor on errors",
+    "l": "Even on a noisy channel there is a definite capacity, and below it, errors can be made as rare as you like.",
+    "c": [
+     {
+      "t": "Errors cost more than their count",
+      "l": "If 1% of bits arrive flipped, you lose more than 1% of the information, because the receiver does not know which bits are wrong.",
+      "b": "Sending 1000 bits a second with 1% errors does not deliver 990 bits a second. To see why, imagine noise so bad that the output has nothing to do with the input. Half the bits would still be \"right\" by luck, yet nothing has been sent.\n\nShannon's correct figure for the 1% case is about 919 bits a second.",
+      "q": "Equally “good” transmission would be obtained by dispensing with the channel entirely and flipping a coin at the receiving point.",
+      "p": 20
+     },
+     {
+      "t": "Equivocation is the correction you would need",
+      "l": "The information lost to noise, called equivocation, is exactly how many extra bits per second an all-seeing helper would have to send to fix every error.",
+      "b": "**Equivocation** is the uncertainty about what was sent, given what was received. Shannon imagines an observer who sees both and sends corrections over a separate channel. Corrections can fix nearly all errors if that channel carries as many bits per second as the equivocation, and not if it carries fewer. This makes equivocation a concrete, physical amount, not just a formula.",
+      "q": "It measures the average ambiguity of the received signal.",
+      "p": 20
+     },
+     {
+      "t": "Capacity is the best rate with the best input",
+      "l": "A noisy channel's capacity is the highest rate of information that gets through, taking the best possible kind of input source.",
+      "b": "The rate getting through is the source's entropy minus the equivocation. Capacity is the largest value of that over all sources you could feed in. With no noise, equivocation is zero and this matches the earlier noiseless definition.",
+      "e": "In Shannon's three-symbol example, one symbol is never garbled, so the best input uses that clean symbol a bit more often than the two that get confused with each other."
+     },
+     {
+      "t": "Redundancy, added the right way, defeats noise",
+      "l": "Extra, carefully designed bits let the receiver spot and repair damage, and even the natural redundancy of English protects messages.",
+      "b": "Telegraph operators could save about half their time by compressing English, but they do not. The leftover redundancy lets many garbled letters be guessed from context.\n\nShannon also gives a code found by Richard Hamming: in every block of 7 bits, 4 carry the message and 3 are check bits. From the checks the receiver computes a number that points straight to the one flipped bit, if any.",
+      "q": "A sizable fraction of the letters can be received incorrectly and still reconstructed by the context.",
+      "p": 24
+     },
+     {
+      "t": "Proof by averaging over random codes",
+      "l": "Shannon shows good codes exist by proving that a code picked at random almost always works well, without building any particular one.",
+      "b": "He assigns messages to channel signals at random and averages the error rate over all such codes. If the average is tiny, at least one code must be that good. In fact almost all codes are close to ideal.\n\nThe catch: the proof does not tell you how to build one, and following it literally is impractical. Shannon suspects this is because good codes look like random sequences, which are hard to describe explicitly.",
+      "q": "An attempt to obtain a good approximation to ideal coding by following the method of the proof is generally impractical.",
+      "p": 24
+     },
+     {
+      "t": "Below C, errors can be made as rare as you like",
+      "l": "Shannon's noisy channel theorem: any rate below capacity can be sent with arbitrarily few errors, and pushing above capacity forces at least as much uncertainty as the excess.",
+      "b": "Most people expected that driving errors toward zero would need endless repetition, pushing the rate toward zero. Shannon shows this is false.\n\nCounting errors properly leads to equivocation. Equivocation defines capacity. Redundancy is the tool for fighting noise, and random coding proves a good enough arrangement exists at any rate below capacity. Above it, the shortfall can never be recovered.",
+      "q": "It is possible to send information at the rate C through the channel with as small a frequency of errors or equivocation as desired by proper encoding.",
+      "p": 22,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Continuous signals obey the same laws",
+    "l": "Smooth signals like speech and radio waves can be handled by the same ideas, which gives exact formulas for how bandwidth, power and noise limit communication.",
+    "c": [
+     {
+      "t": "A band-limited signal is 2W numbers a second",
+      "l": "A signal with no frequencies above W is fully described by sampling it 2W times a second, so a stretch of length T is just a point in a space of 2TW dimensions.",
+      "b": "This is the sampling theorem. It turns a smooth wave into a list of numbers, so continuous problems become geometry in many dimensions. Signals with limited energy, for example, fill a sphere in that space."
+     },
+     {
+      "t": "White noise has the most entropy for its power",
+      "l": "Among all signals with the same average power, random Gaussian white noise is the most unpredictable.",
+      "b": "**White noise** is hiss spread evenly over all frequencies, with Gaussian (bell-curve) amplitudes. Entropy for continuous signals depends on the units you measure in, unlike the discrete case. But rates and capacities are differences of two entropies, so that dependence cancels out.\n\nShannon also defines **entropy power**: the power of a white noise with the same entropy. Any noise's entropy power is at most its real power.",
+      "q": "For a given average power N, white noise has the maximum possible entropy.",
+      "p": 38
+     },
+     {
+      "t": "Capacity equals W log(1 + P/N)",
+      "l": "A channel of bandwidth W, signal power P and white noise power N can carry at most W times the logarithm of 1 plus P/N bits per second.",
+      "b": "The best signals should themselves look like white noise. Shannon sketches a scheme: make a big codebook of random noise samples, send the one that stands for your bits, and at the receiver pick the codebook entry closest to what arrived.\n\nFor other kinds of noise he gives upper and lower bounds using entropy power. With a peak power limit instead of an average one, he gets bounds too.",
+      "q": "To approximate this limiting rate of transmission the transmitted signals must approximate, in statistical properties, a white noise.",
+      "p": 43,
+      "e": "Doubling bandwidth doubles capacity, but doubling power adds only about one bit per sample once the signal is much stronger than the noise."
+     },
+     {
+      "t": "Perfect copies need infinite bits, so set a tolerance",
+      "l": "A continuous signal can take infinitely many values, so instead of exact copies you choose an allowed error, and that choice fixes how many bits per second the source needs.",
+      "b": "Shannon shows that any reasonable way of judging fidelity can be written as an average \"distance\" between what was sent and what came out, such as mean squared error or the share of misheard words.\n\nThe source's **rate** for a given fidelity is the fewest bits per second any system needs to meet it. It can be sent through any channel whose capacity is at least that rate, and no smaller one. For white noise sources judged by mean squared error, the rate is bandwidth times the log of source power over allowed error. The error then comes from rounding at the transmitter, not from the channel.",
+      "q": "Practically, we are not interested in exact transmission when we have a continuous source, but only in transmission to within a certain tolerance.",
+      "p": 48
+     },
+     {
+      "t": "Bandwidth, power and fidelity trade off in bits",
+      "l": "Once smooth signals become numbers, bandwidth, power, noise and acceptable error all convert into bits per second and can be traded against each other.",
+      "b": "Sampling turns signals into points in space. White noise sets the extremes of entropy. The capacity formula prices bandwidth and power in bits. The fidelity rate prices how good a copy must be. So the radio or phone engineer's choices, like PCM's trade of bandwidth for signal-to-noise, become one budget.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Compress to entropy, then send below capacity",
+    "l": "All of communication reduces to one comparison: a source's rate in bits per second against a channel's capacity in bits per second.",
+    "b": "The frame makes information a choice measured in bits. Source statistics and entropy say how many bits a source truly makes. The noiseless theorem says those bits can be packed tightly. The noisy theorem says they can cross noise reliably below capacity. The continuous case extends both to real waves and imperfect copies.\n\nSo every link reduces to the same test: is the source's rate at most the channel's capacity?",
+    "k": "join",
+    "c": [
+     {
+      "t": "Rate is uncertainty removed",
+      "l": "The information that gets through equals what was sent minus the leftover doubt about it, which also equals the bits the input and output share.",
+      "b": "Shannon writes the rate three ways:\n\n- what was sent, minus the uncertainty about what was sent;\n- what was received, minus the part that is just noise;\n- the two added together, minus their joint uncertainty.\n\nAll three agree, and the same expression works for discrete and continuous signals.",
+      "q": "The third is the sum of the two amounts less the joint entropy and therefore in a sense is the number of bits per second common to the two.",
+      "p": 22
+     },
+     {
+      "t": "Long blocks bring the ideal within reach",
+      "l": "Approaching the limits requires coding long stretches of message at once, trading delay for efficiency and reliability.",
+      "b": "Without noise, delay lets probabilities be matched to signal lengths. With noise, it also lets a large sample of noise hit the signal before the receiver decides, so random bad luck averages out.",
+      "q": "Increasing the sample size always sharpens the possible statistical assertions.",
+      "p": 25
+     },
+     {
+      "t": "No processing adds information",
+      "l": "Encoding, filtering or decoding can keep information or lose it, but can never create more than went in.",
+      "b": "A coder fed by a source puts out a source whose entropy is at most the input's, and equal only if the coding can be undone. Likewise, whatever is done to a received signal, even involving chance, cannot raise the rate of information about what was sent.\n\nThis is why no clever trick at either end can beat capacity.",
+      "q": "This means that any operation applied to the received signal, even though it involves statistical elements, does not increase R.",
+      "p": 54
+     },
+     {
+      "t": "One currency, the bit, for every link",
+      "l": "Because information is a difference of uncertainties, gained only through long blocks and never created by processing, the bit becomes a universal unit for any message over any channel.",
+      "b": "Rate as removed uncertainty gives one measure that fits every source and channel. Long blocks show the limits can actually be approached. The fact that processing never adds information shows they cannot be beaten. Together they turn telegraph, telephone, radio and television into one problem, priced in bits.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ }
+}

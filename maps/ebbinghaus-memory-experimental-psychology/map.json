@@ -1,0 +1,534 @@
+{
+ "slug": "ebbinghaus-memory-experimental-psychology",
+ "title": "Memory: A Contribution to Experimental Psychology",
+ "author": "Hermann Ebbinghaus",
+ "year": "1885",
+ "kind": "book",
+ "themes": [
+  "Learning and memory",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Ruger and Bussenius translation, Teachers College, Columbia University, 1913 (printed page numbers; the preface is cited as \"Preface\")"
+ },
+ "tree": {
+  "t": "Memory can be measured by the work it saves",
+  "l": "You can't see a half-forgotten memory, but you can time how much faster you relearn it, and that saving turns memory into something science can count.",
+  "b": "Before Ebbinghaus, experiments on the mind measured only the senses and the timing of mental acts. Memory seemed too private and too changeable to measure. His move was to stop waiting for memories to come back by themselves and instead **relearn** the material, measuring how much less time, or how many fewer read-throughs, the second learning needed.\n\nWith that yardstick, lists of nonsense syllables as uniform material, and a strict daily routine, he tested himself for years. He found regular curves: how effort grows with the length of a list, how retention grows with repetition, how forgetting slows over time, and how each item in a list becomes linked to every item after it.",
+  "q": "We must not wait until the series of ideas committed to memory return to consciousness of themselves, but we must meet them halfway",
+  "p": 19,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "In 1885 a young philosophy lecturer in Berlin published years of memory tests run on himself, because nobody had ever measured memory.",
+    "k": "context",
+    "b": "Ebbinghaus was a *Privatdocent* (an unsalaried lecturer) in philosophy at the University of Berlin. He ran two long rounds of tests, in 1879 to 1880 and in 1883 to 1884, each lasting more than a year, and he was the only subject.\n\nIn his preface he notes that experiment and measurement in psychology had so far reached only sense perception and the timing of mental processes. He asks skeptics to hold off judging whether memory can be measured until they have read the attempt. The 1913 English translators credit his invented nonsense syllables with helping experimental psychology stand apart from physics and physiology. They also note that his questions, such as how best to spread out repetitions, were still the questions teachers cared about."
+   },
+   {
+    "t": "Vague knowledge of memory can become measurement",
+    "l": "What everyone knows about memory is true but fuzzy, and the method of the natural sciences offers a way to make it exact.",
+    "c": [
+     {
+      "t": "Everyday knowledge of memory is only more or less",
+      "l": "We know memory exists and what helps it, but only through vague comparisons drawn from striking cases.",
+      "c": [
+       {
+        "t": "Memory shows itself only through its effects",
+        "l": "Vanished thoughts must still exist somehow, because they come back when we try, come back by themselves, or quietly make similar thinking easier.",
+        "b": "We can't observe a stored memory directly. We infer it the way we infer stars below the horizon. Ebbinghaus names three kinds of evidence:\n\n- **Voluntary recall**: we search and find the thing we wanted, and recognise it.\n- **Involuntary return**: old images pop up on their own, prompted by present ones according to the laws of association.\n- **Silent facilitation**: past experience makes similar work easier even though the experience itself never comes back to mind. This last group is the largest.",
+        "e": "Getting back on a bike after years: you recall none of the lessons, yet the skill is there."
+       },
+       {
+        "t": "Many conditions shape how well we remember",
+        "l": "People differ, times of day differ, some kinds of content stick better, and attention, repetition and time all matter.",
+        "b": "Melodies come back unbidden, while shapes and colours return blurred, and past feelings are only pale shadows. A single vivid experience can be enough: the burnt child shuns the fire. Yet we may see someone daily and not know their eye colour.\n\nLong poems need many repetitions. Left alone, everything fades: crammed facts vanish, and even a mother tongue weakens after years of disuse.",
+        "q": "Facts crammed at examination time soon vanish, if they were not sufficiently grounded by other study and later subjected to a sufficient review.",
+        "p": 4,
+        "e": "A tune stuck in your head all day, while you can't picture a close friend's eye colour."
+       },
+       {
+        "t": "Our knowledge comes from extreme cases and metaphors",
+        "l": "We describe memory with vague words and images like engraving or well-worn paths, which don't really fit.",
+        "b": "Everything known rests on striking, extreme cases, described as \"more\" or \"less\". We assume the same forces act more weakly in everyday memory, but we can't tell degrees apart anywhere except at the extremes.\n\nBecause detail and theory grow together, the theories built on such thin facts are weak too. The usual images for memory are stored ideas, engraved images and well-beaten paths.",
+        "q": "There is only one thing certain about these figures of speech and that is that they are not suitable.",
+        "p": 5
+       },
+       {
+        "t": "The key questions ask how much",
+        "l": "How does forgetting depend on elapsed time, or certainty on the number of repetitions? Nobody could say.",
+        "b": "Ebbinghaus stresses that this isn't laziness. The gap is built into the questions, because there was no way to fix degrees of forgetting, certainty or interest in ordinary experience.",
+        "q": "These and similar questions no one can answer.",
+        "p": 5
+       },
+       {
+        "t": "Degrees of remembering need a yardstick",
+        "l": "Memory research can only move forward if its in-between degrees, not just its extremes, can be measured.",
+        "k": "join",
+        "b": "The three effects show memory is real but hidden. The known conditions show what to vary. The reliance on extremes and metaphors shows what is missing, and the unanswered \"how much\" questions show exactly what a yardstick would have to deliver."
+       }
+      ]
+     },
+     {
+      "t": "The method of natural science can reach memory",
+      "l": "Vary one condition and measure the change in the effect: this works anywhere, if memory can be measured and its conditions kept steady.",
+      "b": "The method is simple. Keep the many conditions of an event constant, change one of them by a measurable amount, and measure how the effect changes. It is called the method of natural science only because physics used it first. Its logic applies to any kind of event.",
+      "c": [
+       {
+        "t": "Two obstacles seem to block the way",
+        "l": "Mental conditions keep shifting beyond our control, and fleeting mental events offer nothing to count.",
+        "b": "Ebbinghaus states both plainly. First, the constant flux of mental life seems to rule out stable experimental conditions. Second, mental processes seem to offer no means of measurement. He tackles the second first."
+       },
+       {
+        "t": "Relearning measures what recall can't",
+        "l": "A poem forgotten after six months is still relearned faster than a new one, and the saving measures what survived.",
+        "b": "Recall is all-or-nothing: either a line comes back or it doesn't. But hidden differences show up when you relearn. The second learning of a \"forgotten\" poem takes fewer repetitions than the first, and fewer than a new poem of the same length would need. After a shorter delay the saving should be bigger, and after more careful first learning bigger still.\n\nWhether this saving is the *right* measure can't be known in advance, just as chemistry couldn't know beforehand whether heat or electricity best measures chemical affinity. The test is whether it yields consistent results and correct predictions.",
+        "c": [
+         {
+          "t": "The first perfect recital marks the finish",
+          "l": "Learning counts as finished at the first smooth, error-free recital, a moment that can be recognised every time.",
+          "b": "As repetitions go on, recital is at first patchy, then halting, then smooth. Ebbinghaus calls the first smooth one the **first possible reproduction**. A fixed finish line matters: if learning sometimes stopped early and sometimes ran long, differences between conditions would be muddied."
+         },
+         {
+          "t": "Work can be timed or counted",
+          "l": "Effort is measured either in seconds of study or in the number of read-throughs, and the two give the same results so far.",
+          "b": "Timing includes moments of hesitation, so hard lists look relatively harder by time than by count, and times scatter a little more. Neither measure is right in advance, and the hesitations may themselves do useful work by sharpening attention. Since the two agreed on everything found so far, he used whichever was convenient.",
+          "e": "To count read-throughs without distraction, he slid wooden beads along a cord, with every tenth bead black."
+         },
+         {
+          "t": "The saving is the memory's measure",
+          "l": "The difference between the work of first learning and the work of relearning becomes the number for how much was retained.",
+          "k": "join",
+          "b": "The fixed finish line makes each learning comparable, and timing or counting turns each one into a number. Subtracting the two numbers gives a measurable effect that rises and falls as conditions change."
+         }
+        ]
+       },
+       {
+        "t": "Simple mental acts can be held steady",
+        "l": "Higher thought is capricious, but ordinary perceiving and remembering can be kept fairly constant, as with seeing the same house ten times.",
+        "b": "Mood, interest, attention and sudden fancies dominate rare, high mental achievements. For everyday processes their influence can usually be kept small. So choose material that excludes differences of interest, prevent outside disturbances, and run long sessions so that passing fancies average out. Whether that is enough can only be found by trying.",
+        "q": "we are on the whole sufficiently able to see a house just when we want to see it",
+        "p": 12
+       },
+       {
+        "t": "A steady average isn't enough",
+        "l": "Averages can be stable for very different reasons, so you must check which kind of average you have.",
+        "c": [
+         {
+          "t": "Physics averages come from one set of causes",
+          "l": "When small random errors scatter around one true value, the average stands for a real, single cause.",
+          "b": "Each measurement comes from the same combination of causes. Small slips in reading instruments or flaws in the material wobble symmetrically around a centre and cancel out in the average. If one condition is then changed, the change in the average truly measures its effect.",
+          "e": "Measuring how much a metal rod expands when heated by a fixed amount."
+         },
+         {
+          "t": "Statistical averages mix many causes",
+          "l": "Suicides per month or traffic at a street corner also stay steady, but they blend countless different causes and explain none of them.",
+          "b": "Ebbinghaus calls these **statistical constants**. Each case arises from a different tangle of causes that share only one outward feature. Their stability reflects a curious regularity of nature, not one transparent cause, so their shifts hint at effects but don't measure them."
+         },
+         {
+          "t": "The law of errors tells them apart",
+          "l": "Values from one cause plus chance spread in a symmetrical bell shape, so a fitting spread suggests a real constant.",
+          "b": "The **law of errors** (today, the normal distribution) describes how many values fall at each distance from the mean. It has one free quantity, which measures how tightly the values cluster.\n\nThe converse isn't strictly guaranteed, since nature might produce the same shape another way. But statisticians had found no mixed-cause average that fit it, and the one near-case, the ratio of boy to girl births, probably does have a single cause. So the fit is a necessary condition and a highly probable sign, not a proof."
+         },
+         {
+          "t": "Probable error shows how far to trust a number",
+          "l": "The probable error is the distance from the mean that encloses exactly half of all values, and it measures precision.",
+          "b": "Out of 1,000 bell-shaped values, about 500 lie within one probable error of the mean, 823 within two and 957 within three. Checking a real data set against these counts tests whether it fits.\n\nThe probable error of the mean itself shows how far the average might be from the true one. Missing by more than two and a half probable errors has odds of about 1 in 10, and by more than four, about 1 in 142."
+         },
+         {
+          "t": "Test the spread, not just the mean",
+          "l": "Only averages whose scatter matches the bell curve are trusted as constants for tracing causes.",
+          "k": "join",
+          "b": "Physics averages and statistical averages can look equally stable. The law of errors is the practical test for which kind you have, and the probable error both runs that test and says how precise the result is."
+         }
+        ]
+       },
+       {
+        "t": "Memory can be studied like a physical process",
+        "l": "With relearning savings as the effect and bell-curve checks as the test, memory experiments can follow the logic of physics.",
+        "k": "join",
+        "b": "The savings method answers the measurement obstacle. Holding simple processes steady answers the stability obstacle, and the averages test checks whether that steadiness was actually reached. Together they make memory open to experiment."
+       }
+      ]
+     },
+     {
+      "t": "Memory's degrees can finally become numbers",
+      "l": "Fuzzy talk of \"more or less\" gives way to seconds saved, checked like physical measurements.",
+      "k": "join",
+      "b": "The vagueness of everyday knowledge sets the task, and the natural-science method with its savings measure supplies the tool. What remains is to build an experiment that actually delivers steady numbers."
+     }
+    ]
+   },
+   {
+    "t": "A controlled experiment on one mind",
+    "l": "Ebbinghaus built uniform material and a strict routine, tested himself, and showed his averages were as steady as physics demands.",
+    "c": [
+     {
+      "t": "Nonsense syllables make memory a lab abstraction",
+      "l": "Lists of meaningless syllables, learned under fixed rules, strip memory down to the effect of repetition alone.",
+      "c": [
+       {
+        "t": "Meaningless syllables give endless, even material",
+        "l": "About 2,300 consonant-vowel-consonant syllables, drawn at random, make lists that are alike and can be any length.",
+        "b": "Poetry and prose shift between narrative and reflection, humour and pathos, rough and smooth rhythm. That stirs up changing interest and stray associations. Nonsense syllables avoid this: hardly any carry meaning.\n\nThey also offer endless new combinations of the same kind, and lists can be lengthened or shortened cleanly, whereas cutting a poem mid-sentence breaks its sense. He tried strings of digits too, but there were too few of them and they ran out.",
+        "q": "The nonsense material, just described, offers many advantages, in part because of this very lack of meaning.",
+        "p": 23
+       },
+       {
+        "t": "Nonsense is less uniform than hoped",
+        "l": "Lists still vary oddly in difficulty, and stanzas of Byron scattered no more than nonsense did.",
+        "b": "Learning syllables uses sight, hearing and the muscle sense of speech all at once. One's native language also makes some letter combinations easier than others. In poetry, the many disturbing influences seem to cancel out into an average effect, which is why the spread of results for Byron's *Don Juan* was no wider."
+       },
+       {
+        "t": "Strict rules keep every session alike",
+        "l": "Read whole lists aloud at a fixed beat, without memory tricks, at the same hour, and stop at the first clean recital.",
+        "b": "His rules:\n\n- Always read each list through from start to end, never drilling hard parts separately.\n- Keep a steady pace of 150 syllables a minute, stressing every third or fourth syllable lightly.\n- Pause 15 seconds between lists.\n- Concentrate on finishing quickly.\n- Use no mnemonic tricks, only plain repetition.\n- Keep daily life, the preceding activity and the hour of day as constant as possible, and retrain after any long break.",
+        "e": "He kept time with the ticking of a pocket watch instead of a noisy metronome."
+       },
+       {
+        "t": "Two errors no rule can remove",
+        "l": "Flickering attention and the experimenter's own hunches can't be fully controlled, only limited.",
+        "c": [
+         {
+          "t": "Attention flickers near the finish",
+          "l": "A lucky moment of clarity can catch a list early and a dull moment can delay it, so the finish line wobbles.",
+          "b": "Sometimes a list is \"caught on the wing\" and recited perfectly, only to slip away again a moment later. Other times the learner feels sure of it but keeps hesitating. Ebbinghaus assumes these small swings above and below the true level cancel out over large groups."
+         },
+         {
+          "t": "Expectations quietly bend the results",
+          "l": "Working alone, the experimenter forms hunches that may nudge his effort without his knowing.",
+          "b": "Surprise or pleasure at results may make him try a bit harder here and relax a bit there. The only sure cure is two people, one acting as a subject who doesn't know the purpose. Alone, he hid exact results from himself as long as possible, pushed variables to their limits, and posed many seemingly separate problems. He adds that the secret wish to find the truth also counts among these hidden influences.",
+          "q": "The results are met half way with an anticipatory knowledge, with a kind of expectation.",
+          "p": 28
+         },
+         {
+          "t": "Aim for comparisons, not absolute values",
+          "l": "Since these errors mostly shift the raw numbers, the method relies on relations between conditions, which they distort far less.",
+          "k": "join",
+          "b": "Wobbling attention averages out over many lists, and expectation is kept small by blindness and by many problems. What survives both is the comparison between conditions, which is what the experiments are after."
+         }
+        ]
+       },
+       {
+        "t": "Artificial cases are how science reaches the real",
+        "l": "Like physics' frictionless machine, the lab list deliberately loses touch with daily life, so that real life can later be rebuilt from such pieces.",
+        "b": "The bigger worry, he says, isn't that the lab is too far from life but that it is still too close to life's fluctuations.",
+        "q": "We can almost nowhere get a direct knowledge of the complicated and the real, but must get at them in roundabout ways",
+        "p": 26
+       },
+       {
+        "t": "A narrow but clean version of everyday memory",
+        "l": "Uniform syllables, fixed rules and watched-for errors yield memory stripped to its repeatable core.",
+        "k": "join",
+        "b": "The material removes meaning and interest. Its flaws are known and bounded, the rules remove variation in method, and the error analysis keeps the remaining noise in check. The abstraction is defended as the normal path of science."
+       }
+      ]
+     },
+     {
+      "t": "Grouped averages behave like physical constants",
+      "l": "Single lists scatter unevenly, but the totals for groups of lists spread in the bell shape physics expects.",
+      "c": [
+       {
+        "t": "Single lists scatter lopsidedly",
+        "l": "A distraction can double a list's learning time, but no effort can push it to zero, so results lean toward the slow side.",
+        "b": "Across 736 and 504 single lists, the slowest values lay about twice as far from the mean as the fastest. The distributions also had several separate bumps. So single-list values are not trustworthy constants."
+       },
+       {
+        "t": "Groups of lists fit the bell curve",
+        "l": "Over 92 sessions in one period and 84 in another, the total time per session matched the predicted spread closely.",
+        "b": "In 1879 to 1880, eight 13-syllable lists took 1,112 seconds on average, with half of all sessions within 14% of that. In 1883 to 1884, six 16-syllable lists took 1,261 seconds, with half within 7.5%.\n\nThat precision rivals physiology: Helmholtz's best measure of nerve speed reached 5%, his first attempts about 50%, and Joule's first heat-equivalent figures were rougher still. Even half-sessions and a run of only 20 sessions fit the curve tolerably."
+       },
+       {
+        "t": "Attention rises and falls in waves",
+        "l": "Within a session, a fast list tends to be followed by a slow one, an oscillation stronger than steady fatigue.",
+        "b": "Fatigue should make each later list slower, but mostly it didn't. The first list was fastest, then times jumped and see-sawed, for example 191, 224, 206, 218, 210, 213 seconds. Fatigue shows up only as a slow drift in the centre of the swings.",
+        "q": "There seems to exist a kind of periodical oscillation of mental receptivity or attention",
+        "p": 44
+       },
+       {
+        "t": "Group means can carry causal laws",
+        "l": "Because grouped results behave like physics measurements, their averages can be used to find how memory depends on conditions.",
+        "k": "join",
+        "b": "Lopsided single lists and waves of attention explain why single values fail. Grouping cancels both, and the bell-curve fit shows the cancellation worked."
+       }
+      ]
+     },
+     {
+      "t": "One careful subject can yield real constants",
+      "l": "Controlled material plus a passed bell-curve test mean his numbers can stand as genuine measures, at least for himself.",
+      "k": "join",
+      "b": "The syllables and rules make each session as alike as possible, and the averages test confirms they were alike enough. That licenses everything that follows: using group means to trace how memory depends on length, repetition, time and order."
+     }
+    ]
+   },
+   {
+    "t": "Retention follows the effort put in and how it is spread",
+    "l": "How long a list is, how often it is repeated, and over how many days all change what remains, in regular ways.",
+    "c": [
+     {
+      "t": "Learning cost rises steeply with length and falls with meaning",
+      "l": "Lists longer than a single reading can hold need sharply more repetitions, while meaningful verse needs far fewer.",
+      "c": [
+       {
+        "t": "About seven syllables fit in one reading",
+        "l": "After one attentive reading he could usually recite seven syllables, rarely eight, and six almost never failed.",
+        "q": "For me the number is usually seven.",
+        "p": 47
+       },
+       {
+        "t": "Repetitions climb fast past that span",
+        "l": "Twelve syllables took about 17 repetitions, sixteen took 30, twenty-four took 44, and thirty-six took 55.",
+        "b": "The curve rises very steeply at first, then seems to flatten. Mastering five times the one-reading span took over 50 repetitions, about fifteen minutes of unbroken concentration."
+       },
+       {
+        "t": "The curve held over three and a half years",
+        "l": "Earlier tests, gathered incidentally and without any expectation of this result, gave nearly the same curve.",
+        "b": "The earlier numbers were slightly higher, probably because of different rules and less practice, but the two curves lay as close together as one could wish. He takes this as evidence that the relation is characteristic of him, though only for him."
+       },
+       {
+        "t": "Meaning cuts the work to about a tenth",
+        "l": "An 80-syllable stanza of Byron took about eight repetitions, where nonsense that long would need 70 to 80.",
+        "b": "Meaning, rhythm, rhyme and a shared language bind syllables together. This comparison puts a rough number on how much that binding helps."
+       },
+       {
+        "t": "Span, length and sense set the price of learning",
+        "l": "Anything beyond one glance costs repetitions that grow quickly with length, unless meaning binds the pieces.",
+        "k": "join",
+        "b": "The span of seven sets the starting point. The steep curve shows the cost of going past it, the repeat test shows the curve is stable, and the Byron stanzas show how much meaning lowers the cost."
+       }
+      ]
+     },
+     {
+      "t": "Each repetition leaves a fixed deposit, up to a point",
+      "l": "Extra read-throughs today save a steady fraction of work tomorrow, until the material is nearly fixed.",
+      "c": [
+       {
+        "t": "Retention is defined as the saving after a day",
+        "l": "How firmly a list is held is measured by how much work its relearning saves 24 hours later.",
+        "b": "Everyone agrees more study means deeper impression, but in what proportion? A thermometer rises equal steps for equal heat, while a magnetic needle turns less and less for each equal increase in current. Which is memory like?\n\nTo ask this precisely, he defines \"depth of impression\" as savings after a 24-hour gap. A definition can't be right or wrong, only useful. The 24 hours is an arbitrary choice."
+       },
+       {
+        "t": "Savings grow in step with repetitions",
+        "l": "When 16-syllable lists were read 8 to 64 times, each extra reading saved about the same time the next day.",
+        "b": "Over 70 double tests, the saving per repetition stayed near 12.7 seconds for six lists. One repetition takes under 7 seconds, so a day later it is worth a scant third of itself. This held from zero up to about twice the repetitions needed to learn a list.",
+        "q": "for each three additional repetitions which I spent on a given day on the study of a series, I saved … approximately one repetition",
+        "p": 57
+       },
+       {
+        "t": "Overlearning pays less and less",
+        "l": "Far more repetitions than needed brought shrinking returns, and never made a list recitable the next day without review.",
+        "b": "Twelve-syllable lists repeated four times as often as needed (410 repetitions for six lists) still took about 35% of the original work to relearn. The later repetitions must have added very little. Even lists drilled over several days could not be recited after 24 hours without at least one rereading."
+       },
+       {
+        "t": "Feeling familiar doesn't track the savings",
+        "l": "Lists read 8 or 16 times felt strange the next day and lists read 64 times felt known, yet the savings followed one smooth line.",
+        "b": "Recognising something as seen before matters a lot in daily life. Here it came and went with no break in the measured effect, which hints that what memory retains and our awareness of it may run separately. He only notes the fact and draws no conclusion.",
+        "q": "Nothing corresponding to this difference is evident in the times for memorisation and for savings of work respectively.",
+        "p": 58
+       },
+       {
+        "t": "Repetition works like a thermometer, then like a needle",
+        "l": "At first each repetition adds an equal amount, like mercury rising, then the gains shrink, like a needle that turns less and less.",
+        "k": "join",
+        "b": "The savings definition makes the question answerable. Equal gains per repetition answer it for the early range, and overlearning shows where it bends. The recognition finding shows this growth goes on beneath awareness."
+       }
+      ]
+     },
+     {
+      "t": "Relearning on separate days builds lasting memory",
+      "l": "Relearning a list each day costs less each time, and spreading repetitions out works better than piling them up.",
+      "c": [
+       {
+        "t": "Longer lists are held better",
+        "l": "A day later, a 36-syllable list kept about 58% of its learning work, against 33% for a 12-syllable list.",
+        "b": "Long lists need many more repetitions, and that extra work also fixes them more firmly. But the gain isn't proportional to the extra repetitions, so the true relation is more complicated.",
+        "q": "On the basis of the familiar experience that that which is learned with difficulty is better retained",
+        "p": 84
+       },
+       {
+        "t": "Daily relearning shrinks in a halving pattern",
+        "l": "The amount saved from one day to the next roughly halves each time, forming a shrinking geometric series.",
+        "b": "Nine 12-syllable lists needed 158, then 109, 75, 56, 37 and 31 repetitions on six days. Byron stanzas needed so few by day four that on day five they were recited without study. The halving fits most rows well. He reports it without emphasis because the data are few."
+       },
+       {
+        "t": "Spacing beats cramming",
+        "l": "38 repetitions spread over three days did as much for the next relearning as 68 repetitions in a single day.",
+        "b": "Even allowing for few tests, the gap is large. It matches what practice already knows: a schoolboy reviews his vocabulary again in the morning, and a teacher saves part of a lesson for review.",
+        "q": "38 repetitions, distributed in a certain way over the three preceding days, had just as favorable an effect as 68 repetitions made on the day just previous.",
+        "p": 89
+       },
+       {
+        "t": "Spread-out practice turns syllables into lasting possessions",
+        "l": "Repeated, spaced relearning makes even nonsense as reliably available as useful knowledge.",
+        "k": "join",
+        "b": "Longer lists start firmer. Daily relearning keeps shrinking the remaining work, and spacing gets that result for far fewer repetitions than massing."
+       }
+      ]
+     },
+     {
+      "t": "Effort buys retention on a predictable schedule",
+      "l": "Retention depends lawfully on length, repetition and spacing, so study can be planned rather than guessed.",
+      "k": "join",
+      "b": "Length and meaning set the cost of first learning. Repetitions add retention steadily before tapering off, and spreading them over days gets more from each one."
+     }
+    ]
+   },
+   {
+    "t": "Forgetting is fast at first, then very slow",
+    "l": "More than half of a list's learning is lost within an hour, but about a fifth still survives after a month.",
+    "c": [
+     {
+      "t": "Theories of forgetting can't be settled by looking inward",
+      "l": "Fading traces, sinking ideas and crumbling parts all sound plausible, and introspection can't decide between them.",
+      "b": "Three views competed:\n\n- **Traces** (Aristotle, Delboeuf): faint copies persist unchanged, buried under newer layers.\n- **Obscuration** (Herbart): newer ideas push older ones down into mere tendencies.\n- **Crumbling** (Lotze): complex memories lose parts and connections.\n\nEach fits some experience, because casual inner experience is vague enough to fit anything. Ebbinghaus proposes testing such ideas with relearning, for example by inserting other material or rearranging parts."
+     },
+     {
+      "t": "Relearning at set intervals tracks what remains",
+      "l": "He learned 13-syllable lists and relearned them after anything from 20 minutes to 31 days, in 163 double tests.",
+      "b": "The intervals were 20 minutes, 1 hour, 9 hours, 1 day, 2 days, 6 days and 31 days. Because evening learning is slower, relearning times at later hours were corrected downward, by about 5% for the hour gap and 12% for the nine-hour gap. Savings were expressed as a percentage of the original learning time."
+     },
+     {
+      "t": "Half gone in an hour, a fifth left at a month",
+      "l": "Savings fell from 58% at 20 minutes to 44% at an hour, 34% at a day, 25% at six days and 21% at a month.",
+      "q": "After 24 hours about one third was always remembered; after 6 days about one fourth, and after a whole month fully one fifth of the first work persisted in effect.",
+      "p": 76
+     },
+     {
+      "t": "A logarithmic formula fits the curve",
+      "l": "Roughly, the ratio of what is kept to what is lost shrinks with the logarithm of the time that has passed.",
+      "b": "He wrote savings as b = 100k / ((log t)^c + k), with t in minutes and k about 1.84. It fits all seven values across a two-thousandfold range of times, and gives full savings at the moment learning ends.\n\nHe calls it only a shorthand for one set of results. He suspects the one-day figure came out a little high, since it implies less forgetting between 9 and 24 hours than between 24 and 48."
+     },
+     {
+      "t": "Checks from other years agree",
+      "l": "Tests from other periods gave 56% saving after 18 minutes and 33.4% after a day, matching 58% and 33.7%.",
+      "b": "The 18-minute check used shorter 10-syllable lists. Its slightly lower value fits the separate finding that shorter lists are forgotten a little faster."
+     },
+     {
+      "t": "Forgetting slows so much it may never finish",
+      "l": "The loss flattens out so far that the effect of a single learning might take an indefinitely long time to vanish completely.",
+      "k": "join",
+      "b": "Introspection could not settle how forgetting works, but relearning at set intervals produced the curve. The formula summarises it and the checks confirm it. What the curve shows is a steep early drop followed by a long, nearly flat tail."
+     }
+    ]
+   },
+   {
+    "t": "Every item links to all that follow it",
+    "l": "Learning a list ties each item not only to its neighbour but, more weakly, to items further on, and even to items behind it.",
+    "c": [
+     {
+      "t": "Hidden links skip over items",
+      "l": "Lists rebuilt from every second, third or eighth syllable of an old list were learned faster, proving links across gaps.",
+      "c": [
+       {
+        "t": "The contiguity law leaves order unexplained",
+        "l": "Saying that ideas link when they occur together doesn't explain why lists come back in their exact order.",
+        "b": "Some explained association as the soul binding together everything held in one conscious act. But then why does a list replay in order? Either each item links only to the next (Lotze's view), or each links to all later items with strength falling with distance (Herbart's view). Watching consciousness can't decide, because the strongest link, to the next item, hides all the others.",
+        "q": "The customary formulation, \"ideas become associated if they are experienced simultaneously or in immediate succession,\" has something irrational about it.",
+        "p": 108
+       },
+       {
+        "t": "Rearranged lists reveal hidden links",
+        "l": "He learned lists, then a day later learned new lists built by skipping 1, 2, 3 or 7 syllables, plus a random reshuffle as a control.",
+        "b": "If links ran only between neighbours, the rebuilt lists should be no easier than new ones. If remote links exist, they should give a head start. The random reshuffle, which kept the same syllables and the same first and last items, tests whether plain familiarity with the syllables explains any saving."
+       },
+       {
+        "t": "Link strength falls with distance but persists",
+        "l": "The original order saved 33%, skipping one saved 11%, skipping seven still saved 3%, and a random order saved almost nothing.",
+        "b": "Familiarity with the syllables alone gave no measurable help. The link across seven skipped syllables was six times its probable error, so it is real, and worth about a tenth of the link between neighbours. The decline is so gradual that even more distant items are probably linked too."
+       },
+       {
+        "t": "Blind trials ruled out wishful bias",
+        "l": "He shuffled 30 prepared sheets so he couldn't know which test he was doing, and the same gradient appeared.",
+        "b": "Each sheet had original lists on the front and a rebuilt version on the back. Results weren't tallied until all were done. The blind numbers were a little smaller, perhaps because curiosity about which kind of rebuilt list he was learning distracted him. He averaged both rounds, 85 double tests in all, so the opposite errors would cancel."
+       },
+       {
+        "t": "Links fade with distance yet never quite break",
+        "l": "Each item is tied to every later item, with a strength that drops fast at first and then slowly.",
+        "k": "join",
+        "b": "The contiguity puzzle poses the question and the rearranged lists test it. The gradient answers it, and the blind trials show the answer isn't wishful thinking."
+       }
+      ]
+     },
+     {
+      "t": "Links have direction and depth",
+      "l": "Backward links are weaker, repetition favours near links, and links form beyond what awareness holds.",
+      "c": [
+       {
+        "t": "Backward links exist but are weaker",
+        "l": "Reversed lists were learned with 12% savings, about as much as a forward link two steps away.",
+        "b": "Reversing and skipping one gave only 5%. This settles a dispute. For a two-item pair, like a movement and the pleasure it brings, the backward pull can win, which fits theories of how children learn purposeful movements. In a long list, the forward neighbour always pulls harder, so lists never replay backward, though learning one backward should still go faster.",
+        "q": "No matter how thoroughly a person may have learned the Greek alphabet, he will never be in a condition to repeat it backwards without further training.",
+        "p": 113
+       },
+       {
+        "t": "Repetition strengthens near links fastest",
+        "l": "Going from 16 to 64 repetitions raised skip-one savings only by about 60%, while savings for the original order quadrupled.",
+        "b": "Skip-one savings were 100, 149 and 161 seconds after 16, 32 and 64 repetitions, against 192, 407 and 816 for the unchanged list. So the more a list is drilled, the more each item's pull toward its immediate successor dominates all the others."
+       },
+       {
+        "t": "Links reach past what one moment holds",
+        "l": "Only seven syllables fit in one act of attention, yet links formed across nine, so association can't just come from holding ideas together at once.",
+        "b": "Defenders of the \"unitary soul\" explanation can claim that familiarity widens the span. Ebbinghaus thinks such easy explanations hide a genuine puzzle and block the search for its real answer.",
+        "q": "prevent the frank recognition of this as one of the most wonderful of all riddles",
+        "p": 110
+       },
+       {
+        "t": "Unconscious arousal strengthens links too",
+        "l": "Relearning the odd-numbered syllables silently stirred the even-numbered ones that had followed them, and that stirring linked the even ones together.",
+        "b": "When rebuilt lists of odd syllables came before lists of their even partners, the even lists were learned faster, reversing the usual pattern. He compares the stirred syllables to a name on the tip of the tongue: not conscious, yet not absent. He offers this with reserve, since expectation could explain part of it.",
+        "q": "Secret threads are spun which bind together the series 2, 4, 6, not yet aroused to consciousness, and prepare the way for its conscious appearance.",
+        "p": 123
+       },
+       {
+        "t": "Much of association runs below awareness",
+        "l": "Links form and grow stronger even when the linked items never reach consciousness.",
+        "k": "join",
+        "b": "Backward links and the effects of repetition give the links a direction and a growth pattern. Links that span more than one moment of attention, and strengthening by unseen arousal, show that the whole web is built mostly out of sight."
+       }
+      ]
+     },
+     {
+      "t": "Memory is a graded web, strongest at the next step",
+      "l": "Each item pulls on all later items, most on the next one, so lists replay in order while weaker connections wait in reserve.",
+      "k": "join",
+      "b": "Forward links across gaps, weaker backward links, the extra strengthening of near links by repetition, and links formed below awareness add up to a web. In daily life ideas recur in shifting combinations, so these weaker links get chances to act. That helps explain why thought is both orderly and richly varied.",
+      "q": "As a result of the repetition of the syllable-series certain connections are established between each member and all those that follow it.",
+      "p": 107
+     }
+    ]
+   },
+   {
+    "t": "Exact laws of memory, held provisionally",
+    "l": "The results are personal and partial, but they show memory obeys measurable laws, and that trying beats wondering.",
+    "k": "join",
+    "b": "The measurement idea, the controlled experiment, the effort curves, the forgetting curve and the web of associations together show that hidden mental life can yield stable numbers. Ebbinghaus is careful about how far those numbers reach, which is itself part of the lesson.",
+    "c": [
+     {
+      "t": "Absolute numbers are personal, relations are general",
+      "l": "His seconds belong to him alone, but the shapes of the curves and the ratios between conditions may hold for everyone.",
+      "b": "All tests were on one person, so absolute values reflect his own mind. He hoped later comparative work would show which relations hold generally.",
+      "q": "if the absolute values found are throughout only individual, yet many a relation of general validity will be found in the relation of these numbers to each other",
+      "p": "Preface"
+     },
+     {
+      "t": "Agreement is the test of a measure",
+      "l": "A measure proves itself when its results stay consistent, predict new results and agree across separate experiments.",
+      "b": "No measure of hidden processes can be justified in advance. He leans on cross-checks: the length curve repeated after three and a half years, the forgetting values matched in other periods, and the massed-repetition findings agreed with the spaced-relearning ones. If the method were wrong, he argues, different lines of questioning would soon contradict each other."
+     },
+     {
+      "t": "Theory should grow from measured detail",
+      "l": "Theories of memory were weak because the facts were vague, and exact facts let better theory grow.",
+      "b": "He says detailed knowledge and theory grow \"in and through each other\". So he keeps theories at arm's length while gathering numbers, hoping the numbers will suggest a theory rather than serve one."
+     },
+     {
+      "t": "Better to fail trying than to stand astonished",
+      "l": "Even if memory proves too complex, honest experiments are better than helpless wonder at how hard it is.",
+      "k": "join",
+      "b": "Personal numbers with general shapes, checked by agreement and feeding future theory, are a modest result. His point is that a modest, testable result beats giving up before trying.",
+      "q": "For at the very worst we should prefer to see resignation arise from the failure of earnest investigations rather than from persistent, helpless astonishment in the face of their difficulties.",
+      "p": 6
+     }
+    ]
+   }
+  ]
+ }
+}

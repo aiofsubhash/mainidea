@@ -1,0 +1,446 @@
+{
+ "slug": "the-elements-of-style",
+ "title": "The Elements of Style",
+ "author": "William Strunk Jr.",
+ "year": "1918",
+ "kind": "book",
+ "themes": [
+  "Story, art and craft"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #37134, from the 1920 Harcourt, Brace and Howe edition. The text has no page markers, so citations give the chapter or rule number."
+ },
+ "tree": {
+  "t": "A few essentials make plain English",
+  "l": "Most bad writing breaks the same small handful of rules, so mastering those few rules is enough for clear everyday prose.",
+  "b": "Strunk does not try to cover all of English style. He picks the rules of punctuation, structure and word choice that students break most often, and he argues that these few carry most of the weight.\n\nUnder every rule sits the same aim: make the reader's job easier. The reader should see how ideas relate, find the point quickly, and not stumble over vague, padded or odd language.",
+  "q": "This book aims to give in brief space the principal requirements of plain English style.",
+  "p": "Ch. I",
+  "c": [
+   {
+    "t": "A Cornell professor's pocket handbook",
+    "l": "Strunk wrote it around 1918 for his English students at Cornell, as a short list of the rules they broke most.",
+    "k": "context",
+    "b": "The numbered sections were meant to be written in the margins of student papers. A teacher could mark '13' and the student would look up 'Omit needless words.'\n\nStrunk says the book covers only a small part of English style. For fuller treatment he points readers to works like *The King's English* and Quiller-Couch's *The Art of Writing*.\n\nSome of his rulings reflect the usage of his day, such as the strict shall/will rule or 'he' as the default pronoun after 'everybody'."
+   },
+   {
+    "t": "Punctuation shows how clauses relate",
+    "l": "Commas, semicolons and periods are signals that tell the reader which parts of a sentence belong together, and how.",
+    "c": [
+     {
+      "t": "Enclose interruptions with two commas, never one",
+      "l": "A phrase that interrupts the sentence needs a comma on both sides, or on neither side if the interruption is slight.",
+      "q": "he must never insert one comma and omit the other.",
+      "p": "Rule 3",
+      "e": "'My brother you will be pleased to hear, is now in perfect health' is wrong. It needs a comma after 'brother' as well.",
+      "c": [
+       {
+        "t": "Commas mark clauses that add, not identify",
+        "l": "A clause that only adds a fact about something already identified gets commas. A clause that tells you which thing is meant gets none.",
+        "b": "Strunk calls the first kind *non-restrictive*. 'The audience, which had at first been indifferent, became more and more interested' is really two statements joined together, because we already know which audience is meant.\n\nThe second kind is *restrictive*. In 'The candidate who best meets these requirements will obtain the place', the clause picks out the candidate, so it can't be split off.",
+        "q": "The clause adds, parenthetically, a statement supplementing that in the main clause.",
+        "p": "Rule 3",
+        "e": "'Nether Stowey, where Coleridge wrote his famous poem, is near Bridgewater' takes commas because the name already identifies the town."
+       },
+       {
+        "t": "Dates, etc. and jr. count as interruptions",
+        "l": "Some small items are always set off by commas: the year in a date, the date after a weekday, and the abbreviations etc. and jr.",
+        "e": "Monday, November 11, 1918."
+       },
+       {
+        "t": "Commas follow meaning, not breath",
+        "l": "Whether a comma goes in depends on what the words do in the sentence, so punctuating well forces you to know whether a clause defines or adds.",
+        "k": "join",
+        "b": "The paired-comma rule says *how* to mark an interruption. The restrictive test says *whether* something is an interruption at all. The fixed cases (dates, etc., jr.) are interruptions by convention. Together they make commas a matter of logic rather than of pausing where you would pause in speech."
+       }
+      ]
+     },
+     {
+      "t": "Comma with a conjunction, semicolon without",
+      "l": "Two complete clauses joined by 'and' or 'but' take a comma. Joined by nothing, or by a word like 'therefore', they take a semicolon.",
+      "b": "Strunk compares three versions of the same pair of clauses: a semicolon, two separate sentences, and a comma plus 'and'. The semicolon wins. It shows the two statements are closely related, which two sentences don't, and it is shorter and so more forceful than adding a conjunction.\n\nA comma alone between two full clauses is allowed only when they are very short and alike, as in 'Man proposes, God disposes.'",
+      "q": "Indeed it may be said that this simple method of indicating relationship between statements is one of the most useful devices of composition.",
+      "p": "Rule 5",
+      "e": "'It is nearly half past five; we cannot reach town before dark.'"
+     },
+     {
+      "t": "Don't break a sentence in two",
+      "l": "A phrase that belongs to the previous sentence shouldn't be cut off with a period. Only a deliberate, emphatic fragment is allowed.",
+      "q": "The writer must, however, be certain that the emphasis is warranted, and that he will not be suspected of a mere blunder in syntax or in punctuation.",
+      "p": "Rule 6",
+      "e": "'He was an interesting talker. A man who had traveled all over the world.' The first period should be a comma."
+     },
+     {
+      "t": "Settle small conventions once: 's and serial comma",
+      "l": "Write Charles's with an apostrophe-s, and put a comma before the final 'and' in a list, as the big printing houses do.",
+      "b": "These are rules where any consistent choice would work. Strunk picks the usage of the US Government Printing Office and Oxford University Press so the writer doesn't have to decide again each time.\n\nThere are a few exceptions: ancient names like Moses, 'for conscience' sake', and firm names like 'Brown, Shipley & Co.'",
+      "e": "'red, white, and blue'; 'Burns's poems'."
+     },
+     {
+      "t": "Four marks, learned to second nature",
+      "l": "A tiny set of comma and semicolon rules covers nearly every sentence you will write, if you practise until it becomes automatic.",
+      "k": "join",
+      "b": "Paired commas handle interruptions. Comma-or-semicolon handles joined clauses. The no-fragment rule handles sentence edges. The fixed conventions handle the rest. Strunk keeps the list short on purpose, so it can actually be learned instead of looked up.",
+      "q": "these four rules provide for all the internal punctuation that is required by nineteen sentences out of twenty",
+      "p": "Ch. I"
+     }
+    ]
+   },
+   {
+    "t": "Order and form reveal the thought",
+    "l": "Where you put words, sentences and paragraphs tells the reader how the ideas connect, so the arrangement should mirror the thinking.",
+    "c": [
+     {
+      "t": "One paragraph for each topic",
+      "l": "Split a subject into topics and give each its own paragraph, so every new paragraph tells the reader a new step has begun.",
+      "b": "A short subject may need only one paragraph. Longer ones need a plan. Strunk suggests setting, plot, characters and purpose for a novel. For a historical event he suggests what led up to it, the event itself, and what it led to.\n\nSingle-sentence paragraphs are for transitions only. In dialogue, every change of speaker starts a new paragraph.",
+      "q": "The beginning of each paragraph is a signal to him that a new step in the development of the subject has been reached.",
+      "p": "Rule 8",
+      "e": "A report on a battle in three paragraphs: the causes, the battle, the consequences."
+     },
+     {
+      "t": "Open with the topic, close on it",
+      "l": "Start a paragraph with a sentence that says what it's about, develop that point, and end by stressing it or one of its consequences.",
+      "q": "Ending with a digression, or with an unimportant detail, is particularly to be avoided.",
+      "p": "Rule 9",
+      "c": [
+       {
+        "t": "Six ways to develop a topic sentence",
+        "l": "The body of a paragraph can restate the topic, define its terms, deny the opposite, give examples, prove it, or show what follows from it.",
+        "b": "Strunk takes apart a paragraph by Stevenson on walking alone. After the topic sentence comes a denial of the contrary (with company it's a picnic), then reasons, then the same reason restated several ways, a quotation from Hazlitt, and finally a heightened restatement as the conclusion.",
+        "e": "Stevenson opens 'a walking tour should be gone upon alone', then explains that walking in company turns it into a picnic."
+       },
+       {
+        "t": "Narrative paragraphs can bend the rule",
+        "l": "In storytelling the opening sentence may just name what the paragraph is about, and in fast action the paragraph break itself does the work.",
+        "q": "The break between them serves the purpose of a rhetorical pause, throwing into prominence some detail of the action.",
+        "p": "Rule 9",
+        "e": "'Another flight of steps, and they emerged on the roof.'"
+       },
+       {
+        "t": "The reader holds the purpose start to finish",
+        "l": "The topic-sentence pattern lets the reader learn a paragraph's purpose as they begin and keep it in mind until they finish.",
+        "k": "join",
+        "b": "The ways of developing a topic all keep tying the body back to the opening claim. The narrative exceptions show the same aim by other means: in a story, the subject or the break itself tells the reader where the focus is."
+       }
+      ]
+     },
+     {
+      "t": "Keep related words together",
+      "l": "Place words that belong together in meaning next to each other, and keep apart words that don't.",
+      "q": "The position of the words in a sentence is the principal means of showing their relationship.",
+      "p": "Rule 16",
+      "c": [
+       {
+        "t": "Opening phrases must fit the subject",
+        "l": "A phrase like 'Walking down the road' at the start of a sentence attaches to the subject, so the subject must be the one doing the walking.",
+        "b": "The same holds for openers like 'On arriving in Chicago' or 'Young and inexperienced'. If the subject that follows isn't the person meant, recast the sentence.",
+        "q": "Sentences violating this rule are often ludicrous.",
+        "p": "Rule 7",
+        "e": "'Wondering irresolutely what to do next, the clock struck twelve.'"
+       },
+       {
+        "t": "Modifiers sit beside what they modify",
+        "l": "Put a word like 'only', or a 'which' clause, right next to the word it describes, or it will seem to describe something else.",
+        "b": "Don't wedge a movable phrase between subject and verb. 'Cast iron, when treated in a Bessemer converter, is changed into steel' reads better with the phrase moved to the front. A relative pronoun like 'who' or 'which' should come right after the noun it refers to.",
+        "e": "'He only found two mistakes' should be 'He found only two mistakes.'"
+       },
+       {
+        "t": "Distance between words creates false meanings",
+        "l": "Because position is the main signal of what goes with what, a misplaced word quietly links itself to the wrong thing.",
+        "k": "join",
+        "b": "A dangling opener attaches to the wrong subject. A stray modifier attaches to the wrong word. Both are the same failure: the writer's meaning and the sentence's layout disagree, and the reader trusts the layout."
+       }
+      ]
+     },
+     {
+      "t": "Put the emphatic words at the end",
+      "l": "The spot in a sentence that gets the most attention is the end, so save the new or important part for last.",
+      "q": "The principle that the proper place for what is to be made most prominent is the end applies equally to the words of a sentence, to the sentences of a paragraph, and to the paragraphs of a composition.",
+      "p": "Rule 18",
+      "c": [
+       {
+        "t": "The new element earns the last spot",
+        "l": "The word that deserves the end of the sentence is usually the new information, the thing the sentence exists to tell.",
+        "b": "Strunk calls this the *logical predicate*: what the sentence adds to what the reader already knows. Ending on an afterthought wastes the strongest position.",
+        "e": "'Humanity has advanced in many other ways, but it has hardly advanced in fortitude' ends on the point, fortitude."
+       },
+       {
+        "t": "Periodic sentences hold the point back",
+        "l": "A sentence that delays its main statement until the very end builds suspense and lands that statement with force.",
+        "q": "The effectiveness of the periodic sentence arises from the prominence which it gives to the main statement.",
+        "p": "Rule 18",
+        "e": "A long sentence about Columbus, his background and his search for a westward passage that ends: 'lighted on America.'"
+       },
+       {
+        "t": "The opening stresses, except the subject",
+        "l": "The start of a sentence is the other strong spot, but only for words that wouldn't normally go there.",
+        "b": "Any element other than the subject becomes emphatic when moved to the front. A subject in its usual first position gets emphasis only from its meaning. To stress a subject by position, move it into the predicate's place at the end.",
+        "e": "'Deceit or treachery he could never forgive'; 'Through the middle of the valley flowed a winding stream.'"
+       },
+       {
+        "t": "Position is a tool for emphasis",
+        "l": "By choosing what goes first and last, a writer decides what the reader remembers, in sentences, paragraphs and whole pieces alike.",
+        "k": "join",
+        "b": "The new element tells you *what* to put at the end. The periodic sentence shows *how* to build up to it. The front position offers a second, more unusual slot. Together they let word order do the work that italics or 'very' would do badly."
+       }
+      ]
+     },
+     {
+      "t": "Say parallel ideas in parallel form",
+      "l": "When ideas play the same role, give them the same grammatical shape, so the reader sees at once that they belong together.",
+      "b": "Writers often vary the form on purpose to avoid repetition, which only makes them look undecided. Repeat 'the' or 'in' before every item in a list, or use it only before the first. Follow 'both', 'either' and 'not only' with matching constructions.\n\nIf you have twenty similar ideas, group them and keep each group parallel, or use a table.",
+      "q": "The likeness of form enables the reader to recognize more readily the likeness of content and function.",
+      "p": "Rule 15",
+      "e": "'Formerly, science was taught by the textbook method; now it is taught by the laboratory method.'"
+     },
+     {
+      "t": "Break up runs of loose sentences",
+      "l": "A string of two-part sentences joined by 'and', 'but' or 'which' goes sing-song, so recast some of them into other shapes.",
+      "b": "One loose sentence is fine, and the occasional one keeps prose from getting stiff. A whole paragraph of them has a mechanical rhythm. The fix is to rewrite enough of them as simple sentences, semicolon pairs, or periodic sentences, choosing whichever shape best fits the real relation between the thoughts.",
+      "q": "a series soon becomes monotonous and tedious.",
+      "p": "Rule 14",
+      "e": "A concert report where every sentence runs 'X happened, and Y happened.'"
+     },
+     {
+      "t": "Arrangement does the explaining",
+      "l": "When paragraphs, word order, emphasis and sentence shapes all match the thought, the reader grasps how ideas relate without being told.",
+      "k": "join",
+      "b": "Paragraphs show where topics begin. Topic sentences show what each one is for. Keeping words together shows what modifies what. The end position shows what matters most. Parallel form shows what is alike, and varied sentences show the real relations instead of a uniform 'and'. Each is a way of letting layout carry meaning."
+     }
+    ]
+   },
+   {
+    "t": "Vigor: say it directly and definitely",
+    "l": "Strong writing states plainly who did what, what is true, and what exactly happened, using no more words than the job needs.",
+    "c": [
+     {
+      "t": "Prefer the active voice",
+      "l": "'I shall always remember my first visit to Boston' beats 'My first visit to Boston will always be remembered by me.'",
+      "q": "The habitual use of the active voice makes for forcible writing.",
+      "p": "Rule 10",
+      "c": [
+       {
+        "t": "Passive fits when its subject is the topic",
+        "l": "The passive voice is still right when the thing acted upon is what the paragraph is about.",
+        "b": "'The dramatists of the Restoration are little esteemed to-day' belongs in a paragraph about those dramatists. 'Modern readers have little esteem for them' belongs in one about modern readers.\n\nAvoid stacking one passive on another: 'Gold was not allowed to be exported' should be 'The export of gold was prohibited.'",
+        "q": "The need of making a particular word the subject of the sentence will often, as in these examples, determine which voice is to be used.",
+        "p": "Rule 10"
+       },
+       {
+        "t": "Let verbs act, not nouns of action",
+        "l": "Don't bury the action in a noun with a limp verb attached. Put the action in the verb.",
+        "b": "'A survey of this region was made in 1900' should be 'This region was surveyed in 1900.' The same goes for 'there is' and 'could be heard': swap them for a real verb.",
+        "e": "'There were a great number of dead leaves lying on the ground' becomes 'Dead leaves covered the ground.'"
+       },
+       {
+        "t": "Active verbs liven any kind of writing",
+        "l": "Use the active voice by habit and keep the passive for its real uses, and even dull description becomes forceful.",
+        "k": "join",
+        "b": "Knowing when the passive fits keeps the rule from becoming a ban. Moving action into verbs is how the habit shows up sentence by sentence. Together they apply to exposition and description, not just to stories full of action."
+       }
+      ]
+     },
+     {
+      "t": "State what is, not what isn't",
+      "l": "Make definite assertions instead of hedging with 'not', because readers want to be told what is true.",
+      "b": "'Not' is fine for real denial or contrast ('Not charity, but simple justice'). It is weak as a way to avoid committing. Many negatives have a positive word: not honest is *dishonest*, did not remember is *forgot*, did not pay attention to is *ignored*.",
+      "q": "Consciously or unconsciously, the reader is dissatisfied with being told only what is not; he wishes to be told what is.",
+      "p": "Rule 11",
+      "e": "'He was not very often on time' becomes 'He usually came late.'"
+     },
+     {
+      "t": "Be specific, definite and concrete",
+      "l": "Prefer the particular to the general, the exact to the vague, and things you can picture to abstractions.",
+      "b": "Strunk credits much of the power of Homer, Dante, Shakespeare and Browning to concrete detail. The trick isn't giving every detail. It's giving all the *significant* ones, sharply enough that the reader can step into the scene. In argument, back every general principle with particular instances.",
+      "q": "the surest method of arousing and holding the attention of the reader is by being specific, definite, and concrete.",
+      "p": "Rule 12",
+      "e": "'A period of unfavorable weather set in' becomes 'It rained every day for a week.'"
+     },
+     {
+      "t": "Omit needless words",
+      "l": "Cut every word that does no work, the way a good drawing has no extra lines.",
+      "q": "A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts.",
+      "p": "Rule 13",
+      "c": [
+       {
+        "t": "Stock phrases hide a shorter word",
+        "l": "Many common phrases are padded versions of one plain word and can simply be swapped for it.",
+        "b": "'The question as to whether' means *whether*. 'He is a man who' means *he*. 'Used for fuel purposes' means *used for fuel*. Strunk singles out 'the fact that', which he says should be revised out of every sentence it appears in. 'Who is' and 'which was' are often superfluous too.",
+        "e": "'Owing to the fact that' becomes 'because'; 'the fact that he had not succeeded' becomes 'his failure'."
+       },
+       {
+        "t": "Fold a chain of sentences into one",
+        "l": "A single complex idea spread step by step over many short sentences is usually clearer combined into one.",
+        "b": "Strunk's Macbeth summary takes six choppy sentences: Macbeth was ambitious, this led him to want the crown, the witches predicted it, Duncan was king, his wife encouraged him, he killed Duncan. Combined, it drops from 51 words to 26 and shows how the facts connect.",
+        "e": "'Encouraged by his wife, Macbeth achieved his ambition and realized the prediction of the witches by murdering Duncan and becoming king of Scotland in his place.'"
+       },
+       {
+        "t": "Concision isn't shortness",
+        "l": "Cutting doesn't mean writing only short sentences or skipping detail, but making sure each word earns its place.",
+        "k": "join",
+        "b": "Swapping stock phrases trims single sentences. Combining chains of sentences trims whole passages. In the Macbeth example the combined sentence is longer than any of the originals, yet the passage is half the length. Length was never the target; idle words were."
+       }
+      ]
+     },
+     {
+      "t": "Make every word tell",
+      "l": "Active, positive, concrete and concise all aim at one thing, that no word sits idle, and that is what makes writing vigorous.",
+      "k": "join",
+      "b": "Active verbs put the action where it belongs. Positive statements commit. Concrete words call up pictures. Cutting removes dead weight. Strunk notes that these rules overlap: positive and active versions are usually shorter too, so following one tends to satisfy the others.",
+      "q": "Vigorous writing is concise.",
+      "p": "Rule 13"
+     }
+    ]
+   },
+   {
+    "t": "Pick the exact word, not the stock one",
+    "l": "Many common words and phrases are wrong, vague or worn out, and the cure is to say precisely what you mean.",
+    "b": "Strunk's list of misused words is long, but it falls into a few kinds: plain errors, words in general disfavor, and words that are fine in their place but creep in everywhere to save the writer the trouble of thinking.",
+    "q": "refuse to be satisfied with a ready-made formula that saves him the trouble of doing so",
+    "p": "Ch. V",
+    "c": [
+     {
+      "t": "Filler words hide missing thought",
+      "l": "Words like factor, feature, case, character, nature and system often pad a sentence without adding any meaning.",
+      "b": "'A feature of the entertainment especially worthy of mention was the singing of Miss A.' Strunk says to spend those words telling what she sang, or how she sang it.",
+      "e": "'Acts of a hostile character' becomes 'Hostile acts.'"
+     },
+     {
+      "t": "Show it's interesting, don't announce it",
+      "l": "Calling something interesting, or 'one of the most' anything, is a threadbare opener that does nothing for the reader.",
+      "b": "Strunk calls such formulas *forcible-feeble*: they sound strong and land weak. 'Along these lines' gets the same treatment.",
+      "q": "Instead of announcing that what you are about to tell is interesting, make it so.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Intensifiers weaken what they boost",
+      "l": "Words like very, so, certainly and literally, used to pump up a statement, end up making it sound weaker.",
+      "q": "Where emphasis is necessary, use words strong in themselves.",
+      "p": "Ch. V",
+      "e": "'Literally dead with fatigue' should be 'dead tired', since the writer is not literally dead."
+     },
+     {
+      "t": "Keep near-twin words distinct",
+      "l": "Pairs like less and fewer, compare to and compare with, or like and as mean different things, and mixing them blurs the sense.",
+      "b": "*Less* is for amounts and *fewer* is for numbers. You compare *to* things of a different kind (life to a pilgrimage) and *with* things of the same kind (Congress with Parliament). *Fact* is only for what can be checked, not for opinions. *While* should mean 'during the time that', not stand in for 'and' or 'but'.",
+      "q": "Use this word only of matters of a kind capable of direct verification, not of matters of judgment.",
+      "p": "Ch. V",
+      "e": "'He had less men' should be 'He had fewer men.'"
+     },
+     {
+      "t": "Recast the sentence, don't patch the word",
+      "l": "When you catch a stock phrase, rewriting the whole sentence usually works better than swapping in a synonym.",
+      "q": "his proper course will probably be not to patch up the sentence by substituting one word or set of words for another, but to recast it completely",
+      "p": "Ch. V",
+      "e": "'His superior training was the great factor in his winning the match' becomes 'He won the match by being better trained.'"
+     },
+     {
+      "t": "Exactness starts with knowing your thought",
+      "l": "Most misused words come from letting a stock phrase think for you, and knowing exactly what you mean fixes most of them at once.",
+      "k": "join",
+      "b": "Filler, announcements and intensifiers all stand in for a thought the writer hasn't pinned down. Confused word pairs show a meaning that hasn't been made precise. Recasting is the remedy because it sends you back to the idea instead of to the thesaurus."
+     }
+    ]
+   },
+   {
+    "t": "Follow conventions so form goes unnoticed",
+    "l": "Agreed ways of spelling, laying out and summarizing let the reader take in the meaning without tripping over the surface.",
+    "c": [
+     {
+      "t": "Spelling rests on agreement",
+      "l": "No authority fixes English spelling except general agreement, and unaccepted spellings cost the reader attention.",
+      "b": "At any moment a few words have rival spellings. Usually one wins and the other comes to look old-fashioned. Reformers propose simplified spellings, which either catch on or die of neglect. Until a form is accepted, it slows the reader down.",
+      "q": "They distract his attention and exhaust his patience.",
+      "p": "Ch. VI",
+      "e": "A reader takes in 'though' at a glance but has to fill in the missing letters of 'tho'."
+     },
+     {
+      "t": "Manuscript form has settled answers",
+      "l": "Small layout questions, like numerals, parentheses, quotations, titles and word breaks, each have a standard answer worth following.",
+      "b": "- Write dates and serial numbers in figures.\n- Punctuate around a parenthesis as if it weren't there.\n- Introduce formal quotations with a colon, and don't put 'that'-clauses in quotation marks.\n- Italicize titles of works.\n- Break words at the end of a line by how they are built: know-ledge, not knowl-edge.",
+      "e": "'I went to his house yesterday (my third attempt to see him), but he had left town.'"
+     },
+     {
+      "t": "Summaries keep one tense and stay brief",
+      "l": "Summarize in one tense, say once that it's a summary, and in criticism argue a point rather than retell the plot.",
+      "b": "Use the present tense for a play, and preferably for a novel or poem. Switching tenses looks unsure. Don't sprinkle 'he said' and 'the author also thinks' through a summary. When discussing several works, aim at general conclusions rather than going through them one by one in date order.",
+      "q": "he should aim to write an orderly discussion supported by evidence, not a summary with occasional comment.",
+      "p": "Rule 17"
+     },
+     {
+      "t": "Conventions save attention for meaning",
+      "l": "When spelling, layout and summary follow expected patterns, the reader stops noticing them and attends only to what you say.",
+      "k": "join",
+      "b": "Accepted spelling, standard form and steady tense all work the same way: they are invisible when followed and distracting when broken. Breaking them gains the writer nothing and costs the reader effort."
+     }
+    ]
+   },
+   {
+    "t": "Rules serve the reader, then the masters",
+    "l": "Every rule exists to help the reader. Once you can write plain English by them, you learn style from great writers and break rules only when it pays.",
+    "k": "join",
+    "b": "Punctuation shows relations. Arrangement mirrors thought. Vigor makes every word work. Exact words carry a precise meaning. Conventions get out of the way. All five branches spare the reader effort, and the book ends by placing them as a foundation, not a ceiling.",
+    "c": [
+     {
+      "t": "Every rule exists to aid the reader",
+      "l": "Strunk justifies his rules not as etiquette but by what they do for the person reading.",
+      "b": "He says it outright for paragraphs and topic sentences, and the same logic runs through the rest. Semicolons show relationship. Positive statements tell readers what they want to know. Parallel form lets them see likeness.",
+      "q": "Again, the object is to aid the reader.",
+      "p": "Rule 9"
+     },
+     {
+      "t": "Reader attention is the scarce resource",
+      "l": "Every vague word, odd spelling or misplaced phrase makes the reader spend effort, and a vivid, specific word saves it.",
+      "b": "Strunk quotes Herbert Spencer: we think in particular images, not general classes. An abstract word forces the reader to search for an image, which costs time and force. A specific word supplies the image directly.",
+      "q": "if by employing a specific term an appropriate image can be at once suggested, an economy is achieved, and a more vivid impression produced.",
+      "p": "Rule 12 (quoting Herbert Spencer)",
+      "e": "'In proportion as men delight in battles, bull-fights, and combats of gladiators, will they punish by hanging, burning, and the rack.'"
+     },
+     {
+      "t": "Great writers break rules for a price",
+      "l": "The best writers sometimes ignore the rules, but they get something better in return, and a beginner unsure of doing as well should follow them.",
+      "b": "The book itself builds in such trades: an emphatic fragment when the emphasis is warranted, a comma between short matching clauses, an occasional loose sentence for relief from formality.",
+      "q": "When they do so, however, the reader will usually find in the sentence some compensating merit, attained at the cost of the violation.",
+      "p": "Ch. I",
+      "e": "'Man proposes, God disposes' joins two clauses with a comma, against the rule, and is stronger for it."
+     },
+     {
+      "t": "Plain English first, then study the masters",
+      "l": "The rules get you adequate everyday prose, and real style is learned afterward, from your own work and from great literature.",
+      "k": "join",
+      "b": "Serving the reader explains why the rules exist. Attention as the scarce resource explains what they protect. Earned exceptions show when they can bend. Together they make the rules a floor to stand on rather than a cage.",
+      "c": [
+       {
+        "t": "Rules give prose adequate for everyday use",
+        "l": "Following the essentials reliably produces clear, serviceable writing, which is the book's whole stated goal.",
+        "q": "After he has learned, by their guidance, to write plain English adequate for everyday uses",
+        "p": "Ch. I"
+       },
+       {
+        "t": "Past the basics, learn from your own drafts",
+        "l": "Beyond the essentials, more general theory helps less than feedback on the specific problems in your own writing.",
+        "b": "This is why the book is short. Strunk thinks each teacher has their own body of theory, and that individual instruction does more good than a longer textbook.",
+        "q": "students profit most by individual instruction based on the problems of their own work",
+        "p": "Ch. I"
+       },
+       {
+        "t": "The secrets of style live in literature",
+        "l": "What makes writing distinctive, rather than just correct, is learned by reading and studying great writers.",
+        "b": "The examples throughout the book, from Stevenson, Browning, Carlyle and others, point the same way: the rules are drawn from good writing, and good writing is where to go next.",
+        "q": "let him look, for the secrets of style, to the study of the masters of literature.",
+        "p": "Ch. I"
+       },
+       {
+        "t": "Style is earned on a base of rules",
+        "l": "First master the rules that make prose clear, then refine through practice and reading until breaking a rule is a choice, not an accident.",
+        "k": "join",
+        "b": "Adequate prose is the base. Feedback on your own work fixes what generic rules miss. The masters show what lies beyond correctness. A writer who has gone through all three can break a rule the way the masters do, for a compensating gain."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

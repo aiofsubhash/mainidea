@@ -1,0 +1,880 @@
+{
+ "title": "The Sushruta Samhita",
+ "author": "Sushruta",
+ "year": "c. 600 BCE",
+ "kind": "book",
+ "themes": [
+  "Body and health",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "The Sushruta Samhita, the foundational Ayurvedic treatise on surgery and medicine, in English translation. Read from a scan-derived OCR text of the three-volume edition, mapped in three parts because of its length and merged here; page numbers follow that text's order."
+ },
+ "tree": {
+  "t": "Skilled hands restore the doshas' balance",
+  "l": "Sushruta teaches that health is the balance of the body's three doshas and the tissues they govern, and that a physician trained in both books and hands can read a lost balance, restore it with knife, drug, diet and conduct, and keep it.",
+  "c": [
+   {
+    "t": "A healer must be trained and humane",
+    "l": "Ayurveda comes down as a sacred teaching, and the physician who carries it must be carefully chosen, deeply taught, practised with his hands and ethical toward the patient.",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "The text is framed as the divine physician Dhanvantari, king of Benares, teaching his pupil Sushruta, preserved in a later edited version with a supplement and translated into English in 1907.",
+      "k": "context"
+     },
+     {
+      "t": "Surgery is the first and strongest branch",
+      "l": "Of Ayurveda's eight branches, the sages choose to learn surgery, because it acts at once and includes what the other branches know.",
+      "b": "Ayurveda, the 'knowledge of life', is divided into eight branches: surgery, diseases of the head and eyes, general medicine, spirit lore, child care, toxicology, rejuvenation and virility.\n\nSurgery is said to be the oldest of them, because the wounds of the wars between gods and demons needed care before fevers even existed.",
+      "q": "Hence it is the highest in value of all the medical Tantras.",
+      "p": 8
+     },
+     {
+      "t": "Only fit, vowed students may enter",
+      "l": "A student is chosen for character, memory, courage and even appearance, and is initiated with a solemn vow before the sacred fire."
+     },
+     {
+      "t": "Understand, don't just memorise",
+      "l": "Reading many books without grasping their meaning is useless, so the student recites verse by verse and explains each one."
+     },
+     {
+      "t": "Theory and practice, both wings",
+      "l": "A healer needs both book learning and hands-on skill, because either alone fails the patient.",
+      "q": "theory without practice is like a one-winged bird that is incapable of flight",
+      "p": "Intro. xx",
+      "c": [
+       {
+        "t": "Practise on gourds, bags and dummies",
+        "l": "Before touching a patient, students rehearse each operation on objects that mimic the body.",
+        "q": "A pupil, otherwise well read, but uninitiated into the practice (of medicine or surgery) is not competent",
+        "p": 71
+       },
+       {
+        "t": "Half-trained healers kill",
+        "l": "Even a perfect medicine becomes poison in the hands of an ignorant or unpractised physician."
+       },
+       {
+        "t": "Skill comes only from both together",
+        "l": "Rehearsed hands and understood books together make a safe healer; lacking either, the physician harms rather than heals.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Exact terms keep the method exact",
+      "l": "Thirty-two technical devices teach the reader how to interpret the text, so that its rules are applied correctly to new cases.",
+      "q": "Just as the sun shows a cluster of lotus and a lighted lamp (the inside of) a room at their best, so the technical terms used in a treatise clearly show",
+      "p": "Uttara-Tantra, ch. 65"
+     },
+     {
+      "t": "Trust earned by skill and character",
+      "l": "Because the patient hands over his life, the physician's learning, practice and ethics together owe him the care a parent owes a child.",
+      "k": "join",
+      "q": "hence a physician should protect his patient as his own begotten child",
+      "p": 246
+     }
+    ]
+   },
+   {
+    "t": "Health is three doshas kept in balance",
+    "l": "The body is run by three doshas fed by a chain of tissues, and nearly every illness is a dosha gone out of balance that a physician can read from its signs.",
+    "b": "A dosha is one of the three working principles of the body: Vayu (wind, the moving force), Pitta (bile, the heating and transforming force) and Kapha (phlegm, the binding and cooling force). The translation often calls them 'humours'.\n\nThe word dosha literally means 'that which can go wrong': in balance the doshas sustain the body, and out of balance they cause disease.",
+    "c": [
+     {
+      "t": "The body stands on three doshas",
+      "l": "Vayu moves things, Pitta heats and transforms, and Kapha binds and lubricates, and each has its home in the body.",
+      "c": [
+       {
+        "t": "Vayu is the force that moves everything",
+        "l": "Vayu is the body's moving power, close to nerve action, and it drives the other two doshas around the body."
+       },
+       {
+        "t": "Pitta is the body's inner fire",
+        "l": "Pitta is the heat that digests food and transforms tissues, and Sushruta says it is the only fire in the body.",
+        "b": "This digestive fire is called agni. When agni burns steadily, food is fully digested and turned into healthy tissue; when it is weak or erratic, undigested matter builds up and feeds disease."
+       },
+       {
+        "t": "Kapha binds, cools and lubricates",
+        "l": "Kapha is the cool, moist principle that holds the body's parts together, oils the joints and shields the tissues from the body's own heat."
+       },
+       {
+        "t": "Health is the three in equilibrium",
+        "l": "A person is healthy when the three doshas and blood stay in their normal places and amounts, propping the body up together.",
+        "k": "join",
+        "q": "The human body is supported by the three fundamental humours in the same way as a dwelling house is propped up by three supporting poles or stays",
+        "p": 194
+       }
+      ]
+     },
+     {
+      "t": "Food becomes rasa, then the seven dhatus",
+      "l": "Digested food turns into a fluid called rasa, which step by step becomes blood, flesh, fat, bone, marrow and finally semen.",
+      "b": "These seven are the dhatus, the tissues that build and hold up the body. Each is made from the one before it, so a fault early in the chain starves everything after it.\n\nAs each dhatu is made it also throws off a by-product: Kapha from rasa, Pitta from blood, sweat from fat, hair and nails from bone.",
+      "c": [
+       {
+        "t": "Blood is life itself",
+        "l": "Blood is treated as the origin and sustainer of the body, and must be guarded during any bleeding or operation.",
+        "q": "Blood is the origin of the body. It is blood that maintains vitality. Blood is life.",
+        "p": 118
+       },
+       {
+        "t": "Ojas, the essence of all tissues",
+        "l": "Ojas is the refined essence drawn from every tissue, and it is what gives the body strength, firm flesh and sharp senses.",
+        "b": "Ojas is not an eighth tissue but the distilled vigour of all seven. When it is wasted by disease, grief, hunger or overwork, the body loses its resistance and its glow."
+       },
+       {
+        "t": "Strength is the end product of digestion",
+        "l": "Because every tissue and finally ojas comes out of digested food, strength depends on a steady digestive fire and a clean flow of nourishment.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "A person is formed at conception",
+      "l": "A conscious self joins a body made of the five elements, and what happens at conception shapes the child's body and temperament for life.",
+      "c": [
+       {
+        "t": "Conception needs season, soil, water and seed",
+        "l": "A healthy child needs the right time, a healthy womb, good nourishment and sound seed, just as a sprout needs season, field, water and seed.",
+        "b": "Seed spoiled by a dosha must be purified before conception. More male seed makes a boy, more female seed a girl.\n\nFrom the fourth month the fetus has a heart and its own wishes, which show up as the mother's cravings and should be granted. Hard parts come from the father, soft parts from the mother, and the senses, mind and lifespan from the self's own past."
+       },
+       {
+        "t": "The embryo grows all at once",
+        "l": "Against rival teachers who said the head, heart or navel forms first, Dhanvantari holds that all parts grow together and are simply too small to see at first.",
+        "q": "Dhanvantari holds that the development of all the parts of the body of an embryo goes on simultaneously",
+        "p": 141
+       },
+       {
+        "t": "Temperament is fixed at conception",
+        "l": "Whichever dosha dominates at conception gives a person a lifelong bodily type, and mental types follow the qualities of goodness, passion and dullness.",
+        "q": "The temperament of a man is never altered, nor does it suffer any deterioration or abatement.",
+        "p": 156
+       },
+       {
+        "t": "Conception sets the body's lifelong terms",
+        "l": "Because seed, season and the dosha dominant at conception fix a person's build and temperament, the physician must know each patient's inborn nature before treating.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Disease is balance lost",
+      "l": "Illness happens when a dosha builds up, spreads and settles where it does not belong, following a sequence a physician can read.",
+      "b": "Sushruta defines disease by suffering: anything that afflicts the body, the mind or both. Its usual triggers are wrong food, overexertion, holding back natural urges, excess sex and living against the season.",
+      "c": [
+       {
+        "t": "Every disease passes through the doshas",
+        "l": "No illness happens without a disturbed dosha, and its name depends on which tissue the dosha settles in.",
+        "q": "no disease can occur without the direct mediation or intervention of the deranged bodily humours",
+        "p": 236
+       },
+       {
+        "t": "Disease unfolds in six stages",
+        "l": "A disturbed dosha first accumulates, then becomes aggravated, spreads, settles in one spot, shows as a disease, and finally bursts or becomes chronic.",
+        "b": "Most diseases announce themselves with early warning signs before they fully appear, and catching them then makes treatment far easier."
+       },
+       {
+        "t": "Where a dosha lodges decides the disease",
+        "l": "The same aggravated Vayu causes different illnesses in the stomach, skin, flesh, bone or marrow, and each step deeper makes the disease harder to cure."
+       },
+       {
+        "t": "Combinations multiply without end",
+        "l": "Most diseases have a type for each dosha, for pairs, for all three, and often for blood and for injury, so the doctor reasons rather than memorises.",
+        "q": "The number of combinations, when mixed together, would be innumerable.",
+        "p": "Uttara-Tantra, ch. 66"
+       },
+       {
+        "t": "Too much or too little of any tissue sickens",
+        "l": "Each dosha and tissue shows its own signs of excess and of loss, and both extremes, like obesity and wasting, are diseases.",
+        "q": "Excessively corpulent and excessively lean persons are alike condemnable.",
+        "p": 139
+       },
+       {
+        "t": "Name a disease by dosha, seat and depth",
+        "l": "To know a disease is to know which dosha has strayed, where it has lodged, how far down it has gone and what stage it has reached.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Signs tell which dosha and what fate",
+      "l": "A physician reads colour, pain, discharge and timing to work out which dosha is behind an illness and whether it can be cured.",
+      "c": [
+       {
+        "t": "Each dosha has its own colour and pain",
+        "l": "Vayu gives dryness, dark colour and pricking pain, Pitta gives heat, yellow or red colour and burning, and Kapha gives whiteness, coldness, heaviness and itching."
+       },
+       {
+        "t": "Diagnose with all five senses",
+        "l": "The physician examines the patient by sight, touch, hearing, smell and taste, and by careful questioning.",
+        "q": "A disease wrongly observed or incorrectly described, or wrongly diagnosed, is sure to mislead a physician.",
+        "p": 76
+       },
+       {
+        "t": "Judge what can be cured",
+        "l": "Before treating, the physician sorts a case as curable, curable with difficulty, only manageable, or hopeless.",
+        "c": [
+         {
+          "t": "Curable, manageable or hopeless",
+          "l": "Wounds heal fastest in the young, muscular, strong and brave, and in fleshy parts; some diseases can only be held off, and some not at all.",
+          "b": "Some cases should be treated without promising recovery, some only with the king's permission, and some declined entirely."
+         },
+         {
+          "t": "Fatal signs, omens and dreams",
+          "l": "Certain signs, from strange smells and perverted senses to ill-omened messengers and dreams, are read as warnings that death is near."
+         },
+         {
+          "t": "Honest prognosis before any promise",
+          "l": "Weighing the patient's strength against warning signs lets the physician treat what can be cured and decline what cannot, without false promises.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Careful reading sets the course of treatment",
+        "l": "Combining the dosha's signs with a full sensory examination tells the physician both what is wrong and whether, and how far, to treat.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Remove the cause, matched to the dosha",
+      "l": "Once the dosha, its seat and its curability are known, treatment is simply undoing the cause that set that dosha off.",
+      "k": "join",
+      "q": "The simple maxim or principle to be followed in the treatment of a disease is simply to forego the primary pathological causes of that disease.",
+      "p": "Uttara-Tantra, ch. 1"
+     }
+    ]
+   },
+   {
+    "t": "Surgery cuts, removes and lets heal",
+    "l": "With graded tools, exact anatomy, eight defined operations and careful wound care, the surgeon removes what drugs cannot reach and lets the body close.",
+    "c": [
+     {
+      "t": "The surgeon's tools",
+      "l": "Sushruta lists a hundred and one blunt instruments and twenty sharp ones, plus gentler substitutes like leeches, caustics and fire, and the surgeon picks the gentlest that will do the job.",
+      "c": [
+       {
+        "t": "The hand is the first instrument",
+        "l": "Of all surgical instruments the hand comes first, since every other tool depends on it.",
+        "q": "of which the hand is the most important",
+        "p": 56
+       },
+       {
+        "t": "Twenty sharp instruments, kept keen",
+        "l": "The sharp instruments, from round-headed knives to saws, lancets, razors and needles, must be well made and sharp enough to split a hair."
+       },
+       {
+        "t": "Leeches are the gentlest knife",
+        "l": "For the old, the young, women and the timid, leeches draw off bad blood with the least pain of any method.",
+        "q": "this mode of bleeding is the gentlest that can be possibly devised",
+        "p": 98
+       },
+       {
+        "t": "Caustics and fire cut deeper",
+        "l": "Alkaline caustics and cautery do the work of knives while also correcting the disturbed doshas, so a disease burnt out tends not to return."
+       },
+       {
+        "t": "Use the gentlest tool that will work",
+        "l": "Guided by a trained hand, the surgeon matches tool to patient and disease, escalating from leeches to caustic, fire and knife only as needed.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "See the body before cutting it",
+      "l": "Sushruta gives exact tallies of the body's parts and insists they be checked on a real corpse, so the surgeon knows where not to cut.",
+      "c": [
+       {
+        "t": "The body by the numbers",
+        "l": "The surgical tradition counts 300 bones, 210 joints, 900 ligaments, 500 muscles, 700 vessels, seven layers of skin and seven tissue sheaths."
+       },
+       {
+        "t": "Rot a corpse to read it",
+        "l": "To really know anatomy you must soak a body in a stream until it softens, then peel it layer by layer and look for yourself, because only reading and seeing together fit one to practise.",
+        "q": "any one desirous of acquiring a thorough knowledge of anatomy should prepare a dead body",
+        "p": 171
+       },
+       {
+        "t": "107 vital points can kill or maim",
+        "l": "The body has 107 Marmas, junctions of flesh, vessel, ligament, bone and joint, where an injury can be fatal or crippling.",
+        "q": "An injury to a Marma, Whether it be severe or slight is sure to bring deformity or death",
+        "p": 190,
+        "c": [
+         {
+          "t": "Five kinds by how they harm",
+          "l": "Some vital points kill within a day, some kill over weeks, some kill when a lodged object is pulled out, some maim, and some only cause pain."
+         },
+         {
+          "t": "Keep a safe distance when cutting",
+          "l": "Every incision must stay a set number of fingers away from each vital point, depending on which point it is."
+         },
+         {
+          "t": "Knowing the harm sets the margin",
+          "l": "Because each vital point harms in its own way, the surgeon keeps a margin fitted to that point whenever cutting near it.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Anatomy tells where not to cut",
+        "l": "Counted parts, a corpse examined firsthand and a map of vital points together let the surgeon cut boldly while sparing what would kill or maim.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The eight acts of surgery",
+      "l": "Every operation is one of eight acts: incising, excising, scraping, puncturing, probing, extracting, draining or suturing.",
+      "c": [
+       {
+        "t": "Open an abscess only when ripe",
+        "l": "A swelling must be cut exactly when it has finished forming pus: too early destroys healthy tissue, too late lets pus burrow deep."
+       },
+       {
+        "t": "Cut with the body's lines, away from vital spots",
+        "l": "Incisions follow the shape of each region and avoid vital points, veins, ligaments, joints and bones, and the surgeon must be calm and steady."
+       },
+       {
+        "t": "Find and remove every foreign body",
+        "l": "Anything lodged in the body, from an arrowhead to a fish bone, must be located and taken out, or it festers and can kill.",
+        "q": "Hence a physician should spare no pain to extract a Shalyam from its seat of lodgment.",
+        "p": 265
+       },
+       {
+        "t": "Rebuild ears and noses from living skin",
+        "l": "Sushruta describes reconstructing torn earlobes and cut-off noses with flaps of living skin taken from the cheek.",
+        "q": "the whole plastic surgery in Europe took a new flight when these cunning devices of Indian workmen became known to us.",
+        "p": "Intro. xvii"
+       },
+       {
+        "t": "Precise cutting, nothing left behind",
+        "l": "A good operation cuts exactly enough, in the right place, and leaves no pus or foreign matter inside.",
+        "k": "join",
+        "q": "A patient, with any instinct of self-preservation, would do well to keep aloof from such a physician",
+        "p": 243
+       }
+      ]
+     },
+     {
+      "t": "The surgeon's bold operations",
+      "l": "When medicine is not enough, Sushruta sets bones, cuts out bladder stones, opens the belly and lets blood, always with an honest view of the risk.",
+      "c": [
+       {
+        "t": "Setting bones and joints",
+        "l": "Fractures and dislocations are pulled or pressed back into line, splinted with bark and bound with bandages, and young patients heal fastest.",
+        "q": "A physician should exert his utmost to guard against the advent of any suppurative setting in in a fractured bone",
+        "p": 288
+       },
+       {
+        "t": "Cutting for stone",
+        "l": "A bladder stone is pressed into place with two fingers in the rectum, then removed through a cut beside the midline of the perineum, but only as a last resort.",
+        "q": "Surgical operations in these cases do not prove successful even in the hands of a skilful and experienced surgeon ; so a surgical (Lithotomic) operation should be considered a remedy that has little to recommend itself.",
+        "p": 332
+       },
+       {
+        "t": "Opening the belly",
+        "l": "For blocked or perforated bowels the abdomen is opened, and a torn intestine is closed by letting black ants bite the edges together and then snapping off their bodies.",
+        "q": "A case of abdominal dropsy (Udara) of whatsoever type should be presumed to have its origin in an aggravation of the bodily Vayu and an accumulation of faecal matter in the bowels",
+        "p": 394
+       },
+       {
+        "t": "Letting blood clears what is spoiled",
+        "l": "Opening a vein, or using leeches, horns or gourds, drains spoiled blood, and Sushruta counts it as half of surgery.",
+        "q": "Venesection (bleeding) properly performed is half of the treatment described in surgery",
+        "p": 207
+       },
+       {
+        "t": "Bold acts weighed against their risk",
+        "l": "Each major operation is undertaken only when gentler means fail, with the surgeon honest about how often it succeeds.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Wounds heal only with careful after-care",
+      "l": "Wounds, sorted into six kinds from cut to grazed, are handled with sixty measures from fasting and plasters to stitching, cautery and dressing, and after-care decides whether they heal.",
+      "c": [
+       {
+        "t": "Purify first, then heal",
+        "l": "A wound is cleaned of every bit of hair, dust, bone or pus before it is sutured or helped to close, or it festers and breaks open again.",
+        "b": "Drugs for wounds come in seven forms, such as decoctions, pastes, oils and powders. Whether to soften, ripen, open or close depends on whether a swelling is unripe, ripening, full of pus or clean."
+       },
+       {
+        "t": "Bandage to steady and protect",
+        "l": "A proper bandage keeps the wound clean, holds bones and joints still, and lets the patient move without tearing it."
+       },
+       {
+        "t": "Nurse the patient in body and mind",
+        "l": "The wounded patient rests in a clean, airy room, surrounded by friends who keep his spirits up, and avoids day sleep, sex and heavy food."
+       },
+       {
+        "t": "Cleanliness and calm let the wound close",
+        "l": "The operation opens the way, but steady support, thorough cleaning and a calm, well-fed patient are what actually let the body close the wound.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Surgery reaches what drugs cannot",
+      "l": "By combining graded tools, exact anatomy, trained hands and careful after-care, surgery brings quick, lasting cures where medicine alone falls short.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Diseases settle in the body's channels",
+    "l": "Disease families from stones to fever to poisoning are all explained as a dosha blocking or overrunning the body's channels and lodging in a tissue.",
+    "b": "The body is threaded with srotas, channels that carry food, fluids, blood, breath, urine, sweat and the doshas themselves. Health means these channels flow freely; disease means a dosha has clogged one, burst out of it or been carried along it to a place where it does not belong.\n\nThe Nidana and supplementary books run through dozens of disease families, each sorted by the same questions of dosha, tissue, stage and curability.",
+    "c": [
+     {
+      "t": "A catalogue built on one pattern",
+      "l": "From convulsions to skin disease to difficult labour, every disease family is split into types by the dosha behind it.",
+      "c": [
+       {
+        "t": "Vayu disorders seize nerves and limbs",
+        "l": "Aggravated Vayu in the nerve channels causes convulsions, tetanus, paralysis of one side, facial palsy, sciatica, lameness and deafness."
+       },
+       {
+        "t": "Stones form as Kapha hardens in urine",
+        "l": "Urinary stones come from Kapha carried into the bladder, where Vayu and Pitta dry it out and harden it.",
+        "q": "As the wind and lightning jointly condense the rainwater into hailstones, so the bodily Vayu and Pittam (heat) jointly contribute to the condensation of the Kapham in the bladder and transform it into stone.",
+        "p": 30
+       },
+       {
+        "t": "Prameha ends in sweet urine",
+        "l": "Twenty kinds of urinary disease come from rich food and idleness, and if neglected all of them end in Madhumeha, sweet-urine disease, which is incurable."
+       },
+       {
+        "t": "Skin disease spreads and passes between people",
+        "l": "Eighteen kinds of Kushtha, a group that includes leprosy, creep from the skin inward and can be caught from a sufferer.",
+        "q": "the contagion being usually communicated through sexual intercourse with a leper (Kushthi), or by his touch or breath, or through partaking of the same bed, and eating and drinking out of the same vessel with him",
+        "p": 42
+       },
+       {
+        "t": "Swellings differ by the tissue they seize",
+        "l": "Abscesses, glands, tumours, goitre, hernia, elephantiasis, piles and fistula are told apart by which tissue the doshas have taken over and where they sit."
+       },
+       {
+        "t": "Women's disorders and obstructed labour",
+        "l": "The twenty disorders of the female reproductive organs are typed by dosha, and labour obstructed by a wrongly placed fetus can take more postures than the four others allowed."
+       },
+       {
+        "t": "One method explains hundreds of ailments",
+        "l": "Whether the problem is a stone, a goitre or a tooth, the same questions of dosha, tissue, stage and curability apply.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The head's organs need fine hands",
+      "l": "Diseases of the eye, ear, nose and head are matched either to drugs or to precise surgical acts like scraping, cutting or couching a cataract.",
+      "c": [
+       {
+        "t": "Five operations matched to eye diseases",
+        "l": "The eye is built of the five elements in layers, and each of its diseases is assigned to cutting away, scraping, incising, piercing a vein, or no surgery at all.",
+        "q": "Seventy-six different kinds of eye-diseases have been come across in practice",
+        "p": "Uttara-Tantra, ch. 1"
+       },
+       {
+        "t": "Couching the cataract",
+        "l": "A Kapha-type cataract can be pushed out of the line of sight with a fine probe, and success shows by a sound and a drop of fluid."
+       },
+       {
+        "t": "Ear, nose and head follow the same logic",
+        "l": "Earache, deafness, nose bleeds, colds and headaches are typed by dosha, some headaches follow the sun, and a neglected cold can turn chronic."
+       },
+       {
+        "t": "Know the layer, then choose knife or salve",
+        "l": "Fine anatomy tells the doctor how deep a disease sits, which decides whether drugs suffice or a precise operation is needed.",
+        "k": "join",
+        "q": "The Science of medicine is as incomprehensible as the ocean.",
+        "p": "Uttara-Tantra, ch. 19"
+       }
+      ]
+     },
+     {
+      "t": "Internal disease: honour the stage",
+      "l": "In fever and other internal diseases, the stage the disease has reached matters most, because the wrong remedy at the wrong stage makes things worse.",
+      "c": [
+       {
+        "t": "Fever is the king of diseases",
+        "l": "Fever affects the whole body at once and attends every birth and death, so its treatment models all of internal medicine.",
+        "c": [
+         {
+          "t": "How fever arises",
+          "l": "Deranged doshas enter the stomach, mix with the body fluid, block the sweat channels and push the digestive heat out to the skin.",
+          "q": "it is the king of all bodily distempers",
+          "p": "Uttara-Tantra, ch. 39"
+         },
+         {
+          "t": "Fast first",
+          "l": "As soon as fever clearly appears, fasting is the best first remedy, kept up until the deranged doshas are digested.",
+          "q": "Fasting is pre-eminently the best remedy as soon as the characteristic symptoms of the disease make their appearance distinctly",
+          "p": "Uttara-Tantra, ch. 39"
+         },
+         {
+          "t": "Medicine waits for digestion",
+          "l": "Fever drugs should be given only once the doshas are digested, because dosing the raw stage brings the fever back.",
+          "q": "An administration of (febrifugal) medicine in an undigested stage of the fever is sure to produce a recrudescence of the disease.",
+          "p": "Uttara-Tantra, ch. 39"
+         },
+         {
+          "t": "Irregular fever hides in the tissues",
+          "l": "A remnant of dosha left after a fever can lurk in deeper tissues and return daily, every third day or every fourth day."
+         },
+         {
+          "t": "Follow fever's course to defeat it",
+          "l": "Since fever comes from doshas blocking channels, the physician fasts the patient until they digest, gives drugs only then, and watches for remnants that return.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Do not stop what the body expels",
+        "l": "Early diarrhoea or bleeding should not be shut off at once, because trapping the undigested matter, called Ama, breeds worse diseases.",
+        "q": "No astringent or costive medicine in the acute or immature (Ama) stage of the disease should be administered",
+        "p": "Uttara-Tantra, ch. 40"
+       },
+       {
+        "t": "Wasting disease consumes the tissues",
+        "l": "Consumption slowly dries up the dhatus one after another and is hard to cure once its warning signs gather.",
+        "q": "It is called Kshaya (wasting) since a wasting process is found to accompany all the functional activities of the body during its attack.",
+        "p": "Uttara-Tantra, ch. 41"
+       },
+       {
+        "t": "Wine helps in measure, harms in excess",
+        "l": "Wine taken with food strengthens and cheers, but drunk to excess on an empty stomach it clouds the senses and causes illness.",
+        "q": "Excessive drinking produces incidental nescience",
+        "p": "Uttara-Tantra, ch. 47"
+       },
+       {
+        "t": "Work with the body's own process",
+        "l": "Across internal disease, the doctor follows the body's natural digestion and expulsion, striking with medicine only when the disease is ripe.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Poison is beaten by vigilance, then expulsion",
+      "l": "The toxicology book teaches how to keep poison away from a king, how poison acts, how to recognise bites, and how to drive poison out fast.",
+      "c": [
+       {
+        "t": "Guard the source: the royal kitchen",
+        "l": "A king is protected by putting a loyal physician in charge of the kitchen and watching everything he eats, wears and touches, since poisoned food even kills flies and crows.",
+        "q": "since food is the main stay of life",
+        "p": 675,
+        "c": [
+         {
+          "t": "Trust no one with the food",
+          "l": "Enemies, servants, relatives and even queens seeking love charms may poison a king, so he must trust no one blindly.",
+          "q": "The minds of men are restless and uncontrollable like an unbroken horse.",
+          "p": 674
+         },
+         {
+          "t": "Poisoners betray themselves",
+          "l": "A guilty poisoner fidgets, stammers, changes colour and tries to slip away, though an innocent person may also look confused from fear.",
+          "q": "A giver of poison does not speak nor does he answer when a question is put to him.",
+          "p": 675
+         },
+         {
+          "t": "Constant watch keeps poison out",
+          "l": "Since anyone might poison the king and guilt shows in behaviour, a watchful physician over the kitchen is the first defence.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Ten qualities make poison deadly",
+        "l": "Poison is dry, hot, sharp, subtle, quick, diffusing, disintegrating, clear, light and hard to digest, and it marches through the tissues in stages a doctor can track.",
+        "q": "It proves speedily fatal owing to its speedy activity",
+        "p": 688
+       },
+       {
+        "t": "Weakened poison lingers for years",
+        "l": "A poison not fully expelled, or one weakened by time or antidotes, can hide in the body for years and flare up later.",
+        "q": "ceases to be fatal though retained in the system for a number of years.",
+        "p": 689
+       },
+       {
+        "t": "Bites are classified like diseases",
+        "l": "Snakes, rabid animals, insects and spiders are sorted by family and dosha, with hooded snakes rousing Vayu, ringed snakes Pitta and striped snakes Kapha.",
+        "c": [
+         {
+          "t": "Fear of water marks fatal rabies",
+          "l": "A person bitten by a rabid animal who becomes terrified at the sight or even the name of water is beyond saving.",
+          "q": "becomes exceedingly frightened at the sight or mention of the very name of water",
+          "p": 734
+         },
+         {
+          "t": "Spider bites hide their nature early",
+          "l": "A spider's poison shows almost nothing on the first day, so the doctor must confirm poisoning before giving antidotes that would harm a healthy person.",
+          "q": "A physician, failing to ascertion the existence of poison, proves more fatal in many cases than the bite itself.",
+          "p": 753
+         },
+         {
+          "t": "Read the bite before treating it",
+          "l": "Each bite's signs reveal its type and course, so the physician must confirm and classify the poison before choosing a remedy.",
+          "k": "join"
+         }
+        ]
+       },
+       {
+        "t": "Act fast: bind, cut, suck, bleed",
+        "l": "After a bite, tie a band above it, cut and suck or burn the wound, let blood, and add sacred chants and antidotes.",
+        "q": "The poison will be found to have been fully eliminated with the passage of the blood",
+        "p": 716
+       },
+       {
+        "t": "Poison is dosha crisis at speed",
+        "l": "Poison is the same derangement of the doshas as ordinary disease, only compressed into hours, so the same logic must be applied faster.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Every ailment yields to the same questions",
+      "l": "Whatever channel or tissue is struck, the physician asks which dosha, where, how deep and at what stage, and lets the answer choose the cure.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Food and drugs act through taste and potency",
+    "l": "Every substance affects the three doshas through its elements, its taste, its potency and what it becomes after digestion, so diet, drugs and cleansing are all one pharmacy.",
+    "c": [
+     {
+      "t": "Every substance can heal",
+      "l": "All things are made of the five elements, and the mix of elements in a substance decides what it does to the body.",
+      "q": "there is not a single substance in the world but is endued with certain curative virtues.",
+      "p": 377
+     },
+     {
+      "t": "Six tastes push the doshas",
+      "l": "Sweet, sour, salty, pungent, bitter and astringent tastes, and their combinations, are the levers used to raise or lower each dosha."
+     },
+     {
+      "t": "Potency can override taste",
+      "l": "A substance's heating or cooling potency, and what it turns into after digestion, can reverse what its taste suggests, so drugs are chosen from fixed groups by their whole action.",
+      "q": "Unscrutable and unthinkable are the virtues of drugs (medicines), which are above all rules of syllogism",
+      "p": 373
+     },
+     {
+      "t": "Diet is medicine",
+      "l": "What, how and in what combination a person eats is itself treatment, and wrong food is a main cause of disease.",
+      "b": "Even simple liquids differ: rainwater is best, river water varies by its source mountain, milk differs by animal, and honey turns harmful when heated.",
+      "c": [
+       {
+        "t": "Some foods clash in combination",
+        "l": "Foods that are harmless alone can act like poison when combined, cooked wrongly, or mixed in the wrong proportions."
+       },
+       {
+        "t": "Eat in order and in measure",
+        "l": "Meals should be warm, light, pleasant, eaten when hungry, in moderate amounts, starting with sweet tastes and ending with pungent ones.",
+        "q": "Hence it behoves a man to take only as much food as he can easily digest",
+        "p": 560
+       },
+       {
+        "t": "Right food, rightly eaten, heals",
+        "l": "Avoiding harmful combinations and eating in proper order and measure turns daily meals into treatment and prevention.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Cleanse the channels, then deliver medicine",
+      "l": "The core cleansing routine first softens the body with oil and heat so the doshas loosen, then drives them out by vomiting, purging, enema or nasal clearing.",
+      "c": [
+       {
+        "t": "Oil and heat loosen the doshas",
+        "l": "Oiling the body inside and out, then sweating it with hot stones, steam, poultices or warm baths, frees the doshas from the tissues.",
+        "q": "a piece of wood is found to break or burst immediately under the application of heat if not previously rubbed with a Sneha.",
+        "p": 562
+       },
+       {
+        "t": "Vomiting and purging drive them out",
+        "l": "Emetics clear Kapha through the mouth and purgatives clear Pitta through the bowel, with the dose set by how easily the patient's bowels move."
+       },
+       {
+        "t": "Enemas master Vayu",
+        "l": "Medicated oily enemas are the strongest tool against aggravated Vayu, which drives most nervous and bowel disorders and every other derangement.",
+        "q": "As a mountain is capable of obstructing the passage of the wind, so the Sneha-Vasti (oily enema) is alone capable of resisting the action of the aggravated Vayu",
+        "p": 292
+       },
+       {
+        "t": "Cleanse first, nourish after",
+        "l": "A cleansing enema clears the channels so that a following oily enema can soak in and strengthen the body, reaching it all from one spot.",
+        "q": "As water will freely run through channels previously cleansed of all refuse matter",
+        "p": 594
+       },
+       {
+        "t": "Most failures are the operator's fault",
+        "l": "Wrong pipe, pressure, ingredients or posture cause most enema injuries, and a wrongly given purge or emetic has its own fifteen complications.",
+        "q": "These are the twenty-four defects which attend the wrong application of a Vasti owing to the ignorance or inexperience of a physician",
+        "p": 597
+       },
+       {
+        "t": "The head is treated through nose and mouth",
+        "l": "Medicated smoke, nasal drops and gargles carry remedies to the region above the collarbones."
+       },
+       {
+        "t": "Gentle, timed delivery beats force",
+        "l": "Every cleansing measure succeeds by being moderate, well timed and followed by light food while agni recovers.",
+        "k": "join",
+        "q": "Less is better than excess",
+        "p": 629
+       }
+      ]
+     },
+     {
+      "t": "Rejuvenation and virility tonics",
+      "l": "After cleansing, Rasayana tonics are meant to stop decay and lengthen life, and Vajikarana tonics to restore sexual vigour.",
+      "q": "they would fail to produce the wished-for result, just as the application of a dye to a piece of dirty cloth will prove non-effective.",
+      "p": 515
+     },
+     {
+      "t": "Choose substances by their effect on doshas",
+      "l": "To heal, pick foods and drugs whose elements, taste and potency push the disturbed dosha back toward balance, cleansing first and rebuilding after.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Fit the cure to the whole patient",
+    "l": "All this knowledge serves one purpose: restoring this particular person, in this season, state of mind and stage of illness, to their own balance, and keeping them there.",
+    "c": [
+     {
+      "t": "Two aims: cure the sick, guard the healthy",
+      "l": "Medicine has two jobs: curing those who are ill and preserving health in those who are well."
+     },
+     {
+      "t": "Weigh the patient before treating",
+      "l": "Before any treatment, the physician assesses the patient's life span, age, strength, digestion, temperament, fortitude, habits and home country.",
+      "q": "A physician should first observe the vital condition (Ayu) of the patient before commencing the medical treatment.",
+      "p": 308
+     },
+     {
+      "t": "Raise what is low, calm what is high",
+      "l": "Using four means, cleansing, calming, diet and conduct, treatment makes up a deficient dosha, reduces an excessive one and keeps all three in equilibrium.",
+      "q": "The principal maxims to be followed are to augment the loss or deficiency, to pacify the aggravation and reduce the increment of the Doshas and maintain them in a state of healthy equilibrium.",
+      "p": 565
+     },
+     {
+      "t": "Right time, right dose",
+      "l": "Treatment must begin at the right moment and in the right strength, or even a curable disease slips away.",
+      "b": "There are ten proper times to give medicine relative to meals, each suited to different patients and diseases. Strong patients get strong remedies and weak ones mild remedies."
+     },
+     {
+      "t": "Each season shifts a dosha",
+      "l": "Each season builds up one dosha and the next provokes it, the parts of each day repeat the pattern, so diet and habits must change through the year.",
+      "c": [
+       {
+        "t": "Rains and autumn: guard Vayu, purge Pitta",
+        "l": "Damp weather weakens agni and stirs Vayu, calling for warm, light food and boiled water, and the Pitta stored up then is released in autumn by bitter ghee, purging or bloodletting."
+       },
+       {
+        "t": "Winter and spring: feed fire, melt Kapha",
+        "l": "In winter agni is strong and rich, oily, warm food is right, but the Kapha stored then melts in spring warmth, so heavy sweet food is cut and cleansing is used."
+       },
+       {
+        "t": "Summer: keep cool",
+        "l": "Summer heat calls for sweet, liquid, cold foods, lakes and gardens, light clothes, and very little exertion."
+       },
+       {
+        "t": "Each season corrects the last",
+        "l": "The year's regimen works as a cycle in which each season clears what the previous one stored up.",
+        "k": "join",
+        "q": "Whoever observes these rules for the different seasons of the year does not suffer from the evil consequences due to the change of seasons.",
+        "p": "Uttara-Tantra, ch. 64"
+       }
+      ]
+     },
+     {
+      "t": "Daily habits keep the doshas quiet",
+      "l": "A daily routine and rules of conduct are meant to stop the doshas from being stirred up in the first place.",
+      "c": [
+       {
+        "t": "Morning care of mouth, eyes and skin",
+        "l": "Each day begins with brushing the teeth with a twig, scraping the tongue, washing the eyes, applying eye ointment, oiling the body and bathing, and sleep belongs to the night."
+       },
+       {
+        "t": "Exercise to half your strength",
+        "l": "Daily exercise builds strength and digestion, but only until breathing gets hard, because more than that harms you.",
+        "q": "A man seeking his own good should take physical exercise every day only to the half extent of his capacity (Valardha), as otherwise it may prove fatal.",
+        "p": 486
+       },
+       {
+        "t": "Change habits slowly",
+        "l": "Bad habits should be dropped and good ones taken up gradually, a quarter at a time, never all at once.",
+        "q": "A bad habit should be gradually discontinued and a good one even when (beneficial to health) should similarly be gradually inculcated by a quarter only and not all at once.",
+        "p": 495
+       },
+       {
+        "t": "Holding back urges causes disease",
+        "l": "Suppressing the urge to pass wind, stool or urine, or to yawn, sneeze, cry, eat, drink or sleep, sends Vayu the wrong way.",
+        "q": "A wise man valuing his life shall never repress any natural urging of his body",
+        "p": "Uttara-Tantra, ch. 55"
+       },
+       {
+        "t": "Prevention is a regimen practised daily",
+        "l": "Small, steady habits matched to season and constitution, with moderate sex and no needless risk, keep the doshas balanced so that much treatment is never needed.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Mind and unseen causes count too",
+      "l": "Some illnesses come from spirits, deeds of past lives or a disturbed mind, and these need prayer, persuasion or calming alongside drugs.",
+      "c": [
+       {
+        "t": "Spirits enter the impure unseen",
+        "l": "Eight classes of spirit possess people who are impure in body or act, and nine seize children in neglectful families, each appeased with offerings.",
+        "q": "A Graha imperceptibly enters into the body of the patient in the same way as an image imperceptibly enters into (the surface of) a mirror",
+        "p": "Uttara-Tantra, ch. 60"
+       },
+       {
+        "t": "Epilepsy is a real dosha disease",
+        "l": "Though epileptic fits come and go suddenly, they arise from doshas that build up slowly and erupt when conditions are right.",
+        "q": "as seeds sprout in autumn only, when the rains make the ground ready to receive them",
+        "p": "Uttara-Tantra, ch. 61"
+       },
+       {
+        "t": "Calm the mind first in madness",
+        "l": "In every kind of insanity, the first aim is to restore calm, using shocks, persuasion and comfort as well as drugs.",
+        "q": "In all forms of insanity the restoration of the serenity of mind should be first attempted.",
+        "p": "Uttara-Tantra, ch. 62"
+       },
+       {
+        "t": "Some diseases come from past deeds",
+        "l": "An illness may come from deeds of a past life, from the doshas, or from both, and each needs its own kind of cure."
+       },
+       {
+        "t": "Treat mind and body together",
+        "l": "The healer must use worship, persuasion and comfort for causes the body alone cannot explain, while still treating the doshas.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Four pillars of treatment",
+      "l": "A cure needs four things working together: a qualified physician, a cooperative patient, a sound medicine and an attentive nurse."
+     },
+     {
+      "t": "Return each person to their own balance",
+      "l": "Good medicine steers a patient's body, habits, mind and expectations together back to their natural equilibrium without causing a new illness along the way.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Health is a balance kept daily",
+    "l": "Trained hands, exact diagnosis, surgery, a pharmacy of tastes and a regimen fitted to each person add up to one art: bringing the doshas back to equilibrium and holding them there in body and mind.",
+    "k": "join",
+    "q": "the primary object of medical treatment is to maintain this healthy state (of the body and of the mind) in its normal equilibrium",
+    "p": "Uttara-Tantra, ch. 64"
+   }
+  ]
+ },
+ "slug": "sushruta-samhita"
+}

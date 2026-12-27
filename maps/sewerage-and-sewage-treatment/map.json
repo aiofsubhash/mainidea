@@ -1,0 +1,602 @@
+{
+ "slug": "sewerage-and-sewage-treatment",
+ "title": "Sewerage and Sewage Treatment",
+ "author": "Harold E. Babbitt",
+ "year": "1922",
+ "kind": "book",
+ "themes": [
+  "Technology and society",
+  "Body and health"
+ ],
+ "source": {
+  "label": "Project Gutenberg text of the 1922 John Wiley edition. The text has no page markers, so citations give the book's numbered articles (Art.)."
+ },
+ "tree": {
+  "t": "Carry wastes off by water, treat just enough",
+  "l": "A modern city survives only by washing its wastes away through pipes, and it should then treat that sewage by the simplest means that stops it from becoming a nuisance.",
+  "b": "Babbitt's textbook covers the whole chain: predicting how much sewage a city will make, sizing and building the pipes, keeping them clear, understanding what sewage is, and choosing how to treat it.\n\nOne rule holds all of it together. Treatment is not meant to make sewage pure or drinkable. Its job is to turn sewage into something that can be let go without offending anyone's eyes or nose or endangering health. Whatever process does that most simply, in the local conditions, is the right one.",
+  "q": "the simplest process by which this result can be attained under the conditions presented is the process to be adopted.",
+  "p": "Art. 4",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The book grew out of Babbitt's lecture notes at the University of Illinois, written when American cities had only just finished building their sewer systems.",
+    "k": "context",
+    "b": "Babbitt wrote it because he could find no single textbook that covered the whole subject. It reflects a young field.\n\n- Roman sewers carried only street and surface water. Putting human waste into them was forbidden, and medieval streets were close to open sewers.\n- London began its sewers early in the 1800s. The Thames stink of 1858 showed what happens when a city concentrates its sewage without treating it.\n- Chicago got the first planned American system in 1855. Baltimore's system, finished in 1915, completed the job for all large American cities.\n- Serious study of treatment came later: a British Royal Commission in 1857, and the Lawrence, Massachusetts, experiment station in 1887.",
+    "q": "The problem of the collection of sewage remained unsolved until the Nineteenth Century.",
+    "p": "Art. 2"
+   },
+   {
+    "t": "Sewerage is a city's second lifeline",
+    "l": "After a water supply, a city's most important need is a way to remove waste, especially human waste and the germs it carries.",
+    "c": [
+     {
+      "t": "Water and sewers make cities possible",
+      "l": "A city could get by without street lights or telephones, but not without water and sewers.",
+      "b": "Babbitt ranks the sanitary engineer's work above every other kind of engineering for its direct benefit to people. Growing cities pile up waste, and that waste checks their growth. Sewers came after the germ theory showed why filth matters.",
+      "q": "To exist in a large city without either water or sewerage would be impossible.",
+      "p": "Art. 1"
+     },
+     {
+      "t": "Water carriage beat every other method",
+      "l": "Mixing waste with plenty of water lets it float down pipes like plain water, and this works far better than carting it away.",
+      "b": "Older methods included privy vaults emptied by hand, pail collection and chemical closets. They need constant attention and still serve where there are no sewers. Liernur's pneumatic system sucked waste through airtight pipes, but it could not scale up. Diluted sewage follows the ordinary laws of water flow, so engineers can design pipes for it as they would for water.",
+      "q": "This is the only method of sewage collection in general use in urban communities.",
+      "p": "Art. 3",
+      "e": "Every flush of a toilet adds the water that carries the waste down to the street sewer."
+     },
+     {
+      "t": "Sewage is not the same as sewerage",
+      "l": "Sewage is the used water of a town, and sewerage is the system of pipes that carries it off.",
+      "b": "Sewage is the community's spent water supply plus any ground and surface water that gets in. It comes in three kinds:\n\n- **Sanitary sewage**: from homes, toilets, laundries and kitchens.\n- **Storm sewage**: rain runoff.\n- **Industrial wastes**: liquids from factories.\n\nThe pipes are ranked from house sewer up through lateral, branch, main and outfall sewer, like twigs feeding branches feeding a trunk."
+     },
+     {
+      "t": "Separate or combined is a matter of expediency",
+      "l": "A town can carry sewage and rainwater in separate pipes or in one combined pipe, and local conditions decide which.",
+      "b": "Separate systems suit flat towns, places where the sewage must be pumped or treated at one outlet, rock digging, and tight budgets. Combined systems suit densely built districts where both kinds of drainage are needed soon. A combined sewer must be larger, because it may never overflow, while a storm sewer may flood now and then.",
+      "q": "The use of a combined or a separate system of sewerage is a question of expediency.",
+      "p": "Art. 41"
+     },
+     {
+      "t": "Someone must pay for buried pipes",
+      "l": "Sewers are paid for by city bonds, by charging the property that benefits, by general taxes, or rarely by private companies.",
+      "b": "- **Bonds** are the usual route. Voters must approve them, and state law caps them at roughly 5 to 15 per cent of assessed property value.\n- **Special assessments** charge the lots served by a lateral sewer. A court may throw the project out if the charge exceeds the benefit, or even over a misspelled street name.\n- **General taxes** rarely cover new construction.\n- **Private franchises** are fading, because people dislike paying for a service they cannot see.",
+      "q": "Sewers are buried, unseen, and frequently forgotten, but knowledge of their necessity has spread",
+      "p": "Art. 13"
+     },
+     {
+      "t": "A permanent public service worth planning",
+      "l": "Because a city cannot live without sewers and pays for them with public money, it should plan the whole future system and build pieces as they are needed.",
+      "k": "join",
+      "b": "Each part feeds this. Cities cannot exist without waste removal. Water carriage is the one workable method. Clear terms let engineers talk about what they are building. The choice between separate and combined systems depends on the place. Public financing ties the work to law and to voters.\n\nThe engineer's first job is a preliminary report: compare possible plans and their costs, recommend one, and see that every legal step is followed. Haphazard sewers built only where needed at the moment lead to forgotten duplicate drains and costly enlargements later."
+     }
+    ]
+   },
+   {
+    "t": "Size every pipe for its future flow",
+    "l": "Before drawing a pipe, the engineer must estimate how much sewage and rainwater it will have to carry over its whole working life.",
+    "c": [
+     {
+      "t": "Predict the city decades ahead",
+      "l": "Sewers last for generations, so the engineer forecasts population, usually no more than about 50 years ahead.",
+      "b": "Babbitt's methods include extending a growth curve by eye, assuming a constant rate or a constant amount of growth, and comparing with older cities that were once the same size. That last method is the most rational: it predicted about 25,500 people for Urbana in 1950.\n\nThe design period is a matter of fairness. Plan the full system now, build only what is needed, and pay with bonds that do not outlive the work.",
+      "q": "It is unfair to the present generation to build and pay for an extensive system that will not be utilized for 25 years.",
+      "p": "Art. 19"
+     },
+     {
+      "t": "Sewage flow follows water use",
+      "l": "A town sends roughly as much water into its sewers as it takes from its water supply, plus ground water that leaks in.",
+      "b": "American cities averaged about 100 gallons per person per day. Leaks and lawn watering are roughly balanced by private wells and surface drainage. Water meters cut use about in half.\n\nFlow swings by hour, day and season. The smaller the population, the larger the swings, by the rule M = 500/P^(1/5), where M is the peak as a per cent of the average and P is the population in thousands. Sewers are rarely watertight, so ground water adds 5,000 to 80,000 gallons per mile of pipe each day."
+     },
+     {
+      "t": "Storm runoff depends on rain, surface and time",
+      "l": "The Rational Method estimates storm flow as area times how much of the surface sheds water times rainfall intensity.",
+      "b": "Q = AIR. A is the drained area in acres. I is the imperviousness: roofs and asphalt shed 70 to 95 per cent of the rain, lawns only 5 to 25 per cent. R is the heaviest average rainfall over the time of concentration, which is how long a drop takes to reach the outlet from the farthest point. Short storms are the most intense, so peak runoff comes just when the whole area starts contributing.\n\nEmpirical formulas such as McMath's are also used. Their answers can differ by more than 100 per cent.",
+      "q": "In its application there will usually be as many results (differing widely from each other) as the number of men using it.",
+      "p": "Art. 31"
+     },
+     {
+      "t": "Build for ordinary storms, not the worst",
+      "l": "Pipes big enough for the rarest storm would sit idle and cost too much, so engineers accept occasional flooding.",
+      "b": "Sewers are sized for the heavy storms that come every year or every decade. Kuichling gave formulas for storms expected once in 10 or 15 years. A city may be liable for flood damage from inadequate drains, but not for a storm so extreme that the law counts it an act of God.",
+      "q": "The amount of damage caused by inundations must be balanced against the extra cost of a sewerage system to avoid the damage.",
+      "p": "Art. 33"
+     },
+     {
+      "t": "Peak flows set size, low flows set slope",
+      "l": "A sewer must be big enough for its maximum load and steep enough that the smallest flow still keeps it clean.",
+      "k": "join",
+      "b": "The forecasts combine into one design flow. Population and water use give the average sanitary flow. The peak factor and ground water raise it to a design maximum. Storm calculations add rain where pipes carry it. Choosing a storm frequency caps that number at what the city can afford.\n\nIn practice the engineer works through a table, manhole by manhole, adding the population and ground water of each new drainage area. The resulting maximum flow fixes the pipe diameter. The minimum flow, checked against scouring speed, fixes the slope."
+     }
+    ]
+   },
+   {
+    "t": "Let gravity keep sewage moving",
+    "l": "A good sewer layout uses slope alone to carry everything to the outlet without letting solids settle out on the way.",
+    "c": [
+     {
+      "t": "Flow formulas come from experiment",
+      "l": "Engineers predict flow with formulas fitted to experiments, the most used being Kutter's, and solve them with charts.",
+      "b": "Sewage flows like water, so water formulas apply. Friction loss rises roughly with the square of velocity and depends on pipe roughness and the hydraulic radius, which is the flow area divided by the wetted perimeter.\n\nKutter's formula uses a roughness number n: about 0.013 for good concrete and 0.015 for vitrified clay pipe. Because it is so cumbersome, engineers read answers off nomographs, charts where a straightedge laid across scales gives the result. Partly full pipes and odd shapes are converted to an equivalent full circle."
+     },
+     {
+      "t": "Fast enough to scour, slow enough to spare",
+      "l": "Sewage must move at least about 2 feet per second in a full pipe so solids don't settle, but not much over 10 so the pipe doesn't wear away.",
+      "b": "About 1 foot per second keeps sludge and light grit moving. Sewers rarely run full, so designers ask for 2 feet per second when full. Above about 10 feet per second the bottom of the pipe, called the invert, erodes.\n\nSmall flows in a round pipe move slowly. Egg-shaped sections and cunettes (a small channel in the floor) keep low flows deep and fast. Where the ground is too steep, drop manholes or stepped flight sewers break the speed.",
+      "e": "An egg-shaped sewer standing on its narrow end keeps a trickle of dry-weather sewage deep enough to stay moving."
+     },
+     {
+      "t": "Use the smallest pipe that works",
+      "l": "Never lay a pipe bigger than the flow needs, because a small pipe on a flat grade keeps the sewage deeper and faster.",
+      "b": "Pipes smaller than 8 inches give trouble, so 8 inches is the minimum. Commercial sizes are rounded up. Designers are sometimes tempted to use a bigger pipe so they can lay it flatter and dig less, but a thin film of sewage in a big pipe soon drops below scouring speed.",
+      "q": "It is better to use the smaller pipe on the flat grade as the quantity of sewage is insufficient to fill the larger sewer and the minimum permissible velocity is more quickly reached.",
+      "p": "Art. 48"
+     },
+     {
+      "t": "Lay pipes downhill to one outlet",
+      "l": "Sewers follow the natural slope toward the lowest point, with only one pipe leaving each junction and a manhole at every change.",
+      "b": "Work starts from a contour map. Sewers run within 50 feet of every lot and deep enough to drain cellars, so at least about 8 feet to the invert.\n\nManholes go at every change of direction, slope or size, and no more than 300 to 500 feet apart. Drainage areas follow lot lines for sanitary sewers, because people make the sewage, and follow true watersheds for storm sewers, because rain does. Calculations go line by line in a table from the top of each lateral down."
+     },
+     {
+      "t": "Fittings let people reach and steer the flow",
+      "l": "Manholes, inlets, catch-basins, flush-tanks, siphons and regulators make a pipe network workable.",
+      "c": [
+       {
+        "t": "Manholes give a way in",
+        "l": "A manhole is a shaft just wide enough for a worker, used to inspect sewers and clear blockages.",
+        "b": "Openings are at least 20 to 24 inches and widen quickly below, because a man fits through any hole his hips fit through. Brick walls are at least 8 inches thick. Covers weigh up to 600 pounds on busy streets and are roughened so they don't get slippery. Where incoming and outgoing pipes differ in size, their tops are set level so sewage doesn't back up into the smaller one."
+       },
+       {
+        "t": "Catch-basins trap grit at a price",
+        "l": "A catch-basin slows street water so sand and rubbish settle out before they reach the sewer, but it can breed mosquitoes and smells.",
+        "b": "Its only advantage is keeping sewers from clogging. Its drawbacks are mosquitoes, septic odors, dried-out traps that let sewer air escape, and frozen traps. Use them on unpaved or sandy streets and on slow sewers.",
+        "q": "too large a catch-basin is less desirable than one which is too small, as the former stinks and the latter is useless.",
+        "p": "Art. 59"
+       },
+       {
+        "t": "Flush-tanks and siphons handle hard spots",
+        "l": "Flush-tanks dump a rush of water down flat laterals, and inverted siphons carry sewage under obstacles.",
+        "b": "An automatic flush-tank fills slowly from a water main. Air trapped in a bell then triggers a siphon, which empties the tank about once a day. A fast, pipe-filling flush scours well, while a slow trickle does little.\n\nAn inverted siphon dips under an obstacle such as a subway. It uses several pipes of different sizes so that even dry-weather flow moves at 2 feet per second in the smallest pipe."
+       },
+       {
+        "t": "Regulators split storm from sanitary flow",
+        "l": "Weirs and float gates send dry-weather sewage to treatment and let storm overflow escape another way.",
+        "b": "Devices with moving parts, such as float-closed gates, need attention and can clog. Weirs have no moving parts. A leaping weir is a gap in the floor that low flow falls into and storm flow jumps over. An overflow weir is a side opening that spills excess flow. Babbitt's own laboratory tests at Illinois gave formulas for both."
+       },
+       {
+        "t": "Small devices keep the network manageable",
+        "l": "Together these fittings let people get in, keep pipes from clogging, and control where flow goes.",
+        "k": "join",
+        "b": "Manholes give access for inspection and cleaning. Catch-basins and grease traps keep out what would clog the pipes. Flush-tanks and siphons rescue spots where gravity alone falls short. Regulators steer the flow. Without them even a perfectly sloped network would silt up and become impossible to service."
+       }
+      ]
+     },
+     {
+      "t": "Pump only when gravity fails",
+      "l": "Low districts, flat towns, deep basements and treatment plants sometimes need sewage lifted, and the pumps must never fail.",
+      "c": [
+       {
+        "t": "Pumps must keep up with the biggest flow",
+        "l": "A pumping station must handle the largest flow even with its biggest pump broken down.",
+        "b": "If the only outlet is a pump and it falls behind, sewage backs up into streets and basements. So capacity is figured with the largest unit out of service, plus a margin of safety. Small stations use a receiving well that fills and is pumped out in cycles of roughly 15 to 20 minutes. Holding sewage longer turns it septic and corrodes the pumps.",
+        "q": "Such structures tend to remove the popular prejudice from sewerage and to arouse interest in sewerage questions.",
+        "p": "Art. 71"
+       },
+       {
+        "t": "Centrifugal pumps suit sewage best",
+        "l": "Spinning-wheel pumps have wide passages and no valves, so solids in sewage pass through without jamming them.",
+        "b": "A centrifugal pump throws liquid outward with a spinning impeller. Volute types, which have a spiral casing, beat turbine types for gritty, low-lift sewage. Reciprocating piston and plunger pumps clog on unscreened sewage and suit only very large stations.\n\nElectric drive makes float-switched automatic control easy: the pump runs only at full load and uses no power while idle. Capacity rises with speed, pressure with speed squared, and power with speed cubed."
+       },
+       {
+        "t": "Judge machines by lifetime cost",
+        "l": "The cheapest machine to buy is often the most expensive to own once fuel, labor and replacement are counted.",
+        "b": "Babbitt's capitalized cost is S = C + O/r + R. C is first cost, O is yearly operating cost, r is the interest rate, and R is the sum that, invested at compound interest, renews the plant when it wears out. His worked example tests combinations of steam pumps against a year of loads. Two medium units plus one in reserve came out cheapest.",
+        "q": "the machinery with the least first cost is not always the least expensive when all items are considered.",
+        "p": "Art. 88"
+       },
+       {
+        "t": "Reliable lifting at the lowest lifetime cost",
+        "l": "A good pumping station combines spare capacity, sewage-proof machinery and a full accounting of long-run costs.",
+        "k": "join",
+        "b": "The capacity rule protects the city from floods. The choice of pump type protects the machinery from sewage. Lifetime cost accounting picks the cheapest of the safe options. Babbitt also asks for pleasant buildings, because public goodwill is part of the service."
+       }
+      ]
+     },
+     {
+      "t": "A self-cleaning network to the outlet",
+      "l": "Correct formulas, speeds, pipe sizes, layout, fittings and pumps together give a system that carries everything away without deposits.",
+      "k": "join",
+      "b": "Each part covers one way a sewer can fail:\n\n- The formulas predict how fast sewage will move.\n- The speed limits keep solids moving without eroding the pipe.\n- The small-pipe rule keeps low flows lively.\n- The layout makes everything drain one way.\n- The fittings let people reach and control the flow.\n- The pumps take over where slope runs out.\n\nThe outlet itself is placed in swift water, protected from floating debris, and often submerged so sewage mixes well."
+     }
+    ]
+   },
+   {
+    "t": "Build strong pipe at a fair price",
+    "l": "Turning a design into buried pipe means choosing materials, resisting earth loads, writing fair contracts and digging safely.",
+    "c": [
+     {
+      "t": "Pick material by load, speed and sewage",
+      "l": "Vitrified clay and concrete are standard, brick protects fast-flowing bottoms, and iron, steel or wood serve only special cases.",
+      "b": "Clay pipe is fired until glassy and salt-glazed. A good pipe absorbs almost no water and rings clearly when tapped. Concrete is cheaper than brick for large sewers, but septic sewage and acid wastes attack it.\n\nConcrete strength depends on its proportions, and above all on not adding too much water: 40 per cent extra water can halve the strength. Cast iron suits pressure lines and shifting ground. Wood pipe lasts only if it stays wet."
+     },
+     {
+      "t": "Earth loads decide the pipe wall",
+      "l": "A buried pipe carries the weight of the backfill above it, and the trench width largely sets how heavy that load is.",
+      "b": "Marston's experiments gave W = CwB^2. W is the load, w is the weight of the fill, B is the trench width near the top of the pipe, and C depends on the soil and on how deep the trench is compared with its width. Loads from piles of material or passing vehicles are added as extra fill.\n\nIn a ring loaded evenly across its diameter, the bending moment is Wd/16, where d is the diameter. Arches are checked by making sure the line of thrust stays within the middle third of every section."
+     },
+     {
+      "t": "Unit-price contracts share risk fairly",
+      "l": "Paying contractors per foot or per cubic yard suits public sewer work better than a fixed lump sum or cost-plus.",
+      "b": "A lump sum makes bidders pad their price against every possible surprise. Cost-plus removes the incentive to save money and is often illegal for cities. Unit prices pay only for the work actually done.\n\nA contract package runs from the advertisement through the bond. The engineer settles disputes, but as the city's employee he tends to favor the city on close calls, and experienced contractors bid accordingly.",
+      "q": "The situation arises through the character of the contract, and not through a lack of moral integrity on the part of anyone concerned.",
+      "p": "Art. 121"
+     },
+     {
+      "t": "Inspectors guard quality on the job",
+      "l": "Inspectors watch every pipe and joint, reject bad material, and record where each house connection lies.",
+      "b": "A common trick is to set rejected material aside until the inspector steps away. Engineers also keep cost records, progress charts, a diary and photographs, which can defeat lawsuits filed years later. A material count can reveal shortcuts: 15,000 bricks used for ten manholes that each need 2,000.",
+      "q": "In brief he must be friendly without being intimate, independent without being aloof, and firm without being arbitrary.",
+      "p": "Art. 120"
+     },
+     {
+      "t": "Digging is the real work",
+      "l": "Most of the cost and danger of building a sewer lies in excavating, shoring and draining the trench or tunnel.",
+      "c": [
+       {
+        "t": "Machines pay only on big jobs",
+        "l": "A trenching machine beats picks and shovels only when there is enough digging to cover the cost of hauling and setting it up.",
+        "b": "In Babbitt's worked example, machine digging cost 47 cents per cubic yard against 50 cents by hand. That small saving covers the $1,800 cost of moving the machine only past about 60,000 cubic yards. Types include bucket-wheel and chain ditchers, cableway and trestle machines fed by shovelers, steam shovels, and drag lines. Hand crews work best when each man gets a marked stretch, so the hard workers set the pace."
+       },
+       {
+        "t": "Bracing holds back the trench walls",
+        "l": "Planks, horizontal rangers and cross braces keep trench walls from caving in on workers.",
+        "b": "Options range from light stay bracing in stiff clay to solid driven vertical sheeting in loose or wet ground, with steel sheet piling for repeated use. Babbitt sizes members with Rankine's earth-pressure theory, halving the pressure for freshly cut sand, but he trusts experience more than theory.",
+        "q": "practical experience together with the use of generous sizes and close spacing are the best guides for bracing trenches and coffer dams.",
+        "p": "Art. 156"
+       },
+       {
+        "t": "Water and quicksand must be beaten",
+        "l": "Wet trenches are pumped dry, and quicksand is held with tight sheeting and well points so it can be dug like dry sand.",
+        "b": "Trench pumps must pass sand and mud, so diaphragm, jet and steam vacuum pumps are common. For quicksand, watertight sheeting is driven below grade and a row of well points (small pipes jetted into the sand and joined to one pump) draws the water out. Careless work can undermine nearby buildings, so sheeting is often left in place.",
+        "q": "Its most important property, from the viewpoint of sewer construction, is its inability to support any weight unless the sand is so confined as to prevent flowing of the sand…",
+        "p": "Art. 135"
+       },
+       {
+        "t": "Tunnel when the surface is crowded",
+        "l": "Deep or busy routes are built underground from shafts, using timber frames, shields and sometimes compressed air.",
+        "b": "Tunneling pays in very wet sand, in rock, or under costly pavement and crowded streets. Shafts are sheeted and framed. Soft ground needs breast boards or a steel shield pushed forward by jacks. Rock is blasted in stages. Compressed air keeps water out but makes the work hard, and men cannot work long above about 43 pounds per square inch. Every tunnel over 50 feet long needs forced ventilation."
+       },
+       {
+        "t": "Excavation chosen to fit the ground",
+        "l": "The right digging method depends on the size of the job, the soil, the water and what lies above.",
+        "k": "join",
+        "b": "Machines cut cost on long jobs. Bracing makes deep cuts safe. Pumping and well points make wet ground workable. Tunnels avoid wrecking crowded streets. Backfill then has to be tamped in layers, or the street above settles into an uneven scar."
+       }
+      ]
+     },
+     {
+      "t": "Sound pipe at a defensible price",
+      "l": "Good materials, honest structural design, fair contracts, vigilant inspection and well-chosen digging methods together put lasting sewers in the ground at a price the city can defend.",
+      "k": "join",
+      "b": "Materials and structural design make sure the pipe can bear its load and resist the sewage. Unit-price contracts and inspection make sure the city pays for what it gets and gets what it pays for. Excavation methods control the largest and riskiest part of the cost. Weakness in any one of these shows up years later as a collapsed or leaking sewer."
+     }
+    ]
+   },
+   {
+    "t": "Buried sewers still need care",
+    "l": "Sewers clog, crack and can even explode, so a city needs a department to inspect, clean and protect them.",
+    "c": [
+     {
+      "t": "Grit, grease and roots choke sewers",
+      "l": "Most sewer trouble comes from settled sand, hardened grease and tree roots creeping through joints.",
+      "b": "Sand settles out and forms pools where organic matter collects and smells. Grease from hot wastes cools into thick crusts, which is why grease traps matter. Roots of poplars, willows and elms enter through tiny gaps and can fill a pipe. Breaks come from heavier traffic, settling ground and corrosive wastes."
+     },
+     {
+      "t": "Look in from the manhole first",
+      "l": "Inspectors judge a sewer by how sewage moves at each manhole, and go inside only when signs point to trouble.",
+      "b": "If sewage is backed up, the pipe below is blocked. Sluggish flow covered with scum means septic slow spots. Mirrors or a periscope with a lamp show the inside of small pipes. Before anyone enters, a lantern lowered into the manhole tests for oxygen, a man at the surface tends a life-line, and nobody goes in alone.",
+      "q": "It must not be felt that entering sewers is fraught with great danger, as it is perfectly safe to enter the average sewer.",
+      "p": "Art. 200"
+     },
+     {
+      "t": "Gasoline vapor makes sewers explode",
+      "l": "Gasoline, illuminating gas or carbide gas leaking into sewers can mix with air and blow up whole streets.",
+      "b": "As little as 1.5 per cent gasoline vapor in air can explode. A barrel of gasoline could in theory make 1,900 feet of a 9-foot sewer explosive. A slow trickle of gasoline is more dangerous than one big dump. Pittsburgh's explosions of 1913 and 1916 each did $300,000 to $500,000 of damage. The defenses are traps at garages and cleaners, ventilation, and city ordinances."
+     },
+     {
+      "t": "Rods, balls and flushes clear pipes",
+      "l": "Blockages are pushed, scraped, cut or washed out with rods, floating balls, scoops, turbine cutters and surges of water.",
+      "b": "Sewer rods push through blockages. Floating balls jam against a deposit and force sewage to scour around it. Scoops and spring cutters dragged by winch remove sludge and roots. A water-driven turbine cutter cleaned 7,801 feet in 14 days at Kansas City. Flushing can use a fire hose, a temporary dam pulled suddenly, or tide gates. Catch-basins need emptying after storms.",
+      "q": "Catch-basins have no reason for existence if they are not kept clean.",
+      "p": "Art. 204"
+     },
+     {
+      "t": "Sewers wear out and must be valued",
+      "l": "Engineers estimate how fast sewers decay so cities can plan renewal and count them as property.",
+      "b": "New York engineers scored brick sewers on defects such as missing mortar, loose bricks and broken bond. They concluded a brick sewer lasts about 64 years, losing about 2.2 per cent of its value a year. Clay pipe sewers did not wear but cracked where poorly bedded. Valuation was based on original cost, leaving out expensive paving."
+     },
+     {
+      "t": "Maintenance as steady vigilance",
+      "l": "A sewer system only works if someone keeps watching it, because neglect always ends up in the streets.",
+      "k": "join",
+      "b": "Knowing the causes of trouble tells inspectors what to look for. Inspection finds the trouble early. Explosion control protects lives. Cleaning tools fix what inspection finds. Valuation tells the city when repair stops being worth it. Ordinances against dumping offal, hot steam or gasoline protect the system at its source.",
+      "q": "A sewerage system, although buried, cannot be forgotten as it will not care for itself, but becoming clogged will force itself on the attention of the community.",
+      "p": "Art. 198"
+     }
+    ]
+   },
+   {
+    "t": "Sewage is water carrying decaying matter",
+    "l": "Sewage is almost all water, but the small amount of organic matter in it feeds bacteria that make it rot.",
+    "c": [
+     {
+      "t": "Mostly water, a little dirt",
+      "l": "Even strong sewage carries only about 500 parts per million of suspended solids, yet fresh and stale sewage look and smell completely different.",
+      "b": "Fresh sewage is gray, like soapy dishwater, with a faint musty smell. Stale sewage turns black and gives off hydrogen sulphide, the rotten-egg gas. Septic sewage bubbles with gas and grows scum. On Chicago's Bubbly Creek the scum was said to carry weeds and chickens.",
+      "q": "Sewage is a liability to the community producing it.",
+      "p": "Art. 208"
+     },
+     {
+      "t": "Tests measure strength and freshness",
+      "l": "Chemists judge sewage by the forms its nitrogen takes, the oxygen it uses up, its solids and its chlorine.",
+      "b": "- Organic nitrogen plus free ammonia measures the organic load. A high share of ammonia means the sewage is stale.\n- Nitrites and nitrates mean oxidation is under way.\n- Oxygen consumed tracks carbon-based matter.\n- Chlorine from urine is untouched by biology, so a falling chlorine level shows only dilution.\n- Relative stability and biochemical oxygen demand show how much oxygen the sewage will use up as it decays."
+     },
+     {
+      "t": "Bacteria do the work",
+      "l": "Treatment relies on bacteria, tiny one-celled organisms that digest sewage, some needing oxygen and some unable to live with it.",
+      "b": "Bacteria split in two as often as every half hour. Aerobes need oxygen, anaerobes cannot live with it, and facultative types do either. They feed by releasing enzymes that dissolve solids outside the cell. A normal sewage holds 2 to 20 million bacteria per cubic centimeter, so total counts mean little. Disease germs such as typhoid, dysentery and cholera spread only by mouth, so working near sewage is safe if it stays out of the mouth."
+     },
+     {
+      "t": "Decay runs in stages",
+      "l": "Rotting sewage first uses up its oxygen, then putrefies without air, and finally is oxidized into stable compounds.",
+      "b": "First the dissolved oxygen is consumed. Then anaerobic putrefaction breaks proteins into ammonia, foul-smelling compounds and hydrogen sulphide, and breaks carbohydrates and fats into acids, carbon dioxide and methane. Last, nitrification turns ammonia into nitrites and nitrates that plants can use. This is part of the nitrogen cycle, the loop by which nitrogen passes from living things to death and back into life.",
+      "q": "In the biolysis of sewage there is no destruction of matter.",
+      "p": "Art. 213"
+     },
+     {
+      "t": "Oxygen is the deciding test",
+      "l": "As long as water still holds dissolved oxygen, sewage in it cannot putrefy and stink.",
+      "b": "Clean surface water is saturated with oxygen: about 9 parts per million at 20 degrees C, and more in cold water. A shortfall means organic matter is using the oxygen up. Lower layers of a lake or river can start rotting while the top still has oxygen.",
+      "q": "If dissolved oxygen is found in a polluted water it means that putrefactive odors will not occur, since putrefaction cannot begin in the presence of oxygen.",
+      "p": "Art. 210"
+     },
+     {
+      "t": "Treatment rearranges matter, never destroys it",
+      "l": "Every method can only settle, strain, gasify or chemically change what is in sewage, so the best treatment follows nature's own order of decay.",
+      "k": "join",
+      "b": "Sewage is mostly water, so treatment is a matter of handling a small amount of solids. The tests show where in the decay process a sample stands. Bacteria are the agents of change. The stages of decay give the order of events, and oxygen decides whether a stage stinks.\n\nSince nothing can be destroyed, treatment means moving sewage along the decay cycle under control, ending as stable nitrates and harmless solids.",
+      "q": "it is impossible to destroy any of the elements present.",
+      "p": "Art. 218"
+     }
+    ]
+   },
+   {
+    "t": "Treatment speeds up nature's own cleanup",
+    "l": "Each treatment method does one step of natural decay faster and in a smaller space: settling, digesting, oxidizing or killing germs.",
+    "c": [
+     {
+      "t": "Dilution works while oxygen lasts",
+      "l": "Pouring sewage into a large body of water is the simplest disposal, and it works as long as the water has enough oxygen to keep the sewage from rotting.",
+      "c": [
+       {
+        "t": "Streams clean themselves",
+        "l": "A river purifies sewage through dilution, settling, and oxidation by microbes, gaining fresh oxygen over dams, from tributaries and from the air.",
+        "b": "Chicago sent the sewage of about 3,000,000 people down its Drainage Canal to the Illinois River. Chlorine fell from 124 to about 10 parts per million downstream through dilution. Dissolved oxygen recovered below the dams and at the quiet Peoria Lakes. Sluggish streams clean up over a shorter distance, fast ones in a shorter time. Salt water absorbs oxygen and dissolves sewage solids less well than fresh water."
+       },
+       {
+        "t": "Enough water is hard to compute",
+        "l": "Formulas estimate how much river water a city's sewage needs, but none has been proven, so tests decide.",
+        "b": "Black and Phelps, Rideal and Hazen each offered formulas linking the oxygen in the river to the oxygen demand of the sewage. A rule of thumb based on population: below about 2 cubic feet per second of river flow per thousand people, dilution fails; above about 8, it succeeds. Experts disagreed on the safe minimum oxygen, from 30 to 70 per cent of saturation. Summer is the hard season, because warmth speeds decay.",
+        "q": "The accuracy of none of these formulas has been proven",
+        "p": "Art. 224"
+       },
+       {
+        "t": "Downstream owners have the law",
+        "l": "State laws and boards of health limit dumping sewage, and courts often side with the people living downstream.",
+        "b": "Before relying on dilution, engineers study river flows, currents and oxygen, and the effects on water supplies, beaches and fish. If sewage carries floating solids, oil or grease, it must first be screened or settled, however much oxygen the river has. No public water supply should be drawn from a stream below an outfall without its own purification.",
+        "q": "The opinion of the riparian owner 5 miles down stream may differ materially from the popular will of the voters of a city",
+        "p": "Art. 225"
+       },
+       {
+        "t": "Dilution is every system's last step",
+        "l": "Nearly all sewage, treated or not, ends in some body of water, so treatment exists to make dilution safe.",
+        "k": "join",
+        "b": "Self-purification gives the mechanism. The dilution formulas estimate the load a body of water can take. The law sets the limits. Together they decide how much treatment must happen before the outfall. Treatment never replaces the need to purify drinking water downstream.",
+        "q": "under no considerations can it be depended upon to protect the community consuming the diluted effluent.",
+        "p": "Art. 220"
+       }
+      ]
+     },
+     {
+      "t": "Screens and tanks pull out solids",
+      "l": "Screening and settling physically remove floating and heavy matter before anything else happens.",
+      "c": [
+       {
+        "t": "Screens catch floating debris",
+        "l": "Bars or mesh in the flow strain out rags, sticks and lumps, from coarse screens that protect pumps to fine ones that catch smaller bits.",
+        "b": "Coarse screens, with openings of 1.5 to 6 inches, guard pumps and pipes. Medium screens catch 0.5 to 10 cubic feet of screenings per million gallons. Fine screens remove perhaps 30 per cent of suspended solids. Fixed screens are set at 30 to 60 degrees so they are easy to rake. Screenings are very putrescible, so they must be removed promptly.",
+        "q": "Where a high degree of purification is sought, the use of fine screens is of doubtful value.",
+        "p": "Art. 228"
+       },
+       {
+        "t": "Grit chambers drop sand only",
+        "l": "Slowing sewage to about 1 foot per second for under a minute lets sand settle out while lighter organic matter flows on.",
+        "b": "The deposit is clean, inoffensive grit, at 0.1 to 0.5 cubic yards per million gallons, and makes good fill or path material. Several chambers in parallel keep the speed steady as flow varies. Cleveland's outlet weir was shaped to hold the speed at 1 foot per second at any flow. Grit chambers are needed only for combined and storm sewage."
+       },
+       {
+        "t": "Settling basins remove organic solids",
+        "l": "Holding sewage for a few hours at under a foot per minute lets 20 to 60 per cent of the suspended matter sink.",
+        "b": "Small particles sink slower because friction on their surface counts for more relative to their weight. Hazen's analysis links settling to the retention time and the baffling of the tank. Babbitt shows how calculus gives the cheapest tank dimensions. The sludge is about 90 per cent water and highly putrescible, so tanks must be cleaned about weekly in summer before they turn septic."
+       },
+       {
+        "t": "Chemicals speed the settling",
+        "l": "Lime, sometimes with iron sulphate, forms a fluffy precipitate that drags fine matter down faster than plain settling.",
+        "b": "About 15 grains of lime per gallon is typical, and less if iron sulphate is added or iron is already present, as at Worcester, Massachusetts. Hazen found the right lime dose can be found by quick titration, a simple chemical measurement. The costs are a great deal of sludge, chemicals and skilled attendance, so the method suits only special sewages."
+       },
+       {
+        "t": "Clarified liquid plus a pile of sludge",
+        "l": "Mechanical treatment leaves a clearer liquid but creates sludge that still needs disposal.",
+        "k": "join",
+        "b": "Screens remove the coarse floating matter. Grit chambers remove sand. Basins remove settling organic matter. Chemicals push the removal further. None of these changes the dissolved, rotting part of sewage. That is why biological methods follow, and why sludge becomes its own problem."
+       }
+      ]
+     },
+     {
+      "t": "Septic tanks shrink sludge by rotting it",
+      "l": "Holding settled solids without air lets anaerobic bacteria turn much of them into liquid and gas, leaving far less sludge.",
+      "c": [
+       {
+        "t": "The plain septic tank",
+        "l": "A slow-flow tank holds sewage 6 to 24 hours and keeps its sludge for months, cutting sludge volume by 75 to 80 per cent.",
+        "b": "It is cheap and needs little attention, needing cleaning only every 6 to 12 months. But gas boiling up in warm weather can carry sludge into the effluent, the outflow can be staler than the sewage that came in, cold stops the action, and odors can carry far. Badly vented tanks have exploded. Small versions serve farms and schools.",
+        "q": "The disposal of sewage by septic action, when introduced, promised the solution of all problems in sewage treatment.",
+        "p": "Art. 245"
+       },
+       {
+        "t": "The Imhoff tank separates the jobs",
+        "l": "An upper chamber settles sewage for 2 to 3 hours and drops solids through a trapped slot into a lower chamber where they digest for months.",
+        "b": "Karl Imhoff of Germany invented it, and Rudolph Hering brought it to America in 1907. An overlapping lip at the slot stops rising gas from disturbing the settling chamber, so the outflow stays fresh. The digested sludge is about 80 per cent water, spongy and earthy-smelling, and dries easily. Foaming and acidity in the first weeks need watching.",
+        "q": "the Imhoff tank requires experienced attention for its successful operation.",
+        "p": "Art. 252"
+       },
+       {
+        "t": "Digestion that doesn't spoil the effluent",
+        "l": "Tank treatment works best when the rotting sludge is kept apart from the flowing sewage.",
+        "k": "join",
+        "b": "The plain septic tank proved that anaerobic digestion shrinks sludge, but also that it spoils the liquid passing through. The Imhoff tank keeps the benefit and avoids the harm, and later designs such as the Doten and Alvord tanks refine the same separation. The liquid that comes out is fresh enough to go on to the oxygen-using filters."
+       }
+      ]
+     },
+     {
+      "t": "Filters let bacteria breathe",
+      "l": "Filters spread sewage thinly over stone or sand coated with bacteria, which oxidize it into stable nitrates with oxygen from the air.",
+      "c": [
+       {
+        "t": "Contact beds fill, rest and drain",
+        "l": "A watertight bed of broken stone is filled with sewage, left standing, drained, and left empty so air can reach the slime.",
+        "b": "A typical cycle is 1 hour filling, 2 hours full, 1 hour emptying and 4 hours empty, at about 750,000 gallons per acre per day for a 5-foot bed. Beds need weeks to ripen, slowly lose capacity as their spaces clog, and need only 5 to 8 feet of head. Since the sewage is never exposed, they suit built-up areas.",
+        "q": "In a properly constructed and operated filter, all matter which enters in the influent, leaves with the effluent, but in a different molecular form.",
+        "p": "Art. 255"
+       },
+       {
+        "t": "Trickling filters run fast",
+        "l": "Nozzles spray sewage over 6 to 10 feet of coarse stone, treating up to 2 million gallons per acre per day.",
+        "b": "Stone of 1 to 2 inches carries the bacterial film. Dosing tanks with siphons feed the nozzles in cycles of 5 to 15 minutes, varying the pressure so the spray covers the whole bed. The drawbacks are 10 to 15 feet of lost head, flies and summer odors, and spring unloading, when the filter sheds solids that must be settled out afterward. Imhoff effluent makes a good feed."
+       },
+       {
+        "t": "Sand filters give the purest effluent",
+        "l": "Sewage dosed onto deep beds of sand comes out clear, odorless and nearly free of bacteria, but needs a great deal of land.",
+        "b": "The rate is about 100,000 gallons per acre per day, roughly 1,000 people per acre. Sand grains are 0.2 to 0.4 mm across, in beds 30 to 36 inches deep, and 98 to 99 per cent of bacteria are removed. In winter the surface is plowed into ridges so ice roofs over the furrows. A degree of treatment this high is seldom required.",
+        "q": "An effluent from an intermittent sand filter is the most highly purified effluent delivered by any form of sewage treatment.",
+        "p": "Art. 258"
+       },
+       {
+        "t": "Irrigation uses farmland as the filter",
+        "l": "Spreading sewage over porous fields lets the soil treat it and can grow crops, if the farming comes second.",
+        "b": "Berlin's farms spread over about 21,000 acres for 2 million people. Soil takes 4,000 to 30,000 gallons per acre per day. Clay soils and wet seasons defeat it, and Pullman, Illinois, failed on clay. Babbitt allows only crops that never touch the sewage, such as grains, fruit and hay, and no lettuce or strawberries.",
+        "q": "The success of sewage farms is due more to generous irrigation in dry years than to fertilization by sewage.",
+        "p": "Art. 261"
+       },
+       {
+        "t": "Trading land and head for purity",
+        "l": "Faster filters save land but lose more head and give a rougher effluent, while slower ones need more land and purify more.",
+        "k": "join",
+        "b": "The four methods sit along one scale. Contact beds need little head and give a moderate effluent. Trickling filters are fast and cheap per gallon. Sand filters purify the most per acre of effort. Irrigation needs the most land and the most cooperative soil. The engineer picks the point on this scale that the receiving water and the budget require."
+       }
+      ]
+     },
+     {
+      "t": "Activated sludge stirs air into sewage",
+      "l": "Blowing air through sewage mixed with a culture of oxygen-loving sludge purifies it in a few hours on a small site.",
+      "c": [
+       {
+        "t": "Aerate, settle, return the sludge",
+        "l": "Sewage mixed with about a quarter of its volume of activated sludge is aerated for about 4 hours, settled, and part of the sludge goes back to the start.",
+        "b": "Air at about 6 pounds per square inch bubbles up through porous Filtros plates in tanks about 15 feet deep, using 0.5 to 6 cubic feet of air per gallon. Ardern and Lockett of Manchester introduced the process in 1914, and Milwaukee built the first large plant in 1915. Returned sludge is reaerated to restore its activity. The effluent is clear and stable, with about 90 per cent of bacteria removed."
+       },
+       {
+        "t": "The sludge is worth something",
+        "l": "Activated sludge keeps far more nitrogen than other sludges, so dried it can be sold as fertilizer.",
+        "b": "Dried activated sludge held about 4 to 6 per cent nitrogen, against 1 to 3 per cent for other sludges, because little is lost as gas. In Bartow's pot tests, wheat grown with it yielded about 36 bushels per acre, compared with 6 for unfertilized sand. Milwaukee hoped sales would offset its costs."
+       },
+       {
+        "t": "Too much watery sludge",
+        "l": "The process makes five to ten times more sludge than an Imhoff tank, and it is very hard to dry.",
+        "b": "The sludge comes out about 98 per cent water, around 15 cubic yards per million gallons at Milwaukee. It needs settling and decanting, filter presses and heat dryers to reach 10 per cent moisture. Operation also demands constant skilled attention, and in 1922 the long-term results were still uncertain.",
+        "q": "The dewatering of activated sludge is a problem which offers serious obstacles to the successful operation of the process.",
+        "p": "Art. 266"
+       },
+       {
+        "t": "A fast plant with a sludge bill",
+        "l": "Activated sludge gives an excellent effluent on little land, at the price of power, skill and sludge handling.",
+        "k": "join",
+        "b": "The aeration cycle does the purifying. The valuable sludge offers a way to pay for it. The dewatering problem is what eats that payment. Babbitt's figures put its total cost at about $15 per million gallons, against $6 for trickling filters, so it wins only where land is scarce or the sludge sells."
+       }
+      ]
+     },
+     {
+      "t": "Chemicals kill germs or recover grease",
+      "l": "Chlorine disinfects sewage, acid treatment recovers grease, and electrolysis promised much and delivered little.",
+      "b": "- **Chlorine**, from bleach or liquid chlorine, at 15 to 20 parts per million for 30 minutes, apparently kills 99 per cent of bacteria. It protects shellfish and beaches, and it kills disease germs first. One part per million takes about 25 pounds of bleach per million gallons.\n- **The Miles Acid Process** precipitates solids and grease with sulphur dioxide. At New Haven it paid for itself only on greasy sewage.\n- **Electrolytic treatment** did no better than lime alone.",
+      "q": "Thirty years of experiments and demonstrations with only a few small working plants built and most of them abandoned",
+      "p": "Art. 276"
+     },
+     {
+      "t": "Sludge is the leftover problem",
+      "l": "Every settling method makes sludge, which must be lagooned, diluted, buried or dried before it can be used or thrown away.",
+      "b": "- **Lagoons** stink for 3 to 6 months and ruin the land.\n- **Dilution** needs about 1,500 to 2,000 volumes of water, or dumping at sea.\n- **Burial** in shallow trenches eats land.\n- **Drying beds** of sand suit Imhoff sludge, at about 350 square feet per 1,000 people.\n- **Presses, centrifuges and heat dryers** handle wetter sludges, and heat drying takes about 1 pound of fuel per 10 pounds of water.\n\nDropping water content from 95 to 90 per cent halves the volume."
+     },
+     {
+      "t": "Treat in the order nature does",
+      "l": "A full treatment plant strings methods together in the order sewage naturally decays: remove grit, screen, settle, digest, aerate, filter, then dilute.",
+      "k": "join",
+      "b": "Each method takes one step:\n\n- Dilution is the final destination.\n- Screens and tanks remove solids.\n- Septic and Imhoff tanks do the anaerobic stage.\n- Filters and activated sludge do the oxygen-using stage.\n- Chemicals handle germs and special wastes.\n- Sludge disposal handles what the other steps pull out.\n\nBabbitt's model plant follows exactly that sequence, and an engineer uses only as many steps as the receiving water needs."
+     }
+    ]
+   },
+   {
+    "t": "Choose the simplest plan that ends the nuisance",
+    "l": "The right sewerage and treatment scheme is the cheapest one, counted over its whole life, that prevents offense and danger in that particular place.",
+    "k": "join",
+    "b": "Every earlier part feeds this choice. Sewers are a lifeline the city must have. Flow forecasts and hydraulics fix the pipes. Construction and maintenance fix what the pipes really cost. Sewage biology says what treatment can do, and the menu of methods says how. What is left is judgment: matching all of that to local sewage, local water and local money.",
+    "c": [
+     {
+      "t": "The problem starts where the drain ends",
+      "l": "Flushing a toilet does not solve anything, because the real work of disposal begins once the sewage leaves the house.",
+      "b": "Concentrating a town's waste in water creates the disposal problem in the first place. The aims of treatment are many: avoid smells and sights, keep channels open, protect water supplies, fish and shellfish, safeguard bathing, sometimes recover something of value, and obey the law.",
+      "q": "The unthinking citizen believes the problem of sewage disposal is solved when the toilet is flushed or the bath tub is drained. The problem may more truly be said to commence at this point.",
+      "p": "Art. 217"
+     },
+     {
+      "t": "The aim is no nuisance, not purity",
+      "l": "Treatment only has to make sewage safe and inoffensive to release, not clean enough to drink.",
+      "b": "Some sewage farms aimed at profit, but almost everywhere financial return comes second. Methods are judged by whether the final effluent and sludge can be let go without offense. Where dilution alone does that, nothing more is needed. Where it does not, add steps until it does.",
+      "q": "no amount of oxygen in the diluting water will prevent a nuisance to sight",
+      "p": "Art. 226"
+     },
+     {
+      "t": "Compare costs over the whole life",
+      "l": "Methods and machines should be ranked by first cost, operation and renewal together, not by price tag alone.",
+      "b": "Babbitt's 1922 comparison of total cost per million gallons treated:\n\n- coarse screens $0.20, fine screens $3\n- trickling filter $6\n- septic tank $8\n- plain sedimentation or contact bed $10\n- Imhoff tank $11\n- activated sludge $15, which might show a profit from its sludge\n- chemical precipitation $22\n- sand filter $25\n\nThe same capitalized-cost reasoning used for pumps applies to whole plants."
+     },
+     {
+      "t": "Test local sewage before trusting formulas",
+      "l": "Every sewage differs, so dosages, tank sizes and filter rates should come from tests on the actual sewage.",
+      "b": "Babbitt repeats this throughout the book. The chlorine needed for the same kill ranged from about 6 to thousands of parts per million at different plants. Imhoff sludge-storage formulas are only guides. Settling-tank design should copy tank shapes that worked in tests on the same sewage. Hazen's theory and published averages are checks, not substitutes."
+     },
+     {
+      "t": "No device runs itself",
+      "l": "Every treatment plant, however clever, fails without regular, skilled attention.",
+      "b": "Imhoff tanks foam unless watched. Activated sludge needs constant control. Catch-basins become nuisances unless emptied. Flush-tanks start dribbling continuously. Babbitt favors simple, foolproof equipment such as air-locked siphons with no moving parts, because the cheapest care is the care that cannot be forgotten."
+     },
+     {
+      "t": "Judgment fitted to the place",
+      "l": "In the end, good sanitary engineering is judgment applied to local facts: the smallest, sturdiest system that does the job there.",
+      "k": "join",
+      "b": "Knowing that the problem starts at the drain sets the goal. Aiming at no nuisance rather than purity keeps the goal modest. Lifetime costing ranks the options. Local tests make the numbers real. Honest planning for operation keeps the chosen plant working.\n\nThis is the deepest line of the book: from Roman street drains to activated sludge, each method earns its place only where it is the simplest way to stop sewage from harming the people around it."
+     }
+    ]
+   }
+  ]
+ }
+}

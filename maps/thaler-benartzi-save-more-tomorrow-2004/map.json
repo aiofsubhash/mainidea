@@ -1,0 +1,306 @@
+{
+ "slug": "thaler-benartzi-save-more-tomorrow-2004",
+ "title": "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving",
+ "author": "Richard H. Thaler and Shlomo Benartzi",
+ "year": "2004",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Design and products"
+ ],
+ "source": {
+  "label": "Journal of Political Economy 112(1), part 2, 2004; page numbers are the printed journal pages (S164 to S186)"
+ },
+ "tree": {
+  "t": "Commit now to save more from future raises",
+  "l": "A savings plan built around how people really behave, where workers agree today to save part of each future raise, can more than triple what they put away for retirement.",
+  "b": "Many workers save too little for retirement, and they know it. Thaler and Benartzi argue this is a predictable mistake caused by known quirks of human psychology, not a free choice made by perfectly rational savers.\n\nSo instead of lecturing people, they designed a program called **Save More Tomorrow** (SMarT) that works *with* those quirks. Workers sign up now, but the extra saving only starts with their next raise and keeps climbing with each raise after that. They then tested it at real companies, and saving rates rose dramatically.",
+  "q": "the basic idea is to give workers the option of committing themselves now to increasing their savings rate later, each time they get a raise.",
+  "p": "S166",
+  "c": [
+   {
+    "t": "Pensions shifted the saving burden to workers",
+    "l": "The paper was written as American firms swapped automatic pensions for plans where each worker must choose to join and pick how much to save.",
+    "k": "context",
+    "b": "Older **defined-benefit** pensions paid a set amount at retirement without the worker doing anything. Newer **defined-contribution** plans, like the 401(k), only grow if the employee signs up and chooses a contribution rate.\n\nThaler, a founder of behavioral economics, and Benartzi saw this shift as a test of whether ordinary people can do what economic theory assumes they do. They trademarked Save More Tomorrow but offered it free to any company willing to share its results."
+   },
+   {
+    "t": "Low saving is a mistake people admit",
+    "l": "Many workers save less than they should, and they themselves say so, which means the problem is not just a matter of taste.",
+    "c": [
+     {
+      "t": "Theory assumes everyone saves like an economist",
+      "l": "Standard economics assumes households work out the ideal lifetime saving rate and follow it, so a plan to change their saving should hold no appeal.",
+      "b": "The **life cycle theory** says people spread their spending evenly over their lives, saving while working so they can keep living the same way in retirement. If people already did this perfectly, they would have no reason to sign up for a program that pushes their saving up automatically.\n\nThat gives a clear test: if many workers eagerly join SMarT, the standard picture is missing something.",
+      "q": "the null hypothesis predicted by the standard economic approach is that workers will have no interest in joining the SMarT plan.",
+      "p": "S166"
+     },
+     {
+      "t": "Old saving methods needed no willpower",
+      "l": "Middle-class Americans built retirement wealth mostly through Social Security, pensions and home equity, none of which ask for daily self-discipline.",
+      "b": "Social Security is taken from your paycheck automatically. A traditional pension builds without any decision. A mortgage forces you to build home equity every month because the bill arrives whether you feel like paying or not.\n\nPeople who had all three seemed to be saving adequately. The point is that their success came from the *structure*, not from their self-control.",
+      "q": "Neither social security nor defined-benefit pension plans require willpower on the part of participants",
+      "p": "S165"
+     },
+     {
+      "t": "Choice-based plans leave many saving little",
+      "l": "When workers must actively join and pick a rate, many contribute nothing or a token amount, and those without pensions end up with much less wealth.",
+      "b": "Studies of older households found that workers with pensions were wealthier by roughly the value of the pension. That suggests the pension was not replacing saving they would have done anyway; it *was* their saving.\n\nThe authors brush aside the idea that natural savers simply pick jobs with good pensions. People choose jobs for many reasons, so pension generosity is unlikely to sort workers that neatly.",
+      "e": "A worker offered a 401(k) who never gets around to filling in the form saves nothing, even though the employer would have added money too."
+     },
+     {
+      "t": "People want to save more but don't act",
+      "l": "Surveys show most workers think they save too little, and even those who plan to fix it almost never do.",
+      "b": "In one study, two-thirds of 401(k) members said their saving rate was too low. Of the self-described undersavers, 35 percent said they meant to raise their rate in the next few months. Four months later, 86 percent of those well-intended savers had changed nothing.\n\nThis gap between intention and action is the core symptom the program is built to treat."
+     },
+     {
+      "t": "A mistake by the saver's own lights",
+      "l": "Calling low saving a mistake means the savers themselves would agree, the way an overweight person agrees they weigh too much.",
+      "k": "join",
+      "b": "The parts add up to a careful claim. Theory says people save optimally; the old system worked because it needed no willpower; the new system relies on willpower and many fall short; and those who fall short admit it.\n\nSo helping them is not imposing outside values. It is helping people do what they already say they want.",
+      "q": "By calling their low-saving behavior a mistake, we mean that they might characterize the action the same way, just as someone who is 100 pounds overweight might agree that he or she weighs too much.",
+      "p": "S166"
+     }
+    ]
+   },
+   {
+    "t": "Four quirks of mind cause undersaving",
+    "l": "Saving too little comes from four predictable traits: the problem is hard, willpower is weak, people put things off, and they hate seeing their pay go down.",
+    "c": [
+     {
+      "t": "The right saving rate is hard to compute",
+      "l": "Working out how much to save is difficult even for trained economists, and there are no good rules of thumb yet.",
+      "b": "Economists call this **bounded rationality**: real people have limited time, knowledge and brainpower for complex problems.\n\nThe common shortcuts are to save the legal maximum or just enough to get the employer's full matching money. Neither number was ever calculated as the right answer for a person's life."
+     },
+     {
+      "t": "Present pleasures loom too large",
+      "l": "People weigh what they get right now far more heavily than what they get later, so their plans flip as the moment approaches.",
+      "b": "Economists call this **hyperbolic discounting**. Offered a small reward on some day or a bigger one the day after, people choose the bigger one if both are far away. But when the small reward is available *today*, many switch and grab it. Their preferences are **time inconsistent**.\n\nSome people know they have this problem and guard against it (\"sophisticated\"); others underestimate it (\"naive\"). Most real people fall somewhere between.",
+      "q": "Hyperbolic agents procrastinate because they (wrongly) think that whatever they will be doing later will not be as important as what they are doing now.",
+      "p": "S168",
+      "e": "You plan to start a diet next Monday, but when Monday comes, this week's cake still wins."
+     },
+     {
+      "t": "Putting things off freezes people in place",
+      "l": "Procrastination turns into inertia: people stick with whatever they set up first, often for decades.",
+      "b": "This stickiness is called **status quo bias**. Among members of the TIAA-CREF retirement plan for university staff, more than half retired with the same investment split they chose on day one. Because stocks grew faster than bonds, people who never rebalanced drifted into holding far more stock than they had picked.\n\nA later 10-year study found nearly half of members made no change at all.",
+      "q": "the median number of changes in the asset allocation over the lifetime was zero!",
+      "p": "S168"
+     },
+     {
+      "t": "A smaller paycheck feels like a loss",
+      "l": "Losses hurt about twice as much as equal gains feel good, and people judge losses in plain dollars, ignoring inflation.",
+      "b": "**Loss aversion** means once people get used to a certain take-home pay, any cut feels like losing something, so raising savings contributions feels painful.\n\n**Money illusion** means people think in face-value dollars. In one study, 62 percent called a 7 percent pay cut with no inflation unfair, but only 22 percent called a 5 percent raise with 12 percent inflation unfair, even though both shrink real pay by about the same amount.\n\nTogether these suggest a pay raise is the moment when saving more will not feel like a loss.",
+      "q": "losses hurt roughly twice as much as gains yield pleasure.",
+      "p": "S169"
+     },
+     {
+      "t": "They know they should, but not today",
+      "l": "The target households are unsure how much to save, sure it is more than now, and keep promising themselves they will start later.",
+      "k": "join",
+      "b": "Each quirk feeds the same picture. Bounded rationality leaves people unsure of the target. Present bias makes starting now feel too costly. Procrastination and inertia keep the low rate locked in. Loss aversion makes any cut in take-home pay feel like a loss.\n\nThe result is a group of people who sincerely want to save more and never do. That is exactly who SMarT is aimed at.",
+      "q": "they procrastinate about saving more now, thinking that they will get to it later.",
+      "p": "S170"
+     }
+    ]
+   },
+   {
+    "t": "A plan built from the diagnosis",
+    "l": "Each feature of Save More Tomorrow answers one of the four quirks, turning advice about how people should behave into a design that fits how they do behave.",
+    "c": [
+     {
+      "t": "Prescriptive advice meets people where they are",
+      "l": "Between theory of ideal choice and descriptions of real choice lies a third task: practical advice that moves real people closer to the ideal.",
+      "b": "Following Howard Raiffa, the authors separate three kinds of theory:\n- **Normative**: what a perfectly rational person would do.\n- **Descriptive**: what people actually do.\n- **Prescriptive**: how to help real people get closer to the normative ideal.\n\nPrescriptions are often second-best fixes that accept human flaws rather than wish them away.",
+      "q": "simple prescriptive advice might be to aim to the left. Better prescriptive advice would help the golfer hit the ball straight.",
+      "p": "S167"
+     },
+     {
+      "t": "Automatic enrollment works but traps people low",
+      "l": "Signing workers up unless they opt out sharply raises participation, but most then stay stuck at the low default saving rate.",
+      "b": "In one firm, making joining the default raised participation of new workers from 49 to 86 percent. Standard theory predicted no effect, since filling in a short form costs almost nothing.\n\nBut the same inertia had a downside: most new members kept the 3 percent default, and many would have chosen more if left to decide themselves. SMarT aims to keep the upside of inertia while escaping this trap."
+     },
+     {
+      "t": "Ask well before the money changes",
+      "l": "Workers are invited to sign up long before the increase begins, because saving more in the future feels easy compared with saving more now.",
+      "b": "This feature uses present bias in reverse. A sacrifice that is months away barely registers, so people commit to it readily. The authors say the gap between sign-up and start should be as long as practical.",
+      "q": "requests to give a talk or write a chapter meet with more success when they are received many months ahead of time.",
+      "p": "S170"
+     },
+     {
+      "t": "Saving rises only when pay rises",
+      "l": "The higher contribution starts with the first paycheck after a raise, so take-home pay never drops and no loss is felt.",
+      "b": "Because people judge losses in face-value dollars, taking part of a raise feels very different from taking money out of an existing paycheck. The worker still sees a bigger check, just not as big as it could have been.",
+      "e": "A worker earning $1,000 a week gets a $30 raise; the plan saves $20 of it, and their check still goes up by $10."
+     },
+     {
+      "t": "Increases repeat until a cap",
+      "l": "The contribution keeps stepping up at every scheduled raise until it hits a preset maximum, with no further decisions needed.",
+      "b": "Here inertia, the force that usually keeps saving low, now keeps people in the plan and their saving rising. Doing nothing means continuing to save more."
+     },
+     {
+      "t": "Leaving is always allowed",
+      "l": "Workers can quit the plan at any time, which also makes them more willing to join in the first place.",
+      "b": "The authors expected few people to leave, but the exit door matters for two reasons: it respects freedom, and it lowers the fear of signing up for something you cannot undo.",
+      "q": "Knowledge of this feature will also make employees more comfortable about joining.",
+      "p": "S171"
+     },
+     {
+      "t": "Each bias gets its matching fix",
+      "l": "Together the features fit the diagnosis: early sign-up beats present bias, raise-timing beats loss aversion, automatic steps harness inertia, and the exit keeps it voluntary.",
+      "k": "join",
+      "b": "The prescriptive approach supplies the goal, automatic enrollment shows inertia's power and its trap, and the four features answer the four quirks one by one. A simple structure also handles bounded rationality, since workers need not compute the perfect rate themselves.\n\nThe authors admit theory cannot say which features matter most or what the exact settings should be. Only real-world trials can tell."
+     }
+    ]
+   },
+   {
+    "t": "Three companies put the plan to work",
+    "l": "Field trials at a manufacturer, a steel company and an electronics firm showed people join, stay, and save much more.",
+    "c": [
+     {
+      "t": "Manufacturer: savings quadrupled in four raises",
+      "l": "At the first firm, in 1998, joiners went from saving 3.5 percent of pay to 13.6 percent after four raises.",
+      "c": [
+       {
+        "t": "Standard advice made workers freeze",
+        "l": "When a consultant recommended big immediate increases, most workers living paycheck to paycheck simply refused.",
+        "b": "The company had low participation and low saving, and no traditional pension. It hired a consultant who met almost every employee. Even after he capped his advice at a 5 point increase, only 79 of 286 workers (28 percent) took it.\n\nHe explained that when software told ordinary workers to save the legal maximum, they gave up entirely.",
+        "q": "s/he shuts down and does nothing.",
+        "p": "S172"
+       },
+       {
+        "t": "Most joined, and most stayed",
+        "l": "Of 207 workers who refused the advice, 162 (78 percent) joined SMarT, and 80 percent were still in after four raises.",
+        "b": "The plan was aggressive: 3 points more each year, nearly the whole raise of about 3.25 to 3.5 percent. Yet only 3 dropped out before the second raise.\n\nEven those who left did not go back to their old rate; they only stopped future increases. Many of the dropouts worked under one supervisor who disliked the plan."
+       },
+       {
+        "t": "Joiners overtook those who took the advice",
+        "l": "SMarT members ended at 13.6 percent, well above the 8.8 percent of workers who had accepted the consultant's immediate increase.",
+        "b": "The advice-takers jumped from 4.4 to 9.1 percent at once, then drifted slightly down. SMarT members started lower, at 3.5 percent, but climbed step by step: 6.5, 9.4, 11.6, then 13.6.\n\nThe slow, automatic path beat the big one-time leap."
+       },
+       {
+        "t": "Not explained by taste or information",
+        "l": "The gains cannot be put down to joiners loving saving or learning new facts, because the joiners were the least keen savers and everyone got the same information.",
+        "b": "People chose whether to join, so this was not a randomized experiment. But SMarT members had been saving very little, and the plan was only offered to those who *refused* to raise saving by 5 points. If anyone had a hidden taste for saving, it was the advice-takers.\n\nAnd all workers who met the consultant received the same information, so information alone cannot explain why only SMarT members kept increasing."
+       },
+       {
+        "t": "Slow automatic steps beat one big push",
+        "l": "The first trial shows that small, painless, self-repeating increases carry reluctant savers further than any single bold decision.",
+        "k": "join",
+        "b": "The consultant's demands made workers freeze; SMarT's gentle version got most of them to sign on; inertia kept them in; and the rising steps overtook the advice-takers. The comparison groups rule out easy alternative explanations, so the plan's design itself gets the credit."
+       }
+      ]
+     },
+     {
+      "t": "Steel company: a single letter still worked",
+      "l": "At Ispat Inland, a one-time letter and a few posters got 18 percent of enrolled savers and 8 percent of non-savers to join.",
+      "b": "This 2001 trial used almost no resources: no consultant, no seminars, just one invitation from HR and the union. Saving rose 2 points with each raise, up to 18 percent of pay.\n\nTake-up was lower than with personal meetings, partly because the letter was titled as news about your 401(k) account, which non-members may have ignored. Joiners raised saving by about 2 points at the first raise while others barely changed."
+     },
+     {
+      "t": "Electronics firm: flexible version, extra effects",
+      "l": "At two Philips divisions in 2002, a looser version of SMarT still raised saving clearly compared with 28 other divisions that served as a control.",
+      "c": [
+       {
+        "t": "Increases came on a date, not a raise",
+        "l": "Saving rose every April 1 whether or not pay rose, and workers picked a yearly step of 1, 2 or 3 points.",
+        "b": "Those who picked nothing got 2 points by default. 54 percent picked 1 point, 35 percent took the default, and 11 percent picked 3. Increases stopped at 10 percent of pay.\n\nThe authors note that offering a choice has a cost: one more decision can scare off some people, which is why a default was included."
+       },
+       {
+        "t": "Even non-joiners saved more",
+        "l": "In the two divisions offered SMarT, employees who did not join also raised their saving more than workers elsewhere at the company.",
+        "b": "The authors read this as a **peer effect**: seeing colleagues act changes what you do, a pattern found by other researchers too. Dropout before the second raise was low, about 6 percent of those still employed, much like the first trial."
+       },
+       {
+        "t": "Face-to-face meetings drew people in",
+        "l": "81 percent of workers who met a financial planner joined, helping one division reach 38 percent take-up versus 17 percent in the other.",
+        "b": "The caveat is selection: workers who chose to meet a planner may already have wanted to save. So the exact value of the meeting cannot be separated out.\n\nJoiners were more likely to have four to five years at the firm and incomes under $50,000; sex and age made little difference."
+       },
+       {
+        "t": "The core works even without the raise link",
+        "l": "Philips suggests tying increases to raises helps but may not be essential, which matters for firms that cannot line up the two.",
+        "k": "join",
+        "b": "Date-based increases, the spillover to non-joiners and the strong pull of personal meetings all point to the same lesson: the plan's heart is advance commitment plus automatic escalation. The raise link is a useful extra, and personal contact is a powerful but costly recruiting tool.",
+        "q": "the SMarT design feature linking savings increases to pay increases, while desirable, may not be essential.",
+        "p": "S179"
+       }
+      ]
+     },
+     {
+      "t": "It works everywhere; contact sets the scale",
+      "l": "Across three very different firms, people joined and stayed, and how many joined depended on how personally they were approached.",
+      "k": "join",
+      "b": "The manufacturer shows the full effect over four years. The steel company shows even a cheap letter moves people. Philips shows the plan survives design changes and spreads to coworkers. Personal contact boosts uptake most, but the mechanism holds in every version."
+     }
+    ]
+   },
+   {
+    "t": "The gains matter for retirees and the nation",
+    "l": "SMarT lifts workers toward a comfortable retirement without overshooting, and widely adopted it could add billions to national saving.",
+    "c": [
+     {
+      "t": "Retirement income becomes adequate, not excessive",
+      "l": "Projected retirement income rises from about half of working income to much closer to what experts consider enough, especially for those who start young.",
+      "b": "The authors model typical workers with no pension, saving 4 percent before SMarT and 14 percent after. Before SMarT, expected retirement income would replace only 43 to 57 percent of pre-retirement pay. Economists generally call under 70 percent too low and near 100 percent adequate.\n\nAfter SMarT, a 25-year-old earning $25,000 reaches 108 percent, and most cases land between 60 and 100. Starting at 55 helps far less than starting at 25. Only one case tops 100 percent, so the plan does not trick people into saving too much.",
+      "q": "there does not appear to be evidence that we have induced people to save too much.",
+      "p": "S182"
+     },
+     {
+      "t": "Wide adoption could lift national saving",
+      "l": "Each extra point of employee saving across all 401(k) workers would add about $25 billion a year, and most of it would be genuinely new saving.",
+      "b": "Using data on over half a million workers at 15 large firms, the authors project the average saving rate rising from 5 percent:\n- to 9.7 percent in five years with one-on-one advice,\n- to only 6.1 percent with a one-time mailing,\n- to 10.9 percent if workers are automatically enrolled in SMarT.\n\nA 5 point rise would add about $125 billion a year, around 1.5 percent of disposable income, at a time when the US personal saving rate was near zero. Because the gains come mostly from people saving little now, the money is new saving rather than cash shifted from other accounts.",
+      "q": "the increase can be presumed to be virtually all “new” savings",
+      "p": "S185"
+     },
+     {
+      "t": "Small nudges, large stakes",
+      "l": "A cheap design change at work can decide whether millions retire comfortably and can move a whole economy's saving rate.",
+      "k": "join",
+      "b": "The adequacy figures show the gains are big enough for individual lives without overshooting, and the national projections show they add up across workers. Pairing SMarT with automatic enrollment gives the largest effect of all."
+     }
+    ]
+   },
+   {
+    "t": "Turn the flaw into the engine, keep the choice",
+    "l": "The same inertia that keeps people from saving can be made to keep them saving, while leaving everyone free to walk away.",
+    "q": "The SMarT plan takes precisely the same behavioral tendency that induces people to postpone saving indefinitely (i.e., procrastination and inertia) and puts it to use.",
+    "p": "S185",
+    "b": "This is where the whole paper lands. The diagnosis named the quirks, the design matched each one, and the field trials showed it working at scale. The deepest point is that human weaknesses are not just obstacles to work around. Pointed the right way, they do the work.",
+    "c": [
+     {
+      "t": "Inertia does the heavy lifting",
+      "l": "Once enrolled, almost nobody opts out, so doing nothing now means saving more every year.",
+      "b": "The authors say plainly that one reason SMarT works so well is that inertia is so powerful. In the first trial, participants almost quadrupled their saving rates simply by not reversing a decision they made once."
+     },
+     {
+      "t": "Even eager savers would have done better",
+      "l": "Workers who took the big immediate increase rarely raised it again, so the consultant wished he had offered SMarT to everyone.",
+      "b": "The eager group jumped once and then sat still. Within 16 months, SMarT members were already saving more than them. Automatic escalation beats a single burst of motivation even for motivated people.",
+      "q": "in hindsight it would have been better to offer the SMarT plan to all participants",
+      "p": "S185"
+     },
+     {
+      "t": "Steering without forcing",
+      "l": "The authors accept the label paternalistic but argue that nudging people while keeping their freedom to choose is not objectionable.",
+      "b": "They call this **libertarian paternalism**. Libertarian, because no one is forced: anyone can decline or leave. Paternalistic, because the design aims to make people better off by their own standards.\n\nSomeone has to decide what happens to workers who do nothing. Traditionally doing nothing meant not saving; automatic enrollment just flips that assumption. SMarT is even less pushy, since people must actively sign up, yet it raises saving even more.",
+      "q": "Libertarian paternalism is a philosophy that advocates designing institutions that help people make better decisions but do not impinge on their freedom to choose.",
+      "p": "S185"
+     },
+     {
+      "t": "Behavioral ideas tested in real life",
+      "l": "The study answers critics who say behavioral economics only runs cheap lab games or explains odd facts after the fact.",
+      "b": "Critics charged that behavioral findings rest on small-stakes lab experiments and that the field has an endless supply of after-the-fact excuses. Here the authors used behavioral principles to *predict* and *design* first, then tested with real people's retirement money.",
+      "q": "Here, we have used behavioral principles to design a plan to increase savings rates and tested the idea in the real world.",
+      "p": "S186"
+     },
+     {
+      "t": "Design with human nature, not against it",
+      "l": "Policies that harness predictable habits, while leaving the exit open, can succeed where education and willpower fail.",
+      "k": "join",
+      "b": "Inertia supplies the force, the eager-saver comparison shows it beats motivation, libertarian paternalism keeps it ethical, and the real-world test proves it is more than theory. Together they make the case that behavioral economics is not only a list of human errors but a practical toolkit for designing better institutions for important decisions."
+     }
+    ],
+    "k": "join"
+   }
+  ]
+ }
+}

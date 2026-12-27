@@ -1,0 +1,453 @@
+{
+ "slug": "thaler-from-cashews-to-nudges",
+ "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+ "author": "Richard H. Thaler",
+ "year": "2017",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Written Nobel Prize Lecture, December 8, 2017, as printed in Les Prix Nobel (printed page numbers 488 to 515)"
+ },
+ "tree": {
+  "t": "Economics should describe Humans, not Econs",
+  "l": "People make mistakes in predictable ways, so economics gets more accurate and more useful when it builds in real human psychology instead of assuming perfectly rational people.",
+  "b": "Standard economics assumes people are *Econs*: they calculate perfectly, have endless willpower and treat every dollar the same. Thaler's career shows that real people, whom he calls *Humans*, break these rules in patterned ways.\n\nBecause the errors follow patterns, they can be studied, modeled and even designed around. That is the path the lecture traces: from odd stories, to borrowed psychology, to new theories, to tests in markets and firms, and finally to public policy.",
+  "q": "it would be possible to improve the explanatory power of economics by adding psychological realism.",
+  "p": 490,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "As a graduate student, Thaler collected little stories about people that standard theory could not explain, with no idea what to do with them.",
+    "k": "context",
+    "b": "At the University of Rochester he noticed things like this:\n\n- Dinner guests were *happy* when he took away a bowl of cashews, though theory says more choice is always better.\n- His professor would neither buy nor sell a bottle of old wine at $100, so its value to him was both above and below $100.\n- A friend said they would have driven through a snowstorm to a game if they had *paid* for the tickets, though money already spent should not matter.\n\nA pile of anecdotes was not science. The breakthrough came when he found the work of psychologists Daniel Kahneman and Amos Tversky.",
+    "q": "People think in stories, or at least I do.",
+    "p": 488
+   },
+   {
+    "t": "Predictable errors open economics to psychology",
+    "l": "If human mistakes were random they could be ignored, but because they are systematic, psychology can make economic predictions better.",
+    "c": [
+     {
+      "t": "Rules of thumb produce biased judgments",
+      "l": "Faced with hard predictions, people use mental shortcuts, and those shortcuts lead them wrong in the same direction every time.",
+      "b": "Psychologists call estimates *judgments* and rules of thumb *heuristics*. Kahneman and Tversky showed that heuristics cause *biases*, which are errors with a direction.\n\nOne example is the *availability heuristic*: we judge how likely something is by how easily examples come to mind.",
+      "e": "Americans guess that gun homicides outnumber gun suicides, because murders make the news, yet suicides are about twice as common.",
+      "q": "people make biased judgments",
+      "p": 490
+     },
+     {
+      "t": "Random errors cancel, predictable ones don't",
+      "l": "Economists could shrug off random mistakes because they average out, but mistakes that lean one way add up and change outcomes.",
+      "b": "Many economists already accepted Herbert Simon's idea of *bounded rationality*: people are not perfect calculators. But if the slips were random, models could keep assuming optimal choices and just add a bit of noise.\n\nPredictable bias breaks that defense. If you know which way people err, you can predict how real behavior will depart from the rational model.",
+      "q": "But if errors are predictable, then departures from rational choice models can also be predictable.",
+      "p": 490
+     },
+     {
+      "t": "What is rational differs from what people do",
+      "l": "Economics needs one kind of theory for the best choice and a separate kind for the choices people actually make.",
+      "b": "A *normative* theory says what a rational person should choose. A *descriptive* theory just predicts what people will do. Expected utility theory is a fine normative guide, and Thaler teaches it to his MBA students.\n\nBut Kahneman and Tversky's *prospect theory* showed that people do not actually choose that way, and prospect theory predicts their choices far better.",
+      "q": "The basic flaw in neo-classical economic theory is that is uses one theory for both tasks, namely a theory of optimization.",
+      "p": 491
+     },
+     {
+      "t": "Keep the rational benchmark, add descriptive theories",
+      "l": "Rational models stay useful as a yardstick, but explaining real behavior needs new theories built for that job.",
+      "k": "join",
+      "b": "Biased heuristics show *that* people err. The predictability argument shows the errors *matter* for economics. The normative and descriptive split shows *where* to put the fix: not throwing out rational theory, but building descriptive models next to it.",
+      "q": "when trying to build models to understand how people actually behave, we needed a new breed of descriptive theories",
+      "p": 491
+     }
+    ]
+   },
+   {
+    "t": "New tools describe how people really choose",
+    "l": "Thaler and colleagues built models of self-control, gains and losses, mental budgets and fairness that explain the puzzling stories.",
+    "c": [
+     {
+      "t": "Each of us is a Planner and a Doer",
+      "l": "Self-control works like a boss managing a worker: a far-sighted Planner tries to rein in an impulsive Doer who only wants pleasure now.",
+      "b": "With Hersh Shefrin, Thaler modeled a person as a small organization. This echoes Adam Smith's struggle between our *passions* and an *impartial spectator*.\n\nThey borrowed the *principal-agent model*, where a boss (principal) tries to get workers (agents) to behave. Here the Planner is the boss and the Doer is the worker, and the question is how the Planner keeps the Doer in line.",
+      "c": [
+       {
+        "t": "Commitment removes the temptation",
+        "l": "The Planner can arrange things in advance so the Doer simply cannot give in.",
+        "b": "Commitment works like a rule in an organization. Odysseus had himself tied to the mast so he could not steer toward the Sirens. Removing the cashews to the pantry was the same move on a smaller scale.\n\nBetter still would have been putting out only the right number of nuts from the start.",
+        "e": "Leaving your credit card at home when you go window shopping."
+       },
+       {
+        "t": "Guilt makes willpower costly",
+        "l": "When commitment is impossible, the Planner can make the Doer feel guilty, but guilt spoils the pleasure it is meant to limit.",
+        "b": "Guilt plays the role of an incentive in an organization. It works, but at a price: every bite now carries a little pain.",
+        "q": "Guilt acts as a tax on consumption, reducing the pleasure from each bite.",
+        "p": 492
+       },
+       {
+        "t": "People mix rules and guilt",
+        "l": "Because commitment is often unavailable or too rigid and guilt is costly, people use some of each to control themselves.",
+        "k": "join",
+        "b": "Commitment is cheap when it fits but inflexible. Guilt is flexible but taxes enjoyment. Real self-control is the blend of the two, and that blend explains why people welcome having temptations taken away."
+       }
+      ]
+     },
+     {
+      "t": "We feel changes, and losses loom larger",
+      "l": "Prospect theory says people judge outcomes as gains or losses from where they stand, and a loss hurts more than an equal gain pleases.",
+      "b": "Old theory measured happiness by total lifetime wealth. Kahneman and Tversky replaced that with a *value function* defined over changes. What it leaves open is the *reference point*: gains and losses compared to what?",
+      "c": [
+       {
+        "t": "Gains and losses from a reference point",
+        "l": "We get used to our current situation and then experience life as a string of ups and downs measured from there.",
+        "b": "The curve also shows *diminishing sensitivity*: each extra dollar matters less the further you are from your starting point, for gains and for losses.",
+        "e": "The gap between $10 and $20 feels bigger than the gap between $1,010 and $1,020.",
+        "q": "The idea is that we adapt to our current standard of living and then experience life as a series of gains and losses.",
+        "p": 493
+       },
+       {
+        "t": "Loss aversion explains the wine puzzle",
+        "l": "Because giving something up counts as a loss, people demand more to sell a thing than they would pay to buy it.",
+        "b": "Thaler named this the *endowment effect*: owning something raises its value to you. It explains why his professor would drink $100 bottles but never buy or sell one at that price.",
+        "q": "I demand more to sell an object than to buy it because giving it up would be coded as a loss.",
+        "p": 494
+       },
+       {
+        "t": "Ownership itself shifts value",
+        "l": "Once you see that losses weigh more and are measured from where you stand, it follows that simply owning something changes what it is worth to you.",
+        "k": "join",
+        "b": "The reference point says we measure from what we have. Loss aversion says moving down from there hurts extra. Together they predict that possession, not just preference, sets the price people name."
+       }
+      ]
+     },
+     {
+      "t": "People keep money in mental accounts",
+      "l": "Households, like firms, sort money into labeled budgets and treat each pot by its own rules.",
+      "b": "Organizations use accounting to keep managers in check. Thaler argues individuals do the same with *mental accounting*, sometimes in real accounts and sometimes only in their heads.",
+      "c": [
+       {
+        "t": "A dollar is not just a dollar",
+        "l": "Labeled budgets break the economist's assumption that money is interchangeable.",
+        "b": "Economists call money *fungible*: any dollar can replace any other. Core models, like the life-cycle idea that people smooth spending over a lifetime of wealth, rely on this.\n\nBut money in a \"retirement\" account is stickier than money in plain savings, and one empty budget line can freeze spending while another overflows.",
+        "e": "A family that splurged on theater early in the week skips dinner out on the weekend, but still goes shopping at the mall.",
+        "q": "In this model, wealth has no categories. But people and organizations do create categories.",
+        "p": 493
+       },
+       {
+        "t": "Paying above the usual price feels like loss",
+        "l": "A normal purchase feels neutral, but paying more than you expected stings as a loss.",
+        "b": "Thaler's term *transaction utility* is the pleasure or pain of paying less or more than the expected price, separate from enjoying the thing bought.",
+        "e": "A $10 cafeteria lunch feels fine, but a sandwich at a stadium priced at double feels like being robbed.",
+        "q": "Normal transactions are hedonically neutral",
+        "p": 494
+       },
+       {
+        "t": "Sunk costs pull us onward",
+        "l": "People keep going with a bad plan so they don't have to admit that money already spent is lost.",
+        "b": "Prepaid tickets feel neutral until a snowstorm hits. Skipping the event would force the $100 to be recorded as a loss, so going looks attractive.\n\nThe same pattern scales up: Thaler saw the long US involvement in Vietnam this way, and investors sell winning stocks faster than losing ones.",
+        "q": "too much invested to quit",
+        "p": 495
+       },
+       {
+        "t": "We still don't know how people frame gains",
+        "l": "Mental accounts explain a lot, but science still lacks a good theory of how people pick reference points and bundle gains and losses.",
+        "k": "join",
+        "b": "Separate pots, the sting of overpaying and the refusal to close a losing account all depend on *where* people draw the lines.\n\nThaler's tests showed that people do not simply frame events to feel best, as he and Eric Johnson guessed, and that gamblers who are ahead take bigger risks with \"house money\". Each finding points to the same gap: we need better theories of how people set reference points."
+       }
+      ]
+     },
+     {
+      "t": "Fairness shapes what people accept",
+      "l": "People judge firms by whether they seem to take away something customers feel entitled to, and they get angry when that happens.",
+      "b": "With Kahneman and Jack Knetsch, Thaler asked random Canadians by phone whether business actions were fair. The aim was descriptive: not what *is* fair, but what people *think* is unfair.",
+      "q": "Put simply, what actions by firms make people angry?",
+      "p": 496,
+      "c": [
+       {
+        "t": "Taking away an entitlement counts as loss",
+        "l": "An action feels unfair when it removes something people believed was theirs, and small framing details decide whether it reads that way.",
+        "b": "Raising snow shovel prices from $15 to $20 the morning after a blizzard was called unfair by 82 percent of people.\n\nFraming matters: a credit card surcharge feels worse than a cash discount, and a 7 percent pay cut with no inflation feels worse than a 5 percent raise during 12 percent inflation, even though the second is a bigger real cut."
+       },
+       {
+        "t": "Smart firms respect fairness, economists don't",
+        "l": "Economists and business students see price gouging as efficient, while savvy companies avoid it to protect their reputation.",
+        "b": "72 percent of Thaler's MBA students called the shovel price rise acceptable, the textbook answer. Yet Walmart and Home Depot hand out cheap or free water and plywood after disasters, winning rebuilding business later.\n\nUber let surge pricing soar during a New York snowstorm, was sued, and had to cap prices in emergencies.",
+        "q": "making people mad is unlikely to be a wise business strategy.",
+        "p": 497
+       },
+       {
+        "t": "People pay to punish unfairness",
+        "l": "In experiments, people turn down free money rather than accept an insultingly small share.",
+        "b": "In the *Ultimatum Game*, one player proposes how to split $10 and the other accepts or rejects; rejection leaves both with nothing. A selfish rational responder takes any offer, so the proposer should offer the minimum.\n\nInstead, low offers were turned down. (Thaler's team later found Werner Guth had published the game first.)",
+        "q": "we found that offers of less than $2.00 were likely to be rejected.",
+        "p": 497
+       },
+       {
+        "t": "Fairness is a real economic force",
+        "l": "Because people code unfair moves as losses and will punish them, firms that ignore fairness pay for it.",
+        "k": "join",
+        "b": "The entitlement idea says *what* feels unfair. The firm examples show it changes business results. The Ultimatum Game shows people will give up money to enforce it. Fairness is not sentiment on the side; it moves markets."
+       }
+      ]
+     },
+     {
+      "t": "Small, portable departures from rational models",
+      "l": "These theories keep most of standard economics and change just enough to fit real behavior, which makes them easy to adopt.",
+      "k": "join",
+      "b": "The Planner and Doer explains self-control, the value function explains losses and ownership, mental accounting explains budgets and sunk costs, and fairness explains anger at firms. Together they turn the early stories into predictable patterns.\n\nThey still assume people maximize something, on purpose. Matthew Rabin calls the ideal *portable extensions of existing models*, small add-ons economists can plug into the models they already use.",
+      "q": "Both prospect theory and the planner-doer model are examples of what might be called “minimal departures” from neo-classical economic theory.",
+      "p": 492
+     }
+    ]
+   },
+   {
+    "t": "Misbehavior survives markets, money and firms",
+    "l": "Skeptics said competition, learning and high stakes would wipe out human quirks, but tests in markets, finance and big business found them still there.",
+    "c": [
+     {
+      "t": "Owning a mug changes its price",
+      "l": "Even in a real market with repeated chances to learn, people who own an object demand about twice what others will pay.",
+      "b": "Experimental economists Charles Plott and Vernon Smith said the endowment effect would vanish once people traded in markets and could learn. Kahneman, Knetsch and Thaler set out to test exactly that at Cornell.",
+      "c": [
+       {
+        "t": "Markets for abstract tokens work perfectly",
+        "l": "When people are told exactly what a token is worth to them, trading goes just as the textbook predicts.",
+        "b": "In an *induced value* market, each person is told what a token will pay out at the end. Prices and number of trades matched the supply and demand curves exactly.",
+        "q": "these induced value markets work just like they do in an economics textbook.",
+        "p": 498
+       },
+       {
+        "t": "Real mugs barely change hands",
+        "l": "With real coffee mugs handed out at random, theory predicts 11 trades, but only 1 to 4 happened, because owners refused to sell cheaply.",
+        "b": "Owners wanted around $4.25 to $4.75 to part with a mug; non-owners would pay only about $2.25 to $2.75. Repeating rounds didn't help, and pens gave the same result.",
+        "q": "willingness to accept was roughly twice willingness to pay",
+        "p": 499
+       },
+       {
+        "t": "Freedom to set our own values lets us misbehave",
+        "l": "Textbook markets work only when value is handed to people; with real goods, people decide what things are worth and loss aversion slips in.",
+        "k": "join",
+        "b": "Tokens show markets can be perfectly rational when value is fixed from outside. Mugs show that once people must judge value themselves, the endowment effect persists even with markets and practice. The lab rational markets were the special case.",
+        "q": "In the real world no one tells us what objects are worth to us, giving us the flexibility to misbehave.",
+        "p": 499
+       }
+      ]
+     },
+     {
+      "t": "Investors overreact, so past losers win",
+      "l": "Stocks that did terribly for years later beat the market, and past winners lagged, which contradicts the idea that prices can't be predicted.",
+      "b": "The *Efficient Market Hypothesis* has two parts. *No Free Lunch*: you can't beat the market without taking more risk. *The Price Is Right*: prices equal true value.\n\nFinance seemed the hardest place to find human error: high stakes, constant trading, fierce competition. That made it irresistible.",
+      "q": "To me, finance looked like a big bowl of cashews, and I was hungry.",
+      "p": 499,
+      "c": [
+       {
+        "t": "People predict boldly from flimsy clues",
+        "l": "People make extreme forecasts from weak evidence, so Thaler guessed investors overreact to bad news stories.",
+        "b": "In a Kahneman and Tversky study, people predicted students' grades almost as confidently from a sense of humor score as from past grades. Thaler and Werner De Bondt reasoned that investors shun companies with a run of bad stories, pushing prices too low.",
+        "e": "Assuming a restaurant is terrible forever after reading three bad reviews."
+       },
+       {
+        "t": "Losers beat winners by a wide margin",
+        "l": "Portfolios of the biggest past losers beat the market by 46 percent over five years, while past winners fell 19 percent behind.",
+        "b": "They ranked New York Stock Exchange stocks by 3 to 5 years of returns and tracked the extreme winners and losers forward. Critics hunted for a programming error and found none.\n\nThe risk excuse also failed: by the standard measure, *beta*, the winners were riskier. The losers rose faster than the market in good months and fell slower in bad ones."
+       },
+       {
+        "t": "A predicted anomaly, not a stumbled-on one",
+        "l": "Using psychology to forecast a market pattern in advance, and seeing it confirmed, made the case that behavior drives prices.",
+        "k": "join",
+        "b": "Most known anomalies were embarrassing surprises found by accident. The overreaction idea came first, the test second. Its success showed that psychology can predict, not just explain, departures from No Free Lunch."
+       }
+      ]
+     },
+     {
+      "t": "Markets can misprice identical things",
+      "l": "Sometimes the same asset sells at two prices at once, breaking finance's most basic rule.",
+      "b": "The *law of one price* says identical assets must cost the same, or traders could buy low and sell high at once, called *arbitrage*. Thaler also showed that closed-end funds trade at prices different from the shares they hold, moving with the mood of small investors.",
+      "c": [
+       {
+        "t": "Limits to arbitrage let errors persist",
+        "l": "When smart traders can't easily bet against a wrong price, irrational prices can last.",
+        "b": "Shleifer and Vishny's *limits to arbitrage* include being unable to *sell short*, meaning borrow a share and sell it to profit when the price falls. Combine that barrier with irrational buyers and the law of one price can break."
+       },
+       {
+        "t": "Part of 3Com was worth more than all of it",
+        "l": "In 2000, the market valued 3Com at less than the Palm shares it was about to hand out, implying the rest of the company was worth minus $23 billion.",
+        "b": "3Com sold about 5 percent of Palm to the public and promised each 3Com share about 1.5 Palm shares soon. Palm closed at $95, so 3Com should have been worth at least about $143. It closed at $82.\n\nShorting Palm was hard, so the gap lasted for months. Some investors paid extra just to get \"pure\" Palm.",
+        "q": "the market was valuing the remaining part of 3Com at minus $23 billion!",
+        "p": 503
+       },
+       {
+        "t": "No free lunch does not mean right prices",
+        "l": "Even when nobody can profit from a mistake, prices can still be clearly wrong, so markets are not proven rational.",
+        "k": "join",
+        "b": "Limits to arbitrage explain why no one could cash in; 3Com shows how wrong prices got meanwhile. Together they split the two halves of efficient markets: you may not get a free lunch, yet the price is not right.",
+        "q": "Maybe given the difficulty of shorting there was no free lunch, but the market cannot possibly be called rational or efficient.",
+        "p": 503
+       }
+      ]
+     },
+     {
+      "t": "Big firms aren't rational experts either",
+      "l": "Gary Becker argued the capable few end up running businesses, but well-funded sports teams still make costly, lasting mistakes.",
+      "c": [
+       {
+        "t": "Becker's bet on the smart ten percent",
+        "l": "Becker claimed that even if most people can't reason well, the few who can will hold the jobs that need it, so firms act rationally.",
+        "b": "Thaler calls this the *Becker Conjecture*. Many models assume clever firms and naive consumers because of it. But it is a testable claim, and testing it needs many observable decisions with outcomes, which most firms don't provide.",
+        "q": "The 10 percent of people who can will end up in the jobs where it’s required.",
+        "p": 504
+       },
+       {
+        "t": "NFL teams overpay for early draft picks",
+        "l": "Football teams treat the top draft pick as worth many later picks, yet early second-round players give the best value for their pay.",
+        "b": "Using 25 years and over 1,000 trades, Thaler and Cade Massey found the first pick priced like the seventh and eighth combined. Because of a salary cap, teams win by finding bargains, and the best bargains come early in round two, picks valued under 20 percent of the first.\n\nThey blame *overconfidence*: teams think they can tell great players from good ones. David Romer found teams also punt too often on 4th down.",
+        "q": "NFL owners and general managers, it seems, are not in Becker’s top 10 percent.",
+        "p": 506
+       },
+       {
+        "t": "Expertise and money don't guarantee rationality",
+        "l": "Billion-dollar organizations with plenty of data keep repeating biased choices, so firms can't be assumed to cancel out human error.",
+        "k": "join",
+        "b": "The conjecture made a clear prediction; the draft data rejected it. Teams have slowly improved on 4th down but show no sign of learning in draft trades, and similar flaws turn up in retail pricing."
+       }
+      ]
+     },
+     {
+      "t": "Humans show up wherever economics looks",
+      "l": "Markets, high-stakes finance and big business all display the same predictable quirks, so no corner of the economy is safely rational.",
+      "k": "join",
+      "b": "Mugs answer the claim that markets and learning fix errors. Overreaction and mispricing answer the claim that big money and competition fix them. The NFL answers the claim that expert firms fix them. Each defense of the rational model was tested where it should be strongest, and each gave way."
+     }
+    ]
+   },
+   {
+    "t": "Nudges help people without forcing them",
+    "l": "If people predictably err, then the way choices are set up can steer them toward what they themselves would want, while leaving them free to choose otherwise.",
+    "c": [
+     {
+      "t": "Where it came from",
+      "l": "Thaler stayed away from policy for years so behavioral economics would be seen as science, not politics.",
+      "k": "context",
+      "b": "His first interest was policy: his PhD was on valuing lives saved in cost-benefit analysis. But critics feared the findings would justify heavy-handed government, especially the self-control work, so he waited before stepping in.",
+      "q": "I wanted behavioral economics to be perceived as primarily a scientific rather than a political enterprise.",
+      "p": 506
+     },
+     {
+      "t": "Choices don't always reveal true preferences",
+      "l": "If people do things they regret, then what they choose can't simply be taken as what they want.",
+      "b": "Free-market policy rested on *consumer sovereignty* (no one knows your wants better than you) and *revealed preference* (whatever you pick is what you prefer). Taken to the end, Becker and Murphy argued addicts must prefer addiction.\n\nThe cashew bowl breaks this. And if choices can conflict with wishes, maybe people can be helped even when fully informed.",
+      "q": "Did my friends prefer to eat them or not?",
+      "p": 507
+     },
+     {
+      "t": "Save More Tomorrow beats three biases",
+      "l": "A savings plan that commits future raises rather than today's pay got low-paid workers to quadruple their saving.",
+      "b": "Thaler first suggested making automatic enrollment the default; Brigitte Madrian later showed it hugely raised sign-ups. But a low default rate could anchor people to saving too little, so Thaler and Shlomo Benartzi designed a plan to raise rates.",
+      "c": [
+       {
+        "t": "Present bias, loss aversion and inertia",
+        "l": "People are better at self-control for the future, hate seeing their paycheck shrink, and rarely change their plans.",
+        "b": "These three observations explained why savings rates were low and why people resisted raising them. Loss aversion here is in *nominal* dollars: the number on the paycheck, ignoring inflation.",
+        "q": "We plan to start diets next month, not tonight at dinner.",
+        "p": 508
+       },
+       {
+        "t": "Each bias gets a design fix",
+        "l": "Sign up now for later increases, tie increases to raises so pay never drops, and keep going until you opt out.",
+        "b": "- Ask people to commit to saving more in a month or two, not today.\n- Time each increase with a pay raise, so take-home pay never goes down.\n- Let inertia work for saving: the plan continues until the worker stops it or hits a cap."
+       },
+       {
+        "t": "Turning biases into allies",
+        "l": "When the plan was offered, about 80 percent signed up and their saving rose from 3.5 to 13.6 percent over four raises.",
+        "k": "join",
+        "b": "At a small Chicago firm, adviser Brian Tarbox offered it to workers who said they couldn't afford to save 5 percent more. Those who took the plain advice stayed flat; the plan's users kept climbing.\n\nWhen economist Casey Mulligan asked if this was paternalism, Thaler improvised a new name: libertarian paternalism."
+       }
+      ]
+     },
+     {
+      "t": "Libertarian paternalism is not a contradiction",
+      "l": "Steer people toward what they would choose when calm and informed, but never force anyone to do anything.",
+      "b": "*Paternalism* here means aiming to make people better off by their own standards, the choice they'd make in a *cold state*, free of temptation or arousal. *Libertarian* means nobody is ever forced.\n\nWith Cass Sunstein this became the book *Nudge*, a title suggested by a publisher who turned the book down.",
+      "e": "Being asked today how many cashews you want to eat at tomorrow's party.",
+      "q": "By paternalism we mean choosing actions that are intended to make the affected parties better off as defined by themselves.",
+      "p": 509
+     },
+     {
+      "t": "Choice architecture shapes decisions",
+      "l": "Whoever designs the setting of a choice influences it, and features that sway choices without changing payoffs are nudges.",
+      "b": "A *choice architect* is anyone who sets up the environment of a decision. To Econs a pre-ticked box shouldn't matter, since clicking the other one costs nothing. To Humans it matters a lot.\n\nA GPS is the model: you pick the destination, it suggests a route, you can ignore it. Britain and then the US set up teams to test such nudges with randomized trials.",
+      "e": "Automatic enrollment in a pension with an easy way out.",
+      "q": "Menus are the choice architecture of restaurants, and the user interface is the choice architecture of smart phones.",
+      "p": 510
+     },
+     {
+      "t": "Some nudges last for decades",
+      "l": "Sweden's pension system shows that a nudge where feedback is rare can lock in behavior for many years.",
+      "b": "In 2000 Sweden offered over 450 funds plus a default fund, and ran ads urging people to pick their own. Two thirds did. Once the ads stopped, nearly 99 percent of newcomers took the default.",
+      "q": "Nudges can be powerful.",
+      "p": 511,
+      "c": [
+       {
+        "t": "Nudged choosers never went back",
+        "l": "Seventeen years later, 97 percent of those pushed to build their own portfolios still held them, while barely trading.",
+        "b": "Fewer than 10 percent of these investors trade in an average year. They \"chose\" once, under one nudge, and inertia did the rest."
+       },
+       {
+        "t": "Default holders missed a radical change",
+        "l": "When the default fund began borrowing to boost market exposure to 150 percent, almost none of its 4 million investors reacted.",
+        "b": "Had that leverage existed during the financial crisis, the fund would have fallen 82 percent. The change turned out well, but almost no one noticed it.",
+        "q": "Again, people stick with defaults, even when the default changes dramatically.",
+        "p": 512
+       },
+       {
+        "t": "Without feedback, defaults rule",
+        "l": "Where people rarely get feedback, as with retirement savings, whatever setup they start in tends to stick.",
+        "k": "join",
+        "b": "Quick feedback, like a side dish you dislike, makes defaults fade. Rare feedback, like a pension, makes them last. Both Swedish groups prove it: active choosers and default holders alike stayed put."
+       }
+      ]
+     },
+     {
+      "t": "There is no neutral design",
+      "l": "Every system must present choices somehow, so designers can't avoid nudging and should choose their nudges with care.",
+      "k": "join",
+      "b": "Revealed preference fails, so helping people is meaningful. Save More Tomorrow shows biases can be harnessed. Libertarian paternalism sets the limit: help by people's own standards, never force. Choice architecture names the lever, and Sweden shows how long its effects can last. Since some architecture is unavoidable, the only question is which one.",
+      "q": "there is often no alternative to nudging",
+      "p": 512
+     }
+    ]
+   },
+   {
+    "t": "A human economics, used for good or ill",
+    "l": "Behavioral economics now shapes research and policy everywhere, and the same insights can serve people or exploit them.",
+    "k": "join",
+    "b": "Predictable errors justified adding psychology. The new theories made that psychology usable. Tests in markets and firms showed it is needed everywhere. Nudging turned it into policy. The result is a stronger economics, with a new duty to watch how it is used.",
+    "q": "creating theories that apply to Humans, not just Econs, will make our discipline stronger, more useful",
+    "p": 512,
+    "c": [
+     {
+      "t": "The field now uses every tool",
+      "l": "Behavioral economists today use theory, big data, structural models and neuroscience across nearly every area of economics.",
+      "b": "The field grew from a stack of anecdotes into mainstream work. Thaler notes he is far from the first behavioral economist to win the prize, naming laureates from Arrow and Allais to Shiller and Deaton, and will not be the last."
+     },
+     {
+      "t": "Sludge is nudging turned against people",
+      "l": "Some firms use the same insights to trap people who don't read the fine print, which Thaler calls sludge.",
+      "b": "Thaler and Sunstein didn't invent nudging; they named it, and people have always nudged each other. The passivity seen in Swedish savers also shows up when we click \"agree\" on software terms, mortgages or contracts, and then find them hard to escape.",
+      "e": "A subscription you join with one click but can only cancel by phone during office hours.",
+      "q": "It is the exact opposite of nudging for good.",
+      "p": 512
+     },
+     {
+      "t": "Fair dealing wins the long game",
+      "l": "Just as handing out water after a hurricane builds loyalty, a reputation for being sludge-free may pay off over time.",
+      "k": "join",
+      "b": "The mature field gives firms powerful tools; sludge shows they can be abused. The fairness findings suggest abuse may not pay: people remember who treated them badly. Whether sludge is profitable in the long run is still an open question.",
+      "q": "Creating the reputation as a “sludge-free” supplier of goods and services may be a winning long-run strategy",
+      "p": 512
+     }
+    ]
+   }
+  ]
+ }
+}

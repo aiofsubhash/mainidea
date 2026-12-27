@@ -1,0 +1,357 @@
+{
+ "slug": "engelbart-augmenting-human-intellect",
+ "title": "Augmenting Human Intellect: A Conceptual Framework",
+ "author": "Douglas C. Engelbart",
+ "year": "1962",
+ "kind": "paper",
+ "themes": [
+  "Technology and society",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Stanford Research Institute summary report, October 1962. Page references follow the printed report page numbers."
+ },
+ "tree": {
+  "t": "Redesign the human system to boost intellect",
+  "l": "How well we understand and solve hard problems depends on a trained person plus language, tools and methods, and that whole system can be deliberately redesigned, with the interactive computer as the strongest lever.",
+  "b": "Engelbart defines augmenting human intellect as raising a person's ability to grasp a complex problem situation and find solutions: understanding faster and better, and cracking problems that once seemed impossible. He means the problems of diplomats, executives, scientists, lawyers and designers, whether they last twenty minutes or twenty years.\n\nHe is not after isolated clever tricks. He wants a whole way of working where hunches, trial and error and a feel for the situation sit alongside powerful concepts, sharp notation, refined methods and electronic aids. His bet is that this can be engineered, giving gains in thinking comparable to the gains in travel since horseback and sailboat days.",
+  "e": "An architect designing at a screen, asking a computer clerk for site elevations, sun glare onto the road and traffic through the halls, while the design and the reasoning behind it grow together.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Douglas Engelbart wrote this report at Stanford Research Institute in 1962, funded partly by the US Air Force, as the first phase of a research program on boosting human thinking.",
+    "b": "Few people then had ever used a computer interactively. Engelbart drew on Vannevar Bush's 1945 essay *As We May Think*, J.C.R. Licklider's idea of man-computer symbiosis, W. Ross Ashby's phrase *intelligence amplifier*, and early time-sharing work at MIT and RAND.\n\nHe also drew on his own eight years of keeping thoughts on edge-notched index cards. He admits the framework is rudimentary and that he built it as a personal synthesis rather than a scholarly survey. It later led to his famous 1968 demonstration of the mouse, hypertext and shared screens.",
+    "k": "context"
+   },
+   {
+    "t": "We are already augmented",
+    "l": "Anyone who works well in modern society is not a bare brain but a person boosted by the language, tools and methods they were trained in.",
+    "b": "Our raw equipment is limited: senses, muscles, memory and reasoning. Nobody can drive through traffic, borrow a library book, call a committee meeting or type a letter using raw capacities alone. What closes the gap is a huge inheritance of indirect knowledge and procedure that culture hands us.\n\nSo the starting point is not to invent augmentation from scratch. It is to notice that it already exists everywhere, and ask how to improve it on purpose.",
+    "c": [
+     {
+      "t": "Four means extend what we can do",
+      "l": "Culture boosts us through artifacts, language, methods, and the training that makes them second nature.",
+      "b": "- **Artifacts**: physical objects for comfort, for handling things and materials, and for handling symbols.\n- **Language**: how a person carves the world into concepts, plus the symbols attached to those concepts and used in thinking.\n- **Methodology**: the methods, procedures and strategies a person uses to organize problem solving.\n- **Training**: the conditioning that brings skill with the other three to the point where it actually works.",
+      "e": "A pencil (artifact), English words (language), an outline-first habit (method) and years of school (training) together produce an essay."
+     },
+     {
+      "t": "Minds move in small organized steps",
+      "l": "No one takes big leaps in thinking or acting; we solve big problems by chaining many small steps, each built on the last.",
+      "b": "Engelbart's example is a person from a culture without cars: they have all our senses and muscles, yet cannot drive through traffic, because they lack the background of indirect knowledge. They could learn, but only step by step through an organized program.\n\nThe size of any single step in understanding or action is tiny next to a complex problem. Augmentation means are what break a large problem into pieces small enough for our little steps, and the way those steps are organized is what he calls structure.",
+      "e": "Learning to drive: first the pedals, then steering, then quiet streets, then busy traffic."
+     },
+     {
+      "t": "Human and tool work as two domains",
+      "l": "Every task splits into things the person does and things the tool does, coupled at an interface people have used for centuries.",
+      "b": "Engelbart calls them explicit-human processes and explicit-artifact processes. Most real tasks are *composite* processes that mix both and decompose, in the end, into one kind or the other.\n\nThe man-machine interface is not new with computers; it has existed since humans first used tools. Often special processes exist just to couple the two sides, while the deeper work happens inside each domain.",
+      "e": "Typing: finger motions drive the key linkages, but the real work is the mind choosing a word on one side and the machine inking paper on the other."
+     },
+     {
+      "t": "The H-LAM/T system is what to improve",
+      "l": "The unit to redesign is the Human using Language, Artifacts and Methodology in which he is Trained, treated as one interacting whole.",
+      "b": "The four means are the ingredients, small organized steps are how they combine, and the two domains are where person and tool meet. Engelbart names the whole H-LAM/T and argues it should be studied the way an engineer studies any system: as interacting parts, designed together, not tuned one at a time.\n\nA change in a word, a gadget or a method only matters by how it is used inside some process. A new capability anywhere can make other latent changes worth doing, so language, artifacts and methods cannot be redesigned separately.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Intelligence is organized, not magic",
+    "l": "Intelligence comes from many simple capabilities organized in layers, so it can be boosted by organizing them better.",
+    "b": "This is the heart of the conceptual framework. If intelligence were a fixed inner gift, the only hope would be to match problems to it. If it is the product of organization, then organization is something we can design.",
+    "c": [
+     {
+      "t": "Intelligence is synergy, not a substance",
+      "l": "Trace any smart system downward and you find only layers of simpler parts, each level doing more than its pieces could alone.",
+      "b": "A layman watching a computer do something sophisticated may imagine mysterious thinking devices inside. A programmer would show him layers: the overall program, the statements in a language like ALGOL, the machine commands. Then hardware designers show registers, logic circuits and transistors, and physicists go down until our understanding runs out.\n\nThe intelligence is spread through this whole hierarchy. Biologists call the effect *synergism*: combined action whose total is greater than the sum of the parts. Engelbart names synergism as the most likely source of intelligence, and thinks human intelligence, built from individual nerve cells, comes from the same thing."
+     },
+     {
+      "t": "Capabilities stack into a hierarchy",
+      "l": "Every skill is built from smaller skills, which are built from smaller ones still, and the same sub-skills get reused in many big ones.",
+      "b": "Writing a memo uses planning, developing subject matter, composing text, producing copy and distributing it. Writing prose is itself used inside higher tasks like organizing a committee or changing a policy.\n\nEach person builds a repertoire of these process capabilities, like a mechanic's tool kit: you must know what each tool can do and how to use it. The whole repertoire is an interknit hierarchy resting on basic human abilities and the abilities of artifacts.",
+      "e": "Muscle movements make a pencil stroke, strokes make a letter, letters make a word, words make a memo.",
+      "c": [
+       {
+        "t": "An executive capability directs the rest",
+        "l": "Above the skills that do the work sits a skill for choosing, ordering and supervising them, and it holds all of our method.",
+        "b": "Engelbart calls it the executive capability: habit, strategy, rules of thumb, prejudice, learned method, intuition and unconscious urges that decide which sub-skill to call and when.\n\nHe pictures it as a network of contractors. Each capability plans, writes specifications, subcontracts and supervises, until at the bottom someone does the actual work. Humans need this superstructure because they do not operate by magic, but it is a burden too: with limited talent, every bit spent managing is taken from doing, so managing efficiently matters twice over."
+       },
+       {
+        "t": "One person plays many roles at once",
+        "l": "A professional is at once policy maker, planner, supervisor, specialist, clerk and janitor of their own work, across many nested tasks, with almost no training for most roles.",
+        "b": "At any moment a person may be in the middle of a phone call, which sits inside arranging a committee meeting, which sits inside setting budget policy, which sits inside estimating staffing needs.\n\nLow-level skills like writing a word run automatically once summoned. Higher ones need conscious planning, lists and checkoffs. Most of us learned these roles by trial and imitation, and Engelbart wants a system that gives explicit concepts, terms, equipment and methods for all of them.",
+        "e": "Answering the phone: an executive process notices the ring and directs the hand to lift the receiver, then directs the voice to say hello."
+       },
+       {
+        "t": "Basic capabilities are the floor",
+        "l": "Break any skill down until you reach parts that cannot usefully be changed: those are the basic capabilities everything is built from.",
+        "b": "The test is simple: pick a capability and ask whether augmentation research could usefully change it. If yes, it is not basic, so keep breaking it down. Every branch eventually ends at basic capabilities, many shared across skills.\n\nA finger's reach is basic, but its strength, speed and coordination can be trained, so what is basic there is the process by which strength grows and movement patterns are learned. Other basic capabilities are not yet used at all and must be found through research, and what counts as changeable depends on limits you set, such as cost, retraining or dignity."
+       },
+       {
+        "t": "A map we can inventory and rebuild",
+        "l": "Knowing the fixed floor, the reusable middle and the executive on top tells us where redesign can reach and what it must work around.",
+        "b": "The executive shows where method lives, the many roles show how much of that work is untrained, and the basic capabilities show the materials redesign must build from. Together they turn a vague wish to think better into an inventory of parts and an engineering task: rebuild the repertoire hierarchy.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Amplify the system, not native IQ",
+      "l": "The goal is not to make brains smarter but to organize a person's abilities so the whole system shows more intelligence than an unaided person could.",
+      "b": "The phrase *intelligence amplifier* came from W. Ross Ashby. Engelbart first rejected it, thinking the only hope was a better match between existing intelligence and the problems. Once he saw intelligence as synergy, the term fit, and he stresses it does not mean trying to raise native intelligence.\n\nWhat holds the amplified intelligence is the whole H-LAM/T system; the language, artifacts and methods are the amplifier. In this sense, he says, artificial intelligence has been developing for centuries, as a synthetic extension of the structure nature built."
+     },
+     {
+      "t": "Structuring is the lever to pull",
+      "l": "Since organizing parts so the whole beats the sum is how all capability is built, deliberately improving that organization is how to build more.",
+      "b": "Engelbart calls this *synergetic structuring*: organizing a group of elements so the effect is greater than adding up their separate effects. He sees it in every physical and conceptual thing he inspects, always in layered form, with processes as the things being structured.\n\nSynergy names the principle, the hierarchy shows where it acts, and amplification names the goal. Put together, the job becomes clear: find better ways to structure human and artifact processes.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Symbol tools shape how we think",
+    "l": "The means we use to write down and move symbols around affect our language and our very ways of thinking, so better means can open new kinds of thought.",
+    "c": [
+     {
+      "t": "Thinking evolved through four stages",
+      "l": "Humans went from handling raw concepts, to naming them with symbols in the head, to writing symbols down, and the next stage is symbols moved by machine.",
+      "b": "- **Concept manipulation**: abstract ideas in the head, enough to build shelter, hunt, plan war and play jokes.\n- **Symbol manipulation**: tagging concepts with symbols so you can think with the light symbol instead of the heavy concept.\n- **Manual external symbol manipulation**: stick and sand, pencil and paper, straightedge and compass, which extend memory and visualizing.\n- **Automated external symbol manipulation**: symbols arranged, moved, stored, recalled and operated on by complex rules, in rapid response to small human input.\n\nJust as a thinker before writing could not foresee the bar graph or long division, we cannot foresee all the concepts the fourth stage will bring.",
+      "e": "Herding twenty-seven sheep is easy with one number; without symbols you would have to remember what each sheep looked like and check them one by one."
+     },
+     {
+      "t": "The Neo-Whorfian hypothesis",
+      "l": "Both a culture's language and its capacity for thinking are shaped by the means people use to handle symbols outside their heads.",
+      "b": "Benjamin Whorf argued that the structure of a culture's language limits its world view. Engelbart adds a link: the tools for writing and moving symbols affect thinking directly, and also indirectly by shaping language. He does not prove it; he assumes it is true to see what follows.",
+      "c": [
+       {
+        "t": "Language lags behind life",
+        "l": "Language changes slowly by stretching old words, so the language we inherit is unlikely to be the best tool for today's problems.",
+        "b": "Drawing on research into self-organizing systems, Engelbart suggests language helps steer its own evolution. Centuries of change in daily life have been forced into the existing framework, mostly through new uses of old words or a few new coinages. English has barely changed since Shakespeare while the world around it changed enormously, so a better form of language could very likely be devised."
+       },
+       {
+        "t": "A pencil tied to a brick",
+        "l": "Writing with a pencil fastened to a brick showed that clumsier symbol tools would have reshaped records, reasoning and even society.",
+        "b": "Engelbart's team tied a pencil to a brick and timed the same passage against typing and normal handwriting. In the figure, which is an image, typing is fastest and the brick pencil far slowest; it also forced larger letters and tired the arm.\n\nImagine a world where that was the only way to write. Records for commerce and government would take different forms, careful written arguments and calculations would be rarer, fewer people would try to extend understanding, and symbols would evolve toward economy of motion. Our thoughts and language, he concludes, are shaped by how our culture writes symbols down."
+       },
+       {
+        "t": "A dictionary in three seconds",
+        "l": "Imagine that a pocket device for looking up any definition in seconds had appeared generations ago: vocabulary, study habits and schooling would all have changed.",
+        "b": "Engelbart's thought experiment runs the brick in reverse. Cartridges hold an unabridged dictionary or rulebooks, and any paragraph appears almost instantly. How would vocabulary grow, how would people explore other fields, how would organizations work if everyone could look up the rules, and how would teaching adapt?"
+       },
+       {
+        "t": "Change the tools, change the thinking",
+        "l": "Language inertia, the brick and the lookup device together show that symbol tools are a real and adjustable factor in how well people think.",
+        "b": "The slow drift of language shows we are not using the best possible tools, the brick shows how much worse tools would cost us, and the lookup device shows how much better tools might give. If thought follows symbol tools, redesigning the tools is a way to redesign thinking.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Five kinds of structure link mind to matter",
+      "l": "Engelbart sorts what gets organized into mental, concept, symbol, process and physical structure, each resting on the next.",
+      "b": "These five types of structuring are his working vocabulary for where improvement can happen, from the inside of a mind out to the physical build of a machine. He is not sure five is the right number, but they let him trace how a change in one place reaches the others.",
+      "c": [
+       {
+        "t": "Mental structure is the real target",
+        "l": "All the work on a problem exists to build the right organization inside a person's mind, from which the key decision or action springs.",
+        "b": "Mental structure is the internal organization of images, associations and concepts that gives understanding, judgment and intuition, close to what psychologists call cognitive structure.\n\nNobody knows how it grows: like a garden you tend, a basketball team you drill, or a machine you assemble. Engelbart says the work need not wait for that theory; we already know empirically that certain experiences produce understanding, and can build on that."
+       },
+       {
+        "t": "Concepts are handles the mind can grab",
+        "l": "Concepts work like tools the mind picks up, and some ways of arranging and writing them make understanding far easier than others.",
+        "b": "A concept gets an explicit handle when we give it a symbol. New concepts can be composed from old ones, and Engelbart's basic hypothesis is that better concept structures can be designed.\n\nThe same concepts can be written in endless symbol forms, some far better for the eye and mind, as Arabic numerals beat Roman ones for numerical data. And each moment of thinking has a different need, so what matters is not just the form but how quickly one form can be turned into another.",
+        "e": "A graph often shows a trend that a table of the same numbers hides."
+       },
+       {
+        "t": "Symbols can live inside the machine",
+        "l": "With a computer, what is stored can be a rich many-dimensional structure, and the screen just shows whatever view of it you need right now.",
+        "b": "On paper, a new view means turning the page. A computer can instead pull out every statement bearing on one point, or swap jargon for your own definitions. How it stores things inside need not concern the user. It can hold far more links and labels than a person could manage on paper, bend and extract pieces without disturbing the whole, and catch some of your inconsistencies as you add to it."
+       },
+       {
+        "t": "Process structuring is methodology",
+        "l": "Organizing, supervising and evaluating actions, including actions that shape other actions, is the method part of the system.",
+        "b": "Fingers must be organized to make a typewriter do your bidding, and a day's actions must cooperate toward a professional goal. Many processes exist to organize other processes, and many build symbol structures that support thinking.\n\nThe fifth type, physical structuring, is the actual construction of artifacts; Engelbart holds it fixed while discussing the others."
+       },
+       {
+        "t": "Each structure lifts the next in a loop",
+        "l": "Better symbol handling improves concepts and mental grasp, which lets us build stronger symbol processes, which improves them again.",
+        "b": "Mental structure depends on concepts and symbols, which depend on processes, which depend on the person's ability to plan and select, which depends on mental structure again. So the dependence runs in a circle.\n\nMost people picture computers as a one-time boost to what they already do. Engelbart calls that picture barren next to this regenerative cycle, which makes reachable concepts and processes nobody could have developed or used before.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Automated symbols are the next stage",
+      "l": "Putting a fast computer between a person and their symbols is the natural next step in the evolution of human intellect, with effects on language and thought we cannot fully predict.",
+      "b": "The stages show the trajectory, the Neo-Whorfian argument shows that symbol tools reshape thought, and the five structures show where the computer enters: at symbol and process structure, from which gains climb up to concepts and the mind.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "One change ripples through everything",
+    "l": "Improving one low-level capability can reorganize the whole hierarchy above and below it, so gains compound far beyond the first change.",
+    "c": [
+     {
+      "t": "A copying typewriter changes how you draft",
+      "l": "A typewriter that could copy marked text at the sweep of a stylus would turn writing into rearranging, freeing first drafts to pour out in any order.",
+      "b": "Engelbart imagines special invisible ink that a reading stylus can scan, so the machine retypes whatever passage you sweep over, faster than you could type it.\n\nTrial drafts could be assembled from rearranged pieces of old ones. You could compose a messy first draft and then quickly compile a reordered one. Because reworking is cheap, you could follow more complex trails of thought in search of the path that suits you."
+     },
+     {
+      "t": "Changes travel up and down the hierarchy",
+      "l": "Higher skills reorganize to exploit a new lower one, and new higher skills make old, unused possibilities below suddenly practical.",
+      "b": "If updating your working record is easy, you can afford more elaborate procedures, such as keeping special files that feed every current task, which in turn lets you devise still more complex procedures. Change can propagate up, and it can propagate down when a new high-level skill makes a latent low-level change worthwhile.\n\nEven an apparently minor advance could remake a person's whole repertoire. Engelbart says this reverberating chain is how our augmentation means have evolved since the first human brain."
+     },
+     {
+      "t": "Some factors multiply across every level",
+      "l": "Because many levels run at once, anything that touches all of them, like memory, computer help or unconscious motives, has a compounded effect.",
+      "b": "Basic powers such as memory and pattern perception affect every process, yet today's tools evolved for whole populations and are never fitted to an individual. A computer that helps at many levels, not just the bottom, compounds the same way.\n\nSo do unconscious processes. Clinical psychology suggests much daily action is prompted by non-rational motives that people mask with satisfying rationales. Early research may simply have to work around this, and solving it may itself have to wait for augmented intellect."
+     },
+     {
+      "t": "Deliberate research can outrun slow evolution",
+      "l": "Left alone, tools and habits co-evolve slowly through the market; a focused, system-wide research effort could drive the same evolution much faster.",
+      "b": "Normally new equipment trickles in, people change their ways a little at a time, and only slowly do those changes create markets for more radical tools. The copying typewriter, the up-and-down ripples and the compounding factors all show how much is left on the table.\n\nResearch that explores integrated changes across the whole hierarchy, and demonstrates the gains, could guide product development and create demand for radical equipment such as a personal computer. No single analytic theory can judge such a system, so it must be studied by experiment.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A computer partner makes thought fluid",
+    "l": "A computer with a screen, giving help minute by minute, lets a person build, rearrange, link and question their own thinking at a speed paper never allowed.",
+    "c": [
+     {
+      "t": "Bush's memex foresaw linked trails",
+      "l": "In 1945 Vannevar Bush imagined a desk that stored a person's whole library and let any item be tied to another, building trails of thought.",
+      "b": "Bush worried that research was piling up faster than anyone could consult it, and that indexing was artificial while the mind works by association. His memex used microfilm, screens and levers, and its essential feature was tying two items together into associative trails.\n\nTrails could be copied and handed to a friend, encyclopedias could come with trails built in, and a new profession of trail blazers might arise. Engelbart notes that without the memex's speed, the limits of memory and patience would make such trails unusable in practice.",
+      "e": "Bush's user builds a trail on why the short Turkish bow beat the English longbow, with side trails on elasticity, and years later passes a copy to a friend."
+     },
+     {
+      "t": "Notecards showed both promise and limits",
+      "l": "Engelbart's own edge-notched card system let him shuffle small kernels of thought, but trying to write one memo showed how quickly manual means bog down.",
+      "b": "Each card held one small kernel: a fact, idea or worry, with notches for categories and source numbers, so a needle could pull out related cards. It worked as a workspace, not just a file, and its price was the time and energy spent handling artifacts.\n\nWhen he used it to plan a memo, the cards split into specification, organization and content groups, each with its own subgroups. Copying and rearranging statements was tedious, and he could not keep track of which considerations linked to which statements. He wanted a copying device and Bush-style trails."
+     },
+     {
+      "t": "Joe's workstation shows it in action",
+      "l": "A fictional guide named Joe demonstrates a future workstation, showing how many small new abilities combine into a very different way to work.",
+      "b": "Engelbart switches to a story because abstract terms could not carry the feel. Joe works at two nearly flat screens like drafting tables, with a chord keyset for each hand and a light pen. At first the visitor cannot make sense of anything on the screens, which flicker and change far faster than expected.",
+      "c": [
+       {
+        "t": "Text that rearranges itself instantly",
+        "l": "Typing, deleting, moving and reshaping text happens in a blink, so the record of your thoughts can keep pace with your thinking.",
+        "b": "Joe's chord keyset gives over a thousand one-stroke signals, used as abbreviations for common words and endings, so he can enter about 180 words a minute. With the light pen he deletes, moves and transposes words or paragraphs, and the text always looks freshly retyped.\n\nEven a trivial-looking feature, instant dictionary lookup, turns out to matter at higher levels, where precise terms count and a trip to a reference book would break the flow. The visitor feels elated at being free to juggle the record of his thoughts.",
+        "e": "The visitor dictates rough remarks, then groups four under a heading and slots a new sentence in between two others, each in a moment."
+       },
+       {
+        "t": "Arguments are networks, not lines",
+        "l": "Reasoning only looks serial because paper forces it into a line; linking each statement to what it rests on reveals a network you can explore.",
+        "b": "An argument is sequential, since some statements must come after others, but not serial: one statement may rest on several scattered earlier ones. Joe links each statement to its antecedents, and reversing the links shows its consequents.\n\nThe display can answer three questions about any statement: *What's this*, *How come*, and *So what*. The computer draws the argument as a branching network, with detail on one screen and the big picture on the other. Whole projects become one large symbol structure, and others' structured work becomes far faster to digest."
+       },
+       {
+        "t": "Plans and processes you can build and tune",
+        "l": "Plans, procedures and programs become structures you design, monitor and revise, so you waste less effort on steps that go nowhere.",
+        "b": "One researcher claimed that about a tenth of the day's little steps produced nine tenths of the progress. Joe insists an augmented worker must be able to build processes, much as a workshop user must be able to adjust tools and change drill sizes. Plans are tagged with what each step depends on, so the computer can check, for instance, whether two steps can safely swap order.\n\nA monitoring package interrupts him for five minutes each hour to review how he is working. He says he is never at a loss for what to do next, and sets sentinel processes to watch for ideas that might clear a blocked problem later."
+       },
+       {
+        "t": "The computer becomes a reasoning clerk",
+        "l": "Given precisely structured work in a precise language, the computer can answer questions, check consistency, define categories and even lead the human through analysis.",
+        "b": "Joe compares it to a specialist assistant who knows every manual but has no theory: he handles routine rules and hands you the steps that need a larger view.\n\nThe team built careful categories, a precise artificial language awkward to speak but unambiguous on screen, and processes that ask the human questions to pin down what a new concept means. The roles even reverse: the computer installs tags and links for the human's benefit."
+       },
+       {
+        "t": "Teams think together in one structure",
+        "l": "Several people working on a shared structure at once, each free to branch, merge and flag disagreements, can be far more effective than individuals.",
+        "b": "Two people can duplicate a section, reshape their own versions and merge them later. Objections are attached right where the disagreement lies, tagged for later resolution, and nobody dominates since no one has to wait to be heard.\n\nTeams from different fields can swap in their own definitions for each other's terms, lowering the language barrier. Joe reports three augmented people working together being more than three times as effective as one, and expects the effect on groups to exceed the effect on individuals."
+       },
+       {
+        "t": "Many little changes add up to new power",
+        "l": "None of the tricks is impressive alone; together they change the small things you do so much that wholly new things become possible.",
+        "b": "Fast text handling makes networks of argument practical, networks make plans and processes inspectable, precise structure lets the computer reason as a clerk, and shared structure carries all of it into teamwork. Joe's point is that people wait for something dazzling while the real change is in the little things.\n\nIn the story, people from fields as different as law and biology gained real new capability after only fifteen hours of computer-taught training.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Freedom to think in a disorderly way",
+      "l": "Because real understanding grows by trial, backtracking and shifting plans, the computer's deepest gift is making disorderly thinking cheap.",
+      "b": "In complex situations, possibilities open up and plans shift as comprehension grows; solutions do not wait at the end of a straight path. Paper and pencil punish this heavily, because every change costs effort and tracking the branches would bog down completely.\n\nBush's trails, Engelbart's cards and Joe's workstation all point the same way: let the human be as messy as thinking actually is, and give both the working and the managing roles fast, flexible symbol structures.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Augment the augmenters first",
+    "l": "The research should start by boosting its own researchers, so every gain speeds up the hunt for the next one.",
+    "c": [
+     {
+      "t": "Test, build tools, then build real systems",
+      "l": "The program has three goals: test the hypothesis, develop the craft of designing augmentation, and deliver working systems to people facing critical problems.",
+      "b": "The hypothesis is that human intellectual effectiveness depends on factors open to direct redesign. If a test and calibration of the gains come out well, the work can move on to better and better augmentation systems. Engelbart admits the goals are idealized."
+     },
+     {
+      "t": "Experiment on the whole system at once",
+      "l": "Study all the factors together in a laboratory with a full computer-backed display, rather than isolating variables one by one.",
+      "b": "The approach should be empirical and total-system: coordinated study and invention across language, artifacts and method, with experiments that let them interact realistically. The lab should not skimp on equipment, because the only way to learn what a feature is worth is to try it.\n\nThe computer should serve the online worker first. If it must be shared to save money, share it only with offline jobs it can drop whenever the worker needs attention."
+     },
+     {
+      "t": "Start with computer programmers",
+      "l": "Programmers make ideal first subjects: their work is solo, testable, already computer-based, and central to augmentation research itself.",
+      "b": "- They can solve large, realistic problems without needing other people or big reference files.\n- Their results face a clear test: does the program work?\n- Their working data is already in computer form, and they already think in formal methods.\n- Programming is demanding intellectual work, so gains there are a real test.\n- Better programming directly speeds the augmentation research."
+     },
+     {
+      "t": "Researchers improve their own tools",
+      "l": "Because augmentation researchers themselves do complex intellectual work, each tool they build can be turned back on their own research.",
+      "b": "Engelbart suggests a group of four to six people who start by building the ability to compose and modify simple symbol structures, then work up through intermediate skills to programming. Their assignment is to make themselves more effective at their own job.\n\nHis regeneration diagram, an image in the report, shows the output of the research looping back as the researchers' tools and techniques."
+     },
+     {
+      "t": "Quick scaffolding before careful engineering",
+      "l": "Build rough improvements fast and climb for a view, rather than carefully riveting a structure that the view from higher up may make obsolete.",
+      "b": "A guiding precept is to pursue the quickest gains first and use the extra effectiveness to chase the next ones. Engelbart once wanted controlled experiments, trained subjects and careful measurement from day one. Now he asks only for enough method to tell when effectiveness has improved and to compare two innovations.\n\nIf the gains are real, no careful measurement will be needed to see them. If nothing is obvious after a year or so, it is time to bring in more science, with better orientation about where to apply it."
+     },
+     {
+      "t": "Then a toolkit for every field",
+      "l": "Later, separate groups would build research tools, design practical systems for real users, and release a general toolkit plus a toolmaker's kit.",
+      "b": "Once the hypothesis holds, the program splits: one group develops tools for the researchers, another adapts lab systems to real-world budgets and workplaces, starting with programmers. A planned general system, CAUG-I, would give any problem solver basic tools for structuring arguments, plans and files, plus the tools to extend them to their own job and style.\n\nThe work could also guide equipment makers; for example, reference information may prove far more valuable stored in computer-readable form than on microfilm. The total program appears as a diagram, which is an image in the report."
+     },
+     {
+      "t": "Research that lifts itself by its bootstraps",
+      "l": "Feeding each result back into the researchers' own tools makes the program climb the scale of intellectual capability under its own power.",
+      "b": "The goals set the direction, the whole-system lab and the programmer focus make testing practical, self-applied tools close the loop, rough scaffolding keeps the loop fast, and the later phase carries the products out to the world. Engelbart's word for the core is regeneration: positive feedback from research results into the means the researchers use.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Start now and keep the cycle turning",
+    "l": "Because problem-solving power is society's most important resource and we already have the means to boost it, serious work should begin immediately and keep improving itself.",
+    "b": "We are already augmented systems, intelligence is organization, symbol tools shape thought, changes ripple and compound, the computer makes thought fluid, and a bootstrapping program turns all this into self-accelerating progress. From these Engelbart draws his conclusions: act now, on an aggressive scale, in many research communities.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Problem-solving power is society's key resource",
+      "l": "Every other resource depends on people's ability to solve problems, so any way to boost that ability deserves the most serious attention.",
+      "b": "Population and output are growing fast, but the complexity of our problems grows faster still, and solutions are needed ever more urgently as activity becomes global. A science that could couple directly to the growth of problem-solving power deserves, in his words, doubly serious consideration."
+     },
+     {
+      "t": "No need to wait for theory or better machines",
+      "l": "We do not have to understand how the brain works or build smarter, faster computers first; useful systems can be built with what exists.",
+      "b": "Basic research on the mind and better machines will continue without end and can be folded in later. Starting now gives direction to those pursuits and, better still, gives improved problem-solving power to carry them out."
+     },
+     {
+      "t": "Getting the tools adopted may be the hardest part",
+      "l": "Even once the tools work, getting people who face society's critical problems to adopt them could become the most critical problem of all.",
+      "b": "Engelbart's total program includes an activity devoted to spotting critical problems, making the people able to act on them aware of the new methods, and handling the business of building, staffing and training for real systems."
+     },
+     {
+      "t": "Treat neural power like nuclear power",
+      "l": "We fund whole disciplines to understand and harness nuclear power; a discipline to harness human intellect deserves at least as much.",
+      "b": "The report ends as an open plea to researchers and to those who fund and direct them, arguing that in the long run the power of the human intellect matters more than nuclear power. If they reject his framework, he asks that they at least work seriously toward a better one."
+     },
+     {
+      "t": "A discipline that improves itself",
+      "l": "The aim is a dynamic discipline producing a continuous cycle: better understanding of the problem, better ways to build augmentation, and better systems for the world's problem solvers and for its own workers.",
+      "b": "The size of the resource gives the reason, the fact that we need not wait gives the timing, the adoption problem marks the real bottleneck, and the nuclear comparison sets the scale of commitment. Together they call not for one project but for a field whose own output keeps making it stronger.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ }
+}

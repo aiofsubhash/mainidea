@@ -1,0 +1,357 @@
+{
+ "slug": "sen-possibility-of-social-choice",
+ "title": "The Possibility of Social Choice",
+ "author": "Amartya Sen",
+ "year": "1998",
+ "kind": "talk",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Nobel Lecture, December 8, 1998, as printed in Les Prix Nobel (Economic Sciences 1998); page numbers are the printed pages 178 to 202"
+ },
+ "tree": {
+  "t": "Fair group judgments are possible with richer information",
+  "l": "We can reason coherently about what is good for a whole society, as long as we stop throwing away information about how people's situations compare.",
+  "b": "**Social choice** is the study of how to turn many people's views and interests into one judgment about the group: 'society prefers this', 'this policy is better', 'poverty went up'.\n\nFor two centuries the field produced gloomy results, capped by Kenneth Arrow's famous impossibility theorem. Sen argues the gloom came from a self-imposed diet of too little information, mostly a ban on comparing one person's well-being with another's. Put that information back, and the impossibilities give way to workable rules for judging welfare, poverty, inequality and liberty.",
+  "q": "The possibility of constructive welfare economics and social choice … turns on the need for broadening the informational basis of such choice.",
+  "p": 201,
+  "e": "A committee designing a horse may end up with a centaur, but a society can still judge that a famine is worse than a rich family's minor loss.",
+  "c": [
+   {
+    "t": "Born in the Enlightenment and the Revolution",
+    "l": "The formal study of group decisions began with French mathematicians around the French Revolution, who hoped to build a rational social order.",
+    "k": "context",
+    "b": "People have puzzled over collective decisions for a long time: Aristotle and the Indian thinker Kautilya both did so in the fourth century BC. But the mathematical discipline started with Borda (1781) and Condorcet (1785), who studied voting rules.\n\nTheir aim was to avoid both instability and arbitrariness in group decisions. History was less patient than theory: the Revolution turned into the Terror, and several of these theorists died in it. Lewis Carroll later worked on the same voting puzzles. Arrow revived and formalized the field in 1951. Sen gives this lecture on receiving the 1998 Nobel prize for work in welfare economics, social choice, distribution and poverty.",
+    "q": "this included Condorcet who took his own life when it became quite likely that others would do it for him",
+    "p": 180
+   },
+   {
+    "t": "The field inherited a deep pessimism",
+    "l": "From Condorcet to Arrow, careful analysis kept showing that adding up individual preferences breaks down.",
+    "c": [
+     {
+      "t": "Majority rule can go in circles",
+      "l": "A majority can prefer A to B, another majority B to C, and yet another C to A, so there is no consistent winner.",
+      "b": "This is the **Condorcet paradox**. Each individual voter is perfectly consistent, but the group, voting pair by pair, is not. Whichever option you pick, a majority prefers some other one.",
+      "q": "majority rule can be thoroughly inconsistent, with A defeating B by a majority, B defeating C also by a majority, and C in turn defeating A, by a majority as well.",
+      "p": 180,
+      "e": "Three friends ranking pizza, sushi and tacos in rotating orders can each find a majority against any choice the group settles on."
+     },
+     {
+      "t": "Arrow: mild rules, only a dictator works",
+      "l": "Arrow proved that no rule for combining individual rankings can meet a few very reasonable conditions at once, except a dictatorship.",
+      "b": "Arrow's conditions, loosely put:\n\n- **Pareto efficiency**: if everyone prefers X to Y, so does society.\n- **Nondictatorship**: no single person decides everything.\n- **Independence**: society's choice between some options depends only on how people rank those options.\n- **Unrestricted domain**: the rule must give a complete, consistent ranking for every possible pattern of individual preferences.\n\nNo rule satisfies all four (with at least two people and three options). A dictatorship escapes the inconsistency, but in politics it kills participation and in welfare economics it ignores everyone else's interests. The result seemed to doom social appraisal to being either arbitrary or despotic.",
+      "q": "Only a dictatorship would avoid inconsistencies",
+      "p": 181
+     },
+     {
+      "t": "Welfare economics starved itself of information",
+      "l": "Economists stepped by step threw out the information they would need to judge whether one social state is better than another.",
+      "c": [
+       {
+        "t": "Utilitarianism counts totals, ignores shares",
+        "l": "Bentham's approach adds up everyone's happiness and does not care how unequally it is spread.",
+        "b": "Classical welfare economics (Edgeworth, Marshall, Pigou) followed Bentham: society is better off when total utility, roughly total satisfaction, is higher. That ignores distribution. Worse, someone who gets less enjoyment out of each dollar, say because of a disability, should get *less*, since giving to them raises the total less.\n\nStill, utilitarianism did one valuable thing: it compared gains and losses across different people, which voting theory never did.",
+        "q": "a person who is unlucky enough to have a uniformly lower capability to generate enjoyment and utility out of income … would also be given … a lower share of a given total.",
+        "p": 182
+       },
+       {
+        "t": "Comparing people's welfare was banned",
+        "l": "In the 1930s economists decided that comparing one person's happiness with another's was unscientific, and dropped it.",
+        "b": "Instead of attacking utilitarianism for ignoring inequality, as Rawls later would, critics led by Lionel Robbins, influenced by logical positivism, said no one can see inside another mind, so interpersonal comparisons have no scientific basis. That left only each person's own ranking of options, which is basically the same information a ballot gives.",
+        "p": 182
+       },
+       {
+        "t": "Pareto alone says nothing about fairness",
+        "l": "The 'new welfare economics' only called a change better if it helped someone and hurt no one.",
+        "b": "A **Pareto improvement** makes at least one person better off and nobody worse off. A state is **Pareto efficient** when no such improvement is left. Almost any real choice involves winners and losers, so this test is silent on nearly every question of distribution. Bergson and Samuelson saw that something more was needed, which led straight to Arrow's framework.",
+        "q": "This criterion takes no interest whatever in distributional issues",
+        "p": 183
+       },
+       {
+        "t": "Welfare judgments shrank to voting data",
+        "l": "Once comparisons were banned, judging social welfare used the same thin information as an election, and inherited all its paradoxes.",
+        "k": "join",
+        "b": "Utilitarianism already ignored distribution. Banning interpersonal comparisons removed even its one useful input. Pareto filled the gap with a test that cannot handle conflict. Together they reduced welfare economics to ranking-only information, exactly the setting where Condorcet's cycles and Arrow's theorem bite.",
+        "p": 183
+       }
+      ]
+     },
+     {
+      "t": "Impossibility looked like an obituary",
+      "l": "By the 1960s welfare economics seemed dead, because every fair way of judging society appeared doomed to inconsistency.",
+      "k": "join",
+      "b": "Voting cycles showed the problem in elections, Arrow's theorem generalized it, and welfare economics had narrowed itself into the same trap. William Baumol remarked in 1965 that statements about welfare economics resembled obituary notices. The question Sen asks is whether that reading was justified.",
+      "p": 181
+     }
+    ]
+   },
+   {
+    "t": "Impossibility results need careful reading",
+    "l": "Impossibility theorems are real and useful, but they do not show that reasoned social choice is hopeless.",
+    "c": [
+     {
+      "t": "Formal proof catches what intuition misses",
+      "l": "Math is essential here, because combinations of plausible values can clash in ways no one would guess, yet the math must stay tied to real concerns.",
+      "b": "Skeptics of mathematical economics are understandable but wrong in this field. Nobody would have guessed Arrow's theorem from common sense. Sen also insists the reverse: formal results must be explained openly and connected to real questions. His own main book alternates formal 'starred' chapters with informal ones.",
+      "q": "Our deeply felt, real-world concerns have to be substantively integrated with the analytical use of formal and mathematical reasoning.",
+      "p": 184
+     },
+     {
+      "t": "Possibility lives next door to impossibility",
+      "l": "Pinning down one exact rule means adding conditions until just one option is left, so you always stand one step from impossibility.",
+      "b": "If your conditions allow many rules, you add more conditions to narrow them down. Stop just before none survive and you have a unique rule. Sen calls this **brinkmanship**. So any precisely derived rule will have impossibility results right beside it. That closeness says nothing about the field being fragile. The real question is whether the conditions are reasonable.",
+      "q": "No conclusion about the fragility of social choice theory (or its subject matter) emerges from this proximity.",
+      "p": 185
+     },
+     {
+      "t": "Consistency depends on real preference patterns",
+      "l": "Majority voting breaks down for some patterns of preferences and works fine for others, so how a society is actually divided matters.",
+      "b": "Arrow demanded a rule that works for *every* conceivable pattern of preferences. But real patterns vary. Sen and Pattanaik (1969) found the exact conditions under which majority rule stays consistent. They are demanding, and often violated, but not always.\n\n- When people just fight over shares, like dividing a cake where each wants more, majority rule cycles badly.\n- When a society is united by outrage, for example at a government that lets a famine happen, voters can be consistent.\n- Parties, debate, give and take, and shared values like fairness also make decisions more coherent.",
+      "e": "No famine has ever happened in an independent democracy with a free press, partly because famine produces exactly this kind of united public anger.",
+      "p": 186
+     },
+     {
+      "t": "Impossibility invites engagement, not resignation",
+      "l": "The theorems mark where the trouble lies and point to what must change, instead of ending the inquiry.",
+      "k": "join",
+      "b": "Formal work showed the impossibilities, and formal work can show the way out. Their nearness to possibility results means they are boundary markers, not death sentences. And because inconsistency depends on situations, we can study when agreement emerges. The next step is to ask which condition is doing the damage: the information the rules are allowed to use.",
+      "q": "Arrow’s powerful “impossibility theorem” invites engagement, rather than resignation",
+      "p": 200
+     }
+    ]
+   },
+   {
+    "t": "Comparing people's well-being breaks the deadlock",
+    "l": "Allowing the judgment that one person is worse off than another is enough to escape Arrow's impossibility.",
+    "c": [
+     {
+      "t": "Voting is the wrong tool for welfare",
+      "l": "Voting fits elections and committees, but it cannot tell us how well off a society is.",
+      "b": "Two reasons:\n\n- **Participation**: people who don't vote vanish from the result, and low turnout groups, such as African Americans in the US, are underrepresented. A welfare judgment cannot ignore the quiet.\n- **Missing information**: a ballot ranks options but never says who is better or worse off. Without that, you cannot address distribution at all.\n\nArrow's conditions, taken together, quietly force the rule to be voting-like, which is why his theorem applies to this class.",
+      "q": "the interests of the less assertive cannot be simply ignored.",
+      "p": 187
+     },
+     {
+      "t": "Comparisons can be built in rigorously",
+      "l": "Interpersonal comparisons can be stated with exact axioms and fitted into social choice rules, not left as vague hunches.",
+      "b": "Sen's framework of **social welfare functionals** lets the rule take in information about how people's well-being compares, with 'invariance conditions' stating precisely what kind of comparison is allowed. So the first worry, that comparisons would turn analysis into a riot of confusion, has a firm answer.",
+      "p": 188
+     },
+     {
+      "t": "Rough comparisons are often enough",
+      "l": "We don't need exact measurements of everyone's happiness, only partial comparisons, and these often settle real decisions.",
+      "b": "**Partial comparability** sits between 'everything comparable' and 'nothing comparable'. Its degree can even be stated exactly. Many social decisions need only a little of it.",
+      "e": "We can be sure Nero's pleasure from Rome burning was smaller than the combined loss of all the other Romans, without matching each person's utility one to one.",
+      "q": "Thus the empirical exercise need not be as ambitious as it is sometimes feared.",
+      "p": 189
+     },
+     {
+      "t": "Ranking levels is enough, intensity alone is not",
+      "l": "Knowing how strongly each person feels doesn't help, but knowing who is better off does escape Arrow's result.",
+      "b": "A striking contrast. Allowing **cardinal** utilities, meaning how much each person likes things, but without comparing people, leaves Arrow's theorem fully intact. Yet even **ordinal** interpersonal comparison, simply 'A is worse off than B', is enough to break it. The surviving rules form a small class, but they satisfy all of Arrow's conditions and can care about inequality.",
+      "q": "The additional informational availability allows sufficient discrimination to escape impossibilities of this type.",
+      "p": 189
+     },
+     {
+      "t": "Fairness-sensitive judgments become coherent",
+      "l": "With comparisons allowed, we get a whole family of consistent rules that can weigh equity as well as efficiency.",
+      "k": "join",
+      "b": "Voting can't see who is worse off. Rigorous, partial, level-based comparisons supply exactly that missing piece. The result is not one magic rule but many, differing in how much they care about equality and what information they need. Sen used this broadened framework to build measures of inequality, poverty, distribution-adjusted national income, and environmental value.",
+      "p": 190
+     }
+    ]
+   },
+   {
+    "t": "Compare what? Advantage beyond happiness",
+    "l": "Once comparisons are allowed, the key question is what to compare, and mental states like pleasure are a poor guide.",
+    "b": "The formal framework works with any measure of individual advantage, not just utility. The old rejection of comparisons assumed they had to be about states of mind.",
+    "q": "The foremost question to be addressed is this: interpersonal comparison of what?",
+    "p": 190,
+    "c": [
+     {
+      "t": "Even feelings can be roughly compared",
+      "l": "We understand other people's minds only by comparing them with our own, so a total ban on comparing feelings is hard to defend.",
+      "b": "The philosopher Donald Davidson argued this. Such comparisons are imprecise, but precision isn't needed. So even on its home ground, the positivist case was overstated.",
+      "q": "it is difficult to see how people can understand anything much about other people’s minds and feelings, without making some comparisons with their own minds and feelings.",
+      "p": 191
+     },
+     {
+      "t": "Happiness adapts to deprivation",
+      "l": "People in hopeless situations often lower their desires and find small joys, so their happiness hides how deprived they are.",
+      "b": "Sen's examples: a destitute person, an exploited laborer, a subjugated housewife, a citizen under tyranny. Each may make peace with their lot and adjust desires to what is feasible. Measured by pleasure or desire fulfillment, they may look fine. This is a strong ethical reason not to lean only on mental states.",
+      "q": "But her success in such adjustment would not make her deprivation go away.",
+      "p": 191
+     },
+     {
+      "t": "Resources matter in their own right",
+      "l": "Income and general-purpose goods are worth comparing directly, not just for the feelings they produce.",
+      "b": "John Rawls judged advantage by **primary goods**: things like income, rights and opportunities that help with almost any life plan. This avoids the adaptation trap, since a contented poor person still has little.",
+      "q": "general-purpose resources that are useful for anyone to have no matter what her exact objectives are.",
+      "p": 192
+     },
+     {
+      "t": "Capabilities: freedom to live as one values",
+      "l": "Sen judges advantage by what a person is actually able to do and be, since people turn the same resources into very different lives.",
+      "b": "Owning resources is not the end point. A disabled person may need far more income to get around than someone else. So Sen looks at **capabilities**: the real freedoms a person has to live the life they have reason to value. It focuses on freedom, not just the outcome a person ended up with, which suits responsible adults. Comparisons may be partial, often where different viewpoints agree, but that still changes a lot.",
+      "q": "judging individual advantage in terms of the respective capabilities, which the person has, to live the way he or she has reason to value.",
+      "p": 192
+     },
+     {
+      "t": "Many imperfect methods each add light",
+      "l": "Spending data, surveys, living-condition studies, basic needs and human development indices all offer usable comparisons despite flaws.",
+      "b": "Sen refuses to insist on one method. Approaches include:\n\n- inferring well-being from household spending patterns\n- asking people questions about relative well-being\n- Scandinavian surveys of living conditions\n- the 'basic needs' literature\n- the UN's Human Development Reports, led by Mahbub ul Haq\n\nEach has weaknesses, and people will weigh them differently.",
+      "q": "It is easy enough to pick holes in each of these methodologies",
+      "p": 193
+     },
+     {
+      "t": "A broad, plural base links theory and practice",
+      "l": "The abstract move to richer information and the practical work of measuring living conditions turn out to be the same project.",
+      "k": "join",
+      "b": "Feelings are comparable but unreliable because they adapt. Resources are sturdier but miss conversion differences. Capabilities capture real freedom. Empirical methods make all of this measurable, imperfectly. The broadened theory is general enough to host any of them, so high theory and practical economics move together, and the gloom lifts.",
+      "q": "the possibilities of practical welfare economics and social choice have been immensely widened through these innovative, empirical works.",
+      "p": 193
+     }
+    ]
+   },
+   {
+    "t": "Poverty, famine and gender show the payoff",
+    "l": "Applying richer information to real problems gives better diagnoses than income counts or happiness alone.",
+    "c": [
+     {
+      "t": "Poverty is capability deprivation",
+      "l": "Being poor is lacking the chance to live a minimally decent life, which low income causes but doesn't fully capture.",
+      "b": "Someone well above the poverty line who needs kidney dialysis may still be deprived. Income matters a lot in a market economy, but people convert it into a decent life at different rates. Four sources of variation:\n\n- **Personal**: proneness to illness, disability.\n- **Environmental**: living in a flood or storm zone.\n- **Social climate**: crime, disease in the area.\n- **Relative deprivation**: being poor in a rich society can block taking part in community life, an idea from Adam Smith.\n\nIncome data won't disappear, since it is often what we have, but it should be read with these in mind.",
+      "q": "seeing poverty as a serious deprivation of certain basic capabilities.",
+      "p": 194
+     },
+     {
+      "t": "Famines come from collapsed entitlements",
+      "l": "People starve when they lose the means to get food, which can happen even when there is plenty of food around.",
+      "b": "An **entitlement** is what a person can command, by buying, growing or receiving. If farm laborers lose work, or craftsmen lose customers, their real income collapses and they starve, even with food supply unchanged. The Bengal famine of 1943, Ethiopia 1973 and Bangladesh 1974 happened with little or no fall in food output. Here income is the right lens, more immediate and usable than finer capability detail, and it points to better remedies.",
+      "q": "famines can occur even without any major decline, possibly without any decline at all, of food production or supply.",
+      "p": 195
+     },
+     {
+      "t": "Counting the poor is not enough",
+      "l": "A good poverty measure must notice how far below the line people are and how unevenly hardship is shared.",
+      "b": "The standard **head count** just counts people under the poverty line. It can't tell whether the poor are slightly short or desperately short. Combining individual deprivations into one number is itself a social choice problem, and axioms can capture these concerns. Sen derived such a measure (later improved by Shorrocks). The result is not an impossibility but many workable measures, and picking one exactly again needs the brinkmanship of adding axioms.",
+      "q": "we face here an embarrassment of riches (the opposite of an impasse or an impossibility)",
+      "p": 197
+     },
+     {
+      "t": "Gender inequality hides behind contentment",
+      "l": "Women in unequal societies may not report or even feel their deprivation, so measuring feelings misses it.",
+      "c": [
+       {
+        "t": "Family life recruits the ill-treated as allies",
+        "l": "Women may work harder and get less food and care, yet accept it as normal because quiet norms make it seem natural.",
+        "b": "Family cohesion depends on perceptions, and when unequal norms dominate, the sense that something is unjust may simply be missing. So the deprivation never registers as discontent.",
+        "q": "the culture of family living tends to put a premium on making allies out of the ill treated.",
+        "p": 197
+       },
+       {
+        "t": "Self-reported health can run backwards",
+        "l": "The worst-off groups and places often report the least illness, because they've learned not to expect better.",
+        "b": "In Sen's survey of post-famine Bengal in 1944, widows hardly ever reported being in 'indifferent health', while widowers complained massively. Across Indian states, those with the worst schools and health care report the least illness, and well-served Kerala reports the most.",
+        "p": 197
+       },
+       {
+        "t": "Measure real deprivation, not reactions to it",
+        "l": "Undernutrition, diagnosed illness, illiteracy and excess deaths reveal what contented answers conceal.",
+        "k": "join",
+        "b": "Because norms make the ill-treated accept their lot and even misreport their health, the mental metric fails. Observable data, such as the 'missing women' implied by unusually high female mortality, show the inequality. These comparisons fit naturally inside the broadened social choice framework.",
+        "q": "The indigent peasant who manages to build some cheer in his life should not be taken as nonpoor on grounds of his mental accomplishment.",
+        "p": 197
+       }
+      ]
+     },
+     {
+      "t": "The problem chooses the information space",
+      "l": "Each question calls for its own kind of comparison: income for famines, capabilities for poverty, observed outcomes for gender.",
+      "k": "join",
+      "b": "Poverty needs capability information because conversion varies. Famine analysis is best served by income and entitlements. Poverty measurement needs data on depth and spread. Gender analysis needs objective outcomes because feelings mislead. In every case a broader information base turns an apparent impasse into a range of good answers.",
+      "q": "The nature of the problem tends to identify the particular “space” on which the analysis has to concentrate.",
+      "p": 196
+     }
+    ]
+   },
+   {
+    "t": "Liberty needs a different kind of broadening",
+    "l": "Sen's own 'liberal paradox' shows that not every impossibility is solved by comparing well-being; some need information about values.",
+    "c": [
+     {
+      "t": "Minimal liberty clashes with Pareto",
+      "l": "Giving each person even a tiny private sphere of choice can conflict with following what everyone unanimously prefers.",
+      "b": "This is Sen's 1970 result, the **impossibility of the Paretian liberal**. If each person decides at least some purely personal matters, and society always follows unanimous preferences, then for some patterns of preferences these two demands contradict each other.",
+      "q": "The theorem shows the impossibility of satisfying even a very minimal demand for liberty when combined with an insistence on Pareto efficiency",
+      "p": 198
+     },
+     {
+      "t": "Liberty means both opportunity and process",
+      "l": "Freedom is about getting what you would choose in your own life and also about being the one in charge of choosing.",
+      "b": "The **opportunity aspect** is achieving what you would choose in your private domain. The **process aspect** is being directly in control of those choices, whatever results. Social choice theory focused on opportunity, and critics like Sugden were right that this is incomplete. But ignoring opportunity and looking only at process, as some writers do, is the opposite mistake. Mill, Knight, Hayek and Buchanan all cared about effective liberty too.",
+      "q": "it can leave us directly in charge of choices over private domains, no matter what we may or may not achieve",
+      "p": 199
+     },
+     {
+      "t": "Comparing well-being won't resolve it",
+      "l": "Unlike Arrow's problem, this clash doesn't depend on who feels more strongly, so interpersonal comparisons don't help.",
+      "b": "Your claim over your private life rests on its being *yours*, not on how intensely others care about it. Pareto rests on everyone agreeing, not on how strongly they agree. So adding information about relative well-being doesn't touch the conflict.",
+      "q": "The force of one’s claims over one’s private domain lies in the personal nature of that choice",
+      "p": 200
+     },
+     {
+      "t": "Weigh liberty and unanimity with people's values",
+      "l": "The fix is to let each principle limit the other, guided by the trade-offs people themselves endorse.",
+      "k": "join",
+      "b": "Liberty has two sides, both matter, and the clash with Pareto can't be dissolved by well-being comparisons. So we need a judgment about acceptable priorities between personal liberty and overall desire fulfillment. That calls for information about people's political values, not just their desires. Formally this may mean a two-stage process: first settle the priorities, then choose among social states. It is still informational broadening, just of another kind.",
+      "q": "each of these claims as being qualified by the importance of the other",
+      "p": 200
+     }
+    ]
+   },
+   {
+    "t": "Pessimism came from too little information, too much precision",
+    "l": "The old despair rested on two mistakes, looking at too narrow a set of facts and demanding exact comparisons, and fixing both makes constructive social choice possible.",
+    "k": "join",
+    "b": "The early pessimism showed what fails, and impossibility read rightly points to what must change. Interpersonal comparisons break Arrow's deadlock. Capabilities and other measures say what to compare. Poverty, famine and gender show the method working. The liberal paradox shows broadening can take other forms too. Put together, informational broadening is the general way out.",
+    "q": "The pessimism about the possibility of interpersonal comparisons … was ultimately misleading for two distinct reasons.",
+    "p": 201,
+    "c": [
+     {
+      "t": "The information base was too narrow",
+      "l": "Fixating on mental states blocked out a wealth of facts about people's real well-being, freedoms and opportunities.",
+      "b": "Comparisons can be made in many sensible ways, based on health, income, education, freedom and more. Treating 'comparison' as only 'comparing feelings' made the task look impossible and also made it ethically blind to adapted deprivation.",
+      "q": "An overconcentration on comparisons of mental states crowded out a plethora of information",
+      "p": 201
+     },
+     {
+      "t": "Exactness was demanded where rough will do",
+      "l": "Partial comparisons are enough to pick a best option, or at least to narrow the field of acceptable ones.",
+      "b": "Partial comparability can often identify an optimal choice outright. Even when it can't, it shrinks the set of options that nothing else beats, so decisions get much sharper.",
+      "q": "even partial comparisons can serve to enlighten the reasoned basis of welfare economics, social ethics, and responsible politics.",
+      "p": 201
+     },
+     {
+      "t": "Public concern already relies on comparisons",
+      "l": "We can't even make sense of worry about poverty, hunger, inequality or tyranny without judging some people worse off than others.",
+      "b": "The information behind our everyday moral judgments is exactly what formal social choice had banned. Bringing it into the formal analysis just makes theory match how people actually reason about society.",
+      "q": "We cannot even understand the force of public concerns about poverty, hunger, inequality, or tyranny, without bringing in interpersonal comparisons in one form or another.",
+      "p": 201
+     },
+     {
+      "t": "Injustice can be named without arbitrariness",
+      "l": "With richer information, we can make reasoned, non-arbitrary judgments about poverty, inequality and tyranny, which is what was at stake all along.",
+      "k": "join",
+      "b": "If the impossibility reading had held, every claim of injustice could be dismissed as arbitrary or despotic. Wider information, tolerance of partial comparison, and fidelity to the comparisons people already make together defeat that charge. Formal axioms and informal understanding of values both point this way, which shows the deep complementarity of formal and informal reasoning in the social sciences.",
+      "q": "It would not be possible to talk about injustice and unfairness without having to face the accusation that such diagnoses must be inescapably arbitrary or intellectually despotic.",
+      "p": 201
+     }
+    ]
+   }
+  ]
+ }
+}

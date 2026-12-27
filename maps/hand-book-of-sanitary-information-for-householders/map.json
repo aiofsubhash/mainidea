@@ -1,0 +1,390 @@
+{
+ "slug": "hand-book-of-sanitary-information-for-householders",
+ "title": "Hand-Book of Sanitary Information for Householders",
+ "author": "Roger S. Tracy",
+ "year": "1884",
+ "kind": "book",
+ "themes": [
+  "Body and health",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Project Gutenberg text of the 1884 D. Appleton edition. The text has no page markers, so citations give the chapter and section instead of a page."
+ },
+ "tree": {
+  "t": "A healthy home keeps decay and germs out",
+  "l": "Health depends on good air, food and water, and most household danger comes from breath, waste and disease germs getting back into what people breathe, eat and drink.",
+  "b": "Tracy treats the house as a machine for keeping people apart from what their own bodies, their fires and their neighbours throw off. Breath, excreta, rotting slops, damp ground and the discharges of the sick all foul the air. Leaky pipes and careless wells foul the water. Shopkeepers foul the food.\n\nThe book's answer has the same shape in every chapter: find the source, keep it out with a barrier, dilute or oxidize what can't be kept out, destroy the germs that escape, and test for trouble with simple means before calling an expert.",
+  "q": "Necessary to continued good health are GOOD AIR, GOOD FOOD, and GOOD WATER. It is the object of Sanitary Science to secure these.",
+  "p": "Opening, before Ch. I",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A New York City health inspector gathered scattered technical advice into one handbook because householders kept asking him the same questions.",
+    "k": "context",
+    "b": "Roger S. Tracy was Sanitary Inspector of the New York City Health Department. He calls the book mainly a compilation. It draws on the city's plumbing code, the National Board of Health's disinfection rules and the New York State Board of Health's 1881 to 1882 food survey.\n\nIt was written in 1884, in the middle of a scientific shift. Tracy speaks of bacilli and micrococci as the likely causes of contagion. Yet he also reports the older belief that typhoid and diphtheria might arise *de novo* from rotting sewage, and he treats 'sewer-gas' as a danger in its own right. The book stands with one foot in each theory.",
+    "q": "The preparation of this hand-book was suggested by persistent questioning about the matters it contains.",
+    "p": "Preface"
+   },
+   {
+    "t": "Indoor air is fouled from five sources",
+    "l": "People's breath, lamps and fires, sick bodies, rotting waste and the ground under the house all pour impurities into the air of a home.",
+    "c": [
+     {
+      "t": "Breath poisons a closed room",
+      "l": "Exhaled air carries carbonic acid and an unknown organic matter that smells, coats the walls and slowly sickens whoever keeps breathing it.",
+      "b": "Normal outdoor air holds about 4 parts of carbonic acid (carbon dioxide) in 10,000. A working man gives off a large volume of it each day, more when active than asleep.\n\nThe real poison, Tracy says, is a trace of organic matter in the breath. It is too small to analyse, but it leaves a sticky film on furniture and windows and causes the stale smell of a shut room. Because it can't be measured, carbonic acid is used as a stand-in: the smell appears around 7 parts in 10,000, and 10 parts is the most a dwelling should allow.\n\nLong exposure is blamed for anaemia, weakness and poor nutrition, which open the door to scrofula and consumption.",
+      "q": "What all systems reject can not be healthy for any",
+      "p": "Ch. I, Dangers of such Contamination",
+      "e": "A packed railway car measured in Boston held more carbonic acid than a badly ventilated sewer."
+     },
+     {
+      "t": "Lights burn the same air people breathe",
+      "l": "Candles, oil lamps and especially gas burners use up oxygen and add carbonic acid, so lighting a room is like crowding more people into it.",
+      "b": "Tracy gives a table of how much carbonic acid each kind of light makes per hour. Coal-gas burners are the worst. Stuffy evening parlours were not just full of people but full of flames.",
+      "q": "A five-foot gas-burner produces as much carbonic acid per hour as five men.",
+      "p": "Ch. I, Air"
+     },
+     {
+      "t": "Sick people shed living germs",
+      "l": "In contagious diseases the lungs and skin of the sick give off matter, probably living microscopic organisms, that grows into the same disease in others.",
+      "b": "The dangerous ones, roughly in order of how easily they spread, are smallpox, measles, scarlet fever, typhus and diphtheria. Milder ones are whooping cough, chicken-pox, mumps and German measles. Tracy adds that there is strong evidence consumption (tuberculosis) is contagious too, though less so.\n\nHe admits the exact nature of these poisons is mostly unknown, but the leading belief is that they are bacteria that multiply in the blood of whoever inhales them."
+     },
+     {
+      "t": "Sewer air carries poison and germs",
+      "l": "Rotting waste gives off gases that kill when strong and wear down health when weak, but the worst risk is the germs of cholera, typhoid and dysentery riding along with it.",
+      "b": "Sewer-gas holds sulphuretted hydrogen (the rotten-egg smell), marsh gas, carbonic acid and unknown organic matter. Concentrated, as in long-closed cesspools, it can knock a person unconscious. Diluted, it is blamed for loss of appetite, anaemia and lowered resistance to other illness.\n\nTracy ranks the gases below the germs. The discharges of people sick with cholera, typhoid or dysentery are poisonous, and sewer air can carry those living particles into a house. Bad drainage is also linked, more vaguely, to malaria and to wound infections in hospitals."
+     },
+     {
+      "t": "Damp ground breathes into the house",
+      "l": "The air in soil is rich in carbonic acid and decay products, and a house on wet ground draws it in through its cellar and furnace.",
+      "b": "Tracy quotes De Chaumont: ground water that stays deep is healthy, ground water near the surface is unhealthy, and ground water that rises and falls sharply is worst of all. Such soils are especially linked to consumption.",
+      "q": "a persistently high ground-water, less than five feet from the surface, is unhealthy",
+      "p": "Ch. I, Ground-air"
+     },
+     {
+      "t": "Every foul air is something thrown off",
+      "l": "All five sources are things that bodies, fires or decay reject, so the cure is always to carry them away, dilute them or keep them out.",
+      "k": "join",
+      "b": "Breath and lamps add waste gases. The sick add germs. Rotting excreta add gases and germs together. The ground adds decay from below. None of them can be wished away; each needs a matching defence. That sets up the rest of the book: ventilation for breath and lamps, drainage for waste, disinfection for the sick, a sealed cellar for the ground."
+     }
+    ]
+   },
+   {
+    "t": "Ventilation dilutes what can't be avoided",
+    "l": "Since people will always foul the air they breathe, a home needs a steady flow of fresh air to thin the impurities until nature can clean them up.",
+    "c": [
+     {
+      "t": "Oxygen and plants clean the open air",
+      "l": "Outdoors, oxygen slowly breaks down organic filth and plants take in carbonic acid and give back oxygen, but this only works if foul air is heavily diluted first.",
+      "b": "Animals and plants trade gases in a loop: animals breathe out carbonic acid, plants feed on it and return oxygen. The small amount always in the air is food for plants and harmless to people. Indoors there is no such recycling, so rooms must be flushed with outside air."
+     },
+     {
+      "t": "Warm air rises and drives the flow",
+      "l": "Heated air expands and lifts while cool air sinks, and these currents are the engine of ordinary ventilation.",
+      "b": "Tracy cites an estimate that an adult man needs about three thousand cubic feet of fresh air per hour, and a bedroom should give each sleeper at least twelve hundred cubic feet of space. The same physics later explains why sewer pipes of different lengths pull air one way in winter and the other in summer."
+     },
+     {
+      "t": "Bring air in high, without draughts",
+      "l": "Fresh air should enter near the ceiling and be aimed upward so it mixes before reaching anyone, while foul air is drawn out near the floor.",
+      "b": "Open windows are best when the weather allows. In cooler weather, draughts are dangerous to many people. Two cheap fixes:\n\n- Raise the lower sash a few inches and fill the gap at the sill with a board, so air enters between the two sashes and spouts toward the ceiling.\n- Make the top of the upper sash tilt inward to throw the incoming air upward.\n\nDouble windows also stop cold air sliding off the glass and sweeping the floor.",
+      "q": "As a rule, fresh air should enter a room near the ceiling, and foul air be removed near the floor.",
+      "p": "Ch. I, Ventilation"
+     },
+     {
+      "t": "Heating fights ventilation for fuel",
+      "l": "Every bit of foul air sent out takes heat with it, so the best ventilation at the least cost is a hard problem nobody has fully solved.",
+      "b": "- **Open fireplaces** change a room's air four or five times an hour, but waste most of the fuel's heat up the chimney and heat unevenly.\n- **Stoves and furnaces** barely ventilate at all.\n- **Fireplaces with a warm-air jacket**, like Galton's, pull fresh outside air past the hot flue and use far more of the fuel.\n\nTracy's preferred setup warms fresh air with a furnace or steam coils and pulls foul air out through a fireplace. Stove dampers belong where air enters the fire, never in the pipe, or they push smoke back into the room.",
+      "e": "A chimney that smokes is drawing downward, often because a taller chimney in the same house is pulling harder, or the room is too airtight to feed the fire."
+     },
+     {
+      "t": "Steer currents, pay for fresh air",
+      "l": "Good ventilation means using heat-driven currents on purpose, letting clean air in high and foul air out low, and accepting the fuel it costs.",
+      "k": "join",
+      "b": "Nature's cleaning needs dilution. Rising warm air supplies the motion. Careful inlets turn that motion into draught-free fresh air, and the heating system has to be chosen with both warmth and flow in mind. The trade-off between comfort and fuel is the price of breathing well indoors."
+     }
+    ]
+   },
+   {
+    "t": "Remove waste before it starts to rot",
+    "l": "Fresh slops and excreta are harmless, but decaying ones release gas and germs, so drainage must carry them away fast and let nothing come back.",
+    "c": [
+     {
+      "t": "Decay, not dirt, is the danger",
+      "l": "There is no proof fresh waste harms anyone, but once it decomposes its bubbling gases fling particles of filth into the air.",
+      "b": "Tracy contrasts people with animals. Animals leave their droppings far from where they live or bury them. Humans build pits beside the house and let waste pile up. Every method in the chapter is judged by one test: does it remove waste promptly, or stop it rotting, or speed up its oxidation?",
+      "q": "Man alone retains his excreta in carefully prepared receptacles near his place of residence, until the accumulation is so large that he is forced to remove it.",
+      "p": "Ch. II, Drainage"
+     },
+     {
+      "t": "Fit the disposal method to the place",
+      "l": "From the privy vault to the city sewer, each way of handling waste has its setting, and the worst is the one that lets waste sit near a well.",
+      "c": [
+       {
+        "t": "Privy vaults poison wells",
+        "l": "The cheap backyard pit should never be allowed, because it leaks into nearby wells and has spread typhoid again and again.",
+        "b": "If one is truly unavoidable, it must be watertight, small, emptied often, covered with fresh earth, and placed so ground water flows from the well toward the vault, never the other way. A movable tank emptied onto a field, or covered pails collected by the town, are better.",
+        "q": "Many an epidemic of typhoid fever has been unmistakably traced to this source.",
+        "p": "Ch. II, Drainage"
+       },
+       {
+        "t": "Dry earth digests waste",
+        "l": "An earth-closet covers each deposit with dry sifted soil, whose microbes break the waste down until the earth can be used again.",
+        "b": "A footnote explains the surprise: the earth's cleansing power comes from living organisms. Paralyse them with chloroform and the earth stops working; wash it out and they recover.\n\nPros: cheap, frost-proof, needs no water, hard to break. Cons: gathering and drying earth, frequent emptying, dust, and slops still need another outlet."
+       },
+       {
+        "t": "Water-carriage is the best yet",
+        "l": "Where there are sewers, flushing waste through pipes with water is the most convenient and economical way to get it far from people quickly.",
+        "b": "The system has three parts: bowls and sinks, the house pipes, and the public sewer. Tracy leaves sewers to the city and focuses on what the householder controls, the drainage inside the house."
+       },
+       {
+        "t": "Let grass roots eat country sewage",
+        "l": "Without sewers, a self-emptying flush tank can spread house waste through shallow open-jointed tiles under a lawn, where plants absorb it.",
+        "b": "The tank fills, then siphons itself empty in one rush, scouring the pipes. The tiles run just below the surface so the roots can reach the organic matter. A grease trap on the kitchen waste keeps congealed fat from clogging it."
+       },
+       {
+        "t": "One rule, many settings",
+        "l": "City houses use sewers, country houses add subsoil drainage, villages and farms use pails, tanks and earth, and the method changes but the aim does not.",
+        "k": "join",
+        "b": "Tracy's summary sorts every setting, down to seaside houses with no vegetation, by the same goal: waste must leave fast or be oxidized fast. The privy vault fails because it does neither. Earth closets, water-carriage and subsoil drainage each succeed in the place where they can do one or the other."
+       }
+      ]
+     },
+     {
+      "t": "Build plumbing as a sealed, vented system",
+      "l": "House drains must be tight against gas, quick to empty, open to fresh air, and cut off from the sewer and from drinking water.",
+      "c": [
+       {
+        "t": "Three essentials of house drainage",
+        "l": "Fixtures must be watertight and easy to clean, pipes must be gas-tight and fast-flowing, and nothing in the system may reach the house air or the drinking water.",
+        "b": "New York's 57 plumbing rules all serve these three aims. Pipes should be as direct as possible, of iron, joined with oakum and lead rather than cement or putty, and bent with gentle curves so waste never pools. Branches join at a slant so their flow follows the main current."
+       },
+       {
+        "t": "Water in a trap blocks sewer air",
+        "l": "A trap is a bend that holds a plug of water in the pipe, and a seal at least an inch deep stops gas and stops particles completely.",
+        "b": "Every sink, tub, basin and closet must have its own trap, close to the fixture. Tracy reviews many shapes: the simple S-trap is good, while D-traps, bell traps and bottle traps hold dirt.",
+        "q": "sewer-air passes through the water-seal in such minute quantities that it can not possibly harm any one, and that solid particles of matter can not pass at all.",
+        "p": "Ch. II, Explanatory Remarks, 29"
+       },
+       {
+        "t": "Keep air moving through the pipes",
+        "l": "An inlet at the street and soil pipes open above the roof create a constant current that dilutes gases and oxidizes the filth clinging inside.",
+        "b": "A trap on the main drain cuts each house off from the sewer and from the diseases of neighbours whose waste may not be disinfected. The fresh-air inlet just inside that trap relieves pressure. Vent pipes to each trap protect its seal. Oxygen matters for another reason too: germs grown without much oxygen were found to be more virulent.",
+        "q": "increase in virulence, when they propagate in the absence or with a deficient supply of oxygen",
+        "p": "Ch. II, Explanatory Remarks, 15"
+       },
+       {
+        "t": "Keep pipes visible and reachable",
+        "l": "Drains and traps should be exposed or behind screwed-on panels, so they can always be inspected and repaired.",
+        "b": "Hidden pipes hide leaks. The code even suggests a walk-in shaft beside the bathroom carrying all the vertical pipes, open at every floor and vented through a louvred skylight."
+       },
+       {
+        "t": "Never connect toilets to drinking water",
+        "l": "Water-closets must be flushed from their own tank, because a closet fed straight from the house supply can suck filthy water back into it.",
+        "b": "If someone opens a tap downstairs just as a closet valve opens upstairs, water and closet air can be drawn backward into the supply. Check-valves are not to be trusted. The same caution covers refrigerator drains, safe-wastes and tank overflows, which should empty into an open sink, never directly into a soil pipe."
+       },
+       {
+        "t": "Sealed water, moving air",
+        "l": "A good system pairs tight barriers of iron and water with a steady flow of fresh air, so waste leaves quickly and nothing comes back.",
+        "k": "join",
+        "b": "The essentials set the goal. Traps block the backflow of air. Venting keeps the traps' seals intact and the pipes oxidized. Visible pipes let the barriers be checked. Separate flushing tanks protect the water supply. Each rule plugs one path by which sewer air or sewage could reach people."
+       }
+      ]
+     },
+     {
+      "t": "A bad smell means a broken barrier",
+      "l": "Drain odours in a house point to a fault in building, a decayed pipe, or carelessness, and each can be tracked down with simple tests.",
+      "c": [
+       {
+        "t": "Faulty construction leaks gas",
+        "l": "Brick drains, cement and putty joints, rotting paper packing, and vent pipes run into chimneys all let sewer air through from the day they are built.",
+        "b": "An untrapped rain leader and the soil pipe form a loop. Since they differ in length, air flows down one and up the other, reversing between winter and summer, and often breathes out right beside an open window."
+       },
+       {
+        "t": "Traps get emptied by pressure",
+        "l": "A rush of water can suck a trap dry (siphoning), squeeze air through it (cushioning), or trap air between two traps (air-binding).",
+        "b": "- **Siphoning**: water filling a pipe drags air with it, and even a tiny drop in pressure pulls the seal out of the trap.\n- **Cushioning**: air squeezed between two traps forces through the weaker one.\n- **Air-bound**: two traps on one line trap a pocket of air, so the basin won't drain or foul air bubbles up.\n- **Evaporation**: in an unused house the seal simply dries out.\n\nThe cure for the first three is venting; for the last, refilling or a film of oil on the water."
+       },
+       {
+        "t": "Pipes rot from the dry side",
+        "l": "Sewer air corrodes lead and iron where it touches dry metal, at the tops of traps and in vent pipes, and rats gnaw lead traps for water.",
+        "b": "A hole in the crown of a trap leaks no water, only gas, so it goes unnoticed. Corroded pipes should be replaced, not patched. Greasy slime inside kitchen pipes also rots and smells, and can be scoured with a hot soda solution."
+       },
+       {
+        "t": "Detective work anyone can do",
+        "l": "Start the search at the roof, feel for air currents with a wet hand, tap traps to hear the water level, and pour strong-smelling oil of peppermint down the pipes.",
+        "b": "The peppermint test fills the pipes with a smell that escapes wherever there is a crack. It must be poured from outside or a closed upper room, and the person who pours it must stay put, because the scent clings to clothes and would spoil the test.\n\nSmells can also travel far through hollow walls, or come from a dead rat or the house next door.",
+        "q": "The source of bad odors need not necessarily be in the immediate vicinity of the place where they are noticed",
+        "p": "Ch. II, Additional Remarks"
+       },
+       {
+        "t": "Odour is the alarm, not the danger",
+        "l": "The smell is useful because it betrays a gap where germs could also pass, so the job is to find the gap rather than mask the smell.",
+        "k": "join",
+        "b": "Bad building, decayed pipes, emptied traps and neglect all come down to the same thing: a hole in the wall between the house and the sewer. The tests turn the householder's nose into an inspection tool."
+       }
+      ]
+     },
+     {
+      "t": "Seal the house off from the soil",
+      "l": "A layer of asphalt between cement across the cellar and up the walls, or a house raised on open supports, keeps ground air out.",
+      "b": "The subsoil should also be drained below the cellar floor. Furnaces must draw their air from outside, ideally through a thin cotton filter, not from the cellar or near a drain vent."
+     },
+     {
+      "t": "Hurry waste away, let nothing back",
+      "l": "Drainage works when waste leaves before it decays and every path back into the house, from pipes or soil, is sealed and watched.",
+      "k": "join",
+      "b": "Decay is the enemy. The disposal method decides how fast waste leaves. The plumbing's traps and vents keep the route closed. The odour hunt finds the leaks that time and carelessness open. The sealed cellar closes the last door, from below."
+     }
+    ]
+   },
+   {
+    "t": "Kill germs once they leave the sick",
+    "l": "Medicine can't yet stop germs inside a sick body, but they can be destroyed after they leave it, which protects everyone else in the house.",
+    "q": "we can destroy them after their exit from the body, and so protect other persons who are not yet affected.",
+    "p": "Ch. III, Disinfection",
+    "c": [
+     {
+      "t": "Disinfecting is not deodorizing",
+      "l": "Destroying a smell doesn't destroy the poison, and no disinfectant makes up for dirt or stale air.",
+      "b": "The National Board of Health's rules define disinfection as destroying the poisons of contagious disease. A disinfectant may have no smell at all. Fresh air and cleanliness come first; chemicals come after.",
+      "q": "Disinfection can not compensate for want of cleanliness nor of ventilation.",
+      "p": "Ch. III, Instructions for Disinfection"
+     },
+     {
+      "t": "Turn the sick-room into a sealed ward",
+      "l": "Put the patient on the top floor, seal the cracks to other rooms, hang a wet sheet over the door, and ventilate through the window and fireplace.",
+      "b": "Carpets, curtains and stuffed furniture should go before the illness starts to spread. Linen goes straight into a disinfecting solution before leaving the room. Discharges are caught in a disinfectant at once. After the illness, the empty, closed room is fumigated with burning sulphur, whose gas can't be breathed, then walls are whitewashed and woodwork scrubbed."
+     },
+     {
+      "t": "Cloth and stuffing hold contagion for years",
+      "l": "Clothes, bedding, mattresses and upholstery, called fomites, carry disease poison so stubbornly that they should be burned, boiled or opened up and fumigated.",
+      "b": "Such things must never go to a public laundry or mix with the family wash. Cutting open pillows and mattresses may seem excessive, Tracy says, but it is not. Yellow fever germs in particular travel long distances in this way."
+     },
+     {
+      "t": "Each disease has its own exit",
+      "l": "Some spread by breath, some by bowel discharges, some during recovery, so the precautions follow the route the germ takes out of the body.",
+      "b": "- **Smallpox**: vaccinate everyone nearby, in infancy, after puberty, and within days of exposure.\n- **Diphtheria and consumption**: avoid the patient's breath, burn whatever is coughed up.\n- **Scarlet fever and measles**: still catching during recovery, so keep the peeling skin greased and wash thoroughly before mixing again.\n- **Typhoid, cholera, dysentery**: disinfect bowel discharges.\n\nFunerals spread disease too, and New York banned public funerals for several of these illnesses."
+     },
+     {
+      "t": "Plain chemicals beat patent brands",
+      "l": "The well-known disinfectants are cheap common salts and acids, and the expensive branded mixtures are often the same things, or weaker.",
+      "b": "Appendix A describes the common disinfectants: zinc salts are colourless and safe for clothing, copperas (iron sulphate) suits privies and stables, carbolic acid smells strongly, and corrosive sublimate is the most powerful but a deadly poison sold only under legal limits. Analyses of branded products show some are mostly clay with a trace of carbolic acid.",
+      "q": "It is better and cheaper to buy and mix one’s own disinfectants.",
+      "p": "Appendix A"
+     },
+     {
+      "t": "Isolate, then destroy at every exit",
+      "l": "Disinfection works by shutting the patient in and killing germs at each point where they leave: breath, discharges, linen, furniture and even the body after death.",
+      "k": "join",
+      "b": "Cleanliness and air come first. The sealed room limits where germs can go. Fomites show they linger. Each disease's route tells where to aim. Cheap chemicals make it affordable to do thoroughly. Attendants should even change their outer clothes before leaving the house."
+     }
+    ]
+   },
+   {
+    "t": "Most food fraud cheats, few things poison",
+    "l": "Adulteration is common, but surveys show most of it only swaps in cheaper harmless stuff, and the real dangers are a short, specific list.",
+    "c": [
+     {
+      "t": "Cheating versus injuring",
+      "l": "Some adulterations harm the eater and others just steal from him, and the two deserve very different alarm.",
+      "b": "Tracy leans on the New York State Board of Health's 1881 to 1882 survey, naming the chemist behind each finding. Of 180 spice samples, 112 were heavily padded with bran, hulls and stale ship's bread, yet none were poisonous. Most beer, butter, olive oil and syrup fraud was harmless too.",
+      "q": "Adulterations are of two kinds: those which injure the consumer, and those which simply cheat him.",
+      "p": "Ch. IV, Food"
+     },
+     {
+      "t": "Some scares are simply false",
+      "l": "Sugar, tea, bread, canned goods and cocoa turned out to be almost always pure, despite popular rumour.",
+      "b": "Every white sugar tested was pure; a few brown sugars had glucose added. Even the cheapest tea was all tea. Tracy pushes back on panic as much as on fraud.",
+      "q": "There have been many exaggerated statements put forth regarding the adulteration of sugar.",
+      "p": "Ch. IV, Sugar"
+     },
+     {
+      "t": "The real hazards are few",
+      "l": "The things to actually avoid are lead dye in bright candy, gypsum in cream of tartar, poisoned cheese rinds, undercooked pork and spoiled preserved meats.",
+      "b": "- Seven of ten yellow candies held chromate of lead, so avoid yellow, green and orange sweets.\n- Some cream of tartar was mostly terra alba (gypsum), an injurious filler.\n- Cheese rinds may be washed with mercury or arsenic against insects; never eat them.\n- Trichinae in pork die only when cooked through.\n- Cheap brandy and whisky carry fusel oil.\n- An opened can should be emptied, not left half full."
+     },
+     {
+      "t": "Kitchen tests catch common frauds",
+      "l": "Simple tricks, like dropping coffee in water or floating a lactometer in milk, expose fakes without a laboratory.",
+      "b": "- Pure coffee floats and colours water slowly; chicory sinks and colours it fast.\n- Sugar should dissolve completely, since gypsum and flour won't.\n- A lactometer reading below the standard shows watered milk.\n- Brandy rubbed dry on the palm leaves a fusel-oil smell if it's fake.\n- A canned meat with bulging ends is rotting inside.\n- A drop of red wine on a fresh piece of lime turns colour differently if dyed.",
+      "e": "If milk reads 80 on the lactometer, it is roughly four parts milk to one part added water."
+     },
+     {
+      "t": "Stay calm, test, dodge the few poisons",
+      "l": "Knowing that most fraud is harmless lets a householder ignore the scares, test the cheap way, and steer clear of the handful of truly dangerous foods.",
+      "k": "join",
+      "b": "Separating cheating from injury sets the stakes. The survey removes false fears. The short danger list tells you what to skip. The kitchen tests handle everyday fraud without an expert."
+     }
+    ]
+   },
+   {
+    "t": "Clear water can still be foul",
+    "l": "Drinking water picks up metal from pipes and sewage from leaky pits, and the worst of it often looks sparkling and tastes fine.",
+    "c": [
+     {
+      "t": "Lead pipes taint standing water",
+      "l": "Water left overnight in lead pipes can dissolve enough lead to poison, so drinking tanks should never be lined with lead or zinc.",
+      "b": "Hard water usually coats lead pipes with an insoluble layer that protects them. Soft water can still dissolve some. Galvanized pipes add harmless zinc but soon rust."
+     },
+     {
+      "t": "Wells drink from privies",
+      "l": "A well downhill in the ground-water flow from a privy, cesspool or stable can carry sewage straight into the drinking water and spread typhoid.",
+      "b": "Even without typhoid, such water causes diarrhoea and indigestion. The safeguard is placement: ground water must flow from the well toward any source of filth, never the reverse."
+     },
+     {
+      "t": "Polluted water looks inviting",
+      "l": "Water fouled by organic matter is often fizzy, clear and pleasant, so the eye and tongue are no guide to safety.",
+      "q": "are clear, sparkling, and palatable, presenting to the uninstructed eye no indication of impurity.",
+      "p": "Ch. V, Water"
+     },
+     {
+      "t": "Chemical traces point to excreta",
+      "l": "Chlorine and nitrogen compounds are always in animal waste, so finding them in well water is a warning sign worth calling an expert about.",
+      "b": "Tracy gives simple tests a careful person can run for chlorine, nitrates, nitrites and organic matter in general. A positive result means: get an expert. One clever trick: throw salt into the suspected cesspool and see if the well's chlorine rises a few hours later."
+     },
+     {
+      "t": "Filters strain, boiling purifies",
+      "l": "Tap filters only catch dirt and can't purify water flowing through them, so doubtful water should be boiled.",
+      "b": "A good filter adds nothing harmful, clears the water and is easy to clean. A cotton-flannel bag on the tap works as well as most patent ones. Larger charcoal filters in cisterns do more. Boiled water can be made pleasant with tea or coffee."
+     },
+     {
+      "t": "Suspect, test, then boil",
+      "l": "Because bad water can look good, safe drinking means guarding the source, testing for warning signs, and boiling when in doubt.",
+      "k": "join",
+      "b": "Lead and privies are the two main threats. Appearance can't be trusted, so chemical clues stand in for the eye. Filters handle dirt, boiling handles what filters can't."
+     }
+    ]
+   },
+   {
+    "t": "Separate, dilute, destroy, and check",
+    "l": "Across air, waste, sickness, food and water, the same four moves keep a home healthy: keep filth apart, let oxygen thin it, kill germs that escape, and test instead of trusting.",
+    "k": "join",
+    "b": "The first chapter names the enemies. Ventilation dilutes the unavoidable ones. Drainage removes and seals off decay. Disinfection destroys the germs of the sick. The food and water chapters guard what goes into the body. Underneath the details run three cross-cutting habits that make the whole book one method.",
+    "c": [
+     {
+      "t": "Keep apart what must not mix",
+      "l": "Well and privy, closet and drinking tank, house and sewer, sick-room and family: most rules exist to keep two things from touching.",
+      "b": "The trap on the main drain, the separate flushing cistern, the well placed upstream of the vault, the wet sheet on the sick-room door and the ban on sending infected linen to the laundry are all the same idea."
+     },
+     {
+      "t": "Oxygen is the great cleaner",
+      "l": "Fresh air in rooms, air currents in pipes, earth in closets and oxidizing chemicals in water all work by letting oxygen break filth down.",
+      "b": "Tracy returns to oxidation again and again: it purifies the open air, makes the earth-closet work, keeps pipe walls clean, weakens germs, and is how permanganate cleans suspect water. Stagnation, from shut rooms to sealed cesspools, is where danger grows."
+     },
+     {
+      "t": "The householder can be an inspector",
+      "l": "Cheap tests with lime-water, peppermint, a wet hand, a glass of water or a lactometer let ordinary people find trouble before calling an expert.",
+      "b": "The book's purpose is to put the inspector's knowledge in the householder's hands. Tracy also includes plumbing prices so owners can judge a plumber's estimate. He is careful about limits: when a water test comes back positive, the expert takes over."
+     },
+     {
+      "t": "Health is engineered, not hoped for",
+      "l": "Put together, these habits turn health from luck into design: a home built and checked so that decay and germs have nowhere to reach people.",
+      "k": "join",
+      "b": "Separation stops contact, oxygen cleans what contact can't be avoided, and checking catches the failures that time brings. This is the deepest line of the book: sanitary science is the practical craft of arranging a household so that good air, food and water are the default."
+     }
+    ]
+   }
+  ]
+ }
+}

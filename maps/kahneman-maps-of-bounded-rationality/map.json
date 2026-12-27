@@ -1,0 +1,385 @@
+{
+ "slug": "kahneman-maps-of-bounded-rationality",
+ "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice",
+ "author": "Daniel Kahneman",
+ "year": "2002",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Nobel Prize Lecture, December 8, 2002, as printed in Les Prix Nobel (printed page numbers 449 to 489)"
+ },
+ "tree": {
+  "t": "Easy impressions rule unless slow thought intervenes",
+  "l": "Whatever comes to mind most easily decides our judgments and choices, unless a slower, deliberate kind of thinking notices and corrects it.",
+  "b": "Kahneman sums up decades of work with Amos Tversky in one proposition. The mind has a fast, automatic mode (**System 1**) that throws up impressions, and a slow, effortful mode (**System 2**) that can check them.\n\nThe key idea is **accessibility**: how easily a thought comes to mind. Framing effects, prospect theory and judgment heuristics all turn out to be cases of the same thing. The features that are easiest to notice win, whether or not they matter.",
+  "q": "Highly accessible impressions produced by System 1 control judgments and preferences, unless modified or overridden by the deliberate operations of System 2.",
+  "p": 481,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The lecture revisits work Kahneman did with Amos Tversky, which began when they caught trained statisticians, themselves included, trusting bad statistical hunches.",
+    "k": "context",
+    "b": "Their first joint paper (1971) showed that researchers who knew statistics well still made intuitive guesses that ignored sample size. These people knew better and still got it wrong, and that gap between knowing and intuiting became their research program.\n\nTversky died in 1996, and the 2002 Nobel went to Kahneman. He reframes their three big topics (heuristics, risky choice, framing) using two ideas that grew up later: accessibility and the two-system view.",
+    "q": "The work cited by the Nobel committee was done jointly with the late Amos Tversky … during a long and unusually close collaboration.",
+    "p": 449
+   },
+   {
+    "t": "The mind runs in two modes",
+    "l": "One kind of thinking is fast and automatic like seeing, the other is slow, effortful and deliberate, and the slow one is supposed to supervise the fast one.",
+    "c": [
+     {
+      "t": "System 1 works like perception",
+      "l": "Intuition is fast, automatic, effortless and associative, much like seeing, but it also handles ideas and words, not just what is in front of you.",
+      "b": "Kahneman places intuition between perception and reasoning. It shares perception's speed and automatic quality: you cannot easily stop or steer it. Unlike perception, it can deal with the past, the future and abstract concepts, and it can be triggered by language.\n\nIt produces **impressions**: unbidden feelings about things, which need not be put into words.",
+      "e": "Seeing a stranger's face and instantly sensing they are angry, before you have thought about it at all."
+     },
+     {
+      "t": "System 2 signs off on every judgment",
+      "l": "Slow, effortful reasoning is involved in every judgment you make, because a judgment is a deliberate act, even if it just passively accepts an impression.",
+      "b": "An impression is involuntary, but a judgment is explicit and intentional. So System 2 is always in the loop, at least as a rubber stamp. One of its jobs is to monitor the quality of thoughts and actions.\n\nA judgment is called **intuitive** when it simply reflects an impression that System 2 waved through."
+     },
+     {
+      "t": "The monitor is lazy",
+      "l": "System 2 checks the fast answers only lightly, so even smart people blurt out wrong answers to easy puzzles.",
+      "b": "Shane Frederick's puzzle: a bat and a ball cost $1.10, and the bat costs $1 more than the ball. How much is the ball? Almost everyone feels \"10 cents\" pop up. About half of Princeton students and 56% of Michigan students gave that wrong answer (it is 5 cents).\n\nPeople are not used to thinking hard and happily trust a plausible answer that comes quickly. Those who failed such puzzles were also more impatient about delayed rewards and more likely to cheat.",
+      "q": "The surprisingly high rate of errors in this easy problem illustrates how lightly the output of System 1 is monitored by System 2",
+      "p": 451
+     },
+     {
+      "t": "Judgments are impressions the monitor let pass",
+      "l": "Because the slow system checks so loosely, most of what we judge is simply what the fast system offered, approved without inspection.",
+      "k": "join",
+      "b": "System 1 supplies the raw material, System 2 has the power to veto it, and the veto is rarely used. Put together, this means the content of our judgments is mostly decided by which impressions arise in the first place. That pushes the question back one step: what makes some impressions arise and not others?"
+     }
+    ]
+   },
+   {
+    "t": "Accessibility decides what comes to mind",
+    "l": "Some thoughts come to mind instantly and others only with effort, and this ease of access is the key to understanding intuition.",
+    "q": "A defining property of intuitive thoughts is that they come to mind spontaneously, like percepts.",
+    "p": 452,
+    "c": [
+     {
+      "t": "Some features are seen, others computed",
+      "l": "Looking at a tower of blocks you instantly sense its height, but the area the blocks would cover if laid flat takes deliberate calculation.",
+      "b": "Lay the same blocks out flat and it flips: total area is obvious, the height of a possible tower is not. Same information, different accessibility.\n\nLikewise, the average length of a set of lines is felt at a glance, but their total length needs work. Accessibility is a continuum, not an on/off switch, and **skill** shifts it: a chess master literally sees a different board from a novice.",
+      "e": "Glancing at a queue you instantly know roughly how long people's coats are on average, but not how much coat fabric is in the whole line."
+     },
+     {
+      "t": "Salience, emotion and priming steer access",
+      "l": "What stands out physically, what we attend to, what arouses emotion, and what was recently mentioned all become easier to think of.",
+      "b": "A big green letter beats a small blue one to the mind, though an instruction to look for the small one can reverse that. Emotionally arousing things grab attention, which billboard designers know.\n\nWording works the same way: \"Team A beat team B\" and \"Team B lost to team A\" say the same thing but bring different thoughts forward. Mentioning a social group primes its stereotype. \"Hot\" states like hunger or fear crowd out unrelated thoughts.",
+      "e": "After someone says \"librarian\", quietness and glasses come to mind faster when you meet a stranger."
+     },
+     {
+      "t": "Some assessments happen automatically",
+      "l": "The mind constantly and effortlessly registers certain things, like size, similarity, cause, surprise, good or bad feeling, and mood.",
+      "b": "Tversky and Kahneman called these **natural assessments**. Beyond physical traits like distance and loudness, they include abstract ones: how similar two things are, whether one causes another, how surprising something is, and its **affective valence** (whether it feels good or bad).\n\nEven ease itself is assessed automatically: the mind tracks how fluently a memory or perception comes. That is what the availability heuristic runs on.",
+      "e": "You cannot look at a puppy without some flicker of liking it."
+     },
+     {
+      "t": "Intuition hides doubt and ambiguity",
+      "l": "Perception and intuition show you one interpretation with full confidence, and the alternatives simply do not appear.",
+      "b": "An ambiguous shape reads as a letter among letters and a number among numbers, with no sense it could be otherwise. Almost nobody can see the distorted Ames room as anything but rectangular, even when told the truth.\n\nThe same holds for decisions: experienced fire captains usually have only one option come to mind, so rejected options are never represented. Uncertainty and ambiguity are not natural assessments; doubt belongs to System 2.",
+      "q": "perception is a choice of which we are not aware, and we perceive what has been chosen.",
+      "p": 455
+     },
+     {
+      "t": "What comes to mind easily, wins",
+      "l": "Since intuition delivers the most accessible reading as if it were the only one, whatever is easiest to see quietly takes over our judgment.",
+      "k": "join",
+      "b": "Easy and hard features, the forces that make things salient, the automatic assessments, and the hiding of alternatives combine into one lever. Change what is accessible and you change what people judge and prefer.\n\nKahneman admits there is no general theory of accessibility, but its rules are well known and testable, for example hard judgments are slower and collapse when you are holding digits in memory. The next three parts apply this lever to framing, risk and heuristics."
+     }
+    ]
+   },
+   {
+    "t": "Framing: same facts, different choices",
+    "l": "Describing the same situation in different words changes what people choose, because each wording makes different features easy to notice.",
+    "c": [
+     {
+      "t": "Rational choice requires invariance",
+      "l": "A rational agent's choice should not change when only an irrelevant detail of the description changes.",
+      "b": "Economists call this **invariance** or **extensionality**. It is a core assumption of the rational-agent model.\n\nTo avoid arguing about what counts as \"the same\" problem, Tversky and Kahneman counted only cases that people themselves, on reflection, agree are identical."
+     },
+     {
+      "t": "Wording flips life and death decisions",
+      "l": "People pick the safe option when outcomes are described as lives saved and the gamble when the same outcomes are described as deaths.",
+      "b": "In the **Asian disease problem**, \"200 people will be saved\" wins most votes over a one-third chance of saving all 600. Reword it as \"400 people will die\" and most people take the gamble. Certainty is overweighted: sure saving feels great, sure death feels terrible.\n\nOther cases:\n- Doctors and patients preferred surgery more when told of 90% survival than of 10% mortality, and doctors were no better.\n- Asked which parent to *award* custody to, or which to *deny*, people favored the parent with the richer description both times, because they looked at its many pluses in one case and many minuses in the other.",
+      "e": "Meat labeled \"90% lean\" sells better than meat labeled \"10% fat\"."
+     },
+     {
+      "t": "People take problems as they are given",
+      "l": "We rarely translate a problem into a simpler or standard form; we work with whatever description we are handed.",
+      "b": "Simon and Hayes built puzzles that were mathematically identical to the Tower of Hanoi. Framed as monsters passing balls to each other, they were much easier than when framed as balls changing color. People could have recast the harder version, but they did not.\n\nThis passive acceptance is the same thing that happens with the block towers and the framing problems."
+     },
+     {
+      "t": "No finite mind can be fully invariant",
+      "l": "Some brain systems can see through surface changes, like recognizing a face from a new angle, but none can do it for everything.",
+      "b": "Face recognition handles angles and line drawings but fails on upside-down faces. Language comprehension strips away wording to reach meaning, but only so far. Hardly anyone sees that \"137 x 24\" and \"3,288\" are the same number without working it out.\n\nSo perfect invariance is not a reasonable description of real people. Rational-choice models that assume it are unrealistic.",
+      "q": "Invariance cannot be achieved by a finite mind.",
+      "p": 459
+     },
+     {
+      "t": "Accessible features win, relevant or not",
+      "l": "Without a way to see every problem in a standard form, decisions follow whatever features the wording makes noticeable, and those are often not the ones that matter.",
+      "k": "join",
+      "b": "Invariance is what rationality demands, the demonstrations show it fails, passive acceptance explains why, and the limits of the mind show it must fail. Together they turn framing from a curiosity into a basic fact of choice.\n\nThoughtful people do better only when they see both versions side by side and get a cue to compare them.",
+      "q": "Unfortunately, there is no reason to believe that the most accessible features are also the most relevant to a good decision.",
+      "p": 459
+     }
+    ]
+   },
+   {
+    "t": "We value changes, not states",
+    "l": "People judge outcomes as gains and losses from where they are now, not as total wealth, which is the core of prospect theory.",
+    "c": [
+     {
+      "t": "Perception reacts to contrast",
+      "l": "The senses register differences from a reference point, not absolute levels, so the same thing can feel hot or cold depending on what came before.",
+      "b": "Two gray squares with identical light can look different in brightness because of their surroundings. In the three buckets demonstration, put one hand in cold water and one in hot, then both in lukewarm water: the left hand feels heat, the right feels cold.\n\nThe reference level, called the **adaptation level**, depends on context and recent history.",
+      "e": "Walking from a dark cinema into an ordinary afternoon feels blinding."
+     },
+     {
+      "t": "Bernoulli's error survived 300 years",
+      "l": "The classic theory of risky choice assumes people value their final total wealth, ignoring where they started, and that assumption is plainly wrong.",
+      "b": "In 1738 Daniel Bernoulli argued that each extra dollar matters less the richer you are, and that sensible people maximize the **expected utility** of their wealth. This neatly explained why the poor buy insurance and the rich sell it.\n\nBut his model is **reference-independent**: a given level of wealth has the same value however you got there. That clashes with how perception works. Kahneman suggests it lasted because valuing final wealth fits the economist's picture of a rational agent.",
+      "q": "the idea is easily shown to be wrong; I call it Bernoulli's error.",
+      "p": 460
+     },
+     {
+      "t": "Gains make us cautious, losses make us gamble",
+      "l": "People refuse a fair coin flip to win $150 or lose $100, yet prefer a risky bet over a sure $100 loss.",
+      "b": "Most people reject a 50/50 gamble unless the possible win is at least twice the possible loss. But faced with a sure loss of $100 versus a 50/50 chance to win $50 or lose $200, most gamble.\n\nIn terms of final wealth these problems differ only trivially, and nobody thinks $100 more or less in total wealth would change their choice. So the abrupt switch from caution to risk seeking must come from gains and losses relative to a reference point.",
+      "e": "A gambler down for the night bets bigger to \"get back to even\"."
+     },
+     {
+      "t": "Losses loom about twice as large",
+      "l": "Prospect theory's value curve flattens for gains and for losses, and is roughly twice as steep for losses as for gains.",
+      "b": "The **value function** has four features:\n- concave for gains, which favors caution;\n- convex for losses, which favors gambling;\n- a sharp kink at the reference point, with losses weighing about 2 to 2.5 times as much as equal gains (**loss aversion**);\n- roughly power-shaped curves on both sides.\n\nIt is not meant for losses so large they threaten ruin."
+     },
+     {
+      "t": "Thinking in total wealth calms risk",
+      "l": "When a bet is described as changing your total wealth rather than as a win or loss, people become nearly indifferent to it.",
+      "b": "Asked to choose between owning W (your wealth) and a 50/50 chance of W minus $100 or W plus $150, people mildly prefer the gamble and feel the stakes are negligible. That is the same bet they rejected when framed as winning and losing.\n\nThe wealth frame removes the word loss, so loss aversion vanishes, and small amounts look tiny next to a large total. Financial advisors often use this frame. Prospect theory would describe such choices poorly, which shows it too is frame-dependent."
+     },
+     {
+      "t": "Utility lives in the feelings of change",
+      "l": "What we actually experience is the emotion at moments of gain and loss, so a theory that values only long-run states misses where life is lived.",
+      "k": "join",
+      "b": "Perception's love of contrast, Bernoulli's mistake, the flip between caution and risk, loss aversion and the wealth frame add up to one view: the normal carriers of value are changes, because changes are more accessible than absolute levels.\n\nKahneman's example: one investor's wealth fell from 4M to 3M, another's rose from 1M to 1.1M. Bernoulli asks who has more reason to be satisfied; prospect theory asks who is happier today. For describing people the second is better, and a theory that ignores the pain of loss and regret will even give bad advice.",
+      "q": "an exclusive concern with the long term may be prescriptively sterile, because the long term is not where life is lived. Utility cannot be divorced from emotion, and emotion is triggered by changes.",
+      "p": 464
+     }
+    ]
+   },
+   {
+    "t": "Heuristics answer an easier question",
+    "l": "When a question is hard, the mind quietly swaps in a related, easier question and answers that instead.",
+    "c": [
+     {
+      "t": "The definition: attribute substitution",
+      "l": "A judgment uses a heuristic when you rate the thing asked about by rating a related feature that comes to mind more readily.",
+      "b": "The 1974 paper named three heuristics (representativeness, availability, anchoring) without a common definition. Kahneman and Frederick (2002) supplied one. The hard **target attribute** is replaced by an easier **heuristic attribute** that is related to it and highly accessible.\n\nAsked what share of long-distance relationships break up within a year, you may answer how easily examples of quick breakups come to mind (availability). Asked the chance team A beats team B, you may just report which team seems stronger. Anchoring no longer fits this definition, since it raises one particular value rather than swapping attributes.",
+      "q": "people who are confronted with a difficult question sometimes answer an easier one instead.",
+      "p": 466
+     },
+     {
+      "t": "Visual illusions are substitutions too",
+      "l": "Two identical horse pictures look different in size because the mind reports their apparent real size instead of their size on the page.",
+      "b": "The task asks for two-dimensional size on paper. But the only size impression that comes to naive viewers is three-dimensional size in the depicted scene, so that is what gets reported. Painters and photographers can do better.\n\nThe old example of heuristics was perceptual too: hazy mountains look farther away because blur is used as a cue to distance.",
+      "e": "A person standing far down a hallway in a photo seems taller than a nearby one who is actually printed larger."
+     },
+     {
+      "t": "Probability judged as resemblance",
+      "l": "When people rank how likely something is, their rankings match almost perfectly how similar it seems, even when logic says they should differ.",
+      "b": "**Tom W.** was described as orderly and unsociable, fitting small fields like library science. Psychology graduate students ranked nine fields by likelihood, and the rankings matched similarity rankings at .97, though they were told the sketch was unreliable and should have fallen back on how many students are in each field (**base rates**).\n\nWith **Linda**, the outspoken philosophy graduate, rankings by probability and by resemblance matched at .99. About 89% ranked \"bank teller and feminist\" above plain \"bank teller\", which is impossible, since a subset cannot be more likely than the set containing it. This is the **conjunction fallacy**."
+     },
+     {
+      "t": "Substitution is not misunderstanding",
+      "l": "People who substitute know what they were asked; they just fail to notice that their answer fits a different question.",
+      "b": "Critics said maybe respondents simply read \"probability\" as \"similarity\". That is not plausible for educated people, who also know picture size from object size. The better story is that the easy answer arrives instantly and is close enough to slip past a permissive System 2. When people do spot the mismatch, they fix or drop the intuition.",
+      "q": "Respondents who substitute one attribute for another are not confused about the question that they are trying to answer, they simply fail to notice that they are answering a different one.",
+      "p": 469
+     },
+     {
+      "t": "Feelings are a universal stand-in",
+      "l": "A quick good or bad feeling can be swapped in for almost any evaluation, from how risky a technology is to how much to donate.",
+      "b": "There is no fixed list of heuristics. Students asked first how many dates they had last month, then how happy they were overall, showed a .66 link between answers; in the reverse order it was near zero. The dating mood became the answer to the happiness question.\n\nThe **affect heuristic** generalizes this. Every stimulus evokes a feeling, and that feeling gets mapped onto many scales: importance of a cause, donation size, political support, a jury's dollar award (outrage turned into money). Affect deserves a place beside representativeness and availability.",
+      "q": "The idea of an affect heuristic (Slovic et al., 2002) is probably the most important development in the study of judgment heuristics in the last decades.",
+      "p": 470,
+      "e": "Liking a company's products makes you rate its stock as both safer and more profitable."
+     },
+     {
+      "t": "One silent mechanism behind many biases",
+      "l": "Heuristics are not a short list of tricks but one general process: an accessible feature silently takes the place of an inaccessible one.",
+      "k": "join",
+      "b": "The definition gives the mechanism, the visual illusion shows it is as basic as perception, Tom W. and Linda show it at near-perfect strength, the misunderstanding defense fails, and affect shows its range is open-ended. Together they turn a catalog of biases into a single process driven by accessibility. The remaining question is when System 2 catches it."
+     }
+    ]
+   },
+   {
+    "t": "Correction needs the right rule to surface",
+    "l": "Whether slow thinking fixes an intuitive error depends on whether the relevant rule happens to come to mind in time.",
+    "c": [
+     {
+      "t": "Every intuitive error is a double failure",
+      "l": "A wrong judgment means the fast system made an error and the slow system failed to catch it.",
+      "b": "On a hazy day mountains look farther away; that is System 1's flaw, since perception does not correct for haze. But observers know it is hazy and could adjust. Their failure to do so is a separate lapse of System 2. The old account blamed the cue alone and missed the second failure."
+     },
+     {
+      "t": "Two ways to fix an intuition",
+      "l": "You can either adjust for something the intuition left out, or apply a rule that settles the question outright.",
+      "b": "For Tom W.: \"He looks like library science, but far more students are in humanities, so I should adjust.\" That brings in a missing factor. For Linda: \"She cannot be more likely a feminist bank teller than a bank teller.\" That applies a decisive logical rule that overrules the intuition.\n\nBoth are **statistical heuristics**, and both were within reach of the graduate students tested. Almost none used them."
+     },
+     {
+      "t": "Substitution is quiet, rules need cues",
+      "l": "The swapped answer arrives easily and confidently, while statistical rules surface only when something in the situation reminds us of them.",
+      "b": "Nothing about an easy, fitting answer invites suspicion. Statistical thinking, by contrast, has low accessibility, and it rises with cues:\n- it appears often with games of chance, sometimes with sports, rarely with people's psychology;\n- mentioning how a sample was drawn helps;\n- being told to think like a statistician helps;\n- brief training in set logic helps on simple Linda versions.\n\nTraining does not erase intuitive heuristics; it only lets people avoid some biases when cued.",
+      "e": "You might fall for a \"hot streak\" at a basketball game but instantly reason about randomness at a roulette table."
+     },
+     {
+      "t": "What weakens or strengthens the monitor",
+      "l": "Time pressure, distraction, the wrong time of day and even a good mood weaken slow thinking; intelligence, love of thinking and statistical training strengthen it.",
+      "b": "System 2 works worse under time pressure, while busy with another task, in the morning for night owls and in the evening for early birds, and, surprisingly, in a cheerful mood.\n\nIt works better with higher intelligence, higher **need for cognition** (enjoying effortful thought), and exposure to statistics. Intelligence matters most when cues are weak: with no cue it has nothing to work on, and with many cues even average reasoners find the answer."
+     },
+     {
+      "t": "Corrections stop short of the anchor",
+      "l": "When people do adjust an intuition, the first impression acts as a starting point and they usually move too little away from it.",
+      "b": "Because the intuitive impression comes first, it becomes an **anchor**. Adjustments from anchors are typically too small. So under-correction is far more common than over-correction, and anything intuition ignored stays underweighted even in careful judgments.",
+      "q": "corrective adjustments from anchors are normally insufficient.",
+      "p": 473
+     },
+     {
+      "t": "Experiments can switch illusions off",
+      "l": "Showing people several versions of a problem cues them to the rule, so such studies erase the very intuitions they try to measure.",
+      "b": "Critics like Gigerenzer note that cognitive illusions can be made to disappear. Kahneman agrees, and says this is predictable: an intuition that breaks a rule the person accepts gets overridden if the rule comes to mind early enough, and we know what makes rules come to mind.\n\nSo intuition should be studied **between subjects** (each person sees one version). Seeing many versions, especially in designs that vary several factors, signals that every varied factor must matter.",
+      "q": "It is inappropriate to study intuitive judgments in conditions that are guaranteed to destroy their intuitive character.",
+      "p": 474
+     },
+     {
+      "t": "Most judgments are intuitions waved through",
+      "l": "A judgment is made in one of four ways, and by far the most common is simply accepting what intuition offers.",
+      "k": "join",
+      "b": "The double failure, the two routes to correction, the role of cues, the strength of the monitor, weak adjustment and the lab's own cueing combine into a model with four outcomes:\n- (iia) an intuition arises and System 2 endorses it;\n- (iib) it serves as an anchor for some adjustment;\n- (i) no intuition arises and System 2 works it out;\n- (iic) it is recognized as breaking a rule and blocked.\n\nKahneman guesses they occur in that order, most to least frequent. This is not a counsel of despair: most intuition is skilled and works.",
+      "q": "Most behavior is intuitive, skilled, unproblematic and successful",
+      "p": 483
+     }
+    ]
+   },
+   {
+    "t": "Averages stand in for sums",
+    "l": "When we should judge a total, like how much pain or how many birds, the mind instead judges a typical example, an average.",
+    "c": [
+     {
+      "t": "Sets have a sum and a typical member",
+      "l": "A group can be described by an aggregate that grows as it gets bigger, or by its prototype, an average that ignores size.",
+      "b": "**Extensional attributes** build up over a set: probability of belonging to a category, value of saving some number of birds, the overall badness of a long painful procedure, the strength of evidence from a sample. Each element adds something.\n\n**Prototype attributes** are averages, like the typical line or typical bank teller, and are highly accessible. Substituting a prototype attribute for an extensional one is a **prototype heuristic**. Representativeness was the first example."
+     },
+     {
+      "t": "Size and duration get ignored",
+      "l": "Because averages don't change when a set gets bigger, judgments based on them barely respond to how many or how long.",
+      "b": "This is called **extension neglect**. Tom W.'s base-rate neglect is one case. Complete neglect is a strict test, since educated people know size matters, yet it often shows up.",
+      "c": [
+       {
+        "t": "Saving 2,000 or 200,000 birds, same price",
+        "l": "People offered about $80 to save 2,000 birds from oil ponds and about the same to save 200,000.",
+        "b": "Households offered $80, $78 and $88 for 2,000, 20,000 and 200,000 birds. Toronto residents would pay almost as much to clean lakes in one small region as in all of Ontario. Many such studies show **scope neglect** in valuing public goods. People price the image of one oily bird, not the count."
+       },
+       {
+        "t": "Pain remembered by peak and end",
+        "l": "Patients' memories of a colonoscopy ignored how long it lasted and tracked the worst moment and the final moment.",
+        "b": "Procedures lasted 4 to 66 minutes, but overall ratings correlated .03 with length. They correlated .67 with the average of the peak pain and the pain just before the end. This **peak-end rule** treats an experience like a snapshot rather than a running total."
+       },
+       {
+        "t": "How many and how long barely count",
+        "l": "Whether it is birds or minutes of pain, the size of the set hardly enters an intuitive judgment.",
+        "k": "join",
+        "b": "Bird prices and pain memories show the same signature: the prototype is judged, and the quantity is dropped. When size does enter, in experiments that vary it openly, it adds a small fixed amount instead of scaling the result, the mark of a small adjustment from an intuitive anchor."
+       }
+      ]
+     },
+     {
+      "t": "Adding something good can lower the value",
+      "l": "Since an average can drop when you add items, people sometimes value a bigger set less, which no sum could ever do.",
+      "b": "A sum can only grow as positive items are added. An average can fall. So judging a sum by an average must sometimes break **monotonicity**, and these violations are the strongest evidence for prototype heuristics. The Linda conjunction error is one.",
+      "c": [
+       {
+        "t": "Broken plates make the set cheaper",
+        "l": "A 24-piece dinner set sold for more than the same set plus 16 extra pieces, some of them broken.",
+        "b": "In Hsee's study, people seeing only one set paid $33 for the 24 good pieces and $23 for the larger set. People who saw both paid more for the larger one. Similar results appeared with baseball cards in a real market."
+       },
+       {
+        "t": "More evidence feels like less",
+        "l": "Three red balls out of three feels like stronger evidence for a mostly-red urn than seven red out of ten, though the larger sample is stronger.",
+        "b": "Statistically, support depends on the difference between red and white counts, so 7 red and 3 white beats 3 red and 0 white. Intuition reads the proportion of red, an average, and so prefers the small pure sample."
+       },
+       {
+        "t": "Extra mild pain makes it better",
+        "l": "Adding a stretch of milder discomfort to the end of a painful experience makes people remember it as less bad and even choose it again.",
+        "b": "Leaving the colonoscope in place for an extra minute so the procedure never ended at its worst led to kinder overall ratings. In the cold-water experiment, most people chose to repeat a 90-second episode (60 seconds at 14 degrees plus 30 seconds slightly warmed) over the 60-second episode alone, choosing more total pain.",
+        "e": "A holiday with a terrible last day can be remembered as worse than a shorter trip that ended well."
+       },
+       {
+        "t": "More of the same can feel like less",
+        "l": "Across plates, evidence and pain, adding to a set lowered its judged value, which only an average-based judgment could produce.",
+        "k": "join",
+        "b": "Each case defies the rule that more good things cannot be worth less. One process explains all three, while rival explanations each fit only one domain, such as miscommunication for Linda or special theories of duration."
+       }
+      ]
+     },
+     {
+      "t": "Choosing by liking versus by dominance",
+      "l": "People normally pick the option they like better overall, and only pick the objectively better one when they notice it contains everything the other does and more.",
+      "b": "**Choosing by liking** compares global impressions. **Choosing by dominance** happens when someone sees one option is strictly better. Dinnerware buyers chose by liking when seeing one set and by dominance when comparing both.\n\nSeeing both is not enough: in the cold-water study people experienced both episodes but never noticed the long one held all the pain of the short one plus more."
+     },
+     {
+      "t": "Intuition breaks the logic of totals",
+      "l": "Sound belief and choice require adding things up, but fast intuition averages instead, so it clashes with both good probability reasoning and getting the most value.",
+      "k": "join",
+      "b": "The two kinds of attribute set up the clash, extension neglect and monotonicity violations confirm it, and the liking versus dominance split shows when deliberate thought can rescue the choice. The pattern covers both evidence (probability) and outcomes (utility), so it is a general trait of System 1.",
+      "q": "The substitution of prototype attributes for extensional attributes appears to be a general characteristic of System 1, which is incompatible with both Bayesian beliefs and utility maximization.",
+      "p": 481
+     }
+    ]
+   },
+   {
+    "t": "One map for judgment and choice",
+    "l": "Framing, prospect theory, heuristics and prototype effects all follow from the same rules of accessibility, so judgment and choice can be studied as one field.",
+    "k": "join",
+    "b": "The two systems give the cast, accessibility gives the lever, and each topic is a case of it. Framing comes from different wordings making different features accessible. Prospect theory comes from changes being more accessible than levels. Heuristics come from accessible attributes replacing inaccessible ones. Prototype effects come from averages being more accessible than sums. And correction comes from rules being more or less accessible.",
+    "c": [
+     {
+      "t": "Judging and choosing share principles",
+      "l": "Forming beliefs and making decisions run on the same mental machinery and differ mainly in what they are about.",
+      "b": "Psychologists often study judgment and choice separately. This framework shows the same patterns, like prototype heuristics yielding the same errors with plates, pain and probabilities, across both. The analogy between intuition and perception was the most fruitful link.",
+      "q": "the psychology of judgment and the psychology of choice share their basic principles, and differ mainly in content.",
+      "p": 483
+     },
+     {
+      "t": "A known list of accessibility rules",
+      "l": "Like the old Gestalt rules of visual grouping, there is no deep theory of accessibility, but a solid list of rules that make real predictions.",
+      "b": "Safe rules include: similarity is more accessible than probability, changes more than absolute values, averages more than sums. Each can be checked independently through reaction times, interference from a second task, and priming.\n\nThe same logic could extend to specific values: very accessible numbers become strong anchors, and overweighting salient values may explain why rare events sometimes loom large. Saying illusions occur unless System 2 blocks them is not circular, because System 2's role is testable, for example by loading people with a second task.",
+      "q": "Assumptions about accessibility are incompletely theorized, but they need not be vague and they can do genuine explanatory work.",
+      "p": 482
+     },
+     {
+      "t": "Frameworks guide, they don't replace",
+      "l": "A broad framework cannot stand in for detailed theories of each domain, but it helps find shared processes and avoid narrow explanations.",
+      "b": "General frameworks and specific models make different ideas accessible, Kahneman notes, applying his own idea to science. Fresh ideas and vivid examples often come from thinking close to the problem. The broad view earns its keep by steering the search for analogies.",
+      "q": "a broad framework can be useful if it guides a principled search for analogies across domains",
+      "p": 483
+     },
+     {
+      "t": "Study ease, override and correction",
+      "l": "To understand any judgment or choice, ask what makes things come to mind, when slow thinking steps in, and what rules it then applies.",
+      "k": "join",
+      "b": "The shared principles, the list of accessibility rules and the modest role of frameworks converge on a research agenda with three questions:\n- what determines high accessibility;\n- under what conditions System 2 overrides or corrects System 1;\n- what rules those corrections follow.\n\nKahneman says much is already known about each. A bias that shows up in one setting but not another is not a contradiction; it is a clue about what triggers correction."
+     }
+    ]
+   }
+  ]
+ }
+}

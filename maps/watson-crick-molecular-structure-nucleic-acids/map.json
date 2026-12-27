@@ -1,0 +1,222 @@
+{
+ "slug": "watson-crick-molecular-structure-nucleic-acids",
+ "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+ "author": "James D. Watson and Francis H. C. Crick",
+ "year": "1953",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Body and health"
+ ],
+ "source": {
+  "label": "Nature 171, No. 4356, 25 April 1953. The whole letter sits on printed journal page 737, which is the page cited throughout."
+ },
+ "tree": {
+  "t": "Paired bases make DNA a self-copying double helix",
+  "l": "DNA is two chains wound around each other and held together by bases that only fit in fixed pairs, so each chain spells out the other and could serve as a pattern for copying genes.",
+  "b": "In one page, Watson and Crick propose a shape for DNA, the molecule that carries genes. Two sugar-phosphate chains spiral around a shared axis. Their flat bases point inward and lock together in pairs.\n\nThe pairing rule is strict. Adenine only partners thymine, and guanine only partners cytosine. That rule holds the molecule together. It also means one chain fully decides the other, which hints at how living things copy their genetic material.",
+  "p": 737,
+  "c": [
+   {
+    "t": "Built amid rival models and shared data",
+    "l": "The paper answers other proposed structures and draws on advice and unpublished results from colleagues.",
+    "k": "context",
+    "b": "Linus Pauling and Robert Corey had just proposed a DNA structure and sent Watson and Crick the manuscript early. Another model, by Fraser, was about to be published.\n\nThe authors thank Jerry Donohue for advice on how far apart atoms can sit. They also say they were stimulated by knowing the general nature of unpublished X-ray results and ideas from Maurice Wilkins, Rosalind Franklin and their co-workers at King's College, London. The work came from a Medical Research Council unit at the Cavendish Laboratory in Cambridge, dated April 2, 1953.",
+    "p": 737
+   },
+   {
+    "t": "The three-chain models don't hold up",
+    "l": "Earlier proposals put three chains together in ways that either couldn't stay stable or were too vague to test.",
+    "q": "In our opinion, this structure is unsatisfactory",
+    "p": 737,
+    "c": [
+     {
+      "t": "Inner phosphates would push each other apart",
+      "l": "Pauling and Corey packed the negatively charged phosphates near the center, where they would repel one another.",
+      "b": "The X-ray pictures come from DNA as a **salt**, where the acidic hydrogen atoms have been swapped for metal ions. Without those hydrogens, nothing obvious would glue a phosphate core together. Like charges crowded at the middle would fly apart instead.",
+      "e": "Try to hold several magnets together by their matching poles in a tight bundle. They won't stay.",
+      "p": 737
+     },
+     {
+      "t": "Some atoms sit impossibly close",
+      "l": "In the Pauling and Corey model, some atoms are packed closer than atoms can actually get.",
+      "b": "Every atom has a kind of personal space, called its **van der Waals** distance. Push two atoms closer than that and they clash. Several distances in the three-chain model broke this limit.",
+      "p": 737
+     },
+     {
+      "t": "Fraser's model is too vague to judge",
+      "l": "A second three-chain model put phosphates outside and bases inside, but it was described too loosely to comment on.",
+      "b": "Fraser's arrangement had the bases inside, linked by hydrogen bonds, which is close in spirit to what Watson and Crick end up with. But the authors set it aside because the details were not pinned down well enough to check.",
+      "p": 737
+     },
+     {
+      "t": "Phosphates belong outside, the middle needs new glue",
+      "l": "The failures point to a structure with phosphates on the outside and some other force holding the core together.",
+      "k": "join",
+      "b": "Repelling phosphates rule out a phosphate core. Clashing atoms rule out tight three-chain packing. An ill-defined rival gives nothing firm to build on. Together these clear the way for a radically different design, with the charged backbone outside and the inside held by something else entirely."
+     }
+    ]
+   },
+   {
+    "t": "Two right-handed chains run opposite ways",
+    "l": "The backbone is two sugar-phosphate chains spiralling around one axis in the same twist but pointing in opposite directions.",
+    "c": [
+     {
+      "t": "Each chain is sugar linked by phosphate",
+      "l": "Each strand is a repeating chain of deoxyribose sugars joined by phosphate groups.",
+      "b": "The authors take the standard chemistry of the time as given. Each sugar is linked to the next through a phosphate, joining a carbon called 3' on one sugar to a carbon called 5' on the next. A base hangs off each sugar.",
+      "p": 737
+     },
+     {
+      "t": "A flip symmetry makes the chains antiparallel",
+      "l": "Both chains twist right-handed, but one is the other turned upside down, so their atom order runs in opposite directions.",
+      "b": "The two chains are related by a **dyad**: rotate the whole molecule half a turn around an axis at right angles to its length, and one chain lands on the other. Because of that flip, the chains read in opposite directions, a property now called antiparallel.",
+      "q": "sequences of the atoms in the two chains run in opposite directions",
+      "p": 737,
+      "e": "Two lanes of a road spiral up a tower together, but traffic in each lane drives the opposite way."
+     },
+     {
+      "t": "Bases face in, phosphates face out",
+      "l": "The bases sit inside the helix and the phosphates on the outside, where charged ions can easily reach them.",
+      "b": "This follows an earlier single-chain model by Furberg. With the phosphates outside, positively charged ions (cations, like sodium) can get close and cancel their negative charge, which solves the repulsion problem of the rival models. Each sugar sits roughly at right angles to its base.",
+      "p": 737
+     },
+     {
+      "t": "Exact spacing gives a ten-step repeat",
+      "l": "Each step rises 3.4 angstroms and turns 36 degrees, so the pattern repeats every 10 steps, or 34 angstroms.",
+      "b": "An angstrom is a ten-billionth of a metre. The numbers fit together neatly: ten turns of 36 degrees make a full circle. The phosphorus atoms sit 10 angstroms from the central axis, which sets the width of the molecule.",
+      "e": "Like a spiral staircase where every tenth step lands directly above the first.",
+      "p": 737
+     },
+     {
+      "t": "An open, watery structure that can tighten",
+      "l": "The model holds a lot of water, and with less water the bases would probably tilt and pack more tightly.",
+      "b": "The authors expect the shape to shift with conditions. That matters because DNA fibres studied by X-ray can be wetter or drier, giving different patterns.",
+      "p": 737
+     },
+     {
+      "t": "A regular outer frame around an inner stack",
+      "l": "Together these features give a precise, symmetric scaffold whose middle is left open for the bases.",
+      "k": "join",
+      "b": "Sugar-phosphate links make the strands. The flip symmetry pairs them in opposite directions. Phosphates outside keep the charges happy. Fixed spacing and twist make the frame regular, and its flexibility with water keeps it realistic. What's left is a neat hollow core, and the question of what fills it."
+     }
+    ]
+   },
+   {
+    "t": "Bases lock together only in fixed pairs",
+    "l": "The two chains are held together by their bases, one from each chain, joined by hydrogen bonds in strict pairs.",
+    "q": "They are joined together in pairs, a single base from one chain being hydrogen-bonded to a single base from the other chain",
+    "p": 737,
+    "c": [
+     {
+      "t": "Flat bases stack across the axis",
+      "l": "The bases are flat and lie at right angles to the long axis, two partners side by side at the same height.",
+      "b": "Picture the rungs of a twisted ladder. Each rung is made of two bases, one from each chain, lying flat and level with each other. They are held by **hydrogen bonds**, weak attractions between a hydrogen atom on one molecule and certain atoms on another.",
+      "e": "A spiral staircase where each step is made of two half-steps that meet in the middle.",
+      "p": 737
+     },
+     {
+      "t": "A big base must meet a small one",
+      "l": "Each pair must be one purine (a two-ring base) and one pyrimidine (a one-ring base), or they won't bond.",
+      "b": "Adenine and guanine are **purines**, with two rings. Thymine and cytosine are **pyrimidines**, with one. A large plus a small fills the gap between the chains just right. The bonds join position 1 to position 1 and position 6 to position 6 on the two bases.",
+      "p": 737
+     },
+     {
+      "t": "The common chemical forms allow only A-T and G-C",
+      "l": "If the bases take their usual chemical forms, adenine can only pair with thymine and guanine only with cytosine.",
+      "b": "Bases can exist in slightly different versions where a hydrogen atom sits in a different spot, called **tautomers**. The authors assume the most likely version, the keto form rather than the enol form. Under that assumption, only two pairings line up their hydrogen bonds correctly.",
+      "p": 737
+     },
+     {
+      "t": "Chemical measurements already showed the pairing",
+      "l": "Lab measurements had found that DNA always holds about as much adenine as thymine, and as much guanine as cytosine.",
+      "b": "Chemists, notably Erwin Chargaff, had measured these equal amounts without a reason for them. The pairing rule supplies the reason: if every adenine has a thymine partner, their totals must match.",
+      "e": "If every left shoe in a closet has a right shoe, you will count the same number of each.",
+      "p": 737
+     },
+     {
+      "t": "The extra oxygen in RNA's sugar wouldn't fit",
+      "l": "The structure probably can't be built with ribose sugar, because its extra oxygen atom would bump into its neighbors.",
+      "b": "Ribose is the sugar in RNA, a close cousin of DNA. It carries one more oxygen atom than deoxyribose. That atom would crowd too close to other atoms, so this particular shape is special to DNA.",
+      "p": 737
+     },
+     {
+      "t": "The bases, not the backbone, hold DNA together",
+      "l": "The truly new idea is that specific base pairs are the glue binding the two chains into one molecule.",
+      "k": "join",
+      "b": "Flat stacked bases fill the core. The size rule and the chemical forms narrow the pairs to just A-T and G-C. Chargaff's equal amounts back the rule with outside evidence, and the ribose clash shows the fit is tight and specific. The result: the strands are held together by matching partners, not by the charged backbone the rivals relied on."
+     }
+    ]
+   },
+   {
+    "t": "Offered as a model, not yet proved",
+    "l": "The authors say plainly that their structure fits the evidence roughly but still has to be tested against better data.",
+    "q": "it must be regarded as unproved until it has been checked",
+    "p": 737,
+    "c": [
+     {
+      "t": "Built from reasoning about how atoms fit",
+      "l": "They built the model mostly from already published data and rules about how atoms can be arranged in space.",
+      "b": "Rather than running new experiments, they reasoned from known chemistry and **stereochemistry**, the study of how atoms sit in three dimensions, much like fitting pieces of a physical puzzle.",
+      "q": "rests mainly though not entirely on published experimental data",
+      "p": 737
+     },
+     {
+      "t": "Old X-ray data can't settle it",
+      "l": "The X-ray pictures published so far are too rough to properly test the model, though it seems to match them.",
+      "b": "X-ray diffraction shoots X-rays through a fibre and reads the pattern they scatter into, which reveals regular spacings. The existing pictures were not sharp enough for a strict check, only a rough fit.",
+      "p": 737
+     },
+     {
+      "t": "Sharper results appear alongside",
+      "l": "More exact X-ray results were published in the papers that followed, which the authors hadn't seen in detail when they built the model.",
+      "b": "Full details, including the atom positions, were promised for a later paper. The authors point readers to the companion reports for the stricter test.",
+      "p": 737
+     },
+     {
+      "t": "A bold guess, put forward to be tested",
+      "l": "The model is presented as a clear, checkable proposal rather than a finished fact.",
+      "k": "join",
+      "b": "Reasoning from known chemistry produced the shape. Admitting that the old data were too weak kept the claim modest. Pointing to sharper results and promising exact coordinates gave others the means to prove it wrong. That is how a good scientific hypothesis is offered."
+     }
+    ]
+   },
+   {
+    "t": "Each chain is a template for the other",
+    "l": "Because the bases pair so strictly, knowing one chain tells you the other, which suggests how genetic material could be copied.",
+    "k": "join",
+    "b": "This is where the parts meet. The rivals' failure put the backbone outside. The antiparallel frame gave two strands facing each other. Strict base pairing made those strands match like a lock and key. Keeping the claim provisional made it testable. Together they lead to the paper's most famous line: the structure hints at how genes copy themselves.",
+    "c": [
+     {
+      "t": "One chain can carry any sequence",
+      "l": "The order of bases along a single chain doesn't seem limited in any way.",
+      "b": "The backbone is the same everywhere, and any base can follow any other along a strand. That freedom means a chain could spell out an endless variety of messages, which is what a store of genetic information would need.",
+      "e": "Like letters on a line of text, which can come in any order.",
+      "p": 737
+     },
+     {
+      "t": "The partner chain is then fully fixed",
+      "l": "Once you know the order of bases on one chain, the order on the other is decided automatically.",
+      "b": "Every A faces a T, every G faces a C. So the second strand is not new information. It is a complementary copy, like a photo negative of the first.",
+      "q": "the sequence on the other chain is automatically determined",
+      "e": "If one strand reads A-G-T-C, the other must read T-C-A-G.",
+      "p": 737
+     },
+     {
+      "t": "The pairing hints at a copying mechanism",
+      "l": "The authors note, almost in passing, that the pairing rule immediately suggests a way genes could be duplicated.",
+      "b": "The paper only hints at it. The implied idea is that the two strands could separate, and each could serve as a pattern for building a new partner, giving two identical molecules. The understated phrasing became one of the most famous sentences in science.",
+      "q": "It has not escaped our notice that the specific pairing we have … postulated immediately suggests a possible copying mechanism",
+      "p": 737
+     },
+     {
+      "t": "The molecule's shape explains heredity",
+      "l": "A physical structure turns into a way of storing and passing on information, linking chemistry to inheritance.",
+      "k": "join",
+      "b": "A free sequence along one chain can hold information. A fixed partner chain makes a built-in backup. The pairing rule gives a way to copy it. Put together, the shape of a single molecule accounts for what genes must do: carry instructions and pass them on faithfully to the next generation."
+     }
+    ]
+   }
+  ]
+ }
+}

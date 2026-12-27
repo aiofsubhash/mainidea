@@ -1,0 +1,427 @@
+{
+ "slug": "water-supply-the-present-practice-of-sinking-and-boring-wells",
+ "title": "Water Supply: The Present Practice of Sinking and Boring Wells",
+ "author": "Ernest Spon",
+ "year": "1875",
+ "kind": "book",
+ "themes": [
+  "Space and engineering",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Project Gutenberg plain text of the 1875 E. & F. N. Spon edition. The text carries no page markers, so citations give the chapter (Preface, Ch. I to Ch. VIII)."
+ },
+ "tree": {
+  "t": "Read the rocks first, then build tight",
+  "l": "A well gives plenty of clean water only when geology picks the spot and careful construction keeps bad water out.",
+  "b": "Spon's book is a manual, but it rests on one argument. Wells have a bad name for being unreliable, and he says the fault is almost never the idea of a well. It is either a badly chosen site or careless digging and lining.\n\nSo the book does two jobs. First it teaches how water moves through rock, so you can predict where it collects. Then it surveys the tools and methods, from hand digging to steam drilling, that reach that water without letting dirty water in. It closes by arguing for careful records, so the craft can become a science.",
+  "q": "the power of indicating those points where wells may, in all probability, be successfully established, is one of the chief practical applications of geology to the useful purposes of life.",
+  "p": "Preface",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Victorian towns were growing fast and needed water that did not spread disease.",
+    "k": "context",
+    "b": "By 1875 people were crowding into big cities. River and surface water picked up filth and the germs blamed for epidemics such as cholera. Deep wells offered water filtered by the ground itself.\n\nErnest Spon, an engineer and member of the Geologists' Association, gathered what practitioners knew. He drew heavily on the geologist Joseph Prestwich, the engineer Baldwin Latham, and French and German well borers. He admits the book leans on the chalk and clay under London and Paris, because those two cities had been studied the most."
+   },
+   {
+    "t": "Water underground follows the rock layers",
+    "l": "Rain soaks down through porous rock until a tight layer stops it, then it collects and moves along the layers.",
+    "b": "Sand, gravel and chalk let water through. Clay does not. Wherever a porous layer sits on a tight one, water builds up in it like water in a tank. Everything about where wells work follows from this simple setup and from the ways it gets bent, broken and buried.",
+    "c": [
+     {
+      "t": "A spring is a reservoir's overflowing lip",
+      "l": "Water that collects above a tight layer spills out at the lowest edge, and that spill is a spring.",
+      "b": "Dig into such a layer and you tap the same store the spring drains, often getting more water than the spring alone gives.",
+      "q": "A spring, then, is the lowest point or lip of an underground reservoir of water in the stratification.",
+      "p": "Ch. I",
+      "e": "Dig a hole in beach sand at low tide and it slowly fills with sea water from the soaked sand around it."
+     },
+     {
+      "t": "Springs gather where the tight layer dips",
+      "l": "Water does not ooze out evenly but runs to a few low points and cracks, the way rain runs to valleys.",
+      "b": "The top of a clay layer is bumpy. Its hollows and the cracks through it act as hidden channels that collect the water into a few springs.\n\nSprings weaken in drought and recover after rain, which shows rain feeds them. Very large underground stores drain slowly, so their springs stay steady, much as a big lake hardly rises after one shower."
+     },
+     {
+      "t": "Artesian water rises from a higher intake",
+      "l": "If a water layer is trapped under clay and fed from higher ground, a bore through the clay lets the water push itself upward.",
+      "b": "An Artesian well, named after the French province of Artois, pierces the tight cap over a water-bearing bed. The water rises because the rain entered that bed at a higher level, so it is under pressure, like water in a pipe fed from a hilltop tank. How high it rises depends on how high the intake is."
+     },
+     {
+      "t": "Underground water can dip below sea and rise",
+      "l": "Unlike rivers, underground water can sink very deep and then climb back up somewhere far away.",
+      "b": "Rain on distant hills runs down steep or cracked layers to great depths, travels a long way, and can come back up through other cracks into low country. There it may be hidden under flat beds that you have to bore through. So distance from hills is no reason to give up.",
+      "q": "the water may at one time sink far below the level of the ocean, and afterwards rise again high above it.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Faults, valleys and dips steal the water",
+      "l": "Cracks, deep valleys and layers tilted the wrong way can drain water off before a well can reach it.",
+      "b": "Spon lists the usual reasons Artesian wells fail:\n\n- Natural drains such as faults and ravines let the water escape first.\n- A water bed with only a small exposed area collects little rain.\n- Layers can tilt away from your site and carry the water to a trough elsewhere.\n\nThe same features can also help. A fault or a wall of volcanic rock (a dyke) that blocks the flow forces a large spring out against it. Two wells on either side of a fault can tap the same layer at very different depths, and one may fail while the other flows."
+     },
+     {
+      "t": "Each kind of ground holds water differently",
+      "l": "Loose deposits, chalk, sandstone and old hard rock store and pass water in very different ways.",
+      "b": "Spon groups the ground under four heads: drift, alluvion, the younger layered beds (tertiary and secondary) and the oldest primary rocks. Each behaves in its own way.",
+      "c": [
+       {
+        "t": "Drift changes within a few yards",
+        "l": "Loose sand and gravel left by old floods lie in uneven patches, so one boring tells you little about the next.",
+        "b": "Drift filled old hollows and missed flat ground. It may be deep in valleys and thin on slopes. Sand and gravel soak water up readily, clayey drift may be watertight, and springs often appear at the foot of drift-covered slopes.",
+        "q": "we cannot infer when boring through deposits of this character that the same, or nearly the same, thickness will be found at even a few yards' distance.",
+        "p": "Ch. I"
+       },
+       {
+        "t": "Alluvion spreads wide and feeds shallow wells",
+        "l": "River-laid sand and gravel cover broad areas evenly and often give enough water for a house from a shallow well.",
+        "b": "Alluvion is more regular than drift and carries water a long way underground. It is often capped by tighter beds, so a boring far from where the rain soaked in may see water rise on its own."
+       },
+       {
+        "t": "Chalk carries water in fissures",
+        "l": "Chalk, the great water rock of southern England, passes water through its cracks rather than through the solid mass.",
+        "b": "Wells in chalk succeed by hitting fissures. A rule of thumb puts the water level halfway between the highest and lowest known sources, allowing a slope of at least 10 feet a mile.",
+        "q": "water does not circulate through the chalk by general permeation of the mass, but through fissures.",
+        "p": "Ch. I",
+        "e": "At Brighton, wells in the chalk had side tunnels driven parallel to the sea. At Goldstone Bottom about 160 feet of tunnel found nothing, then one huge fissure gave nearly 1000 gallons a minute."
+       },
+       {
+        "t": "Deeper beds reward care and punish haste",
+        "l": "Below the chalk, some layers give fine water and others spoil it, so a borer must know which layer is next.",
+        "b": "Greensand holds water more evenly than chalk, but boring through the gault clay beneath it lets in iron-tainted, salty water. Oxford clay water is generally unfit to use. The marlstone holds plenty but too low to rise by itself. The new red sandstone needs deep boring but reliably gives excellent water."
+       },
+       {
+        "t": "Old crumpled rocks hold little",
+        "l": "The oldest rocks were shattered and tilted so much that they keep no steady store of water.",
+        "b": "With no porous layer sandwiched between tight ones, water wanders through random cracks at no fixed level, and nobody can tell from the surface where a boring will strike one. The magnesian limestone and lower red sand at the top of this series are the exceptions.",
+        "q": "For purposes of water supply, therefore, these rocks are of little importance.",
+        "p": "Ch. I"
+       },
+       {
+        "t": "The rock type sets where and how deep",
+        "l": "Knowing which layer you are in tells you whether to expect water, how far down, and how good it will be.",
+        "k": "join",
+        "b": "Drift warns against trusting one boring. Alluvion and chalk show the two ways water moves, through pores and through cracks. The deeper beds show that the next layer can make or ruin a well, and the old rocks show where not to try at all. Together they turn the bare principle of porous over tight into a working guide for each district."
+       }
+      ]
+     },
+     {
+      "t": "A trained eye can predict water from the land",
+      "l": "Looking over a district for the tilt of the layers and where they meet the surface can show where water runs underground.",
+      "k": "join",
+      "b": "Springs, artesian pressure, deep wandering flows, failures and rock types all point the same way: water follows the geometry of the layers. Spon says a practised observer on a hilltop can often trace the routes.\n\nSteep layers soak up most of the rain on their exposed edges, while flat ones take it in only through pores and cracks. Layers cut by valleys throw out many springs. Layers that rise around a basin collect water in the middle, under pressure if you bore below the level of their edges."
+     }
+    ]
+   },
+   {
+    "t": "Six questions value any water-bearing bed",
+    "l": "Prestwich's checklist (exposed area, rock type, outcrop setting, height, rainfall and breaks) tells you how much water a layer can give.",
+    "b": "Joseph Prestwich worked out these questions for the sands under London, and Spon presents them as a method for any formation. The outcrop is where a buried layer comes up to the surface, the only place it can catch rain.",
+    "c": [
+     {
+      "t": "Outcrop area fixes the rain caught",
+      "l": "A buried layer gathers rain only where its edge is exposed, so its exposed area caps the water it can get.",
+      "b": "With 24 inches of rain a year, each square mile receives roughly 951,000 gallons a day on average. Exposed strips in hilly country are narrow and awkward to measure, so Prestwich borrowed a geographers' trick.",
+      "e": "Cut each outcrop out of a large paper map and weigh the pieces. Compare with the weight of a known 100 square miles of the same paper and you have the area."
+     },
+     {
+      "t": "Sand holds water freely, clay stops it",
+      "l": "The mix of sand and clay in a layer decides how much water it stores and how easily it flows.",
+      "b": "Prestwich found ordinary sand holds a bit over a third of its bulk in water, and that water moves freely. Sandstone and limestone soak water up but hold it in their pores, passing it only along bedding planes and cracks.\n\nThe sands under London change fast. East of the city they are thick and sandy; westward clays take over, and two pits a third of a mile apart can look nothing alike. A clay patch can block flow locally, though water usually finds a way round. Well diggers put the difference neatly.",
+      "q": "the water creeps up from this stratum, whereas that it bursts up from the lower sands 3, which is the great water-bearing stratum.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Where the outcrop sits, and what covers it",
+      "l": "An exposed edge in a valley catches more water than one on a slope, and a cap of clay can shut it off entirely.",
+      "c": [
+       {
+        "t": "Valleys drink rain, slopes shed it",
+        "l": "An outcrop lying in a valley collects its neighbours' runoff, while one on a hillside lets rain run off.",
+        "b": "Soft water-bearing sands tend to wear into small valleys, which is the best case, though around London these strips are often only 100 to 200 feet wide. On the north side of the London district the sands mostly lie on narrow hill slopes, which is the worst case, but side valleys open up more surface.\n\nFlat-topped hills of sand look promising, yet valleys on all sides drain them, so they feed nothing under London.",
+        "e": "Almost all wells at Bexley Heath had to go through 100 to 133 feet of sand and pebbles into the chalk, because the sand on the hill drained out sideways."
+       },
+       {
+        "t": "Covering drift can shut the door",
+        "l": "Loose gravel lets rain through to the layer below, but brick earth or boulder clay seals it off.",
+        "b": "London's gravel subsoil passes water, which feeds shallow springs on top of the London clay. Brick earth near Uxbridge, and the thick stiff boulder clay capping much of Essex, Suffolk and Norfolk, stop rain reaching the sands. River silts in valleys are usually tight too."
+       },
+       {
+        "t": "Setting and cover decide how much rain gets in",
+        "l": "The real intake of a layer is its exposed area adjusted for the shape of the land and whatever lies on top.",
+        "k": "join",
+        "b": "A valley outcrop under bare gravel drinks deeply. A hillside strip under boulder clay may drink almost nothing. Area alone is never enough: you must judge both the landform and the covering."
+       }
+      ]
+     },
+     {
+      "t": "Outcrop height sets how high water rises",
+      "l": "Water in an artesian bed can rise only toward the height of the place where it soaked in.",
+      "b": "Around London the sands come to the surface between 60 and 360 feet above the Thames, so water beneath the city originally tended to rise above ground. But just east of the city, around Deptford, Blackwall and Bow, the same beds meet the surface at river level. That natural outlet kept London's underground water from ever standing much higher than the river."
+     },
+     {
+      "t": "Rain is fickle but can be measured",
+      "l": "Rain varies wildly from day to day, but careful gauging over years gives a usable average, and only part of it reaches the ground water.",
+      "b": "Spon gives G. J. Symons's rules for a rain gauge: set it level, low, and well away from trees and walls, and read it every morning at 9.\n\nOnly the *available rainfall* matters, meaning what is left after evaporation and plants. On steep bare rock nearly all runs off. On chalk none does. In ordinary ground a rough rule says a third runs off, a third evaporates and a third sinks in; around Watford about 43 per cent sank into the chalk. Measuring the actual stream flow alongside the gauge is better than any rule.",
+      "q": "Rain is of all meteorological phenomena the most capricious, both as regards its frequency and the amount which falls in a given time.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Broken strata cut off the supply",
+      "l": "Folds and faults sever the underground channels, so rain on a distant outcrop may never reach your well.",
+      "b": "Unbroken, the sands under London would have drawn on 260 miles of outcrop. In fact a fold running along the Thames, and probably a second line of disturbance up the Lea valley, cut off all of Kent and much of Essex.",
+      "q": "the yield of water will be more or less diminished whenever the channels of communication have suffered break or fracture.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "London sits in a corner, not a centre",
+      "l": "Put the six questions together and London turns out to draw on only one broken quarter of its basin.",
+      "k": "join",
+      "b": "Area and rock type give the most a layer could hold. Setting and cover cut down what actually soaks in. Height limits how far it rises, rainfall sets the yearly income, and breaks decide which parts can reach you. Applied to London, the answers show the city is not fed by one great saucer of water. It stands at the south-east corner of one fragment.",
+      "q": "consequently it must not be viewed as the centre of one large and unbroken area, so far as the Tertiary strata are concerned.",
+      "p": "Ch. I"
+     }
+    ]
+   },
+   {
+    "t": "New red sandstone works like a sponge",
+    "l": "Unlike chalk, this sandstone soaks up and passes water through its whole body, so wells in it almost always find water.",
+    "b": "The new red sandstone (the Trias) stretches from Devon to Liverpool and up to the Tees and Solway. It thins from north-west to south-east.",
+    "c": [
+     {
+      "t": "The whole mass acts as one reservoir",
+      "l": "Water fills the rock evenly to a certain depth, and pumping a well draws it in from every side.",
+      "b": "Because there are almost no clay beds inside it, rain that sinks in can move in any direction toward a well. Pumping upsets the balance and the surrounding rock pushes water in. Where the rock is open and bare, perhaps half or two thirds of the rain sinks in; under boulder clay, about a third.",
+      "q": "The formation may be looked upon as almost equally permeable in all directions, and the whole mass may be regarded as a reservoir up to a certain level",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Faults pen water against tight rock",
+      "l": "Where a fault puts sandstone against clay, water backs up against it, and tunnelling to the fault can flood a well with water.",
+      "q": "the water flowed in with such impetuosity that the supply, which had been 400,000 gallons a day, was at once doubled.",
+      "p": "Ch. II",
+      "e": "At Flaybrick Hill near Birkenhead a tunnel driven 150 feet from the well bottom to cut a fault doubled its yield at once. Liverpool's Green Lane wells also owe their large flow to a fault."
+     },
+     {
+      "t": "Deeper is not always wetter",
+      "l": "Below a certain depth, boring further into the sandstone stops adding water.",
+      "b": "Spon suggests that as water sinks, rising friction in the rock eventually balances the pressure pushing it down, and percolation stops. At St. Helens in 1868, boring deeper to raise the supply did no good."
+     },
+     {
+      "t": "Its water sits between hard and soft",
+      "l": "The water is clear and pleasant, harder than mountain water but softer than chalk water.",
+      "b": "There is little lime in the rock, so the water suits bleaching, dyeing and brewing. Its hardness varies by place, between the hard water of the chalk and very soft mountain water like Glasgow's Loch Katrine supply."
+     },
+     {
+      "t": "England's other great well rock",
+      "l": "Even storage, a large share of the rain, help from faults and good water make the sandstone second only to the chalk as a well source.",
+      "k": "join",
+      "b": "Chalk and lower greensand cover more ground, but the sandstone lies where more rain falls and gives softer water. Its sponge-like body means a well almost anywhere yields something, faults can multiply the yield, and only depth sets a ceiling. Liverpool drew over 41 million gallons a week from public wells in it, with private wells adding perhaps 30 million more."
+     }
+    ]
+   },
+   {
+    "t": "Sinking a shaft means digging and lining together",
+    "l": "A hand-dug well is cut down, walled, ventilated and extended so it gathers clean water without collapsing.",
+    "b": "Spon calls the brick or other lining of a well its *steining*. Every method he describes is a way of getting that lining in place safely while digging goes on below.",
+    "c": [
+     {
+      "t": "Line the shaft as you go down",
+      "l": "Walls are built in sections on wooden rings, either propped from below or allowed to sink as the earth is dug from under them.",
+      "b": "In *underpinning*, you dig as deep as the ground will stand, lay a flat wooden ring (a curb), build brickwork on it, prop it, then dig the next section and build up to meet it.\n\nWith a *drum curb*, the ring carries a cylinder with a sharp lower edge. Bricks are piled on top while earth is dug from inside, and the weight drives the whole wall down. Everything must stay true to one centre, checked often with a plumb line.",
+      "e": "When friction finally holds the sinking wall fast, the well is called earth-fast, and a smaller well must be sunk inside it."
+     },
+     {
+      "t": "Hard rock breaks along its weakest line",
+      "l": "An explosion pushes equally in all directions, so rock gives way along the shortest or weakest path, and shots must be placed with that in mind.",
+      "b": "Spon calls this path the *line of least resistance*. The skill is to judge it and use just enough force to break along it. In layered rock the gas escapes through natural cracks unless the hole is placed to avoid them. He says quarrymen rarely understand this and that the work should go to someone who does.",
+      "q": "all excess of powder is waste",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Bad air must be pulled out",
+      "l": "Below 30 or 40 feet the air can turn deadly, so it must be drawn out mechanically.",
+      "b": "Spon recommends a fan or a steam jet drawing foul air up a pipe so that fresh air falls in, rather than older tricks like splashing lime-water.\n\nThe usual killer is carbonic acid gas, which is heavy, collects at the bottom, and is common in the chalk. It has killed well workers at Epsom and near Dorking. Sulphuretted hydrogen also turns up, and a man died at once in a 36-foot well at Ash."
+     },
+     {
+      "t": "Side tunnels widen the catchment",
+      "l": "Tunnels from the well bottom across the flow catch water that would otherwise slip past the shaft.",
+      "b": "A shaft only drains a narrow strip of a flowing water layer. Tunnels (headings) driven sideways along the layer catch a much wider band. Where the water sits still in a basin, tunnels radiate in all directions and also store water if the pumps stop. In chalk, you simply follow the biggest fissure."
+     },
+     {
+      "t": "The lining decides the water's purity",
+      "l": "A good lining keeps out surface and dirty water, and a poor one lets it in.",
+      "b": "Brick is standard in England but fails under high water pressure or when settling cracks it. Stone is fine if rich in silica but costly to shape. Timber rots and fouls the water, except in Cheshire brine, which preserves it. Iron cylinders resist pressure and keep out brackish water even where several rings of cemented brick failed. Concrete behind brick adds both tightness and strength.",
+      "q": "Half the wells condemned on account of sewage contamination really fail because of bad steining.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "A good shaft gathers clean water only",
+      "l": "Safe digging, breathable air, wide tunnels and a tight lining together make a shaft that collects plenty of water and lets in nothing foul.",
+      "k": "join",
+      "b": "Lining as you dig keeps the shaft standing. Careful blasting gets through rock. Ventilation keeps the men alive. Tunnels enlarge the catchment, and the lining keeps out what you do not want. The same care should go into storage: Spon says reservoirs of well water must be roofed, because sunlight breeds plant growth that can spoil millions of gallons in hours."
+     }
+    ]
+   },
+   {
+    "t": "Boring means working blind with good tools",
+    "l": "A narrow bore-hole is cut with tools on rods or ropes the worker cannot see, so success depends on tools that cut, clear, line and rescue.",
+    "c": [
+     {
+      "t": "Pound the rock, then bail it out",
+      "l": "Every boring method breaks rock at the bottom with a falling chisel, then lifts the debris out with a valved bucket.",
+      "b": "The oldest method Europe knew, called Chinese, hung a chisel from a rope worked up and down by a springy pole. The twisting rope turned the chisel so it struck fresh rock each time. Now and then a bucket with a flap valve at the bottom scooped out the crushed rock. Every later system repeats this rhythm."
+     },
+     {
+      "t": "Rods let the borer feel the rock",
+      "l": "Stiff iron rods replaced the rope, carrying chisels for rock and augers for clay, and the jar through them tells a skilled borer what he is cutting.",
+      "b": "The borer walks the chisel round between blows to keep the hole round, and must swap out worn chisels before the hole narrows. Augers, like giant wood bits, are used in clay and sand. Long sheer-legs overhead let long lengths of rod be lifted at once, saving time on every change of tool.",
+      "q": "The description of strata being cut by the chisel can be ascertained with considerable accuracy by a skilful workman from the character of the shock transmitted to the rods.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Tubes hold the hole open",
+      "l": "Iron tubes are driven down to stop swelling clay and running sand from closing the bore.",
+      "b": "When friction stops one tube, a smaller tube continues inside it, so deep bores narrow in steps like a telescope. Tubes must be round, straight and flush inside and out, and made of soft, tough iron.",
+      "q": "a single bad tube may endanger the success of an entire boring.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "A failed tube can cost a month",
+      "l": "In one boring, leaking tubes let sand pour in, and fixing them meant cutting the old tubes out piece by piece.",
+      "b": "P. S. Reid took over a boring already 582 feet deep. Its cheap, three-layered tubing had split near 109 feet. Sand ran in, once silting up 180 feet of hole in a single night. The tubes were jammed too fast to pull, even with over 30 tons of force.\n\nHe screwed new steel-edged tubes down around the old ones and cut the old tubes away from inside with a spring cutter. After about a month the boring resumed and reached 710 feet."
+     },
+     {
+      "t": "Every boring needs rescue tools",
+      "l": "Rods break and tools drop, so borers keep claws and catches to fish them out of the hole.",
+      "b": "A *crow's foot* screwed onto the rods grips a broken rod below. A bell-box has catches that slip over a rod and bite on the way up. Spon prefers the crow because it needs the least skilled supervision. Even a ring on a rope, which tilts and jams on the broken rod, often works."
+     },
+     {
+      "t": "Tube wells are cheap but shallow",
+      "l": "The American tube well, a perforated iron pipe hammered into the ground, gives quick water from no more than about 28 feet.",
+      "b": "Two men lift and drop a weight onto a clamp on the pipe, keeping it upright, and add lengths as it goes down. Water enters through holes near the pointed tip.\n\nIt works only where water flows freely into the tip, as in gravel. Dense clay seals the holes, quicksand pours in, and it cannot go through rock.",
+      "q": "these tube wells afford a ready and economical means for drawing water to the surface from a depth not exceeding 27 or 28 feet.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Boring is a contest with the unseen",
+      "l": "Since nobody can see the bottom, a boring succeeds by steady cutting, clearing, lining and quick rescue of whatever goes wrong.",
+      "k": "join",
+      "b": "Pounding and bailing make progress. Rods add control and feedback. Tubes keep the hole open, Reid's case shows what a weak tube costs, and fishing tools recover mistakes. The tube well shows the same logic pared down for shallow, easy ground."
+     }
+    ]
+   },
+   {
+    "t": "Great depths need machines that spare the rods",
+    "l": "Deep, wide borings were made possible by steam power and designs that stop heavy rods from wrecking themselves.",
+    "c": [
+     {
+      "t": "Long rods buckle, jar and weigh too much",
+      "l": "Past a few hundred feet, ordinary iron rods bend, grow brittle from the constant jarring, and become too heavy to work well.",
+      "b": "The longer the rod, the more it vibrates and twists, and the less evenly the blow reaches the bottom. Thicker hollow rods helped little. Cost rose with depth too: contract prices added the same step for every further 30 feet, so each foot cost more than the last.",
+      "q": "innumerable breakages and delays occur when a boring is required to be carried to any depth exceeding 200 or 300 feet",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Wider bores yield more and fail less",
+      "l": "A broad bore gives more water and lets tools be made sturdier against twisting and knocking.",
+      "b": "Mulot's well at Grenelle in Paris took more than eight years and reached about 1800 feet in 1842, with a bore only 8 inches wide at the bottom. For Passy, Kind proposed a full metre. Critics said a wider hole would find no more water, but yield proved to rise with diameter.",
+      "q": "It is now, however, proved that there is a direct gain in adopting the larger borings",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Let the cutting tool fall free",
+      "l": "Releasing the heavy cutter at the top of each stroke lets it drop alone, sparing the rods the shock.",
+      "b": "The German engineer Euyenhausen introduced a sliding joint so the cutter always fell the same distance. Kind used the surrounding water to trip the release, which failed where the hole was dry. Dru used a catch jolted open at the top of the stroke and, for very heavy tools, a rod that touched bottom first and unhooked the cutter.\n\nKind's and Dru's large borings used wooden rods, which are springy, stiff for their weight, and partly float in water."
+     },
+     {
+      "t": "Seal the shaft while it is still flooded",
+      "l": "The Kind-Chaudron method bores through water-bearing rock without pumping, then lowers a watertight iron lining and seals its base before draining.",
+      "b": "Normally sinkers pumped constantly and worked in water while fixing linings section by section. Chaudron instead bored a pilot hole and widened it with trepans (huge toothed cutters) weighing 8 and 16 and a half tons.\n\nCast-iron rings, each tested to half again the pressure expected, were lowered as one column. At the bottom a box of peat moss was crushed into a watertight seal. Cement was run in behind the rings, and only then was the water bailed out. Spon notes the same method suits a well that must pass impure upper water to reach a deeper supply."
+     },
+     {
+      "t": "In deep boring, delays were the rule",
+      "l": "Even the best rod systems spent more time hauling, fixing and waiting than actually cutting rock.",
+      "b": "Raising heavy rods was so slow that crews left the tool working for hours. After 100 to 200 blows it was only pounding its own debris into dust, and most of the five to eight hours was wasted.",
+      "q": "the occurrence of delays from accidents was the rule, while the regular working of the machinery was the exception.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Rope and steam keep the tool at the bottom",
+      "l": "Mather and Platt went back to a rope, now a flat colliery rope worked by steam, so tools could go up and down fast and work almost without pause.",
+      "b": "A steam cylinder lifts the rope over a pulley and drops it, giving about 24 blows a minute. One man at the controls handles everything, with spare cutting heads and pumps hung ready overhead. In red sandstone about ten minutes of blows cuts some 6 inches; then the head comes up at 300 feet a minute and the pump goes down.",
+      "q": "The object is to keep either the boring-head or the shell-pump constantly at work at the bottom of the bore-hole, where the actual work has to be done",
+      "p": "Ch. VI",
+      "c": [
+       {
+        "t": "A ratchet turns the cutter each blow",
+        "l": "Toothed collars twist the rope slightly at every blow, so as the rope untwists the cutter strikes fresh rock.",
+        "b": "Rope boring used to be inaccurate because nothing controlled the cutter's turn. Mather's ratchet collars, set half a tooth apart, give an exact twist every stroke with no one touching it. A separate shell pump with a lifting valve brings up even large lumps of rock."
+       },
+       {
+        "t": "Tubes go down while boring continues",
+        "l": "Screw-jacks or hydraulic rams press the lining tubes down as fast as the hole deepens, without stopping work.",
+        "b": "For small bores, jacks push against the weighted machine frame. At the Horse Fort off Gosport, rams pushing against a cast-iron well exerted around 120 tons to force 18-inch tubes down a bore 400 feet into the chalk, while clay sealed out the sea water."
+       },
+       {
+        "t": "Twin buckets give steady pumping",
+        "l": "Two pump buckets moving in opposite directions in one barrel lift water continuously, and staggering their timing removes the jolts.",
+        "b": "Most deep wells do not flow by themselves, so water must be pumped up. A solid rod inside a hollow rod works two buckets that act like a double-acting pump. A later linkage let each bucket start lifting just before the other stopped, ending the shock of the whole water column halting at each stroke."
+       },
+       {
+        "t": "Every minute at the bottom counts",
+        "l": "Automatic turning, uninterrupted tubing and smooth pumping all serve one aim: keep the tools doing real work.",
+        "k": "join",
+        "b": "The ratchet removes the need to stop and turn the tool. Forced tubing removes stoppages for lining. The pump makes the finished hole deliver water. Each answers the delays that plagued rod systems."
+       }
+      ]
+     },
+     {
+      "t": "Depth is won at the bottom, kept by the lining",
+      "l": "Deep boring succeeds when the tool works without wasted time and the hole is sealed so the water cannot escape.",
+      "k": "join",
+      "b": "Weak rods set the problem. Wide bores, free-falling tools, sealed shafts and rope machines each solve part of it by protecting the gear and keeping the cutter busy. But Passy shows the machine is not the whole job.\n\nKind promised Passy in twelve months for 12,000 pounds. At 1732 feet the upper clays collapsed. The well took six years and nine months more and cost over 40,000 pounds. Its wooden tubing then leaked: water escaped into the sands above, raised nearby wells (whose water was warm like Passy's), and cut Passy's own yield to 450,000 gallons a day. Spon blames the town's engineers for not insisting on iron tubes.",
+      "q": "Experience has shown that both steining and tubing were badly executed at the well of Passy.",
+      "p": "Ch. VII"
+     }
+    ]
+   },
+   {
+    "t": "Siting and records turn guesswork into engineering",
+    "l": "Choosing the site by geology and recording every well carefully is what makes well-sinking reliable and teachable.",
+    "k": "join",
+    "b": "The geology branches say where water can be had. The sandstone shows what a good formation gives. The shaft and boring branches show how to reach it cleanly. What ties them together is knowledge: wells fail where people guess, and succeed where they read the ground and learn from past wells. Spon's long tables of London wells, with depths to the chalk, water levels and yields, are his own contribution to that store.",
+    "c": [
+     {
+      "t": "A few hundred yards can decide everything",
+      "l": "The same depth of digging can find plenty of water or none, depending on a small shift of site.",
+      "b": "As he wrote, Spon had two failures in view. In one, 15,000 pounds went into a shaft and tunnels that found little water, while a mine next door found plenty at the same depth. In the other, a town's waterworks had stood idle for weeks while sinkers tried deep sinking where water could not physically occur.",
+      "q": "Ample supplies could be obtained in both these cases by shifting the situation a few hundred yards.",
+      "p": "Preface"
+     },
+     {
+      "t": "Keep a journal and a box of rock samples",
+      "l": "Write down everything during the work and keep a numbered sample of each new layer, because those notes solve later problems.",
+      "b": "The engineer should watch for layers that overturn the reasoning behind the well, note every water level, and describe each accident and every tool used to fix it. Practical things matter too: a nearby road for supplies, water for cleaning tools, and a house close enough for night supervision.",
+      "q": "At the time of an accident a well kept journal is a precious resource",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Estimate from similar ground, not hope",
+      "l": "Boring speed varies so much that you can only plan from averages taken in rock like yours.",
+      "b": "André's averages over many borings ran from about 1 foot 4 inches a day in chalk with flints to just over 2 feet in chalk without them, in an eleven-hour day. Hard limestone or igneous rock can halve the rate. Spon also gives a formula for contract cost that grows with depth.",
+      "q": "There are probably no engineering operations in which the rate of progress is so variable as it is in that of boring.",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Each new well should teach the next",
+      "l": "Careful siting, notes and shared official records together would let well-sinking stop being a matter of rule of thumb.",
+      "k": "join",
+      "b": "The costly failures show what guessing does. The journal captures what one site teaches, estimates from similar ground turn past borings into forecasts, and official records in every district would make that knowledge available to all. Spon hoped formations like the new red sandstone, poorly recorded in his day, would soon be studied as well as London's chalk.",
+      "q": "correct official records of well-work will be found in every locality, as this alone can rescue an important branch of hydraulic engineering from the charge of empiricism.",
+      "p": "Preface"
+     }
+    ]
+   }
+  ]
+ }
+}

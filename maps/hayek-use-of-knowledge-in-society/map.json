@@ -1,0 +1,277 @@
+{
+ "slug": "hayek-use-of-knowledge-in-society",
+ "title": "The Use of Knowledge in Society",
+ "author": "Friedrich A. Hayek",
+ "year": "1945",
+ "kind": "paper",
+ "themes": [
+  "Politics and power",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Econlib reprint of the American Economic Review article (1945, vol. XXXV, no. 4). The reprint has no page numbers, so citations give Hayek's own section numbers (Sec. I to VII)."
+ },
+ "tree": {
+  "t": "Prices let society use knowledge no one holds",
+  "l": "A modern economy works because prices pass along scattered, local knowledge that no single planner could ever gather in one place.",
+  "b": "Hayek's claim is that the core economic question is not how to divide up known resources. It is how millions of people, each knowing a tiny piece of the picture, can act as if they knew the whole.\n\nHis answer is the price system. It works like a signal network that condenses what matters into one number per thing, so each person can adjust without knowing why. Nobody designed it, and that is exactly why people underrate it.",
+  "q": "Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.",
+  "p": "Sec. I",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Hayek wrote this in 1945, in the middle of a long fight over whether a socialist central plan could calculate as well as a market.",
+    "b": "This was the **socialist calculation debate**. Ludwig von Mises had argued around 1920 that without market prices, a complex economy cannot calculate rationally. Socialists mocked him at first.\n\nBy 1945 even some on the left conceded parts of the point. Trotsky said economic accounting needs market relations. The economist Oscar Lange joked that Mises deserved a statue in the future Central Planning Board. Abba Lerner rediscovered Adam Smith's idea that self-interest, guided by prices, can serve the general interest. Hayek concludes the remaining dispute is about method, not politics.",
+    "q": "…was greeted with a howl of derision when it was first advanced by von Mises twenty-five years ago.",
+    "p": "Sec. VII",
+    "k": "context"
+   },
+   {
+    "t": "The real problem is not a math puzzle",
+    "l": "Textbook economics assumes someone already knows everything, but in real life that knowledge is scattered and nobody has it all.",
+    "c": [
+     {
+      "t": "With all data given, economics is just logic",
+      "l": "If you knew every preference, every resource and every technique, finding the best use of things would be a calculation, not a real problem.",
+      "b": "Economists had worked out the conditions for the best use of resources. In short, the trade-off between any two goods (the **marginal rate of substitution**, how much of one you'd give up for a bit more of the other) must be the same wherever they are used.\n\nHayek accepts this math. His point is that it answers a different question than the one society actually faces.",
+      "q": "the problem which remains is purely one of logic.",
+      "p": "Sec. I"
+     },
+     {
+      "t": "The data are never given to one mind",
+      "l": "No person or office ever holds all the facts the calculation needs, and no one ever could.",
+      "b": "The word \"data\" means \"given things\". But given to whom? The economist imagines them laid out on one desk. In a real society they never are, so the elegant solution has no one who could actually compute it.",
+      "q": "the “data” from which the economic calculus starts are never for the whole society “given” to a single mind",
+      "p": "Sec. I"
+     },
+     {
+      "t": "Knowledge exists only in scattered fragments",
+      "l": "What society knows lives in separate people's heads as bits that are incomplete and often contradict each other.",
+      "b": "It is not only facts about resources that are spread out. So are people's goals: only each person knows how much various ends matter to them. A planner would need both kinds of knowledge, and neither exists in one place."
+     },
+     {
+      "t": "Economics is about using knowledge, not allocating",
+      "l": "Put together, the true task is getting the best use out of knowledge spread across everyone, for goals only they know.",
+      "b": "Logic shows what a perfect allocation would look like. Missing data rules out a single solver. Fragmented knowledge means the answer must somehow be assembled from many minds. So the question shifts from \"how do we divide resources?\" to \"how does the right knowledge reach the right decision?\"",
+      "q": "The economic problem of society is thus not merely a problem of how to allocate “given” resources",
+      "p": "Sec. I",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The planning debate is about who plans",
+    "l": "Everyone plans; the real fight is whether one authority plans for all or many people plan for themselves.",
+    "c": [
+     {
+      "t": "All economic activity is planning",
+      "l": "Deciding how to use what you have is planning, so the question is never whether to plan.",
+      "b": "Hayek takes the word back from its political use. A farmer choosing crops plans; so does a family budgeting. Any plan in a cooperating society depends on knowledge that first belongs to someone else and must somehow be passed on.",
+      "q": "This is not a dispute about whether planning is to be done or not.",
+      "p": "Sec. II"
+     },
+     {
+      "t": "Three options: central, competitive, or monopoly",
+      "l": "Planning can be done by one authority, by many competing individuals, or by organized industries in between.",
+      "b": "- **Central planning**: one unified plan directs the whole economy.\n- **Competition**: decentralized planning by many separate people.\n- **Monopoly**: planning handed to organized industries, the halfway house.",
+      "q": "The halfway house between the two, about which many people talk but which few like when they see it, is the delegation of planning to organized industries, or, in other words, monopoly.",
+      "p": "Sec. II"
+     },
+     {
+      "t": "How knowledge travels decides the winner",
+      "l": "The better system is the one that makes fuller use of existing knowledge, either by sending it all to the center or by sending individuals what they lack.",
+      "b": "Since all planning needs others' knowledge, the choice of planner comes down to a question about communication. Can we funnel everything dispersed into one authority? Or is it easier to give each person the extra bits they need to fit their plans with everyone else's? Which route works depends on what kind of knowledge matters most.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Knowledge of time and place is undervalued",
+    "l": "Besides scientific knowledge there is practical knowledge of particular situations, and almost everyone has some that no one else has.",
+    "c": [
+     {
+      "t": "Science is not the only knowledge",
+      "l": "Experts may command general scientific rules, but that is only a small part of what an economy needs to know.",
+      "b": "People assume a board of experts would plan best because science dominates the public imagination. Hayek grants that experts may hold the best scientific knowledge, though choosing the experts just moves the difficulty. Even then, it covers only general rules, not the specifics of here and now."
+     },
+     {
+      "t": "Everyone holds unique local knowledge",
+      "l": "Knowing about an idle machine, an underused skill or a spare stockpile is as useful to society as knowing a better technique.",
+      "b": "Think of how much you learn on a job after your formal training ends. Knowledge of people, local conditions and special circumstances is valuable everywhere, and it can be used only if the person who has it decides, or helps decide.",
+      "e": "A shipper who fills the empty space on half-loaded tramp steamers, an estate agent who knows which flats are free this week, or a trader who profits from price gaps between towns."
+     },
+     {
+      "t": "That knowledge is wrongly scorned",
+      "l": "People treat profiting from practical, fleeting knowledge as almost dishonest, and look down on commerce compared with production.",
+      "b": "Even sophisticated economists slip into this, because their models treat such knowledge as already \"given\" to everyone. Critics then call the market irrational because this knowledge isn't freely available to all."
+     },
+     {
+      "t": "Spreading that knowledge is the problem itself",
+      "l": "Complaining that local knowledge isn't available to all misses the point: making it available is exactly what an economic system must do.",
+      "b": "Experts handle general rules, local knowledge is unique to individuals, and our prejudice hides its value. Together these show that the task can't be solved by gathering everything at the top. The system must make this scattered knowledge usable.",
+      "q": "the method by which such knowledge can be made as widely available as possible is precisely the problem to which we have to find an answer.",
+      "p": "Sec. III",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Constant change keeps local knowledge vital",
+    "l": "Because circumstances change every day, the economy needs nonstop small adjustments that only people on the scene can make.",
+    "c": [
+     {
+      "t": "Economic problems arise only from change",
+      "l": "If nothing changed, no new decisions would be needed, so believing change is rare means believing economics barely matters.",
+      "b": "Planners tend to assume a plan can be set for years and followed. Then the planner's job would be manageable. Hayek notes that the people who downplay change are often the same who say technology has pushed economics aside.",
+      "q": "economic problems arise always and only in consequence of change.",
+      "p": "Sec. IV"
+     },
+     {
+      "t": "Running a plant is not mechanical",
+      "l": "Business experience shows that keeping costs down takes constant effort, and the same factory can run cheaply or wastefully.",
+      "b": "Once a factory is built, it is tempting to think the rest just follows. Managers know otherwise: a poor manager can quickly lose the edge that makes a firm profitable. Engineers' frequent wish to ignore money costs shows how much those costs shape their daily work."
+     },
+     {
+      "t": "Stable totals hide constant small adjustments",
+      "l": "National statistics look steady only because people keep fixing problems, not because random changes cancel out.",
+      "b": "Economists who study **aggregates** (big totals like national output) see stability and forget the churn beneath. There aren't enough independent pieces for the law of large numbers to explain it. Supply keeps flowing because B steps in the moment A fails to deliver.",
+      "e": "A huge mechanized plant still depends on the market around it for roof tiles, office stationery and a thousand other things it can't make itself."
+     },
+     {
+      "t": "Statistics can't carry local detail",
+      "l": "To build statistics you must lump together things that differ in place and quality, and those differences are often what a decision depends on.",
+      "b": "A central authority can only see the world through statistics. But a ton of steel in one city is not the same as a ton in another, and the summary erases that difference. So central planning by its nature can't take direct account of the circumstances of time and place."
+     },
+     {
+      "t": "Decisions must rest with the man on the spot",
+      "l": "Since change is constant and only locals know the details, final decisions have to be decentralized to the people who see what's happening.",
+      "b": "Change makes decisions necessary, plants need constant tending, stability comes from many quick local fixes, and statistics can't carry the details upward. So the knowledge can't usefully travel to a central board. The decision has to come down to where the knowledge already is.",
+      "q": "We must solve it by some form of decentralization.",
+      "p": "Sec. V",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Assuming given knowledge assumes the problem away",
+    "l": "Economic theory goes wrong when it pretends people know all the facts, because that skips the very thing that needs explaining.",
+    "c": [
+     {
+      "t": "Natural science habits caused the confusion",
+      "l": "Economists borrowed ways of thinking from physics, where facts sit there to be measured, and applied them to a world where facts live in different minds.",
+      "b": "Hayek says many disputes in economic theory and policy share this one root. The heavy use of mathematics made it worse, by treating the economy as a set of known quantities.",
+      "q": "an erroneous transfer to social phenomena of the habits of thought we have developed in dealing with the phenomena of nature.",
+      "p": "Sec. I"
+     },
+     {
+      "t": "Schumpeter's slip: consumers don't value factors",
+      "l": "Buying bread is not the same as putting a value on flour mills and farm labor, whatever the theory implies.",
+      "b": "Joseph Schumpeter claimed that when consumers value goods, they automatically value the means of producing them, so planning without markets for those means is possible.\n\nHayek replies that **implication** is a relation between ideas held in one mind. The value of a tool also depends on its supply conditions. Only a mind that knew all those facts at once would see the answer follow, and no such mind exists."
+     },
+     {
+      "t": "Pareto and Barone stated conditions, not a method",
+      "l": "Showing what a perfect allocation would look like is very different from knowing how to actually find it.",
+      "b": "Schumpeter helped spread the story that the economists Pareto and Barone had \"solved\" socialist calculation. Hayek says they only described the conditions an ideal allocation must meet, the same as a competitive equilibrium. Pareto himself denied it could be achieved in practice without markets."
+     },
+     {
+      "t": "Equilibrium analysis is only a preliminary",
+      "l": "Models of a settled, balanced economy are useful, but they don't describe the process by which real people adjust.",
+      "b": "**Equilibrium analysis** studies the state where every plan fits every other. Hayek keeps it as a starting tool. The danger is when leading thinkers mistake it for a guide to practical problems, since it leaves out the imperfection of human knowledge entirely."
+     },
+     {
+      "t": "Theory must explain how partial knowledge creates order",
+      "l": "The real job of economics is to show how people who each know only a little still end up fitting their actions together.",
+      "b": "The physics habit, Schumpeter's slip, the Pareto myth and the overreach of equilibrium models all make the same move: they hand the economist's god's-eye view to society. Removing that assumption leaves the real question standing, which is how a working order arises from many partial views.",
+      "q": "instead we must show how a solution is produced by the interactions of people each of whom possesses only partial knowledge.",
+      "p": "Sec. VII",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Prices work as a telecommunication system",
+    "l": "Prices give the person on the spot exactly the outside information they need, packed into a single number, so everyone's plans fit together.",
+    "b": "Decentralization alone isn't enough. The person on the spot knows their surroundings intimately but needs to fit their choices into the much larger pattern. Prices are how that larger pattern reaches them, and how the overlooked local knowledge, constant change and partial views of the other branches get coordinated.",
+    "k": "join",
+    "c": [
+     {
+      "t": "The man on the spot needs only relative importance",
+      "l": "A local decision-maker doesn't need to know why things got scarce, only how much scarcer they are compared with alternatives.",
+      "b": "Almost anything happening in the world could affect a given decision. But the causes don't matter to the person deciding. What matters is how hard each thing has become to get, or how urgently it is wanted, relative to the other things they deal with.",
+      "e": "A workshop owner doesn't need to know why screws of one size are suddenly in demand, or why paper bags are easier to find than canvas ones. Only the changed costs matter."
+     },
+     {
+      "t": "Even one mind steers by values",
+      "l": "A single planner with all the facts would still need a number for each resource summing up its importance, rather than recalculating everything each time.",
+      "b": "The logic of choice shows that even an all-knowing mind could only manage by using **rates of equivalence**: a value attached to each scarce thing that condenses its importance across all goals. Then small changes can be handled one at a time without solving the whole puzzle from scratch. Prices do the same job between many people that private values do inside one head."
+     },
+     {
+      "t": "A tin shortage spreads without anyone knowing why",
+      "l": "When tin gets scarcer, the rising price makes thousands of people save tin and its substitutes, though almost none know the cause.",
+      "b": "It doesn't matter whether a new use for tin appeared or a mine closed, and Hayek stresses that this is significant. A few people know directly and shift. Others fill the gaps they leave. The effect ripples to every use of tin, its substitutes, and the substitutes of those.",
+      "q": "The whole acts as one market, not because any of its members survey the whole field, but because their limited individual fields of vision sufficiently overlap",
+      "p": "Sec. V",
+      "e": "A canning company sees tin prices rise and switches some products to glass jars, never learning that the real cause was a mine closing on another continent."
+     },
+     {
+      "t": "Prices economize on knowledge",
+      "l": "The system's key feature is how little each person needs to know to act rightly: only the essential signal, sent only to those concerned.",
+      "b": "Hayek compares producers to an engineer who watches a few dials to run a machine. They adjust to changes they may never learn more about than the price movement shows. The system works less well as prices become rigid, though pressure then still shows up in other contract terms.",
+      "q": "The most significant fact about this system is the economy of knowledge with which it operates",
+      "p": "Sec. VI"
+     },
+     {
+      "t": "Judge it by direction, not perfection",
+      "l": "The market never adjusts perfectly, but getting thousands of strangers to move the right way with no orders is already a marvel.",
+      "b": "Theory that assumes near-perfect knowledge sets the wrong standard, so the market looks flawed against an impossible ideal. Hayek uses the word \"marvel\" on purpose, to shake readers out of taking it for granted.",
+      "q": "without an order being issued, without more than perhaps a handful of people knowing the cause, tens of thousands of people … are made to use the material or its products more sparingly",
+      "p": "Sec. VI"
+     },
+     {
+      "t": "Civilization runs on rules nobody designed",
+      "l": "Prices belong to a larger family of undesigned institutions, like language, that let us use knowledge none of us personally has.",
+      "b": "Relative signals, condensed values, rippling adjustments and economy of knowledge add up to more than a market mechanism. They are one case of how societies come to function beyond what anyone understands or controls.",
+      "k": "join",
+      "c": [
+       {
+        "t": "Its misfortune: undesigned and not understood",
+        "l": "If someone had invented the price system on purpose, it would be hailed as one of the greatest triumphs of the human mind.",
+        "b": "Two things hide its achievement. Nobody designed it. And the people it guides usually don't know why they are being led to do what they do. Critics who demand \"conscious direction\" can't believe something unplanned could solve what we can't solve deliberately."
+       },
+       {
+        "t": "We advance by doing more without thinking",
+        "l": "Progress comes from turning important tasks into habits and tools we can use without understanding them.",
+        "b": "Hayek borrows this from the philosopher Alfred North Whitehead, who turned the familiar advice to \"think about what you are doing\" on its head.",
+        "q": "Civilization advances by extending the number of important operations which we can perform without thinking about them.",
+        "p": "Sec. VI"
+       },
+       {
+        "t": "Language and culture work the same way",
+        "l": "Language and most of our cultural inheritance also let us draw on knowledge we individually lack, which makes this the central problem of social science.",
+        "b": "We constantly use formulas, symbols and rules whose meaning we don't fully grasp. Through them we benefit from knowledge stored in the practice rather than in anyone's head. These practices grew by building on habits that worked."
+       },
+       {
+        "t": "We stumbled on prices, then built on them",
+        "l": "Humans didn't develop the ideal system for modern life; rather, modern life and its division of labor became possible because we stumbled on prices.",
+        "b": "Critics caricature the argument as saying a miracle produced just the right system. Hayek reverses it. Without this lucky discovery we might have built a completely different civilization, perhaps something like a termite colony, or something unimaginable."
+       },
+       {
+        "t": "No designed rival keeps free choice of work",
+        "l": "No one has designed an alternative that preserves what even the market's fiercest critics value: freedom to choose your work and use your own knowledge.",
+        "b": "Through prices, knowledge is divided just as labor is, and still used in a coordinated way. Any replacement would have to match that while keeping individual choice, and none has."
+       },
+       {
+        "t": "Extend resource use beyond any one mind",
+        "l": "The deepest point: the goal is to coordinate far more than any one mind could control, by giving people reasons to do the right thing without being told.",
+        "b": "An undesigned system that people don't understand, progress through unthinking routine, the parallel with language, the lucky discovery of prices, and the lack of a free alternative all point here. Demanding conscious control misses the point, because the whole problem is how to do without it. Prices supply **inducements**, signals of profit and cost that lead individuals to serve wider needs nobody has to spell out.",
+        "q": "The problem is precisely how to extend the span of our utilization of resources beyond the span of the control of any one mind",
+        "p": "Sec. VI",
+        "k": "join"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

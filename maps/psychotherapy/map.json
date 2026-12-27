@@ -1,0 +1,825 @@
+{
+ "slug": "psychotherapy",
+ "title": "Psychotherapy",
+ "author": "Hugo Münsterberg",
+ "year": "1909",
+ "kind": "book",
+ "themes": [
+  "Mental health and therapy",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Moffat, Yard 1909 edition, Project Gutenberg eBook #22775. The text carries no page markers, so citations give the chapter (Preface, Ch. I to Ch. XIV)."
+ },
+ "tree": {
+  "t": "Mind healing is causal science, not moral uplift",
+  "l": "Treating illness through the mind works, but it must be done as scientific medicine based on psychology, and kept apart from moral and religious appeals.",
+  "b": "Münsterberg wrote in 1909, when faith cures, Christian Science and church clinics were everywhere. He grants that they often help. His claim is that they help for natural reasons, and that confusing those reasons with spiritual ones harms both patients and religion.\n\nHis fix has two halves. First, psychology must treat the mind as a chain of causes tied to the brain. Second, that causal view is only a tool, chosen in the service of human ideals that stay outside it. The doctor heals with causes. The minister speaks to purposes. Neither should do the other's job.",
+  "q": "I want to counteract the misunderstandings which overflood the whole field, especially by the careless mixing of mental and moral influence.",
+  "p": "Preface",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A Harvard psychologist with a medical degree wrote this to pull a fashionable craze back under scientific control.",
+    "k": "context",
+    "b": "Münsterberg trained in medicine at Leipzig and Heidelberg, taught what he believed was the first university course on hypnotism, and treated hundreds of people free in his Harvard laboratory, choosing only cases of scientific interest. The book belongs to a series on applied psychology, after one on the law courts.\n\nHe saw his era as a turning tide. A realist age of physics, chemistry and biology was ebbing, and a new idealist age of art, religion and philosophy was rising. Psychotherapy stood between them, speaking both languages at once, which is why the field was so muddled.",
+    "q": "The aim of the last generation was to explain the world; the aim of the next generation will be to interpret the world; the one was seeking laws, the other will seek ideals.",
+    "p": "Ch. I",
+    "e": "Magazines of 1909 overflowed with talk of 'faith can cure', and Boston's Emmanuel Church had just opened a healing clinic run by ministers."
+   },
+   {
+    "t": "There are two ways to know a person",
+    "l": "You can understand someone by sharing their aims, or explain them as a set of causes, and both are true in their own way.",
+    "b": "Münsterberg starts far from illness on purpose. Most confusion about mental healing, he thinks, comes from sliding between two attitudes without noticing. One looks at a person as a self with meanings. The other looks at the same person as an object made of parts that follow laws.",
+    "c": [
+     {
+      "t": "The purposive view treats people as selves",
+      "l": "In daily life we understand others by grasping what they mean and want, and agreeing or disagreeing.",
+      "b": "When you argue with a friend, you do not ask what causes his ideas. You ask whether they are right, and you feel with him. Historians, judges of beauty and truth, and ethics all work this way. Calling a great novelist a 'psychologist' is loose talk: Shakespeare made us understand people, but he did not dissect them causally.",
+      "e": "A historian cares more about a king than a beggar because the king's choices mattered, a judgment no causal science could make."
+     },
+     {
+      "t": "The causal view treats people as objects",
+      "l": "Psychology describes inner life as contents made of elements and explains them by causes, without caring about meaning or value.",
+      "b": "Seen this way, a will is not an aim but an event in consciousness, and a memory is not a link to the past but a present picture. The psychologist studies the worst crime as carefully as the noblest deed, the way a botanist studies weeds and flowers alike.",
+      "q": "the causal view only is the view of psychology; the purposive view lies outside of psychology.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Mental facts belong to one person only",
+      "l": "A physical thing exists for everyone, but your perception or anger exists only in your own mind.",
+      "b": "This is the single basic difference between the psychologist's objects and the physicist's. We can share the same star but never the same seeing of it. That privacy makes describing the mind hard: we can only compare notes by tying inner experiences to shared physical things, as we agree that 'sweet' means what sugar tastes like.",
+      "q": "Every possible psychical fact thus exists in one consciousness only, while every physical fact exists for every possible consciousness.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "All inner life is built of sensations",
+      "l": "Feelings, wishes and judgments are complex weaves of countless sensations, so even a simple mental state is enormously complicated.",
+      "b": "Only sensations can be described, because only they link to the shared physical world. Modern psychology found that will, emotion and even the idea of the self are made of them, much as chemistry found the same elements in living and lifeless matter. The self is a cluster built around sensations from the body.\n\nThe practical lesson for doctors: there is no single lump called 'memory' or 'will' to push on.",
+      "q": "is as if a surgeon were to perform an operation, knowing that there are arms and legs, but not knowing the ramifications of the nerves and blood-vessels which his knife may injure.",
+      "p": "Ch. II",
+      "e": "Seeing a table involves color patches, eye movements, touch memories and tension sensations, far more parts than a zoologist counts in a bird."
+     },
+     {
+      "t": "Purpose comes first, causes second",
+      "l": "Doing science is itself a purpose we choose, so causal explanation can never undermine our ideals.",
+      "b": "We create science because we aim to master the world. That aim is a purpose, not a cause. So a fully mechanical psychology can sit inside an idealist philosophy of life without conflict. The danger comes only from mixing them, which makes faith fear every lab discovery and lets faith meddle with science.",
+      "q": "Causal truth can be only the second word; the first word remains to purposive truth.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Keep the two views strictly apart",
+      "l": "Each view is valid only in its own sphere, and mixing them lets anything be 'proved' by switching doors.",
+      "k": "join",
+      "b": "The purposive view gives meaning and value. The causal view, built from private contents made of sensations, gives description and prediction. Because purpose comes first, choosing the causal view is safe. But if both doors are open and nobody notices there are two, whatever fails one test slips in by the other. Münsterberg calls this logical smuggling, and he blames it for most popular nonsense about mind cures.",
+      "e": "'Faith cures indigestion' sounds religious, but the faith that works is simply belief that the stomach will settle, a matter for physiology, not the church."
+     }
+    ]
+   },
+   {
+    "t": "The mind can only be explained through the brain",
+    "l": "Mental events cannot cause one another in any understandable way, so psychology explains them by pairing each with a brain process.",
+    "b": "Describing the mind is only the first step. To explain why one idea appears and another fades, psychology must look to the body. This chapter builds the theory the rest of the book uses.",
+    "c": [
+     {
+      "t": "Mental states vanish and cannot be stored",
+      "l": "Every feeling or idea is a fresh creation of the moment, so there is nothing lasting that could carry cause to effect.",
+      "b": "Physics finds necessity because atoms persist and move by laws. Mental contents do not persist. Today's joy is a new joy, not yesterday's kept on a shelf. A remembered perception is newly made, the way a repeated speech is a new act. So from mental facts alone, association is just a habit we notice, not something we understand.",
+      "q": "Mental life is produced anew in every moment.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Mind-brain parallelism is a starting rule",
+      "l": "Psychology assumes that every mental event has a matching brain event, the way astronomy assumes every star's motion has a cause.",
+      "b": "Evidence piles up from everywhere: drugs and fever change thought, brain injuries change personality, a dog's large smell center matches its keen nose, brain parts mature as an infant's abilities appear. But no amount of evidence could prove the rule for every fleeting feeling. It is a postulate: what you must assume if you want explanation at all.",
+      "q": "The principle of psychophysical parallelism, that is, the principle that every psychical process accompanies a physiological change is thus not a mere result of observation. It is simply a postulate.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Association is a worn path between cells",
+      "l": "When two brain cells fire together, the path between them becomes easier, so one later sets off the other.",
+      "b": "Seeing a face and hearing a name excite two cell groups at once. The link between them becomes a path of least resistance. This turns a mere observed habit, the association of ideas, into something physics and chemistry could show to be necessary. For a century this simple scheme drove psychology forward.",
+      "e": "A smell recalls the name of a chemical because the smell cells and the word cells were once excited together."
+     },
+     {
+      "t": "The brain turns impressions into actions",
+      "l": "The brain is a switchboard between senses and muscles, and every incoming signal is also the start of a response.",
+      "b": "Association alone cannot explain attention: why some ideas grow vivid while others fade. The old view treated movement as an afterthought. Münsterberg insists the motor side matters as much as the sensory side. A brain that only received, or only acted, would be useless for adjusting to the world.",
+      "q": "What else can be the brain's function in the midst of nature than the transforming of impressions into expressions, stimuli into actions?",
+      "p": "Ch. III",
+      "c": [
+       {
+        "t": "Vivid ideas have open exits",
+        "l": "An idea becomes vivid when its path to action is open, and fades when that path is blocked by the opposite action.",
+        "b": "Opening your hand blocks the paths for closing your fist, and the reverse. Likewise, ideas leading toward the action already under way grow vivid, while ideas pulling the other way are inhibited. This pairing of vividness and inhibition is what attention is.",
+        "e": "Absorbed in a book, you do not feel your legs or hear the doorbell."
+       },
+       {
+        "t": "Quality, strength, vividness",
+        "l": "Each mental element varies in kind, intensity and vividness, matching brain location, energy of excitement and openness of motor exits.",
+        "b": "With a third factor added, the whole of mental life fits the brain scheme. Kind depends on which cells fire, strength on how hard, and vividness on the link to action."
+       },
+       {
+        "t": "Mind as a moving balance of reactions",
+        "l": "All of mental life is the running balance of a vast system turning impressions and memories into reactions.",
+        "k": "join",
+        "b": "Open exits give vividness, and the three factors cover every element. Together they picture the mind as a moving equilibrium of unlimited complexity, far from the few clumsy faculties of popular psychology. Health and illness will later be described as this balance kept or upset."
+       }
+      ]
+     },
+     {
+      "t": "Psychology has its own unity and freedom",
+      "l": "For psychology, a mind is unified because all its parts hang together, and free when it acts from its whole normal self.",
+      "b": "In real life we know ourselves as free, single selves, and psychology must set that aside, without denying it. But it has its own versions. Unity means a change anywhere affects the whole system. Freedom means action comes from the normal cooperation of inherited makeup, experience and habits, unlike action from 'broken machinery' such as fever, alcohol or delirium.",
+      "q": "In the midst of a causal construction, absence of causes would never mean real freedom.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Explaining the mind means mapping the brain",
+      "l": "Because mental events cannot link themselves, all causal understanding of the mind runs through brain processes.",
+      "k": "join",
+      "b": "Mental states cannot last, so they cannot bind cause to effect. The parallel rule hands that job to the brain. Association and the motor arc show how the brain does it, and psychological unity and freedom follow from the system working as a whole. The result is a physiological psychology, and that is the only kind Münsterberg will build therapy on."
+     }
+    ]
+   },
+   {
+    "t": "Medicine must take the causal view",
+    "l": "A doctor wants to produce an effect, health, so for him the patient's mind is always a set of causes to work on.",
+    "b": "With the theory in place, the book turns to medicine. The key decision is which view the doctor takes, and the answer follows from what he is trying to do.",
+    "c": [
+     {
+      "t": "Same words, doctor and minister mean differently",
+      "l": "When a minister says 'be brave', he appeals to a will; when a doctor says it, he pulls a lever in the brain.",
+      "b": "The minister speaks as one self to another, inside a world of hope, virtue and sin. The nerve doctor uses the very same words as tools that stir associations meant to inhibit depression. For him, religious ideas are natural material like any other.",
+      "q": "If a few grains of sodium bromide were to produce the same effect, they would be just as welcome.",
+      "p": "Ch. IV",
+      "e": "A neurologist might quote scripture to a patient purely because it calms him, with no stake in whether it is true."
+     },
+     {
+      "t": "Applied psychology is engineering for the mind",
+      "l": "Psychology can show how to reach a goal, but only ethics can choose the goal.",
+      "b": "Münsterberg wants a new applied science that stands to psychology as engineering stands to physics, with branches for schools, courts, industry and medicine. Every branch serves aims picked from the purposive side. In medicine the aim is never in doubt, it is the patient's health, so the doctor can safely work in causes once that purpose is set.",
+      "q": "A science must be developed which is related to psychology as engineering is related to physics and chemistry.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Sick minds differ only in proportion",
+      "l": "Mental illness adds nothing new; it has the same ingredients as health, just too much or too little of some.",
+      "b": "The paranoid's ideas and the maniac's emotions are built like anyone's. So there is a broad borderland between health and disease, with thousands of steps from ordinary gloom to crippling depression, and from the hasty or timid person to the patient.",
+      "q": "The pathological mental life is like a caricature of a face, each feature is contained, as in the ordinary portrait, but the proportion is distorted",
+      "p": "Ch. IV",
+      "c": [
+       {
+        "t": "Health means fitness for life",
+        "l": "A mind is ill not when it is unusual, but when its imbalance lowers its chances in life.",
+        "b": "Normal does not mean the majority. People who never dream are unusual but not sick. The test is whether the balance of functions lets a person protect and run their own life.",
+        "q": "The only real test of health is the serviceableness to the needs of life.",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "Surroundings decide what counts as illness",
+        "l": "The same quirk may be harmless in one life and disabling in another, so illness depends partly on circumstances.",
+        "b": "Because the mind is tied to its social setting, a disproportion that passes in simple conditions can fail under complex ones. Silly or stupid people are worse equipped, yet we do not call them patients while other strengths balance their weak points.",
+        "q": "The man who in certain surroundings may appear a crank has to be treated as a patient in a different set of life conditions.",
+        "p": "Ch. IV",
+        "e": "A mind that copes on a quiet farm may be unable to protect itself in a great city."
+       },
+       {
+        "t": "Strengthen the weak, drain the strong",
+        "l": "Since illness is a skew in proportions, treatment means building up what is too weak and inhibiting what is too strong.",
+        "k": "join",
+        "b": "If illness is a caricature, health is fitness for life, and the line shifts with surroundings, then therapy is restoring proportion for this person in this life. This sentence is the seed of the book's main practical rule, used again and again in the cases."
+       }
+      ]
+     },
+     {
+      "t": "The mind only shows the symptoms",
+      "l": "Mental signs are part of a disease of the whole body, so treating them alone as if the soul were sick by itself fails.",
+      "b": "How wild the mental signs look tells little about how serious the brain problem is. Mild hysteria can scramble the mind while grave epilepsy barely touches it. Sometimes it helps to tell a patient his brain cells are disordered, sometimes that his mind works wrongly. The truth is that both are off together.",
+      "q": "The mind reflects only symptoms of the disease; the disease itself belongs always to the organism.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Every mental disorder is physical",
+      "l": "There are no purely 'functional' illnesses; every disturbance has a brain change, visible or not, and only experience shows which can be repaired.",
+      "b": "Calling a disease 'functional' because no damage shows under the microscope, then saying mind cures work only on functional diseases, is a circle. Epilepsy shows no visible damage yet resists mental influence, while some visible circulation problems yield to it.",
+      "q": "All changes are physical and experience has to decide whether they are accessible to psychological influences or not.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Words are one physical remedy among many",
+      "l": "Psychotherapy repairs a disturbed balance by stimulating some brain cells and inhibiting others, just like a bath, a drug or a current.",
+      "k": "join",
+      "b": "The doctor's causal stance, the engineering model, illness as proportion and as whole-body disorder all lead here. A spoken word is a physical stimulus reaching the brain through the senses. Its moral or religious meaning is outside the calculation. A lofty appeal may be poor treatment, and religious emotion may harm as well as help.",
+      "q": "As long as the curing of the patient is the aim, the faith in God is not more valuable than the faith in the physician",
+      "p": "Ch. IV"
+     }
+    ]
+   },
+   {
+    "t": "Suggestion is ordinary, not mysterious",
+    "l": "Suggestion, the therapist's strongest tool, is an everyday process in which one idea blocks its opposite, and hypnosis is just more of it.",
+    "b": "Münsterberg wants to strip suggestion of magic by linking it to plain processes like choosing and paying attention, rather than to weird hypnotist stories.",
+    "c": [
+     {
+      "t": "Suggestion runs through all of life",
+      "l": "Education, loyalty, advertising and art all work by planting ideas that keep their opposites from rising.",
+      "b": "A well-raised person does not struggle between good and bad motives, because the opposite never comes up. Arguments for the other party bounce off us. Shop windows make us buy what we do not need. A good novel makes us forget its hero is invented.",
+      "q": "A suggestion is, we might say at first, an idea which has a power in our mind to suppress the opposite idea.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Only actions can truly oppose",
+      "l": "Ideas can sit side by side in the mind, but you cannot turn left and right at once, so real opposition lives in actions.",
+      "b": "As mere mental stuff, summer and winter, love and hate, coexist. Opposition appears only where ideas lead to opposed movements. Habit, imitation, a plea or an order all tilt the balance early by widening one channel, so the opposite starts at a disadvantage. That tilt is suggestion of action.",
+      "e": "A heavy drinker talked into spending evenings with books finds, when craving strikes, that the path to the bottle has been partly closed in advance."
+     },
+     {
+      "t": "Attention works the same way",
+      "l": "We can attend to many things at once if they all call for the same response, and we lose whatever calls for a different one.",
+      "b": "At the opera you take in singers, gowns, words and orchestra in one act of attention, because all fit one setting of your reactions. Your neighbor's whisper, which would need a different response, goes unheard. Attending means adjusting to see the object more clearly.",
+      "e": "Absorbed in a hard problem you can hold many memories and possible answers together, while forgetting a slight headache."
+     },
+     {
+      "t": "Belief is getting ready to act",
+      "l": "To suggest an idea is really to suggest belief, and believing something means being set to act as if it were real.",
+      "b": "Picturing rain is idle. Believing it rains means reaching for an umbrella. A frightened walker who believes a tree stump is a gunman is already set to fight or flee. So suggestion of ideas joins suggestion of actions. It differs from attention only in direction.",
+      "q": "In attention, we change the object in making it clearer; in suggestion, we change ourselves in adapting ourselves to the new situation in which we believe.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Suggestion must beat resistance",
+      "l": "It counts as suggestion only when it overcomes a real opposing pull, and people differ widely in how easily it does.",
+      "b": "'Pass the book' is a request, unless the boy wanted to hide the book. Present sights resist suggestion better than fading memories, which is why suggestible witnesses 'remember' what lawyers propose. Emotion, fatigue and drink raise suggestibility. Some stubborn people even do the opposite.",
+      "q": "We have a right to speak of suggestion only if a resistance is to be broken down",
+      "p": "Ch. V",
+      "e": "Shown two equal circles holding the numbers 14 and 89, suggestible children call the 89 circle bigger."
+     },
+     {
+      "t": "Hypnosis is heightened suggestibility",
+      "l": "Hypnosis is simply suggestibility raised far above normal, produced by the subject's own mind.",
+      "b": "A deeply hypnotized man will not see a friend standing beside him, or will pick flowers from the library floor. Nothing in this needs a new principle.",
+      "c": [
+       {
+        "t": "The power is in the subject",
+        "l": "No force flows from hypnotist to subject; staring, touches, monotone talk or even a letter all work because they stir the subject's imagination.",
+        "b": "Methods vary wildly yet give the same result, so none can be a physical energy. Münsterberg hypnotized while thinking of other things, and by note. Willingness and expectation are the key factors, so almost anyone can hypnotize and almost anyone willing can be hypnotized.",
+        "q": "No one can really be hypnotized against his own will.",
+        "p": "Ch. V",
+        "e": "He once wrote a patient that two minutes after reading the letter she would fall asleep, and she did, though he had forgotten sending it."
+       },
+       {
+        "t": "Over-attention, not sleep",
+        "l": "Hypnosis resembles intense, narrowed attention much more than sleep, since the mind stays awake to everything except opposites.",
+        "b": "Sleep dulls the whole brain at random, as dreams show. Hypnosis is selective: told this is Switzerland, the subject fills in lakes and peaks from memory. Senses may sharpen and old memories return. Attention fixed on the hypnotist slides straight into belief. The subject even registers what he 'did not see', and can recall it when the suggestion is reversed later.",
+        "e": "A sleeper deaf to street noise yet waking at a patient's faintest call shows a hypnosis-like setting added to sleep."
+       },
+       {
+        "t": "Suggestions can trigger later",
+        "l": "A belief set up in hypnosis can be timed to act after waking, which is what makes it useful for therapy.",
+        "b": "Tied to a signal or time, the prepared setting waits. Untied, it fades in minutes. Therapy relies on this: an urge is to be gone tomorrow, rest is to come tonight. Münsterberg doubts honest people can be made to commit real crimes, though they can act against habit and forget the episode."
+       },
+       {
+        "t": "Hypnosis is attention pushed to belief",
+        "l": "Because the subject's own over-attention turns suggestions into belief and timed readiness, hypnosis is natural and harmless in itself.",
+        "k": "join",
+        "b": "Self-made, selective and able to set later actions, hypnosis is simply the far end of everyday attention and suggestion. It can be broken off at any moment, so it is no more a disease than sleep."
+       }
+      ]
+     },
+     {
+      "t": "Nervous illness is runaway self-suggestion",
+      "l": "In hysteria and similar states, the person's own chance ideas grip them with abnormal force, as outside suggestions grip the hypnotized.",
+      "b": "A hysteric who picks up the idea that her arm is numb may truly stop feeling a pin. Unlike hypnosis, this cannot be broken off at will, which is why it is the classic ground for mental counter-treatment. Emotion, which narrows action the way attention narrows perception, makes such beliefs settle easily.",
+      "q": "Hypnosis and hysteria thus represent the highest degrees of suggestibility, the one artificial, the other pathological; the one for suggestions from without, the other for suggestions from within.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Every suggestion is a reset of readiness",
+      "l": "All suggestion, from a hint to deep hypnosis, is a change in the person's own motor setting that blocks opposing actions.",
+      "k": "join",
+      "b": "Everyday influence, opposed actions, attention, belief, resistance, hypnosis and hysteria all come down to one mechanism: opening one channel of action closes its opposite. Once you see the whole person as a vast balance of impulses, one person 'controlling' another needs no mystery. Many experienced hypnotists find light, near-waking states more useful than deep trance.",
+      "q": "Every suggestion is thus ultimately a suggestion of activity.",
+      "p": "Ch. V"
+     }
+    ]
+   },
+   {
+    "t": "There is no subconscious mind",
+    "l": "Everything blamed on a hidden 'lower mind' is either plain brain activity or ordinary consciousness that is unnoticed or cut off.",
+    "b": "The subconscious was the star of popular books on suggestion, memory and genius. Münsterberg sets out to show it is a confusion of terms.",
+    "q": "The story of the subconscious mind can be told in three words: there is none.",
+    "p": "Ch. VI",
+    "c": [
+     {
+      "t": "The popular second self contradicts itself",
+      "l": "Writers make the subconscious wise or stupid, saintly or brutal, depending on what each chapter needs to explain.",
+      "b": "It supposedly stores memories, solves problems while we rest, inspires genius, but also babbles nonsense in mediums' writing and obeys silly hypnotic orders. Then it needs its own sub-subconscious, a floor below the basement. A label stuck on everything explains nothing.",
+      "e": "Like an iceberg, says the popular image, with the real work done below the waterline."
+     },
+     {
+      "t": "Consciousness is a passive spectator",
+      "l": "In psychology, consciousness is just the awareness to which mental contents appear; it does nothing and has no levels.",
+      "b": "To exist mentally is to be an object of awareness, so mental things below awareness make no sense. Consciousness does not choose, connect or split. Clearness, unity and organization all belong to the contents. Even attention is a change in contents, not an act of consciousness.",
+      "q": "Psychical objects which enjoy their existence below consciousness are thus as impossible as a wooden piece of iron.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Memories are stored in the brain",
+      "l": "Between remembering, nothing mental waits anywhere; only an altered brain remains, ready to fire again.",
+      "b": "Mental 'traces' would explain nothing, since mental facts cannot cause anything, and perception never needs them either. Hypnotic recall of childhood scenes just means blocked brain paths became passable. Even crystal-gazing visions are old brain dispositions resurfacing.",
+      "q": "Every experience leaves the brain altered.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Hidden work is brain work",
+      "l": "Walking without thinking, a name popping up later, or a sudden solution are brain processes running without any mental side.",
+      "b": "From a headless frog's reflex to piano playing to automatic writing, the line is continuous. A forgotten name surfaces when a blockage in the brain clears. Calling this 'mere materialism' confuses the views: in the causal view, psychic atoms and brain atoms are equally without dignity. So-called complexes, the lasting effects of old emotional shocks, are likewise brain settings, not hidden emotions."
+     },
+     {
+      "t": "Unnoticed is still conscious",
+      "l": "Much that is called subconscious is simply in the dim edge of awareness, present but unattended.",
+      "b": "A tone's overtones are heard all along, just not singled out until a resonator makes them stand out. A small object in your room may never catch your eye, yet you notice when it is gone. A dull lecturer's words sit at the fringe of attention until one catches you.",
+      "q": "Much that figures in literature as subconscious means indeed nothing else but the unattended.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Split selves are cut-off contents",
+      "l": "Sleepwalking acts and alternating personalities are fully conscious contents that lost their memory links to the usual self.",
+      "b": "The sleepwalker writing a letter is conscious while writing, just unable to recall it. In severe hysteria, cut-off clusters may grow their own idea of a self. Even normal people are partly different selves at home, at work and at the theater, joined by memory bridges. When a patient writes while chatting, the writing is either 'coconscious' or purely physiological, never subconscious."
+     },
+     {
+      "t": "Either physiological or not subconscious",
+      "l": "Every so-called subconscious fact is either brain activity without mind, or mind that is plainly in consciousness.",
+      "k": "join",
+      "b": "The myth falls apart. Consciousness has no basement. Memory and hidden work are brain dispositions and processes. Fringe contents and dissociated selves are fully conscious. This matters for treatment: a therapy aimed at a 'subconscious' aims at nothing.",
+      "q": "Thus the subconscious mental facts are either not mental but physiological, or mental but not subconscious.",
+      "p": "Ch. VI"
+     }
+    ]
+   },
+   {
+    "t": "Where psychotherapy helps, and where not",
+    "l": "Mental treatment works best on nervous disorders like phobias and hysteria, poorly on true insanity, and only on symptoms.",
+    "b": "Part II turns to practice, beginning with a map of the ground psychotherapy can cover, drawn from the principles already set out.",
+    "c": [
+     {
+      "t": "Both popular schools are wrong",
+      "l": "One school works 'through the subconscious', the other preaches mind over body, and both shrink therapy to mere appeals.",
+      "b": "Since there is no subconscious and no mental fact without a bodily one, both lead astray. The first drifts toward mysticism and religion, the second toward moral sermons. Both push out bodily treatment and narrow mental treatment to suggestion or exhortation.",
+      "q": "Mental therapy and physical therapy ought to be most intimately connected parts of the same therapeutic effort",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "Mental and physical means combine",
+      "l": "Because words, baths, drugs and currents all act on the same nerve cells, they can and should be used together.",
+      "b": "Psychotherapy is not just suggestion and appeals. Distraction by play and sport, art, imitation, enforced rest and letting suppressed ideas out all belong to it, whatever their moral rank. Morally neutral influences often heal best, and moral appeals can harm.",
+      "q": "Suggestions and bromides together may secure an effect which neither of them alone will bring about.",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "A map of nervous disorders",
+      "l": "Disturbances come either from outside a normal brain or from a brain built weak, and therapy's power varies sharply across them.",
+      "c": [
+       {
+        "t": "Outside blows to a sound brain",
+        "l": "Pain, grief, poisons and overwork can upset a healthy brain, and many of these respond to mental help.",
+        "b": "Sciatica or the loss of a friend unbalance the mind without harming it, and distraction or pleasant ideas can restore it. Poisons from drink or drugs, or from the body itself, injure the system more, yet suggestion can suppress the craving that feeds them. Overstrain can bring on neurasthenia, a state of nervous exhaustion, which is classic ground for the therapist, though it needs rest, training and sympathy too."
+       },
+       {
+        "t": "Inborn weakness, often curable",
+        "l": "Psychasthenia, with its fixed fears and obsessions, and hysteria, with its shifting symptoms, respond remarkably to mental treatment.",
+        "b": "The psychasthenic knows his fear of bridges or crowds is absurd yet cannot stop it, and is often told to just snap out of it. Hysteria's numbness, paralysis and split selves can vanish quickly because they rest on self-suggestion and inhibition. Stammering and sexual quirks also often yield.",
+        "q": "Psychasthenic fear can be removed, while the developed melancholic depression, for instance, is entirely beyond the reach of psychical influence.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Insanity and destruction resist",
+        "l": "Brain tumors, epilepsy, manic depression, paranoia and idiocy are largely beyond mental cure, though psychology can ease them.",
+        "b": "Asylums still use psychological tools, and teaching the feeble-minded needs the whole of psychology. But making the disease vanish by mental means is out of the question, except perhaps in early cases."
+       },
+       {
+        "t": "Experience alone sets the limits",
+        "l": "No theory tells why stammering yields and melancholy does not, so the borders of the field must be found by trial.",
+        "k": "join",
+        "b": "Across outside blows, weak constitutions and true insanity, severity is no guide. The map is empirical, and tomorrow's methods may open regions closed today."
+       }
+      ]
+     },
+     {
+      "t": "The mind reaches the body too",
+      "l": "Mental influence can regulate sleep, digestion, heart rhythm and more, and indirectly speed recovery by raising hope and cutting fear.",
+      "b": "Wherever nerves run out from the brain, mental influence can follow. Directly, it can steady the stomach and blood vessels. Indirectly, it makes patients obey doctors gladly, eases pain that agitates the body, and lifts the despair that slows convalescence. None of this means faith can cure cancer or tuberculosis.",
+      "e": "A man with spinal ataxia can relearn to walk through mental training, though his spinal cord is not restored."
+     },
+     {
+      "t": "Treat symptoms, not diseases",
+      "l": "Psychotherapy can remove a phobia or an obsession, but not the underlying neurasthenia or hysteria.",
+      "b": "Each symptom still has to be read against the whole disease: a neurasthenic's gloom is not a melancholic's. For this reason the book groups cases by symptom, mental and bodily, not by disease.",
+      "q": "All that he treats are symptoms and he ought not to pretend that he can do more",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "Every doctor must also be a psychotherapist",
+      "l": "Mental treatment is one essential part of medicine, never the whole of it.",
+      "k": "join",
+      "b": "Rejecting both popular schools, combining means, mapping the field honestly, reaching into the body, and admitting it treats symptoms: all point to psychotherapy as a branch of ordinary medicine. That puts it in the hands of trained doctors and requires every doctor to learn psychology.",
+      "q": "The physician has to be much more than a psychotherapist. Our discussion only seeks to point out that whatever else he may be, he must be also a psychotherapist.",
+      "p": "Ch. VII"
+     }
+    ]
+   },
+   {
+    "t": "General treatment aims at the whole life",
+    "l": "Before special techniques come broad measures: fitting the treatment to the person, adjusting their surroundings, and often prescribing work.",
+    "b": "General treatment works on the disease more than on single symptoms, and it takes more insight than hypnosis.",
+    "c": [
+     {
+      "t": "No two cases alike",
+      "l": "Every detail of a patient's life matters, so methods must never be applied by rote.",
+      "b": "Age, beliefs, family, ambitions, diet and childhood all shape what will work, and the patient's response must guide the next step. Patients may also hide what troubles them, from shame or not knowing, and the doctor must draw it out. This is why handing a plan to a well-meaning minister to carry out fails.",
+      "q": "never use psychotherapeutic methods in a schematic way like a rigid pattern.",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Remove the irritants first",
+      "l": "Fix bodily and social sources of strain where possible, from bad eyesight to an exhausting routine.",
+      "b": "Many 'lazy' or 'stupid' school children just need glasses, a seat near the teacher, or treatment for blocked noses. Adults may be worn down by small bodily troubles. Doctors cannot undo a death or a lost fortune and should not urge divorce on one-sided complaints, but can advise a break, cut stimulants and avoid needless quarrels."
+     },
+     {
+      "t": "Rest must fit the person's normal level",
+      "l": "Strain is relative to what someone is used to, so total rest or a whole new life often does more harm than a modest cutback.",
+      "b": "We feel differences in proportion: one extra pound is noticed against ten, but two are needed against twenty. A villager is shaken by gossip as a city man is by the stock exchange. Experiments show many short pauses disrupt work. So keep the familiar life with reduced demands, take short vacations felt as interruptions, and fill them with beauty, sport and good company.",
+      "q": "the doctrine of the lazy life is wretched psychotherapy, as long as no serious illness is in question.",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Discipline and work are the best cure",
+      "l": "The real source of modern nervousness is an untrained, scattered attention, so the remedy is training in steady effort.",
+      "c": [
+       {
+        "t": "Modern noise is not the culprit",
+        "l": "Doctors blame the rush of modern life, but people adapt to it, and earlier ages had their own nervous epidemics.",
+        "b": "Hygiene and technology have eased life faster than it grew complex. Life has even cooled emotionally, with less religious strife and fear of war. Nervousness may only seem to rise because we now have names for it."
+       },
+       {
+        "t": "Untrained attention breaks the mind",
+        "l": "A go-as-you-please upbringing leaves people unable to hold to one aim, chasing every shiny distraction.",
+        "b": "A sound mind lets a ruling idea inhibit chance intrusions. Education that turns study into play never trains this. The result is superficiality, a craving for sensation, and a disorganized brain, worst where life demands least, such as among idle wealthy women.",
+        "q": "He who has never learned obedience can never become his own master",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Prescribe real, useful work",
+        "l": "Patients need meaningful effort chosen to suit them, not mere exercise or entertainment.",
+        "b": "Useless work cannot give the full benefit, so real sport beats drills and a human puzzle beats a jigsaw. Social work suited to taste is open to everyone, provided it is real work and not driving to charity events.",
+        "q": "From a long experience I have to confess that I have seen that this unsentimental remedy is the safest and most important prescription",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Concentrated purpose restores balance",
+        "l": "Because the trouble lies in scattered attention, focused useful effort heals where idleness or distraction fails.",
+        "k": "join",
+        "b": "With modern bustle cleared of blame and slack attention named as the real problem, purposeful work becomes the treatment. General treatment often points toward work and effort rather than rest."
+       }
+      ]
+     },
+     {
+      "t": "Sympathy and hope work as causes",
+      "l": "What heals is the patient's belief that the doctor cares, and the confidence in the future that it builds.",
+      "b": "A warm doctor who cannot show it helps less than a cold one with a skilled bedside manner. Too much sympathy breeds self-pity, so it should come with authority and point toward discipline. Giving new faith in life, even when the outlook is grim, often brings real improvement.",
+      "q": "It is therefore not really our sympathy which counts but the appearance of sympathy",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Religion is a strong but risky remedy",
+      "l": "Faith and prayer can calm small troubles and release hidden energy, but too much can wreck a weak nervous system.",
+      "b": "Merging into something larger inhibits petty pains, and contact with a greater will releases unused strength. But tapping that reserve can exhaust, and religious excitement can tip into hysteria. Any great cause, a battle or a huge plan, can do the same. The doctor should rank religion with other remedies, not above them.",
+      "q": "From the point of view of the church, there cannot be too much religion; from a therapeutic point of view, religion works there like any other nervous remedy",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Restore balance by fitting the whole regime",
+      "l": "General treatment weighs surroundings, rest, work, feeling and faith together to rebuild a stable personal balance.",
+      "k": "join",
+      "b": "Individual fitting, removing irritants, relative rest, disciplined work, sympathy and measured faith each help one patient and harm another. Choosing among them is the surest test of skill. From encouragement it is a short step to suggestion, the start of the special methods."
+     }
+    ]
+   },
+   {
+    "t": "Special methods aim at single symptoms",
+    "l": "Specific techniques range from reasoning and firm assurance to hypnosis and digging up old emotional shocks.",
+    "c": [
+     {
+      "t": "Reasoning works mostly as suggestion",
+      "l": "Explaining to a patient how his symptom arose can help, but where it succeeds, the doctor's authority usually did the real work.",
+      "b": "Never argue with the insane. With a psychasthenic, showing that a fear came from suggestion can calm him. Münsterberg demonstrates it with a fake electrode setup: the patient feels a current that was never connected. Yet many patients stay ill while fully convinced. Persuasion relies on warmth and authority rather than logic.",
+      "q": "But just for that reason persuasion is after all only a special kind of suggestion.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "Firm assurance tied to a signal",
+      "l": "Telling the patient a change will come at a set moment helps, and the wording must suit the person.",
+      "b": "'You will sleep when the clock strikes ten.' Some respond to being told the result will happen, others to being told they can make it happen. Sham treatments, like a dead electrode on the throat, can restore a lost voice, but an honest doctor avoids such tricks where he can. Better: produce the movement once by distraction, or break it into parts, so the patient knows it is possible.",
+      "q": "To some hysterics, it is better to say: You will walk, to others, You can walk.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "Strengthen the opposite through action",
+      "l": "An unwanted idea is best beaten by acting out its opposite, since ideas grow vivid when their paths to action open.",
+      "b": "If a word triggers dread, have the patient practice joyful gestures, grinning and breathing deep, then say the word at the peak. Daily spoken self-suggestions help too. Appeals to conscience are risky, and a patient whose will truly falls short should never be made to feel guilty.",
+      "e": "With very stubborn patients, telling them not to do something works best when you want it done."
+     },
+     {
+      "t": "Raising suggestibility",
+      "l": "Confidence in the doctor, expectation, touch and mystic feeling all make suggestions take hold more easily.",
+      "b": "A famous doctor's couch 'where hundreds were cured' primes the mind. A firm, warm hand on the forehead, slow stroking, a backward head tilt or monotone speech help. So do relics, the waters of Lourdes, or a gypsy's amulet, which shows the effect owes nothing to religion's truth. Words whispered in natural sleep can work, especially on children, but risk creating hysteria."
+     },
+     {
+      "t": "Using hypnosis well",
+      "l": "Light hypnoid states are as useful as deep trance, the doctor should never test the depth, and the real value lies in after-effects.",
+      "b": "Speech suggesting sleep, often after a little staring or light touching, is the best method. Tell patients they will remember everything, so they do not decide afterward that it failed. Testing a suggestion that fails pushes the patient backward. The goal is lasting change after waking: an obsession gone, a craving dropped.",
+      "q": "nothing interferes with the progress of hypnotic influence so badly as the constant testing.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "Undoing the effects of old shocks",
+      "l": "Some symptoms trace back to an early painful experience, and can be cleared by reliving it in a new way.",
+      "b": "These lasting brain effects of emotional shocks are what therapists call complexes.",
+      "c": [
+       {
+        "t": "Discharge the stuck emotion",
+        "l": "Bring the old experience back and let the patient fully express the feeling that was choked off at the time.",
+        "b": "Many hysterical symptoms come from emotion suppressed at the start. Once it reaches its proper outlet in expression, the irritation is removed. This is the cathartic method."
+       },
+       {
+        "t": "Sidetrack it onto new tracks",
+        "l": "Bring the experience back, then train new, harmless associations and responses onto it.",
+        "b": "Münsterberg finds this more reliable than discharge. What once triggered fear becomes an indifferent object, its bad consequences cut off.",
+        "q": "The disturbing idea is thus not to be discharged but to be sidetracked so that in future it leads to harmless results.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Finding the buried starting point",
+        "l": "Word-association tests, body recordings, hypnosis and free talk help locate the forgotten source.",
+        "b": "Say a series of words and time the replies with a stopwatch. Near a sore subject, answers stall, swerve or throw off the next few replies. Pulse and breathing records do similar work. For truly forgotten events, hypnosis or a dreamy flow of loose words, Freud's psychoanalytic method, can bring memories back.",
+        "e": "Words like money, career, family or disease often give the first hint of a hidden story."
+       },
+       {
+        "t": "Deeper roots in repressed desire",
+        "l": "A shock may harm only because it touched an older suppressed desire, often sexual, which must itself be relieved for a lasting cure.",
+        "b": "Clearing the later shock removes only its symptoms. New chance events will cause new explosions until the original repressed wish is reached, sometimes through automatic writing or dream analysis."
+       },
+       {
+        "t": "Rewire the source, not just the symptom",
+        "l": "Finding and reworking the original experience lets a symptom go at its root rather than being pushed down.",
+        "k": "join",
+        "b": "Discharge and sidetracking act on the source that search methods uncover, and going deeper to repressed desire extends the same logic. All of it stays inside brain physiology, with no subconscious needed."
+       }
+      ]
+     },
+     {
+      "t": "All techniques open the opposite path",
+      "l": "Every special method either strengthens belief in the healthy idea or opens action channels that block the sick one.",
+      "k": "join",
+      "b": "Reasoning, assurance, acted-out counter-ideas, raised suggestibility, hypnosis and complex work are variations on the one motor mechanism from the theory. Choosing among them is like statecraft: no rulebook, only trained instinct. Ordinary teaching, parenting and good-neighbor methods belong here too."
+     }
+    ]
+   },
+   {
+    "t": "Cases show: reinforce the opposite",
+    "l": "Münsterberg's everyday cases show that symptoms yield best when therapy builds up the healthy counter-response instead of attacking the symptom.",
+    "b": "He deliberately skips dramatic split personalities and tells routine cases any doctor meets, mental ones first, then bodily.",
+    "c": [
+     {
+      "t": "An image fades when attention turns away",
+      "l": "A man haunted by a mental picture of a woman drinking poison was cured by redirecting his attention, not by banishing the image.",
+      "b": "After a friend's suicide, the image attached itself to every meal, dress and newspaper ad, and he feared madness. Under light hypnosis Münsterberg suggested only that he would attend fully to his real surroundings. Next day the image still came but no longer gripped him. Only once its spell broke did he suggest it would vanish, and it did within days.",
+      "q": "The improvement was secured because the antagonistic process itself was used for the suggestion.",
+      "p": "Ch. X"
+     },
+     {
+      "t": "Sight can override a false feeling",
+      "l": "A doctor who kept feeling his wrists cut was cured, without hypnosis, by staring at his unhurt wrists.",
+      "b": "After hearing a patient's fear of slashing her wrists, then seeing a waiter carve a duck, he felt cutting sensations for months. He refused hypnosis. Münsterberg reasoned that vision would beat touch, and had him look hard at his smooth wrists several times a day. In days the sensation was gone."
+     },
+     {
+      "t": "Old shocks reworked, even by mail",
+      "l": "Patients were freed by reliving an early incident with new feelings, sometimes guided only by letters.",
+      "b": "A teacher obsessed that she might bear a child traced it to a neighbor's sudden baby when she was thirteen. In a drowsy state she scolded the imagined girl, and the obsession faded. A Seattle bank clerk who could not look anyone in the eye wrote nineteen pages reliving the moment his boss caught him smoking, and recovered steadily. A woman who wept for hours at thunder relived a wrongful childhood whipping.",
+      "e": "A man who faltered on sidewalks recalled nearly falling into a ditch, and was cured by imagining jumping over it ten days running."
+     },
+     {
+      "t": "Cravings yield, but need guarding",
+      "l": "Suggestion can free people from drink and drug habits, but only with supervision, patience and protection afterward.",
+      "c": [
+       {
+        "t": "Relapse does not erase the cure",
+        "l": "Drinkers can be freed, but deceit and later temptation are constant risks.",
+        "b": "A former student swore daily he no longer wanted whiskey while having it smuggled in through the hotel laundry. A professional man stayed sober a year after treatment, then chose to drink again after setbacks. Münsterberg holds that a timely counter-suggestion could have saved him, and that the cure was still real.",
+        "q": "Even a temporary relief can be a great blessing.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "A wrecked man rebuilt himself",
+        "l": "A railway worker deep in morphine addiction recovered over months of hypnotic support, fighting his own craving.",
+        "b": "He had failed three sanitarium cures and wanted to die. Münsterberg left the drug within his reach to test his will. The struggle was terrible and hardest near the end, but he left strong and remarried. Cocaine cases with voices and persecution ideas also recovered."
+       },
+       {
+        "t": "A chance thrown away",
+        "l": "A hospital weaned a man off cocaine and morphine, then released him with no suggestion, and he relapsed within hours.",
+        "b": "A few sessions suppressing desire before he returned to old haunts would likely have saved him. Münsterberg calls such neglect inexcusable and typical of hundreds."
+       },
+       {
+        "t": "Support the will, then protect it",
+        "l": "Suggestion breaks a craving's grip, but lasting freedom needs watching for deceit and guarding against new temptation.",
+        "k": "join",
+        "b": "Relapses, hard-won recoveries and wasted chances together show that therapy treats a symptom in a vulnerable constitution. It must be followed by good conditions and timely reinforcement."
+       }
+      ]
+     },
+     {
+      "t": "Limits show where organic damage lies",
+      "l": "When improvement stalls, as in severe stammering, the fear was layered on a physical inability that suggestion cannot fix.",
+      "b": "Stammerers improve fast for two weeks, then plateau, and disappointment can undo the gain. A woman's epilepsy stayed, but her despair lifted and she could work. For a feeble-minded boy, strict training in inhibition, not suggestion, brought years of progress in months.",
+      "q": "A systematic training of the power of inhibition is indeed the fundamental factor in all psychotherapeutic treatment when the disturbance is in the volitional sphere",
+      "p": "Ch. X"
+     },
+     {
+      "t": "Bodily symptoms: real but often indirect",
+      "l": "Mental treatment really affects sleep, digestion and pain, but many apparent physical cures are only relief of the mind.",
+      "c": [
+       {
+        "t": "Beware illusory physical cures",
+        "l": "When suggestion removes pain, patients think the disease is cured, though the organ is unchanged.",
+        "b": "A woman's bladder pain vanished along with her obsession, yet the bladder disease remained. Traveling quacks deceive this way. Some 'organic' troubles were hysterical all along. A stroke patient may move again because new motor images are built, not because the brain heals."
+       },
+       {
+        "t": "Sleep is a self-reinforcing instinct",
+        "l": "Sleep comes from a loop of fatigue, a lower brain center, reduced brain blood flow and a feeling of rest, so therapy supplies the missing link.",
+        "b": "Insomnia can break any link, so one patient needs suggested tiredness, another quieted thoughts, another a sense of rest. Sleeping powders work against cure because each dose suggests rest is impossible without it.",
+        "q": "To overcome the monopoly of the opiates is one of the most important functions of psychotherapy.",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "Indirect help in serious illness",
+        "l": "Even where suggestion cannot cure, it can bring sleep, appetite, freedom from pain, diet discipline and hope.",
+        "b": "Münsterberg doubts claims that suggestion fixes diabetes, but helping a diabetic resist sweets matters. Pain is a warning, but once the disease is known, easing it helps. Calm confidence before surgery changes the odds. Sometimes a surge of confidence does what looks like a miracle, without breaking any law."
+       },
+       {
+        "t": "Doctors must channel the healing stream",
+        "l": "Mental healing energy is powerful but unruly, and physicians should direct it rather than leave it to cults.",
+        "k": "join",
+        "b": "Illusory cures, the sleep circle and indirect benefits show both the reach and limits of mind on body. A skeptic's letter describing a Christian Science cure shows the power is real. It needs engineers.",
+        "q": "The physicians are the engineers whose duty it is to direct that stream into safe channels",
+        "p": "Ch. XI"
+       }
+      ]
+     },
+     {
+      "t": "Build the healthy response, not war on the symptom",
+      "l": "Across all cases, cures came from strengthening the opposite attitude, fitted to each person and watched afterward.",
+      "k": "join",
+      "b": "The haunting image, the wrists, the reworked shocks, the cravings, the limits and the bodily cases all apply one rule from the theory: open the healthy channel so it closes the sick one. Where it fails, a physical inability usually lies underneath."
+     }
+    ]
+   },
+   {
+    "t": "Faith healing works but misleads",
+    "l": "Belief has cured people throughout history, but by suggestion, so church clinics confuse medicine with religion and harm both.",
+    "b": "Part III asks where psychotherapy belongs, starting with the church, which was reviving healing through Boston's Emmanuel Movement.",
+    "c": [
+     {
+      "t": "Every culture has healed by belief",
+      "l": "From shamans to Lourdes, faith in higher powers has always cured some illnesses, through the patient's belief.",
+      "b": "African healers, Siberian shamans, the Australian koonkie with his hidden stick, Egyptian temple sleep, Greek springs, saints' relics, Gassner's eighteenth-century exorcisms: the forms change, the mechanism does not. Healers were usually sincere, often nervous people who felt chosen.",
+      "q": "In every case we have to acknowledge that he who believes may be cured.",
+      "p": "Ch. XII"
+     },
+     {
+      "t": "Ministers cannot treat as doctors do",
+      "l": "Church clinics skip physical treatment, apply one uniform remedy to complex minds, and risk causing hysteria.",
+      "b": "A one-time diagnosis by a doctor gives false safety, since diagnoses need ongoing correction. Ministers neglect baths, drugs, diet and sexual problems. Their aim is to synthesize the soul, not analyze its parts, so they give a big emotional shake and hope it settles. Strong religious emotion can poison a fragile system, sleep suggestions to girls can plant hysteria, and group services can spread symptoms."
+     },
+     {
+      "t": "Healing cheapens religion",
+      "l": "Making faith a means to comfort puts pain relief at the center of religion, and proves nothing a shaman cannot.",
+      "b": "Religion ought to teach that pleasure is not the highest good. Church healing does the opposite. And if cures prove faith, they prove amulets too. Worse, the movement is self-contradictory: if prayer's value heals, why only nervous diseases? If only nervous ones, the cause is natural and religion's meaning plays no part.",
+      "q": "Granted that the church can cure: the shaman of Siberia can cure too, and the amulets of Thibet not less.",
+      "p": "Ch. XII"
+     },
+     {
+      "t": "Christian Science is consistent but false",
+      "l": "Christian Science at least treats all disease alike, but rests on a word game and endangers people with organic illness.",
+      "b": "It slides between two senses of 'mental': the philosopher's sense, where all experience is mental, and the psychologist's, where mental means private, as opposed to physical. From that slide it concludes the body is unreal."
+     },
+     {
+      "t": "Churches should assist, not treat",
+      "l": "The church movement deserves credit for waking medicine up, but the minister's role must shrink to the spiritual side.",
+      "k": "join",
+      "b": "History shows belief cures, church clinics show the hazards, the contradiction shows the confusion of views, and Christian Science shows where consistency without science leads. The Emmanuel Movement was a time of transition. Ministers saw first what doctors should have seen, but doctors will see it more fully."
+     }
+    ]
+   },
+   {
+    "t": "Doctors heal, ideals guide, roles stay apart",
+    "l": "Trained physicians alone should practice psychotherapy, ministers serve the spirit, and society should live by mental hygiene, all serving purposes beyond causes.",
+    "k": "join",
+    "b": "Every branch feeds this. The two views say which role does what. Brain-based psychology and the motor theory of suggestion supply the tools. The myth-busting on the subconscious and faith healing clears false claims. The field map, methods and cases show what trained hands can do. What remains is to place the work: in medicine, beside the church, and in society, under ideals.",
+    "q": "It is never the task of the minister to heal a mind and never the task of a physician to uplift a mind.",
+    "p": "Ch. XIII",
+    "c": [
+     {
+      "t": "Every doctor must study psychology",
+      "l": "Medical training should include normal and abnormal psychology, because doctors avoid mental treatment mainly from ignorance.",
+      "b": "Münsterberg proposes a year of psychology in college, ideally with lab work, and a course in abnormal psychology in medical school, placed after nervous diseases and before psychiatry. For the ordinary doctor, abnormal psychology matters even more than psychiatry, since insane patients go to specialists anyway, while the nervous borderland cases stay with him.",
+      "q": "It is the village doctor who needs psychotherapy much more than he needs the knife and the electric current.",
+      "p": "Ch. XIII",
+      "c": [
+       {
+        "t": "Where it came from: magnetism to Freud",
+        "l": "Explanations moved from stars and magnetic fluids to the simple insight that the subject's own mind does the work.",
+        "k": "context",
+        "b": "Paracelsus and others tied healing to star-like magnetic forces. Mesmer used his hands and called it animal magnetism. Faria and then Braid, who coined 'hypnotism', showed the effect came from the subject. Liébeault at Nancy and Charcot in Paris built modern suggestion therapy. Freud, with Breuer, went further, seeking the forgotten shock and the repressed desire behind it.",
+        "q": "now for the first time there is in sight a psychotherapy which not only aims to remove symptoms but which really uproots the disease itself.",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "A movement of leaders without followers",
+        "l": "Psychotherapy has strong pioneers but few ordinary practitioners, though it costs little and fits everyday practice.",
+        "b": "Doctors take up X-rays quickly yet leave mental tools aside. Every sickroom involves the psychology of pain, hope, hunger and confidence, so a doctor who claims to avoid suggestion is already suggesting by walking in.",
+        "q": "It is a set of officers without an army.",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "Doctors hold back out of fear and ignorance",
+        "l": "Physicians shun the field because it looks like humbug, seems dangerous and slow, and above all because they know no psychology.",
+        "b": "Honest doctors dislike a tool so often misused by miracle workers and spiritists, and fear they would have to deceive patients. Some think hypnosis is risky or needs a special gift. Real psychotherapy takes hours that cost money. Münsterberg answers each: science can be told from charlatanry, sincerity is possible, hypnosis done properly is safer than morphine. The deepest reason remains: without psychology, the mind is uncharted ground.",
+        "q": "He feels as amateurish as if he were to operate on the abdomen without knowing its anatomy.",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "Science must catch up with practice",
+        "l": "Training every doctor in psychology turns a scattered pioneer movement into routine, safe medicine.",
+        "k": "join",
+        "b": "The history shows the explanation finally became simple, the gap between leaders and the profession shows how far practice lags, and the doctors' reluctance shows the missing piece is knowledge. Education supplies it, and with it psychotherapy loses its taint of humbug."
+       }
+      ]
+     },
+     {
+      "t": "The minister as the doctor's assistant",
+      "l": "Doctors may send patients to a minister when religious feeling would help, but each keeps to his own sphere.",
+      "b": "The minister should care about health because ideals cannot flourish in a crippled mind, not because health is the highest good. The doctor should not play preacher but may use religion's emotional power, as he might prescribe travel or music. Their friendship lasts only while they remember their functions differ."
+     },
+     {
+      "t": "Help does not destroy the moral will",
+      "l": "Critics say hypnosis robs patients of moral freedom, but every cure demands the patient's own struggle; therapy only clears unfair obstacles.",
+      "b": "Fears that hypnotists control victims at a distance come from misunderstanding or from paranoid patients. The serious moral objection fails on the facts. The morphine patient fought through months of torment with the drug in his desk. If outside help were immoral, so would be all education, discipline and good example. Hypnosis should still be limited to doctors and never used for amusement or pure experiment.",
+      "q": "We do not eliminate the moral will but we remove some unfair obstacles from its path.",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "Society should practice mental hygiene",
+      "l": "Outside illness, the community should apply psychotherapy's lessons in milder form to keep everyone's mental balance stable.",
+      "b": "Münsterberg is wary of using hypnosis on normal children or criminals. It would fix single traits while robbing children of the power to overcome difficulty by their own effort. Nobody is a 'born criminal', only born with weaker brakes. But since illness is exaggerated ordinary variation, preventing the variations prevents disease.",
+      "q": "It is in a way not psychical therapy but psychical hygiene.",
+      "p": "Ch. XIV",
+      "c": [
+       {
+        "t": "Balance freedom with discipline",
+        "l": "Education should develop each child's talents while also training them to master what does not interest them.",
+        "b": "Free choice of life's work and firm mental discipline must work together. Physical hygiene comes first, above all enough sleep. Emotions need both training and healthy stimulation through play and art, and terror should be kept from children."
+       },
+       {
+        "t": "Let feelings out",
+        "l": "Bottled-up emotions harm mental balance, so society should let people express what they feel.",
+        "b": "Münsterberg notes suicides run higher in Protestant than Catholic regions, where confession relieves feelings. Injustice strangles emotion. Children should be cured of sullenness, and too much forced secrecy, especially about sex, breeds later instability."
+       },
+       {
+        "t": "Shape steady public conditions",
+        "l": "Fair laws, moderate wealth gaps, serious culture and restraint with drink and gambling all steady the community's nerves.",
+        "b": "Corruption and arbitrary law act like poison. Sensational newspapers, degraded theater and hysterical churches stir harmful excess. Gambling, from child's play to the stock exchange, is ruinous.",
+        "q": "A good conscience, a congenial home, and a serious purpose are after all the safest conditions for a healthy mind",
+        "p": "Ch. XIV"
+       },
+       {
+        "t": "A whole society built for balance",
+        "l": "Mental hygiene means giving everyone the fullest balanced development, not making everyone alike.",
+        "k": "join",
+        "b": "Disciplined education, emotional outlet and steady public life together carry the therapist's principles into daily life. Here especially, the doctor's causal view must work with the reformer's and moralist's purposive view."
+       }
+      ]
+     },
+     {
+      "t": "Freedom chooses to see itself as mechanism",
+      "l": "Treating people as causal machines is itself a free choice made for human ends, so the healer's work stands inside a world of purposes.",
+      "k": "join",
+      "b": "Trained doctors, ministers in their place, respect for the patient's moral struggle and a hygienic society all rest on one idea from the book's first chapter. Real life is will directed toward ideals. One of those ideals is to rebuild the world in causal terms so we can change it. The causal picture is a tool we hold, never the reality we live in. Even the doctor, by choosing to heal, stands with both feet in purposes.",
+      "q": "out of our freedom we desire to conceive ourselves as necessary products.",
+      "p": "Ch. XIV"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "slug": "kahneman-tversky-prospect-theory-1979",
+ "title": "Prospect Theory: An Analysis of Decision Under Risk",
+ "author": "Daniel Kahneman and Amos Tversky",
+ "year": "1979",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Econometrica, Vol. 47, No. 2, March 1979 (printed journal page numbers, 263 to 291)"
+ },
+ "tree": {
+  "t": "Choices weigh gains and losses, not wealth",
+  "l": "People judge a risky option by how much they stand to gain or lose from where they are now, and by a bent sense of the odds, not by final wealth multiplied by probability.",
+  "b": "The standard theory said a sensible person adds up each outcome's usefulness, weighted by its probability, measured on total wealth. Kahneman and Tversky show that real choices break this in steady, predictable ways.\n\nTheir replacement, **prospect theory**, keeps the same basic shape (value times weight, added up) but changes both pieces. Value is attached to *changes* from a reference point, and probabilities are swapped for *decision weights* that do not behave like probabilities.",
+  "q": "An alternative theory of choice is developed, in which value is assigned to gains and losses rather than to final assets and in which probabilities are replaced by decision weights.",
+  "p": 263,
+  "c": [
+   {
+    "t": "A challenge to the reigning theory",
+    "l": "In the 1970s expected utility theory was treated both as the rule for rational choice and as a picture of how people really behave, and the authors set out to test the second claim.",
+    "k": "context",
+    "b": "Expected utility goes back to eighteenth century thinkers, who proposed that money's usefulness grows more slowly as you get richer. Economists such as Arrow and Pratt built it into modern models.\n\nThe authors gave students and university staff in Israel short booklets of imagined choices, such as a 50% chance to win 1,000 Israeli pounds versus 450 for sure. For scale, a typical family earned about 3,000 a month. The same patterns showed up at Stockholm and Michigan.\n\nThey defend imagined choices because the other methods are worse. Field data cannot measure probabilities and utilities well, and lab gambles usually use tiny stakes repeated many times.",
+    "q": "If people are reasonably accurate in predicting their choices, the presence of common and systematic violations of expected utility theory in hypothetical problems provides presumptive evidence against that theory.",
+    "p": 265
+   },
+   {
+    "t": "Real choices break expected utility",
+    "l": "Over and over, a majority of people make pairs of choices that no expected utility calculation could produce.",
+    "b": "Expected utility rests on three ideas:\n\n- **Expectation:** an option's worth is the probability-weighted average of its outcomes' utility.\n- **Asset integration:** outcomes are judged as final wealth, your current assets plus the gain or loss.\n- **Risk aversion:** utility of money curves downward, so a sure thing beats a gamble with the same average.\n\nThe paper's first half is a series of choice problems that break each of these.",
+    "c": [
+     {
+      "t": "Certainty gets extra weight",
+      "l": "Dropping from a sure thing to a likely thing hurts far more than an equal cut from one uncertain chance to another.",
+      "b": "This is the **certainty effect**, a cleaner version of a puzzle the French economist Maurice Allais raised in 1953.\n\nIn one pair, 80% chose a sure 3,000 over an 80% chance at 4,000. Yet 65% chose a 20% chance at 4,000 over a 25% chance at 3,000. The second pair is just the first with every chance cut to a quarter, and the theory's **substitution axiom** says cutting both by the same factor should not flip the preference. The same thing happened with holiday tours instead of money.",
+      "q": "people overweight outcomes that are considered certain, relative to outcomes which are merely probable",
+      "p": 265,
+      "e": "A sure one-week trip to England beats a 50% shot at a three-week tour of Europe, but a 5% shot at the big tour beats a 10% shot at the short one."
+     },
+     {
+      "t": "When winning is merely possible, people go big",
+      "l": "With decent odds people pick the likelier win, but with tiny odds they pick the bigger prize, even when the trade-off is the same.",
+      "b": "Given a 90% chance at 3,000 or a 45% chance at 6,000, 86% took the 90% chance. Given a 0.2% chance at 3,000 or a 0.1% chance at 6,000, 73% took the bigger prize.\n\nThe ratio of chances is two to one in both cases. Once winning moves from *probable* to just *possible*, the difference in odds stops feeling like it matters."
+     },
+     {
+      "t": "Losses flip the pattern",
+      "l": "When the same choices are about losing money instead of winning it, people's preferences turn into their mirror image.",
+      "b": "This is the **reflection effect**. People who play safe with gains gamble with losses: 92% preferred an 80% chance to lose 4,000 over a sure loss of 3,000, though the gamble is worse on average.\n\nIt also kills an easy excuse. One could say people simply dislike variability. But the sure loss has *less* variability and a better average, and people still avoid it. So certainty is not liked as such. It makes a gain sweeter and a loss more bitter.",
+      "q": "Rather, it appears that certainty increases the aversiveness of losses as well as the desirability of gains.",
+      "p": 269
+     },
+     {
+      "t": "Half-insurance feels worse than half as good",
+      "l": "People reject insurance that only cuts the chance of a loss, even though expected utility says they should like it more than full insurance.",
+      "b": "In **probabilistic insurance** you pay half the premium, and if disaster strikes there is a 50% chance you are covered. Among Stanford students who found ordinary insurance just barely worth it, 80% refused this version.\n\nWith a downward-curving utility for money, the math says this deal should beat regular insurance. Instead, cutting a risk in half seems worth much less than removing the last half of it. Many everyday precautions have this shape.",
+      "q": "The installation of a burglar alarm, the replacement of old tires, and the decision to stop smoking can all be viewed as probabilistic insurance.",
+      "p": 270
+     },
+     {
+      "t": "Shared parts get ignored",
+      "l": "To make a choice easier, people drop whatever the options have in common, and how a problem is split up changes what gets dropped.",
+      "b": "This is the **isolation effect**. Since the same pair of options can be split into shared and distinct pieces in more than one way, different splits lead to different choices.",
+      "q": "In order to simplify the choice between alternatives, people often disregard components that the alternatives share, and focus on the components that distinguish them",
+      "p": 271,
+      "c": [
+       {
+        "t": "The two-stage game",
+        "l": "Adding a shared first round changed people's choice even though the final odds stayed exactly the same.",
+        "b": "First stage: 75% chance the game ends with nothing. If you pass, you choose between an 80% chance at 4,000 and a sure 3,000, but you must choose before you start.\n\nOverall this is a 20% chance at 4,000 versus a 25% chance at 3,000, the same as an earlier problem where most took the 4,000. Here 78% took the 3,000. They ignored the first stage and treated the 3,000 as certain."
+       },
+       {
+        "t": "The forgotten bonus",
+        "l": "People ignored a gift that both options shared, so two identical choices about final wealth got opposite answers.",
+        "b": "One group was given 1,000 and offered a 50% chance at another 1,000 or a sure 500: 84% took the sure 500. Another group was given 2,000 and offered a 50% chance to lose 1,000 or a sure loss of 500: 69% gambled.\n\nIn final wealth both are the same choice: a coin flip between 2,000 and 1,000, or a sure 1,500. People never added the bonus in."
+       },
+       {
+        "t": "Same odds, different choice",
+        "l": "Two problems with identical outcomes and probabilities can get different answers simply because they are presented differently.",
+        "k": "join",
+        "b": "The two-stage game shows that how the *probabilities* are presented changes the choice. The bonus problem shows the same for how the *outcomes* are presented.\n\nTogether they break the most basic assumption of decision theory: that choices depend only on the chances of ending up in each final state."
+       }
+      ]
+     },
+     {
+      "t": "Value lives in changes, and framing steers choice",
+      "l": "Put together, the failures show that people value gains and losses rather than total wealth, and that presentation shapes what they choose.",
+      "k": "join",
+      "b": "The certainty and possibility results show that probabilities are not weighted in a straight line. Reflection shows that the sign of an outcome, gain or loss, flips attitudes to risk. Probabilistic insurance shows that a downward-curving utility cannot be the whole story. The isolation effect shows that people work on changes and on the parts they notice.\n\nThe authors call this conclusion the cornerstone of their new theory.",
+      "q": "the carriers of value or utility are changes of wealth, rather than final asset positions that include current wealth.",
+      "p": 273
+     }
+    ]
+   },
+   {
+    "t": "First, people edit the options",
+    "l": "Before judging, people rearrange and simplify the options in their heads, and those edits shape the choice.",
+    "b": "Prospect theory splits choice into two phases. In **editing**, the options are reorganized into a simpler form. In **evaluation**, each edited option gets a value and the highest one wins.\n\nThe editing operations are performed whenever possible because they make the task easier.",
+    "c": [
+     {
+      "t": "Coding outcomes as gains or losses",
+      "l": "People sort outcomes into gains and losses relative to a neutral point, usually what they have now.",
+      "b": "That neutral spot is the **reference point**. It is usually the current state of your assets, but the wording of a problem and your own expectations can move it."
+     },
+     {
+      "t": "Merging and splitting the odds",
+      "l": "People merge identical outcomes and pull out the sure part of a gamble before looking at the risky rest.",
+      "b": "- **Combination:** two separate 25% chances at 200 become one 50% chance at 200.\n- **Segregation:** 80% at 300 or else 200 is seen as a sure 200 plus an 80% chance at 100 more. Losses work the same way."
+     },
+     {
+      "t": "Cancelling what the options share",
+      "l": "When comparing options, people delete pieces that appear in all of them.",
+      "b": "**Cancellation** is the engine of the isolation effect. It erased the first stage of the two-stage game and the bonus in the gift problems. It also removes identical outcome-and-chance pairs that appear in both options."
+     },
+     {
+      "t": "Rounding off and spotting losers",
+      "l": "People round numbers, throw out very unlikely outcomes, and reject any option that is clearly worse in every way.",
+      "b": "**Simplification** turns a 49% chance at 101 into an even chance at 100, and often discards extremely rare outcomes completely.\n\n**Detecting dominance** means scanning for an option that is worse on every count and dropping it without further thought."
+     },
+     {
+      "t": "Preference depends on how options were edited",
+      "l": "Because the same option can be edited differently depending on what surrounds it, there is no single fixed ranking of options.",
+      "k": "join",
+      "b": "Coding sets the zero point, combining and splitting reshape single options, cancellation trims across options, and rounding blurs small differences. Since these steps can block or enable each other, their order matters.\n\nRounding can make one option look strictly better than another when it is not. Erasing small differences can produce circular preferences, where A beats B, B beats C, and C beats A.",
+      "q": "the preference order between prospects need not be invariant across contexts, because the same offered prospect could be edited in different ways depending on the context in which it appears.",
+      "p": 275
+     }
+    ]
+   },
+   {
+    "t": "The value function is S-shaped",
+    "l": "How much an outcome is worth depends on its size and direction from the reference point, giving a curve shaped like a lopsided S.",
+    "b": "The value function **v** gives each gain or loss a subjective worth. It has three properties, and together they produce the S-shaped curve in the paper's Figure 3.",
+    "c": [
+     {
+      "t": "We sense changes, not levels",
+      "l": "Like brightness or warmth, money is felt as a change from what you are used to, not as an absolute amount.",
+      "b": "Psychologists call the point you have adjusted to the **adaptation level**. The same water feels hot or cold depending on what your hand was in before. The same wealth can feel like poverty to one person and riches to another.\n\nStrictly, value depends on both where you start and the size of the change. But moderate shifts in starting wealth barely change people's choices, so one input works as a good approximation.",
+      "q": "Our perceptual apparatus is attuned to the evaluation of changes or differences rather than to the evaluation of absolute magnitudes.",
+      "p": 277,
+      "e": "Hand in cold water, then lukewarm water: it feels warm. Hand in hot water first: the same lukewarm water feels cool."
+     },
+     {
+      "t": "Each extra unit matters less",
+      "l": "The gap between gaining 100 and 200 feels bigger than between 1,100 and 1,200, and the same holds for losses.",
+      "b": "This is **diminishing sensitivity**. It makes the curve bend downward (concave) for gains and upward (convex) for losses. That is why people play safe with gains and gamble with losses.\n\nIn a test, 82% preferred a 25% chance at 4,000 plus a 25% chance at 2,000 over a 25% chance at 6,000. With losses, 70% took the single big one.\n\nSpecial stakes can bend the curve. Someone who needs exactly 60,000 for a house may value amounts near that figure unusually highly."
+     },
+     {
+      "t": "Losses loom larger than gains",
+      "l": "Losing a sum hurts more than winning the same sum pleases, so most people refuse a fair coin flip for money.",
+      "b": "This is **loss aversion**. Most people find a 50-50 bet to win or lose the same amount clearly unattractive, and they dislike it more as the stakes rise. It follows that the curve is steeper on the loss side than on the gain side.",
+      "q": "A salient characteristic of attitudes to changes in welfare is that losses loom larger than gains.",
+      "p": 279,
+      "e": "Offered a coin flip to win or lose 100, most people say no thanks."
+     },
+     {
+      "t": "Steepest right at the reference point",
+      "l": "Together these make a curve that is sharpest at zero, flattens with distance, and drops harder for losses than it rises for gains.",
+      "k": "join",
+      "b": "Measuring from a reference point puts zero at the center. Diminishing sensitivity makes both arms flatten as they move away. Loss aversion makes the loss arm steeper. This contrasts with an earlier proposal by Markowitz, whose curve was shallow near zero.\n\nOutside support: in five studies of thirty business decision makers, most curves were concave for gains and convex for losses, and all but one were steeper for losses."
+     }
+    ]
+   },
+   {
+    "t": "Odds are felt, not computed",
+    "l": "Each probability is turned into a decision weight that measures how much it moves us, and these weights are not true probabilities.",
+    "b": "The weighting function **pi** maps a stated probability onto a decision weight. It rises with probability, gives zero weight to impossible events and full weight to sure ones. In between it bends in four characteristic ways.",
+    "c": [
+     {
+      "t": "Weights are not probabilities",
+      "l": "A fair coin is still 50-50 in your mind, yet in your choices a 50% chance counts for less than half.",
+      "b": "Decision weights are read off from choices, not from beliefs. Someone fully agrees a coin is fair but still gives the 50% chance a weight below one half. Weights capture an event's *impact* on how attractive an option is, not just how likely it seems.",
+      "q": "decision weights are not probabilities: they do not obey the probability axioms and they should not be interpreted as measures of degree or belief.",
+      "p": 280
+     },
+     {
+      "t": "Rare events get overweighted",
+      "l": "Very small chances count for more than they should, which makes both lottery tickets and insurance appealing.",
+      "b": "72% preferred a 0.1% chance at 5,000 over a sure 5, its average value. Yet 83% preferred a sure loss of 5 over a 0.1% chance to lose 5,000.\n\n**Overweighting** is different from *overestimating*. Here people accept the stated odds and still give them too much weight. In real life both can push in the same direction.",
+      "e": "Buying a lottery ticket and buying travel insurance in the same week."
+     },
+     {
+      "t": "Complementary chances add up to less than one",
+      "l": "The weights for an event and its opposite sum to less than the weight of certainty, so preferences react weakly to changes in the odds.",
+      "b": "This is **subcertainty**. It is what drives the Allais pattern: the weights for 66% and 34% add up to less than one, so certainty gets a bonus.\n\nIt means people are less sensitive to changes in probability across the middle range than expected utility says they should be."
+     },
+     {
+      "t": "Cutting odds by a ratio matters less when small",
+      "l": "Halving a chance changes its weight less when the chance is tiny than when it is large.",
+      "b": "This is **subproportionality**. For a fixed ratio of probabilities, the ratio of their weights moves closer to one as the probabilities shrink.\n\nIt explains why a 45% versus 90% chance favors the likely win, while 0.1% versus 0.2% favors the big prize. Combined with overweighting, it also makes small probabilities **subadditive**: the weight of a fraction of a small chance is more than that fraction of its weight."
+     },
+     {
+      "t": "Flat in the middle, jumpy at the edges",
+      "l": "The weighting curve barely moves across middle probabilities but leaps sharply near impossible and near certain.",
+      "k": "join",
+      "b": "Taken together, weights below probability, overweighted rare events, subcertainty and subproportionality give a shallow curve that jumps at both ends (Figure 4). Any event given weight at all gets at least some minimum, and a sliver of doubt caps anything short of certainty.\n\nEditing adds to the messiness, since very rare events may be thrown out and near-certain ones rounded up to certain.",
+      "q": "highly unlikely events are either ignored or overweighted, and the difference between high probability and certainty is either neglected or exaggerated.",
+      "p": 283,
+      "e": "Forced to play Russian roulette, most would pay far more to remove the only bullet than to go from four bullets to three."
+     }
+    ]
+   },
+   {
+    "t": "The formula keeps the old shape, bent",
+    "l": "An option's overall value is each outcome's value times its decision weight, added up, which looks like expected utility but runs on changes and felt odds.",
+    "b": "For a mixed option the value is pi(p) times v(x) plus pi(q) times v(y).\n\nWhen every outcome is a gain, or every outcome is a loss, the sure minimum is split off and counted in full. Only the extra amount at stake gets a decision weight. For example, 25% at 400 or else 100 is valued as the full value of 100 plus pi(0.25) times the extra value of 400 over 100.\n\nIdeas like valuing changes (Markowitz) and using weights instead of probabilities (Edwards, Fellner) existed before. The new step is putting both together while dropping the expectation principle."
+   },
+   {
+    "t": "Risk attitude comes from both curves and the frame",
+    "l": "Whether someone plays safe or gambles depends jointly on the value curve, the weighting curve, and where the reference point sits.",
+    "k": "join",
+    "b": "Critique, editing, value and weights combine here. Expected utility puts all of risk attitude into one curve for wealth. Prospect theory splits it between **v** and **pi**, and lets editing and the reference point decide which part of each curve a choice lands on.",
+    "c": [
+     {
+      "t": "Why people both gamble and insure",
+      "l": "Overweighting small chances pushes people toward long-shot bets and toward insuring against rare disasters, while the S-curve pulls the other way.",
+      "b": "Seeking risk with gains, or playing safe with losses, can only happen at small probabilities, where overweighting holds. Those are exactly the conditions under which lottery tickets and insurance are sold. Subadditive weights also explain why full insurance beats the probabilistic kind.\n\nThe authors admit this falls short of a full account. People insure against medium-probability events too, sometimes ignore rare disasters, and react to small wording changes. Security, social norms of prudence and many small payments over time all play a part.",
+      "q": "the overweighting of small probabilities favors both gambling and insurance, while the S-shaped value function tends to inhibit both behaviors.",
+      "p": 286
+     },
+     {
+      "t": "Unaccepted losses breed long shots",
+      "l": "If you haven't adjusted to a recent loss or a missed expectation, you treat what follows as losses and take bigger gambles.",
+      "b": "The reference point can be an expected or hoped-for level rather than current wealth. A surprise tax deduction from a paycheck feels like a loss, not a smaller gain. A business owner losing less than rivals may feel a small loss as a gain.\n\nSomeone down 2,000 who faces a sure 1,000 or a coin flip for 2,000 may see it as a sure loss of 1,000 versus a coin flip on losing 2,000, and so gamble. Bets on long shots at the racetrack rise as the day goes on.",
+      "q": "a person who has not made peace with his losses is likely to accept gambles that would be unacceptable to him otherwise.",
+      "p": 287
+     },
+     {
+      "t": "Thinking in final wealth tames risk seeking",
+      "l": "Framing a decision in terms of total assets, as decision analysts advise, mostly removes the urge to gamble on losses.",
+      "b": "If the reference point is set at zero wealth, every outcome is a gain and the value curve bends downward everywhere. Risk seeking then mostly disappears, except for low-probability gambles. The authors call this perhaps the most effective way to remove risk seeking for losses."
+     },
+     {
+      "t": "Buying a gamble differs from accepting one",
+      "l": "People weigh a gamble and its price separately, so paying a fair price for a bet appeals less than simply accepting the same bet.",
+      "b": "Standard theory treats paying 10 for a 1% shot at 1,000 as the same as accepting a gamble of winning 990 or losing 10. But people seldom subtract the cost from each outcome. They add the gamble's value to the felt loss of the price. So people seek more risk when accepting a fair bet than when buying one at a fair price."
+     },
+     {
+      "t": "Built-in flaws people would fix if they saw them",
+      "l": "Valuing changes and bending the odds must sometimes lead to inconsistent choices, which people correct only when they notice.",
+      "b": "Direct violations of dominance are screened out during editing. Indirect ones can slip through, such as A beating B, B beating C, while C is plainly better than A.\n\nPeople also often prefer gamble A to gamble B yet bid more money for B (Lichtenstein and Slovic). So values and weights should be measured from choices, not bids.",
+      "q": "In many situations, however, the decision maker does not have the opportunity to discover that his preferences could violate decision rules that he wishes to obey.",
+      "p": 277
+     },
+     {
+      "t": "Framing and reference points steer choice",
+      "l": "The same options can be taken or refused depending on where the reference point sits and how the problem is packaged and edited.",
+      "k": "join",
+      "b": "The gamble-and-insure pattern, long-shot betting after losses, the calming effect of final-wealth framing, and the gap between buying and accepting all trace back to one source: how a problem is coded and edited before it is valued. Even the flaws come from this. That makes the reference point and the framing of a choice central to explaining decisions, well beyond money.",
+      "c": [
+       {
+        "t": "Beyond money: lives and quality of life",
+        "l": "The same gain-and-loss logic should apply to anything people value, such as health or lives saved in a policy decision.",
+        "b": "The authors expect outcomes like quality of life or lives lost and saved to be coded as gains or losses from a neutral point. They also expect losses to loom larger than gains there too. Options with many outcomes will likely trigger even more editing."
+       },
+       {
+        "t": "Beyond stated odds: vague events",
+        "l": "When odds aren't given, weights attach to events and depend on how likely they seem and how vague they are.",
+        "b": "Weights then rest on perceived likelihood, which has its own known biases. Following Ellsberg and Fellner, vagueness lowers weights, so subcertainty should be stronger when probabilities are fuzzy than when they are clear."
+       },
+       {
+        "t": "Perception first, then judgment",
+        "l": "Choice under risk is best explained by two forces together: edits that decide how options are seen, and principles that decide how gains, losses and chances are weighed.",
+        "k": "join",
+        "b": "Extending the theory to new outcomes and to vague odds keeps the same two-part structure the whole paper builds. The first theme is editing, which shapes perception. The second is the judgment principles: an S-shaped value of gains and losses, and bent weights on uncertain outcomes. Neither alone predicts the choice. Together they give a working description of how people actually decide under risk."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

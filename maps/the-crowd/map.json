@@ -1,0 +1,795 @@
+{
+ "slug": "the-crowd",
+ "title": "The Crowd: A Study of the Popular Mind",
+ "author": "Gustave Le Bon",
+ "year": "1895",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #445 (English translation, 1896). The text has no page numbers, so citations give the book and chapter."
+ },
+ "tree": {
+  "t": "Crowds feel instead of think, and now they rule",
+  "l": "When people merge into a crowd they stop reasoning and act on feelings, images and faith, and since crowds have become the main power of the modern age, anyone who wants to understand history or govern has to understand them.",
+  "b": "Le Bon's book is a field guide to what he calls the *psychological crowd*: a group whose members have stopped acting as separate, thinking individuals and have fused into one mind that runs on instinct.\n\nHe argues three things at once. First, the crowd mind follows its own laws: it is suggestible, credulous, extreme and religious in its convictions. Second, crowds are led by images, slogans, repetition and the prestige of leaders, never by argument. Third, the old forces that held societies together are crumbling, so this mind is now in charge, which he reads as a sign that Western civilisation is ageing.",
+  "q": "The substitution of the unconscious action of crowds for the conscious activity of individuals is one of the principal characteristics of the present age.",
+  "p": "Preface",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Le Bon was a French doctor turned social thinker who wrote this in 1895, after living through war, revolution and mass political movements in Paris.",
+    "k": "context",
+    "b": "Le Bon saw the siege of Paris in 1870 and 1871 and the uprisings that followed, and he watched General Boulanger nearly ride a wave of popular worship to power in the late 1880s. Several of his key stories come from those years.\n\nHe borrowed from the new science of hypnotism, from the historian Taine's accounts of the French Revolution, and from criminologists who studied mob violence. He also leaned on theories of inherited racial character that were common then and are now discredited, and he repeats the period's sexist comparisons of crowds with women and children. These colour the book, but its account of suggestion, slogans and leaders became hugely influential on later propagandists and social psychologists.",
+    "e": "His first lesson in crowd persuasion came during the siege, when he watched an orator calm a lynch mob with a vague promise instead of the facts."
+   },
+   {
+    "t": "Crowds are the last power left standing",
+    "l": "As old religious and political authorities collapse, the opinion of the masses has become the one force that keeps growing.",
+    "b": "The Introduction sets the stakes. Le Bon claims we are living through one of history's rare turning points, and that whatever society comes next will have to reckon with crowds.",
+    "q": "The age we are about to enter will in truth be the ERA OF CROWDS.",
+    "p": "Introduction",
+    "c": [
+     {
+      "t": "History turns on changes in ideas",
+      "l": "Wars and fallen dynasties are only the surface; the real cause of great upheavals is a deep shift in what people believe.",
+      "b": "The fall of Rome or the rise of the Arab empire look like military or political events. Le Bon says they are really the visible end of a slow change in a people's beliefs. Such changes are rare because nothing in a people is more stable than its inherited way of thinking.",
+      "q": "The memorable events of history are the visible effects of the invisible changes of human thought.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Old beliefs die as industry remakes life",
+      "l": "Two forces are reshaping thought today: the collapse of traditional beliefs and the new conditions created by science and industry.",
+      "b": "The old religious, political and social beliefs are half destroyed but still powerful, while the new ones are not yet formed. That makes the present a period of transition and anarchy.\n\nLe Bon rejects the idea that science has gone bankrupt. Science promised truth, not happiness, and nothing can bring back the illusions it destroyed."
+     },
+     {
+      "t": "The masses now dictate to kings",
+      "l": "A century ago the rivalries of princes shaped events; now governments try to follow the voice of the masses.",
+      "b": "The shift did not come mainly from the vote. It came from ideas spreading slowly, then from people organising into associations, syndicates and unions that authorities give in to. Elected representatives become mouthpieces for the committees that chose them.",
+      "q": "The divine right of the masses is about to replace the divine right of kings.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Crowds destroy, small elites create",
+      "l": "Civilisations have always been built by small educated minorities, while crowds only finish off civilisations that are already rotten.",
+      "b": "A civilisation needs fixed rules, discipline, forethought and a move from instinct to reason, which crowds left to themselves never manage. Le Bon compares them to microbes that speed up the breakdown of a weak or dead body. When the moral forces holding a society together fail, the crowd, the barbarian, brings it down.",
+      "q": "Crowds are only powerful for destruction.",
+      "p": "Introduction"
+     },
+     {
+      "t": "Rulers must learn crowd psychology",
+      "l": "Every successful conqueror and founder understood crowds by instinct, and modern lawmakers fail because they assume people act on reason.",
+      "b": "Napoleon read the French masses brilliantly but misread Spanish and Russian crowds, and those mistakes ruined him. Laws and fair rules have little effect on crowds; what works is finding what impresses and seduces them.",
+      "e": "A hidden tax on everyday goods, paid in tiny amounts, is accepted even if it is heavy, while a far lighter income tax paid in one lump sum causes uproar, because the big number strikes the imagination."
+     },
+     {
+      "t": "Know the crowd or be ruled by it",
+      "l": "Since crowds are becoming the deciding power and cannot be reasoned away, understanding their psychology is the only defence left to anyone who governs.",
+      "k": "join",
+      "b": "History is made by shifts in belief, those shifts are now happening, and the beneficiary is the crowd. Crowds are good at tearing down, not building, and they ignore logic. So the practical conclusion is not to fight them with arguments but to study how they actually think, which is what the rest of the book does.",
+      "q": "A knowledge of the psychology of crowds is to-day the last resource of the statesman who wishes not to govern them … but at any rate not to be too much governed by them.",
+      "p": "Introduction"
+     }
+    ]
+   },
+   {
+    "t": "Joining a crowd creates a new mind",
+    "l": "Under the right conditions a gathering stops being a set of individuals and becomes a single collective mind with traits none of its members have alone.",
+    "b": "This is Le Bon's founding law, the *law of the mental unity of crowds*. Once it kicks in, everyone's feelings and thoughts point the same way and their conscious personality fades.",
+    "q": "It forms a single being, and is subjected to the LAW OF THE MENTAL UNITY OF CROWDS.",
+    "p": "Book I, ch. 1",
+    "c": [
+     {
+      "t": "A psychological crowd is not just numbers",
+      "l": "A thousand strangers in a square may not form a crowd, while six people, or a whole scattered nation, can.",
+      "b": "What matters is not physical closeness but a shared state: conscious personality fading and feelings turning in one direction. A strong emotion, like a great national event, can turn isolated people into a crowd without their ever meeting.",
+      "q": "At certain moments half a dozen men might constitute a psychological crowd, which may not happen in the case of hundreds of men gathered together by accident.",
+      "p": "Book I, ch. 1"
+     },
+     {
+      "t": "A crowd is a compound, not an average",
+      "l": "Like chemicals reacting into a new substance, people in a crowd combine into something with new properties rather than a midpoint of their traits.",
+      "b": "Le Bon disagrees with Herbert Spencer, who treated a group as an average of its members. Instead the crowd is like a living body formed from cells, or an acid and a base making a salt: the result behaves differently from any ingredient.",
+      "q": "there is in no sort a summing-up of or an average struck between its elements.",
+      "p": "Book I, ch. 1"
+     },
+     {
+      "t": "What we share is unconscious and inherited",
+      "l": "People differ in intelligence, but their instincts and feelings are much alike, and those shared feelings are what take over in a crowd.",
+      "b": "Most of what drives us is unconscious, and Le Bon thinks it is largely inherited from our people's past. Education makes us different in our conscious minds; underneath we are similar. In a crowd, individual intelligence is swamped and the common, average qualities rise to the top.\n\nThis is why a gathering of distinguished experts decides general questions no better than a gathering of fools.",
+      "q": "In crowds it is stupidity and not mother-wit that is accumulated.",
+      "p": "Book I, ch. 1",
+      "e": "A great mathematician and his shoemaker may be worlds apart in intellect, yet about equal in their passions, prejudices and loyalties."
+     },
+     {
+      "t": "Three forces transform the individual",
+      "l": "Feeling powerful and anonymous, catching others' emotions, and becoming open to suggestion together turn a person into part of the crowd.",
+      "b": "Averaging alone would not create new traits, so Le Bon looks for causes that actually change people. He names three.",
+      "c": [
+       {
+        "t": "Numbers bring power and no responsibility",
+        "l": "In a crowd a person feels invincible and anonymous, so he lets loose instincts he would normally hold back.",
+        "b": "Alone, fear of blame keeps us in check. In a crowd no one is identifiable, so the sense of responsibility vanishes entirely, and the sheer number of people makes anything seem possible."
+       },
+       {
+        "t": "Emotions spread by contagion",
+        "l": "Every feeling and act in a crowd spreads from person to person, so strongly that people sacrifice their own interests for the group's.",
+        "b": "Contagion is easy to see and hard to explain. Le Bon classes it with hypnotic phenomena. Putting the group's interest above your own is, he says, almost contrary to human nature, yet in a crowd people do it readily."
+       },
+       {
+        "t": "Suggestion works like hypnosis",
+        "l": "Immersed in an active crowd, a person falls into a trance-like state and follows suggestions the way a hypnotised subject obeys the hypnotist.",
+        "b": "This is the most important cause, and contagion is just one effect of it. Drawing on hypnotism research of his time, Le Bon says the thinking brain is switched off and the person acts on unconscious reflexes. Because everyone receives the same suggestion, it grows stronger by bouncing between them, and the few who resist are swept along."
+       },
+       {
+        "t": "The person becomes an automaton",
+        "l": "Together these forces erase conscious personality, aim everyone's feelings the same way, and turn suggested ideas straight into action.",
+        "k": "join",
+        "b": "Anonymity removes the brakes, contagion spreads the mood, and suggestion supplies its direction. The result is someone who acts at once on whatever idea is planted, without weighing it against his own reasons.",
+        "q": "He is no longer himself, but has become an automaton who has ceased to be guided by his will.",
+        "p": "Book I, ch. 1"
+       }
+      ]
+     },
+     {
+      "t": "Always duller, sometimes nobler",
+      "l": "A crowd is always less intelligent than its members, but in feeling and action it can be far worse or far better than they would be alone.",
+      "k": "join",
+      "b": "The new mind is shared, unconscious and suggestible. That pulls intelligence down to the lowest common level, while leaving feeling free to go anywhere the suggestion points. Writers who studied only criminal mobs missed half the picture.",
+      "q": "Isolated, he may be a cultivated individual; in a crowd, he is a barbarian, that is, a creature acting by instinct.",
+      "p": "Book I, ch. 1",
+      "c": [
+       {
+        "t": "Groups vote what no member wants",
+        "l": "Juries and assemblies adopt decisions that each member, asked alone, would reject.",
+        "b": "The deputies of the Revolutionary Convention were peaceful, enlightened citizens individually. Together they sent innocent people to the guillotine and voted away their own protection, so that they ended up executing one another.",
+        "e": "On the night of 4 August 1789 the French nobility voted in a burst of enthusiasm to give up its privileges, something no noble would have agreed to alone."
+       },
+       {
+        "t": "Crowds make heroes as easily as killers",
+        "l": "The same crowd that lynches can also march to its death for a cause, and it is crowds, not cool-headed individuals, who do that.",
+        "b": "The Crusaders setting off almost unarmed and the volunteers of 1793 defending France were crowds acting on enthusiasm. Le Bon notes that if history counted only deeds done in cold blood, there would be very few great deeds to record.",
+        "q": "An individual in a crowd is a grain of sand amid other grains of sand, which the wind stirs up at will.",
+        "p": "Book I, ch. 1"
+       },
+       {
+        "t": "Everything hangs on the suggestion given",
+        "l": "Whether a crowd turns criminal or heroic depends on what idea is planted in it, not on the character of its members.",
+        "k": "join",
+        "b": "Because the crowd has given up its own judgment, its direction comes from outside. A well-timed image or phrase has sometimes stopped a crowd from bloodshed, and another can drive it to massacre. This is why, later in the book, leaders matter so much."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Crowds feel in extremes",
+    "l": "Crowd feelings are impulsive, credulous, simple, exaggerated, intolerant and yet deeply conservative, and their morality can sink very low or rise very high.",
+    "b": "Book I, chapter 2 goes through the crowd's emotional life trait by trait. Each one follows from the loss of the thinking brain's brakes.",
+    "c": [
+     {
+      "t": "Impulsive, changeable and irritable",
+      "l": "A crowd obeys whatever excites it at the moment, swings from cruelty to generosity in an instant, and rages at any obstacle.",
+      "b": "An individual feels the same urges but his brain tells him not to act on them; a crowd cannot stop its reflexes. Its wishes are frantic but short-lived, so it can neither plan nor hold a purpose for long. Feeling the power of numbers, it loses the very idea that something is impossible.\n\nLe Bon thinks inherited national character sets how strong these traits are. He contrasts excitable French crowds, toppled into war or a change of government by a single telegram, with the calmer English reaction to the defeat at Khartoum.",
+      "e": "A lone man knows he cannot burn down a palace or loot a shop; in a crowd, the mere suggestion is enough."
+     },
+     {
+      "t": "Crowds believe what they imagine",
+      "l": "With no critical sense, a crowd swallows any story and even sees things that are not there.",
+      "b": "A crowd waits in expectant attention, so the first suggestion takes root instantly. It thinks in images that call up other images, and it cannot tell what it imagines from what it sees.",
+      "q": "The improbable does not exist for a crowd",
+      "p": "Book I, ch. 2",
+      "c": [
+       {
+        "t": "One person's illusion spreads to all",
+        "l": "Collective hallucinations start with one person's mistake, which contagion turns into everyone's certainty.",
+        "b": "Before all the Crusaders saw St George on the walls of Jerusalem, one of them saw him first. Because of contagion, the distortions in a crowd are not random but all take the same shape.",
+        "e": "The crew of the frigate Belle Poule, officers included, clearly saw a raft of shipwrecked men waving for help; it turned out to be floating tree branches."
+       },
+       {
+        "t": "Learning does not protect you",
+        "l": "Once part of a crowd, a scholar observes no better than an ignorant man.",
+        "b": "Even a small group of eminent people becomes a crowd on matters outside its speciality. Their individual critical sense disappears.",
+        "e": "The psychologist Davey staged fake séances for distinguished observers, including the scientist Alfred Russel Wallace, who signed reports saying the effects could only be supernatural; they were simple tricks."
+       },
+       {
+        "t": "Many witnesses make weak proof",
+        "l": "The more people who saw an event, the more likely the accepted account is wrong.",
+        "b": "Logic textbooks treat agreement among many witnesses as strong proof. Le Bon says they need rewriting. Thousands saw the famous cavalry charge at Sedan, yet no one can say who led it.",
+        "q": "To say that a fact has been simultaneously verified by thousands of witnesses is to say, as a rule, that the real fact is very different from the accepted account of it.",
+        "p": "Book I, ch. 2",
+        "e": "Half a dozen witnesses confidently identified two drowned girls in the Seine; the girls were later found alive and barely resembled the bodies."
+       },
+       {
+        "t": "History keeps legends, not facts",
+        "l": "Since crowds misremember everything, history books are largely imagination, and what shapes people is the legend of a hero, not the real person.",
+        "k": "join",
+        "b": "Contagious illusion, blindness in the learned, and unreliable mass testimony add up to this: we know the past mainly through myths, and myths keep changing. Within fifty years Napoleon was recast from a friend of the humble into a bloody despot and then into something new again.",
+        "q": "history is scarcely capable of preserving the memory of anything except myths.",
+        "p": "Book I, ch. 2"
+       }
+      ]
+     },
+     {
+      "t": "Simple, exaggerated feelings",
+      "l": "Crowds see things in black and white, never doubt, and turn a hint of suspicion into certainty and mild dislike into hatred.",
+      "b": "A feeling, once shown, spreads and grows as everyone approves of it. Without responsibility, crowds let out primitive instincts that fear of punishment normally holds down, though with the right appeal they can show virtue beyond any individual's.\n\nBecause crowds only respond to excess, anyone addressing them must exaggerate. On stage, audiences demand heroes more virtuous and brave than anyone in real life. Theatre managers misjudge plays because they cannot imagine themselves as a crowd.",
+      "q": "To exaggerate, to affirm, to resort to repetitions, and never to attempt to prove anything by reasoning are methods of argument well known to speakers at public meetings.",
+      "p": "Book I, ch. 2"
+     },
+     {
+      "t": "Intolerant, authoritarian and conservative",
+      "l": "Crowds treat beliefs as absolute, crush dissent, worship strong rulers, and for all their riots cling hard to tradition.",
+      "b": "Beliefs that come from suggestion rather than reasoning are accepted or rejected whole, as total truths or total errors. At a public meeting the slightest contradiction is met with howls and blows.",
+      "c": [
+       {
+        "t": "Crowds bow to strength, despise kindness",
+        "l": "Crowds respect force and see gentleness as weakness, so they love tyrants and trample fallen ones.",
+        "b": "Crowds put up their tallest statues to rulers who oppressed them hard. When a despot loses power they turn on him, because now he is weak and no longer frightening.",
+        "q": "The type of hero dear to crowds will always have the semblance of a Caesar.",
+        "p": "Book I, ch. 2"
+       },
+       {
+        "t": "Revolt passes, tradition returns",
+        "l": "Rebellious outbursts are brief; underneath, crowds have a fetish-like respect for tradition and fear real change.",
+        "b": "Crowds may change the names of institutions, even by violent revolution, but not their substance. Le Bon thinks it lucky that crowds only gained power after the great inventions: a democracy of crowds might have blocked the mechanical loom, steam power and railways.",
+        "e": "The proudest Jacobins, who wanted neither gods nor masters, cheered Bonaparte most loudly when he crushed liberty."
+       },
+       {
+        "t": "Anarchy and servitude take turns",
+        "l": "Because crowds rebel against weak authority and grovel before strong authority, an on-and-off government sends them swinging between chaos and submission.",
+        "k": "join",
+        "b": "Absolute beliefs, love of force and deep conservatism combine into a pattern: crowds are not truly revolutionary, they are hungry for a master. Left alone, they tire of disorder and turn back to servitude."
+       }
+      ]
+     },
+     {
+      "t": "Crowd morality can sink or soar",
+      "l": "Crowds are too impulsive for steady everyday morality, but they often show self-sacrifice and honesty beyond what individuals manage.",
+      "b": "If morality means steadily controlling selfish urges, crowds fail. If it includes moments of devotion, sacrifice and fairness, crowds can excel. Their ferocity comes from old hunting instincts, the same ones that send dozens of riders after a single stag.\n\nSelf-interest, the main motive of an individual, rarely moves crowds. They die in wars they do not understand and strike more out of obedience than for higher pay.",
+      "q": "Collectivities alone are capable of great disinterestedness and great devotion.",
+      "p": "Book I, ch. 2",
+      "e": "The ragged crowd that stormed the Tuileries palace in 1848 touched none of the treasures, though any one of them would have fed a family for days."
+     },
+     {
+      "t": "Feelings without brakes, aimed from outside",
+      "l": "Crowd emotions are huge, simple and contagious, and whoever supplies the suggestion decides whether they produce massacre or heroism.",
+      "k": "join",
+      "b": "Impulsiveness gives speed, credulity removes reality checks, exaggeration magnifies, intolerance hardens, and morality swings with the cue. What is missing everywhere is judgment. Le Bon adds that we should not regret this too much: had crowds reasoned about their own interests, he thinks, no civilisation might ever have arisen."
+     }
+    ]
+   },
+   {
+    "t": "Crowds think in images and faiths",
+    "l": "Crowds grasp ideas only as simple, vivid images, reason by loose resemblance, and hold every conviction with the fervour of a religion.",
+    "b": "Book I, chapters 3 and 4 turn from feelings to ideas. The crowd does have ideas, but only in a particular shape.",
+    "c": [
+     {
+      "t": "Ideas must shrink to simple images",
+      "l": "An idea reaches a crowd only after being stripped down to something absolute, simple and picture-like.",
+      "b": "Le Bon distinguishes passing fads from the few deep ideas that a society rests on, which he treats in Book II. Here he asks what form any idea must take to enter a crowd at all.",
+      "c": [
+       {
+        "t": "Contradictory ideas sit side by side",
+        "l": "Image-ideas are not linked by logic, so a crowd can hold opposite ideas and act on whichever comes up.",
+        "b": "Le Bon compares them to slides in a magic lantern, swapped in and out at random. With no critical sense, the crowd never notices the clash. He saw the same thing in educated Indians trained at European universities, whose Western ideas sat on top of inherited ones and surfaced by turns."
+       },
+       {
+        "t": "Lofty ideas get flattened",
+        "l": "However great an idea is at the start, it loses almost all its depth on the way into crowds.",
+        "b": "Philosophical and scientific ideas suffer most. So, socially speaking, there is hardly a ranking of higher and lower ideas: once popular, all are simplified to the crowd's level."
+       },
+       {
+        "t": "An idea acts only once it is a feeling",
+        "l": "A proven idea changes behaviour only after it sinks into the unconscious and becomes a sentiment, which takes generations.",
+        "b": "Even an educated person convinced by clear evidence drifts back to his old views in a few days, using the same old arguments. The ideas of the philosophers took nearly a century to sink into the French masses, then shook Europe for twenty years. Removing an idea takes just as long, so crowds lag generations behind thinkers."
+       },
+       {
+        "t": "An idea's power has nothing to do with its truth",
+        "l": "What counts socially is not whether an idea is true but what it does, and crude or false ideas can rule for centuries.",
+        "k": "join",
+        "b": "Ideas enter as flattened images, coexist without logic and work only after becoming feelings. So their effect is cut loose from their merit. Le Bon calls medieval Christian ideas and the democratic and socialist ideas of his day philosophically poor errors, yet among the most powerful forces in history. Statesmen end up governing by principles they no longer believe."
+       }
+      ]
+     },
+     {
+      "t": "Crowds reason by surface resemblance",
+      "l": "Crowd reasoning links things that merely look alike and leaps from one case to a general rule.",
+      "b": "All reasoning works by associating ideas, but crowds use only apparent links of likeness or sequence. Speakers who sway crowds use exactly these arguments; their speeches read badly on paper because they were meant for listeners, not philosophers.",
+      "q": "A chain of logical argumentation is totally incomprehensible to crowds",
+      "p": "Book I, ch. 3",
+      "e": "A worker cheated by one employer concludes that all employers cheat their workers."
+     },
+     {
+      "t": "Vivid images move crowds, numbers do not",
+      "l": "A single dramatic event grips the public far more than a much larger harm reported as statistics.",
+      "b": "Crowds are like dreamers whose reason is asleep, so what they imagine feels almost real and the marvellous strikes them most. Things must be shown whole, without explaining how they came about. Theatre has huge power because the whole audience feels the same images at once; one manager had to protect the actor who played the villain from angry spectators.",
+      "q": "Crowds being only capable of thinking in images are only to be impressed by images.",
+      "p": "Book I, ch. 3",
+      "e": "A flu epidemic that killed five thousand Parisians barely registered, while a single accident killing five hundred in public, such as the Eiffel Tower falling, would have shaken the nation."
+     },
+     {
+      "t": "Every crowd conviction becomes a religion",
+      "l": "Whatever crowds believe in, a god, a hero or a political idea, they hold it with worship, blind obedience and hatred of unbelievers.",
+      "b": "Chapter 4 draws the earlier traits together: crowds that cannot reason, accept ideas whole, refuse contradiction and adore or hate will always shape their beliefs into a faith.",
+      "q": "The crowd demands a god before everything else.",
+      "p": "Book I, ch. 4",
+      "c": [
+       {
+        "t": "Religious feeling needs no god",
+        "l": "The religious sentiment is a pattern of worship, fear, submission and zeal that can attach to anything.",
+        "b": "Its marks are worshipping a being seen as superior, fearing its power, obeying blindly, refusing to question its dogmas, wanting to spread them, and treating doubters as enemies. Intolerance and fanaticism always come with it. The Jacobins of the Terror were, at bottom, as religious as the Inquisitors."
+       },
+       {
+        "t": "Heroes become gods",
+        "l": "The hero a crowd acclaims is a true god to it, worshipped as fervently as any divinity.",
+        "b": "Napoleon was such a god for fifteen years. Citing the historian Fustel de Coulanges, Le Bon argues the Roman Empire lasted five centuries not by force but because the emperor was worshipped across its lands.",
+        "e": "During the Boulanger craze, nearly every country inn hung the general's portrait, and people credited him with the power to cure every injustice."
+       },
+       {
+        "t": "Even atheism becomes a cult",
+        "l": "If the masses adopted atheism, it would soon have the same intolerance and rituals as any religion.",
+        "b": "The object of belief changes, the religious sentiment stays. Le Bon cites the small Positivist sect, and a nihilist in Dostoevsky who smashed the icons on a chapel altar, put books by atheist philosophers in their place, and devoutly relit the candles.",
+        "q": "Were it possible to induce the masses to adopt atheism, this belief would exhibit all the intolerant ardour of a religious sentiment, and in its exterior forms would soon become a cult.",
+        "p": "Book I, ch. 4"
+       },
+       {
+        "t": "Great massacres come from crowd faith, not kings",
+        "l": "Events like the St Bartholomew's Day massacre or the Terror spring from the religious fervour of masses, which rulers can only speed up or slow down.",
+        "k": "join",
+        "b": "Because crowd belief is religious in form whatever its object, its violence, propaganda and urge to wipe out opponents follow naturally. Le Bon faults Taine for seeing the Revolution as a horde of savages instead of the founding of a new faith in the minds of the masses.",
+        "q": "At the bottom of such events is always to be found the working of the soul of the masses, and never the power of potentates.",
+        "p": "Book I, ch. 4"
+       }
+      ]
+     },
+     {
+      "t": "Whoever strikes the imagination governs",
+      "l": "Since crowds take in ideas only as simple images held with religious faith, power belongs to those who can supply the right images.",
+      "k": "join",
+      "b": "Flattened ideas, reasoning by likeness, vivid pictures and religious devotion add up to one mind made for faith, not proof. Le Bon notes that great statesmen never governed against the popular imagination. Napoleon said he ended one war by becoming a Catholic and won Egypt by presenting himself as a Muslim. Mark Antony moved the Roman crowd not with rhetoric but by reading Caesar's will and pointing to his body.",
+      "q": "To know the art of impressing the imagination of crowds is to know at the same time the art of governing them.",
+      "p": "Book I, ch. 3"
+     }
+    ]
+   },
+   {
+    "t": "Beliefs grow slowly, then leaders ignite them",
+    "l": "Crowd beliefs are prepared over generations by deep factors, then set off by words, illusions and leaders, and the deepest ones barely change at all.",
+    "b": "Book II asks how crowd opinions and beliefs actually form. Le Bon splits the causes into *remote factors*, which slowly make a crowd ready for some ideas and closed to others, and *immediate factors*, which spark sudden action on top of that preparation.",
+    "e": "The French Revolution's remote factors were the philosophers' writings, the nobility's abuses and scientific progress; its immediate factors were orators' speeches and the court's resistance to small reforms.",
+    "c": [
+     {
+      "t": "Remote factors prepare the soil",
+      "l": "Race, tradition, time, institutions and education slowly decide which ideas a people can ever accept.",
+      "b": "Ideas that seem to burst out suddenly were in fact prepared over a long period. Book II, chapter 1 looks at the five deep factors Le Bon thinks underlie all crowd beliefs.",
+      "c": [
+       {
+        "t": "Race comes first",
+        "l": "Le Bon holds that each people's inherited character shapes its beliefs, institutions and arts, and outweighs passing circumstances.",
+        "b": "In his view no element of civilisation, not language, religion nor art, passes from one people to another unchanged, and crowds in different countries must be handled differently.\n\nThis rests on 19th-century ideas of fixed racial character, which modern science rejects. Read today, his point survives best as a claim about shared culture and history shaping what people will accept."
+       },
+       {
+        "t": "Traditions weigh on us, and must be both kept and broken",
+        "l": "Traditions carry the past's ideas and needs, and a people needs them for stability but must slowly loosen them to progress.",
+        "b": "Le Bon sees a people as an organism made by its past that can change only gradually. Too rigid, it stops improving, and he points to China. Broken violently, the past either reassembles itself or society falls into anarchy. Only the Romans and the English, he says, managed to change slowly and steadily.\n\nCrowds hold on to tradition hardest. A few years after the Revolution closed churches and killed priests, public worship had to be restored by popular demand.",
+        "q": "Civilisation is impossible without traditions, and progress impossible without the destruction of those traditions.",
+        "p": "Book II, ch. 1"
+       },
+       {
+        "t": "Time builds beliefs and wears them away",
+        "l": "Time slowly lays down the soil in which ideas can grow, and it alone both creates and destroys beliefs.",
+        "b": "An idea that works in one age fails in another because time has not prepared the ground. Ideas are daughters of the past and mothers of the future. Le Bon's calm advice about the threatening masses is that time, left alone, will restore balance.",
+        "q": "Time, in consequence, is our veritable master",
+        "p": "Book II, ch. 1",
+        "e": "An ant, given enough time, could level Mont Blanc."
+       },
+       {
+        "t": "Institutions are effects, not causes",
+        "l": "Laws and constitutions grow out of a people's character, so changing them by decree changes only their names.",
+        "b": "The belief that better institutions make a better society drove the French Revolution and still drives reformers. Le Bon calls it a grave delusion. The same democratic constitution brings prosperity to the United States and anarchy to the Spanish-American republics, while monarchical England is the freest country.\n\nHe praises the English habit, described by Macaulay, of changing laws only to fix a felt grievance and no further.",
+        "q": "A nation does not choose its institutions at will any more than it chooses the colour of its hair or its eyes.",
+        "p": "Book II, ch. 1"
+       },
+       {
+        "t": "Bookish schooling breeds discontent",
+        "l": "Education by rote memorising, as in the French system, does not improve people and creates a mass of frustrated graduates ready to revolt.",
+        "b": "Le Bon attacks the democratic faith that schooling makes people better and equal. The French system makes students memorise textbooks, never uses their judgment, and trains them only for state jobs. Far more graduates exist than posts, so the rest become enemies of society.\n\nFollowing Taine, he praises Anglo-Saxon apprenticeship, where an engineer learns in the workshop and rises as far as his ability takes him. Judgment, experience, initiative and character, he says, do not come from books.",
+        "q": "The acquisition of knowledge for which no use can be found is a sure method of driving a man to revolt.",
+        "p": "Book II, ch. 1"
+       },
+       {
+        "t": "A people's character changes only with generations",
+        "l": "Because inherited character, tradition and slow time set the limits, laws and schooling can shape the mass mind only a little and only slowly.",
+        "k": "join",
+        "b": "Race and tradition supply the fixed base, time decides what can sprout, institutions merely reflect the base, and education is one of the few levers that can slowly improve or spoil it. Together they explain why some ideas spread like wildfire in one country and die in another: the soil was ready, or it was not."
+       }
+      ]
+     },
+     {
+      "t": "Immediate factors set off action",
+      "l": "Words and slogans, illusions and hard experience act directly on a prepared crowd, while reason has almost no effect.",
+      "b": "Book II, chapter 2 looks at what actually triggers a crowd. Le Bon compares crowds to the sphinx: solve their riddle or be devoured.",
+      "c": [
+       {
+        "t": "Words work like magic spells",
+        "l": "Words sway crowds through the images they call up, not their meaning, and the vaguest words are often the most powerful.",
+        "b": "Words like democracy, socialism, equality and liberty are so vague that whole books cannot pin them down, yet crowds bow their heads when they are spoken. Their meanings drift over time and between peoples: democracy means a powerful state to the French and a weak state with strong individuals to Americans.\n\nSo a key skill of statesmen is renaming hated things without changing them. Taine notes the Jacobins set up a despotism in the name of liberty and fraternity.",
+        "q": "The power of words is bound up with the images they evoke, and is quite independent of their real significance.",
+        "p": "Book II, ch. 2",
+        "e": "Napoleon's regime kept the old royal taxes but gave them new names, so the hated 'taille' became the 'land tax'."
+       },
+       {
+        "t": "Masses need illusions more than truth",
+        "l": "Crowds have always been ruled by illusions, which inspired civilisation's greatest works and which people will always rebuild after destroying them.",
+        "b": "Temples, cathedrals and revolutions were all built in the name of illusions. By tearing down the old religious illusions, philosophers dried up people's sources of hope. Because science cannot lie or promise happiness, the masses turn to whoever will, which Le Bon thinks explains the rise of socialism, the last living illusion.",
+        "q": "Whoever can supply them with illusions is easily their master; whoever attempts to destroy their illusions is always their victim.",
+        "p": "Book II, ch. 2"
+       },
+       {
+        "t": "Experience teaches, but at great cost",
+        "l": "Only huge, repeated, painful experience can fix a truth in the masses or break a dangerous illusion.",
+        "b": "One generation's lessons rarely pass to the next, which is why citing history convinces no one. It took millions dead in the Revolution and its wars to show that society cannot be rebuilt by pure reason, and two ruinous experiences to show that dictators cost nations dearly.",
+        "q": "Experience constitutes almost the only effective process by which a truth may be solidly established in the mind of the masses, and illusions grown too dangerous be destroyed.",
+        "p": "Book II, ch. 2"
+       },
+       {
+        "t": "Reason has no grip on crowds",
+        "l": "Logic fails with crowds; to move them you must sense their feelings, seem to share them, and steer them moment by moment.",
+        "b": "A prepared speech fails because the speaker follows his own line of thought, not the audience's. Even brilliant medieval minds never reasoned their way out of believing in witches. Le Bon does not regret this: honour, sacrifice, faith and patriotism, the mainsprings of civilisation, were not built by reason.",
+        "q": "It is not by reason, but most often in spite of it, that are created those sentiments that are the mainsprings of all civilisation",
+        "p": "Book II, ch. 2",
+        "e": "During the siege of Paris a mob wanted to kill a marshal accused of selling fortress plans. An orator saved him not by noting the plans were on sale in bookshops, but by promising 'pitiless justice' and taking him into custody."
+       },
+       {
+        "t": "Only illusion or bitter experience moves masses",
+        "l": "A crowd is set in motion by words that conjure images and by illusions it craves, and corrected only by painful experience, never by argument.",
+        "k": "join",
+        "b": "Words supply the images, illusions supply the hope that makes those images irresistible, experience is the slow and costly brake when illusions turn dangerous, and reason, the one tool thinkers trust, counts for nothing. So whoever wants to act on a crowd must work through its feelings and its words, and whoever wants to undo a crowd's error must usually wait for events to do it."
+       }
+      ]
+     },
+     {
+      "t": "Leaders rule through prestige",
+      "l": "Crowds always need a master, and leaders win them with conviction, repeated assertion and an aura of prestige rather than argument.",
+      "b": "Book II, chapter 3 asks who puts the persuading factors to work, and how.",
+      "c": [
+       {
+        "t": "Crowds instinctively seek a master",
+        "l": "Any gathering of people or animals quickly puts itself under a chief, because crowds lack will and turn to someone who has it.",
+        "b": "The leader's will becomes the core around which the crowd's opinions take shape. Leaders of strikes and unions get more obedience than any government; arrest them and the crowd falls apart. Le Bon concludes that crowds need servitude more than liberty.",
+        "q": "A crowd is a servile flock that is incapable of ever doing without a master.",
+        "p": "Book II, ch. 3",
+        "e": "The Paris omnibus strike ended the moment its two leaders were arrested."
+       },
+       {
+        "t": "Great leaders are believers first",
+        "l": "The leaders who move crowds have usually been gripped by an idea themselves, and their burning faith is what makes their words contagious.",
+        "b": "Leaders tend to be men of action rather than thinkers, often excitable and close to madness, untouched by contempt or persecution. Self-serving rhetoricians can flatter crowds, but their influence fades. Apostles like Peter the Hermit, Luther or Savonarola arouse faith, which makes a person a slave of his dream and multiplies his strength.",
+        "q": "The leader has most often started as one of the led.",
+        "p": "Book II, ch. 3",
+        "e": "Robespierre was himself hypnotised by Rousseau's ideas before using Inquisition-like methods to spread them."
+       },
+       {
+        "t": "Steady will beats brilliance",
+        "l": "Bold leaders with bursts of energy win battles, but those with lasting willpower found religions and great enterprises.",
+        "b": "Le Bon sorts leaders into two kinds. The first, like Murat or Garibaldi, are brave in a crisis but weak in ordinary life and need leading themselves. The second, like St Paul, Muhammad, Columbus and Ferdinand de Lesseps, have an enduring will that nothing resists, whether they are clever or not.",
+        "e": "De Lesseps built the Suez Canal against the opposition of governments and the confident predictions of expert engineers."
+       },
+       {
+        "t": "Affirm, repeat, let it spread",
+        "l": "To plant lasting beliefs, leaders use flat assertion, endless repetition, and then contagion takes over.",
+        "b": "For a quick act, like storming a barricade, example and rapid suggestion work. For implanting beliefs, leaders use three slower but longer-lasting tools.",
+        "c": [
+         {
+          "t": "Flat assertion beats proof",
+          "l": "A short claim with no proof attached enters the mind more easily than an argument.",
+          "b": "The briefer and less argued an assertion, the more weight it carries. Religious books, legal codes, politicians and advertisers all rely on it."
+         },
+         {
+          "t": "Repetition makes it feel true",
+          "l": "Repeated often enough, an assertion sinks into the unconscious until we forget where we heard it and simply believe it.",
+          "b": "Napoleon reportedly said repetition is the only figure of speech that really matters. Its power works even on enlightened minds.",
+          "q": "Affirmation and repetition are alone powerful enough to combat each other.",
+          "p": "Book II, ch. 3",
+          "e": "Read a thousand times that X's chocolate is the best, and you feel you have heard it from many people and come to believe it."
+         },
+         {
+          "t": "Contagion and imitation do the rest",
+          "l": "Once an assertion is repeated widely, it spreads like a microbe, and people copy opinions and feelings as they copy fashion.",
+          "b": "Contagion is seen even in animals: one horse biting its manger sets off the others, and panic runs through a flock of sheep. It works at a distance too, as when the 1848 revolution leapt from Paris across Europe. Imitation is just one form of it; crowds are guided by examples, not arguments, though a model too far ahead of its time is too hard to copy."
+         },
+         {
+          "t": "Ideas climb from the tavern to the elite",
+          "l": "An idea starts with thinkers, is distorted by leaders and sects, spreads among the masses, and finally returns to win over the upper classes.",
+          "k": "join",
+          "b": "Assertion plants it, repetition fixes it, contagion spreads it. Le Bon compares early Christians to socialist workers spreading ideas from bar to bar, and notes such beliefs then reach the very classes they threaten. Thinkers do shape history, but only after they are long dead and their ideas have been reshaped beyond recognition.",
+          "q": "In the long run it is intelligence that shapes the destiny of the world, but very indirectly.",
+          "p": "Book II, ch. 3"
+         }
+        ]
+       },
+       {
+        "t": "Prestige paralyses judgment",
+        "l": "Prestige is a fascination exerted by a person, work or idea that switches off our critical sense and fills us with awe.",
+        "b": "Le Bon calls prestige the mainspring of all authority. It can involve admiration or fear but needs neither: the dead have the most prestige, and monstrous idols we do not admire still impress us. Its defining effect is to stop us seeing things as they are.",
+        "c": [
+         {
+          "t": "Acquired prestige comes from position",
+          "l": "Titles, wealth, uniforms and reputation give people prestige whatever their personal worth.",
+          "b": "A soldier in uniform or a judge in robes commands respect; Pascal noted judges would lose half their authority without wigs. Works and opinions gain the same prestige through endless repetition: everyone repeats what they learned at school, so no one dares say Homer is boring or the Parthenon is a ruin.",
+          "e": "Even a committed socialist is a little impressed by a marquis, which is why swindlers find fake titles so useful."
+         },
+         {
+          "t": "Personal prestige is a magnetic gift",
+          "l": "A rare few have a fascination that commands obedience from equals without any title or force.",
+          "b": "Buddha, Jesus, Muhammad, Joan of Arc and Napoleon had it before they were famous. When Napoleon returned from Elba almost alone, the generals sent to arrest him submitted at a glance.",
+          "e": "Augereau, a tough, swaggering general, arrived ready to insult the young unknown Bonaparte; after one brief meeting he admitted the 'little devil of a general' had overawed him."
+         },
+         {
+          "t": "Success builds prestige, failure ends it",
+          "l": "Success is a main source of prestige, and when a hero fails the crowd turns on him with fury.",
+          "b": "The crowd treats the fallen hero as an equal and takes revenge for having bowed to him. Robespierre was all-powerful until a few votes turned, and then the crowd jeered him to the guillotine.",
+          "e": "De Lesseps, hailed for Suez, failed at Panama and was condemned as a common criminal; his coffin passed through an indifferent crowd."
+         },
+         {
+          "t": "Prestige survives only beyond discussion",
+          "l": "Prestige dies quickly through failure and slowly but surely through being questioned, so lasting authority keeps the crowd at a distance.",
+          "k": "join",
+          "b": "Whether it comes from office or personal magnetism, prestige works by blocking judgment, and anything that restores judgment destroys it. Gods and rulers who kept prestige long never allowed debate.",
+          "q": "From the moment prestige is called in question it ceases to be prestige.",
+          "p": "Book II, ch. 3"
+         }
+        ]
+       },
+       {
+        "t": "Faith passes from leader to crowd",
+        "l": "A crowd that needs a master follows a leader who believes fiercely, repeats his message endlessly and carries prestige, and that is how religions, doctrines and empires are founded.",
+        "k": "join",
+        "b": "The crowd's lack of will creates the demand; the leader's own faith and persistence supply it; assertion, repetition and contagion carry the message; prestige shields it from criticism. Le Bon says the genesis of great religions and empires is incomprehensible without this."
+       }
+      ]
+     },
+     {
+      "t": "Deep beliefs last, surface opinions churn",
+      "l": "A few great beliefs endure for centuries and frame a civilisation, while opinions on the surface change constantly, today faster than ever.",
+      "b": "Book II, chapter 4 limits how far crowds really change. Like a body with fixed bones and easily bred surface features, a people has a fixed core of belief under shifting opinions, as changing as sand on a rock.",
+      "c": [
+       {
+        "t": "A few great beliefs frame a civilisation",
+        "l": "Beliefs like Christianity or feudalism are hard to plant and harder to uproot, and once settled they shape everything from laws to art.",
+        "b": "Le Bon thinks intolerance in defence of such beliefs, though philosophically ugly, is a necessary virtue for a people. Even absurd dogmas held minds like Galileo, Newton and Leibniz. The only real tyrants, he says, have been the memories of the dead and the illusions people forge for themselves: Moses and Buddha rule more deeply than any emperor.",
+        "e": "When Rome stopped believing in the cult of Rome, the empire died; the barbarians who replaced it found cohesion only once they adopted shared beliefs."
+       },
+       {
+        "t": "Questioning a belief begins its end",
+        "l": "A great belief is doomed the moment people start debating its value, and revolutions only sweep away what was already dead.",
+        "b": "Every general belief is largely a fiction that survives only if not examined. Institutions built on it outlast it for a while, then collapse, and the nation stays in anarchy until it finds a new belief.",
+        "q": "The beginning of a revolution is in reality the end of a belief.",
+        "p": "Book II, ch. 4"
+       },
+       {
+        "t": "Surface opinions change, the core stays",
+        "l": "Opinions that clash with a people's deep beliefs flare up and vanish, while the underlying character barely moves.",
+        "b": "Between 1790 and 1820 France went from monarchist to revolutionary to imperialist and back, from Catholic to atheist and back again; enemies of kings ended up carrying candles in processions. Le Bon says these were surface changes: royalists, radicals and socialists in France share the same underlying ideal of a strong state."
+       },
+       {
+        "t": "Opinions now shift faster than ever",
+        "l": "Weak old beliefs, unchecked crowd power and a press full of clashing views make modern opinion unstable, and governments now follow it instead of leading it.",
+        "b": "With general beliefs fading, opinions have no anchor. The press, competing for readers, has stopped trying to lead and simply mirrors public mood, cancelling each suggestion with its opposite. Statesmen fear opinion and chase it, and the result is growing indifference to anything not touching people's immediate interests.",
+        "q": "An opinion nowadays dies out before it has found a sufficiently wide acceptance to become general.",
+        "p": "Book II, ch. 4"
+       },
+       {
+        "t": "Socialism will triumph, then disappoint",
+        "l": "Socialism's weaknesses will not stop it spreading, but because it promises happiness on earth, its failure will show once it is put into practice.",
+        "b": "Absurdity never stops a belief from winning. Religions promise happiness after death, which no one can disprove. Socialism promises it here and now, so its prestige will grow until it triumphs and then collapse when results fall short, leaving it destructive but not creative."
+       },
+       {
+        "t": "Today's fickleness may delay tyranny",
+        "l": "The instability and indifference of modern opinion are signs of decline, but they also stop any one opinion from becoming a crushing dogma.",
+        "k": "join",
+        "b": "Deep beliefs give a civilisation its frame, questioning dissolves them, and with them gone opinions churn without direction. Given how powerful crowds now are, Le Bon warns, any single opinion that won general prestige would become so tyrannical that free discussion would end. So the very fickleness of crowds may postpone the ruin of a civilisation they dominate."
+       }
+      ]
+     },
+     {
+      "t": "Prepared soil, a spark, and a leader",
+      "l": "Crowd beliefs grow from slowly prepared ground, are set alight by words, illusions and leaders with prestige, and only the deepest ones last.",
+      "k": "join",
+      "b": "Remote factors decide what can grow, immediate factors decide what sprouts now, leaders are the gardeners who plant and spread it, and the split between deep beliefs and shifting opinions decides what survives. The common thread is that reason plays almost no part: beliefs are formed by feeling, repetition and prestige, and corrected only by bitter experience."
+     }
+    ]
+   },
+   {
+    "t": "Every kind of crowd shares one mind",
+    "l": "Mobs, juries, voters and parliaments all show the same crowd psychology, adjusted by whether members are anonymous or not.",
+    "b": "Book III applies the general theory to particular crowds. The surprise is how little education or status changes the results.",
+    "c": [
+     {
+      "t": "Crowds come in mixed and like-minded kinds",
+      "l": "Le Bon sorts crowds into mixed crowds, anonymous or not, and like-minded ones such as sects, castes and classes.",
+      "b": "*Heterogeneous* crowds mix all kinds of people: anonymous street crowds, or named groups like juries and parliaments, where some sense of responsibility survives. *Homogeneous* crowds share something: a sect shares beliefs, a caste shares a profession, a class shares interests and habits. The book studies only the mixed kind.\n\nLe Bon adds that the stronger a people's shared character, the weaker the crowd's worst traits. In his scheme the crowd state is a slide back toward barbarism.",
+      "e": "International socialist congresses, he notes, always ended in discord because French delegates looked to the state while English ones looked to private initiative."
+     },
+     {
+      "t": "Criminal crowds think they are doing their duty",
+      "l": "Crowds that commit atrocities act under powerful suggestion and believe they are serving their country, so they are criminal in law but not in mind.",
+      "b": "Their traits are those of all crowds: suggestibility, credulity, mobility, exaggerated feelings and a twisted morality. During the September massacres of 1792, about three hundred ordinary shopkeepers and craftsmen set up a makeshift tribunal, killed prisoners while dancing around the bodies, wept with joy over acquittals, handed the victims' jewels to the authorities, and then asked for a reward.",
+      "q": "An act of this kind may be considered crime legally but not psychologically.",
+      "p": "Book III, ch. 2",
+      "e": "After the Bastille fell, the crowd decided that a man the governor had kicked should cut his throat; the unemployed cook did it and believed he deserved a medal."
+     },
+     {
+      "t": "Juries judge by feeling, yet beat judges",
+      "l": "Juries are moved by emotion and prestige rather than argument, but they are still a better protection for the accused than professional magistrates.",
+      "b": "Courts of assize show a named, non-anonymous crowd at work.",
+      "c": [
+       {
+        "t": "Who sits on the jury changes nothing",
+        "l": "Whether juries were drawn from professors or shopkeepers, their verdicts stayed the same.",
+        "b": "Before 1848 France picked jurors from the educated classes; later they came mostly from small traders and clerks. Former judges admitted the verdicts never changed, and lawyers who struck intelligent jurors gained nothing."
+       },
+       {
+        "t": "Win the leading jurors with feeling",
+        "l": "A good lawyer appeals to emotion, watches faces, adapts every phrase and wins over the one or two jurors who will lead the rest.",
+        "b": "Juries cannot resist a nursing mother or orphans and favour an attractive or famous defendant. They are harsh on crimes that could hurt them and lenient on crimes of passion, which Le Bon thinks is a fair instinct about what endangers society.",
+        "e": "The famous advocate Lachaud, failing to sway one stubborn juror, broke off his speech to ask that a curtain be drawn because the sun was in that juror's eyes; the man blushed, smiled and was won over."
+       },
+       {
+        "t": "Crowds can be convinced, castes cannot",
+        "l": "A jury can temper a blind law with sympathy, while professional judges, a closed caste, almost never admit they were wrong.",
+        "k": "join",
+        "b": "Juries are emotional and easily led, but that very feeling lets them spare a desperate young mother whom a strict judge would punish like a murderer. Jury errors usually begin with the magistrates who prosecuted first. Le Bon says that if he were wrongly accused he would always rather face a jury.",
+        "q": "Crowds are open to conviction; castes never are.",
+        "p": "Book III, ch. 3"
+       }
+      ]
+     },
+     {
+      "t": "Voters follow prestige and promises",
+      "l": "Electoral crowds pick candidates for prestige and flattery, not ideas, yet restricting the vote would change nothing.",
+      "b": "Voters show the crowd traits of poor reasoning, credulity and simplicity, and respond to assertion, repetition, prestige and contagion.",
+      "c": [
+       {
+        "t": "Prestige and wild promises win votes",
+        "l": "A candidate needs prestige, lavish flattery and huge spoken promises, while his opponent is smeared by assertion, never by proof.",
+        "b": "Workers rarely elect one of their own because an equal has no prestige. The written programme should stay vague, but spoken promises can be limitless, since voters never check what was delivered. A rival who answers smears with arguments instead of counter-assertions is lost."
+       },
+       {
+        "t": "Vague slogans inflame voters",
+        "l": "A new formula with no precise meaning lets everyone read in their own hopes, and can unleash disaster.",
+        "b": "Election meetings, even among students, are shouting and fistfights, never arguments.",
+        "e": "In 1873 Spain's parliament proclaimed a 'federal republic' that no one could define; each faction read its own dream into it, and the country fell into a bloody revolt of towns cutting their railway lines."
+       },
+       {
+        "t": "Committees really decide",
+        "l": "Voters' opinions are steered by election committees, often run by tavern owners, which Le Bon sees as the most dangerous tyranny of the crowd age.",
+        "b": "Committees act in the name of the group, so their leaders escape all responsibility. The revolutionary committees decimated the Convention; Robespierre was all-powerful while he spoke for them and lost the moment he broke away.",
+        "e": "Donors admitted that three million francs were enough to secure Boulanger's repeated election victories."
+       },
+       {
+        "t": "Keep universal suffrage anyway",
+        "l": "Universal suffrage is now an untouchable dogma, and limiting the vote to the educated would not improve results.",
+        "k": "join",
+        "b": "Prestige, slogans and committees make voters a typical crowd. But Le Bon would keep the system: arguing against a dogma is like arguing with a cyclone, and on general social questions experts are as ignorant as anyone. Whatever the rules, the vote expresses the unconscious needs of a people.",
+        "q": "a vote, recorded by forty academicians is no better than that of forty water-carriers.",
+        "p": "Book III, ch. 4"
+       }
+      ]
+     },
+     {
+      "t": "Parliaments are crowds only at moments",
+      "l": "Assemblies show crowd traits of simplicity, suggestibility and domination by a few leaders, though their members stay individuals much of the time.",
+      "b": "Parliamentary government rests on the idea, which Le Bon calls psychologically false, that a large gathering decides more wisely than a few.",
+      "c": [
+       {
+        "t": "Simple principles pushed to extremes",
+        "l": "Assemblies try to solve complex problems with simple abstract principles and push them to their logical extremes.",
+        "b": "The Jacobins applied fixed dogmas without looking at events; it was said they went through the Revolution without seeing it. Their only method ended up being destruction."
+       },
+       {
+        "t": "Fixed on local interests, swayed on general ones",
+        "l": "On issues affecting their voters, deputies cannot be moved; on general issues, caught between rival leaders, they waver.",
+        "b": "No orator could change a deputy's vote on tariffs his constituents care about. On cabinets or taxes he is pulled by opposing suggestions, so he may vote both ways within fifteen minutes or add an amendment that cancels his own law."
+       },
+       {
+        "t": "A few leaders with prestige rule",
+        "l": "Assembly votes usually reflect a small minority of leaders, whose power comes from prestige and vivid phrases, not arguments.",
+        "b": "Leaders follow public opinion more than they shape it. Narrow minds with fierce conviction do best; intelligence breeds doubt and tolerance, which weaken a leader. An unknown deputy with good arguments and figures is simply drowned out.",
+        "q": "In a parliamentary assembly the success of a speech depends almost solely on the prestige possessed by the speaker, and not at all on the arguments he brings forward.",
+        "p": "Book III, ch. 5"
+       },
+       {
+        "t": "In crisis they vote their own ruin",
+        "l": "When excited enough, an assembly becomes an ordinary crowd and votes measures against its members' own interests and lives.",
+        "b": "The Convention unanimously sent its own leaders to the scaffold and kept in power a government that both its factions hated. One member later wrote that the decisions were not wanted even a day before they were taken; the crisis alone produced them."
+       },
+       {
+        "t": "Specialists write the good laws",
+        "l": "Good technical laws are really the work of one expert drafted in private, and amendments by the whole assembly tend to spoil them.",
+        "b": "The specialist acts as a temporary leader whom the assembly cannot sway. Whatever a crowd produces is worse than an individual's work."
+       },
+       {
+        "t": "Best government yet, but costly and liberty-eating",
+        "l": "Parliaments are the best defence found so far against personal tyranny, but they bring waste and a steady loss of individual freedom.",
+        "k": "join",
+        "b": "Simple principles, fixed local loyalties, a few leaders, crisis automatism and quiet expert work together make a system that mostly functions. Le Bon still calls it the ideal government for thinkers and artists. Its two dangers grow from the crowd psychology of voters and deputies.",
+        "c": [
+         {
+          "t": "Fear of voters drives spending",
+          "l": "Deputies cannot vote against popular pensions, pay rises or local projects, because the cost is distant and an unpopular vote is not.",
+          "b": "Each deputy also backs colleagues' local grants to get his own. Le Bon predicts bankruptcy and notes, sourly, that bondholders have meekly accepted partial defaults elsewhere.",
+          "e": "In 1895 France voted millions of francs for railways to tiny mountain villages, one serving a hamlet of 523 people."
+         },
+         {
+          "t": "Laws multiply and liberty shrinks",
+          "l": "Parliaments keep passing restrictive laws, which shrink personal freedom and swell the power of unaccountable officials.",
+          "b": "Herbert Spencer showed this even for England. Le Bon adds that each new law needs officials to apply it, and this administrative caste, permanent, impersonal and irresponsible, becomes the real master. People get used to every yoke and lose initiative."
+         },
+         {
+          "t": "The state becomes an all-powerful god",
+          "l": "As citizens lose energy, the state takes over everything, a sign that a civilisation has grown old.",
+          "k": "join",
+          "b": "Spending to please voters and laws that cage citizens feed each other: the weaker private initiative becomes, the more the state must do. Le Bon sees this as a warning sign of the decadence no civilisation has escaped.",
+          "q": "The State becomes an all-powerful god.",
+          "p": "Book III, ch. 5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Education and rank do not escape the crowd mind",
+      "l": "From street mob to national assembly, any group gripped as a crowd thinks by feeling and follows prestige, so changing who is in it changes little.",
+      "k": "join",
+      "b": "Criminal crowds, juries, voters and deputies all confirm Book I: the crowd levels minds, runs on suggestion and needs a leader. Responsibility and expertise can soften this, as with juries and specialists, but the core never goes away. That is why Le Bon prefers keeping existing institutions to reforming them."
+     }
+    ]
+   },
+   {
+    "t": "Civilisations rise from crowds and sink back",
+    "l": "A people begins as a barbarian crowd, becomes a civilisation by uniting around an ideal, and when the ideal fades it turns back into a crowd, which is where Le Bon thinks the West now stands.",
+    "k": "join",
+    "b": "This is where the whole book lands. The crowd mind of Book I, the beliefs and leaders of Book II, and the institutions of Book III are all stages in one life cycle. The power of crowds in his own day is, for Le Bon, the symptom of an old civilisation whose shared ideal has worn out.",
+    "q": "To pass in pursuit of an ideal from the barbarous to the civilised state, and then, when this ideal has lost its virtue, to decline and die, such is the cycle of the life of a people.",
+    "p": "Book III, ch. 5",
+    "c": [
+     {
+      "t": "It starts as a barbarian swarm",
+      "l": "At the dawn of a civilisation, people of different origins, languages and beliefs are held together only by a chief.",
+      "b": "Brought together by migration and conquest, such groups show crowd traits in the extreme: brief cohesion, heroism, impulsiveness and violence. Nothing about them is stable."
+     },
+     {
+      "t": "Time fuses the swarm into a people",
+      "l": "Shared surroundings, intermarriage and life in common slowly blend the swarm into a people with common traits.",
+      "b": "Heredity, in Le Bon's account, gradually fixes these shared feelings. The crowd has become a people, able to leave barbarism behind."
+     },
+     {
+      "t": "A shared ideal makes a civilisation",
+      "l": "A people becomes fully civilised only when it adopts an ideal that unites everyone's feelings and thoughts.",
+      "b": "What the ideal is hardly matters: the cult of Rome, the might of Athens or the triumph of Allah. It gives the people unity and drives its institutions, beliefs and arts. Beneath the shifting crowd moods there is now a solid shared character that limits what chance can do."
+     },
+     {
+      "t": "Growth stops and the ideal fades",
+      "l": "Once a civilisation reaches a certain strength and complexity it stops growing, and its ideal begins to weaken.",
+      "b": "Time, which built the civilisation, now starts destroying it. As the ideal pales, the religious, political and social structures built on it start to shake."
+     },
+     {
+      "t": "Egoism replaces unity, and the state takes over",
+      "l": "Individuals may grow smarter, but self-interest replaces shared spirit, and divided people need the state to direct their smallest acts.",
+      "b": "The people becomes a loose collection of individuals held together for a while by habits and institutions. Character weakens, the capacity for action shrinks, and the all-powerful state of Book III steps in."
+     },
+     {
+      "t": "The people turns back into a crowd",
+      "l": "When the old ideal is fully lost, the people returns to the crowd state, sovereign but rudderless, and its civilisation falls at the first storm.",
+      "k": "join",
+      "b": "The swarm, the slow fusion, the uniting ideal, its fading and the rise of egoism and the state form a single cycle that ends where it began. The civilisation may still look brilliant from outside, a facade built by a long past, but nothing holds it up any more. This is Le Bon's diagnosis of his own age: the era of crowds is not a fresh start but the old age of the West."
+     }
+    ]
+   }
+  ]
+ }
+}

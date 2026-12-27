@@ -1,0 +1,679 @@
+{
+ "slug": "the-prince",
+ "title": "The Prince",
+ "author": "Niccolò Machiavelli",
+ "year": "1532",
+ "kind": "book",
+ "themes": [
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #1232, W. K. Marriott translation. It has no page numbers, so citations give the chapter, or name the introduction or appended work."
+ },
+ "tree": {
+  "t": "Power lasts only on your own strength",
+  "l": "A ruler, above all a new one, keeps his state only by relying on his own soldiers, his people's goodwill and a hard look at how people really behave, not on luck, borrowed help or how things ought to be.",
+  "b": "Machiavelli wrote a short handbook for a *new prince*: someone who has just taken power and has no long family habit to protect him. He looks at what kept such rulers in power and what destroyed them, ancient and modern.\n\nHis answer runs through every chapter. Whatever depends on others, such as hired troops, foreign allies, a patron's favour or a lucky break, will fail you when you need it most. What depends on you lasts: your own army, a people who do not hate you, and the nerve to act as the situation demands, even when that means doing wrong.\n\nThe book ends by turning this into a call: a prince who follows these rules could unite Italy and drive out the foreign armies.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Machiavelli wrote the book in 1513, after he lost his government job, was tortured on suspicion of plotting, and retired to a small farm.",
+    "k": "context",
+    "b": "For fourteen years Machiavelli served the Florentine Republic as a secretary and envoy. He met the people who fill the book: Caterina Sforza, King Louis XII of France, Cesare Borgia, Pope Julius II, Emperor Maximilian.\n\nIn 1512 the Medici family returned to rule Florence. He was dismissed, accused of joining a conspiracy, imprisoned and tortured, then released. At his farm near San Casciano he spent his evenings reading ancient history, which he describes as conversing with the great men of old.\n\nHe dedicated the result to Lorenzo de' Medici, hoping for a job. There is no sign Lorenzo ever read it, and it was only printed after Machiavelli's death.",
+    "q": "I have noted down what I have gained from their conversation, and have composed a small work on ‘Principalities,’ where I pour myself out as fully as I can in meditation on the subject",
+    "p": "Introduction (letter to Vettori)"
+   },
+   {
+    "t": "How a state was won shapes how it holds",
+    "l": "Machiavelli sorts states by how they were gained and what their people were used to, because each kind brings different dangers for whoever rules it.",
+    "b": "The book opens with a quick map. States are republics or principalities. Principalities are inherited or new. New ones are wholly new or added to an old state; they are used to a prince or used to freedom; they were won with your own forces or someone else's, by ability or by luck.\n\nEach branch of this map has its own rules for holding on.",
+    "c": [
+     {
+      "t": "Inherited rule is easy to keep",
+      "l": "A prince whose family has ruled for generations only needs to respect old customs and handle problems sensibly to stay in power.",
+      "b": "People are used to the family, so the heir has little reason to hurt anyone and is usually liked. Over time, the memory of change fades. Even if an inherited prince is driven out, he tends to get back in when the usurper stumbles.",
+      "q": "for one change always leaves the toothing for another.",
+      "p": "Ch. II",
+      "e": "Like a builder leaving stones sticking out of a wall so the next wall can be joined on, each upheaval makes the next one easier."
+     },
+     {
+      "t": "Conquests need presence, colonies and balance",
+      "l": "Holding a newly conquered land, especially a foreign one, takes living there, planting settlers and managing the neighbours.",
+      "b": "When the conquered land shares your language and customs, it is enough to wipe out the old ruling family and leave laws and taxes alone. When it differs, the job is much harder, and Machiavelli lists the tools that work.",
+      "c": [
+       {
+        "t": "Go and live in the conquered land",
+        "l": "A ruler who moves to his new territory sees trouble while it is small and can fix it fast.",
+        "b": "From far away, disorders reach you only once they are large and beyond repair. Being there also stops your officials from plundering the place, and lets subjects bring complaints straight to you.",
+        "e": "The Ottoman sultan held Greece because he settled there."
+       },
+       {
+        "t": "Colonies beat garrisons",
+        "l": "Planting a few settlements is cheap and angers only the few whose land is taken, while a standing army drains money and angers everyone.",
+        "b": "The people pushed out are poor and scattered and cannot strike back; everyone else stays quiet so as not to suffer the same fate. Soldiers, by contrast, eat up the state's income and make the whole population hostile.",
+        "q": "men ought either to be well treated or crushed, because they can avenge themselves of lighter injuries, of more serious ones they cannot",
+        "p": "Ch. III"
+       },
+       {
+        "t": "Protect the weak, curb the strong",
+        "l": "A foreign ruler should become the champion of minor neighbours, weaken the powerful ones and never let another strong outsider in.",
+        "b": "Discontented locals always invite in a strong foreigner. The Romans in Greece kept the small leagues friendly without letting them grow, humbled Macedon and drove out Antiochus.",
+        "e": "The Aetolians invited Rome into Greece, and Rome stayed."
+       },
+       {
+        "t": "Treat trouble early, like a fever",
+        "l": "Problems in a state are easy to cure but hard to see at first, and easy to see but impossible to cure later.",
+        "b": "Machiavelli borrows the doctors' saying about wasting fever. Only a wise ruler spots dangers in time. The Romans dealt with threats at once, even at the cost of war, because putting war off only helps the enemy.",
+        "q": "war is not to be avoided, but is only to be put off to the advantage of others",
+        "p": "Ch. III"
+       },
+       {
+        "t": "Louis XII broke every rule",
+        "l": "The French king won much of Italy and lost it by doing the opposite of each rule for holding a conquest.",
+        "b": "He crushed the small powers, strengthened the Pope, brought Spain into Italy, did not live there and sent no colonies. Then he ruined Venice, the one power that would have kept others away from his lands.\n\nTold by a French cardinal that Italians did not understand war, Machiavelli replied that the French did not understand statecraft."
+       },
+       {
+        "t": "Whoever makes another powerful is ruined",
+        "l": "The rules for conquests add up to one warning: never build up a power that can later turn on you.",
+        "k": "join",
+        "b": "Living there, colonies and balancing neighbours all keep strength in your own hands. Louis XII shows the cost of ignoring them: by raising the Church and Spain, he raised the forces that threw him out. Anyone you lift up will distrust the cleverness or force you used to do it.",
+        "q": "he who is the cause of another becoming powerful is ruined",
+        "p": "Ch. III"
+       }
+      ]
+     },
+     {
+      "t": "A kingdom's structure decides its conquest",
+      "l": "A state run by one master and his servants is hard to invade but easy to hold, while one full of proud nobles is the reverse.",
+      "b": "In the Ottoman empire everyone below the sultan is his appointee, so no one will betray him, but once his army and family are gone nobody else commands loyalty. France is full of barons with their own followers: one malcontent can open the door, but the others keep rising against you afterwards.\n\nThis explains why Alexander the Great's heirs held Persia easily. The empire of Darius was built like the Ottoman one."
+     },
+     {
+      "t": "Free cities never forget their liberty",
+      "l": "A city used to governing itself will rebel at every chance, so the conqueror must ruin it, live in it, or rule through a friendly few.",
+      "b": "Machiavelli thinks the third option, a puppet government, is weakest. Sparta lost Athens and Thebes that way. Rome destroyed Capua, Carthage and Numantia and kept them. Cities used to a prince are different: with the old family gone, they cannot agree on a new leader and are slow to fight.",
+      "q": "in rebellion it has always the watchword of liberty and its ancient privileges as a rallying point, which neither time nor benefits will ever cause it to forget.",
+      "p": "Ch. V",
+      "e": "Pisa rose against Florence after a hundred years of rule."
+     },
+     {
+      "t": "Church states hold themselves up",
+      "l": "States ruled by popes survive however their rulers behave, because old religious institutions keep subjects loyal.",
+      "b": "Machiavelli declines, with some irony, to discuss states upheld by God. He does explain how the papacy became a real military power: Alexander VI used his son Cesare Borgia to win lands for the family, and the Church inherited them. Julius II then built on that for the Church itself."
+     },
+     {
+      "t": "New rule is the hard case",
+      "l": "Every kind of state shows the same thing: whatever habit and inheritance give an old ruler, a new prince lacks and must build himself.",
+      "k": "join",
+      "b": "The inherited prince rests on custom. The conqueror faces people who hoped for better, the hostility of everyone he hurt, and friends he cannot fully reward. The shape of a kingdom and the memory of freedom work against him. That is why the rest of the book is written for the new prince.",
+      "q": "men change their rulers willingly, hoping to better themselves",
+      "p": "Ch. III"
+     }
+    ]
+   },
+   {
+    "t": "Rely on your own strength, not others'",
+    "l": "Power gained or held through someone else's favour, troops or luck is fragile; only what rests on your own ability and your own soldiers lasts.",
+    "b": "This is the backbone of the book. Machiavelli contrasts rulers who rose by their own *virtù* (a mix of skill, energy and nerve) with those lifted by *fortune* (luck, or the favour of others). He then applies the same test to armies.",
+    "c": [
+     {
+      "t": "Ability makes the climb hard, the hold easy",
+      "l": "Founders who rise by their own skill struggle to take power but then keep it securely.",
+      "b": "Machiavelli's great examples are Moses, Cyrus, Romulus and Theseus, with Hiero of Syracuse as a smaller one. He tells the reader to imitate the greatest, the way an archer aims above a distant target to reach it.",
+      "c": [
+       {
+        "t": "Fortune gives only the opportunity",
+        "l": "The great founders owed luck nothing except a situation they could shape, and without their skill that chance would have been wasted.",
+        "b": "Israel had to be enslaved in Egypt for Moses to lead it out. The Persians had to be fed up with the Medes for Cyrus. Theseus needed the Athenians scattered.",
+        "q": "Without that opportunity their powers of mind would have been extinguished, and without those powers the opportunity would have come in vain.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Reformers face fierce foes, lukewarm friends",
+        "l": "Bringing in a new order is the hardest task there is, because everyone who did well under the old one fights you and those who might gain only half support you.",
+        "b": "Supporters hang back partly from fear, since the law is on the old side, and partly because people do not believe in new things until they have long experience of them.",
+        "q": "there is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Armed prophets win, unarmed ones fall",
+        "l": "A reformer who must beg for support fails, while one who can use force usually succeeds.",
+        "b": "The friar Savonarola ruled Florence by preaching. When the crowd stopped believing him he had no way to hold them, and he was destroyed.",
+        "q": "all armed prophets have conquered, and the unarmed ones have been destroyed.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Hiero rebuilt everything on his own base",
+        "l": "Hiero of Syracuse rose from private life, scrapped the old army and alliances, and made new ones that answered to him.",
+        "b": "With his own soldiers and allies as foundations, he could build anything on top. He had great trouble getting power and little keeping it."
+       },
+       {
+        "t": "A founder must compel what persuasion cannot hold",
+        "l": "Opportunity, skill and force together let a founder outlast the doubters, because people are easy to persuade but hard to keep persuaded.",
+        "k": "join",
+        "b": "Opportunity gives the opening, skill seizes it, and the reformer's enemies make the ascent dangerous. Arms are what carry him through once belief cools. After that, with his enviers gone, he is secure and honoured.",
+        "q": "it is necessary to take such measures that, when they believe no longer, it may be possible to make them believe by force.",
+        "p": "Ch. VI"
+       }
+      ]
+     },
+     {
+      "t": "Fortune's gifts must be rebuilt as foundations",
+      "l": "Someone handed power by luck or a patron must quickly lay the foundations others laid before taking power, or the first storm will topple him.",
+      "b": "Machiavelli's model is Cesare Borgia, son of Pope Alexander VI, whom he watched at work as a Florentine envoy. Borgia got his lands through his father's position and did nearly everything right to make them his own.",
+      "c": [
+       {
+        "t": "Those raised by favour fly up and fall",
+        "l": "People given power by money or a patron's favour rise without effort but struggle at the top, lacking both experience and loyal forces.",
+        "b": "Like plants that grow too fast, states that appear suddenly have shallow roots.",
+        "q": "they have not any difficulties on the way up, because they fly, but they have many when they reach the summit.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Borgia turned rivals' men into his own",
+        "l": "Borgia bought the followers of the great Roman families with pay and posts, then lured their leaders into a trap and killed them.",
+        "b": "Finding his hired captains, the Orsini and Vitelli, untrustworthy, he made peace with them, gave them gifts and promises, and invited them to Sinigalia, where he seized and strangled them. Machiavelli's own account of the trap is printed after the book.",
+        "e": "He even agreed he wanted only the title of prince, letting others keep the lands, to put his enemies at ease."
+       },
+       {
+        "t": "Harshness pinned on a deputy",
+        "l": "Borgia let a ruthless governor pacify lawless Romagna, then had him executed in public so the hatred fell on the governor, not on Borgia.",
+        "b": "Remirro de Orco restored order fast and cruelly. Borgia then set up a proper court, and one morning Remirro's body was left in the square at Cesena beside a bloody knife.",
+        "q": "The barbarity of this spectacle caused the people to be at once satisfied and dismayed.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Borgia planned for all but his own illness",
+        "l": "Borgia prepared for his father's death in every way except the chance that he himself would be deathly ill at the same moment.",
+        "b": "When Alexander VI died, Borgia had secured most of his plans, but his armies were caught between two hostile forces and he was too sick to act. Even so, Romagna waited loyally for him for over a month.",
+        "q": "he had thought of everything that might occur at the death of his father … except that he had never anticipated that, when the death did happen, he himself would be on the point to die.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "His one error: an enemy as Pope",
+        "l": "Borgia's real mistake was letting a cardinal he had wronged become Pope Julius II, who then ruined him.",
+        "b": "He could not choose the Pope, but he could block one. People hurt you out of fear or hatred, and Borgia should never have backed someone who had reason for both.",
+        "q": "He who believes that new benefits will cause great personages to forget old injuries is deceived.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Borrowed power is only as safe as its lender",
+        "l": "Borgia did almost everything right, yet fell, because his power began on his father's fortune and he ran out of time to make it his own.",
+        "k": "join",
+        "b": "His fast rise, his clever building, his preparation and his single mistake all point one way. Power given by another rests on two things that change: that person's goodwill and luck. Machiavelli still holds Borgia up as the best example for anyone raised by others.",
+        "q": "Such stand simply elevated upon the goodwill and the fortune of him who has elevated them, two most inconstant and unstable things.",
+        "p": "Ch. VII"
+       }
+      ]
+     },
+     {
+      "t": "Only your own soldiers are loyal",
+      "l": "Hired troops and borrowed armies betray or enslave the prince who uses them, so a state needs an army of its own citizens and subjects.",
+      "b": "Machiavelli names four kinds of army: your own, mercenaries, auxiliaries (another ruler's army lent to you) and mixed ones. He blames Italy's collapse on decades of hiring mercenary captains, the *condottieri*.",
+      "c": [
+       {
+        "t": "Good laws need good arms",
+        "l": "A state stands on laws and armies, and you cannot have good laws without a good army.",
+        "b": "So Machiavelli sets laws aside and talks about soldiers.",
+        "q": "The chief foundations of all states, new as well as old or composite, are good laws and good arms",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "Mercenaries are cowardly or ambitious",
+        "l": "Hired soldiers fight only for pay, so they flee real danger, and a skilled mercenary captain will turn on his employer.",
+        "b": "Italian mercenaries avoided risk: they took prisoners instead of killing, never fought at night or in winter, and cut infantry to save costs. When the French came, Italy fell without a fight.\n\nFrancesco Sforza, hired by Milan, turned around and conquered it.",
+        "q": "in peace one is robbed by them, and in war by the enemy.",
+        "p": "Ch. XII",
+        "e": "The French king took Italy \"with chalk in hand\", needing only to mark lodgings for his troops."
+       },
+       {
+        "t": "Auxiliaries win for themselves",
+        "l": "A borrowed foreign army is even worse than mercenaries, because it is united and obeys its own master.",
+        "b": "If it loses, you are lost; if it wins, you are its prisoner. A Byzantine emperor brought ten thousand Turks into Greece, and they never left.",
+        "q": "for losing, one is undone, and winning, one is their captive.",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "David refused Saul's armour",
+        "l": "Like David, who would fight Goliath only with his own sling, a ruler fights best with weapons that fit him.",
+        "b": "Borgia shows the gradient. His reputation rose as he moved from French auxiliaries to hired captains to his own men.",
+        "q": "the arms of others either fall from your back, or they weigh you down, or they bind you fast.",
+        "p": "Ch. XIII"
+       },
+       {
+        "t": "No state is secure without its own forces",
+        "l": "Since hired and borrowed troops fail in a crisis, a state without its own army depends entirely on luck.",
+        "k": "join",
+        "b": "Laws need arms; mercenaries run, auxiliaries take over, and other people's weapons do not fit. The Roman Empire began to decline when it started hiring the Goths. A wise prince would rather lose with his own troops than win with others'.",
+        "q": "nothing can be so uncertain or unstable as fame or power not founded on its own strength.",
+        "p": "Ch. XIII"
+       }
+      ]
+     },
+     {
+      "t": "War is the prince's one true art",
+      "l": "A ruler's main study must be war, because neglecting it loses states and mastering it wins them.",
+      "b": "Francesco Sforza rose from private citizen to Duke of Milan through arms; his sons, avoiding hardship, fell back to private life. An unarmed ruler is despised and cannot trust armed servants.",
+      "q": "there is nothing proportionate between the armed and the unarmed",
+      "p": "Ch. XIV",
+      "c": [
+       {
+        "t": "Learn the land by hunting",
+        "l": "Hunting toughens the body and teaches how hills, valleys and rivers lie, which helps in defending your country and reading any other.",
+        "b": "Landscapes resemble one another, so knowing one region well teaches you to grasp the next. This lets a commander surprise enemies, pick camps and set up battles."
+       },
+       {
+        "t": "Rehearse battles in peacetime",
+        "l": "The Greek general Philopoemen, walking with friends, would ask how to fight an enemy on that hill, so no situation in war surprised him.",
+        "b": "He debated every possibility with his companions and backed his views with reasons."
+       },
+       {
+        "t": "Study and imitate great commanders",
+        "l": "A prince should read history to learn why great men won and lost, and choose a hero to copy.",
+        "b": "Alexander imitated Achilles, Caesar imitated Alexander, and Scipio modelled himself on Xenophon's portrait of Cyrus."
+       },
+       {
+        "t": "Peace is for training, not ease",
+        "l": "Practice in the field and study of history let a prince use quiet times to grow strong for bad ones.",
+        "k": "join",
+        "b": "Hunting gives body and terrain, rehearsal gives quick judgment, and history gives models. Together they mean a ruler is never caught unprepared, which is the opposite of the idle princes Machiavelli blames for Italy's losses."
+       }
+      ]
+     },
+     {
+      "t": "Power founded on oneself endures",
+      "l": "Ability, foundations, a native army and military skill all mean the same thing: only defences that depend on you are dependable.",
+      "k": "join",
+      "b": "Founders by ability keep what they win; Borgia's borrowed rise could not survive his father; mercenaries and allies betray; the unarmed are despised.\n\nMachiavelli applies this to Italy's lost princes. They should not blame fortune but their own laziness: they never prepared in calm weather, and when trouble came they fled and hoped to be called back.",
+      "q": "those only are reliable, certain, and durable that depend on yourself and your valour.",
+      "p": "Ch. XXIV"
+     }
+    ]
+   },
+   {
+    "t": "Judge conduct by what works",
+    "l": "A ruler must act according to how people really behave and what keeps the state safe, even when that means breaking ordinary morals.",
+    "b": "This section made the book notorious. Machiavelli goes through the virtues that writers advised princes to have, generosity, mercy and honesty, and asks what each actually does to a ruler's hold on power.",
+    "c": [
+     {
+      "t": "How men live, not how they should",
+      "l": "Machiavelli sets out to describe politics as it really is, because imagined ideal states lead real rulers to ruin.",
+      "b": "Earlier writers pictured perfect republics and princes \"never known or seen\". A man who tries to be good in every way, among so many who are not, will be destroyed.",
+      "q": "how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation",
+      "p": "Ch. XV"
+     },
+     {
+      "t": "Learn how not to be good",
+      "l": "Some things that look like virtues would ruin a prince, and some that look like vices keep him safe, so he must be ready to do wrong when needed.",
+      "b": "No one can have every good quality. A prince should avoid vices that would cost him the state, avoid others if he can, and not worry about vices without which the state is hard to save.",
+      "q": "it is necessary for a prince wishing to hold his own to know how to do wrong, and to make use of it or not according to necessity.",
+      "p": "Ch. XV"
+     },
+     {
+      "t": "Thrift beats lavish generosity",
+      "l": "A prince famous for giving runs out of money, must tax his people, and becomes hated; a thrifty one can fight wars without burdening anyone.",
+      "b": "Generosity only earns a reputation if it is showy, and show is expensive. The thrifty ruler is in effect generous to the many he does not tax. The exception: be free with plunder taken from enemies, as Caesar and Alexander were.",
+      "q": "it is wiser to have a reputation for meanness which brings reproach without hatred",
+      "p": "Ch. XVI",
+      "e": "Pope Julius II waged many wars with no extra taxes, paid for by years of saving."
+     },
+     {
+      "t": "Safer to be feared than loved",
+      "l": "If a ruler cannot be both, fear is more reliable than love, as long as it never becomes hatred.",
+      "b": "People, Machiavelli says, are ungrateful, fickle and self-interested. They promise everything when danger is far away and turn when it arrives.",
+      "q": "it is much safer to be feared than loved, when, of the two, either must be dispensed with.",
+      "p": "Ch. XVII",
+      "c": [
+       {
+        "t": "Measured cruelty is the real mercy",
+        "l": "A few harsh punishments that keep order cause less suffering than softness that lets riots, murder and theft spread.",
+        "b": "Borgia's cruelty brought peace to Romagna. Florence, afraid of seeming cruel, let the city of Pistoia tear itself apart. Executions hurt individuals; disorder hurts everyone.",
+        "q": "with a few examples he will be more merciful than those who, through too much mercy, allow disorders to arise",
+        "p": "Ch. XVII"
+       },
+       {
+        "t": "Fear depends on you, love on them",
+        "l": "Love is a bond people break when it suits them, but fear of punishment always holds, so a prince should rest on what he controls.",
+        "q": "men loving according to their own will and fearing according to that of the prince, a wise prince should establish himself on that which is in his own control and not in that of others",
+        "p": "Ch. XVII"
+       },
+       {
+        "t": "Never take people's property",
+        "l": "A ruler stays clear of hatred by leaving subjects' goods and women alone, and by killing only with clear cause.",
+        "b": "Excuses to seize property never run out once you start, while excuses to take a life are rarer and fade fast.",
+        "q": "men more quickly forget the death of their father than the loss of their patrimony.",
+        "p": "Ch. XVII"
+       },
+       {
+        "t": "Armies need a harsh commander",
+        "l": "A general must not mind being called cruel, because only fear holds a large army together.",
+        "b": "Hannibal led a huge army of many peoples abroad with no mutiny, thanks to his ruthlessness. The kindly Scipio faced a revolt in Spain because he was too lenient."
+       },
+       {
+        "t": "Feared but not hated",
+        "l": "The goal is a ruler whose strictness keeps order and loyalty while he avoids the hatred that comes from greed and arbitrary killing.",
+        "k": "join",
+        "b": "Mercy rightly measured, reliance on what he controls, respect for property and firmness with soldiers combine into one stance: be feared, avoid hatred, and win love if you can.",
+        "q": "he can endure very well being feared whilst he is not hated",
+        "p": "Ch. XVII"
+       }
+      ]
+     },
+     {
+      "t": "Be both fox and lion",
+      "l": "A ruler must combine cunning and force, and keep promises only while they serve him.",
+      "b": "This chapter caused more offence than anything else Machiavelli wrote.",
+      "c": [
+       {
+        "t": "Fight by law and by force",
+        "l": "Humans contend by law and beasts by force, and since law often fails, a prince must know how to use both.",
+        "b": "Ancient writers said heroes like Achilles were raised by Chiron, half man and half horse, meaning a prince needs both natures.",
+        "q": "the first method is proper to men, the second to beasts; but because the first is frequently not sufficient, it is necessary to have recourse to the second.",
+        "p": "Ch. XVIII"
+       },
+       {
+        "t": "Lion for wolves, fox for traps",
+        "l": "Strength alone walks into snares and cunning alone cannot scare off attackers, so a ruler needs both.",
+        "q": "it is necessary to be a fox to discover the snares and a lion to terrify the wolves.",
+        "p": "Ch. XVIII",
+        "e": "The emperor Severus tricked one rival with a fake partnership while he crushed the other in battle."
+       },
+       {
+        "t": "Promises bind while their reasons last",
+        "l": "Because people are bad and will break their word to you, a prince need not keep his when it would harm him.",
+        "b": "Plausible excuses are never lacking. Pope Alexander VI swore great oaths, broke them all, and always found new people to believe him.",
+        "q": "a wise lord cannot, nor ought he to, keep faith when such observance may be turned against him, and when the reasons that caused him to pledge it exist no longer.",
+        "p": "Ch. XVIII"
+       },
+       {
+        "t": "Seem good, be ready not to be",
+        "l": "A prince need not have every virtue, but he must appear merciful, faithful, humane, upright and religious, and be able to act otherwise.",
+        "b": "Most people only see a ruler from a distance and judge by looks. The few who know the truth dare not contradict the many. Religion is the most important quality to appear to have.",
+        "q": "Every one sees what you appear to be, few really know what you are",
+        "p": "Ch. XVIII",
+        "e": "An unnamed king, Ferdinand of Aragon, preached nothing but peace and good faith while opposing both."
+       },
+       {
+        "t": "Success makes the means look honest",
+        "l": "Since most people judge by appearances and outcomes, a prince who wins and holds his state will have his methods praised.",
+        "k": "join",
+        "b": "Law plus force, cunning plus strength, flexible promises and a virtuous image together make a ruler whom the public judges only by the result.",
+        "q": "the vulgar are always taken by what a thing seems to be and by what comes of it",
+        "p": "Ch. XVIII"
+       }
+      ]
+     },
+     {
+      "t": "Cruelty well used, cruelty badly used",
+      "l": "Harsh acts done once, quickly and for security can be lived down, but cruelty that keeps going destroys the ruler who uses it.",
+      "b": "Machiavelli discusses rulers who seized power by crime: Agathocles, who had the senate of Syracuse murdered, and Oliverotto, who killed his own uncle at a banquet to take Fermo.",
+      "c": [
+       {
+        "t": "Crime can win power, not glory",
+        "l": "Agathocles showed great courage and skill, yet murder and betrayal mean he cannot be counted among the excellent.",
+        "b": "Machiavelli refuses to call killing fellow citizens \"talent\", even while explaining why it worked.",
+        "q": "such methods may gain empire, but not glory.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Injuries at once, benefits drop by drop",
+        "l": "A new ruler should do all the necessary harm in one stroke and then hand out favours slowly so they are felt longer.",
+        "q": "injuries ought to be done all at one time, so that, being tasted less, they offend less; benefits ought to be given little by little, so that the flavour of them may last longer.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Harshness must end so trust can begin",
+        "l": "A usurper who keeps punishing can never reassure his subjects, so his harshness must stop for loyalty to grow.",
+        "k": "join",
+        "b": "Crime may win a throne, but only cruelty that is finished quickly lets people settle and be won over with benefits. A ruler should also not wait for a crisis to change course, since favours given under pressure earn no gratitude.",
+        "q": "is always compelled to keep the knife in his hand",
+        "p": "Ch. VIII"
+       }
+      ]
+     },
+     {
+      "t": "Do good when you can, wrong when you must",
+      "l": "Machiavelli's real ethic is flexibility: stay with the good if possible, but know how to act otherwise when the state's survival demands it.",
+      "k": "join",
+      "b": "Seeing politics as it is, accepting useful vices, thrift, fear without hatred, the fox and lion, and finished cruelty all lead here. The prince needs a mind that turns with circumstances, not a fixed code. Machiavelli also insists crimes bring power but never glory.",
+      "q": "not to diverge from the good if he can avoid doing so, but, if compelled, then to know how to set about it.",
+      "p": "Ch. XVIII"
+     }
+    ]
+   },
+   {
+    "t": "The people's goodwill is the best fortress",
+    "l": "A prince the people do not hate is hard to overthrow, so their contentment protects him better than walls, factions or soldiers.",
+    "b": "Machiavelli keeps coming back to ordinary people. They are many, they want little, and a ruler cannot survive their hatred.",
+    "c": [
+     {
+      "t": "Build on the people, not the nobles",
+      "l": "The people only want not to be oppressed while the nobles want to oppress, so the people are easier to satisfy and safer to rely on.",
+      "b": "A prince raised by the nobles is surrounded by men who think themselves his equals. One raised by the people has few rivals. A ruler can replace nobles, but he must always live with the same people.\n\nMachiavelli rejects the proverb \"he who builds on the people builds on mud\": it holds for a private citizen, not a courageous prince.",
+      "q": "their object is more righteous than that of the nobles, the latter wishing to oppress, while the former only desire not to be oppressed.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "Avoid hatred and contempt above all",
+      "l": "A prince is hated for greed and for touching subjects' property and women, and despised for seeming fickle, frivolous, weak or indecisive.",
+      "b": "Avoid these two and other criticisms hardly matter. His decisions should be final, so no one hopes to trick or manipulate him.",
+      "q": "he should endeavour to show in his actions greatness, courage, gravity, and fortitude",
+      "p": "Ch. XIX"
+     },
+     {
+      "t": "Plots fail against a liked prince",
+      "l": "Conspirators need the hope of public approval and trustworthy partners, and a prince the people like denies them both.",
+      "b": "Anyone you recruit can earn a reward by betraying you. When the Bentivogli ruler of Bologna was murdered, the people killed the plotters and fetched a relative from Florence to rule.",
+      "q": "as soon as you have opened your mind to a malcontent you have given him the material with which to content himself",
+      "p": "Ch. XIX"
+     },
+     {
+      "t": "The Roman emperors prove the rule",
+      "l": "The fates of Roman emperors from Marcus Aurelius to Maximinus show that hatred or contempt destroyed nearly every one who fell.",
+      "b": "Roman emperors had a third group to please: greedy, violent soldiers who wanted a warlike ruler to loot the people for them.",
+      "q": "hatred is acquired as much by good works as by bad ones",
+      "p": "Ch. XIX",
+      "c": [
+       {
+        "t": "Gentle emperors fell when despised",
+        "l": "Pertinax and Alexander Severus were just and kind, but one angered soldiers by enforcing discipline and the other was seen as ruled by his mother.",
+        "b": "Only Marcus Aurelius, who inherited the throne and owed nobody, lived and died honoured."
+       },
+       {
+        "t": "Severus was lion and fox",
+        "l": "Septimius Severus oppressed the people but awed them, kept the soldiers loyal, and outwitted his rivals.",
+        "b": "He marched on Rome claiming to avenge Pertinax, then dealt with two rival claimants one at a time, flattering one while defeating the other.",
+        "q": "a most valiant lion and a most cunning fox",
+        "p": "Ch. XIX"
+       },
+       {
+        "t": "Cruel emperors fell when hated",
+        "l": "Caracalla, Commodus and Maximinus served the soldiers and abused the people, and each was murdered.",
+        "b": "Caracalla kept in his guard a centurion whose brother he had killed. Commodus fought gladiators and lost all dignity. Maximinus was despised for his humble past and hated for his cruelty."
+       },
+       {
+        "t": "Found like Severus, keep like Marcus",
+        "l": "A new ruler should borrow the toughness needed to found a state from Severus and the gentle virtues for keeping a stable one from Marcus.",
+        "k": "join",
+        "b": "Gentleness without inherited authority invites contempt; cruelty without Severus's ability invites hatred. Copying either model whole would fail.",
+        "q": "he ought to take from Severus those parts which are necessary to found his state, and from Marcus those which are proper and glorious to keep a state",
+        "p": "Ch. XIX"
+       }
+      ]
+     },
+     {
+      "t": "Arm subjects, distrust factions and fortresses",
+      "l": "A new prince should arm his people rather than disarm them, never rely on keeping towns divided, and treat fortresses as useless if he is hated.",
+      "b": "Arming subjects makes them yours; disarming them signals distrust and breeds hatred. Feeding rival factions works only in peace, since the weaker side opens the gates in war. Fortresses help only a ruler who fears his people more than foreigners.",
+      "q": "the best possible fortress is, not to be hated by the people",
+      "p": "Ch. XX",
+      "e": "Caterina Sforza's fortress saved her once, but failed when her hostile people joined Cesare Borgia."
+     },
+     {
+      "t": "A loved prince's city survives a siege",
+      "l": "A prince with a well-fortified city and subjects who do not hate him will rarely be attacked, and will outlast a siege.",
+      "b": "The free cities of Germany kept walls, guns and a year of supplies. Even when enemies burn the farms, the people bind themselves closer to a prince they have suffered for.",
+      "q": "it is the nature of men to be bound by the benefits they confer as much as by those they receive.",
+      "p": "Ch. X"
+     },
+     {
+      "t": "Citizens who need the state stay faithful",
+      "l": "Favouring the people, avoiding hatred and arming subjects make them depend on the prince, and dependence is what keeps them loyal in a crisis.",
+      "k": "join",
+      "b": "Everyone promises to die for a ruler when death is far off. Only a prince who has made his people need him, by protecting them, sharing arms and never despoiling them, finds them still there in troubled times.",
+      "q": "a wise prince ought to adopt such a course that his citizens will always in every sort and kind of circumstance have need of the state and of him, and then he will always find them faithful.",
+      "p": "Ch. IX"
+     }
+    ]
+   },
+   {
+    "t": "Renown and judgment multiply a prince's strength",
+    "l": "Bold projects, clear choices and well-chosen advisers raise a prince's standing and protect him from being manipulated.",
+    "c": [
+     {
+      "t": "Great enterprises keep minds busy",
+      "l": "Bold campaigns win esteem and keep both nobles and people too absorbed to plot.",
+      "b": "Ferdinand of Aragon rose from a minor king to the first in Christendom. His war on Granada occupied the barons while he gathered power, and he used religion as a cover for further conquests. A prince should also reward and punish in memorable ways, patronise talent and hold festivals, without ever lowering his dignity.",
+      "q": "his actions have arisen in such a way, one out of the other, that men have never been given time to work steadily against him.",
+      "p": "Ch. XXI"
+     },
+     {
+      "t": "Never stay neutral",
+      "l": "When neighbours fight, a prince who picks a side gains a friend, while a neutral one becomes prey to whoever wins.",
+      "b": "The winner does not want doubtful friends, and the loser owes you nothing. Still, avoid joining a stronger power to attack others unless forced, since victory leaves you at its mercy.",
+      "q": "irresolute princes, to avoid present dangers, generally follow the neutral path, and are generally ruined.",
+      "p": "Ch. XXI"
+     },
+     {
+      "t": "No course is perfectly safe",
+      "l": "Every choice in politics carries risk, so wisdom means recognising which danger is smaller and taking it.",
+      "q": "prudence consists in knowing how to distinguish the character of troubles, and for choice to take the lesser evil.",
+      "p": "Ch. XXI"
+     },
+     {
+      "t": "A prince is judged by his ministers",
+      "l": "People first assess a ruler by the men around him, so choosing capable, loyal servants is proof of his own judgment.",
+      "b": "There are three kinds of mind: one that understands by itself, one that understands when shown, and one that understands neither way. A ruler of the second kind can still tell good advice from bad. A minister who thinks of his own interest first can never be trusted; keep good ones rich, honoured and dependent.",
+      "q": "the first opinion which one forms of a prince, and of his understanding, is by observing the men he has around him",
+      "p": "Ch. XXII"
+     },
+     {
+      "t": "Hear the truth only when you ask",
+      "l": "To avoid flatterers without losing respect, a prince should let a few wise advisers speak freely, but only when he asks, and then decide alone.",
+      "b": "If everyone may tell you the truth, respect fades; if no one may, flatterers take over. Emperor Maximilian told no one his plans, then dropped them as soon as others objected.",
+      "q": "He consulted with no one, yet never got his own way in anything.",
+      "p": "Ch. XXIII"
+     },
+     {
+      "t": "Good advice comes from a wise prince",
+      "l": "A ruler who is not wise himself cannot take good counsel, because he cannot judge it or keep advisers honest.",
+      "b": "If he hands everything to one shrewd adviser, that adviser will soon take the state.",
+      "q": "good counsels, whencesoever they come, are born of the wisdom of the prince, and not the wisdom of the prince from good counsels.",
+      "p": "Ch. XXIII"
+     },
+     {
+      "t": "A prince must look great and decide alone",
+      "l": "Reputation and judgment both come down to the prince being visibly decisive and the final author of every choice.",
+      "k": "join",
+      "b": "Great deeds, taking sides and choosing the lesser evil build his name; good ministers, controlled counsel and his own wisdom keep him from being steered. Done well, these make a new prince look more secure than one long established."
+     }
+    ]
+   },
+   {
+    "t": "Fortune rules half, the bold master the rest",
+    "l": "Luck controls about half of what happens, but a prepared and daring ruler can tame much of the other half.",
+    "b": "Machiavelli answers the common belief of his time that everything is fixed by fate or God, so effort is pointless.",
+    "c": [
+     {
+      "t": "Fortune governs half our actions",
+      "l": "Machiavelli grants that chance decides much, but holds that roughly half of what happens is left to human choice.",
+      "b": "He admits the sudden upheavals of his own day tempted him to believe in fate, but says this would extinguish free will.",
+      "q": "Fortune is the arbiter of one-half of our actions … she still leaves us to direct the other half, or perhaps a little less.",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "Build dykes before the flood",
+      "l": "Fortune is like a river in flood, unstoppable in the moment, but people can build banks and channels in calm weather to tame it.",
+      "b": "Italy suffered the worst because it had no defences, unlike Germany, Spain and France.",
+      "q": "So it happens with fortune, who shows her power where valour has not prepared to resist her",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "Success depends on fitting the times",
+      "l": "Cautious and bold methods both work when they suit the moment, and a ruler fails when the times change and he cannot.",
+      "b": "People rarely change, because nature inclines them one way and past success convinces them to stay the course. That is why a prince can prosper one day and fall the next with no change in himself.",
+      "q": "fortune being changeful and mankind steadfast in their ways, so long as the two are in agreement men are successful, but unsuccessful when they fall out.",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "Boldness wins more than caution",
+      "l": "Since people cannot easily change, Machiavelli thinks it is better to err toward daring, because fortune yields to the bold.",
+      "b": "Pope Julius II charged into every venture and always won, since the times suited him; had they needed caution he would have fallen. Machiavelli ends with a crude image of fortune as a woman who submits to rough young men.",
+      "q": "it is better to be adventurous than cautious",
+      "p": "Ch. XXV"
+     },
+     {
+      "t": "Castruccio: greatness cut short",
+      "l": "In his life of the Lucca warlord Castruccio Castracani, printed after the book, Machiavelli shows a brilliant ruler undone by a fever just after his greatest victory.",
+      "b": "Castruccio rose from foundling to lord of Lucca, Pisa and Pistoia by daring, tricks and his own army. Dying, he told his heir he had made too many enemies, and urged him to make peace, since he lacked a gift for war.",
+      "q": "It is of the greatest important in this world that a man should know himself, and the measure of his own strength and means",
+      "p": "Life of Castruccio Castracani"
+     },
+     {
+      "t": "Prepared daring leaves fortune least room",
+      "l": "Fortune cannot be abolished, but a ruler who builds defences in calm times and acts boldly in storms shrinks its share.",
+      "k": "join",
+      "b": "Half of life is chance; dykes blunt it; matching the times decides success; boldness is the better bet; and Castruccio shows even the best can be cut down. The lesson ties back to the whole book: rely on what you control."
+     }
+    ]
+   },
+   {
+    "t": "A new prince could free Italy",
+    "l": "The book ends with a call for a Medici prince to use these lessons, above all a native army, to unite Italy and drive out foreign invaders.",
+    "k": "join",
+    "b": "Every earlier part feeds this ending. The rules for new states describe the founder Italy needs. Reliance on one's own strength becomes a call for an Italian army. Realism about means, the people's support, renown and boldness against fortune are the tools for the task. The redeemer Machiavelli imagines is exactly the new prince the book has been training.",
+    "c": [
+     {
+      "t": "Italy's ruin is the opportunity",
+      "l": "Just as Moses needed Israel enslaved, Italy's total collapse is the chance for a great founder to show his worth.",
+      "b": "Italy is waiting, Machiavelli says, ready to follow any banner someone will raise.",
+      "q": "without head, without order, beaten, despoiled, torn, overrun",
+      "p": "Ch. XXVI"
+     },
+     {
+      "t": "Valour fails in the head, not the limbs",
+      "l": "Italians excel in duels and single combat, but their armies lose because no leader commands enough respect for others to obey.",
+      "q": "Here there is great valour in the limbs whilst it fails in the head.",
+      "p": "Ch. XXVI"
+     },
+     {
+      "t": "A native army with better infantry",
+      "l": "The redeemer must raise his own Italian troops and design an infantry that can beat both Swiss and Spanish soldiers.",
+      "b": "Spanish infantry cannot stand against cavalry, and Swiss pikemen fear close-quarter infantry. A force that fixes both weaknesses would win fame and power for a new prince.",
+      "q": "this need not create a new order of arms, but a variation upon the old.",
+      "p": "Ch. XXVI"
+     },
+     {
+      "t": "A necessary war is a just war",
+      "l": "Freeing Italy is justified because, when fighting is the only hope left, war is just and weapons are sacred.",
+      "q": "that war is just which is necessary, and arms are hallowed when there is no other hope but in them.",
+      "p": "Ch. XXVI"
+     },
+     {
+      "t": "God leaves the rest to us",
+      "l": "Signs of divine favour have appeared, but God will not do everything, leaving people the free choice and the glory of acting.",
+      "q": "God is not willing to do everything, and thus take away our free will and that share of glory which belongs to us.",
+      "p": "Ch. XXVI"
+     },
+     {
+      "t": "Virtue against fury",
+      "l": "A leader who unites opportunity, Italian courage, his own army and a just cause would be welcomed everywhere, proving the old Roman valour still lives.",
+      "k": "join",
+      "b": "Ruin opens the door, leadership supplies the missing head, a native army replaces hired ones, necessity justifies the war, and free will claims the glory. Machiavelli closes with Petrarch's verse that virtue will take up arms against fury and the fight will be short.",
+      "q": "the old Roman valour is not dead",
+      "p": "Ch. XXVI"
+     }
+    ]
+   }
+  ]
+ }
+}

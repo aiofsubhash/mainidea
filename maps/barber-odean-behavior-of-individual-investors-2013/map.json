@@ -1,0 +1,290 @@
+{
+ "slug": "barber-odean-behavior-of-individual-investors-2013",
+ "title": "The Behavior of Individual Investors",
+ "author": "Brad M. Barber and Terrance Odean",
+ "year": "2013",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Handbook of the Economics of Finance, Elsevier 2013, chapter 22 (printed page numbers 1533 to 1565)"
+ },
+ "tree": {
+  "t": "Real investors are far from model investors",
+  "l": "Ordinary people who pick their own stocks behave in systematic ways that textbook models ignore, and mostly to their own cost.",
+  "b": "Economics usually assumes investors are rational: they weigh risk and return, hold a broad mix of stocks, and trade rarely to save on costs and taxes.\n\nBarber and Odean review decades of trading records from the US, Finland, Taiwan, Sweden, China and elsewhere. Real individual investors trade too much, pick badly, sell their winners and keep their losers, chase stocks in the news, and fail to spread their risk. These are not random slips. They are patterns, and they cost money.",
+  "q": "The investors who inhabit the real world and those who populate academic models are distant cousins.",
+  "p": 1565,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "The paper is a review chapter testing the rational-investor models of finance against what real brokerage data show.",
+    "k": "context",
+    "b": "Classic models assume tidy behavior. In the Capital Asset Pricing Model everyone holds the whole market plus safe assets. In other models, informed traders profit from *noise traders* who buy and sell at random.\n\nUntil the late 1990s, research on investor performance looked almost only at mutual funds, partly because no data on individuals existed and partly because scholars were hunting for superior investors to test the efficient markets idea. Once large brokerage and national datasets appeared, the individual investor could finally be studied. This chapter collects that work and focuses on trading in individual stocks.",
+    "e": "A dataset of 78,000 households at one large US discount broker, 1991 to 1996, became the workhorse for many of the studies reviewed."
+   },
+   {
+    "t": "Individual investors underperform the market",
+    "l": "On average, people who pick their own stocks earn less than a simple index fund, both before and after paying trading costs.",
+    "c": [
+     {
+      "t": "Someone must lose for others to win",
+      "l": "Every share bought is a share sold, so if some investors beat the market, others must fall behind it.",
+      "b": "Before costs, all investors together earn exactly the market return. That is the *adding up constraint*. If professionals and foreigners do better than average, some group has to do worse. The evidence says that group is mostly individual investors.",
+      "q": "In financial markets, there is an adding up constraint. For every buy, there is a sell.",
+      "p": 1539
+     },
+     {
+      "t": "Costs eat the returns of active traders",
+      "l": "Commissions, spreads and taxes on trades are a heavy and certain drag, and the people who trade most pay most.",
+      "b": "Sorting 65,000 US households by how often they trade, the busiest fifth earned 11.4% a year after costs, while the buy-and-hold fifth earned 18.5%. The busiest group turned over their whole portfolio more than twice a year.\n\nTaxes, which the data cannot measure, would only widen the gap, since frequent trading in a taxable account realizes gains early.",
+      "e": "A gap of 7 percentage points a year, compounded over a working life, is the difference between a comfortable retirement and a modest one."
+     },
+     {
+      "t": "They pick badly even before costs",
+      "l": "The stocks individuals buy tend to do worse afterward than the stocks they sell, so their choices actively hurt them.",
+      "b": "In US records, stocks bought trailed stocks sold over the next year. In Taiwan, copying individuals' trades lost about 75 basis points a month before costs (a basis point is a hundredth of a percent). Their total trading losses there equaled about 2.2% of the country's GDP, split roughly equally between bad picks, commissions and transaction tax.",
+      "q": "many individual investors seem to have a desire to trade actively coupled with perverse security selection ability!",
+      "p": 1534
+     },
+     {
+      "t": "Short-run gains are swamped by long-run losses",
+      "l": "In the US, stocks heavily bought by individuals rise for a week or two, but this tiny edge vanishes because people hold stocks for over a year.",
+      "b": "Several US studies find that individual buying predicts good returns for days to a few weeks, possibly because individuals supply liquidity to hurried institutions, carry some private information, or move prices with shared mood that later reverses. Outside the US the picture is mixed: in Taiwan individuals lose even over a few days. Evidence on whether their limit orders or market orders do better also conflicts between countries.\n\nThe average holding period at a US discount broker was about 16 months, so a brief early gain is easily wiped out by later losses."
+     },
+     {
+      "t": "Skill exists but is rare and thin",
+      "l": "Some individuals really are better pickers, but very few, and even the best struggle to cover their trading costs.",
+      "b": "Past winners keep winning a little. Smarter investors, measured by demographics or by Finnish army IQ tests, make better trades. Investors holding just one or two stocks sometimes beat diversified ones.\n\nAmong Taiwan's hundreds of thousands of day traders, only about 1% profit predictably after fees.",
+      "q": "Third, even the best stock pickers have trouble covering transaction costs.",
+      "p": 1546
+     },
+     {
+      "t": "The more people trade, the more they lose",
+      "l": "Put together, the evidence says trading itself is the hazard: it adds costs and, for most people, bad picks on top.",
+      "k": "join",
+      "b": "The adding up constraint says someone must lose. Costs show the loss grows with activity. Poor picks show it exists even before costs. The short-run edge is too brief to matter at real holding periods, and genuine skill is too rare to rely on. So the puzzle becomes: why do people keep trading?"
+     }
+    ]
+   },
+   {
+    "t": "People trade for psychological reasons",
+    "l": "The best explanations for so much harmful trading are overconfidence and the thrill of it, not real need or real information.",
+    "c": [
+     {
+      "t": "Real needs cannot explain the volume",
+      "l": "Saving, spending, rebalancing or tax moves would justify some trades, but nowhere near the frantic turnover observed.",
+      "b": "If individuals knew they were outgunned and only traded when they had to, losses would be small. But turnover runs around 250% a year for the most active US investors, 300% in Taiwan and 500% in China. Anyone with genuine non-speculative needs could also use cheap index funds instead.",
+      "q": "It is, however, difficult to reconcile non-speculative trading needs with the annual turnover rates of 250% for the 20% most active investors",
+      "p": 1547
+     },
+     {
+      "t": "Overconfidence drives excess trading",
+      "l": "People who think they know more or do better than others trade more, and models predict such people trade too much to their own harm.",
+      "q": "people are more willing to bet on their own judgments when they feel skillful or knowledgeable",
+      "p": 1548,
+      "c": [
+       {
+        "t": "Overconfidence comes in three kinds",
+        "l": "You can be too sure of your facts, think you are better than most people, or overrate your own raw ability.",
+        "b": "- **Miscalibration**: asked for a range you are 90% sure contains the Nile's length, you give one far too narrow.\n- **Better-than-average**: most drivers rank themselves above the median driver.\n- **Overestimation**: a student thinks she scored 80% when she scored 65%.\n\nSurveys linked to real accounts show the second and third kinds go with more trading. The link to miscalibration is weaker, perhaps only because short quizzes measure it poorly."
+       },
+       {
+        "t": "Men trade more and earn less",
+        "l": "Men, who tend to be more overconfident about money, traded far more than women and earned lower net returns as a result.",
+        "b": "Annual turnover was about 80% for men and 50% for women. Neither sex picked stocks better than the other, so nearly the whole gap came from men's extra trading costs. The pattern shows up in German and US retirement accounts too, but not in one Chinese study."
+       },
+       {
+        "t": "Feeling skilled licenses the bet",
+        "l": "When overconfidence and the feeling of competence combine, investors keep betting on judgment that does not pay.",
+        "k": "join",
+        "b": "The kinds of overconfidence explain why people believe their picks are good. The gender evidence shows the belief turning into trades and lost money. Together they predict exactly what the data show: the most active traders do worst."
+       }
+      ]
+     },
+     {
+      "t": "Trading is entertainment for thrill seekers",
+      "l": "Some people trade because it is fun in the way gambling is fun, and they trade less when other thrills are on offer.",
+      "b": "Finnish men with speeding tickets traded more. German investors who agreed that games are only fun with money at stake traded at twice the rate of others. When big lottery jackpots appeared, small trades fell, and Taiwan's trading dropped about 25% when a legal lottery launched.\n\nA taste for lottery-like stocks is a separate thing: it explains holding long-shot stocks, not trading often.",
+      "q": "trading is entertainment and appeals to people who enjoy sensation seeking activities such as gambling.",
+      "p": 1549
+     },
+     {
+      "t": "Familiar stocks feel like inside knowledge",
+      "l": "Investors pile into companies near home or in their own industry, believing they know them, though the payoff is disputed.",
+      "b": "Some studies found strong returns on local or industry-related stocks. Others found these results fragile, and Norwegian employees actually lost money buying stocks in their own industry. Whatever the returns, the overweighting is clear and hurts diversification."
+     },
+     {
+      "t": "Trading feeds the ego and the appetite for thrills",
+      "l": "Excess trading is best understood as acting out confidence, excitement and a sense of familiarity rather than exploiting an edge.",
+      "k": "join",
+      "b": "Ruling out real needs leaves psychology. Overconfidence supplies the belief that trades will win, sensation seeking supplies the pleasure of making them, and familiarity supplies a false feeling of knowing. All three push toward more trading with no matching gain."
+     }
+    ]
+   },
+   {
+    "t": "Investors sell winners and hold losers",
+    "l": "People are much more likely to sell a stock that has gone up than one that has gone down, a habit called the disposition effect.",
+    "c": [
+     {
+      "t": "The pattern shows up everywhere",
+      "l": "Across countries, assets, experiments and even professionals, gains get sold far more readily than losses.",
+      "b": "At a US broker, a stock up about 20% was 2.65 times as likely to be sold as one roughly flat, and 1.77 times as likely as one down 20%. Finnish data look almost identical. Investors realized gains about 50% faster than losses. In Taiwan individuals were nearly four times as likely to sell a winner. Lab subjects did it too, even when it was plainly the wrong strategy. Mutual funds show it, especially after bad years.",
+      "q": "The disposition effect is a remarkably consistent and robust phenomenon.",
+      "p": 1551
+     },
+     {
+      "t": "It costs money in taxes",
+      "l": "Selling winners triggers tax on gains while keeping losers wastes tax deductions, the exact opposite of smart tax planning.",
+      "b": "Tax logic says hold winners to defer tax and sell losers to claim a loss. Investors do this only in December in taxable accounts, when the effect reverses. So taxes clearly matter to them, yet cannot explain the rest of the year.",
+      "q": "Investors’ reluctance to realize losses is at odds with optimal tax-loss selling for taxable investments.",
+      "p": 1557
+     },
+     {
+      "t": "Sophistication and practice weaken it",
+      "l": "Wealthier, professional, more experienced investors and institutions show the effect less, which marks it as a mistake people can unlearn.",
+      "b": "The effect is strongest for individuals and for hard-to-value stocks. Chinese and Finnish investors showed it less as they made more trades, though simply having held an account for more years helped much less."
+     },
+     {
+      "t": "Why people sell winners",
+      "l": "The leading explanations are about how gains and losses feel, not about what investors expect stocks to do next.",
+      "c": [
+       {
+        "t": "Prospect theory is a shaky fit",
+        "l": "The famous theory that losses hurt more than gains please does not clearly predict the effect once it is modeled carefully.",
+        "b": "Early work combined *prospect theory* (people treat gains and losses differently from a reference point) with *mental accounting* (judging each stock on its own rather than the whole portfolio). Later models disagree: some find prospect theory produces the effect, some the opposite, some that such investors would not buy stocks at all."
+       },
+       {
+        "t": "Cashing a gain feels good",
+        "l": "Investors may get a burst of pleasure at the moment they lock in a profit, so they hurry to realize gains.",
+        "b": "This is called *realization utility*. If pleasure and pain come when a gain or loss is realized, not when it happens on paper, a disposition effect follows. Early brain scans of people trading in a lab fit this idea."
+       },
+       {
+        "t": "Regret and pride steer selling",
+        "l": "Selling a loser means admitting a mistake, so people avoid it, while selling a winner lets them feel proud.",
+        "b": "In experiments where subjects did not choose their own stocks, the effect disappeared. Investors also avoid buying back a stock they sold if its price has risen since, which would sting with regret, but only when the original sale was their own decision.",
+        "e": "Someone who sold a stock at 50 and sees it at 60 will rarely buy back in, but happily will at 40."
+       },
+       {
+        "t": "Feelings about the past, not forecasts",
+        "l": "All the live explanations agree that investors sell winners because of emotion, not because they expect winners to fall.",
+        "k": "join",
+        "b": "Prospect theory alone falls short, but realization utility and regret and pride both locate the cause in how a sale feels given what already happened."
+       }
+      ]
+     },
+     {
+      "t": "Selling answers to pride and regret",
+      "l": "The disposition effect is a costly, widespread, emotional habit that looks backward at what a stock did since purchase.",
+      "k": "join",
+      "b": "The evidence shows the habit is real and universal. The tax cost shows it is a mistake. The fading with sophistication confirms that. The explanations show its root: selling is judged by the gain or loss already on the books."
+     }
+    ]
+   },
+   {
+    "t": "Buying follows attention and past rewards",
+    "l": "People buy whatever grabs their eye or whatever has paid off for them before, rather than searching all stocks carefully.",
+    "c": [
+     {
+      "t": "Investors buy what grabs attention",
+      "l": "Faced with thousands of choices, people buy stocks in the news or making big moves, and this matters far more for buying than selling.",
+      "b": "Selling is easy, since you only choose among the few stocks you own. Buying means searching the whole market, so attention decides. Individuals buy heavily on high-volume, big-move and news days. Chinese stocks hitting their daily price ceiling attract buyers who never owned them, and rational traders profit at their expense. A buy tip on the TV show Mad Money moved prices 2.4% overnight, a sell tip only 0.29%. Spikes in Google searches predict a brief price rise and a later reversal.",
+      "q": "Investors face a huge search problem when choosing stocks to buy.",
+      "p": 1560
+     },
+     {
+      "t": "People repeat what paid off before",
+      "l": "Investors lean toward actions that felt rewarding in their own experience, even when that experience tells them little.",
+      "b": "People whose retirement accounts did well raise their saving. They rebuy stocks they once sold at a profit, buy in industries that served them well, subscribe to more IPOs after good IPO luck, and trade more after recent wins. Generations that lived through strong markets take more stock market risk.",
+      "q": "The simplest form of learning may be to repeat behaviors that previously coincided with pleasure and avoid those that coincided with pain.",
+      "p": 1559
+     },
+     {
+      "t": "Individuals are not real contrarians",
+      "l": "Although individuals are often called contrarians, they mostly buy stocks that have been rising, not falling.",
+      "b": "Studies label individuals contrarian because, on net, they sell after short-term rises. Looking at buys and sells separately tells a different story. Stocks they buy had beaten the market by about 40 percentage points over the prior two years. Stocks they sell had also risen, just more recently. The net figure hides two different motives."
+     },
+     {
+      "t": "Buyers chase what already went up",
+      "l": "Attention and personal reward both push buyers toward stocks that recently did well, assuming the recent past will continue.",
+      "k": "join",
+      "b": "Attention narrows the menu to stocks that are visible, which are often recent risers. Reinforcement learning favors what worked before. The contrarian evidence, read properly, confirms that buyers extrapolate past gains forward."
+     }
+    ]
+   },
+   {
+    "t": "Investors fail to spread their risk",
+    "l": "Many people put too many eggs in few, closely related baskets, taking on risk they could have removed for free.",
+    "b": "Risk tied to one company or one place is *idiosyncratic risk*. Holding many varied stocks cancels most of it out at no cost to expected return, so a risk-averse investor should diversify.",
+    "c": [
+     {
+      "t": "Betting on your own employer",
+      "l": "Workers often load retirement savings into their company's stock, so one failure can take both job and nest egg.",
+      "b": "Enron employees had 62% of retirement assets in company stock just before its 2001 bankruptcy. In the 20 largest US corporate plans, 44% of assets sat in company stock. Employees chose more of it when the stock had risen over the prior decade. The share has fallen, but in 2009 about 5% of participants still had over 80% in it."
+     },
+     {
+      "t": "Few stocks, chosen like lottery tickets",
+      "l": "The typical self-directed investor held only four stocks, often volatile long shots that move together.",
+      "b": "These small portfolios are more volatile and more correlated than random picks would be. One explanation is a taste for *skewness*: a small chance of a huge payoff, like a lottery ticket. The same traits that predict buying lottery tickets predict buying lottery-like stocks."
+     },
+     {
+      "t": "Staying close to home",
+      "l": "Investors favor domestic stocks over foreign ones and local companies over distant ones, which ties their savings to their own job market.",
+      "b": "US investors held only 2% abroad in 1980 and 27.2% in 2007, still a strong home bias. Within a country, they hold about 30% of their stocks in firms within 240 miles of home, though only 12% of firms are there. Finns favor firms that share their language and culture. A local downturn can then hit both portfolio and paycheck."
+     },
+     {
+      "t": "Mistakes concentrate in a minority",
+      "l": "Where the whole balance sheet can be seen, most households are fine, but a sizable group, often poorer and less educated, loses a lot.",
+      "b": "In Sweden, the median household's overall portfolio was as efficient as a global index, yet 5% lost 5% a year or more to poor diversification. Lower-income, younger and less-educated investors held more in single stocks, concentrated more, traded more and did worse. High-IQ Finns held more funds and more stocks."
+     },
+     {
+      "t": "Concentration feels safe but adds needless risk",
+      "l": "Company, local and lottery-like holdings feel familiar or exciting, but they pile up risk that diversification would remove for free.",
+      "k": "join",
+      "b": "Employer stock, a few long-shot picks, and home bias are three routes to the same result. The Swedish data show the damage falls hardest on the least sophisticated, the same people who make the other mistakes most.",
+      "q": "Doing so may make them feel safe, but it leaves them exposed to increased volatility in their investment returns.",
+      "p": 1563
+     }
+    ]
+   },
+   {
+    "t": "Ignoring plain advice is costly",
+    "l": "Together these patterns show that the standard advice, buy and hold a cheap, broad portfolio, beats what most individuals actually do.",
+    "k": "join",
+    "b": "Underperformance shows the size of the loss. Psychology explains the excess trading. The disposition effect and attention-driven buying show how individual decisions go wrong. Poor diversification adds risk on top. Each pattern breaks a different rule of the textbook investor, and each one sends a bill.",
+    "q": "Individual investors who ignore the prescriptive advice to buy and hold low-fee, well-diversified portfolios, generally do so to their detriment.",
+    "p": 1565,
+    "c": [
+     {
+      "t": "Each mistake sends its own bill",
+      "l": "Overtrading costs fees and bad picks, selling winners costs taxes, and concentration costs needless risk.",
+      "b": "- Frequent trading with perverse picks: commissions, spreads, and returns lost before costs.\n- Disposition effect: tax paid early on gains, tax savings on losses left unused.\n- Under-diversification: extra volatility with no extra expected return.\n- Media and past experience: purchases made for the wrong reasons."
+     },
+     {
+      "t": "Buying looks forward, selling looks back",
+      "l": "People use two different thought processes: they buy on hopes drawn from recent trends and sell on feelings about what already happened.",
+      "b": "When buying, investors glance at the past only to guess the future, usually assuming recent winners keep winning. When selling, they care about the gain or loss since they bought. That is why they both buy and sell stocks with strong past returns, and why selling winners is not a forecast that winners will fall, but a way to avoid the pain of selling at a loss.",
+      "q": "We believe that buying is forward-looking and selling backward-looking. Investors buy stocks because of what they hope will happen and sell stocks because of what has already happened.",
+      "p": 1565
+     },
+     {
+      "t": "Patterns are firm, causes still debated",
+      "l": "What investors do is well established across many datasets, while exactly why they do it remains an open argument.",
+      "b": "The authors deliberately organize the review around behaviors rather than theories. Whether familiarity brings real information, which kind of overconfidence matters, or what drives the disposition effect are all contested. But the advice does not depend on settling those debates, because the behaviors and their costs are clear either way.",
+      "q": "We organize the paper around documented patterns in the investment behavior, as these patterns are generally quite robust.",
+      "p": 1534
+     },
+     {
+      "t": "Low cost, broad mix, rare trades",
+      "l": "Since the costly habits are robust and run on emotion, the reliable defense is a cheap, diversified, buy-and-hold portfolio such as an index fund.",
+      "k": "join",
+      "b": "The separate bills show what is at stake. The forward and backward split shows the habits are built into how people think, so good intentions alone will not fix them. The robustness of the patterns means the advice holds no matter which explanation wins. A low-fee index fund held for years sidesteps trading costs, the disposition tax penalty, attention-driven buying and concentrated risk all at once.",
+      "e": "An investor who puts savings in a broad index fund and checks it once a year avoids nearly every mistake in this review without needing to understand any of them."
+     }
+    ]
+   }
+  ]
+ }
+}

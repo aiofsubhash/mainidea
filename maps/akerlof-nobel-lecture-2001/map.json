@@ -1,0 +1,422 @@
+{
+ "slug": "akerlof-nobel-lecture-2001",
+ "title": "Behavioral Macroeconomics and Macroeconomic Behavior",
+ "author": "George A. Akerlof",
+ "year": "2001",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Nobel Prize Lecture, December 8, 2001, as printed in Les Prix Nobel (printed page numbers 365 to 394)"
+ },
+ "tree": {
+  "t": "Macroeconomics must rest on real human behavior",
+  "l": "To explain unemployment, inflation, saving, stock markets and poverty, economics has to build in how people actually think and act: fairness, rules of thumb, self-control problems, herding and identity.",
+  "b": "Akerlof argues that the dominant macroeconomics of his time assumed perfectly calculating people and markets that always clear. That made it rigorous, but it could not explain the biggest facts about whole economies.\n\nBehavioral macroeconomics swaps in assumptions taken from psychology and sociology. With them, the puzzles that the standard model denied or explained awkwardly get simple, plausible explanations. He presents this as finishing the job Keynes started.",
+  "q": "The implication, to my mind, is that macroeconomics must be based on such behavioral considerations.",
+  "p": 388,
+  "c": [
+   {
+    "t": "A dream of behavioral Keynesian economics",
+    "l": "Akerlof set out to rebuild macroeconomics on realistic psychology after the field threw out Keynes's psychological insights.",
+    "k": "context",
+    "b": "Keynes's General Theory (1936) gave a big role to psychological and social forces such as bias, fairness, herding and status. The textbook version that followed, the *neoclassical synthesis*, kept the standard model of perfect markets and simply bolted on wages that do not move. That was a patch with no reason behind it.\n\nIn the late 1960s and 1970s the *New Classical* economists attacked this patch as unrigorous and replaced it, announcing the result as life \"After Keynesian Macroeconomics\". Akerlof shared their complaint but wanted the opposite cure: more realistic behavior, not more perfect calculation. He calls the scattered researchers who did this work a \"kerass\", Kurt Vonnegut's word for people unknowingly working toward a common goal.",
+    "q": "My dream was to strengthen macroeconomic theory by incorporating assumptions honed to the observation of such behavior.",
+    "p": 366
+   },
+   {
+    "t": "Rigorous but primitive models fail six facts",
+    "l": "Treating every choice as a perfect calculation made the New Classical model unable to explain six central facts about real economies.",
+    "b": "New Classical economics insisted that every decision, by households, firms and wage bargainers, maximize something. It dropped sticky wages and explained booms and busts first by imperfect information, then by technology shocks. Grounding prices and wages in explicit decisions was a real advance.\n\nBut the model either denied or twisted itself to explain:\n- **Involuntary unemployment**: anyone could get a job by asking for slightly less pay.\n- **Monetary policy's effect on jobs**: foreseen changes in money just move all prices together.\n- **Why deflation does not speed up when unemployment is high.**\n- **Undersaving for retirement**: saving chosen by optimizers should be about right.\n- **Excessive swings in stock prices** compared with what companies earn.\n- **A persistent, self-destructive underclass**, beyond just low skills or wealth.",
+    "q": "But the behavioral assumptions were so primitive that the model faced extreme difficulty in accounting for at least six macroeconomic phenomena.",
+    "p": 366
+   },
+   {
+    "t": "Build models around realistic detail",
+    "l": "A new style of economics arose that builds custom models of particular real features, and asymmetric information was its first success.",
+    "c": [
+     {
+      "t": "Hidden information breaks markets",
+      "l": "When sellers know more than buyers, as with used cars, markets can seize up, and the same problem lurks almost everywhere.",
+      "b": "Akerlof was trying to explain why new car sales swing so much, a big driver of booms and slumps. He thought used cars might be hard to resell because sellers know their flaws and buyers do not. He then saw that this gap in knowledge, *asymmetric information*, exists in many markets.\n\nSome markets fix it through reputation and repeat sales, and these fixes end up shaping how the market is organized. Others break down badly: insurance, credit and labor. Older people struggle to buy health insurance, small businesses get refused loans, and minorities get judged by group averages instead of as individuals.",
+      "e": "A buyer who cannot tell a good used car from a lemon offers an average price, so owners of good cars stop selling and the market fills with lemons.",
+      "q": "I discovered that the informational problems that exist in the used car market were potentially present to some degree in all markets.",
+      "p": 368
+     },
+     {
+      "t": "Custom models replaced one general model",
+      "l": "In the 1960s economists began building models tailored to specific real features instead of applying one all-purpose model.",
+      "b": "Before the early 1960s, special models (like Chamberlin's monopolistic competition) were side trips for the adventurous. Then growth theorists started modeling specific technologies, such as machines that are flexible before installation but rigid after (*putty-clay*), machines of different ages, and *learning by doing*.\n\nThis broke no rules but planted a habit. Akerlof first heard \"model\" used as a verb in summer 1969, months after his lemons paper was accepted.",
+      "q": "This development has brought economic theory much closer to the fine grain of economic reality.",
+      "p": 369
+     },
+     {
+      "t": "Lemons as the first fruit of realism",
+      "l": "Asymmetric information was the easiest win for the new realistic style, and behavioral macroeconomics is its larger payoff.",
+      "k": "join",
+      "b": "The lemons insight shows what happens when one realistic detail (unequal knowledge) is built into a model: whole markets behave differently. The custom-model habit made that kind of step normal. Together they set the method for the rest of the lecture: pick an observed human behavior, model it carefully, and see which macro puzzle it solves.",
+      "q": "It was the ripest fruit for picking.",
+      "p": 369
+     }
+    ]
+   },
+   {
+    "t": "Fairness and rules of thumb restore Keynes",
+    "l": "Fair-wage motives, simple pricing habits and dislike of pay cuts explain unemployment, the power of central banks, and the inflation trade-off.",
+    "c": [
+     {
+      "t": "Unemployment is truly involuntary",
+      "l": "Many jobless people would gladly take jobs like those held by equally able workers, but cannot get them.",
+      "c": [
+       {
+        "t": "Quits fall when unemployment rises",
+        "l": "If the jobless were just holding out for better pay, people would quit more in slumps, but they quit less.",
+        "b": "New Classical economics treats unemployment like a house that will not sell: just lower the price. On this view the unemployed are choosing to reject available work because they expected better pay.\n\nThe data refute it. If downturns meant workers turning down poor returns from work, quits would rise with unemployment. Instead quits drop, a pattern Akerlof calls indisputable.",
+        "e": "A friend complains he cannot sell his house; a colleague points out it is simply overpriced.",
+        "q": "But there are fewer quits, not more, when unemployment rises.",
+        "p": 370
+       },
+       {
+        "t": "Good jobs and bad jobs exist",
+        "l": "Workers of the same quality earn very different pay depending on where they work, so some jobs are simply better.",
+        "b": "Labor economists long found wide pay gaps among seemingly identical workers and jobs. Workers who switch industries gain or lose roughly the industry's pay gap. High-paying industries also have fewer quits, which suggests the extra pay is not just compensation for worse conditions.\n\nThis makes involuntary unemployment meaningful: the jobless want the good jobs others like them hold, even if they turn down worse ones.",
+        "q": "It thus appears that there are “good jobs” and “bad jobs.”",
+        "p": 370
+       },
+       {
+        "t": "Why firms pay above the going rate",
+        "l": "Firms have strong reasons to pay more than they must, which rations jobs and leaves some people out.",
+        "b": "Pay above the level that would just fill jobs is called an *efficiency wage*. If many firms do it, there are more willing workers than jobs, and the leftover workers are involuntarily unemployed. Akerlof weighs several reasons for it.",
+        "c": [
+         {
+          "t": "Gift exchange and fair pay",
+          "l": "Firms give generous pay and workers repay it with effort, while pay felt as unfair makes people work less.",
+          "b": "From anthropology comes *gift exchange*: the firm gives more than it must and workers reciprocate with commitment. From psychology comes *equity theory*: people cut effort when pay falls short of what feels fair. Group norms decide what counts as a fair wage and a fair return. Laboratory experiments by Ernst Fehr and colleagues confirm that reciprocity and norms drive effort."
+         },
+         {
+          "t": "Insiders shut out cheaper outsiders",
+          "l": "Current workers can block the firm from hiring newcomers at lower pay, so firms keep wages high.",
+          "b": "This *insider-outsider* model is Akerlof's favorite. It assumes insiders can sabotage the integration of new hires. Donald Roy's study of an Illinois machine shop shows how: workers set their own norms for effort and teamed up against \"rate-busters\" who produced too much.",
+          "q": "Workers who produced more than the level of output considered “fair” were ostracized by others.",
+          "p": 371
+         },
+         {
+          "t": "Fear of firing is only a slice",
+          "l": "Paying high wages so workers fear losing their jobs explains part of the story, but not all of it.",
+          "b": "In the Shapiro-Stiglitz model, firms pay extra so that shirkers who get fired face a costly spell of unemployment. This fits standard economic logic well.\n\nBut it has holes. Firms could instead ask workers to post a bond they lose if caught shirking, which would be cheaper. And it cannot explain why high-paying industries pay more in every occupation, even jobs with little room to shirk."
+         },
+         {
+          "t": "Psychology explains wages better than incentives",
+          "l": "Fairness, reciprocity and group norms, not just discipline, best explain why wages stay above market-clearing levels.",
+          "k": "join",
+          "b": "Gift exchange and fairness show why firms *want* to pay more. Insider power shows why they sometimes *must*. The discipline model fits a slice of reality but fails tests the others pass. Together the social and psychological models give the better overall account, and they echo Keynes's stress on fairness and comparing one's pay with others'.",
+          "q": "These behavioral models capture Keynes’ emphasis, in the initial chapters of the General Theory, on equity and relative wage comparisons.",
+          "p": 372
+         }
+        ]
+       },
+       {
+        "t": "A meaningful idea of involuntary unemployment",
+        "l": "Because good jobs are rationed above market pay, people can be jobless against their will, which matches the facts and common sense.",
+        "k": "join",
+        "b": "Falling quits show the jobless are not choosing idleness. Pay gaps between identical workers show some jobs are better. Fair-wage and insider motives explain why those better jobs pay too much to absorb everyone. Put together, involuntary unemployment stops being a logical impossibility and becomes the first rebuilt pillar of Keynesian economics.",
+        "q": "A meaningful concept of involuntary unemployment constitutes an important first step forward in rebuilding the foundations of Keynesian economics.",
+        "p": 371
+       }
+      ]
+     },
+     {
+      "t": "Near-rational habits make money matter",
+      "l": "Small, sensible shortcuts in price-setting are enough to let central banks change output and jobs.",
+      "c": [
+       {
+        "t": "People decide with simple mental frames",
+        "l": "Decision-makers use rules of thumb that ignore factors which barely affect their profit or happiness.",
+        "b": "New Classical economists mocked sticky wages and prices as irrational and costly. Cognitive psychology says people summarize information and choose by simplified frames, dropping minor factors. One such rule is *money illusion*: thinking in money amounts rather than adjusting everything for inflation. Such shortcuts make wages and prices slow to respond to shocks.",
+        "q": "Cognitive psychology pictures decision-makers as “intuitive scientists” who summarize information and make choices based on simplified mental frames.",
+        "p": 372
+       },
+       {
+        "t": "Tiny private losses, big public effects",
+        "l": "A firm that does not adjust its price loses almost nothing, but when many firms do the same, total output swings a lot.",
+        "b": "Near its best price, a firm's profit curve is flat, so a small mistake costs only a tiny amount, proportional to the *square* of the error (\"second-order\"). Akerlof and Janet Yellen called such habits *near-rational*.\n\nBut if many firms all lag after the money supply rises, the real amount of money in the economy changes in proportion to the shock itself (\"first-order\"). That shifts spending, output and jobs.",
+        "e": "If money rises by 5 percent, each lagging firm loses about 0.0025 of its potential gain, yet output moves by an amount proportional to the full 5 percent.",
+        "q": "Thus small deviations from complete rationality, indeed small and reasonable deviations from complete rationality, reverse the conclusion that expected changes in the money supply have no effect on real income and output.",
+        "p": 373
+       },
+       {
+        "t": "Many sticky habits are near-rational",
+        "l": "Fixing prices for a while, updating slowly, or expecting others to be slow all cost little and all give money real power.",
+        "b": "In Taylor's model, firms set prices for two periods at a time. In Calvo's, prices are reset at random intervals. Critics rightly say these are not perfect maximizing, but the losses are small. Mankiw and Reis propose that prices respond slowly to *new information*, which fits the long lags seen in data. Fehr and Tyran's experiments find people hold prices because they expect *others* to suffer money illusion.",
+        "q": "There are many other forms of near-rational rule of thumb behavior that render monetary policy efficacious.",
+        "p": 374
+       },
+       {
+        "t": "A robust link between money and output",
+        "l": "Near-rational behavior solves Lucas's puzzle of why money affects the real economy at all.",
+        "k": "join",
+        "b": "Simple mental frames supply the behavior, the flat-profit math shows it costs almost nothing, and the variety of sticky habits shows the result does not hang on one assumption. The New Classical model could find only a fleeting tie between money and output; the behavioral version finds a lasting one, as Keynesians always claimed.",
+        "q": "The new behavioral economics, with a variety of plausible near-rational behaviors, yields a robust relation between changes in the money supply and changes in output.",
+        "p": 375
+       }
+      ]
+     },
+     {
+      "t": "Very low inflation costs jobs permanently",
+      "l": "Near zero inflation, there is a lasting trade-off: pushing inflation lower keeps unemployment higher for good.",
+      "c": [
+       {
+        "t": "The natural rate theory",
+        "l": "Friedman and Phelps argued there is one unemployment rate where inflation is stable, so no lasting trade-off exists.",
+        "b": "The *Phillips Curve* links inflation and unemployment: tight labor markets push wages and prices up. Friedman and Phelps added that workers bargain over *real* wages, building in expected inflation. Then holding unemployment below a single \"natural rate\" makes inflation speed up forever, and holding it above makes deflation speed up forever.\n\nEconomists accepted this fast: it seemed to fit the 1960s and 1970s, statistical tests looked compatible, and economists favor hypotheses built on rationality even when tests are weak.",
+        "q": "Economists should not have accepted the natural rate hypothesis so readily.",
+        "p": 376
+       },
+       {
+        "t": "The natural rate fails at high unemployment",
+        "l": "When unemployment is high and inflation low, deflation does not keep accelerating the way the theory predicts.",
+        "c": [
+         {
+          "t": "The diet-book fallacy",
+          "l": "Stretching a short-run rule to forever gives absurd answers, just as with a weight-loss rule of thumb.",
+          "b": "A diet book says each extra 3200 calories adds a pound. Extended for decades, it predicts silly results, because a heavier body burns more. Akerlof suspects inflation likewise settles at a constant value over some range of unemployment instead of running away. Accelerating inflation at very low unemployment may be real, but high unemployment is another matter.",
+          "e": "A twin who eats one extra 100-calorie cookie a day would, by the rule, be 550 pounds heavier than his brother after fifty years."
+         },
+         {
+          "t": "Depression and Canada contradict it",
+          "l": "Through the 1930s and in 1990s Canada, very high unemployment did not bring the accelerating deflation the theory demands.",
+          "b": "US unemployment in the 1930s was far above any plausible natural rate, yet deflation stopped after 1932. From 1992 to 2000 Canada ran about 12 points of excess unemployment; the theory predicted inflation would fall about 6 points, but it fell by only 0.1.\n\nEstimates of the natural rate itself are shaky: one study's 95 percent range spans more than 5 percentage points, over three times the normal swing in US unemployment.",
+          "q": "Prices fell for a time, but deflation stopped after 1932; there was no significant deflation for the next ten years, despite extremely high unemployment.",
+          "p": 377
+         },
+         {
+          "t": "A rule claimed as universal breaks",
+          "l": "A relationship justified as always true is badly damaged when it fails in plain cases.",
+          "k": "join",
+          "b": "The diet-book analogy shows why the theory's logic is suspect when stretched; the Depression, Canada and the wide estimates show it actually failing. A rule drawn from data could shrug off exceptions, but the natural rate was accepted because it was supposed to follow from first principles everywhere.",
+          "q": "Such a failure would not be terribly serious for a theory derived from empirical observation, but it constitutes a serious flaw for a relationship derived from a priori principles",
+          "p": 377
+         }
+        ]
+       },
+       {
+        "t": "Pay cuts feel like losses",
+        "l": "Workers resist, and firms rarely impose, cuts in money wages, because people hate losses relative to what they have now.",
+        "b": "Keynes assumed this from intuition. *Prospect theory* (Kahneman and Tversky) shows people weigh losses much more than equal gains, measured against a reference point. If that reference is today's paycheck, money wage cuts are painful even when inflation makes them harmless in real terms.\n\nThe data agree. In Canada in 1992 to 1994, 47 percent of union deals froze wages but only 5.7 percent cut them. Firms do not quietly cut benefits instead, and seven years of low inflation in Switzerland did not make cuts more common.",
+        "q": "In detailed interviews in Connecticut, Bewley found that managers are willing to cut nominal wages only as a last resort.",
+        "p": 378
+       },
+       {
+        "t": "A little inflation greases the wheels",
+        "l": "With some inflation, struggling firms can cut real pay by giving small raises; without it, they must cut money wages or shed jobs.",
+        "b": "Some firms always do worse than others, so relative wages must adjust. With moderate inflation, unlucky firms just raise pay less than average. With zero inflation and slow productivity growth, they would need actual money cuts, which they avoid. The result is permanently higher unemployment, with spillovers beyond the stuck firms.\n\nSimulations suggest cutting inflation from 2 percent to zero permanently adds about 2 points of unemployment. A curve built this way fits the 1930s strikingly well, while the natural rate model wrongly predicts accelerating deflation.",
+        "q": "Thus, a benefit of a little inflation is that it “greases the wheels of the labor market.”",
+        "p": 379
+       },
+       {
+        "t": "Low inflation goes unnoticed",
+        "l": "When inflation is low, many people ignore it in wage deals, and they start counting it only as it rises.",
+        "b": "Ignoring a small variable costs little, so doing so is near-rational. The psychology of barely noticeable differences says people tend to ignore variables that hardly matter to their decisions. Data back this up: at high inflation, past inflation passes almost fully into current inflation; at low inflation it passes through barely at all. Surveys of expected inflation show the same pattern.",
+        "q": "This theory is based on the idea that because inflation is not salient when it is low, anticipated future changes in the price level are ignored in wage bargaining.",
+        "p": 379
+       },
+       {
+        "t": "Central bankers drive too far from inflation",
+        "l": "By keeping inflation too low, many central banks keep unemployment needlessly high.",
+        "k": "join",
+        "b": "The natural rate theory said low inflation is free in the long run. Its failures, plus pay-cut aversion and inattention to low inflation, show it is not. Canada in the 1990s ran close to 4 points more unemployment than the US, Europe had high unemployment with low inflation, and Japan allowed deflation.\n\nAkerlof quotes Cromwell's plea, \"think it possible you may be mistaken\", noting psychologists use the same line to illustrate overconfidence.",
+        "q": "But I consider many to be dangerous drivers: to avoid the oncoming traffic of inflation, they drive on the far edge of the road, keeping inflation too low and unemployment too high.",
+        "p": 380
+       }
+      ]
+     },
+     {
+      "t": "Keynesian stickiness, now with reasons",
+      "l": "The sticky wages that the old synthesis just assumed now follow from fairness, cheap shortcuts and loss aversion.",
+      "k": "join",
+      "b": "Fair-wage motives make unemployment involuntary. Near-rational pricing makes money move output. Loss aversion and inattention make low inflation costly for good. Each fills a gap the New Classical model left, and together they rebuild the core of Keynesian economics on evidence about behavior instead of an arbitrary assumption."
+     }
+    ]
+   },
+   {
+    "t": "Self-control and herding warp choices over time",
+    "l": "Weak self-control makes people save too little, and crowd psychology makes stock prices swing too much.",
+    "c": [
+     {
+      "t": "People undersave because they procrastinate",
+      "l": "Most people save less for retirement than they themselves think they should, because today always feels more important.",
+      "c": [
+       {
+        "t": "Choosing one thing, valuing another",
+        "l": "People can act on one set of preferences while their true well-being depends on another.",
+        "b": "For New Classical economics, saving is chosen by maximizing, so it must be just right. Psychologists, unlike most economists, separate what people pursue from what is good for them.\n\nPeople's actual wealth implies they discount the future very steeply, yet asked what they *ought* to do, they give a discount rate near zero. The gap between those two is undersaving.",
+        "e": "The legendary lemmings march into the sea, pursuing one goal while their welfare plainly lies elsewhere.",
+        "q": "Unless the lemmings experience an unusual epiphany in that final plunge, their utility or welfare is given by one function; yet they maximize another.",
+        "p": 381
+       },
+       {
+        "t": "The present looms too large",
+        "l": "People are impatient about sacrifices now but patient about the same sacrifices planned for later.",
+        "b": "Standard theory discounts the future at a steady rate (*exponential* discounting). *Hyperbolic* discounting instead uses a steep rate between now and soon, and a gentle rate between two future dates. So people happily plan to save later but balk when later arrives. Experiments with humans and animals match this pattern.",
+        "q": "Because present consumption is more salient than future consumption, individuals procrastinate about saving.",
+        "p": 382
+       },
+       {
+        "t": "Naive and knowing procrastinators",
+        "l": "Some people wrongly think tomorrow's self will save; others know it won't, and so see no point saving today.",
+        "b": "The *naive* procrastinator believes tomorrow will be different and is surprised each time it is not. The sophisticated one engages in what O'Donoghue and Rabin call *preproperation*: correctly expecting her future self to spend whatever she sets aside, she decides not to sacrifice today either.",
+        "q": "The naive procrastinator mistakenly believes that she will save (diet, exercise, quit smoking...) tomorrow, although she has not done so today",
+        "p": 382
+       },
+       {
+        "t": "Defaults and future commitments raise saving",
+        "l": "Signing people up automatically, or letting them pledge future raises, sharply increases saving.",
+        "b": "David Laibson's simulations showed small nudges against procrastination bring large gains, and US rules changed to let firms automatically enroll workers in 401(k) plans; participation rose and many kept the default. Thaler and Benartzi let workers commit in advance part of future raises: they saved little from current pay but pledged much from raises, as hyperbolic discounting predicts.",
+        "e": "At one firm, average saving rose from 4.4 to 8.7 percent of pay.",
+        "q": "Within a short period of time, the average savings rate had doubled.",
+        "p": 383
+       },
+       {
+        "t": "Saving too little is real and fixable",
+        "l": "Once preferences and welfare are separated, undersaving becomes measurable, explainable and open to smart policy.",
+        "k": "join",
+        "b": "The welfare gap makes undersaving a meaningful idea, present bias explains it, the two kinds of procrastinator show why good intentions fail, and defaults show how to fix it. Further evidence: forced-saving programs are popular, and consumption drops sharply at retirement, least for those who saved most, which the standard model struggles to explain."
+       }
+      ]
+     },
+     {
+      "t": "Stock prices swing far beyond fundamentals",
+      "l": "Stock markets move much more than companies' actual earnings justify, driven by guesses about what others think.",
+      "c": [
+       {
+        "t": "Investing as a beauty contest",
+        "l": "Keynes saw investors as guessing what other investors will like, not what a company is worth.",
+        "b": "The *efficient markets* view says a stock price equals the risk-adjusted value of its future returns. Keynes's metaphor implies instead that markets are too volatile and overreact to news. Akerlof calls the General Theory the ancestor of modern behavioral finance.",
+        "q": "professional investment may be likened to those newspaper competitions in which competitors have to pick out the six prettiest faces from a hundred photographs",
+        "p": 383
+       },
+       {
+        "t": "Prices swing more than forecasts should",
+        "l": "A good forecast varies less than what it predicts, yet stock prices vary five times more than the dividends they forecast.",
+        "b": "Robert Shiller used a century of US data and found stock prices far more volatile than the discounted dividends they should track; refined tests confirmed it.\n\nDefenders pointed to the lack of predictable patterns in monthly returns. Lawrence Summers showed those tests are so weak that 5,000 years of data would be needed to reliably spot a fad pushing prices more than 30 percent off fundamentals.",
+        "q": "If the weather forecast has greater variance than the actual weather, the weather forecaster should be fired.",
+        "p": 384
+       },
+       {
+        "t": "Bubbles spread by stories",
+        "l": "Rising prices breed a contagious story of a new era, which pushes prices higher still.",
+        "b": "In *Irrational Exuberance*, Shiller traced how the 1990s \"new economy\" idea passed from person to person and through media that exaggerated the internet's effect on productivity. Kindleberger and Galbraith had told similar stories of manias, panics and the 1929 crash.",
+        "q": "Such stock market bubbles are common; they have occurred in many other countries and frequently over the course of history.",
+        "p": 385
+       },
+       {
+        "t": "Returns too big and too predictable",
+        "l": "Stocks have beaten bonds by far more than risk can justify, and past winners and losers swap places.",
+        "b": "From 1926 to 2000, stocks returned 8.7 percent a year after inflation and bonds 0.7. Standard theory with reasonable risk aversion predicts a much smaller gap: the *equity premium puzzle*. De Bondt and Thaler found the past five years' biggest winners later underperform while the biggest losers outperform. And in October 1987 prices fell 20 percent in a day with no significant news.",
+        "e": "$1,000 invested 75 years ago became $12,400 in bonds but $884,000 in stocks.",
+        "q": "This gap is so large that rejection of rationality is duck soup",
+        "p": 385
+       },
+       {
+        "t": "Market swings move the whole economy",
+        "l": "Mispriced assets matter beyond finance because they drive spending, investment and bankruptcies.",
+        "k": "join",
+        "b": "The beauty contest explains the mechanism, the volatility tests and anomalies prove it happens, and bubble stories show how it spreads. It reaches the wider economy through three channels:\n- **Wealth**: asset values change how much people consume.\n- **Investment**: when existing assets are dear compared with new capital (*Tobin's q*), firms build more.\n- **Bankruptcy risk**: firms near failure cannot borrow and skip good investments.",
+        "q": "Asset markets are not only important for their own sake, they are also important because they affect the macroeconomy",
+        "p": 385
+       }
+      ]
+     },
+     {
+      "t": "Present bias and crowds misprice the future",
+      "l": "Whether saving for old age or valuing a company, people handle the future poorly, and whole economies feel it.",
+      "k": "join",
+      "b": "Undersaving comes from the present looming too large inside one mind; excess volatility comes from people watching each other in a crowd. Both break the New Classical claim that choices about the future are made by calm optimizers, and both yield practical lessons, from savings defaults to wariness about bubbles."
+     }
+    ]
+   },
+   {
+    "t": "Identity choices sustain minority poverty",
+    "l": "Persistent, self-destructive poverty among excluded groups comes partly from the identities people choose under exclusion.",
+    "c": [
+     {
+      "t": "Poverty beyond low endowments",
+      "l": "African-American disadvantage is too deep and self-reinforcing to be explained by low skills or wealth alone.",
+      "b": "Akerlof treats income distribution as a macro topic and calls the black-white gap the most enduring US macro problem, a legacy of slavery and Jim Crow. In 2000 the black poverty rate was 23.6 percent against 7.7 for whites. About 4.5 percent of black men were in jail or prison, eight times the white rate, and a black male youth had over a one-in-four lifetime chance of prison. High rates of crime, addiction and broken families go with it.",
+      "q": "Because standard economic theory, in our view, is incapable of explaining such self-destructive behavior",
+      "p": 386
+     },
+     {
+      "t": "A Hobbesian choice of identity",
+      "l": "Excluded people must pick between joining a culture that won't fully accept them and an oppositional culture that harms them.",
+      "b": "In Akerlof and Rachel Kranton's model, each identity comes with rules for how one should behave. Adapting to the dominant culture is costly: full acceptance is unlikely, and family and friends may resent the maverick. The alternative is an *oppositional* identity defined by what the dominant culture is not; since that culture prizes self-fulfillment, the opposite rules are self-destructive.\n\nThis matches classic studies by Du Bois, Clark, Wilson and others, and nearly every African-American biography, where the dance between acceptance and rejection takes center stage.",
+      "q": "The identity of the oppositional culture may be easier on the ego, but it is also likely to be economically and physically debilitating.",
+      "p": 387
+     },
+     {
+      "t": "Policy should work on identity",
+      "l": "If poverty runs through identity, the best policies shape who young people become rather than just punishing them.",
+      "k": "join",
+      "c": [
+       {
+        "t": "Prison breeds what it punishes",
+        "l": "Harsh sentencing deters some crime but schools inmates in the very identity that produces more crime.",
+        "b": "Standard theory fights crime with deterrence: raise the stakes, as California's \"three strikes\" law did. But prisons are full and crime goes on. Identity theory says the hidden costs of mass incarceration can outweigh the short-run deterrence gains.",
+        "q": "Prison itself is a school for countercultural identity, and thus the breeding ground for future crime.",
+        "p": 387
+       },
+       {
+        "t": "Invest before trouble starts",
+        "l": "Drug treatment, public jobs for youth, and better schools can steer identity before crime occurs.",
+        "b": "Because identities spread from person to person, early help pays off widely. African-American children respond especially well to better teachers and smaller classes, perhaps because an extraordinary teacher can help sort through identity issues alongside the curriculum."
+       },
+       {
+        "t": "Affirmative action as welcome",
+        "l": "Affirmative action signals that the society which long rejected African-Americans now welcomes them.",
+        "b": "Akerlof notes Glenn Loury's counterpoint: it may also deepen a sense of not belonging even among those who succeed.",
+        "q": "because it is a symbol of welcome for African-Americans into the white society that has rejected them for so long.",
+        "p": 388
+       },
+       {
+        "t": "Welcome works better than deterrence",
+        "l": "Reducing the pull of oppositional identity, by inclusion and early support, attacks poverty at its root.",
+        "k": "join",
+        "b": "Prison shows how punishment can feed the oppositional identity; early investment shows how to strengthen the other path; affirmative action shows how to make that path feel open. Together they flip standard advice: lower the cost of joining instead of only raising the cost of opposing."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Economies are wild lions to be tamed",
+    "l": "Real economies behave wildly because people do, and economics must model that wildness instead of smoothing it away.",
+    "k": "join",
+    "b": "The six puzzles set the test, the realistic-modeling method supplied the tools, and each branch passed one part of the test: fairness and shortcuts for wages and money, present bias and herding for saving and stocks, identity for poverty. What they add up to is a return to the untamed Keynes.",
+    "c": [
+     {
+      "t": "Keynes was the first great behavioral economist",
+      "l": "Keynes blamed market failures on psychology, but the profession turned his ideas into smooth classical math.",
+      "b": "Keynes traced spending to psychological propensities and stock speculation to irrationality. Right after publication, economists such as Hicks and Patinkin translated him into the tidy equations of classical economics, keeping the conclusions but dropping the psychology.",
+      "q": "Keynes’ General Theory was the greatest contribution to behavioral economics before the present era.",
+      "p": 388
+     },
+     {
+      "t": "Seven behaviors explain the departures",
+      "l": "Reciprocity, fairness, identity, money illusion, loss aversion, herding and procrastination explain why real economies stray from the perfect-market model.",
+      "b": "Each appeared in the lecture:\n- **Reciprocity and fairness**: above-market wages and involuntary unemployment.\n- **Money illusion**: sticky prices and effective monetary policy.\n- **Loss aversion**: resistance to pay cuts and the low-inflation trade-off.\n- **Procrastination**: undersaving.\n- **Herding**: stock market bubbles.\n- **Identity**: persistent minority poverty."
+     },
+     {
+      "t": "Becoming lion tamers",
+      "l": "Behavioral economists are rediscovering the economy's wild side and learning to model it, a hard but exciting task.",
+      "k": "join",
+      "b": "Keynes saw the wildness; the seven behaviors name its sources. The realistic-modeling revolution that began in growth theory became standard in graduate microeconomics within thirty years. It has come more slowly to macroeconomics, but Akerlof argues no field should be more behavioral.",
+      "q": "But economies, like lions, are wild and dangerous. Modern behavioral economics has rediscovered the wild side of macroeconomic behavior.",
+      "p": 388
+     }
+    ]
+   }
+  ]
+ }
+}

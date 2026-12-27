@@ -1,0 +1,303 @@
+{
+ "slug": "sutherland-sketchpad",
+ "title": "Sketchpad: A Man-Machine Graphical Communication System",
+ "author": "Ivan Edward Sutherland",
+ "year": "1963",
+ "kind": "paper",
+ "themes": [
+  "Design and products",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "University of Cambridge Computer Laboratory Technical Report UCAM-CL-TR-574 (2003 electronic edition of the January 1963 MIT PhD thesis, with a preface by Blackwell and Rodden). Page numbers are this edition's printed pages, which match the PDF page index, not the original thesis pagination."
+ },
+ "tree": {
+  "t": "Drawing can be a conversation with a computer",
+  "l": "If a computer stores what a drawing means and not just how it looks, a person can talk to it by sketching instead of typing.",
+  "b": "In 1963 almost all contact with computers ran through typed text. Sutherland built Sketchpad, a program that let a user draw straight on a screen with a **light pen** (a pen-shaped light sensor) and a box of push buttons, with no written language except labels.\n\nHis argument is that a computer drawing is a different kind of object from a paper drawing. Because the machine records how the parts connect and relate, the picture can be moved, reused, constrained and analysed. That makes drawing a two-way exchange rather than a one-way record.",
+  "q": "in the past, we have been writing letters to rather than conferring with our computers.",
+  "p": 17,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A young MIT graduate student built Sketchpad in 1961 and 1962 on a huge experimental computer at Lincoln Laboratory, the TX-2.",
+    "k": "context",
+    "b": "Sutherland was in his early twenties. A colleague, Jack Raffel, planted the idea of making computers more approachable through displays. Wesley Clark gave him time on the TX-2, a machine with an unusually large memory and plenty of knobs, switches and buttons. Claude Shannon supervised; Marvin Minsky and Steven Coons sat on the committee.\n\nThe program went through three versions. A visit from Shannon in December 1961 changed its direction: Shannon asked for circles, and Sutherland saw that imitating drafting tools was not enough. The final version, begun in June 1962, was the one described in the thesis.\n\nThe 2003 preface notes how far the ideas spread: Sketchpad was an early graphical user interface, anticipated clicking and dragging, and its masters and instances foreshadowed object-oriented programming, inspiring Alan Kay's Smalltalk and, through it, the Xerox Star, the Macintosh and Windows."
+   },
+   {
+    "t": "Build it to find out what it can be",
+    "l": "Nobody knew what drawing on a computer would be like, so the only way to discover its real powers was to build a working system and use it.",
+    "c": [
+     {
+      "t": "Paper habits hide the new powers",
+      "l": "A lifetime of drawing on paper made the first version merely copy a ruler and set square, missing what a computer could really do.",
+      "b": "The November 1961 program used **strong conditions**: a new line could be drawn parallel or perpendicular to another, but the relationship left no trace once drawn. It was a digital T-square.\n\nOnly when users worked with the system did it become clear that a computer drawing can keep relationships alive, so that moving one part moves the parts tied to it.",
+      "q": "Had a working system not been developed, our thinking would have been too strongly influenced by a lifetime of drawing on paper",
+      "p": 17,
+      "e": "The early version could draw a line at right angles to another, but nudging the first line afterwards left the second one crooked."
+     },
+     {
+      "t": "Generality has to be stumbled toward",
+      "l": "Sutherland only learned by painful rewriting that general programs, which work on any kind of part, are worth far more than special-purpose ones.",
+      "b": "Early versions tied constraints to specific objects, hard-coded each shape type and could not add new constraint types. Each limitation forced a rewrite.\n\nIn hindsight he names three lessons: one general structure for all types of thing, a clean split between general routines and type-specific ones, and letting every function apply to everything (anything should be movable).",
+      "q": "It is to be hoped that future workers can either grasp the power of generality at once and strive for it or have the courage to stumble along a trail like mine until they achieve it.",
+      "p": 35
+     },
+     {
+      "t": "Simple general tools, unforeseen uses",
+      "l": "The research aimed for a few simple facilities that would combine into wide power, including uses nobody had planned.",
+      "k": "join",
+      "b": "Building the system exposed the paper habits, and stumbling through rewrites taught the value of generality. Together they produced three broad facilities: **subpictures** (reusable symbols), **constraints** (relations between parts) and **definition copying** (stamping complex relations from simple ones). Combined with pointing by pen, these gave what Sutherland calls a system of extraordinary power.\n\nThe proof was surprise: bridge force analysis and cartoon faces were never part of the plan."
+     }
+    ]
+   },
+   {
+    "t": "Point at the picture instead of describing it",
+    "l": "A light pen lets you place parts of a drawing and point at existing ones, so nearly everything is done by gesture rather than words.",
+    "c": [
+     {
+      "t": "The light pen both places and points",
+      "l": "One handheld light sensor does two jobs: it steers new parts into position and it picks out parts already on screen.",
+      "b": "The screen draws its picture one spot at a time. When the pen sees a spot flash, it tells the computer immediately, so the computer knows which spot, and therefore which part, is under the pen.\n\nTo follow the hand, Sketchpad flashes a small tracking cross about 100 times a second and recentres it on the pen. A quick flick that outruns the cross is the signal to finish an action.",
+      "e": "Pressing “draw” makes a line stretch like a rubber band from where you started to wherever the pen now is."
+     },
+     {
+      "t": "Commands read as do this to that",
+      "l": "Every action takes the form apply this function to the thing I am pointing at, such as erase this line.",
+      "b": "Sutherland calls this the **demonstrative language**, because it works by pointing, like saying “this one”.\n\nThe program gathers everything the pen sees, throws out parts more than about an eighth of an inch from the pen's centre, then adds unseen but related things nearby, such as line end points. If one thing is left, that is the target; if two, it may be their intersection; if more, the closest wins."
+     },
+     {
+      "t": "The pencil point snaps onto what you mean",
+      "l": "A bright dot, the pseudo pen location, locks exactly onto the nearest point, line, circle or intersection, so sloppy hand movements give precise results.",
+      "b": "The **pseudo pen location** is the computed point of the pencil. When the pen is near a line, the dot sits exactly on the line; near an intersection, exactly on the crossing.\n\nThis is how a hand-drawn hexagon closes perfectly: bring the pen near the start of the first line and the end locks on to it."
+     },
+     {
+      "t": "There is no drawing, only moving",
+      "l": "Pressing draw just creates a new line with one end stuck to the pen, which is the same state as moving any point.",
+      "b": "On paper, drawing is an act that leaves a trail. In Sketchpad a line is always straight and defined by its two end points, so drawing reduces to creating a point and moving it. A circle likewise comes with an equal-distance relation between its centre and its ends.\n\nThis collapse of drawing into moving is what lets every part stay editable forever.",
+      "q": "An idea that was difficult for the author to grasp was that there is no state of the system that can be called “drawing.”",
+      "p": 87
+     },
+     {
+      "t": "The screen is a window onto a fixed page",
+      "l": "The drawing lives on an internal page, and the screen is a movable magnifying glass over it, zooming up to 2000 times.",
+      "b": "Internally, positions are stored in **page coordinates** with high precision; knobs slide and scale the view. At full zoom you work on a 7-inch patch of a drawing about a quarter mile across.\n\nThe display recomputes every spot of every line and circle using simple step-by-step formulas. Getting circles to close exactly, rather than spiralling outward from tiny accumulated errors, took real effort. Random ordering of spots made a pleasing **twinkling** display without flicker.",
+      "q": "About 3/4 of the total Sketchpad computation time is spent doing these 15 instructions!",
+      "p": 69
+     },
+     {
+      "t": "Pointing is how connections get in",
+      "l": "Because the pen snaps onto existing parts, the user tells the computer which parts connect simply by where they point.",
+      "k": "join",
+      "b": "Each piece feeds this. The pen gives a way to place and pick; the do-this-to-that language turns picks into commands; snapping makes a new line share the exact end point of an old one; treating drawing as moving keeps those shared points live; the zoomable window lets you aim precisely even in dense drawings.\n\nThe result is that the **topology** of a drawing, meaning what is attached to what, is entered as a side effect of natural sketching. No one has to type a list of connections."
+     }
+    ]
+   },
+   {
+    "t": "Store the structure, not the carbon",
+    "l": "Sketchpad records how a drawing's parts are tied together, not just where the lines appear, and that is its central difference from paper.",
+    "q": "Most important of all, the Sketchpad drawing itself is entirely different from the trail of carbon left on a piece of paper.",
+    "p": 25,
+    "c": [
+     {
+      "t": "Connections are stored, so shapes hold together",
+      "l": "Move one corner of a polygon and both sides attached to it follow, because the machine knows they share that corner.",
+      "b": "Sketchpad keeps two files: a table of screen spots for fast display, and a separate structure holding the drawing's topology. Edits change the topology, and the display is regenerated from it.\n\nThe payoff is that a drawing keeps a sensible shape while you rearrange it.",
+      "e": "In a circuit drawing, dragging a transistor drags all the wires attached to it, keeping the connections correct."
+     },
+     {
+      "t": "Every reference is a two-way ring",
+      "l": "Each part keeps a closed loop of links to everything that refers to it, so the program can find related parts instantly without searching.",
+      "b": "Sutherland's **ring structure** gives each stored element a block of memory. A point block holds a **hen**; each line that uses the point holds a **chicken**. The hen and its chickens are linked in a circle that runs both forwards and backwards.\n\nSo all lines ending on a point can be found just by walking its ring. He chose speed over saving memory. The preface regrets that the charming hen and chicken terms lost out to dull ones like linked lists.",
+      "q": "The basic ring consists of two kinds of register pairs, the “hen” and “chicken.”",
+      "p": 41
+     },
+     {
+      "t": "Some parts depend on others",
+      "l": "A line cannot exist without its two end points, so deleting a point must also delete every line that ends there.",
+      "b": "Parts are either depended on (points), dependent (lines), or both (symbols placed in a drawing). Deleting something forces the deletion of whatever depends on it, which can cascade: deleting a number's value deletes the digits showing it, which deletes the constraints positioning those digits.\n\nThis **recursive deletion** keeps the stored structure consistent, so it never contains a line with nowhere to end."
+     },
+     {
+      "t": "One general program, many specific types",
+      "l": "General routines handle display, moving and constraint solving for any kind of part, calling small type-specific routines only where details differ.",
+      "b": "Each type of thing (line, circle, point, each constraint type) has a **generic block** holding what makes it different, including its own small subroutines. These blocks sit in a hierarchy under variables, topological things, constraints and holders, all under one UNIVERSE block.\n\nAdding a new type then means writing a block of about 20 memory cells and a few routines: a finite, well-defined task rather than surgery on the whole program.",
+      "q": "new types of constraints were constructed literally at fifteen minute intervals.",
+      "p": 48
+     },
+     {
+      "t": "The computer knows what the parts are",
+      "l": "Because structure is stored, the computer does not have to recognise a jumble of lines as a transistor: it already knows a transistor is meant there.",
+      "k": "join",
+      "q": "Most important of all, the computer “knows” that a “transistor” is intended at that place in the circuit.",
+      "p": 27,
+      "b": "Stored connections make shapes hold together; rings make related parts instantly reachable; dependence keeps the structure consistent; generic types let one program serve every kind of part.\n\nTogether they mean a Sketchpad drawing carries meaning: what each part is and how it attaches. That is what lets a drawn circuit become input to a circuit simulator, and what every later capability builds on."
+     }
+    ]
+   },
+   {
+    "t": "Draw a symbol once, use it everywhere",
+    "l": "Any drawing can become a reusable symbol, placed as often as you like, and every copy updates when the original changes.",
+    "c": [
+     {
+      "t": "Change the master, change every use",
+      "l": "Each placed symbol is just a reference to one master drawing plus a position, size and angle, so editing the master updates them all.",
+      "b": "An **instance** stores only four numbers (location, size, rotation) and a link to its **master**. Its shape is fixed and identical to the master.\n\nThis also lets you study structure: change the basic cell of a crystal and watch the whole crystal change.",
+      "e": "Turning the basic hexagon in a honeycomb pattern into a semicircle instantly turns the whole pattern into fish scales."
+     },
+     {
+      "t": "Symbols nest inside symbols",
+      "l": "A symbol can contain other symbols to any depth, so a little effort produces enormous drawings.",
+      "b": "Display works recursively: to draw an instance, draw its master, and if that contains instances, draw their masters, combining each level's position, size and rotation.\n\nIf each step combines two copies of the previous symbol, twenty steps give a million shapes.",
+      "q": "Instances are recursively expanded so that instances may contain other instances to give an exponential growth of picture produced with respect to effort expended.",
+      "p": 82
+     },
+     {
+      "t": "Attachers plug symbols into the drawing",
+      "l": "Chosen points on a master become attachment points where wires or other symbols connect, and the pen ignores everything else inside the symbol.",
+      "b": "When drawing a resistor, you mark its two ends as **attachers**. Each placed resistor then gets real points tied to those ends, so lines attached there move with it.\n\nBecause the pen only notices attachers inside a symbol, connecting parts stays easy even in a crowded circuit."
+     },
+     {
+      "t": "Instances are rigid, copies are loose",
+      "l": "An instance keeps its shape fixed, while a copy duplicates all the parts so each can be edited separately, and mixing the two covers everything between.",
+      "b": "Copying reproduces the master's whole internal structure, rewiring internal links to the new parts while links to outside things stay pointed at the originals.\n\nCopying a drawing that itself contains instances gives the middle ground: some parts rigid, some flexible.",
+      "q": "the internal structure of an instance is entirely fixed. The internal structure of a copy, however, is entirely variable.",
+      "p": 89,
+      "e": "A copied arrow can have a rigid diamond arrowhead and a stretchy tail."
+     },
+     {
+      "t": "A growing library of building blocks",
+      "l": "Saved symbols and definitions pile up on tape, so later drawings, and less skilled users, can build on earlier work.",
+      "k": "join",
+      "b": "Masters make updating free, nesting makes scale free, attachers make assembly easy, and the instance-to-copy range covers rigid and flexible parts. Together they turn past drawings into a reusable **library**.\n\nA library tape collected pictures from the start. A secretary designed an alphabet on a grid of points prepared for her; both became library items.",
+      "q": "relatively new users with no programming knowledge could produce simple drawings with the system if a skilled user (myself) prepared the building blocks necessary.",
+      "p": 35
+     }
+    ]
+   },
+   {
+    "t": "Say how parts relate, and the computer makes it so",
+    "l": "You sketch roughly, state conditions like parallel or equal length, and Sketchpad moves the parts until all conditions are met.",
+    "q": "the user’s ability to specify to Sketchpad mathematical conditions on already drawn parts of his drawing which will be automatically satisfied by the computer to make the drawing take the exact shape desired.",
+    "p": 93,
+    "e": "Draw any lopsided four-sided shape, say all sides are equal and one angle is square, and the computer turns it into an exact square.",
+    "c": [
+     {
+      "t": "A constraint is an error to drive to zero",
+      "l": "Each kind of condition is defined by a tiny routine that measures how far the drawing is from meeting it.",
+      "b": "To make a line vertical, the routine just returns the difference between the x positions of its end points. The solver tries to push that number to zero.\n\nAt first Sutherland defined constraints as lines along which variables should lie; this was hard to program and made solving unstable. Switching to error measures, scaled so all constraint types weigh about equally (**balance**), fixed both problems. The set of built-in constraints grew from five to seventeen in about two days.\n\nSome constraints are **one-way**, reading one variable without ever changing it, which speeds solving but can blow up if misused."
+     },
+     {
+      "t": "Relaxation: nudge one part at a time",
+      "l": "The reliable fallback picks one variable, moves it to reduce total error, then moves on to the next, over and over.",
+      "b": "**Relaxation** is an old engineering method. Each step lowers the total error, so it is stable, but it can be slow for big systems such as connected symbols.\n\nTo find each better position, Sketchpad approximates every constraint as a straight-line equation and finds the best compromise by least squares, choosing the smallest change when several answers fit equally well. It must always use the very latest values."
+     },
+     {
+      "t": "One pass: let freedom spread through a maze",
+      "l": "Often Sketchpad finds an order in which to fix each part just once, starting from parts with so few conditions they can satisfy them all.",
+      "b": "Picture variables as rooms and constraints as passages. A **free** variable can meet all its constraints, so those constraints are set aside, which may free its neighbours, and freedom spreads like a search through a maze. Sketchpad then fixes the variables in reverse order of discovery.\n\nThis works at once for most geometric constructions and linkages, though not for bridge trusses, and the order can be reused while you drag a part.",
+      "q": "Sketchpad can often find an order in which the variables of a drawing may be re-evaluated to completely satisfy all the conditions on them in just one pass.",
+      "p": 97
+     },
+     {
+      "t": "Merging lets relations reach any part",
+      "l": "Merging two things of the same type also merges whatever they depend on, so a rule written for points can apply to whole lines.",
+      "b": "Lines hold no numbers, only their end points do, so parallelism must constrain the points. **Recursive merging** solves this: merge two lines and their end points merge pairwise, carrying every attached constraint along.\n\nMerging two points also reconnects every line that ended on either, which is how polygons get closed.",
+      "q": "The recursive merge function makes it possible to make statements such as “this thing is to be related to that thing in such and such a way.”",
+      "p": 80
+     },
+     {
+      "t": "Definitions are drawings you stamp onto others",
+      "l": "A small drawing containing parts and constraints can be copied onto chosen parts of your drawing, applying a whole bundle of rules in one step.",
+      "b": "Draw two lines with an equal-length constraint and mark both lines as attachers. Copying that **definition** merges its first line with the one you point at and its second with the one you finish on, so any two lines become equal.\n\nDefinitions range from horizontal lines to full dimension lines with arrowheads and a number showing the true length. Sutherland counts definition copying and recursive merging as the system's most important contributions."
+     },
+     {
+      "t": "Hidden relations can be shown and pointed at",
+      "l": "Constraints and number values can be made visible on screen, so the user can see them, aim at them and erase them like any other part.",
+      "b": "A constraint appears as a small circle with a code letter and arms reaching to the variables it ties. A stored value appears as a # linked to the digits that display it.\n\nBecause every stored thing can be displayed, the single pointing language is enough to change anything, though crowded constraint symbols tend to overlap."
+     },
+     {
+      "t": "The drawing becomes a model of design",
+      "l": "Positions act like design choices, constraints like design requirements, and automatic solving like a designer juggling them all.",
+      "k": "join",
+      "b": "Error-based constraints make any computable condition expressible; relaxation and the one-pass method find answers; merging and definitions let rich relations be applied with a gesture; visible constraints keep them editable.\n\nSutherland sees fixing a half-finished drawing to meet new conditions as what designers do. Since many designers produce only drawings, design rules like cost or material limits could be added as constraints, helping toward a sound design rather than just a neat picture. He admits it is still limited to two dimensions.",
+      "q": "Sketchpad is more of a model of the design process than a complete designer’s aid",
+      "p": 93
+     }
+    ]
+   },
+   {
+    "t": "Worth it only when you get more than a drawing",
+    "l": "Computer drawing pays off when it brings understanding, analysis or effortless repetition; for ordinary shop drawings, pencil and paper still win.",
+    "k": "join",
+    "q": "It is the understanding that can be gained from computer drawings that is more valuable than mere production of a drawing for shop use.",
+    "p": 110,
+    "b": "Each earlier branch makes this possible. Building and generalising gave simple tools with unforeseen uses; pointing gets connections in; stored structure gives the drawing meaning; reusable symbols make repetition free; constraints let drawings move and compute.\n\nTested on the library of real uses, Sketchpad excels where motion or analysis matters, is faster for repetitive or precise work, and is not worth it for drawings that merely tell a workshop what to make.",
+    "c": [
+     {
+      "t": "Moving linkages reveal motion",
+      "l": "Draw a mechanism of fixed-length links, turn one with a knob, and watch the paths every point traces.",
+      "b": "Sutherland calls linkages the most interesting use so far. Peaucellier's linkage was shown to draw a true straight line; a three-bar linkage traced complex curves; a linkage from geometry traced a conic section.\n\nSketchpad can also build linkages impossible in metal, such as perfect sliding joints or two distant links forced to equal length. One took five minutes to build and over an hour to play with.",
+      "q": "It is remarkable how even a simple linkage can generate complex motions.",
+      "p": 102
+     },
+     {
+      "t": "Drawn bridges compute their own forces",
+      "l": "Make each beam hold its length and show how much it would stretch, load the bridge, and the numbers reveal the forces in every member.",
+      "b": "Sketchpad's relaxation solver happens to be exactly the kind of analysis engineers use for trusses. A copied **bridge beam** definition (two constraints and a number) turned any line into a beam.\n\nA six-bay truss took under ten minutes to draw and about 30 seconds to recompute. The same arch, supported two ways, showed sharply different force patterns.",
+      "e": "Supporting an arch as a three-hinged arch versus as a cantilever moves the heavy forces to completely different beams."
+     },
+     {
+      "t": "Repetition and precision come cheap",
+      "l": "Patterns with hundreds of identical parts, or exactly measured layouts, take minutes instead of days.",
+      "b": "About 900 hexagons of graph paper took half an hour to build, where the drafting department estimated two days. Five hundred zigzags for a printed circuit delay line took 45 minutes. A clock code wheel was built from one 6-degree wedge repeated 60 times.\n\nDimension lines with live length numbers made true-to-scale plots usable directly as layouts."
+     },
+     {
+      "t": "Changing a face teaches what faces do",
+      "l": "Tracing a face and swapping or resizing its features showed even a non-artist how features change a character.",
+      "b": "A drawn girl, Nefertite, winks when one eye drawing is swapped for another, an early hint of cartoon animation. A face traced from a photograph, given a larger mouth, became an entirely different character.\n\nThe preface notes this foreshadows feature films made by computer and controversial photo editing."
+     },
+     {
+      "t": "Circuits flopped without a simulator",
+      "l": "Drawing circuits was slow and frustrating because the needed symbols were missing and nothing told you whether the circuit worked.",
+      "b": "A new user spent ten hours on a 40-transistor circuit, still unfinished, then drew it by hand. Planning which groups of symbols to reuse proved hard.\n\nSutherland draws the lesson: hooked to a circuit simulator, the effort would have paid. The drawing alone gave nothing extra.",
+      "q": "So far, however, circuit drawing has been a big flop.",
+      "p": 110
+     },
+     {
+      "t": "Draw, compute, see the answer",
+      "l": "The deepest promise is a loop: put a problem in by drawing, let the computer work on it, and get the answer back as a picture.",
+      "k": "join",
+      "q": "What we do claim is that a graphical input coupled to some kind of computation which is in turn coupled to graphical output is a truly powerful tool for education and design.",
+      "p": 106,
+      "b": "Linkages and bridges succeeded because drawing fed straight into computation whose results showed up in the drawing. Patterns and faces gained from cheap change. Circuits failed exactly where the computation step was missing.\n\nSo the winning pattern is not drawing as such but the loop of graphical input, computation and graphical output.",
+      "c": [
+       {
+        "t": "Drawing solids directly in three dimensions",
+        "l": "The same methods extend to 3D, and work had begun on Sketchpad Three, where objects are drawn as solids from the start.",
+        "b": "Timothy Johnson's coming thesis would let users aim at points in 3D through perspective views, never storing flat drawings at all. Lawrence Roberts was turning photographs into 3D line drawings stored in the same ring structure.\n\nConstraint solving already handled four dimensions for placed symbols, so the step up was natural."
+       },
+       {
+        "t": "Definitions that remove as well as add",
+        "l": "A future tool should let a definition cut parts apart as well as add new ones, so operations like rounding a corner could be stamped anywhere.",
+        "b": "Today a definition can only add parts and relations. Rounding a corner means disconnecting two lines from their shared point and inserting a small arc, which the system cannot yet express.\n\nSutherland ranks this kind of general change tool as being of the same order and power as definition copying."
+       },
+       {
+        "t": "Hardware built for pictures",
+        "l": "Sketchpad exposed weak hardware and proposed fixes: a display that draws whole lines and curves itself, and a pen with two fields of view.",
+        "b": "The spot-by-spot screen flickered and wasted the main computer's time. Sutherland proposes a small dedicated circuit that, given only end points or a centre and arc, generates lines, circles and other conics at high speed.\n\nA pen with a wide outer field for tracking and a narrow inner one for aiming would end a conflict between the two jobs. Since ring processing barely used the arithmetic unit, several users might share one."
+       },
+       {
+        "t": "Pictures as the front end to computing",
+        "l": "Drawing could become the general way people give problems to computers and read their answers, opening a huge untapped field.",
+        "k": "join",
+        "b": "Three-dimensional drawing widens what can be described, definitions that remove parts widen what can be changed, and picture-ready hardware makes the loop fast and smooth.\n\nSutherland sees Sketchpad as a powerful graphical input tool for other programs, such as simulators and analysers, and expects this pairing of graphical placement with pictured results to transform how computers are used.",
+        "q": "should bring about a revolution in computer application.",
+        "p": 106
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

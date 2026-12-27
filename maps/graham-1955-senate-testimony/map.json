@@ -1,0 +1,335 @@
+{
+ "slug": "graham-1955-senate-testimony",
+ "title": "Testimony Before the Senate Committee on Banking and Currency (Stock Market Study)",
+ "author": "Benjamin Graham",
+ "year": "1955",
+ "kind": "talk",
+ "themes": [
+  "Work and building companies",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Stock Market Study: Hearings Before the Committee on Banking and Currency, U.S. Senate, 84th Congress, March 1955 (GPO 1955). Page numbers are the printed hearing pages, 518 to 548."
+ },
+ "tree": {
+  "t": "Mood moves prices, value pulls them back",
+  "l": "Stock prices swing with the public's mood far more than with real business facts, but over time they return toward what companies are actually worth.",
+  "b": "In March 1955, after a fast rally, the Senate asked whether stocks were too high and whether speculation needed curbing. Graham's answer runs through everything he says: there is a rough, measurable **value** behind stocks, and prices wander away from it on waves of fear and hope.\n\nFrom that one idea come his advice to investors (buy below value, don't forecast, sell down when the crowd gets giddy) and his advice to Congress (curb borrowed speculation, and prepare the tools before a crisis).",
+  "q": "We know from experience that eventually the market catches up with value. It realizes it in one way or another.",
+  "p": 544,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Graham testified as a working fund manager who was also a Columbia professor, invited to explain the 1953 to 1955 rally.",
+    "k": "context",
+    "b": "The hearings were chaired by Senator J. W. Fulbright of the Banking and Currency Committee. Graham was chairman of Graham-Newman Corp., a small investment fund, and of the Government Employees Insurance Co. (GEICO). He also taught a course on valuing common stocks at Columbia.\n\nHe entered Wall Street in 1914 and started a private fund for friends in 1923, which grew from about half a million dollars to $2 million by early 1929. The fund was hit hard in 1930 and 1931, when the market fell further than he expected. An early investor only got back to even in 1936. The fund became a registered investment company in 1941.",
+    "q": "They made me a professor because I am a practical operator.",
+    "p": 531
+   },
+   {
+    "t": "Market value can be roughly measured",
+    "l": "You judge whether stocks are high by comparing price with earnings, dividends and prospects, not by looking at price alone.",
+    "c": [
+     {
+      "t": "Price alone tells you nothing",
+      "l": "A stock index above its 1929 peak is not, by itself, a sign of danger, because earnings may have grown too.",
+      "b": "The Standard & Poor's industrial index was above 300 against a 1929 high of 195, and the Dow was near 410 against 382. That looks alarming.\n\nGraham says the true measure is price compared with earnings, dividends, future prospects and, a little, asset values. All of these involve prediction and judgment, so even informed people disagree, and uninformed opinion swings much wider.",
+      "e": "A house that costs twice what it did 20 years ago isn't overpriced if rents in the area have also doubled."
+     },
+     {
+      "t": "A simple formula for central value",
+      "l": "Graham estimates the market's fair level by valuing ten years of average earnings at twice the rate paid by safe bonds.",
+      "b": "Using **average past earnings** keeps the estimate on the cautious side. **Doubling the bond rate** allows for stocks being riskier than good bonds.\n\nHe admits the method has serious theoretical flaws, but says it has tracked the market's center since 1881. In 1929 it gave 120, close to the midpoint between the 381 peak and the 41 bottom of 1932. In early 1955 it gave 396, just under the actual level.",
+      "q": "I have found it useful to estimate the central value of the Dow-Jones industrial average by the simple method of capitalizing 10-year average earnings at twice the interest rate for high-grade bonds.",
+      "p": 545
+     },
+     {
+      "t": "Past peaks are a misleading yardstick",
+      "l": "Saying stocks are cheaper than at the 1929 top is little comfort, because the 1929 top was itself wildly too high.",
+      "b": "Compared with earnings, the Dow and General Electric were below their ratios at the 1929, 1937 and 1946 highs, and interest rates were lower. Many took this to mean the market was safe.\n\nGraham points out that the Dow then lost 90 percent from 1929 to 1932. Danger began far below the old peak, so being under it proves little.",
+      "q": "it is evident not only that 381 was much too high in 1929, but that the market had entered dangerous ground at a point far below that figure.",
+      "p": 545
+     },
+     {
+      "t": "The formula assumes no depression",
+      "l": "The reassuring value estimate holds only if the economy keeps avoiding deep slumps, as it had since 1945.",
+      "b": "The ten years used for the earnings average had no real depression in them. So the formula quietly bets that depressions are over.\n\nGraham does not rule that out. Government action, or even inflation, might now prevent serious slumps. But he calls it a revolutionary break with the past, not a safe assumption.",
+      "q": "It is probably fair to say that the market is not too high today if we have really managed to lick the business cycle.",
+      "p": 546
+     },
+     {
+      "t": "About right in numbers, high in spirit",
+      "l": "By the arithmetic, leading stocks were fairly priced, but the mood behind them was pushing toward danger.",
+      "k": "join",
+      "b": "Each part feeds this verdict. Comparing price with earnings rules out a simple 'too high' reading. The central-value formula says the level is roughly fair. The warning about past peaks and the no-depression assumption say that 'roughly fair' rests on shaky ground.\n\nSo leading industrials were not basically overvalued, but they were definitely not cheap, and the risk lay in where sentiment was heading. Graham adds that a fair price right now is likely a coincidence, not stability.",
+      "q": "Quantitatively the market seems to be about right, but qualitatively I consider it to be on the high side and getting into a dangerous situation.",
+      "p": 530
+     }
+    ]
+   },
+   {
+    "t": "Sentiment drives the big swings",
+    "l": "Most of the market's large moves come from changes in confidence, not from changes in what businesses earn.",
+    "c": [
+     {
+      "t": "The rally was a change of mood",
+      "l": "Stocks rose from 1953 to 1955 mainly because people stopped fearing a slump, not because earnings rose.",
+      "b": "Earnings of the Dow companies had barely changed, and many smaller companies earned less in 1953 and 1954. People had braced for a big drop when business slowed, but the dip was mild.\n\nThat relief changed how many years of earnings people would pay for a stock: from about 8 times in 1948 to 1950, to 10 in 1953, to 14 in 1955.",
+      "q": "In my view, the fundamental reason for the rise was the swing from doubt to confidence from emphasis on the risks in common stocks to the emphasis on the opportunities in common stocks.",
+      "p": 546
+     },
+     {
+      "t": "Mood alone can triple a price",
+      "l": "With no change in a company's value, sentiment can still move its stock between one price and two or three times that price.",
+      "b": "Graham's example is American Telephone & Telegraph. It paid the same $9 dividend every year from 1922 and its earnings barely moved.\n\nYet its stock went from 115 in 1922 to 370 in 1929, fell to 70 in 1932, and later swung between about 110 and 200. Nothing about the business explains those moves.",
+      "e": "It is like one apartment being offered at $1,000 a month one year and $3,000 a few years later, with the same rooms and the same neighborhood, just because renters felt rich."
+     },
+     {
+      "t": "Good moods turn into bad ones",
+      "l": "A price rise built on optimism carries its own danger, because optimism can flip to pessimism just as easily.",
+      "q": "a change of sentiment for the better may be followed by a change in sentiment for the worse.",
+      "p": 519
+     },
+     {
+      "t": "Investors cling to habit over logic",
+      "l": "The market long valued a dollar paid out as a dividend about four times as much as a dollar the company kept, even though taxes favored keeping it.",
+      "b": "Graham's past studies showed this four-to-one weighting for the average stock. By tax logic investors should have preferred retained earnings at successful firms, since dividends were taxed twice right away while retained earnings faced only a later capital-gains tax.\n\nThe habit of wanting dividends was so strong that investors were only beginning to adjust. He predicted retained earnings would soon be valued much more highly.",
+      "q": "They have been extremely slow, and I think extremely unintelligent.",
+      "p": 540
+     },
+     {
+      "t": "Countless small things nudge prices",
+      "l": "At a sensitive level the market reacts to many influences at once, even to the Senate hearings themselves.",
+      "b": "Asked about terms like 'profit-taking' (selling to lock in gains, which pushes prices down for a while) and 'sell-offs', Graham agreed that news, tax scares and these hearings could all move the market.\n\nTo senators who got telegrams blaming them for a drop, he offered comfort: if the study did push the market down, then the market was due to fall anyway. Only a weak market could be toppled by a hearing."
+     },
+     {
+      "t": "Danger lies in where the mood is heading",
+      "l": "The current amount of speculation was tolerable, but each wave of it encourages more, and that build-up is the real threat.",
+      "k": "join",
+      "b": "Put together, the parts say prices follow confidence, confidence can multiply prices, it reverses, it ignores logic, and it reacts to almost anything. That makes the direction of the mood the thing to watch.\n\nGraham agreed with the economist Galbraith that markets can lose touch with reality. Speculation had not gone too far yet, he said, but there might be a grave danger that it would.",
+      "q": "I am afraid of the cumulative effect of more and more speculative activity.",
+      "p": 531
+     }
+    ]
+   },
+   {
+    "t": "Buy on value, not on forecasts",
+    "l": "Graham's fund made money by buying things worth more than their price and ignoring guesses about where the market would go.",
+    "c": [
+     {
+      "t": "Investor and speculator differ in aim",
+      "l": "A speculator bets on price moves, while a prudent investor only buys when value clearly supports the price.",
+      "b": "Graham quoted his own 1945 article to make the line sharp. The **prudent investor** buys only at prices amply supported by underlying value, and firmly cuts back on stocks once a long rise turns speculative.\n\nThe **speculator** is defined by what he ignores: intrinsic value, the worth of the business itself.",
+      "q": "Let us define the speculator as one who seeks to profit from market movements, without primary regard to intrinsic values",
+      "p": 546
+     },
+     {
+      "t": "Where the bargains hide",
+      "l": "Bargains appear where a stock sells for much less than the business is worth, or where some event in the company is about to unlock value.",
+      "c": [
+       {
+        "t": "Cheaper than a private owner would pay",
+        "l": "An undervalued stock is one whose balance sheet and income show it selling well below what the whole company would be worth to a private buyer.",
+        "b": "Graham calls this the stock's **intrinsic value**, found by studying the company's figures, not its price chart.",
+        "q": "considerably less than the value of the company to a private owner",
+        "p": 520,
+        "e": "Northern Pacific Railroad, analyzed in his book The Intelligent Investor at 20 and later falling to 14. His fund bought about 50,000 shares with little effect on the price."
+       },
+       {
+        "t": "Special situations profit from events",
+        "l": "A special situation is a stock likely to gain because of something happening inside the company, like a reorganization or merger, not because the market rises.",
+        "b": "A company in trusteeship (run under court supervision while it reorganizes) tends to sell below its value. When the reorganization ends, a proper value is set and buyers usually profit.\n\nAnother group: utility holding companies, which were unpopular and sold for less than the companies they owned. When they were broken up, the pieces were worth far more than the holding company shares.",
+        "q": "the typical example of the special situation is a company in trusteeship undergoing reorganization.",
+        "p": 519
+       },
+       {
+        "t": "Poor management tends to get fixed",
+        "l": "Management matters greatly for leading companies, but in smaller ones bad managers are not a permanent drag, because pressure builds to replace or improve them.",
+        "b": "Out of about 400 companies his fund invested in over ten years, it sought control in only 3 or 4, usually hoping to improve management.",
+        "q": "there are forces at work which tend to improve the management and thereby improve the value of the company.",
+        "p": 520
+       },
+       {
+        "t": "Profits that don't need a rising market",
+        "l": "Both kinds of bargain pay off from the gap between price and value closing, whatever the market as a whole does.",
+        "k": "join",
+        "b": "Buying below private-owner value gives a margin of safety. Special situations add a specific event that forces value into view. Self-correcting management means a weak team doesn't trap the value for long.\n\nTogether they let the fund earn returns that depend on the company, not on the market's mood."
+       }
+      ]
+     },
+     {
+      "t": "Make results independent of forecasts",
+      "l": "Graham built his business on not needing to know where the economy or the market would go next.",
+      "b": "When asked for an economic outlook he gave one, expecting a modest recession, but warned it should not be taken too seriously. His view: the less your results depend on predictions, the better off you are.",
+      "q": "As a matter of fact, I have never specialized in economic forecasting or market forecasting either.",
+      "p": 542
+     },
+     {
+      "t": "Stay small, quiet and well paid",
+      "l": "Bargain hunting only works on a modest scale, without publicity, and Graham's team charged high fees because they earned them.",
+      "b": "Bargain stocks trade in thin markets, so ten times the money could not be invested the same way. Graham-Newman kept its capital near $6.5 million and paid out nearly all its earnings.\n\nWhen strangers bought single shares just to copy the fund's moves from its reports, the fund swapped 10 shares for 1, raising the share price to about $1,200 so copycats were fewer. It never advertised its holdings.\n\nIts fee was unusual: managers took 20 percent of earnings above a $40-per-share dividend. Over the years the fund earned about 20 percent a year on capital, roughly 3 percent went to management, and 17 percent to shareholders. Typical funds charged under 1 percent.",
+      "q": "It is not possible to acquire an unlimited amount without affecting the market price.",
+      "p": 530
+     },
+     {
+      "t": "Sound rules, kept in every market",
+      "l": "Graham credits his success not to brilliance but to having clear buying and selling principles and sticking to them through booms and busts.",
+      "k": "join",
+      "b": "The definition of the prudent investor sets the goal. The bargain types say what to buy. Ignoring forecasts removes the biggest temptation to stray. Staying small and quiet keeps the method workable.\n\nAll of it rests on trust that the market eventually recognizes value. Graham called how that happens a mystery even to him, and said the fund never tried to talk up its own stocks.",
+      "q": "I think our success is due to our having established sound principles of purchase and sale of securities",
+      "p": 525
+     }
+    ]
+   },
+   {
+    "t": "Open bids help small shareholders",
+    "l": "Offers to buy a company's shares above the market price benefit ordinary holders, even when the buyer's name is hidden.",
+    "c": [
+     {
+      "t": "Higher bids never hurt the public",
+      "l": "In 40 years Graham saw no case where shareholders were harmed by an offer to buy control, because such offers always gave them a better price.",
+      "b": "Graham-Newman bid $26 a share for Lawrence Portland Cement, conditional on enough shares coming in. The company itself bought in the market, pushed the price above the bid, and the deal fell through. The stock later did very well, vindicating his judgment.\n\nFor Atlantic Gulf and West Indies Steamship, the fund first negotiated with the largest holder, then offered every other holder the same price. He said negotiation first is the better path.",
+      "q": "it seems to me that the true arguments are all, from the public's standpoint, in favor of not preventing bids being made to the public at higher than the prices previously ruling.",
+      "p": 524
+     },
+     {
+      "t": "Anonymous buying is the norm",
+      "l": "Buyers on the stock market are allowed to keep their names private, while people fighting for votes must disclose who they are.",
+      "b": "Brokers keep clients' names confidential except from authorities with a legitimate reason to ask. Control bought in the open market almost always involves some secrecy.\n\nA **proxy battle**, where people collect shareholders' votes to win control, is different: the rules require full disclosure of who is soliciting.",
+      "q": "the theory of the stock market is that people are allowed to purchase shares anonymously.",
+      "p": 522
+     },
+     {
+      "t": "Inside information is hard to police",
+      "l": "Officers learn things daily that can't all be published, and a deal goes through so many stages that leaks are hard to stop by law.",
+      "b": "The law already lets shareholders recover an officer's profits on short-term trades. But it did not clearly stop officers from tipping others.\n\nGraham, who sat on both sides as buyer and as director, said he would back a tighter rule only if it had no big side effects. In his own deals, anything important he learned was given to all shareholders along with the offer.",
+      "q": "When a merger is only a gleam in a person's eye, it is undesirable, of course, to make any public statement of it.",
+      "p": 537
+     },
+     {
+      "t": "Fairness means equal terms for all holders",
+      "l": "What protects small shareholders is not knowing every buyer's name but getting the same price and the same important facts as big holders.",
+      "k": "join",
+      "b": "Above-market bids show the benefit, anonymity shows what the market tolerates, and the inside-information problem shows the limit. Graham's own practice joins them: negotiate with the big holder, then extend the identical offer and the key information to everyone."
+     }
+    ]
+   },
+   {
+    "t": "Cautious rules, set before the fire",
+    "l": "Government action on the market is risky, but tools against speculation should be agreed on in calm times, not in a panic.",
+    "c": [
+     {
+      "t": "Any intervention may backfire",
+      "l": "Washington can't be sure its market moves will help rather than harm, just as investors can't be sure whether to buy or sell.",
+      "b": "Still, Graham says some responsibility exists and is already being exercised, for example by the Federal Reserve adjusting margin rules.",
+      "q": "It should be recognized that any form of intervention by Washington in the stock market is risky and controversial.",
+      "p": 547
+     },
+     {
+      "t": "Stop amateurs speculating with borrowed money",
+      "l": "Graham favored moving quickly toward 100 percent margin, meaning no borrowing to buy stocks, if speculation kept growing.",
+      "b": "**Margin** is the share of a stock purchase you must pay in cash, with the rest borrowed from a broker. At 100 percent, no borrowing is allowed.\n\nBorrowing to speculate, he said, is costly to the public and sound only for very experienced, able people. Banks should also avoid lending directly to the public to speculate. He left the exact timing to the Federal Reserve chairman, William McChesney Martin.",
+      "q": "it is basically unsound for nonprofessionals to borrow money to speculate in stocks",
+      "p": 547
+     },
+     {
+      "t": "A temporary capital-gains tax cut",
+      "l": "To cool a hot market, the tax on profits from long-held stocks could be halved for a short window, coaxing holders to sell.",
+      "b": "Wall Street wanted the tax cut or abolished to unlock shares held for big gains. Graham called that argument one-sided: permanently abolishing the tax would also lure new speculative buyers, and he judged the net effect would be more enthusiasm, not less.\n\nHis version: cut the top rate from 25 percent to 12.5 percent on stocks held at least 2 years, for about 6 months only. The Treasury might even collect more, as people sold locked-up shares. The President could hold the power to change the rate within limits, on the Fed's advice, as with tariffs.\n\nHe also liked a permanent scale where the tax falls the longer a stock is held, as an older law once did.",
+      "q": "The objections to reducing the capital gains tax would be overcome, in my opinion, if such a policy were adopted for a limited period of time only",
+      "p": 547
+     },
+     {
+      "t": "Agree on the tools in advance",
+      "l": "Debating controls in the middle of a mania is too late, so they should be ready before they are needed.",
+      "q": "it would be wise to agree to such measures in advance of the necessity for their use rather than to begin discussing them while the fire is raging.",
+      "p": 547
+     },
+     {
+      "t": "Congress should rarely meddle, but now",
+      "l": "Normally lawmakers should leave the market alone, but a period of building speculation like 1955 deserves their attention.",
+      "k": "join",
+      "b": "The risk of intervention argues for restraint. The danger of borrowed speculation and the clever tax lever show there are useful tools. Preparing them in advance resolves the tension: have the tools ready, use them only when the mood runs hot.",
+      "q": "while Congress should not ordinarily meddle with the stock market, there are times when it deserves attention from Congress.",
+      "p": 548
+     }
+    ]
+   },
+   {
+    "t": "A steadier economy shares its gains",
+    "l": "Graham's wider views aim at an economy with smaller swings and profits spread more widely among workers.",
+    "c": [
+     {
+      "t": "Profit sharing makes workers capitalists",
+      "l": "Plans like Sears, Roebuck's, copied at GEICO, put part of profits into employee funds and leave workers prosperous at retirement.",
+      "b": "Graham accepted the tax break these plans enjoy, since the law limits contributions and the social result is worth some lost revenue. He warned that most companies' results and stock prices swing too much to keep such a plan going.\n\nHe also said plainly that stock options are meant to pay executives in lightly taxed capital gains, not to inspire loyalty.",
+      "q": "I think it is a remarkably good device for establishing the proper relationship between the business and its employees",
+      "p": 541
+     },
+     {
+      "t": "Big firms compete with limited aims",
+      "l": "General Motors competes hard but doesn't cut prices so far that rivals collapse, because that would bring a monopoly and government action.",
+      "b": "Senator Fulbright argued that real competition means cutting prices. Graham replied that competition was fierce (Chrysler nearly lost all its earnings in 1954) but stopped short of destroying weaker firms. A company also has every right to charge the price that maximizes its profit.",
+      "q": "It is a limited-objective competition.",
+      "p": 535
+     },
+     {
+      "t": "Government will fight unemployment",
+      "l": "Both parties are now committed to stepping in to stop a serious slump with mass unemployment.",
+      "b": "Graham expected a natural recession as inventories, consumer credit, housing and capital spending ran in cycles. Rising productivity could even cause high unemployment while output grew. He predicted government would act in an important way, through tax cuts or more spending."
+     },
+     {
+      "t": "Back money with a basket of commodities",
+      "l": "Graham's commodity reserve plan would keep the average price of key raw materials stable and let stored goods back the currency.",
+      "b": "Single commodities like wheat, corn, cotton, sugar and rubber could still move, but a basket of them would be held within a narrow range. Storable goods, rotated over time, would serve as reserves backing money, financing themselves the way gold reserves do.",
+      "q": "In the last 20 years I have been identified with a concept of stabilizing the economy by stabilizing the price level of raw materials taken as a whole and not in individual commodities.",
+      "p": 543
+     },
+     {
+      "t": "Check windfall defense profits",
+      "l": "A huge jump in a defense contractor's profits isn't proof of waste, but it is a reason to examine the contracts.",
+      "b": "Graham had chaired research for the wartime board that renegotiated military contracts. He supported renewing the expired Renegotiation Act, or something like it."
+     },
+     {
+      "t": "Stability is what supports stock values",
+      "l": "If government and sound policy really do soften slumps, the higher prices investors now pay for earnings may prove justified.",
+      "k": "join",
+      "b": "Each part pushes toward a calmer economy: profit sharing spreads gains, limited competition avoids collapses, government fights unemployment, the commodity plan steadies raw-material prices, and contract review curbs windfalls.\n\nThis links back to the valuation question. Graham's estimate of fair value held only if depressions were tamed. His economic ideas describe how that might happen, while his caution says not to bet on it yet."
+     }
+    ]
+   },
+   {
+    "t": "Lean against the crowd's mood",
+    "l": "Since prices drift from value on sentiment, the wise response, for investors and governments alike, is to pull back as enthusiasm grows.",
+    "k": "join",
+    "b": "Each branch feeds this. Measuring value shows the market near fair but resting on hope. Sentiment explains why it can overshoot. The value discipline tells the investor what to do. Fair bids protect small holders. Cautious rules and a steadier economy are the public versions of the same restraint.",
+    "c": [
+     {
+      "t": "The prudent investor sells down",
+      "l": "Graham said his 1945 judgment still held: the speculative stage had arrived, so prudent investors should lighten their stock holdings.",
+      "b": "He quoted his 1945 article whole as his 1955 view. How much to sell depends on each person's position and methods.",
+      "q": "This speculative stage, we are convinced, is now at hand.",
+      "p": 546
+     },
+     {
+      "t": "The speculator's odds are poor",
+      "l": "A speculator has about an even chance of seeing much higher prices, but little chance of keeping the extra profits.",
+      "b": "Graham gives speculators little advice. Prices may well rise further, with setbacks along the way, but as in past bull markets, gains made beyond the current level tend to be lost again."
+     },
+     {
+      "t": "Graham's fund practiced it",
+      "l": "Graham-Newman was selling ordinary undervalued stocks on balance and moving into special situations that don't depend on the market.",
+      "q": "We have been selling on balance from our general portfolio of undervalued securities",
+      "p": 532
+     },
+     {
+      "t": "Caution is the edge when mood runs high",
+      "l": "When everyone is confident, the person who quietly reduces exposure to market swings keeps what the enthusiasts later give back.",
+      "k": "join",
+      "b": "The investor's selling, the speculator's poor odds and the fund's shift away from market risk say the same thing in three voices. Value is the anchor, mood is the tide, and the best move at high tide is to tie up close to the anchor."
+     }
+    ]
+   }
+  ]
+ }
+}

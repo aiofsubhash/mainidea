@@ -1,0 +1,668 @@
+{
+ "slug": "osborne-rubinstein-course",
+ "title": "A Course in Game Theory",
+ "author": "Martin J. Osborne and Ariel Rubinstein",
+ "year": "1994",
+ "kind": "book",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "MIT Press 1994 electronic edition. Page numbers are the printed ones (PDF index minus 16 in the main text; roman numerals for the preface)."
+ },
+ "tree": {
+  "t": "Strategic interaction yields to precise models of stability",
+  "l": "When people's choices affect each other, we can understand what happens by defining exactly which outcomes are stable and spelling out what each definition assumes players know and do.",
+  "b": "The book treats game theory as a social science, not a branch of mathematics. It works through four families of models: games where everyone chooses at once, games played in sequence with full or partial information, and games where groups rather than individuals act.\n\nFor each family it defines **solutions**, which are systematic descriptions of the outcomes we should expect. Each solution captures one natural line of reasoning. The authors care most about the foundations of these solutions and how to interpret them.",
+  "q": "Game theory is a bag of analytical tools designed to help us understand the phenomena that we observe when decision-makers interact.",
+  "p": 1,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Two economists wrote this as a one-semester graduate textbook and chose to print their disagreements rather than hide them.",
+    "k": "context",
+    "b": "Martin Osborne (Toronto) and Ariel Rubinstein (Tel Aviv) built the book from courses taught at the LSE, Hebrew University, Tel Aviv and Princeton. MIT Press published it in 1994. It aims at about 28 ninety-minute classes, gives precise definitions and full proofs, and stays almost entirely in pure theory.\n\nThe authors disagree on several points, from the meaning of mixed strategies down to which pronoun to use, and they mark these passages with their initials. Some material on bounded rationality comes from Rubinstein's draft book on that subject."
+   },
+   {
+    "t": "A game is an abstract model, not a rulebook",
+    "l": "A game describes what players can do and what they want, and a solution says which outcomes to expect, but both are simplified pictures whose meaning depends on how we read them.",
+    "c": [
+     {
+      "t": "Games list options, solutions pick outcomes",
+      "l": "A game says what each player can do and what each player wants, and a solution says which outcomes may emerge across a whole family of such games.",
+      "q": "A game is a description of strategic interaction that includes the constraints on the actions that the players can take…",
+      "p": 2,
+      "b": "A game deliberately leaves out what players actually do. A solution fills that gap with a rule like 'no one can gain by changing their move alone'. Because the models are so abstract, the same theory covers firms setting prices, political candidates choosing positions, and even flowers and bees."
+     },
+     {
+      "t": "Players are rational and think strategically",
+      "l": "Each player knows their options, has clear and consistent preferences, forms expectations about unknowns, picks the best option, and takes into account what others are likely to do.",
+      "b": "Preferences can be written as a **utility function** that ranks outcomes. Under uncertainty, players are assumed to maximize expected utility (the theories of von Neumann and Morgenstern, and of Savage). The authors note that experimental psychologists constantly attack these assumptions.\n\nThe strategic part is what separates game theory from **competitive equilibrium** in economics. There, each agent treats prices or pollution levels as fixed. In game theory, each agent's choice must be optimal given what they expect the others to do.",
+      "e": "Fishermen sharing a lake: competitive analysis treats the pollution level as given, while game theory has each fisherman anticipate how his own fishing combines with everyone else's to set that level."
+     },
+     {
+      "t": "Steady state or pure deduction",
+      "l": "A solution can describe a regularity that experienced players settle into, or what perfectly rational players could work out about a single, one-time game. These are different claims.",
+      "q": "We try to avoid the confusion between the two interpretations that frequently arises in game theory.",
+      "p": 5,
+      "b": "In the **steady state** reading, players have learned from long experience how others behave and simply respond well. In the **deductive** reading, players meet the game once and must infer everyone's behavior from principles of rationality alone. Nash equilibrium fits the first reading. Rationalizability fits the second."
+     },
+     {
+      "t": "Differences in skill are left out",
+      "l": "Real players differ in how well they see and analyze a situation, but standard game theory assumes everyone reasons perfectly.",
+      "q": "These differences, which are so critical in life, are missing from game theory in its current form.",
+      "p": 6,
+      "e": "In theory chess is trivial: there is an equilibrium outcome one side can guarantee. Yet chess stays interesting, because the thing that decides real games, the players' abilities, is exactly what the model ignores."
+     },
+     {
+      "t": "Four families of models",
+      "l": "Games are sorted by whether individuals or groups act, whether choices are made once or over time, and whether players see what happened earlier.",
+      "b": "- **Strategic games**: everyone chooses a plan once, at the same time.\n- **Extensive games with perfect information**: moves come in sequence and everyone sees all past moves.\n- **Extensive games with imperfect information**: some past moves are hidden.\n- **Coalitional games**: the basic unit is what each group can achieve together.\n\nThe authors stress that neither the individual nor the group models are more basic. Fewer pages on groups reflect where recent research went, not a judgment of importance."
+     },
+     {
+      "t": "Every result needs a reading to mean anything",
+      "l": "Because the models are abstract, a theorem tells us something about the world only once we say which interpretation and which assumptions about knowledge we have in mind.",
+      "k": "join",
+      "b": "The definitions of games and solutions give the formal objects. Rationality and strategic reasoning give the behavior. The two readings of a solution tell us what kind of claim is being made. The missing differences in skill mark the limits. The four model families tell us which tool fits which situation. Together they turn every later result into something that must be interpreted, not just proved."
+     }
+    ]
+   },
+   {
+    "t": "Simultaneous choices settle into steady states",
+    "l": "In a strategic game everyone chooses without seeing the others, and the book studies several precise senses in which such choices can be stable.",
+    "c": [
+     {
+      "t": "Nash equilibrium: no one gains by deviating alone",
+      "l": "A Nash equilibrium is a profile of choices where every player's choice is best given what the others actually do.",
+      "q": "This notion captures a steady state of the play of a strategic game in which each player holds the correct expectation about the other players' behavior and acts rationally.",
+      "p": 14,
+      "c": [
+       {
+        "t": "Tiny games capture whole types of conflict",
+        "l": "Two-player, two-action games such as the Prisoner's Dilemma, Bach or Stravinsky, Hawk-Dove and Matching Pennies each isolate a pattern that recurs in bigger situations.",
+        "b": "- **Prisoner's Dilemma**: both gain by cooperating, but each does better confessing whatever the other does, so the only equilibrium is mutual confession.\n- **Bach or Stravinsky**: both want to go out together but prefer different concerts. There are two equilibria.\n- **Coordination game**: both prefer the same concert, yet staying stuck at the worse one is still an equilibrium.\n- **Hawk-Dove**: two equilibria, standing for two conventions about who backs down.\n- **Matching Pennies**: pure opposition, with no equilibrium in plain choices.",
+        "e": "Two friends who would rather share a concert than go alone, but disagree about which one."
+       },
+       {
+        "t": "Fixed points guarantee an equilibrium exists",
+        "l": "If each player's options form a compact, convex set and preferences are continuous and quasi-concave, a Nash equilibrium must exist.",
+        "b": "A **best response function** gives each player's best choices against the others' choices. An equilibrium is a profile that is a best response to itself, a **fixed point**. Kakutani's fixed point theorem guarantees one exists under these conditions.\n\nExistence matters for more than finding an answer. It shows the game is consistent with a steady state, and it lets us study how equilibria change without computing them."
+       },
+       {
+        "t": "In pure conflict, equilibrium means playing safe",
+        "l": "When one player's gain is exactly the other's loss, the equilibrium choices are exactly those that maximize the payoff each player can guarantee, and all equilibria give the same payoffs.",
+        "q": "This result is striking because it provides a link between individual decision-making and the reasoning behind the notion of Nash equilibrium.",
+        "p": 21,
+        "b": "In such **strictly competitive** (zero-sum) games, a **maxminimizer** chooses the option whose worst case is best. Equilibria can be swapped with each other, and the common equilibrium payoff is called the **value** of the game. Applied to chess, this means that either White can force a win, or Black can, or each can force at least a draw."
+       },
+       {
+        "t": "Uncertainty about others becomes a game of types",
+        "l": "When players are unsure of each other's preferences or information, each possible private signal is treated as a separate 'type' of the player, and equilibrium requires every type to act optimally.",
+        "b": "In a **Bayesian game** a random state is drawn, each player sees a private signal, and each holds a belief about the state. Harsanyi assumed everyone starts from a common prior belief. The same framework can capture uncertainty about what others know, not only about their payoffs.",
+        "e": "In a sealed-bid auction where the highest bidder pays the second-highest bid, bidding exactly what the object is worth to you is best whatever the others bid."
+       },
+       {
+        "t": "A clear but demanding steady state",
+        "l": "Nash equilibrium neatly captures stability given correct expectations, yet it may fail to exist in plain choices and often allows many outcomes.",
+        "k": "join",
+        "b": "The classic games show both its reach and its gaps: a single sharp prediction in the Prisoner's Dilemma, two in Bach or Stravinsky, none in Matching Pennies. The existence theorem says when we can count on an equilibrium. Strictly competitive games are the rare case where equilibrium reduces to individual caution. Bayesian games stretch the idea to hidden information. All of it rests on players somehow knowing how the others will behave."
+       }
+      ]
+     },
+     {
+      "t": "Randomness can be part of stable play",
+      "l": "Letting players randomize, or condition on chance signals, gives new kinds of equilibrium and fills the gaps left by plain choices.",
+      "c": [
+       {
+        "t": "Mixing guarantees equilibrium in finite games",
+        "l": "If players may randomize, every game with finitely many actions has an equilibrium, and in it every action a player uses must earn the same expected payoff.",
+        "b": "A **mixed strategy** is a probability distribution over actions. A mixed equilibrium is simply a Nash equilibrium of the game in which these distributions are the actions. The equal-payoff condition is the key tool for finding mixed equilibria.",
+        "e": "In Matching Pennies each player picks heads or tails with probability one half. In Bach or Stravinsky there is also a mixed equilibrium in which each partner goes to their favorite concert two thirds of the time."
+       },
+       {
+        "t": "What a mix means is genuinely disputed",
+        "l": "The authors argue openly over whether a mixed strategy is a deliberate gamble, a frequency in a population, a reaction to hidden whims, or simply others' beliefs.",
+        "q": "randomization is a bizarre description of a player's deliberate strategy in the game.",
+        "p": 37,
+        "b": "Candidate readings:\n- **Deliberate randomness**: poker bluffs, random tax audits.\n- **Stochastic steady state**: frequencies with which roles in a large population take each action.\n- **Hidden private factors**: actions depend on moods or breakfast, which look random from outside.\n- **Harsanyi's perturbed games**: small random differences in payoffs make each player's strict pure choice look like a mix.\n- **Beliefs**: the mix is what others believe, while each player actually picks one action.\n\nRubinstein finds deliberate randomization implausible. Osborne answers that indifferent people often say they 'just felt like it'."
+       },
+       {
+        "t": "Shared signals let players coordinate",
+        "l": "In a correlated equilibrium players condition their actions on signals from a common random device, and no one wants to disobey their own signal.",
+        "b": "Aumann's concept includes every mixed equilibrium, and any average of correlated equilibrium payoffs is again achievable. Partially shared signals can even give payoffs that no mixture of Nash equilibria reaches. Oddly, a player can sometimes be better off not seeing the information others use to coordinate.",
+        "e": "A public coin toss decides whether a couple goes to Bach or to Stravinsky. Each partner expects 1.5, better than the mixed equilibrium."
+       },
+       {
+        "t": "Evolution can stabilize behavior without thought",
+        "l": "An evolutionarily stable strategy is one that a small group of mutants cannot invade, giving a stability notion for organisms that inherit rather than choose behavior.",
+        "b": "An evolutionarily stable strategy must be a symmetric Nash equilibrium, and in addition any mutant doing equally well against it must do worse against itself. In Hawk-Dove with a costly fight, the only stable state has animals act hawkish with probability equal to one over the fighting cost. A population of all hawks cannot resist invasion. Some games have no stable strategy at all.",
+        "e": "Mixed equilibrium ideas have been used to explain the spread of tongue lengths in bees and tube lengths in flowers."
+       },
+       {
+        "t": "Mixed play is frequency or belief, not literal dice",
+        "l": "Randomness in equilibrium is best read as stable frequencies, private hidden factors, or what others believe, and this reading lets equilibria exist where plain choices fail.",
+        "k": "join",
+        "b": "The existence result supplies the technical payoff. The disputed interpretations explain what the probabilities could mean. Correlated equilibrium shows that shared randomness enlarges what is stable. Evolutionary stability shows that no deliberate choice is needed at all. Together they move randomness from the player's hand into the description of a steady state."
+       }
+      ]
+     },
+     {
+      "t": "Rationality alone, without knowing the equilibrium",
+      "l": "In a one-shot game players cannot know how others will play, so we ask what follows only from everyone being rational and knowing that others are rational, and so on.",
+      "c": [
+       {
+        "t": "Beliefs justified by endless layers of rationality",
+        "l": "An action is rationalizable if it is best against some belief that puts weight only on others' actions that are themselves best against such beliefs, at every level.",
+        "q": "each player believes that the actions taken by every other player is a best response to some belief",
+        "p": 53,
+        "b": "Beliefs here need not be correct, only consistent with this chain of reasoning. Every action used in a Nash or correlated equilibrium is rationalizable, so this is a weaker requirement. The authors allow beliefs in which others' actions are correlated, and they show this choice can change the answer."
+       },
+       {
+        "t": "Never a best response means dominated",
+        "l": "In a finite game, an action that is best under no belief is beaten by some mixed strategy whatever others do, so deleting dominated actions round after round leaves exactly the rationalizable ones.",
+        "b": "The proof turns the question into an auxiliary zero-sum game. The order and speed of deletion do not matter. So even someone who rejects mixed strategies as real choices can still argue that a strictly dominated action will not be used.",
+        "e": "In one example, deleting a dominated row, then a column, then another row leaves a single prediction."
+       },
+       {
+        "t": "Weak dominance depends on the order",
+        "l": "Deleting actions that are never better but sometimes equal can lead to different answers depending on what you delete first.",
+        "b": "A weakly dominated action is still a best response to some belief, so the case against it is weaker. Yet using it brings no advantage, and deleting such actions seems a natural way to simplify. The procedure returns later in links with backward induction and forward induction."
+       },
+       {
+        "t": "Weaker assumptions buy weaker predictions",
+        "l": "Rationalizability assumes less than Nash equilibrium and so often rules out little, though in some games it pins down a single answer.",
+        "k": "join",
+        "b": "The layered-beliefs definition sets the standard. The link with dominance gives a practical method. The fragility of weak dominance warns where the method breaks. In Bach or Stravinsky and Matching Pennies every action survives. In the Prisoner's Dilemma, a Cournot duopoly and 'guess two thirds of the average' only the equilibrium action survives."
+       }
+      ]
+     },
+     {
+      "t": "What players must know behind each solution",
+      "l": "A formal model of knowledge makes precise what players must know about the game, about each other and about each other's knowledge for each solution to apply.",
+      "c": [
+       {
+        "t": "Knowledge as ruling out states",
+        "l": "We model knowledge by splitting possible states of the world into groups a person cannot tell apart: she knows an event when every state she cannot rule out lies inside it.",
+        "b": "With such partitions, knowledge obeys natural rules: you know only true things, you know what you know, and you know what you don't know. Players can also learn from the fact that others have not acted.",
+        "e": "The hats puzzle: if at least one of n hats is white and k are white, nobody raises a hand until the count reaches k, at which point all k white-hatted people do."
+       },
+       {
+        "t": "Common knowledge is an infinite tower",
+        "l": "An event is common knowledge when everyone knows it, everyone knows that everyone knows it, and so on forever.",
+        "b": "Equivalently, the event contains a smaller event that each person recognizes whenever it happens, called **self-evident**. The concept goes back to Lewis and was formalized by Aumann."
+       },
+       {
+        "t": "Shared priors rule out agreeing to disagree",
+        "l": "If two people start from the same prior belief and their final probabilities for an event are common knowledge, those probabilities must be equal.",
+        "q": "Thus if we want to model a situation in which such differences in beliefs are common knowledge, we must assume that the players' prior beliefs are different.",
+        "p": 75
+       },
+       {
+        "t": "Almost common knowledge is not enough",
+        "l": "In the electronic mail game, even after many confirmed messages, the only equilibrium is to act as if nothing had been learned.",
+        "q": "What would you do if the number on your screen were 17?",
+        "p": 84,
+        "b": "Two players want to coordinate on the action that suits the true state. Only player 1 knows the state. Messages and confirmations bounce between their computers, each lost with small probability. Since the last unconfirmed message was more likely lost than received, an induction argument unravels coordination at every level. Each player always takes the safe action, though intuition says a player seeing 17 messages would take the risky one."
+       },
+       {
+        "t": "Nash needs more knowledge than rationalizability",
+        "l": "If each player is rational and knows the others' actions, they play a Nash equilibrium, while common knowledge of rationality alone delivers only rationalizable actions.",
+        "k": "join",
+        "b": "The partition model gives the language. Common knowledge gives the infinite tower. The no-disagreement result shows how strong a common prior is. The email game shows that a finite tower falls short. With two players, mutual knowledge of beliefs and rationality yields a mixed equilibrium. With three or more, Aumann and Brandenburger need a common prior and common knowledge of beliefs."
+       }
+      ]
+     },
+     {
+      "t": "Each solution reflects what players are assumed to know",
+      "l": "Solutions for simultaneous games differ mainly in how much players know about each other's behavior, from correct expectations in Nash equilibrium to bare rationality in rationalizability.",
+      "k": "join",
+      "b": "Nash equilibrium sets the benchmark steady state. Randomization and correlation extend it so equilibria exist and coordination is possible. Rationalizability strips away knowledge of the equilibrium. The knowledge model shows precisely which assumptions each concept needs, which is why the same game can have different 'answers' under different readings."
+     }
+    ]
+   },
+   {
+    "t": "Sequential moves demand credible plans and beliefs",
+    "l": "When players move over time, a stable plan must stay sensible at every point, including points reached only by surprise.",
+    "c": [
+     {
+      "t": "Subgame perfection removes empty threats",
+      "l": "A subgame perfect equilibrium requires each player's plan to be optimal after every possible history, not only along the expected path.",
+      "c": [
+       {
+        "t": "Nash equilibrium can rest on bluffs",
+        "l": "In sequential games some Nash equilibria hold only because a player threatens a move he would never actually want to make.",
+        "q": "This threat is not credible since player 2 has no way of committing himself to this choice.",
+        "p": 96,
+        "e": "One person proposes how to split two objects and the other accepts or rejects. Many Nash equilibria rely on the responder 'threatening' to reject offers that would still give him something."
+       },
+       {
+        "t": "Backward induction solves finite games",
+        "l": "Working back from the end and picking the best move at each point gives a subgame perfect equilibrium in every finite game where all moves are seen.",
+        "b": "This is Kuhn's theorem. The **one deviation property** makes checking easy: in finite-horizon games a plan is subgame perfect exactly when no player gains by changing a single move. With no ties in payoffs the equilibrium is unique.",
+        "e": "Chess is finite, so one of three things holds: White can force a win, Black can force a win, or both can force at least a draw."
+       },
+       {
+        "t": "A strategy includes beliefs about others' surprises",
+        "l": "A strategy specifies moves even after histories the strategy itself rules out, and these parts are best read as what others believe the player would do if he strayed.",
+        "b": "On this reading it becomes awkward to speak of a player 'choosing' a strategy, since he does not choose others' beliefs. It also means subgame perfection asks players to keep believing in each other's rationality even after seeing moves that rationality cannot explain."
+       },
+       {
+        "t": "Long games strain backward induction",
+        "l": "In the chain-store and centipede games the unique subgame perfect equilibrium seems unconvincing when the game is long.",
+        "q": "it may be in its long-term interest to build a reputation for aggressive behavior, in order to deter future entry.",
+        "p": 106,
+        "b": "**Chain-store**: a chain faces entrants in many cities one after another. Backward induction says it always accommodates and everyone enters, even after it has fought many times.\n\n**Centipede**: two players alternately can stop a growing pot. Backward induction says stop at the first move, though continuing makes both better off. After a long run of 'irrational' continuing, what should anyone believe?"
+       },
+       {
+        "t": "Forward induction reads intentions from moves",
+        "l": "A player's earlier move can signal how she plans to play later, and eliminating weakly dominated strategies can capture this reasoning.",
+        "q": "no reasonable person would consider the possibility of disposing a dollar to be relevant to the choice of which concert to attend.",
+        "p": 113,
+        "b": "If a woman passes up staying home to read and goes to the concert, her partner can infer she plans to go to her favorite, since only that makes going sensible. In the 'burning money' game the mere option to throw away a dollar hands her the favorite outcome. The authors doubt the model reflects real reasoning. They also show that allowing costless messages changes nothing, because nothing forces anyone to take words at face value."
+       },
+       {
+        "t": "Credibility at every point, at a price",
+        "l": "Subgame perfection clears away incredible threats but commits players to beliefs that can look strange after long runs of unexpected play.",
+        "k": "join",
+        "b": "The bluff examples motivate the concept. Backward induction computes it. The beliefs reading of strategies shows what it really demands. The chain-store and centipede games show where that demand becomes implausible. Forward induction suggests that what players have done should shape what others expect next."
+       }
+      ]
+     },
+     {
+      "t": "Bargaining: impatience decides the split",
+      "l": "Modeling negotiation as players taking turns making offers shows how impatience and procedure determine who gets what.",
+      "q": "models of bargaining lie at the heart of the subject and have attracted a great deal of attention since its inception.",
+      "p": 117,
+      "c": [
+       {
+        "t": "Offers alternate until someone accepts",
+        "l": "Two players take turns proposing a division; each rejection costs time, and there is no deadline.",
+        "b": "Preferences satisfy simple conditions: any deal beats no deal, earlier is better, attitudes to delay are the same in every period, and preferences change smoothly. Under these conditions preferences can be represented as a discount factor applied to the value of each deal."
+       },
+       {
+        "t": "One equilibrium, immediate agreement",
+        "l": "Although almost any split is a Nash equilibrium, there is a single subgame perfect equilibrium, in which the first offer exactly matches what the responder could get by waiting, and it is accepted at once.",
+        "b": "Each player always proposes the same deal and accepts any offer at least as good as what waiting a period would bring. No strategy is assumed to be stationary in advance; stationarity comes out of the analysis. The outcome is efficient, with no delay.",
+        "e": "If both discount the future by the same factor d, the first proposer gets 1/(1+d) of the pie."
+       },
+       {
+        "t": "Patience and moving first are power",
+        "l": "The more impatient a player is, the less she gets, and the player who proposes first gets a bigger share.",
+        "q": "the fact that she obtains more than half of the pie indicates that there is an advantage to being the first to make a proposal.",
+        "p": 126
+       },
+       {
+        "t": "The procedure shapes the outcome",
+        "l": "Change the bargaining rules and the outcome changes, sometimes completely.",
+        "b": "- If one player makes every offer, she takes everything.\n- With simultaneous proposals, or a pie that can only be cut into coarse pieces, almost any split is an equilibrium.\n- An **outside option** matters only if it beats continuing to bargain; then the deal matches it.\n- A risk that talks break down can play the role impatience plays.\n- With three players, any split can be an equilibrium unless strategies are forced to be stationary."
+       },
+       {
+        "t": "Choosing between now and later drives the deal",
+        "l": "The sharp result comes from each proposer's ability to make the other choose between a deal now and a better deal later.",
+        "k": "join",
+        "b": "The alternating structure creates the trade-off. Uniqueness and immediate agreement show its strength. Impatience and moving first explain who wins. The variants show that removing the now-versus-later pressure, through simultaneous offers or coarse pies, destroys the prediction."
+       }
+      ]
+     },
+     {
+      "t": "Repetition sustains cooperation through norms",
+      "l": "When the same game is played again and again, players can support cooperative outcomes by threatening to punish anyone who deviates.",
+      "c": [
+       {
+        "t": "Future punishment deters cheating today",
+        "l": "In a repeated Prisoner's Dilemma, mutual cooperation is stable if each player believes that defecting will end cooperation at a cost greater than the short-term gain.",
+        "e": "The 'grim' strategy: cooperate as long as both always have, and defect forever after anyone defects."
+       },
+       {
+        "t": "Folk theorems: almost anything can be an equilibrium",
+        "l": "Any average payoffs that can be produced and that give each player at least what others can hold him down to can be sustained in equilibrium when players are patient enough.",
+        "q": "they show that the set of equilibrium outcomes of a repeated game is huge, so that the notion of equilibrium lacks predictive power.",
+        "p": 134,
+        "b": "A player's **minmax payoff** is the least the others can force on him. Payoffs above it are called **enforceable**. On the good side, folk theorems show that patient players can sustain outcomes that short-sighted players cannot."
+       },
+       {
+        "t": "Credible punishment needs layered norms",
+        "l": "For threats to be believed, punishers need reasons to carry them out: short punishments, punishment for those who fail to punish, or rewards for those who do.",
+        "b": "How punishment works depends on how players value the future:\n- **Limit of means** (only the long-run average counts): punish for a limited time, then return to cooperation, which costs punishers nothing in the long run.\n- **Overtaking**: punish anyone who fails to punish, with ever longer punishments.\n- **Discounting**: after punishing, enter a phase that rewards the punishers. This needs enough variety in payoffs ('full dimensionality').\n\nIn one example, punishing a deviant hurts the punisher too, which makes a simple trigger threat incredible."
+       },
+       {
+        "t": "A known last period changes everything",
+        "l": "Whether to model a relationship as finite or endless depends on whether players actually think about a last period, and the two models give very different answers.",
+        "q": "A model with an infinite horizon is appropriate if after each period the players believe that the game will continue for an additional period",
+        "p": 135,
+        "b": "In a finitely repeated Prisoner's Dilemma, unravelling from the end leaves defection in every period. If the one-shot game has two equilibria, one better than the other, the threat to switch to the worse one near the end can sustain cooperation until then. Rubinstein likes the contrast between finite and infinite games as realistic. Osborne thinks experimental evidence calls for a better finite model."
+       },
+       {
+        "t": "Strategies as small machines",
+        "l": "A repeated-game strategy can be written as an automaton: a set of states, an action for each state, and rules for moving between states based on what others did.",
+        "e": "Grim trigger needs two states. A strategy that punishes a defection for three periods and then forgives needs at least four."
+       },
+       {
+        "t": "The real insight lies in the social norms",
+        "l": "What repeated games teach is the structure of punishments and rewards that keeps cooperation stable, more than the bare list of payoffs that can be sustained.",
+        "k": "join",
+        "q": "the main contribution of the theory is the discovery of interesting stable social norms … that support mutually desirable payoff profiles",
+        "p": 134,
+        "b": "Future punishment provides the basic mechanism. Folk theorems show how wide its reach is. Layered norms show what credibility requires. The horizon question shows when the logic applies. Machines give a language for describing these norms precisely."
+       }
+      ]
+     },
+     {
+      "t": "Costly complexity reshapes repeated play",
+      "l": "If players dislike complicated strategies, many folk-theorem equilibria disappear and the survivors have a sharp structure.",
+      "c": [
+       {
+        "t": "Players trade payoff against simplicity",
+        "l": "In the 'machine game' each player picks an automaton to play the repeated game and dislikes extra states, a simple model of bounded rationality.",
+        "q": "on the one hand he would like his strategy to serve his goals as well as possible, and on the other hand he would like it to be as simple as possible.",
+        "p": 163,
+        "b": "Complexity is measured crudely as the number of states. The authors welcome the fact that results depend on this measure, since different situations call for different measures."
+       },
+       {
+        "t": "Threats that are never used get dropped",
+        "l": "Grim trigger played against itself is no longer an equilibrium, because a one-state machine that always cooperates earns the same payoff more simply.",
+        "b": "A machine that first openly displays its ability to punish, and then cooperates while threatening to return to the start, can survive. Copying it with fewer states is impossible."
+       },
+       {
+        "t": "Equilibrium machines track each other step by step",
+        "l": "In equilibrium, if one player repeats an action on two dates the other must too, and the two machines' states correspond one to one.",
+        "q": "counting is costly in the tense environment of the plane",
+        "p": 170,
+        "b": "If one player counts to know when to act while the other merely watches, the watcher stops checking, and that lack of checking can be exploited. Equilibrium play therefore splits into a one-time introductory phase followed by a cycle in which each state appears once.",
+        "e": "One paratrooper jumps after counting to 100. The second could count to 101, but it is cheaper to just jump right after his friend. If he stops counting, though, the first paratrooper can simply not jump."
+       },
+       {
+        "t": "Simplicity sharply narrows the folk theorem",
+        "l": "In the repeated Prisoner's Dilemma, equilibrium paths use only mutual cooperation and mutual defection, or only alternating one-sided gifts.",
+        "k": "join",
+        "b": "The payoff-simplicity trade-off sets up the model. Dropping unused threats removes many equilibria. The step-by-step matching of the machines imposes structure on what remains. The result shows that even mild concern for simplicity changes predictions far more than the folk theorems suggest.",
+        "e": "Players who take turns being generous, each insisting on receiving a 'gift' when it is their turn."
+       }
+      ]
+     },
+     {
+      "t": "Hidden moves require beliefs about the past",
+      "l": "When players cannot see everything that has happened, an equilibrium must say what they believe about the past as well as what they will do.",
+      "c": [
+       {
+        "t": "Information sets and perfect recall",
+        "l": "A player who cannot tell some histories apart must act the same way at all of them; if he never forgets, randomizing move by move is as good as randomizing over whole plans.",
+        "b": "Groups of histories a player cannot distinguish are called **information sets**. **Perfect recall** means never forgetting what you knew or did. Kuhn showed that with perfect recall, mixed strategies and move-by-move (behavioral) strategies are equivalent. Without it they can differ, as in the machine games, where small memory is part of the setup."
+       },
+       {
+        "t": "Equivalent games may not feel equivalent",
+        "l": "Four rearrangements leave a game's strategic structure unchanged, yet real people may play the rearranged games differently.",
+        "q": "The principles of equivalence between extensive games discussed in the previous section are based on a conception of rationality that ignores framing effects.",
+        "p": 209,
+        "b": "The four transformations are: merging or splitting information sets, adding a move that changes nothing, merging consecutive moves of one player, and swapping the order of moves when the second mover is uninformed. Thompson showed these generate all games with the same reduced strategic form. Yet a cautious, maxmin-style player may behave differently in two games that are 'equivalent' in this sense."
+       },
+       {
+        "t": "Sequential equilibrium pairs strategies with beliefs",
+        "l": "A sequential equilibrium specifies strategies and beliefs at every information set, with each move optimal given beliefs and the beliefs derivable as limits of fully random play.",
+        "q": "In games with imperfect information, beliefs about unexpected events must include beliefs not only about the future but also about the past.",
+        "p": 221,
+        "b": "**Sequential rationality**: each player's plan is best at each information set, given his beliefs there. **Consistency**: beliefs are the limit of beliefs computed by Bayes' rule from strategies that try every move with small positive probability. The authors find this consistency condition opaque, and show that it ties together beliefs at different information sets. They also note that sequential equilibrium can change when moves are merged, which is one of the 'harmless' transformations above."
+       },
+       {
+        "t": "Costly signals can separate or pool types",
+        "l": "In signaling games an informed player's costly action can reveal her type or hide it, and both kinds of equilibrium can arise.",
+        "b": "In **perfect Bayesian equilibrium**, a simpler cousin for games where all actions are observed, players update beliefs by Bayes' rule whenever possible.",
+        "e": "Spence's education model: education is cheaper for talented workers. In a separating equilibrium they get more of it and are paid their worth. In a pooling equilibrium everyone gets the same education."
+       },
+       {
+        "t": "Small doubt creates reputation",
+        "l": "If entrants think the chain store might be 'tough' and actually like fighting, even an ordinary store threatens to fight, and entry is deterred until near the end.",
+        "q": "along the equilibrium path no reputation is built: no entry takes place until the final few periods",
+        "p": 243,
+        "b": "A small probability of a different type changes the whole long game. Near the horizon the ordinary store fights only sometimes, and entrants sometimes enter. Once it accommodates an entrant, it is known to be ordinary and everyone enters. The longer the game, the longer entry is deterred."
+       },
+       {
+        "t": "Refining away unreasonable beliefs",
+        "l": "Further tests reject beliefs that blame a surprise on a dominated or self-defeating move, and trembling-hand perfection requires plans to stay optimal when others make tiny mistakes.",
+        "b": "In 'Beer or Quiche', an equilibrium where everyone eats quiche depends on the belief that a beer drinker is weak. Yet only a strong type could gain by switching to beer, which undermines that belief. A **trembling hand perfect equilibrium** is optimal against nearby profiles in which every move is made by mistake with small probability. In extensive games this is applied to each information set separately. Every finite game has one, so every finite game with perfect recall also has a sequential equilibrium."
+       },
+       {
+        "t": "Equilibrium must say how players explain surprises",
+        "l": "With hidden moves, a stable outcome has to include coherent beliefs about what must have happened when the unexpected occurs.",
+        "k": "join",
+        "b": "Information sets create the problem. The equivalence principles test whether solutions respect the structure of a game. Sequential equilibrium attaches beliefs. Signaling and reputation show beliefs doing real work. Refinements argue over which beliefs are reasonable."
+       }
+      ]
+     },
+     {
+      "t": "Plans must be credible and beliefs coherent at every point",
+      "l": "In sequential games stability means sticking to optimal plans after any history and holding sensible beliefs about the past, which explains bargaining, cooperation and reputation, with some strain.",
+      "k": "join",
+      "b": "Subgame perfection supplies credibility. Bargaining and repeated games show its power to explain divisions and social norms. Complexity costs show how bounded rationality narrows predictions. Imperfect information adds beliefs about the past. Each step gains explanatory power while raising new questions about what players believe after surprises."
+     }
+    ]
+   },
+   {
+    "t": "Design the game to produce the outcome",
+    "l": "Implementation theory runs game theory in reverse: a planner who knows which outcome she wants in each situation, but not the relevant facts, looks for rules whose equilibria deliver it.",
+    "q": "we fix a set of outcomes and look for a game that yields that set of outcomes as equilibria.",
+    "p": 177,
+    "c": [
+     {
+      "t": "Dominant-strategy design mostly fails",
+      "l": "With three or more possible outcomes and any preferences allowed, only dictatorial rules can be implemented in dominant strategies.",
+      "b": "This is the **Gibbard-Satterthwaite theorem**. The **revelation principle** shows that if any game works in dominant strategies, then a game where each person simply reports their preferences truthfully also works. So a rule that cannot be implemented truthfully cannot be implemented at all."
+     },
+     {
+      "t": "When money counts directly, truth-telling can work",
+      "l": "If people value money linearly, the Groves mechanism makes reporting one's true value for a shared project a dominant strategy.",
+      "b": "Everyone announces a value. The project goes ahead if the total is at least the cost. Each person pays the cost minus the others' announcements (plus a term that does not depend on his own report). One's own report then only matters when it changes the decision, so truth-telling is best.",
+      "e": "A town deciding whether to build a bridge."
+     },
+     {
+      "t": "Nash implementation needs monotonic rules",
+      "l": "A rule can be implemented in Nash equilibrium only if it is monotonic; with three or more players, monotonicity plus 'no veto power' is enough.",
+      "q": "Probably the women did not perceive Solomon's instructions as a strategic game form.",
+      "p": 187,
+      "b": "A rule is **monotonic** if an outcome can be dropped only when it falls in someone's ranking. Maskin's construction combines three parts: agreement on a profile and outcome is implemented; a lone dissenter can only switch to something the majority's claim says he likes less; and wide disagreement lets whoever 'shouts' the biggest number choose. The shouting part is the unnatural piece.\n\nSolomon's goal of giving the baby to the true mother fails monotonicity, so no simultaneous game achieves it in Nash equilibrium."
+     },
+     {
+      "t": "Sequential mechanisms reach further",
+      "l": "With moves in sequence and small fines, a two-step game gives the baby to the true mother, and with three players almost any rule can be implemented with high probability.",
+      "e": "Woman 1 is asked whether the baby is hers. If she says yes, woman 2 is asked. If woman 2 also claims it, she gets the baby but pays a fine worth more than a false claim but less than a true one, and woman 1 pays a small fine. Only the true mother ends up claiming."
+     },
+     {
+      "t": "The mechanisms themselves are the lesson",
+      "l": "As with the folk theorems, results saying almost anything is possible matter mainly for the structure of the rules that achieve it, some of which resemble real institutions.",
+      "k": "join",
+      "b": "Dominant-strategy limits show how hard design is. Groves mechanisms show what narrow settings allow. Monotonicity draws the line for Nash implementation. Sequential games and fines widen the possibilities. The interest lies in the shape of the mechanisms, not in the bare existence results."
+     }
+    ]
+   },
+   {
+    "t": "Coalitional games: what groups can secure",
+    "l": "Coalitional models start from what each group of players can achieve together and ask which divisions no group can successfully challenge.",
+    "c": [
+     {
+      "t": "Groups act; internal details are left out",
+      "l": "A coalitional game says what each group can obtain on its own, without modeling how its members negotiate, contract or threaten.",
+      "b": "With **transferable payoff**, each coalition has a single worth it can split any way it likes. The authors assume the grand coalition can do at least as well as any partition into smaller groups, so everyone forming one coalition makes sense. A more general version gives each coalition a set of achievable outcomes."
+     },
+     {
+      "t": "The core: no group can do better alone",
+      "l": "The core contains the divisions of the total in which every coalition receives at least what it could get on its own.",
+      "q": "The core is a solution concept for coalitional games that requires that no set of players be able to break away and take a joint action that makes all of them better off.",
+      "p": 257,
+      "c": [
+       {
+        "t": "The core can be empty or knife-sharp",
+        "l": "Sometimes no division survives every group's challenge, and sometimes only an extreme one does.",
+        "b": "In majority games, where any majority can take the whole pie, the core is empty. In a market with more buyers than sellers of single items, the only core outcome gives sellers the entire surplus and buyers nothing. Competition among group deals is fierce.",
+        "e": "Explorers who can carry treasure out only in pairs: with an even number each gets half a piece, with an odd number the core is empty."
+       },
+       {
+        "t": "Balanced games have nonempty cores",
+        "l": "The core is nonempty exactly when no way of dividing each player's time among smaller coalitions yields more than the whole group can.",
+        "b": "This is the **Bondareva-Shapley theorem**. Think of each player having one unit of time to spend across the coalitions he belongs to. The game is **balanced** if no feasible schedule beats the grand coalition's worth. The proof uses a separating hyperplane."
+       },
+       {
+        "t": "Competitive equilibria sit in the core",
+        "l": "In a market, trading at competitive prices gives an outcome that no group can improve on, so markets with transferable payoff always have nonempty cores.",
+        "b": "Each agent owns inputs and a production technology. A **competitive equilibrium** is a set of prices at which each agent's best trades add up to what is available. Any group that tried to do better on its own would contradict some member optimizing at those prices."
+       },
+       {
+        "t": "Large economies shrink the core to prices",
+        "l": "As an exchange economy is replicated, the only allocations no group can block are the competitive ones.",
+        "q": "Put differently, in a large enough economy the only outcomes that are immune to deviations by groups of agents are competitive equilibrium allocations.",
+        "p": 272,
+        "b": "Edgeworth noticed this idea in 1881, and Debreu and Scarf proved it. In a replicated economy, agents of the same type receive the same bundle in the core. With many copies, any non-competitive allocation can be blocked by a suitably sized coalition."
+       },
+       {
+        "t": "Immunity to groups is very demanding",
+        "l": "Asking that no coalition can gain is a strong test that can rule out everything, but in large markets it lands exactly on competitive prices.",
+        "k": "join",
+        "b": "Empty and extreme cores show how harsh the test is. Balancedness says when it can be met. The market results show what it picks out: competitive outcomes, and in the limit only those."
+       }
+      ]
+     },
+     {
+      "t": "Softer stability: objections that can be answered",
+      "l": "Other solutions count a group's challenge only if it cannot be met by a counter-challenge, or require the challenge itself to be stable.",
+      "c": [
+       {
+        "t": "Stable sets as standards of behavior",
+        "l": "A stable set is a collection of divisions none of which can challenge another, while every division outside it is challenged by one inside.",
+        "q": "Von Neumann and Morgenstern (1944) interpret each stable set as corresponding to a standard of behavior",
+        "p": 279,
+        "b": "The definition refers to itself, so a game may have many stable sets or none at all. Every stable set contains the core.",
+        "e": "In a three-way majority game, one stable set says 'some pair splits evenly'. Others single out one player and give her a fixed small share."
+       },
+       {
+        "t": "Bargaining set, kernel and nucleolus",
+        "l": "An outcome survives if every objection one player raises against another can be met by a counterobjection; the nucleolus, which minimizes the largest group grievance, is always a single point.",
+        "b": "The **excess** of a coalition is what it gives up by accepting a division. The **kernel** balances maximum excesses between pairs of players. The **nucleolus** makes the worst excess as small as possible, then the next worst, and so on. It always lies in the kernel, which lies in the **bargaining set**, so all three are nonempty.",
+        "e": "In 'My aunt and I', the aunt needs just one partner to win while the others need all three. The kernel gives her 2/5 and each of the others 1/5."
+       },
+       {
+        "t": "Answerable objections soften the core",
+        "l": "These concepts tame the core's harshness, for example by not driving the scarce side of a market to zero, though the authors find few persuasive applications.",
+        "k": "join",
+        "b": "Stable sets require objections to be stable themselves. The bargaining set, kernel and nucleolus require them to survive a counterobjection. Both give outcomes where the core gives none, such as equal thirds in the three-way majority game, at the cost of definitions that are harder to apply."
+       }
+      ]
+     },
+     {
+      "t": "Shapley value: average marginal contribution",
+      "l": "The Shapley value pays each player his average extra contribution when players join in a random order.",
+      "c": [
+       {
+        "t": "Average over every order of arrival",
+        "l": "Line players up in every possible order, record how much each adds to those before him, and average.",
+        "e": "One seller and two buyers: the Shapley value gives the seller 2/3 and each buyer 1/6, whereas the core gives the seller everything."
+       },
+       {
+        "t": "Balanced contributions pin it down",
+        "l": "It is the only rule under which what player i loses when j leaves equals what j loses when i leaves.",
+        "b": "Read as objections: 'give me more or I leave and you lose' meets 'if I leave, you lose at least as much'. Unlike the other solutions, the value of a game depends on the values of its smaller sub-games."
+       },
+       {
+        "t": "Symmetry, dummy and the doubtful additivity axiom",
+        "l": "It is also the only rule that treats identical players alike, gives a player who adds nothing special only his own worth, and adds up across games.",
+        "q": "This last axiom is mathematically convenient but hard to motivate",
+        "p": 293,
+        "b": "The additivity axiom links different games, and playing two games together may lead to behavior unrelated to either game alone. Dropping any one of the three axioms allows other rules."
+       },
+       {
+        "t": "Fair cost sharing and voting power",
+        "l": "The value gives a principled way to split shared costs and to measure parties' power, and in large markets it converges to competitive payoffs.",
+        "e": "A parliament with one party holding m-1 seats and m single-seat parties: the big party's Shapley value is (m-1)/(m+1)."
+       },
+       {
+        "t": "One fair number for each player",
+        "l": "Where other solutions give sets, the Shapley value assigns a single payoff justified by fairness principles and by an averaging story.",
+        "k": "join",
+        "b": "The random-order definition gives the story. Balanced contributions and the axioms show it is the unique fair rule in two different senses. The applications show it at work on costs, voting and markets."
+       }
+      ]
+     },
+     {
+      "t": "Nash bargaining: attitudes to risk divide the gains",
+      "l": "For two-person bargaining, Nash's solution picks the deal that survives threats to risk a breakdown, and it can be computed by maximizing the product of the two players' utilities.",
+      "c": [
+       {
+        "t": "Objections backed by risk of breakdown",
+        "l": "A deal is Nash's solution if whenever one side demands something better while risking a breakdown, the other side prefers to stand firm under that same risk.",
+        "b": "An objection is 'I want x, and I will act so that talks fail with probability 1-p, which I can afford since p times x beats the current deal for me'. The counterobjection is 'even with that risk I would rather insist on the current deal'."
+       },
+       {
+        "t": "Maximize the product of utilities",
+        "l": "The deal that survives every such objection is the one maximizing the product of the two players' gains over disagreement.",
+        "q": "Although the maximization of a product of utilities is a simple mathematical operation it lacks a straightforward interpretation; we view it simply as a technical device.",
+        "p": 303
+       },
+       {
+        "t": "The more risk-averse get less",
+        "l": "If one player becomes more afraid of risk, his share under Nash's solution falls.",
+        "b": "This is the first test of the theory, and it matches intuition: a player more afraid of breakdown is less able to press demands."
+       },
+       {
+        "t": "Three axioms characterize it",
+        "l": "Nash's solution is the only rule that is efficient, symmetric, and unaffected by changes that only make one player more cautious about demands beyond the agreed deal.",
+        "b": "Dropping efficiency allows 'always disagree'. Dropping symmetry allows asymmetric Nash solutions. Dropping the independence axiom allows the Kalai-Smorodinsky solution, which keeps gains proportional to each player's best possible deal."
+       },
+       {
+        "t": "Strategic bargaining converges to Nash's solution",
+        "l": "As the chance of breakdown after each rejection in alternating-offers bargaining shrinks, the equilibrium offers approach the Nash solution.",
+        "k": "join",
+        "b": "The objection definition, the product formula and the axioms describe the same point from three angles. Risk aversion shows what drives it. The convergence result links this group-level answer to the move-by-move bargaining game, and a short three-stage game implements it exactly."
+       }
+      ]
+     },
+     {
+      "t": "Group stability complements individual stability",
+      "l": "Coalitional solutions ask which outcomes survive challenges by groups, revealing forces such as market competition and fair division that individual-move models leave in the background.",
+      "k": "join",
+      "b": "Leaving out internal details makes group power the primitive. The core gives the strictest test and connects to competitive markets. Answerable objections soften it. The Shapley value turns fairness into a single number. Nash's solution ties group reasoning back to strategic bargaining."
+     }
+    ]
+   },
+   {
+    "t": "A toolkit of stability notions, tested by intuition",
+    "l": "The book's solutions are not rivals for the single truth but precise tools, each capturing one line of reasoning, to be trusted only where they agree with our sense of how people actually reason.",
+    "k": "join",
+    "b": "The foundations insist every result be interpreted. Strategic games show solutions differing by what players know. Extensive games show credibility and beliefs at work. Implementation shows the theory used for design. Coalitional games show group stability. The common thread is a set of precisely defined, interpretable notions of stability.",
+    "c": [
+     {
+      "t": "Results count only when intuition agrees",
+      "l": "The authors treat mathematical results as interesting only when they match intuition about behavior, not as ends in themselves.",
+      "q": "From our point of view the mathematical results are interesting only if they are confirmed by intuition.",
+      "p": 2
+     },
+     {
+      "t": "Neither the individual nor the group view is more basic",
+      "l": "Models of individual moves and models of group power capture different strategic considerations, and each improves our understanding.",
+      "q": "We do not view either of the two approaches as superior or more basic.",
+      "p": 256
+     },
+     {
+      "t": "Induction is where theory and people part ways",
+      "l": "In the email game, the centipede and chain-store games, and the finitely repeated Prisoner's Dilemma, step-by-step logic gives answers people find implausible.",
+      "q": "… mathematical induction is not part of the reasoning process of human beings.",
+      "p": 84,
+      "b": "Each of these games unravels from one end, so a single tiny doubt is magnified into extreme predictions. The book's response is to look for models, such as perturbed games, complexity costs or finite-horizon variants, that better capture real reasoning."
+     },
+     {
+      "t": "Interpretation remains open to argument",
+      "l": "The authors argue in print over mixed strategies, finite horizons and burning money, showing that what the models mean is not settled.",
+      "q": "We see no reason why a jointly authored book should reflect a uniform view.",
+      "p": "xiii"
+     },
+     {
+      "t": "Pure theory now, application with judgment later",
+      "l": "The book builds and interprets the tools but leaves the craft of fitting them to real situations as a separate art.",
+      "k": "join",
+      "q": "The art of applying an abstract model to a real-life situation should be the subject of another tome.",
+      "p": 1,
+      "b": "Checking results against intuition guards against empty formalism. Valuing both individual and group views keeps the toolkit broad. The induction paradoxes mark where the tools are weakest. The open disagreements show that interpretation is part of the science. What remains is judgment: deciding which tool, under which reading, fits the case at hand."
+     }
+    ]
+   }
+  ]
+ }
+}

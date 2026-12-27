@@ -1,0 +1,324 @@
+{
+ "slug": "markowitz-foundations-of-portfolio-theory",
+ "title": "Foundations of Portfolio Theory",
+ "author": "Harry M. Markowitz",
+ "year": "1990",
+ "kind": "talk",
+ "themes": [
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Nobel Lecture, December 7, 1990, as printed in Economic Sciences 1990 (printed page numbers, 279 to 287)"
+ },
+ "tree": {
+  "t": "Mean and variance make rational investing practical",
+  "l": "Investors spread their money around because the future is uncertain, and judging a portfolio by its average return and its spread is a near-best rule they can actually compute.",
+  "b": "Markowitz's Nobel lecture explains the core of portfolio theory and then asks whether it is really the right thing for an investor to do.\n\nHis answer: choosing portfolios by **mean** (expected return) and **variance** (how widely returns swing) is an approximation to the fully rational method, which is maximizing expected utility. The approximation is very good in most realistic cases, and far cheaper to use. The theory of rational choice should keep checking where it works and where it fails.",
+  "q": "Thus, we prefer an approximate method which is computationally feasible to a precise one which cannot be computed.",
+  "p": 281,
+  "c": [
+   {
+    "t": "Born while reading Williams at Chicago",
+    "l": "The basic ideas came to Markowitz in a single day as a Chicago economics student reading a book on how to value stocks.",
+    "b": "The book was John Burr Williams' *The Theory of Investment Value* (1938), which said a stock is worth the present value of its future dividends. Thinking through what that implies under uncertainty gave Markowitz the core elements in one sitting.\n\nHe then filled in details: a 1952 paper, a 1956 algorithm, and a 1959 book linking his approach to the decision theories of von Neumann, Morgenstern and Savage. Others extended it from the 1960s on.",
+    "k": "context"
+   },
+   {
+    "t": "Portfolio theory is the investor's half of markets",
+    "l": "Markowitz's theory says how one investor should choose, and the later Capital Asset Pricing Model says what markets look like if everyone chooses that way.",
+    "b": "He frames it with his old microeconomics course, which first taught how firms and consumers optimize and then what equilibrium their choices produce.",
+    "c": [
+     {
+      "t": "Part one: how one investor should optimize",
+      "l": "Portfolio theory describes the best behavior of a single investor facing an uncertain future.",
+      "b": "This is the investor's version of the classic theory of how a firm or a shopper makes the best choice."
+     },
+     {
+      "t": "Part two: what markets look like if all do",
+      "l": "Sharpe and Lintner's CAPM works out the market equilibrium that results if every investor follows Markowitz's rule.",
+      "b": "CAPM (Capital Asset Pricing Model) predicts how asset prices settle when all investors optimize by mean and variance. Sharpe covered it in his own lecture, so Markowitz sets it aside."
+     },
+     {
+      "t": "About investors, not factories or shoppers",
+      "l": "Unlike classical microeconomics, the decision maker here is someone choosing what to hold, not what to make or buy.",
+      "b": "This is the first of three differences from the theory he was taught. The other two, dealing with uncertainty and being usable in practice, drive the rest of the lecture."
+     },
+     {
+      "t": "A microeconomics of capital markets",
+      "l": "Together, individual choice and the equilibrium it creates form a full economic theory of financial markets.",
+      "b": "Part one supplies the behavior, part two supplies the resulting prices, and the focus on investors gives the theory its subject matter.",
+      "q": "my work on the one hand, and that of Sharpe and Lintner on the other, provide part one and part two of a microeconomics of capital markets.",
+      "p": 279,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Uncertainty is why anyone diversifies",
+    "l": "If the future were known, or if investors cared only about average return, nobody would ever hold more than one stock.",
+    "c": [
+     {
+      "t": "Certainty would mean holding one stock",
+      "l": "An investor who knew future returns would simply put everything in the single best security.",
+      "b": "With ties they would not care which of the top stocks they held, but they would never actually prefer a mix.",
+      "q": "An investor who knew future returns with certainty would invest in only one security, namely the one with the highest future return.",
+      "p": 279,
+      "e": "If you knew which horse would win, you would not spread bets across the field."
+     },
+     {
+      "t": "Firms can ignore uncertainty, investors can't",
+      "l": "Classical theory reasonably assumed a firm knows its selling price, but leaving out uncertainty for an investor removes the whole problem.",
+      "b": "Real firms face a delay between deciding to produce and selling, so the price may change. Economists judged this not essential to the firm's problem. For investing, uncertainty is the heart of the matter.",
+      "q": "Uncertainty cannot be dismissed so easily in the analysis of optimizing investor behavior.",
+      "p": 279
+     },
+     {
+      "t": "Expected return alone also means one stock",
+      "l": "Valuing stocks only by their average expected payoff leads to the same absurd advice: buy just the top one.",
+      "b": "Markowitz read Williams as saying to value a stock by the expected value of its discounted dividends. But if only expected values matter, the best portfolio is again a single security with the highest expected return.",
+      "q": "Thus action based on expected return only (like action based on certainty of the future) must be rejected as descriptive of actual or rational investment behavior.",
+      "p": 280
+     },
+     {
+      "t": "Personal beliefs work like known odds",
+      "l": "Nobody knows the true chances of stock returns, but a rational person's beliefs can be treated exactly like real probabilities.",
+      "b": "Markowitz took this from his teacher Leonard J. Savage. These **subjective probabilities** combine by the same rules as objective ones, so the theory works whether the odds are known or merely believed.",
+      "q": "a rational agent acting under uncertainty would act according to “probability beliefs” where no objective probabilities are known",
+      "p": 280
+     },
+     {
+      "t": "Diversification is a hedge against not knowing",
+      "l": "Spreading money across holdings only makes sense as a way to reduce uncertainty, so any theory of investing must measure risk.",
+      "b": "Certainty and expected-return-only thinking both fail to explain diversification. Uncertainty explains it, and subjective probability lets us reason about uncertainty even without known odds.",
+      "q": "Clearly, the existence of uncertainty is essential to the analysis of rational investment behavior.",
+      "p": 280,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Judge the whole portfolio by mean and variance",
+    "l": "An investor should weigh two things for the portfolio as a whole: its expected return and its riskiness, measured by variance.",
+    "c": [
+     {
+      "t": "Risk and return for the whole, not each part",
+      "l": "What matters is how the combined portfolio behaves, not how each stock looks alone.",
+      "q": "It seemed obvious that investors are concerned with risk and return, and that these should be measured for the portfolio as a whole.",
+      "p": 280
+     },
+     {
+      "t": "Variance captures how stocks move together",
+      "l": "The spread of a portfolio's return depends on whether its stocks tend to rise and fall together, which is why mixing helps.",
+      "b": "**Variance** (or its square root, standard deviation) measures how widely returns swing around the average. For a weighted mix of stocks it includes every **covariance** term, a number for how each pair moves together. That made variance feel right as a portfolio risk measure.",
+      "q": "The fact that the variance of the portfolio, that is the variance of a weighted sum, involved all covariance terms added to the plausibility of the approach.",
+      "p": 280,
+      "e": "An umbrella shop and an ice cream stand together earn steadier income than either alone, because their good days fall on different weather."
+     },
+     {
+      "t": "The efficient frontier lists the best trade-offs",
+      "l": "Among all portfolios, keep only those where you can't get more expected return without taking more risk.",
+      "b": "With two goals, an economist naturally looks for **Pareto optimal** choices: ones that can't be improved on one goal without losing on the other. The set of such return and variance combinations is the **efficient frontier**, and the investor picks a point on it."
+     },
+     {
+      "t": "Tools made the frontier computable",
+      "l": "Algorithms and estimation methods let analysts actually trace frontiers for real securities.",
+      "b": "- Markowitz's 1956 **critical line algorithm** traces the frontier for any number of securities, with constraints.\n- From the 1960s Sharpe, Blume, King, Rosenberg and others clarified how to estimate covariances.\n- Analysts report that public accounting figures and earnings forecasts help estimate expected returns: not removing uncertainty, but higher estimates beat lower ones on average."
+     },
+     {
+      "t": "Frontiers for whole markets, but is it right?",
+      "l": "With data, computers and estimation methods, whole-market frontiers are routine, which raises the question of whether mean and variance are the right criteria at all.",
+      "b": "Whole-portfolio thinking, variance with covariances, and the frontier give the method. The tools make it practical. What remains is to check that it serves the investor well.",
+      "q": "the modern portfolio theorist is able to trace out mean-variance frontiers for large universes of securities. But, is this the right thing to do for the investor?",
+      "p": 281,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Mean and variance nearly capture expected utility",
+    "l": "Tests on real return data show that knowing a portfolio's mean and variance lets you guess almost exactly how much a rational investor would value it.",
+    "c": [
+     {
+      "t": "Rationality means maximizing expected utility",
+      "l": "From Savage-style axioms, a rational investor should each period pick the portfolio with the highest average satisfaction.",
+      "b": "**Utility** is a number for how much a person values an outcome. The axioms imply maximizing expected utility over many periods, which reduces to maximizing a single-period utility of portfolio return (possibly plus other conditions) each period."
+     },
+     {
+      "t": "The crucial question: can two numbers do it?",
+      "l": "If you only know a return distribution's mean and variance, can you estimate its expected utility closely?",
+      "q": "if you know the expected value and variance of a probability distribution of return on a portfolio can you guess fairly closely its expected utility?",
+      "p": 281
+     },
+     {
+      "t": "The Levy-Markowitz test on real returns",
+      "l": "Using historical returns as stand-in beliefs, they compared true expected utility with a mean-variance estimate across many utility functions.",
+      "b": "For each utility function and each return history, they computed the real average utility and an approximation built only from mean E and variance V, essentially the one Markowitz proposed in 1959. They then measured how closely the two lined up (their correlation, where 1 is perfect).",
+      "c": [
+       {
+        "t": "Diversified funds fit at .99 and up",
+        "l": "For 149 mutual funds from 1958 to 1967, the mean-variance guess matched true expected utility almost perfectly.",
+        "b": "For log utility the correlation was 0.997, and most utility functions scored 0.999.",
+        "q": "In most cases the correlation was extremely high, usually exceeding .99.",
+        "p": 282
+       },
+       {
+        "t": "Single stocks held a year fit less well",
+        "l": "For one-stock portfolios with annual returns, the match was clearly weaker.",
+        "b": "For log utility the correlation fell to 0.880, because single stocks swing far more than diversified funds over a year."
+       },
+       {
+        "t": "Monthly revision restores the fit",
+        "l": "The same single stocks measured over monthly periods matched almost as well as diversified funds.",
+        "b": "For log utility the correlation rose to 0.995. An investor who revises monthly can rely on mean and variance even for volatile holdings."
+       },
+       {
+        "t": "Even five or six stocks are enough",
+        "l": "Randomly chosen portfolios of only five or six stocks fit as well as the big mutual funds.",
+        "b": "For log utility the correlation was 0.998. Slight diversification already makes returns tame enough."
+       },
+       {
+        "t": "Diversity and short horizons tame returns",
+        "l": "The shortcut works well whenever returns stay within a moderate range, which diversification or short holding periods ensure.",
+        "b": "The mutual funds and the small random portfolios show diversification at work. The monthly single-stock case shows shorter periods doing the same job. The weak annual single-stock case shows what happens when neither applies.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "The failure case has bizarre tastes",
+      "l": "The one utility function where mean-variance did badly describes an investor almost no one resembles.",
+      "b": "For a steep exponential utility (b = 10) the correlation dropped as low as 0.449. Such an investor would refuse a 50-50 chance of breaking even or gaining 100,000 percent in favor of a sure 10 percent. Levy and Markowitz believed few if any investors think like that.",
+      "e": "It is like turning down a coin flip between keeping your savings and becoming a billionaire, just to get a small guaranteed raise."
+     },
+     {
+      "t": "The failure shows itself in advance",
+      "l": "Even an investor with that odd utility could check beforehand that the mean-variance shortcut won't suit them.",
+      "b": "The shortcut rests on a quadratic (curved, second-order) approximation to the utility function. Comparing the true utility to that curve over the realistic range shows the gap. For log utility the gap never exceeded .024; for the strange exponential it grew far larger, giving clear warning.",
+      "q": "a comparison of U(R), Q(R) and A(R) would provide ample warning that mean-variance is not suitable.",
+      "p": 284
+     },
+     {
+      "t": "An approximation, not a quadratic utility",
+      "l": "Using a curved approximation to a real utility avoids the known flaw of assuming utility actually is a curve of that shape.",
+      "b": "Arrow and Pratt objected that a truly quadratic utility implies risk aversion that rises as people get richer, which is implausible. Levy and Markowitz showed their approximation escapes this and keeps the same risk aversion **in the small** (for small gambles) as the original utility."
+     },
+     {
+      "t": "A close guess for nearly every sensible investor",
+      "l": "For realistic investors and diversified portfolios, mean and variance are almost as good as the full rational calculation, and the rare exceptions can be spotted.",
+      "b": "Expected utility sets the standard, the crucial question frames the test, the data show the fit, the odd failure is unrealistic and detectable, and the method avoids the classic objection.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "A feasible approximation beats an impossible ideal",
+    "l": "Markowitz chose a method investors could actually run over a perfect one nobody could compute.",
+    "c": [
+     {
+      "t": "Arrow sought precision, Markowitz usability",
+      "l": "Kenneth Arrow aimed for an exact general theory of uncertainty, while Markowitz aimed for the best workable approximation.",
+      "b": "Markowitz calls both lines of inquiry valuable; they simply answer different needs.",
+      "q": "He sought a precise and general solution. I sought as good an approximation as could be implemented.",
+      "p": 281
+     },
+     {
+      "t": "Exact utility analysis is costly",
+      "l": "Finding the true best portfolio needs more computing, more data, and knowledge of the investor's own tastes.",
+      "b": "- **Computing:** a utility-maximizing portfolio is much harder to find than a whole frontier.\n- **Data:** averages and spreads usually aren't enough; full distributions are needed.\n- **Tastes:** someone has to pin down the investor's utility function.",
+      "q": "It is typically much more expensive to find a utility maximizing portfolio than to trace out an entire mean-variance frontier.",
+      "p": 285
+     },
+     {
+      "t": "Pricing the shortcut: the optimization premium",
+      "l": "Y. Simaan measured how much of the portfolio an investor would pay to get the truly best choice instead of the mean-variance one.",
+      "b": "This turns the question into money: is the extra effort of an exact analysis worth its cost? Simaan solved for this premium mathematically under certain assumptions."
+     },
+     {
+      "t": "More moments help only sometimes",
+      "l": "Adding finer measures of the return shape barely helps where mean-variance already works, and only a fourth measure helps where it fails.",
+      "b": "**Moments** describe a distribution: the first is the mean, the second the variance, the third its lopsidedness, the fourth how fat its extreme tails are. L. Ederington tested thousands of synthetic return series. Where mean-variance faltered, adding a third moment helped little, but a fourth helped a lot.",
+      "q": "It is all very well to point out theoretically that more moments are better than fewer. The practical question is: how much?",
+      "p": 285
+     },
+     {
+      "t": "No need to know your utility function",
+      "l": "If mean-variance fits well, an investor can get a near-best portfolio just by choosing carefully along the frontier curve.",
+      "b": "Picking a point on a one-dimensional curve is something a person can do by judgment, without ever writing down their utility function.",
+      "q": "The investor need only pick carefully from the (one-dimensional) curve of efficient EV combinations in the two dimensional EV space.",
+      "p": 286
+     },
+     {
+      "t": "Rules real investors can follow",
+      "l": "Portfolio theory is built to direct actual practice, which is its third big difference from classical economics.",
+      "b": "The cost of exactness, the measured value of the shortcut, the modest gains from extra moments, and the ease of picking from a curve all point to the same design choice: usable beats perfect.",
+      "q": "Third, it is a theory which can be used to direct practice, at least by large (usually institutional) investors with sufficient computer and database resources.",
+      "p": 279,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Where the shortcut fails is still unmapped",
+    "l": "Markowitz names open problems about when mean-variance falls short and what could replace it.",
+    "c": [
+     {
+      "t": "Only a spotty map of success and failure",
+      "l": "Studies so far give scattered cases; a systematic account of which tastes and distributions suit mean-variance is still needed.",
+      "b": "He hopes for a clear sorting of utility functions and return distributions into good, bad and marginal cases for the approximation."
+     },
+     {
+      "t": "Four moments are hard to choose among",
+      "l": "If four measures are needed, the investor must pick from a three-dimensional surface, which is far harder than picking from a curve.",
+      "b": "Beyond the difficulty of choosing, the math gets awkward too: sets of portfolios with a given third moment are **nonconvex**, meaning they have dents that make optimization unreliable."
+     },
+     {
+      "t": "Semi-variance might do better",
+      "l": "A risk measure counting only bad surprises could keep the two-number method working where variance fails.",
+      "b": "**Semi-variance**, proposed in his 1959 book, measures only how far returns fall below a target. Nobody has yet shown a large class of investors for whom it succeeds where variance fails.",
+      "q": "Semi-variance seems more plausible than variance as a measure of risk, since it is concerned only with adverse deviations.",
+      "p": 286,
+      "e": "An investor cares about how often their portfolio loses money, not how often it beats expectations."
+     },
+     {
+      "t": "Other life conditions are untested",
+      "l": "Real utility may depend on things besides portfolio return, and nobody has checked the approximation for those cases.",
+      "b": "These extra factors are called **state variables**. Expected utility could still be estimated from their means, variances and covariances if utility is roughly quadratic over the relevant range, but this hasn't been studied in practice."
+     },
+     {
+      "t": "Refining the toolkit is open work",
+      "l": "Mapping failures, handling extra moments, testing new risk measures and adding real-life factors are the next steps.",
+      "b": "Each problem asks the same thing from a different angle: how to keep a simple, usable rule close to the fully rational answer as cases get harder.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Rational choice theory judges practical tools",
+    "l": "The deep theory of choice under uncertainty is valuable not as a rival to practical methods but as the test of how close they come to the best.",
+    "b": "Every branch feeds this: uncertainty sets the problem, mean and variance give a method, expected utility tests it, feasibility justifies it, and the open problems show the testing isn't finished.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Theory reveals which shortcuts are near optimal",
+      "l": "Rational choice theory can keep checking whether mean and variance, or other practical measures, give near-best results.",
+      "q": "the theory of rational behavior under uncertainty can continue to provide insights as to which practicable procedures provide near optimum results.",
+      "p": 286
+     },
+     {
+      "t": "Portfolio theory became economics",
+      "l": "Milton Friedman once argued Markowitz's dissertation wasn't economics; Markowitz agrees it wasn't then, but says it is now.",
+      "b": "At his Chicago dissertation defense, Friedman said they couldn't award an economics PhD for it. Markowitz assumes he was half joking, since the degree came without long debate.",
+      "q": "at the time I defended my dissertation, portfolio theory was not part of Economics. But now it is.",
+      "p": 286
+     },
+     {
+      "t": "Economics that explains and directs investing",
+      "l": "Portfolio theory now sits inside economics as a theory of action under uncertainty that also tells investors what to do.",
+      "b": "Theory supplies the standard for judging rules, and the field's acceptance confirms that a practical, approximate theory of investor choice is real economics.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ }
+}

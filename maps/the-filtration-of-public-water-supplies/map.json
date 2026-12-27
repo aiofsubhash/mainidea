@@ -1,0 +1,482 @@
+{
+ "slug": "the-filtration-of-public-water-supplies",
+ "title": "The Filtration of Public Water-Supplies",
+ "author": "Allen Hazen",
+ "year": "1895",
+ "kind": "book",
+ "themes": [
+  "Technology and society",
+  "Body and health"
+ ],
+ "source": {
+  "label": "Project Gutenberg text of the third edition (Wiley, 1905 printing). The text carries no page markers, so citations give the chapter, preface or appendix."
+ },
+ "tree": {
+  "t": "Well-run filters make polluted rivers safe to drink",
+  "l": "Hazen argues that sand filtration, built and run under the conditions Europe has already tested, protects whole cities from waterborne disease at a modest price, and that American cities should adopt it.",
+  "b": "Around 1900 many large American cities pumped river water straight into their pipes, often from just below another town's sewers. Typhoid and cholera followed. European cities facing the same dirty rivers had been filtering for half a century, and their death rates were far lower.\n\nHazen's book explains how filtration works, which conditions make it succeed or fail, how muddy American rivers differ from European ones, what it costs, and which waters need it. His message is practical: the method is proven, the failures are understood, and the price is small next to the lives lost.",
+  "q": "Filtration properly carried out removes bacteria promptly and thoroughly and at a reasonable expense.",
+  "p": "Ch. XIV",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Hazen ran the Massachusetts filtration experiments at Lawrence, toured European waterworks in 1894, and revised the book after big American trials on muddy rivers.",
+    "k": "context",
+    "b": "The first American study of filtration was J. P. Kirkwood's 1869 report for St. Louis, which Hazen admired but which was never acted on. Interest faded because unfiltered water was cheaper.\n\nThe second wave came from the Lawrence Experiment Station of the Massachusetts State Board of Health, where Hazen worked for nearly five years under Hiram Mills. He then visited dozens of plants in England, Holland, Germany and beyond, collecting sand samples and statistics.\n\nThe third edition added the results of large trials at Louisville, Pittsburg and Cincinnati on extremely muddy water, which roughly doubled the book's size.",
+    "q": "the report is a wonderful work which appeared a generation before the American public was able to appreciate it.",
+    "p": "Appendix X"
+   },
+   {
+    "t": "Polluted water is a preventable mass killer",
+    "l": "Death records from Europe and America show that sewage in drinking water causes typhoid and cholera, and that filtering it stops them.",
+    "b": "Hazen builds the health case from city statistics, epidemics and before-and-after comparisons. Each line of evidence points the same way: the worse the water, the more people die, and filtration brings the numbers down fast.",
+    "c": [
+     {
+      "t": "Hamburg paid for raw river water in lives",
+      "l": "In 1892 Hamburg, drinking raw Elbe water, lost over 8000 people to cholera in a month, while neighboring Altona, filtering dirtier water from the same river, was largely spared.",
+      "b": "The epidemic stopped exactly at the political boundary, which was also the boundary between the two water supplies. Hamburg had about 13 cholera deaths per 1000 people; Altona and Wandsbeck about 2.\n\nAltona's intake sat below the sewers of both cities, so its raw water was far worse. Its filters were what made the difference. Hamburg rushed its own filters into service the next year.",
+      "q": "Hamburg, having a water-supply essentially like those of Philadelphia, Pittsburg, Cincinnati, St. Louis, New Orleans, and a hundred other American cities, paid a penalty in one month of eight thousand lives for its carelessness.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Typhoid rates track the water source",
+      "l": "Among large American cities in 1890, every one with over 100 typhoid deaths per 100,000 people drank unfiltered river water.",
+      "b": "Hazen lists more than fifty cities by typhoid death rate. Unfiltered rivers crowd the top; cities on protected reservoirs sit near the bottom; European cities with filtered or spring water sit lower still.\n\nHe uses typhoid as a yardstick because it is recorded reliably and moves with other water diseases, like diarrhea in infants, that are not.",
+      "q": "Not that typhoid fever is the sole evil resulting from polluted water, but because it is also a very useful index of other evils for which corresponding statistics cannot be obtained",
+      "p": "Ch. XIII",
+      "e": "Pittsburg and Allegheny, drinking from below their own sewers, had over 100 typhoid deaths per 100,000; London, filtering the Thames, had 17."
+     },
+     {
+      "t": "Filters cut typhoid at once",
+      "l": "Where cities started filtering, typhoid deaths dropped sharply and quickly.",
+      "b": "- **Lawrence, Massachusetts:** about 11 typhoid deaths per 10,000 before its 1893 filter, about 2.5 afterward. Many remaining cases were mill workers drinking unfiltered canal water.\n- **Hamburg:** 47 per 100,000 before filtering, about 7 after.\n- **Zurich:** 69 per 100,000 before 1886, 10 after.",
+      "e": "In Lawrence, mill workers who kept drinking canal water at factory sinks kept getting typhoid; workers at a mill that did not use canal water had no cases."
+     },
+     {
+      "t": "Rivers do not clean themselves fast enough",
+      "l": "Dilution, time and settling do reduce germs in a river, but too slowly to make a polluted supply safe.",
+      "b": "Hazen counts four natural safeguards: dilution, time for germs to die, settling, and filtration through ground or sand. Germs need weeks to die off, settle slowly because they are tiny and light, and travel downriver in days.\n\nHe also dismisses reports that typhoid germs multiply in water; the lab tests that suggested it used water that had been boiled into a kind of broth. Germs simply survive for a while and then die.\n\nHis arithmetic for Lowell's sewage entering the Merrimac shows that one typhoid patient's waste, mixed into the river's daily flow, could put a germ in every glass drawn at Lawrence downstream.",
+      "q": "The old theory that water purifies itself in running a certain distance has no adequate foundation as far as bacteria are concerned.",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "One sick person can poison a small supply",
+      "l": "A small reservoir with a few houses on its watershed may seem fine for years until one infected household triggers an epidemic.",
+      "b": "Hazen separates present damage from danger. Large supplies like New York's Croton system dilute and delay pollution so much that a single case upstream barely matters. Small reservoirs have no such buffer.",
+      "e": "In Plymouth, Pennsylvania, in 1885, waste from one typhoid patient washed into a small reservoir and caused 1104 cases and 114 deaths in a town of 8000."
+     },
+     {
+      "t": "Filtering is cheaper than burying the dead",
+      "l": "Because the harm from bad water is measurable and filters reliably prevent it, cities have both a health reason and a money reason to filter.",
+      "k": "join",
+      "b": "Hamburg shows the scale of the loss, the city tables show the pattern, the before-and-after numbers show the cure, the slow natural safeguards show why rivers cannot be trusted, and Plymouth shows how sudden the danger can be.\n\nTogether they turn filtration from a nicety into an obvious investment: Hamburg's cholera cost many times what its filters did.",
+      "q": "looking at it from a merely money standpoint, the value of the lives and the saving of the expenses of sickness will pay handsomely when compared with the cost of good water.",
+      "p": "Ch. XIV"
+     }
+    ]
+   },
+   {
+    "t": "A sand filter is an extremely fine strainer",
+    "l": "Slow sand filtration works mainly by straining: water seeps through a bed of fine sand that traps mud and germs on and near its surface.",
+    "b": "A typical European plant lets river water settle in a basin, then runs it slowly down through two to four feet of fine sand resting on graded gravel, with drains underneath that carry the clean water away. When the top clogs, workers scrape off the dirty surface.\n\nHazen pieces together why this works and where its limits lie.",
+    "q": "The action of a continuous filter throughout is mainly that of an exceedingly fine strainer, and like a strainer is mainly confined to the suspended or insoluble matters in the raw water.",
+    "p": "Ch. VI",
+    "c": [
+     {
+      "t": "Filter fineness must match the job",
+      "l": "How fine a filter must be depends on what you need to remove, and drinking water needs the finest of all.",
+      "b": "A paper mill only needs to remove specks big enough to show in the paper; going finer would waste money. Drinking water must also lose the tiny particles that make it cloudy, and, if it may carry disease, organisms so small that millions fit invisibly in one glass.",
+      "e": "Early American rapid filters were invented for paper mills and were far too coarse to stop bacteria until chemicals were added."
+     },
+     {
+      "t": "The dirt layer becomes the real filter",
+      "l": "Mud caught on top of the sand forms a thin film that strains much more finely than the sand itself.",
+      "b": "The gaps between sand grains are small but still larger than bacteria. As the filter runs, trapped mud builds a layer on top, usually less than an inch thick, that catches even germs.\n\nThe German engineer Piefke concluded the work was almost entirely biological and done by this layer, partly because heat-sterilized sand seemed to remove nothing. Hazen repeated that test at Lawrence and found the heating had cooked the organic matter in the sand into food, so bacteria grew inside it and hid the filter's true effect. The surface layer matters, but it is not the whole story.",
+      "q": "where they quickly form a layer of sediment, which itself becomes a filter much finer than the sand alone",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Deep fine sand is a safety net",
+      "l": "The sand below the dirt layer also purifies, and its resistance stops water rushing through if the surface is damaged.",
+      "b": "If the surface film is broken in one spot, water races through the gap. With one foot of medium sand under normal pressure, that spot could pass water at a hundred times the proper rate, unpurified. With five feet of finer sand, the surge would be under seven times normal and the deep sand would still clean it.\n\nAt Lawrence, very fine deep sand gave good water even when brand new or freshly disturbed.",
+      "q": "Nevertheless sand in itself, without any sediment layer, especially when not too coarse and not in too thin layers, has very great purifying powers",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Bacteria in the effluent have two sources",
+      "l": "Some bacteria in filtered water slipped through the filter, while others grew harmlessly in the drains, and the two must be told apart.",
+      "b": "Hazen writes effluent bacteria as drain bacteria plus a small percentage of the raw water's bacteria. The drain bacteria rise in hot weather and carry no disease. They can hide a filter's real performance, making a bad filter look steady.\n\nTo measure what really passes, Lawrence added a harmless marker species, *B. prodigiosus*, that does not live in local water or grow in filters, and counted how much came through.",
+      "q": "These underdrain bacteria are, so far as we know, entirely harmless",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Dissolved things pass straight through",
+      "l": "Sand removes mud and germs but barely touches hardness, dissolved organic matter or the brown color of peaty water.",
+      "b": "Ordinary sand filtration removes only a quarter to a third of the yellow-brown color from swamp water. Removing more needs chemicals such as alum, and softening hard water needs lime (Clark's process). This limit shapes later choices about coagulation."
+     },
+     {
+      "t": "Purification depends on controllable conditions",
+      "l": "Because the filter works by straining through a surface film and deep sand, how well it works depends on things engineers can control.",
+      "k": "join",
+      "b": "Matching fineness to the job sets the goal. The dirt layer and the deep sand do the straining. The two sources of bacteria tell you how to measure success honestly. The dissolved substances mark what straining cannot do.\n\nPut together, purity depends on how fast and how evenly water moves, how fine and deep the sand is, and whether any water finds a shortcut. Those become the design rules."
+     }
+    ]
+   },
+   {
+    "t": "Build for slow, even, leak-free flow",
+    "l": "Good filter design means a moderate rate, the right sand, low-friction drains, tight construction and frost protection.",
+    "b": "Most of the book's middle chapters turn half a century of European practice into design rules, checked against Lawrence experiments. Hazen keeps what is proven and drops what is only custom.",
+    "c": [
+     {
+      "t": "Rate is the most important condition",
+      "l": "The faster water is pushed through, the more bacteria get past, roughly in proportion to the square of the rate.",
+      "b": "Rate is measured in million gallons per acre daily. The German standard of 2.57 equals a column of water about 2.4 meters deep passing each day. Kirkwood in 1866 found 3.90 common; practice has since slowed.\n\nAt Lawrence, doubling the rate raised the share of bacteria passing about fourfold. Hazen recommends no more than 2.57 for American river water. Very clear lake water can go faster: Zurich ran at 7.5 with good results.",
+      "q": "Perhaps the most important single condition is the rate, the numbers of bacteria passing increase rapidly with it.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Each filter needs its own rate control",
+      "l": "Older plants let each filter speed up and slow down with city demand, so the freshly cleaned ones raced, and modern plants measure and set each filter's rate.",
+      "b": "In the old layout, every filter drained straight into the clean-water reservoir. When the city drew more water, all filters sped up, and a freshly scraped filter with little resistance could run many times faster than its clogged neighbors. Nobody could even tell what rate a given filter was running.\n\nModern regulators, like Gill's at Berlin or a weir design Kirkwood drew in 1866 but never built, show and control each filter's rate and pressure loss. The German government made such control compulsory, along with reservoirs big enough to absorb hourly swings in demand.",
+      "e": "At Warsaw, a float holds the outlet pipe a fixed distance below the water surface, so each filter delivers a constant flow automatically."
+     },
+     {
+      "t": "Sand should be fine, even and lime-free",
+      "l": "Filter sand should have small, similar-sized grains and contain no lime.",
+      "b": "Hazen measured sand from dozens of European works and found the best plants all used sand in a narrow band of sizes.",
+      "c": [
+       {
+        "t": "Effective size measures the finest tenth",
+        "l": "A sand's behavior is set mostly by its finest grains, so Hazen grades sand by the size that 10 per cent of it is smaller than.",
+        "b": "Water flows around big grains and through the fine material between them, so the fine part controls both flow and filtering. Hazen called the 10 per cent size the *effective size*. The *uniformity coefficient* compares the 60 per cent size to the 10 per cent size: the lower it is, the more even the grains.\n\nHe also gave a formula for how fast water passes through clean sand at a given pressure and temperature. These measures are still used by engineers today.",
+        "q": "it is the finest portion which mainly determines the character of the sand for filtration.",
+        "p": "Ch. III"
+       },
+       {
+        "t": "Finer sand cleans better but clogs faster",
+        "l": "Fine sand removes more bacteria, especially when something goes wrong, but it needs scraping more often and is harder to wash.",
+        "b": "At Lawrence the finest sands let almost no bacteria through even when new or disturbed, but filtered only a fraction as much water between cleanings as coarser sands. Sand that is too coarse has the opposite flaw: dirt sinks deep and a thicker layer must be removed."
+       },
+       {
+        "t": "Lime in sand hardens the water",
+        "l": "Sand containing lime dissolves slowly into the water and makes it harder, so it should be avoided.",
+        "b": "A drop of hydrochloric acid that fizzes on the sand shows lime. At Albany, the local bank sand contained about 7 per cent lime and would have hardened the water for years, so cleaner river sand was used instead.",
+        "e": "Albany's specification capped lime and magnesia in the filter sand at 2 per cent."
+       },
+       {
+        "t": "Choose the coarsest sand that keeps dirt at the surface",
+        "l": "The best sand is just fine enough that dirt stays in the top layer, which in practice means an effective size of about 0.20 to 0.35 millimeters.",
+        "k": "join",
+        "b": "Effective size tells you how a sand will behave; the fine-versus-coarse tradeoff sets the target; lime rules out some supplies. The cheapest sand to clean is one that just stops dirt from sinking past the thin layer scraped off. Hazen thinks European superintendents found this size by trial, ending at about 0.31 to 0.40 mm, and he advises new sand no coarser than 0.35 mm, since washing gradually removes the finest grains. Sand should also be the same from top to bottom, since layering fine under coarse causes hidden clogging."
+       }
+      ]
+     },
+     {
+      "t": "Drains collect, they do not purify",
+      "l": "The pipes and gravel under the sand only gather filtered water, so they should be sized to add almost no resistance and only as much gravel as calculation demands.",
+      "b": "If drains resist flow, the parts of the filter near the outlet work harder and filter worse. Hazen calculated the friction in Hamburg's drains and showed it was small enough, though larger pipes would have helped.\n\nOn gravel he breaks with tradition. Kirkwood had urged four feet; Hazen shows six inches of coarse gravel with thin graded layers above it supports the sand perfectly, as dozens of Lawrence filters proved. He also finds the vent pipes common in Europe useless and risky, since dirty water runs down cracks beside them.",
+      "q": "The underdrains of a filter are simply useful for collecting the filtered water; they play no part in the purification.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Leaks undo everything",
+      "l": "Any path that lets unfiltered water bypass the sand, through a leaky floor or a gap along a wall, spoils the whole output.",
+      "b": "A leaky floor either loses water or lets ground water in. Worse, raw water can slip down along walls and pillars where sand fits loosely. For twenty years Berlin thought its open filters beat its covered ones because sunlight sterilized the water. The real cause was gaps around the roof pillars. Hazen suggests a small ledge at the base of walls so sand seals against a flat surface.",
+      "q": "it was finally discovered, in 1893, that the higher numbers were due to the existence of passages in corners on the columns of the vaulted roof",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Cold climates need covered filters",
+      "l": "Open filters in hard winters work badly and have caused epidemics, so in cold places filters should be roofed with masonry and soil.",
+      "b": "Most of the known cases where filtered water made people sick trace back to winter trouble with open filters.",
+      "c": [
+       {
+        "t": "Frost breaks filters during cleaning",
+        "l": "In freezing weather open filters are hard to scrape, the remaining beds get overworked, and partly frozen sand filters badly.",
+        "b": "Ice can scrape the dirt layer, and sand seems to freeze slightly while drained for scraping, giving poor results afterward. At Altona every major typhoid outbreak in a decade came in winter months, never in summer or fall.",
+        "q": "An epidemic of typhoid fever followed, and was confined to that part of the city supplied from the Stralau works",
+        "p": "Ch. II",
+        "e": "In March 1889 Berlin's open Stralau filters passed thousands of bacteria per cubic centimeter instead of under 100, while the covered Tegel filters stayed fine and their districts escaped the fever."
+       },
+       {
+        "t": "The dividing line is a freezing January",
+        "l": "No European city with an average January above freezing covers its filters, while cities below about 30 degrees Fahrenheit find covers necessary.",
+        "b": "Hazen ranks European plants by mean January temperature and draws the same line on a map of the United States. Cities well north of it should cover; cities near it, like Hamburg and Altona, are debatable. Water drawn from deep in a reservoir, above freezing, lets open filters work a little further north.",
+        "e": "Ilion, New York, has cold winters but takes reservoir water from near the bottom, slightly above freezing, and its open filters have little ice trouble."
+       },
+       {
+        "t": "Covers cost half again but bring side benefits",
+        "l": "Vaulted filters cost about 50 per cent more than open ones, but they also block algae and save on ice removal.",
+        "b": "Darkness under the vaulting stops summer algae, so filters run longer between scrapings: about a third longer at Zurich. Covers do not change the water's temperature much, since so much water passes through. Wooden roofs are cheaper but let some ice form."
+       },
+       {
+        "t": "Cover north of the line, or keep spare filters",
+        "l": "North of the freezing line, build vaulted filters; if open filters are used anyway, provide extra filter area and room to pile ice.",
+        "k": "join",
+        "b": "Frost damage explains why covers matter, the January line says where, and the cost and benefits say they are worth it. Spare area lets a clogged filter wait for a thaw instead of being cleaned under ice. Lawrence's uncovered filter had costly ice trouble, and Hazen thinks it should have been covered."
+       }
+      ]
+     },
+     {
+      "t": "Failures come from conditions, not luck",
+      "l": "When rate, sand, drains, tightness and frost protection are right, filtration works, and every known failure traces to a fixable fault.",
+      "k": "join",
+      "b": "Slow, controlled rate keeps germs from being driven through. Proper sand strains finely and steadies the flow. Free-draining underdrains keep every part of the bed working equally. Tight construction removes shortcuts. Covers keep winter from breaking the dirt layer.\n\nFor Hazen this means filtration is no longer an experiment: the European epidemics after filtering were caused by known, avoidable conditions.",
+      "q": "the few apparent failures to remove objectionable qualities have been without exception due to abnormal conditions which are now understood and in future can be prevented.",
+      "p": "Ch. VI"
+     }
+    ]
+   },
+   {
+    "t": "Running filters means measuring them",
+    "l": "Day-to-day operation, from scraping to restarting to testing, should follow measured results rather than inherited rules.",
+    "b": "A filter is not built and left alone. It clogs, gets cleaned, restarts and must be checked, and Hazen examines each step with data.",
+    "c": [
+     {
+      "t": "Clogging forces regular scraping",
+      "l": "As mud builds up, the filter needs more pressure to pass water, until the top half-inch or so of sand must be shoveled off.",
+      "b": "Workers drain the filter, scrape off roughly three-quarters of an inch of dirty sand, and smooth the surface. Under good conditions a filter runs one week to two months between scrapings; less than a week means something is wrong. German river works averaged about 51 million gallons per acre between scrapings; London, with bigger settling basins, about 90.\n\nThe amount filtered between scrapings does not depend on rate, but rises with coarser sand and with the pressure loss allowed.",
+      "e": "Zurich's nearly clear lake water let filters pass about 260 million gallons per acre between scrapings."
+     },
+     {
+      "t": "High pressure loss does not break the filter",
+      "l": "Hazen challenges the German belief that letting resistance build too high bursts the dirt layer, and argues higher limits are safe and cheaper.",
+      "b": "Pressure loss, or loss of head, is the difference in water level above and below the sand: a measure of how clogged the filter is.",
+      "c": [
+       {
+        "t": "Germans feared the dirt layer would burst",
+        "l": "German engineers, following Kirkwood, capped pressure loss at about 24 to 30 inches, believing more would rupture the surface film.",
+        "b": "Kirkwood also worried high pressure would pack the sand. Hazen answers that steady water pressure cannot compress sand; workmen's boots do. He found natural sand 70 feet underground as loose as freshly placed filter sand."
+       },
+       {
+        "t": "Swinging rates explain the old evidence",
+        "l": "The poor results blamed on high pressure at Stralau and Altona came from filters whose rates swung with city demand.",
+        "b": "Those old plants had no rate control. A clogged filter tied to the shared reservoir took sharper surges as levels rose and fell, and Piefke's own data show the worst results in filters closest to the reservoir. So the fault was fluctuation, not pressure as such."
+       },
+       {
+        "t": "Lawrence filters held up to six feet",
+        "l": "At Lawrence, with steady rates, filters showed no worse water near a 72 inch pressure loss than at lower levels.",
+        "b": "The marker bacterium even passed slightly less on the last days before scraping. Meanwhile the water filtered between scrapings rose almost in proportion to the allowed pressure: about 73 million gallons per acre at 70 inches versus 16 at the lowest limit tested.",
+        "q": "there is no adequate evidence of inferior efficiency with high heads in filters where the rates are independent of the water-level in the pure-water reservoir",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "Higher limits save sand, labor and area",
+        "l": "Allowing more pressure loss means fewer scrapings, less sand to wash and fewer filters out of service, so plants should be built to permit it.",
+        "k": "join",
+        "b": "The burst theory explains the custom, the rate-swing analysis removes its evidence, and Lawrence supplies the direct test. Since scraping depth is about the same whatever the dirt, longer runs cut operating cost directly. At Darlington, a weir limiting pressure to 18 inches reportedly tripled the sand removed. Hazen's advice: build filters that allow moderately high heads and set the limit by local trials."
+       }
+      ]
+     },
+     {
+      "t": "Restart gently after cleaning",
+      "l": "Right after scraping, a filter lets more bacteria through, so it should be refilled from below with clean water and started slowly.",
+      "b": "Piefke urged wasting the first water after each scraping, which could throw away 9 to 14 per cent of the output. Lawrence showed a smaller dip. Berlin and Hamburg start freshly cleaned filters at a quarter of normal rate and raise it gradually, getting water good enough to keep. A connection for wasting water should still be built, since it is cheap.\n\nFilling the sand with filtered water through the drains pushes out air and avoids dirty water rushing through the bed near the inlet."
+     },
+     {
+      "t": "Dirty sand is washed and reused",
+      "l": "Scraped sand is cleaned in machines and returned to the filters, since that is usually cheaper than buying new sand.",
+      "b": "Methods range from hosing sand on a sloped platform to Germany's rotating drum washers and ejector washers that pump sand through a chain of hoppers. Washing uses about 15 times the sand's volume in water, roughly 0.6 per cent of all water filtered. Scraping and hauling cost more than washing itself.\n\nSome places skip washing: Dutch dune sand is too fine to wash without losing it, and Breslau sells its dirty sand to builders."
+     },
+     {
+      "t": "Daily bacterial counts keep filters honest",
+      "l": "Every plant should count bacteria in raw and filtered water every day, ideally for each filter, with an outside authority checking.",
+      "b": "Germany's 1894 rules require daily counts from every filter and set a guide limit of about 100 bacteria per cubic centimeter. One trained person can do 20 samples a day for little more than 20 a week. Counts start before any epidemic, so they give a baseline; studies begun after an outbreak come too late.\n\nThe count does not identify disease germs. It measures how well the filter is working and roughly how much sewage is in the raw water. Hazen favors a lab run by the plant plus spot checks by the health board, guarding against careless or dishonest officials.",
+      "q": "The simple bacterial count ordinarily used, … does not and cannot show whether a water contains disease-germs or not.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Tested numbers beat rules of thumb",
+      "l": "Throughout operation Hazen replaces inherited custom with measurement, and asks each plant to set its own limits by trial.",
+      "k": "join",
+      "b": "Scraping schedules come from measured clogging. The pressure limit comes from tests, not fear. Restart practice comes from comparing bacteria before and after. Sand washing is judged on cost. Daily counts make all of this possible. The result is a plant run on evidence, cheaper and safer at once.",
+      "q": "that the limit to be permanently used should be determined by actual tests of efficiency and length of period with various losses of head after starting the works.",
+      "p": "Ch. IV"
+     }
+    ]
+   },
+   {
+    "t": "Muddy American rivers need extra help",
+    "l": "Many American rivers carry far more clay than the clear European waters sand filters were built for, so mud needs its own strategy.",
+    "b": "The third edition's rewritten chapters draw on large trials at Louisville, Pittsburg and Cincinnati. They show where sand filters suffice and where chemicals and rapid filters must take over.",
+    "c": [
+     {
+      "t": "Mud and color are different problems",
+      "l": "Cloudiness from clay and brown color from dissolved peat come from different landscapes, rarely occur together, and need different treatment.",
+      "b": "Peaty color comes from swamps on hard rock and firm soils, common in New England; it is dissolved. Mud comes from soft shale and clay soils washed by rain; it is suspended. Clay tends to carry color away with it, so muddy water is seldom colored.\n\nHazen measures cloudiness with a platinum wire pushed down into the water until it disappears. A reading of 1.00 means the wire vanishes at one inch. About 0.02, just visible in a glass tumbler, is the acceptable limit for a public supply.",
+      "e": "If water with cloudiness 1.00 is mixed with an equal amount of clear water, the wire reading drops to 0.50, so very muddy samples can be diluted and measured."
+     },
+     {
+      "t": "Mud arrives in short floods",
+      "l": "Most of a river's mud passes in a few flood days, and the larger the watershed, the longer the muddy spells at a city's intake.",
+      "b": "On a small Pennsylvania brook, two-thirds of all the mud passed in the muddiest tenth of the days. Because a waterworks takes the same amount each day, it gets less mud on average than the river carries. But a long river delivers its flood water over several days, so a city on a big river draws muddy water more of the time. Cloudiness clears when the muddy water flows out, not because mud settles in the river.",
+      "q": "a very large proportion of the mud is carried by the water in flood flows of comparatively short duration.",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Storage beats settling",
+      "l": "Settling basins remove heavy grit in a day but not fine clay, so it is better to store clear water and stop pumping during floods.",
+      "b": "A day of settling removes 70 to 80 per cent of the weight of suspended matter but only about 40 per cent of the cloudiness, because the fine clay that causes cloudiness barely sinks. A river clears itself after a flood faster than a basin does. So a reservoir is most useful when filled with clear water and drawn on while the river runs muddy, the old English practice.",
+      "q": "For moderately short streams, cost for cost, storage is far more effective than sedimentation, and we must come back to the old English practice of stopping our pumps during periods of maximum turbidity.",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Sand alone has a mud limit",
+      "l": "Sand filters handle moderately muddy water but fail on very muddy rivers like the Ohio, though they still remove bacteria well even when clay gets through.",
+      "b": "Mud clogs filters roughly in proportion to its amount, so cleaning cost doubles as cloudiness doubles. From the Pittsburg and Cincinnati trials, sand filters can handle raw water averaging about 0.40 on the wire scale, or settled water about 0.30. The Allegheny at Pittsburg qualified; the Ohio at Cincinnati and Louisville did not.\n\nClay particles can be smaller than bacteria, and bacteria stick better, so cloudy water can still be germ-free.",
+      "q": "clay particles are able to pass filters under conditions which almost entirely prevent the passage of bacteria.",
+      "p": "Ch. VIII"
+     },
+     {
+      "t": "Coagulants gather fine particles into flakes",
+      "l": "Adding sulphate of alumina forms a jelly-like precipitate that wraps clay, color and bacteria so a filter can catch them.",
+      "b": "The alumina forms the useful flakes; the acid part must be neutralized by lime naturally in the water. If the water lacks enough of this alkalinity, acid passes into the pipes and rusts them. Floods bring the most mud but the least alkalinity, since rain runs off without picking up lime, and New England waters have very little.\n\nThe dose needed rises with cloudiness. Very muddy water absorbs some chemical before it can act, so Fuller at Louisville split the dose: settle first, then add the rest.",
+      "e": "A plant on a soft New England river can only add small amounts of alumina before the water turns acid, unless lime or soda ash is added."
+     },
+     {
+      "t": "Mechanical filters rely on the chemical",
+      "l": "Rapid American filters run about 50 times faster than sand filters and depend on coagulant for nearly all their purifying power.",
+      "b": "These filters, like the Warren and Jewell types, are tanks of sand cleaned by reversing the flow and stirring with rakes. Without coagulant they stop only large particles. With enough, they clear even the muddiest water and remove about 98 per cent of bacteria at Pittsburg, where bacterial removal depended mainly on the amount of chemical used.\n\nWashing uses around 5 per cent of the water, and up to 30 per cent at Louisville in the worst floods.",
+      "q": "it is doubtful if a plant could be operated to regularly secure as high a bacterial efficiency as 99 per cent with any amount of sulphate of alumina",
+      "p": "Ch. X"
+     },
+     {
+      "t": "Pick the process by the water",
+      "l": "Sand filters are cheaper and better for clear water, mechanical filters for very muddy water, and each is most efficient where it is cheapest.",
+      "k": "join",
+      "b": "Mud versus color sets what must be removed, flood timing and storage set how much reaches the plant, sand's mud limit says when it fails, and coagulation and rapid filters fill the gap.\n\nWhen bacteria must be removed too, a mechanical plant must use enough chemical even on clear days, so its cost line starts higher. The two cost lines cross. For rivers that are usually clear but sometimes muddy, Hazen likes sand filters with coagulant added only on muddy days: steady bacterial protection with chemical cost saved most of the year.",
+      "q": "With the clearest waters sand filters are cheaper than mechanical filters, and for the muddiest waters they are more expensive.",
+      "p": "Ch. XIII"
+     }
+    ]
+   },
+   {
+    "t": "Special waters call for special methods",
+    "l": "Extremely polluted water, iron-bearing well water and household needs each have their own answers, and some popular shortcuts do not work.",
+    "b": "Hazen surveys alternatives to standard slow sand filtration, judging each by whether it reliably removes germs.",
+    "c": [
+     {
+      "t": "Air helps with gross pollution",
+      "l": "Intermittent filtration, which lets the sand drain and fill with air between doses, can purify water too foul for ordinary filters.",
+      "b": "The idea came from sewage treatment at Lawrence, where air in the sand breaks down organic matter. Because the bed rests part of the time, it must run faster when working, so it strains less well; for ordinary water it offers no gain. Ordinary river water carries enough dissolved oxygen for its own purification.\n\nLawrence's city filter, one cheap 2.5 acre bed costing about $27,000 per acre, worked on this plan. At Chemnitz, a filthy little river is spread over a meadow like sewage irrigation and drawn from wells as clean water, while water fed through saturated canals came out smelling and carrying iron.",
+      "q": "intermittent filtration is the only process known which would adequately purify it.",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "Iron in well water just needs air",
+      "l": "Ground water sometimes carries dissolved iron that stains laundry and feeds pipe growths, and simply exposing it to air and filtering removes it.",
+      "b": "Organic matter underground strips oxygen from iron in the soil, letting it dissolve. Splashing the water through air oxidizes it into rust flakes that filters catch, even at fast rates. Sometimes excess carbonic acid must also be aired out, for example in coke towers. About 0.05 parts per 100,000 is the tolerable limit.\n\nAt Reading, Massachusetts, iron in a different form needed lime and alum, which tripled the water's hardness.",
+      "q": "The removal of iron from ground-water is ordinarily a very simple procedure.",
+      "p": "Ch. XII",
+      "e": "At Red Bank, New Jersey, water sprays from a perforated pipe in a pine-tree shape into a tank, then passes sand filters; the pump engineer tends them at almost no extra cost."
+     },
+     {
+      "t": "Two filters in a row for the worst rivers",
+      "l": "Passing water through one filter and then another gives very pure water from highly polluted sources at modest extra cost.",
+      "b": "Schiedam, drawing from the Maas just below Rotterdam, filters through river sand and then fine dune sand, reaching about 99.8 per cent bacterial removal. Bremen and Altona route a freshly cleaned filter's output through an older one. The second filters barely clog, so they cost little to run. Hazen warns that the siphon links at Bremen could let an attendant send raw water straight to the reservoir."
+     },
+     {
+      "t": "Fast filters without chemicals cannot remove germs",
+      "l": "Any sand filter run many times faster than normal without coagulant will fail at removing bacteria or clearing mud.",
+      "b": "Coarse rapid filters can strain out algae, which are much bigger than bacteria, and that has some uses. Other schemes, like Worms's porous glass-and-sand tiles or a layer of asbestos pulp on the sand, ran into the same tradeoff between fine pores and enough flow, or simply eased cleaning."
+     },
+     {
+      "t": "Kitchen filters are a desperate substitute",
+      "l": "Home filters that give a good stream do not stop bacteria, and the fine ones that do are slow, crack, leak and go unwatched.",
+      "b": "A material open enough to pass water quickly is too open to stop germs, so filters sold as germ-proof using sand, charcoal or cloth do not protect. Porcelain or sandstone filters can, but leaky joints go unnoticed and a cook may even welcome the faster flow. And infected tap water still reaches every house for washing.",
+      "q": "The operation of household filters is necessarily, with rare exceptions, left to the kitchen-girl and luck.",
+      "p": "Ch. XI"
+     },
+     {
+      "t": "Central, supervised treatment wins",
+      "l": "Across special cases, the dependable answer is one professionally run plant whose output is tested, not devices in each home.",
+      "k": "join",
+      "b": "Aeration handles extreme pollution and iron, double filtration handles bad rivers, and the failures of fast filters and kitchen filters show what to avoid. A central plant can employ a competent operator and an independent bacteriologist, and protects careless neighbors as well as careful ones.",
+      "q": "The safety of properly-conducted central filtration is thus infinitely greater than that from even the best household filters.",
+      "p": "Ch. XI"
+     }
+    ]
+   },
+   {
+    "t": "Filter every unsafe supply, and build it properly",
+    "l": "Since filtration is proven and affordable, every American city drinking river or polluted water should filter, using full-quality plants rather than cheap imitations.",
+    "k": "join",
+    "b": "The disease evidence shows the need. The theory and design rules show how filters succeed. Measured operation keeps them working. The muddy-river work adapts them to America. The special methods show central treatment is the reliable route.\n\nTogether they lead to Hazen's policy conclusion: decide which waters need treatment, accept a modest cost, refuse inferior shortcuts, and keep pollution out where possible.",
+    "c": [
+     {
+      "t": "Ground water needs no filtering, rivers always do",
+      "l": "Spring and well water is already filtered by the earth, but river water should always be filtered.",
+      "b": "Ground water passing through soil is usually purified better than any artificial filter could manage; a well drawing through rock fissures from a polluted source should simply be replaced. Clear, unpolluted mountain rivers may exist, but not where cities need water.",
+      "q": "is a filthy as well as an unhealthy practice, which ought to be abandoned.",
+      "p": "Ch. XIII",
+      "e": "Hazen names the Merrimac, Hudson, Potomac, Delaware, Schuylkill, Ohio and Mississippi as rivers whose raw use should stop."
+     },
+     {
+      "t": "Lakes and reservoirs depend on the typhoid rate",
+      "l": "For lake and reservoir supplies, a city with over 25 typhoid deaths per 100,000 should investigate its water and filter or replace it if guilty.",
+      "b": "Large reservoirs let germs die over weeks of storage, which is why New York and Boston did fairly well on lightly polluted sources. Below 25 deaths per 100,000, the known damage may not justify the expense, though small reservoirs still carry the sudden-epidemic danger. Above it, especially year after year, the water is usually the cause."
+     },
+     {
+      "t": "Filtration costs about a tenth more",
+      "l": "Filtering adds roughly 10 per cent to the cost of water, about five dollars per resident to build, well within American cities' means.",
+      "b": "- Open sand filters cost about $30,000 per acre in the United States; covered ones about half again.\n- London's seven companies spent an average of $1.24 per million gallons to run their filters over fifteen years.\n- Hamburg's whole new works cost about $3.80 per head.\n\nThe real obstacle, Hazen says, is that Americans are used to paying only for pumping, so any added cost feels large.",
+      "q": "the cost of filtration, with all necessary interest and sinking funds, will add 10 per cent to the average cost of water as at present supplied.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Cheap inferior filters discredit the method",
+      "l": "Because few people can judge a filter, towns tempted to save money install poor ones, which fail and make the whole process look bad.",
+      "b": "Hazen wrote the book partly to prevent this. The savings from a second-rate plant are small, and he advises cities that need filtration to build the best kind, able to do its job with ease and certainty. Lawrence's cheap single bed later had drain clogging, and digging up its drains was followed by a rise in typhoid.",
+      "q": "few people can distinguish between an adequate filtration and a poor substitute for it.",
+      "p": "Preface to the first edition"
+     },
+     {
+      "t": "Keep germs out first, take them out second",
+      "l": "The best plan is a source that never gets polluted; when that is impossible, thorough filtration must remove the germs.",
+      "b": "Hazen is not dogmatic about method. Protecting a watershed, as London's river conservators and Boston's brook filters do, is preferable. Failing that, any treatment works as long as it is thorough, and settling or storage alone is too slow and uncertain.",
+      "q": "Innocence is better than repentance.",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "Albany shows the method made American",
+      "l": "Hazen's own 1899 Albany plant puts the book's rules into practice on the polluted Hudson.",
+      "b": "Albany drew sewage-laden Hudson water through eight covered sand filters of 0.7 acre each, after aeration and a settling basin.",
+      "q": "In designing the Albany plant the object has been to combine the best features of German regulation with the economical and convenient features of the older English system",
+      "p": "Appendix XI",
+      "c": [
+       {
+        "t": "Vaulted concrete keeps out the cold",
+        "l": "The filters sit under concrete arches covered with two feet of grassed soil, matching Albany's position north of the freezing line.",
+        "b": "Access ramps let carts bring sand in and out, steel manhole covers keep out cold and light, and the sand was chosen low in lime. Drains were sized for very low friction, about a fifth of the sand's resistance at startup."
+       },
+       {
+        "t": "Gauges show each filter's rate plainly",
+        "l": "Floats on either side of a fixed orifice move a marker over a scale that reads the rate directly, so no attendant can miscalculate.",
+        "b": "A second pair of floats shows pressure loss, which climbs from about 0.2 foot when clean to 4 feet when the filter needs cleaning. Hazen chose clear direct readings over slightly greater precision."
+       },
+       {
+        "t": "Filters may follow the pumps within limits",
+        "l": "Albany's filters speed up and slow down with pumping, the cheap English way, but the orifices cap any filter at about double its normal rate.",
+        "b": "The German rule of a large reservoir below the filters would have meant much higher cost and more lost head. Experience at Lawrence and in Germany showed moderate, gradual swings do little harm. The old danger was unseen, uncontrolled swings, which Albany's gauges prevent."
+       },
+       {
+        "t": "German safety at English cost",
+        "l": "The plant reached over 99 per cent bacterial removal and ran a third above its rated capacity, for about $45,600 per acre of filters.",
+        "k": "join",
+        "b": "Covers handle the climate, gauges give control, and tolerating moderate rate changes saves money. The result shows American cities can get European-grade water without European-grade expense, at a total cost of about half a million dollars."
+       }
+      ]
+     },
+     {
+      "t": "American water can match the world's best",
+      "l": "Hazen expects that once Americans understand the facts, their cities will make water quality, not just quantity, as good as any country's.",
+      "k": "join",
+      "b": "Rivers must be filtered and reservoirs judged by their death rates; the cost is modest; only good plants should be built; prevention comes first; and Albany proves it can be done. American waterworks already led the world in volume. The remaining step was quality, and the book is meant to push the public to take it.",
+      "q": "It may be confidently expected that when the facts are better understood and realized by the American public, we shall abandon the present filthy and unhealthy habit of drinking polluted river and lake waters",
+      "p": "Ch. I"
+     }
+    ]
+   }
+  ]
+ }
+}

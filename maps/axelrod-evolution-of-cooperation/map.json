@@ -1,0 +1,308 @@
+{
+ "slug": "axelrod-evolution-of-cooperation",
+ "title": "The Evolution of Cooperation",
+ "author": "Robert Axelrod and William D. Hamilton",
+ "year": "1981",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Science, vol. 211, 27 March 1981, pp. 1390 to 1396 (printed journal page numbers)"
+ },
+ "tree": {
+  "t": "Reciprocity lets selfish creatures evolve cooperation",
+  "l": "Even with no kinship and no concern for the group, cooperation can arise and last when individuals repay kindness with kindness and are likely to meet again.",
+  "b": "The paper takes Darwin's view that selection works on individuals, and asks how cooperation can exist at all if cheating always pays in the moment.\n\nThe answer comes from game theory. If two individuals face each other again and again, with no known last meeting, a simple rule of **reciprocity** (help those who helped you, hit back at those who cheated) can outcompete pure selfishness. The authors show how such cooperation starts, how it spreads, and why it holds once established.",
+  "q": "Darwin's emphasis on individual advantage has been formalized in terms of game theory. This establishes conditions under which cooperation based on reciprocity can evolve.",
+  "p": 1396,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Biologists long waved cooperation away as good for the species, until that idea collapsed and two new theories, kinship and reciprocity, had to fill the gap.",
+    "k": "context",
+    "b": "Before about 1960 many biologists assumed selection worked on whole populations or species, so cooperation seemed obviously useful and needed no explaining. Later reviews found little support for that **group-benefit** view: selection at the level of species is weak.\n\nThat left two newer explanations. **Kinship theory** (Hamilton's own earlier work) says genes can favor helping relatives who carry copies of them. **Reciprocation theory** (from Robert Trivers) says unrelated individuals can trade help. Most research had gone to kinship. This paper, by a political scientist (Axelrod) and an evolutionary biologist (Hamilton) at the University of Michigan, builds a formal theory of reciprocity.",
+    "q": "Before about 1960, accounts of the evolutionary process largely dismissed cooperative phenomena as not requiring special attention.",
+    "p": 1390,
+    "e": "A lichen is a fungus and an alga living as one, and fig wasps are the fig tree's only pollinators: partners with no family tie at all."
+   },
+   {
+    "t": "The dilemma makes cheating the default",
+    "l": "In the Prisoner's Dilemma each side does better by cheating, yet if both cheat both end up worse off than if they had cooperated.",
+    "b": "The authors use one game to capture the core problem of all social life: cooperating groups can gain things loners can't, but each member can gain even more by exploiting the others' effort.",
+    "c": [
+     {
+      "t": "Four payoffs define the trap",
+      "l": "Temptation beats reward, which beats punishment, which beats being the sucker, so defecting always looks better whatever the other does.",
+      "b": "Each player can **cooperate (C)** or **defect (D)**. Payoffs count as fitness, meaning survival and offspring.\n\n- **R**, reward: both cooperate.\n- **T**, temptation: you defect while the other cooperates.\n- **P**, punishment: both defect.\n- **S**, sucker's payoff: you cooperate while the other defects.\n\nThe game requires T > R > P > S, plus R larger than the average of S and T, so that taking turns exploiting each other can't beat steady cooperation.",
+      "q": "No matter what the other does, the selfish choice of defection yields a higher payoff than cooperation. But if both defect, both do worse than if both had cooperated.",
+      "p": 1391,
+      "e": "In the paper's figure the numbers are 5 for temptation, 3 for reward, 1 for punishment, and the sucker gets the least."
+     },
+     {
+      "t": "Meet once, and always-defect is unbeatable",
+      "l": "If two individuals never meet again, defecting every time is the only stable strategy, and evolution drives whole populations toward it.",
+      "b": "The key yardstick is the **evolutionarily stable strategy**: one that, once everyone uses it, can't be beaten by a rare newcomer playing something else.\n\nIn a one-shot game, nobody can do better against defectors than the punishment P that defectors already get from each other. So **ALL D** (always defect) is stable, and mutation plus selection push any mixed population toward it.",
+      "q": "A strategy is evolutionarily stable if a population of individuals using that strategy cannot be invaded by a rare mutant adopting a different strategy",
+      "p": 1392
+     },
+     {
+      "t": "A known last round unravels everything",
+      "l": "If both sides know exactly how many times they will meet, defecting on the last round pays, then on the one before, and so on back to the start.",
+      "b": "Repetition alone doesn't save cooperation. With a fixed, known number of meetings, the final one is just a one-shot game, so both defect. Knowing that, the second-to-last becomes the effective last round, and the logic rolls all the way back to the first move. ALL D stays the only stable strategy."
+     },
+     {
+      "t": "An uncertain future opens the door",
+      "l": "The model assumes that after each meeting there is some chance, called w, that the same pair will meet again, and this uncertainty is what makes cooperation possible.",
+      "k": "join",
+      "b": "One meeting and a known number of meetings both lead to pure defection. The authors' more realistic assumption is that the number of meetings isn't fixed: after each one there is a probability **w** of another.\n\nLifespan, mobility and health all affect w. ALL D is still stable for any w, but once w is high enough there is no single best strategy, and cooperating strategies get a real chance. The size of w, the weight of the future, runs through the rest of the paper."
+     }
+    ]
+   },
+   {
+    "t": "The game reaches from bacteria to people",
+    "l": "Any two organisms whose behavior affects each other's fitness can be playing this game, whether or not they have brains.",
+    "c": [
+     {
+      "t": "Strategy needs no brain",
+      "l": "Bacteria sense their chemical surroundings, respond to others, inherit those responses and affect others' fitness, so they can play.",
+      "b": "A strategy here is just an inherited rule for how to act depending on what has happened. Bacteria qualify, but their range is narrow: they can't remember long histories or tell who caused a change.\n\nFor example, some bacteria make toxins that spare their own strain. They could make more toxin when they sense hostile chemicals nearby, but they can't aim it at the particular offender. A nitrogen-fixing *Rhizobium* strain helps some host plants and acts as a pure parasite in others, apparently sorting partners only by species.",
+      "q": "To start with, an organism does not need a brain to employ a strategy.",
+      "p": 1392
+     },
+     {
+      "t": "Bigger brains play richer games",
+      "l": "Primates can remember more, judge whether they'll meet someone again, and above all tell individuals apart, which lets them reward one partner and punish another.",
+      "q": "The discrimination of others may be among the most important of abilities because it allows one to handle interactions with many individuals without having to treat them all the same",
+      "p": 1392
+     },
+     {
+      "t": "Any pair fits, even host and colony",
+      "l": "The two sides needn't be the same kind of creature or value things the same way, as long as each side's payoffs follow the dilemma's order.",
+      "b": "The model can describe two bacteria, two monkeys, or a bacterial colony living inside a primate host. Payoffs don't have to be comparable across the two sides. The model treats moves as simultaneous and in steps, but the authors note this changes little compared with continuous or turn-taking interaction."
+     },
+     {
+      "t": "One model covers the living world",
+      "l": "Because so many relationships fit the dilemma, results about reciprocity apply from microbes to humans, with recognition ability setting how far each can go.",
+      "k": "join",
+      "b": "Brainless bacteria show the game is about inherited rules, not intentions. Primates show how memory and recognition widen the options. The host and colony case shows the game works across species and unequal partners. Together they justify using one abstract model for symbioses, territories, disease and even chromosomes."
+     }
+    ]
+   },
+   {
+    "t": "TIT FOR TAT thrives among many rivals",
+    "l": "In computer tournaments against dozens of clever strategies, the simplest reciprocal rule scored best and eventually took over.",
+    "b": "This answers the first of three questions the authors pose: **robustness**, meaning which kind of strategy does well among a messy mix of others.",
+    "c": [
+     {
+      "t": "The simplest entry won round one",
+      "l": "Game theorists submitted 14 strategies for a 200-move tournament, and the winner was the shortest: cooperate first, then copy the other's last move.",
+      "b": "Axelrod ran a round-robin computer tournament with entries from economics, sociology, political science and mathematics, plus a random strategy. Some entries were elaborate, such as one that modeled the opponent statistically and used Bayesian inference to pick moves. **TIT FOR TAT**, submitted by Anatol Rapoport, beat them all.",
+      "q": "This strategy is simply one of cooperating on the first move and then doing whatever the other player did on the preceding move.",
+      "p": 1393
+     },
+     {
+      "t": "It won again against 62 informed rivals",
+      "l": "Even after everyone had seen the first results, a second round with 62 entries from six countries was won by TIT FOR TAT once more.",
+      "b": "Contestants now included computer hobbyists and professors of evolutionary biology, physics and computer science. Game length was made uncertain, averaging about 200 moves, matching the model's chance of meeting again. The analysis covered about 3 million choices."
+     },
+     {
+      "t": "Nice, provocable and forgiving",
+      "l": "TIT FOR TAT never cheats first, always hits back after a betrayal, and returns to cooperating right after one retaliation.",
+      "b": "These three traits explain its success. Being **nice** avoids starting needless fights. Being **provocable** stops others from exploiting it. Being **forgiving** lets a soured relationship recover instead of locking into endless mutual punishment.",
+      "q": "it was never the first to defect, it was provocable into retaliation by a defection of the other, and it was forgiving after just one act of retaliation",
+      "p": 1393
+     },
+     {
+      "t": "In simulated evolution it took over",
+      "l": "When strategies reproduced in proportion to their scores over many generations, weaker ones died out and TIT FOR TAT ended up as the whole population.",
+      "b": "This **ecological analysis** imagined future tournaments where each strategy's share grew with its past success. As poor performers disappeared, TIT FOR TAT kept doing well against the strong survivors and finally went to **fixation**, meaning it was the only strategy left."
+     },
+     {
+      "t": "Reciprocity does well in a varied world",
+      "l": "Winning twice and then taking over a simulated population shows that cooperation based on reciprocity is robust, not a fragile special case.",
+      "k": "join",
+      "b": "The first tournament showed simplicity can beat sophistication. The second showed the win survived rivals who knew what to beat. The three traits explain why. The evolutionary simulation showed that this success compounds over generations."
+     }
+    ]
+   },
+   {
+    "t": "Once common, TIT FOR TAT can't be invaded",
+    "l": "If partners are likely enough to meet again, a population of reciprocators can resist every possible mutant strategy.",
+    "b": "This is the second question, **stability**: once a strategy has taken over, can newcomers break in?",
+    "c": [
+     {
+      "t": "Only two challengers need checking",
+      "l": "Because TIT FOR TAT remembers only one move back, any invader's best options reduce to always defecting or alternating defect and cooperate.",
+      "b": "One cooperation from the other side resets TIT FOR TAT to its starting state, and one defection sets it to its after-a-defection state. An invader doing its best must act the same each time a state repeats. So a best invader that starts by cooperating just cooperates forever and can't beat TIT FOR TAT. One that starts by defecting either keeps defecting (ALL D) or alternates D and C. If neither of those can invade, nothing can."
+     },
+     {
+      "t": "The future must outweigh the temptation",
+      "l": "Reciprocity resists invasion only when the chance of meeting again is high compared with how much a single betrayal pays.",
+      "b": "Future payoffs are weighted by w, w squared and so on, so a lifetime of mutual cooperation is worth R divided by (1 minus w). Against that, ALL D gets the temptation once and then punishment forever.\n\nThe result: TIT FOR TAT can't be invaded if w is at least (T minus R) divided by (T minus P), and at least (T minus R) divided by (R minus S).",
+      "e": "With temptation 5, reward 3, punishment 1 and sucker 0, the chance of meeting again must be at least two in three."
+     },
+     {
+      "t": "Always-defect is stable too",
+      "l": "A world of pure cheaters also can't be invaded one mutant at a time, whatever the chance of meeting again.",
+      "b": "Stability isn't unique to TIT FOR TAT. A lone reciprocator among defectors gets the sucker's payoff once and then punishment, never doing better than the defectors. This raises the puzzle of how cooperation ever got started."
+     },
+     {
+      "t": "Stable exactly when the future is long enough",
+      "l": "TIT FOR TAT is evolutionarily stable if and only if the pair's interactions are likely enough to continue.",
+      "k": "join",
+      "b": "Reducing all rivals to two, then computing the threshold, gives a clean condition. Because ALL D is also stable, high w makes cooperation defensible but doesn't by itself explain how it arises.",
+      "q": "TIT FOR TAT is evolutionarily stable if and only if the interactions between the individuals have a sufficiently large probability of continuing",
+      "p": 1393
+     }
+    ]
+   },
+   {
+    "t": "Cooperation can start among cheaters",
+    "l": "Kinship and clustering give reciprocators a foothold in a world where nearly everyone defects.",
+    "b": "This is the third question, **initial viability**: how a cooperative strategy survives its first rare appearance.",
+    "c": [
+     {
+      "t": "Kinship changes the payoffs",
+      "l": "When partners are close relatives, each has a genetic stake in the other's gain, which can make cooperation pay outright.",
+      "b": "Counting payoffs by **inclusive fitness** (your own success plus a share of relatives' success, since they carry copies of your genes) rewrites the matrix. Often the temptation no longer beats the reward, and defecting against a defector no longer beats being the sucker, so cooperation is simply favored. Parent and offspring, or siblings, are the most promising pairs.",
+      "q": "Close relatedness of interactants permits true altruism",
+      "p": 1394
+     },
+     {
+      "t": "Kin cues grow into conditional cooperation",
+      "l": "Since relatedness is often uncertain, genes that cooperate only after cooperation is returned gain an edge, letting cooperation spread to less and less related partners.",
+      "b": "Unclear fatherhood and blurry group borders make relatedness uncertain. Any cue that tracks relatedness helps, and the simplest cue is whether the other cooperated back. Becoming more selfish after a bad response pays whenever kinship is low or doubtful. So cooperation turns **conditional**, and once w is high it no longer needs kinship at all.",
+      "q": "When a cooperative choice has been made, one cue to relatedness is simply the fact of reciprocation of the cooperation.",
+      "p": 1394,
+      "e": "Hermaphrodite sea bass pairs take turns laying eggs and fertilizing them, and split up if the roles aren't shared evenly. This may have begun when the species inbred and pairs were related."
+     },
+     {
+      "t": "Clusters of reciprocators can invade",
+      "l": "A small group of TIT FOR TAT players who mostly meet each other can outscore the surrounding defectors, even without kinship.",
+      "b": "Suppose a fraction **p** of a cluster member's interactions are with other members. Those meetings earn the full stream of mutual rewards. Meetings with outsiders cost only a sucker's payoff once. Defectors, meanwhile, rarely meet cluster members and still earn just punishment. If p and w are large enough, the cluster does better and can grow. Clustering often goes with kinship and the two reinforce each other, but it works on its own too."
+     },
+     {
+      "t": "Two doors into a world of defectors",
+      "l": "Related partners and tightly clustered partners each let reciprocity survive its rare beginnings, where a lone reciprocator would fail.",
+      "k": "join",
+      "b": "Kinship makes early cooperation pay directly. Conditional rules let it extend past kin. Clustering makes reciprocators meet each other often enough to profit. Each solves the same problem: a newcomer needs a real chance of meeting someone who will cooperate back."
+     }
+    ]
+   },
+   {
+    "t": "Nature shows the two conditions at work",
+    "l": "Real symbioses, territories and diseases behave as the theory predicts: cooperation needs a way to punish cheaters and a high chance of meeting again.",
+    "q": "The basic idea is that an individual must not be able to get away with defecting without the other individuals being able to retaliate effectively",
+    "p": 1395,
+    "c": [
+     {
+      "t": "Retaliation needs knowing who cheated",
+      "l": "To punish a defector you must find it again, so organisms either recognize individuals or limit how many partners they have.",
+      "b": "Higher animals recognize many individuals. Simpler organisms use substitutes that cut down the number of possible partners.",
+      "c": [
+       {
+        "t": "Stay in constant contact",
+        "l": "Living permanently with one partner removes the need to recognize anyone.",
+        "b": "Most cross-species partnerships work this way.",
+        "e": "A hermit crab and its sea anemone, a cicada and the microbes in its body, or a tree and the fungi on its roots."
+       },
+       {
+        "t": "Meet at a fixed place",
+        "l": "A fixed meeting spot makes sure the same partners keep meeting.",
+        "b": "Cleaner fish and shrimp that eat parasites off larger fish, even from inside the mouths of potential predators, live on coasts and reefs where animals keep home ranges. Such partnerships seem unknown in the free-mixing open sea."
+       },
+       {
+        "t": "Tell neighbors from strangers",
+        "l": "Stable territories split encounters into neighbors you'll meet often and strangers you probably won't, which reduces how much you need to recognize.",
+        "b": "Male territorial birds use songs to recognize neighbors. As the theory predicts, they react much more aggressively to a recording of an unfamiliar male's song than to a neighbor's."
+       },
+       {
+        "t": "Humans recognize faces",
+        "l": "People track huge numbers of individuals by their faces, a skill important enough to have its own brain machinery.",
+        "b": "In **prosopagnosia**, damage to a specific region on the underside of the brain's rear lobes leaves people unable to name others by their faces, with few other symptoms. That shows face recognition has dedicated brain resources.",
+        "q": "indicates that the recognition of individual faces has been an important enough task for a significant portion of the brain's resources to be devoted to it",
+        "p": 1395
+       },
+       {
+        "t": "Better recognition widens cooperation",
+        "l": "The more individuals a species can tell apart, the less it depends on location or constant contact, and the wider its circle of stable cooperation.",
+        "k": "join",
+        "b": "Constant contact, fixed places and territories all shrink the set of partners so that cheaters can't vanish into a crowd. Face recognition solves the same problem directly and on a large scale."
+       }
+      ]
+     },
+     {
+      "t": "Fig trees punish on the spot",
+      "l": "Fig wasps can't stay with one tree, so the tree retaliates at once: if a wasp lays eggs without pollinating, the tree drops the young fig and the wasp's young die.",
+      "b": "When partners aren't permanently paired, an immediate and drastic penalty can stand in for future retaliation."
+     },
+     {
+      "t": "Permanence breeds partners, transience breeds parasites",
+      "l": "Mutualisms appear where associations last, while free mixing and brief pairings tend toward exploitation and disease.",
+      "b": "Ant colonies, which stay in place, take part in many symbioses. Honeybee colonies, which move more, have no known partners but many parasites. One freshwater hydra passes its green algae to offspring through the egg and lives with them stably. Related hydras that pick up algae anew show signs that the algae act as parasites.",
+      "q": "Again, it is seen that impermanence of association tends to destabilize symbiosis.",
+      "p": 1395
+     },
+     {
+      "t": "A shrinking future invites betrayal",
+      "l": "When illness or age lowers the chance of future meetings below the threshold, reciprocating stops paying and partners turn on each other.",
+      "b": "Even microbes could respond to cues of falling w. A symbiont that can also spread to new hosts should switch from helping to exploiting when its host is badly hurt, gravely ill, or aging.\n\nThis fits observations: normal gut bacteria contribute to blood infection when the gut is perforated, and skin yeast like *Candida albicans* becomes invasive in sick or elderly people. Cancers caused by latent viruses may likewise tend to start at ages when passing to offspring becomes unlikely.",
+      "q": "Aging of a partner would be very like disease in this respect, resulting in an incentive to defect so as to take a one-time gain when the probability of future interaction becomes small enough.",
+      "p": 1395
+     },
+     {
+      "t": "Rival infections may turn disease acute",
+      "l": "A single infection should exploit its host slowly, but competition from a second pathogen may push it to exploit fast and hard.",
+      "b": "The virus behind Burkitt's lymphoma can either produce slowly (chronic mononucleosis) or fast (acute mononucleosis or lymphoma). Some evidence suggests the lymphoma is triggered when the host also catches malaria, perhaps racing malaria to be transmitted before the host dies. The authors offer this as a possible general rule for when diseases go chronic or acute."
+     },
+     {
+      "t": "Chromosomes may defect in aging eggs",
+      "l": "The authors speculate that chromosomes competing to enter the egg rather than be discarded face a Prisoner's Dilemma, which could explain why extra chromosomes rise with a mother's age.",
+      "b": "When an egg forms, one set of chromosomes is kept and the other thrown away in a **polar body**. Paired chromosomes usually do best by cooperating, but one that cheats first could get itself into the egg. If both try at once, the child may get an extra chromosome, as in Down syndrome. As the mother ages and future egg divisions become fewer, cheating would grow more tempting. The authors stress this is a guess.",
+      "q": "That this would occur is pure speculation",
+      "p": 1396
+     },
+     {
+      "t": "Cheaters must be findable and the future long",
+      "l": "Across all these cases, cooperation holds where defectors can be identified and punished and where partners expect to keep meeting, and it breaks down where either fails.",
+      "k": "join",
+      "b": "Recognition and its substitutes handle the first condition. Fig trees show instant punishment as a workaround. Permanent versus fleeting associations, aging partners, rival infections and possibly chromosomes all show what happens when the second condition weakens: helpers turn into exploiters."
+     }
+    ]
+   },
+   {
+    "t": "Social evolution has a ratchet",
+    "l": "Cooperation can creep into a selfish world but, once established with a long enough future, cannot be pushed back out.",
+    "k": "join",
+    "b": "The three answers combine into one history. Kinship and clusters let reciprocity start. Tournaments show it thrives among many strategies. The stability proof shows it holds once common. Applications show these conditions really operate in nature.",
+    "q": "The gear wheels of social evolution have a ratchet.",
+    "p": 1394,
+    "c": [
+     {
+      "t": "Defection is the starting state",
+      "l": "Always-defect is the original condition of life, and it resists any lone newcomer who mostly meets defectors.",
+      "b": "Because ALL D is stable no matter what w is, cooperation can't arrive one individual at a time. It needs kinship or a cluster to give newcomers partners who will reciprocate."
+     },
+     {
+      "t": "Clusters can break in but not break out",
+      "l": "A cluster of reciprocators can invade defectors, but no cluster of any strategy can invade an established population of nice reciprocators.",
+      "b": "Call a strategy **nice** if it never defects first. Two nice players earn R every move, the best possible against your own kind. An invading cluster's score is an average of how it does with itself and with the residents, and neither part can beat what the nice, stable residents already earn. So when w is high enough, TIT FOR TAT resists invasion even by whole clusters, while ALL D does not. That asymmetry is the ratchet."
+     },
+     {
+      "t": "Darwin's individualism is enough",
+      "l": "No appeal to the good of the group or species is needed: individuals pursuing their own advantage can arrive at cooperation.",
+      "b": "The paper opened by rejecting the old group-benefit view. It closes by showing that individual-level selection, formalized as a game, yields cooperation among unrelated individuals when the conditions are right."
+     },
+     {
+      "t": "Cooperation that needs no kinship or group",
+      "l": "Starting from pure selfishness, reciprocity can get a foothold, spread through a mixed population and then lock itself in for good.",
+      "k": "join",
+      "b": "Defection as the starting state explains why cooperation needs a special start. The cluster asymmetry explains why, once started and stable, it doesn't slide back. Darwin's individualism shows none of this requires anything beyond self-interest and a long enough shadow of the future.\n\nIn the authors' summary, reciprocity can get started in a mostly uncooperative world, thrive among a wide variety of strategies, and defend itself once fully established."
+     }
+    ]
+   }
+  ]
+ }
+}

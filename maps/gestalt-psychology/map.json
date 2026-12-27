@@ -1,0 +1,654 @@
+{
+ "slug": "gestalt-psychology",
+ "title": "Gestalt Psychology",
+ "author": "Wolfgang Köhler",
+ "year": "1929",
+ "kind": "book",
+ "themes": [
+  "Mind and consciousness",
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Horace Liveright 1929 first edition, via Project Gutenberg eBook #79014. The text has no page markers, so references give the chapter (Roman numeral) or the Preface."
+ },
+ "tree": {
+  "t": "Mind works by self-organizing wholes",
+  "l": "What we see, remember and do comes from the brain organizing itself into dynamic wholes, not from isolated sensations pushed along fixed nerve wires.",
+  "b": "Köhler attacks the two leading schools of 1920s psychology, behaviorism and introspectionism. He argues that both secretly share a 'machine' picture of the nervous system: separate local signals, kept in order by fixed paths, linked up by habit.\n\nAgainst this he puts the gestalt view. The organism answers a whole pattern of stimulation with a whole process that organizes itself, the way water or electric currents settle into orderly shapes without anyone laying down tracks. Perception, memory, understanding of others and finally 'insight' are all treated as examples of this self-organizing dynamics.",
+  "q": "the organism reacts to an actual constellation of stimuli by a total process which, as a functional whole, is its response to the whole situation.",
+  "p": "Ch. IV",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Köhler wrote this in English in 1928, as a German visitor answering American behaviorism, and dedicated it to Max Wertheimer.",
+    "k": "context",
+    "b": "Gestalt psychology began in Germany with Wertheimer's 1912 experiments on apparent movement, building on von Ehrenfels' idea of 'form qualities'. Köhler, Wertheimer and Koffka were its leaders. Köhler was known for his studies of problem-solving in apes.\n\nHe wrote the book in Sweden, calling it an incomplete portrait of an incomplete science. In America the first question put to a foreign psychologist was what he thought of behaviorism, and the opening chapters are his answer.",
+    "q": "it has developed into such a fundamentalism that I felt myself forced to clear my way for a certain liberalism to which I am accustomed in science.",
+    "p": "Preface"
+   },
+   {
+    "t": "Direct experience is legitimate evidence",
+    "l": "Every science, physics included, starts from what someone directly sees and feels, so psychology may use experience too.",
+    "b": "Behaviorists said psychology should drop 'direct experience' (what a person actually sees, hears and feels) and study only measurable behavior. Köhler grants that much introspection was sterile, but he denies that experience as such is unscientific. He then asks how a young science should copy physics, and proposes a bridge from experience to the hidden brain processes behind behavior.",
+    "c": [
+     {
+      "t": "The naive world comes first",
+      "l": "We begin with the world as we find it, and the physicist's world of atoms is built later by inference from it.",
+      "b": "Köhler describes his own scene: a blue lake, a cool gray stone, a memory of Lake Michigan, a nagging worry about his deadline. Science later teaches that colors, and even shape and weight, depend on processes in our body. So the physical world has to be *constructed* as something separate from experience.\n\nBut that construction always starts from, and keeps relying on, the experienced world.",
+      "q": "There seems to be a single starting point for psychology, exactly as for all the other sciences: the world as I find it, naïvely and uncritically.",
+      "p": "Ch. I",
+      "e": "A child knows chairs and Christmas joy long before hearing of electrons."
+     },
+     {
+      "t": "The behaviorist case against experience",
+      "l": "Behaviorists said introspection gave quarrels and trivia, disturbed what it watched, and dealt with private, undefinable facts.",
+      "b": "Köhler states the case fairly:\n\n- Introspectors disagreed even about whether mental images exist, and filled pages on trivia like comparing two tones.\n- Observing a feeling changes it, since joy fades when you inspect it.\n- Words for experiences like 'confusion' cannot be defined, only pointed at.\n- My experience is private: I can never know your red is my red.\n\nSo behaviorists proposed treating the subject like any physical system: give stimuli, record reactions, including speech as mere sounds.",
+      "q": "psychology, so far as it deals with direct experience by the method of introspection, has not only been a complete failure; it has also become boresome",
+      "p": "Ch. I"
+     },
+     {
+      "t": "The same charges hit physics",
+      "l": "A physicist reading a dial is also observing his own experience, yet physics works, so those objections cannot be decisive.",
+      "b": "Every measurement in physics ends with someone seeing a needle on a scale, which is direct experience. Physical definitions finally end in pointing to where something can be observed. Two physicists never see 'the same' galvanometer, only two private results of their own brain processes. Observer and observed belong to the same organism in physics too.\n\nThe behaviorist also cannot prove the physical world exists, yet assumes it happily. Science may postulate other minds just as it postulates physical things, whenever that makes work simpler and more productive.",
+      "q": "Therefore, the exactness of my physical observation cannot depend upon my avoidance of “direct experience” in physics. I do not avoid it, for I cannot avoid it.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Objective in experience, subjective in origin",
+      "l": "A chair looks 'out there' even though it depends on brain processes, and mixing up these two meanings causes endless confusion.",
+      "b": "'Objective' can mean a felt quality: the chair simply *is there*, outside, hard and brown. 'Subjective' can also mean genetic dependence: the experienced chair is the end product of processes in my organism.\n\nBoth are true at once. Introspectionists wrongly concluded the chair must be a subjective illusion, and behaviorists mocked them for chasing ghosts. Some experiences, like a needle prick, sit in between, but things and their movements reach almost perfect objectivity.",
+      "q": "The simple truth is that some of the experiences depending upon processes in my physical organism have the character of “objectivity,” whereas others, depending upon other processes in the same organism, have a “subjective” character",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Imitate physics in its youth",
+      "l": "Psychology should copy what young physics did, careful qualitative discovery and bold hypotheses, not just the polished measuring of mature physics.",
+      "c": [
+       {
+        "t": "Measuring comes after discovering",
+        "l": "Exact physical measurement grew out of earlier rough, qualitative observations that showed what was worth measuring.",
+        "b": "Oersted first *saw* a magnet deflect near a current before currents could be measured. Röntgen explored X-rays qualitatively before they became a measuring tool. Cavendish compared electrical resistances by the shocks he felt in his own arms, which was sound for a young science.\n\nPsychology mostly lacks that first qualitative knowledge, so gathering it is the main task.",
+        "q": "If we wish to imitate the physical sciences, we must not imitate them in their contemporary, most developed form; we must imitate them in their historical youth",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Blind measurement misses the process",
+        "l": "Numbers like IQ scores can be useful but tell us nothing about the processes that produce them.",
+        "b": "Fechner measured sensations before anyone knew what was being measured, and thousands of experiments came to little. Intelligence tests predict school success, but the same score can hide very different mixes of intelligence, accuracy, ambition and fatigue.\n\nPhysicists ask about the *nature* of things: is light a wave, and which way does it oscillate? Measurement serves those questions.",
+        "q": "Instead of imitating the very kernel of physics, we assume merely the outer, quantitative form of exact science.",
+        "p": "Ch. II",
+        "e": "Imagine studying motors only by their weight, surface heat and speed, combining these into a 'power score', and never opening one up."
+       },
+       {
+        "t": "Counting can narrow what we see",
+        "l": "Animal experiments that only count a few allowed responses throw away the rich behavior that might suggest new problems.",
+        "b": "To get countable cases, experimenters restrict animals to two or three possible reactions. Used alone, this hides everything else. Watson's informal observations of children taught more than columns of figures. One critic said Köhler's ape studies 'missed the point' by lacking statistics. To Köhler that meant missing what the work was about: the *forms* of intelligent behavior.\n\nObservable behavior also has qualities, like a playful versus serious puppy or a shaky voice, that must be recognized before anything can be measured.",
+        "q": "Let us apply it, but not before we know by qualitative analysis where to find good problems for quantitative research.",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Guess boldly about the hidden middle",
+        "l": "The real job is to invent testable hypotheses about the unknown brain processes between stimulus and response.",
+        "b": "Productive method swings between bold hypothesis and observation, as when Arrhenius proposed that dissolved molecules split into ions and then tested the optical consequences.\n\nBehaviorism has only two ideas about the inner side, the reflex and the conditioned reflex, and treats them as final truth. Even a soap bubble shows richer kinds of physical behavior than the nervous system as behaviorists picture it.",
+        "q": "between the two terms of the sensori-motor circuit there is more terra incognita than was on the map of Africa sixty years ago.",
+        "p": "Ch. II",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Experienced order mirrors brain order",
+      "l": "The structure of what we experience matches the structure of the brain processes behind it, so experience can hint at those processes.",
+      "b": "Köhler extends a principle from Hering: experiences and their brain processes should share the same systematic order, which he calls *isomorphism*. If one loudness lies between two others, its process lies 'between' theirs too.\n\nHe pushes this to concrete order. Seen symmetry, seen 'betweenness', temporal order, and things felt as 'belonging together' all have matching functional order in the brain.\n\nOne consequence: a subject's words are as good a symbol of his brain processes as of his experience. A chick choosing the brighter of two grays and a person saying 'this one is brighter' are equally valid data.",
+      "q": "to a context, experienced as “one thing” belonging together, there corresponds a dynamical unit or whole in the underlying physiological processes",
+      "p": "Ch. II",
+      "e": "While Köhler writes, a neighbor's shrill singing is heard at the same moment but felt as not belonging to his sentence."
+     },
+     {
+      "t": "Experience as a window on the brain",
+      "l": "Taken together, these points let psychology use plain experience to build and test hypotheses about hidden brain dynamics.",
+      "k": "join",
+      "b": "Experience is the raw material of all science. The behaviorist objections prove too much, and the objective/subjective confusion is cleared up. A young science must begin qualitatively and guess boldly about what is hidden. Isomorphism supplies the guide for those guesses: the order we observe in experience points to the order of processes in the brain.",
+      "q": "There is no reason at all why the construction of physiological processes directly underlying experience should be impossible, if experience allows us the construction of a physical world outside, which is related to it much less intimately.",
+      "p": "Ch. II"
+     }
+    ]
+   },
+   {
+    "t": "The rival schools share one machine creed",
+    "l": "Introspectionists seem to defend experience, but they throw most of it away using the same physiology behaviorists assume.",
+    "b": "Introspectionism trained observers to strip away 'meaning' and report bare sensations. Köhler shows that what it kept and what it discarded was decided by a hidden theory of how nerves work, and that theory is the behaviorists' theory too.",
+    "c": [
+     {
+      "t": "Constancies defy the retina",
+      "l": "Things keep their size, shape and lightness as we see them even when the images on our retina change a lot.",
+      "b": "- A man walking from ten yards to five does not seem to grow, though his retinal image quadruples.\n- Plates across the table look round, though their images are ellipses.\n- White paper in shadow stays white, and black paper in sunlight stays black, even when the black reflects more light.\n- Objects don't jump when we move our eyes, and speed looks the same at different distances.\n\nViewed through a hole in a screen, which hides the surroundings, these effects shrink, and the patches match their retinal images.",
+      "q": "There is practically no field of vision which does not exhibit some of the facts we are discussing.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Introspection blames these on learned meaning",
+      "l": "Introspectionists said constancies are learned knowledge about 'real' sizes and colors laid over the pure sensations.",
+      "b": "On this 'meaning theory', we have seen countless times that distant things are 'really' bigger, so we come to see the learned size instead of the sensed one. The screen works because it hides the cues that call up this knowledge. Even seeing *objects* at all was put down to learning. The same story covered optical illusions and apparent movement.\n\nOnce an experience was labeled 'meaning', introspectionists lost interest in it, as if it belonged to astronomy.",
+      "q": "meaning transforms sensations into “things.”",
+      "p": "Ch. III"
+     },
+     {
+      "t": "The meaning theory is an untested shield",
+      "l": "The meaning explanation was never tested, because it existed to protect a prior belief about what true sensations must be.",
+      "b": "For constancy and similar facts, no one had shown that learning produces them. It was only a hypothesis, and explaining a fact this way killed all interest in testing it. Psychologists grew irritated when it was questioned, a sign it guarded something deeper. If the meaning theory were wrong, these facts would be genuine sensory experience and would tell a very different story about how perception works.",
+      "q": "the meaning theory serves as a defensive bulwark for his quite definite and special ideas about sensory facts",
+      "p": "Ch. III"
+     },
+     {
+      "t": "The hidden creed: sensation is local",
+      "l": "Introspectionists assumed true sensations depend only on the local stimulus at one point and cannot be changed by attitude.",
+      "b": "Why prefer the rare laboratory experience over everyday seeing? Because it matches the retinal image. Yet the 'pure' grays seen by introspecting are just as changeable, since they vanish when you look normally.\n\nIsolation's effect has two possible explanations. Either true sensation is local and meaning comes from the surroundings, or natural experience itself depends on the whole field. Introspection never considered the second. Köhler calls this the *constancy hypothesis*: a fixed link between local stimulus and local experience.",
+      "q": "A decisive motive in introspectionism is the belief that true sensations are independent of subjective attitude and depend only upon local stimulation as purely local experiences.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Same physiology as reflex and conditioning",
+      "l": "Local sensation needs isolated nerve lines, which is half a reflex arc, and 'meaning' is just new connections, which is conditioning.",
+      "b": "Behaviorism explains order with reflex arcs, fixed paths from receptor to effector, plus conditioning, which builds new connections higher up. Introspectionism's rules for true sensation need isolated conduction from each retinal point, plus learned connections that add meaning. The two pictures are the same. Introspection claims physiology as its servant, but physiology is in charge.",
+      "q": "A foreign judge has the chair. He examines direct experience beforehand, convicts most of it, and sends it away for correction by a special procedure. This judge is a physiologist!",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Exiling daily life bred behaviorism",
+      "l": "By declaring everyday experience untrue, introspection made psychology irrelevant and invited the rejection of all experience.",
+      "b": "Millions live among objects, sizes and speeds as they naively appear and never meet 'pure sensations'. A psychology of rare laboratory sensations could never lead back to the world we live in. Since introspectionists claimed theirs was the only scientific approach to experience, people concluded experience was unfit for science altogether.",
+      "q": "This reaction had to come. It has come in the form of behaviorism.",
+      "p": "Ch. III"
+     },
+     {
+      "t": "A family quarrel over shared assumptions",
+      "l": "The two schools fight over method while sharing the same unexamined theory of nerve processes and the same conservatism.",
+      "k": "join",
+      "b": "Both assume order comes from fixed connections and change from altered conductivity. Both treat new observations defensively, reducing everything to 'nothing but' the old story. The questions they never quarrel over, about what kind of process underlies experience, are where gestalt psychology begins.",
+      "q": "They are so much alike in their fundamental opinions and in their general attitudes, that all their wrangling seems like a family quarrel to the onlooker.",
+      "p": "Ch. III"
+     }
+    ]
+   },
+   {
+    "t": "Order can come from free dynamics",
+    "l": "Orderly processes need not be forced by fixed tracks, because interacting forces left alone tend to settle into order.",
+    "b": "Köhler traces the machine picture to an ancient belief that nature left to itself produces chaos. He then shows from physics that it doesn't, and proposes a third kind of order for the nervous system.",
+    "c": [
+     {
+      "t": "Machine theory: order by fixed tracks",
+      "l": "The traditional view says nerve processes stay orderly only because rigid anatomical paths force them to.",
+      "c": [
+       {
+        "t": "Forces versus fixed conditions",
+        "l": "In any physical system, what happens depends on the forces at work and on fixed constraints, in varying proportions.",
+        "b": "Some conditions are constants of the material, like an electron's charge. Others are *topographical*: the layout of conductors, walls and channels. In an atom or molecule the forces themselves shape what happens. In a steam engine the cylinder walls let the steam push the piston only one way.\n\nMan-made machines are the extreme case. Forces supply motion, and the arrangement dictates its direction.",
+        "e": "A railway engine's power decides how fast the train goes, but the rails alone decide where."
+       },
+       {
+        "t": "From crystal spheres to nerve tracks",
+        "l": "Since Aristotle, people have explained natural order by hidden machinery, from crystal spheres carrying stars to nerve paths.",
+        "b": "Aristotle fixed the stars on turning crystal spheres so they could not wander. Galileo's discoveries frightened people partly because they showed a sky full of change. Descartes explained the body as channels and connections.\n\nNeurology kept this habit. To keep vision orderly, each retinal point must have its own insulated line to the brain, and learning lays down one preferred path among many.",
+        "q": "There is a deep longing for rest and safety in man.",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "The result: a dead mosaic",
+        "l": "If only tracks matter, experience is a mosaic of independent local bits, and psychology shrinks to listing stimuli and responses.",
+        "b": "Several consequences follow:\n\n- Every performance must be either inherited wiring or learned wiring, which is the old dispute of nativism versus empiricism.\n- The sensory field is a summed mosaic, rigid and poor, with no organization.\n- Attitude cannot change sensation.\n- The relations between stimuli, which decide everything in real physical interaction, play no role at all.\n\n'Stimulus and response' becomes the whole formula.",
+        "q": "So it becomes an indifferent stage for actors indifferent to the stage as well as to each other.",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "Order by shutting out dynamics",
+        "l": "Machine theory gets order only by blocking interaction, so it cannot explain any order that arises from interaction itself.",
+        "k": "join",
+        "b": "Fixed conditions plus an old fear of chaos lead to a dead mosaic. Admitting a little 'irradiation', or leakage between nerve lines, only makes the machine sloppier. It does not add any way of producing order.",
+        "q": "In pipes, order is produced by exclusion of dynamical interaction; whatever distribution may result in the “dynamical case” is produced by dynamics itself.",
+        "p": "Ch. IV"
+       }
+      ]
+     },
+     {
+      "t": "Undisturbed dynamics produces order",
+      "l": "When forces in a system interact freely, without outside shocks, the system tends toward an orderly, balanced state.",
+      "b": "Remove a water pipe and a drop moves by the sum of all the pressures on it. Its path is still determined, now by the whole situation. Chaos comes from random blows from outside, not from interaction as such.\n\nExamples: the solar system keeps order with no spheres. Atoms form neat molecules. Loose wires carrying current swing parallel. A drop of oil in a liquid of equal density becomes a perfect sphere. Following Mach, orderly states are those where internal stresses are most balanced, so systems drift toward them.",
+      "q": "Dynamical interaction, undisturbed by accidental impacts from without, leads to orderly distribution, though there are no special preëstablished arrangements.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Facts that defeat the machine picture",
+      "l": "Many sensory facts show local experience depending on the whole pattern of stimulation, which isolated wires cannot produce.",
+      "b": "- Young chicks show brightness constancy nearly as good as adults, and two-year-olds and young apes show size constancy, so meaning cannot be the cause.\n- Almost everyone accepts color contrast as interaction in the nervous system, so the point-to-point principle is already given up.\n- Analyzing a chord changes what we hear under constant stimulation, so attitude does alter sensation.\n- A figure flashed in the dark seems to expand and approach. Two touches felt together seem closer than two felt in slow succession.\n- Two lights flashed in turn are seen as *one thing moving*. Wertheimer's study of this began gestalt theory.",
+      "q": "If the machine theory did not have its inordinate historical prestige, no one would hesitate to take these observations as evidence of dynamical interaction within the field.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Contours survive through separating forces",
+      "l": "Shapes keep sharp edges without insulated wires because brightness differences create forces that keep neighboring processes apart.",
+      "b": "If brain processes interact freely, why don't letters blur into the page? Köhler suggests that processes for areas of different brightness repel at their contact, like oil and water. Liebmann found that areas differing only in color, at equal brightness, do blur into each other, while tiny brightness differences give sharp edges.\n\nIn a uniform field, dynamics also keeps a circle symmetrical with no special wiring. Where machine theory looks most convincing, dynamics gives the same result.",
+      "e": "A red shape on a green background of exactly equal brightness looks oddly fuzzy at its edge."
+     },
+     {
+      "t": "The defenses of machines fail",
+      "l": "Common arguments for machine theory, like convenience or the all-or-none law, don't settle the question.",
+      "b": "- Convenience is no argument, and explaining order by arrangement only hands the problem to embryology.\n- The blood carries substances everywhere through general channels, yet each tissue takes what it needs by chemical relations, an orderly system without one tube per substance.\n- The all-or-none law for single fibers still leaves the density and frequency of activity open to dynamics.\n- Gray matter, unlike insulated fibers, allows mutual influence.\n- Constancy matches physical objects, not retinal images, which machine theory can't explain anyway."
+     },
+     {
+      "t": "Dynamical self-distribution, a third way",
+      "l": "Köhler proposes that the visual field's order results from interaction itself, neither inherited wiring nor learned wiring, and with nothing mystical.",
+      "k": "join",
+      "b": "Machine theory explains order only by excluding dynamics. Physics shows free dynamics produces order. Sensory facts demand dependence on the whole pattern, and contours show how structure can survive. So the field at rest is a balanced distribution of forces, and when changing it is a developing one. The whole still depends on conditions, like the retinal pattern, just as current in a wire network depends on where the electrodes are.\n\nThis is harder than machine theory, because the real properties of the processes now matter and must be inferred from experiments.",
+      "q": "these concepts do not contain a single thought in the direction of vitalism",
+      "p": "Ch. IV"
+     }
+    ]
+   },
+   {
+    "t": "Perception organizes itself into wholes",
+    "l": "The visual field arrives already divided into things and groups, by laws of sensory dynamics rather than by learning.",
+    "b": "Two kinds of order exist in vision. One keeps each point in its place, which machine theory worried about. The other, which most psychologists overlooked, makes some areas belong together as bounded units set apart from their surroundings.",
+    "c": [
+     {
+      "t": "Segregated wholes are original",
+      "l": "We see units standing out from their surroundings before, and without, knowing what they are.",
+      "c": [
+       {
+        "t": "Unknown things still stand out",
+        "l": "Something strange in the mist is seen as one thing long before we know what it is.",
+        "b": "The meaning theory says we see a pencil as a unit because we have handled pencils. But walking at night, Köhler often had an unrecognized whole before him for minutes. A more general version says we learned that patches of similar color move together. That also fails, as the next idea shows.",
+        "q": "we ask about the meaning or the use of that something, demonstrating by our very question that segregation is independent of knowledge and meaning.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Groups form without moving together",
+        "l": "Separate dots and stars form groups even though experience shows their members usually move independently.",
+        "b": "Cassiopeia and the Dipper stand out as groups, though all fixed stars move together. Five flies on a desk scatter separately, yet similar separate items still group. A group can sit inside a bigger whole, like dots forming a numeral, much as atoms sit inside a molecule.",
+        "e": "In a color-blindness test, normal eyes see dots of one hue group into a number, while a color-blind person with the same knowledge of numbers sees no number at all."
+       },
+       {
+        "t": "Birds and new patients group too",
+        "l": "Jays pick out a food pot only when it stands apart as a group, and people seeing for the first time already see 'something'.",
+        "b": "In Hertz's experiments a jay watched food hidden under one of several upturned pots. If the pot sat in a regular line, the bird chose at random even with wide spacing. If grouping set it apart, the bird went straight to it, even when it touched a ring of twelve others forming a closed ellipse. Total grouping mattered, not single distances.\n\nPatients born blind and given sight after an operation cannot name forms they knew by touch, but they understand the question 'what is that thing?', because a unit is already there.",
+        "q": "Thus elementary organization is an original sensory fact.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Meaning follows organization",
+        "l": "Meaning does not create units; it settles into units that natural organization has already formed.",
+        "k": "join",
+        "b": "Unknown things, independent groups, birds and newly sighted patients all point the same way: units exist before knowledge. Learning then attaches names and uses to them, just as the color green gains meanings without being created by them.",
+        "q": "meaning follows the lines drawn by natural organization. It usually enters into segregated wholes.",
+        "p": "Ch. V"
+       }
+      ]
+     },
+     {
+      "t": "Grouping obeys laws, in space and time",
+      "l": "Similarity, nearness and simple closed shapes decide which parts group together, and the same rules work for sounds and movements.",
+      "b": "Following Wertheimer:\n\n- Similar items group apart from dissimilar ones.\n- Relatively near items group together.\n- Simple, regular, closed wholes form more readily than broken, open ones, like surface tension favoring certain shapes.\n- Parts that start moving together become one moving whole.\n\nTime works the same way. Taps grouped by pauses are heard as groups, and a light tracing a path in the dark is seen as three or seven movements, never fifty-three.\n\nExplaining grouping by eye movements or muscle feelings only moves the problem, since those would have to be organized already.",
+      "q": "We may say that simple and regular wholes, or closed areas, are formed more easily and more generally than irregular, or “broken,” and open wholes.",
+      "p": "Ch. V"
+     },
+     {
+      "t": "The retina holds no wholes",
+      "l": "Light reaching the eye is an unorganized mass of points, so every whole we see is built by the nervous system.",
+      "c": [
+       {
+        "t": "The experience error",
+        "l": "We wrongly read our seen wholes back into the stimulus, as if the retina held 'the image of a sheep'.",
+        "b": "Each patch of a sheep's coat reflects light on its own, with no more link to its neighbor than to the grass. The retina is a mosaic of independent spots. Talking of 'the retinal process for an object' quietly assumes the organization that needs explaining. Köhler sets this beside the familiar 'stimulus error', which confuses knowledge of stimuli with experience.",
+        "q": "It occurs when we unintentionally attribute certain properties of sensory experience to the actual constellation of stimuli",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Organization rebuilds what light scatters",
+        "l": "Because grouping follows the relations of similarity and nearness that light preserves, it usually reconstructs real objects.",
+        "b": "Objects mostly have uniform surfaces with a break in properties at their edges. Man-made things are shaped to be seen. So the brain's grouping, working only from relations between stimuli, usually recovers real units. That makes organization biologically more important than fine detail: color-blind people cope fine because brightness differences suffice for organization.\n\nPhysics depends on it too. Apparatus, scale and needle are all segregated wholes in the physicist's field.",
+        "q": "So we have no organization at all in retinal stimulation, no wholes, no groups, no segregation.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Camouflage shows the mismatch",
+        "l": "Seen wholes and physical objects sometimes part ways, as camouflage and puzzle pictures exploit.",
+        "b": "Constellations group parts that have nothing to do with each other physically. An unknown blob can later split into one familiar thing and part of another. Wartime painters broke up guns and ships with patches that merged into sea and land, destroying them as visual objects.",
+        "q": "Camouflage is a difficult art.",
+        "p": "Ch. V"
+       },
+       {
+        "t": "Made inside, yet often truer",
+        "l": "Organization is the nervous system's own achievement, yet it can tell more about the world than raw light does.",
+        "k": "join",
+        "b": "Gestalten do not flow in from outside; Köhler calls that claim absolutely wrong. The retina is unorganized, and organization usually matches objects but can fail. Like a screen placed at the right distance from a lens, a later stage can give a sharper picture than the first messengers.",
+        "q": "sensory organization may give us a “truer” picture of the world around us in some respects than the rays of light",
+        "p": "Ch. V"
+       }
+      ]
+     },
+     {
+      "t": "Form belongs to segregated wholes",
+      "l": "Shape is not printed on the retina; an area has real form only when it is organized as a whole.",
+      "b": "The gestalt problem began with von Ehrenfels, who noticed qualities that belong to areas rather than points. In German 'Gestalt' means both shape and a whole that has a shape. Köhler uses it for any segregated whole, and more broadly for any process that distributes and regulates itself according to the whole situation.",
+      "q": "We formulate the general theorem that real form depends upon the segregation of corresponding wholes.",
+      "p": "Ch. VI",
+      "c": [
+       {
+        "t": "Qualities that exist only over areas",
+        "l": "Turbidity, roughness, regularity and a melody's minor character exist only across extended regions, never at a point.",
+        "b": "Look at soapy water through a small hole and you see a plain gray; the cloudiness vanishes. Roughness belongs to a touched surface or to a rolled R, not to any single point. 'Symmetrical', 'graceful', 'round', a dance or a creeping animal: all belong to wholes.\n\nVon Ehrenfels and the Graz school treated these as extras built on top of sensations. For Köhler they arise together with color as phases of one process.",
+        "e": "A minor melody stays minor in every key, though no single note carries the minor quality."
+       },
+       {
+        "t": "Real form flips with organization",
+        "l": "The same lines give one shape or another depending on which area becomes the whole; the other area becomes formless.",
+        "b": "On a sea chart where water is shaded like land, you may see strange shapes for the Adriatic and fail to see Italy at all. An ambiguous cross shows either four slender arms or four broad sectors, never both. Rubin found that people who saw one version later failed to recognize the pattern when the other appeared. A street of houses has form while the bright sky between them has none.",
+        "q": "In our example, so long as the Mediterranean “has form,” the area corresponding to Italy is formless and vice versa.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Training does not plant hidden forms",
+        "l": "Even hundreds of exposures to a small figure did not make people see it hidden inside larger drawings.",
+        "b": "Gottschaldt showed small figures 3 times, then to new subjects 520 times, before showing larger drawings that contained them. In over 90 per cent of trials the learned figure was not seen. The few successes came from subjects who suspected the aim and looked for it.\n\nFamiliar letters like E, H, K and 4 stay hidden in suitable patterns, but a 4 crossed by lines that don't absorb its parts is seen at once. Explaining form by memory is also circular: recall is triggered mostly by the form of a whole, so it can't create form.",
+        "q": "If such an influence exists, it must be restricted to rather special cases.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Figure and ground",
+        "l": "The area with form looks solid and stands forward, while the rest becomes a loose background flowing behind it.",
+        "b": "Rubin named this the figure character and the ground character. When the ambiguous cross flips, solidity switches to the other area. The difference has functional effects: color constancy is stronger on figure, a faint spot is harder to detect on figure, and after-images are more vivid there."
+       },
+       {
+        "t": "Form is a supralocal brain fact",
+        "l": "Because form belongs to whole areas, its brain basis must be a property of an extended, self-distributed process.",
+        "k": "join",
+        "b": "Area qualities, flipping forms, the failure of training and the solidity of figures all mark form as a property of segregated wholes. Its basis must therefore develop with the organization of a whole across an area. Only dynamical self-distribution offers hope of explaining it.",
+        "q": "Evidently, one cannot understand “form” from the viewpoint of mosaic theory",
+        "p": "Ch. VI"
+       }
+      ]
+     },
+     {
+      "t": "Wholes survive a change of all their parts",
+      "l": "A shape or tune stays the same when its color, size, place or key changes, because it depends on relations.",
+      "b": "Only the special relations between stimuli that decide segregation must be kept. A chick trained to peck the darker of two grays, when shown that gray beside a still darker one, mostly picks the new darker gray. It learned 'the dark side of the pair'. Apes did the same with size and color.\n\nSuch transposition is natural in balanced physical systems. Scale all forces equally and the balance holds. Between two salt solutions, which side is electrically positive depends only on their ratio of concentrations.",
+      "q": "To be “the electropositive side” of such a physical system is no less a gestalt property in a definite electrochemical whole than to be “the dark side” is a gestalt property in a sensory pair.",
+      "p": "Ch. VI"
+     },
+     {
+      "t": "Attitude can really reshape organization",
+      "l": "Choosing to group things differently, or simply staring long, actually transforms the seen organization.",
+      "b": "Picking out certain lines of a symmetric figure makes a new figure appear, and its seen center really shifts. Staring at a reversible pattern makes it flip more and more often, until it is rotated to a fresh position. Köhler reads this as organized processes tiring their own path, like a battery's current polarizing its electrodes.\n\nGestalt analysis does not neglect parts. The real parts of the field are its segregated wholes and sub-wholes, while 'sensations' exist only in theory.",
+      "q": "From the viewpoint of gestalt psychology a change of attitude involves a definite physiological stress exerted upon a sensory field by processes originating in other parts of the nervous system",
+      "p": "Ch. V"
+     },
+     {
+      "t": "Stimulus, then organization, then reaction",
+      "l": "Organisms respond not to stimuli but to the organized field the nervous system builds from them.",
+      "k": "join",
+      "b": "Original segregation, laws of grouping, an unorganized retina, form as a property of wholes, transposition and attitude effects all show a middle stage between input and output. Even the first eye movements follow the boundaries of wholes.\n\nCalling 'a female' the stimulus for a male bird hides the whole problem of organization.",
+      "q": "Constellation of stimuli--Organization--Reaction to results of organization",
+      "p": "Ch. V",
+      "e": "If a factory makes nitric acid and then dissolves silver with it, nobody says the silver reacted to nitrogen, hydrogen and oxygen."
+     }
+    ]
+   },
+   {
+    "t": "Self, others and memory share one field",
+    "l": "The same organizing dynamics extend to the self, to how we understand other people, and to how memory works.",
+    "b": "Köhler widens the 'field' from vision to the total field, which includes our own body and feelings, other people, attitudes and the traces left by past processes.",
+    "c": [
+     {
+      "t": "The self is one object in the field",
+      "l": "Things look outside us because our experienced body is itself one object among others in the same experienced space.",
+      "b": "Some find it puzzling that brain processes yield a world 'out there'. But my seen hand, arm and nose are segregated wholes like the pencil and the book, and the pencil is outside them as it is outside the book. The puzzle mixes experienced space with the physicist's space, where the brain sits in a skull.\n\nThe self also takes part in field dynamics. Moving surroundings make us feel ourselves turning, as passing clouds make the moon seem to race. The self joins groups too, like 'us two' walking behind another pair.",
+      "q": "To some extent my body, to which common speech frequently refers as “I,” is a group of visual experiences just as other things are.",
+      "p": "Ch. VII"
+     },
+     {
+      "t": "Stresses run between self and world",
+      "l": "Most of experience is organized as a directed tension from the self toward or away from something.",
+      "b": "Liking, hating, attending, admiring, being frightened away: all have this two-poled, directed structure. Köhler compares it to a field of force between regions of different potential. It depends on the actual situation, inner and outer, rather than on preexisting instincts: hunger needs a hungry body, and loneliness after weeks alone drives us toward even strangers.\n\nThese attitudes also shape grouping. Two people arguing against a third form 'two against one' whatever the seating, and bridge players pair up across the table.",
+      "q": "the most compulsory organization which can occur in experience is a dynamical event or attitude, consisting of one member from which it issues, and another one toward which it is directed.",
+      "p": "Ch. IX"
+     },
+     {
+      "t": "We see others' minds in their behavior",
+      "l": "We grasp other people's feelings largely by directly perceiving the shape of their behavior, not by reasoning from our own case.",
+      "c": [
+       {
+        "t": "Reasoning by analogy fails",
+        "l": "The idea that we infer or associate others' feelings from our own bodily experience doesn't fit the facts.",
+        "b": "Philosophers said we reason by analogy, and psychologists said associations make faces look friendly. But:\n\n- We grasp traits we have never had ourselves.\n- We rarely see our own angry face, so it can't be linked to our anger.\n- Chimpanzees read each other instantly.\n- If body and mind were utterly different, separating a face from its friendliness should be easy. It isn't.\n\nThe theories assume Descartes' gulf between body and mind, forgetting that 'the body' we observe is itself an experienced thing.",
+        "q": "The characteristic manliness of Douglas Fairbanks is something which impresses me very much, though unfortunately I shall never be able to achieve it myself.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Inner and outer experiences resemble each other",
+        "l": "Feelings share qualities with sights and sounds, which is why language calls grief dark, wrath hot and expectation tense.",
+        "b": "Experiences across the senses are comparable: sounds can be bright, coolness feels like brightness. Words for inner states are borrowed from the senses in a regular way: bitter feelings, straight thinking, high spirits, flickery nerves. Language could not transfer meanings so reliably unless real similarity guided it. Köhler adds that this does not depend on the James-Lange view that emotions are body sensations.",
+        "e": "Asked which of two drawings, one jagged and one rounded, is 'takete' and which 'maluma', almost everyone answers the same way."
+       },
+       {
+        "t": "Behavior's shape pictures inner dynamics",
+        "l": "The rhythm, direction and tension of visible behavior match the dynamics of what the person feels inside.",
+        "b": "Köhler watched two Polish scientists argue in a language he didn't know. He saw a sudden recoil, a hardening, a crescendo of agitation, then calm after both glanced at a wall sign. Afterwards they described exactly that sequence of offense, rising anger and relief. The sign read 'Keep smiling'.\n\nSudden fright shows as a jump, and a sudden idea as an abrupt stop. Gaze groups a person with what they look at, so even Watson wrote of a child 'avoiding' wool.",
+        "q": "It seems to teach that all forms of dynamical development occurring in subjective experiences may be expressed by similar forms of objective experiences in the sensory field of an observer.",
+        "p": "Ch. VII",
+        "e": "A kindly boss who must reprimand a friend paces like a swinging compass needle, and his eyes slide off the other man's eyes."
+       },
+       {
+        "t": "Organization crosses from brain to brain",
+        "l": "A pianist's phrasing passes through unorganized sound waves and is rebuilt, similarly organized, in the listener.",
+        "b": "The pianist lives a clearly organized stream of phrases and crescendos. His muscles carry that organization into sound waves, which are independent of one another but keep the right relations of timing and loudness. The listener's nervous system organizes them into similar phrases. By isomorphism, that matches not only the pianist's brain processes but his experienced musical intentions."
+       },
+       {
+        "t": "Others' feelings are seen, not deduced",
+        "l": "In everyday life a person's visible excitement simply is their excitement for us, with no extra step to a hidden mind.",
+        "k": "join",
+        "b": "Analogy fails, but feelings and perceptions are alike. Behavior pictures inner dynamics, and organization travels between brains. So when we call someone calm or embarrassed, the calm is there in what we see and hear. Thunder sounds menacing for the same reason, without anyone imagining the weather's feelings.\n\nLimits: people learn to hide much, a trained actor need not look his stage fright, and laughter does not resemble the states it accompanies. Scientists may use such observation, with caution.",
+        "q": "the frightened behavior, as it is experienced objectively, is the fear of the other.",
+        "p": "Ch. VII"
+       }
+      ]
+     },
+     {
+      "t": "Association is the trace of organization",
+      "l": "Things become linked in memory because they were experienced as one organized whole, not because they merely occurred together.",
+      "c": [
+       {
+        "t": "Traces keep past organization",
+        "l": "Memory traces preserve how experience was organized, not the raw stimuli.",
+        "b": "Comparing a sound with one heard seconds earlier, without any image of the first, shows a trace remains that represents it. A figure seen as figure is recognized later only if organized the same way; reverse figure and ground and it looks new. A melody is recognized in a key sharing none of its tones. Animals in delayed-choice tests find the right object among identical ones by its place in the group.",
+        "q": "the traces of past experiences are neither an indifferent continuum nor a mosaic of independent points; rather they must be pictures of past organization.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Bare contiguity explains nothing",
+        "l": "The classical law says any two things occurring together become linked, which is unlike every interaction in physics.",
+        "b": "In physics, gravity depends on masses and chemical reaction on the natures of atoms. The law of association ignores the properties of A and B entirely, the same assumption of indifferent bits found in mosaic theory.",
+        "q": "I do not know a single law or rule in physics or chemistry which might be compared in this respect with the concept of association.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Learning means organizing",
+        "l": "Nonsense syllables are learned only when people deliberately bind them into groups, so learning is intentional organizing.",
+        "b": "Syllable lists are read in rhythmic groups with a rising and falling melody. Shown in a new order, the syllables look strange. Given singly after perfect learning, they cue the next one only about a third of the time (Nagel). Passive reading, without the intent to learn, hardly works. G. E. Müller, the great expert on rote memory, described what learners actually do.",
+        "q": "A series of figures, consonants, syllables and so forth, is learned essentially by our combining the members of the series in an attitude of synthesis, so that they become solid groups.",
+        "p": "Ch. VIII"
+       },
+       {
+        "t": "Odd pairs stick when pictured",
+        "l": "Strange noun pairs are learned easily because we can picture them as one scene, which shows organization, not old links, at work.",
+        "b": "Nonsense is the worst material for discovering association, because it doesn't organize itself. Meaningful words learn faster, and not because of old links. Pairs pull apart in recall exactly where grouping breaks: within-group links are strong and between-group links weak. Nearness in space and time matters only because it helps organization.",
+        "e": "Lake-sugar, boot-plate, girl-kangaroo are easy once you imagine sugar dissolving in a lake or a girl feeding a kangaroo."
+       },
+       {
+        "t": "Design animal tests for organization",
+        "l": "Animal learning experiments should tie reward and punishment closely to the objects to be learned.",
+        "b": "Typical discrimination boxes put shock wires on the floor and food behind the scenes, as remote from the target objects as one nonsense syllable from the next. Köhler suggests the wrong object itself should jump at the animal, so it takes on 'negativity'. The same applies to conditioned reflexes: no one had varied how bell and food are related in time and space."
+       },
+       {
+        "t": "Association is no separate bond",
+        "l": "There is no special link between two traces; there is one trace of one organized process with A and B as its parts.",
+        "k": "join",
+        "b": "Traces keep organization, contiguity alone is meaningless, learning is organizing, and pictured pairs stick. So the theory of strengthened nerve fibers is unnecessary. It cannot even explain why current would take the right path on the first trial. Repetition makes the whole trace more stable.\n\nThis also turns the meaning theory around. Where meaning really shapes perception, it comes from traces of earlier organization, so organization is the more basic concept.",
+        "q": "From our viewpoint, association is given up as a special and independent theoretical concept.",
+        "p": "Ch. VIII"
+       }
+      ]
+     },
+     {
+      "t": "Recall needs fitting organization and attitude",
+      "l": "Memories are not triggered automatically; recall happens only under special conditions of present organization and mental set.",
+      "c": [
+       {
+        "t": "Traces change over time",
+        "l": "Memory traces simplify: weakly defined details fade first, while overall structure lasts.",
+        "b": "Chicks tested right after training choose the absolute gray and the relative 'darker side' equally often. After a pause the relative choice wins, so structure outlasts the particular shade. Cats waiting to choose among three objects soon went only to the two ends, never the middle (Yarbrough). A monkey dug *in* a sand mark rather than near it. People's drawings of figures from memory grew either more regular or more exaggerated in their key feature (Koffka and Wulf).",
+        "q": "Traces are not rigid, then; there are definite dynamical tendencies in them",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Only a natural sub-whole recalls the whole",
+        "l": "A fragment cues memory only if it was a real part of the original organization and isn't swallowed by a new one.",
+        "b": "Most of an H drawn as an odd shape won't call up the missing strokes, because that shape never existed in seeing an H. 'U. S.' calls up 'A.' and stars call up the flag. A line that was separate in the original drawing loses its power when it becomes the end of a row of parallels. Two cue syllables shown together cue their shared partner worse than one alone, since the new grouping makes them strange (Shepard and Fogelsonger). Interference between lists vanishes when the shared syllable belongs to different rhythmic sub-groups (Frings)."
+       },
+       {
+        "t": "Unfinished tasks are remembered",
+        "l": "People recall interrupted tasks far better than completed ones, because the unresolved tension persists in the trace.",
+        "b": "In Lewin and Zeigarnik's experiments, subjects did about twenty small tasks, half interrupted. Recall favored interrupted tasks by about 90 per cent on average, and by 110 per cent in children. A task sets up a stress that drives work until it is solved. Interrupted, the trace keeps that stress, and recall is the first step back to finishing. After a day the advantage shrinks. Köhler notes a link to Freudian theory.",
+        "e": "An urgent task you dislike keeps returning all day as a dark pressure while you chat with friends."
+       },
+       {
+        "t": "Attitude gates recall",
+        "l": "Well-learned links stay silent unless the person is set toward recalling that context.",
+        "b": "Lewin's subjects, shown syllables from long-drilled pairs and told to wait passively, mostly recalled nothing. Recall came only when they slipped into treating a syllable as part of a known pair. Learned pairs neither helped nor hindered a different task on the same syllables, unless the subject was lured into a recalling mood.\n\nWalking down a street we don't name the car, the tower, the door, until we adopt a naming attitude, and then names come at once."
+       },
+       {
+        "t": "Habit is overrated",
+        "l": "If every association fired automatically, thinking would dissolve into chaos; the task at hand, not habit, keeps it on course.",
+        "b": "Every word in a piece of work links to countless unrelated memories. Yet while working, distractions stay distractions and attention bends back to the task. Writing new ideas in a foreign language cannot be a replay of ready-made chains. Recall still matters, since words come by reproduction, but it is not the motor of mental life.",
+        "q": "Habit has been enormously overrated in the theoretical treatment of life.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Recall serves the field's development",
+        "l": "The puzzle is why recall happens mostly where it helps the present organized activity.",
+        "k": "join",
+        "b": "Traces change, cues must fit, unfinished tasks press, attitude gates, and habit is no master. So recall is shaped by the present total field. Machine theories of recall also fail. They would let any process on A's path trigger B, and would block A arriving from another retinal spot, which in fact still works (Becher).",
+        "q": "reproduction should be restricted mainly to those cases in which it has a value with respect to the actual total field and its dynamical development as a functional whole",
+        "p": "Ch. IX"
+       }
+      ]
+     },
+     {
+      "t": "One field with stresses running through it",
+      "l": "Self, objects, other people and memory traces form a single organized field whose tensions make up mental life.",
+      "k": "join",
+      "b": "The self is an object in the field, linked to things by directed stresses. Others' feelings appear in that field as organized behavior. Memory stores and releases organization according to the present field. What remains is to look at how one part of this field determines another, which is insight.",
+      "q": "The play of all these stresses, their origins, the strain exerted by them upon different parts of the total field … this is the major study of psychology, as it is the major content of our life.",
+      "p": "Ch. IX"
+     }
+    ]
+   },
+   {
+    "t": "Insight: we feel why things follow",
+    "l": "We often directly experience why one state grows out of another, and this felt 'because' reflects real dynamics in the brain.",
+    "k": "join",
+    "b": "This is where the book's argument lands. Experience is evidence and mirrors brain order. The machine creed is wrong, and dynamics produces order. Perception organizes itself, and the total field holds self, others and memory under stress. Put together, one part of the field can be felt to determine another, and Köhler calls that experience *insight*.",
+    "c": [
+     {
+      "t": "The layman is right about 'because'",
+      "l": "Ordinary people feel directly that their pleasure or anger comes from something specific, and Köhler sides with them.",
+      "b": "Learned psychology says we act as we do because some nerve paths happen to be open. Köhler gives examples:\n\n- His admiration at a concert was plainly of the alto voice, not his neighbor's nose.\n- He was charmed by his baby's first smile, and needed no statistics to rule out the shadow on its cheek.\n- He was angry about wrecked apparatus, not the door.\n- In an earthquake on Tenerife, fright leapt straight out of the rattling.\n- In a smoky, noisy restaurant he grew nervous under its pressure.",
+      "q": "I shall confess at once that I choose the layman’s belief whole-heartedly.",
+      "p": "Ch. X",
+      "e": "After a hot walk, the pleasure of a cold beer is felt as belonging to its coolness and taste, not to the spider on the wall."
+     },
+     {
+      "t": "Attitudes shape the field too",
+      "l": "The influence runs both ways: a felt effort or interest is experienced as producing a change in what we perceive.",
+      "b": "Become interested in slanted lines, and a dot pattern regroups into slanted pairs, felt as caused by that interest. Searching for a forgotten town name, the name finally comes as yielding to that small strain. Holding an arm out, the effort is felt as working *against* a growing downward pull, not as a mere neighbor of the lark's song."
+     },
+     {
+      "t": "Hume's loose pieces were assumed",
+      "l": "Hume's world of unconnected sensations was a demand for a certain kind of clarity, not a finding from experience.",
+      "b": "Hume said we never experience why the arm rises when we will it, only one event following another, because we don't know the nerve mechanism. But the experienced arm is what matters, not the physiology. Hume presupposed experience as indifferent pieces from the start. William James said relations are experienced, but relations exist between any two parts, so they can't explain why an attitude refers to *this* thing.",
+      "q": "But if he constructs such a world, the plan of which is determined by his need for a special type of intellectual clarity, he might quite as justifiably be called a rationalist.",
+      "p": "Ch. X"
+     },
+     {
+      "t": "Not all determination is felt",
+      "l": "Some effects arrive with no felt cause, and some links are learned, but this doesn't cancel the cases where we do feel why.",
+      "b": "- An after-image of movement, or a figure that suddenly flips, surprises us. One physicist thought Köhler had swapped the figure from across the room.\n- A cloud of anger may come from weather or digestion, then find a target that seems to justify it.\n- Tiring of Tristan after many hearings is no objection: the music itself has changed for us, and so has the self.\n- A friend's handwriting pleases because it is soaked in past experience, yet it now is a natural basis for the feeling.\n\nCholera has a germ and diabetes doesn't; neither case refutes the other."
+     },
+     {
+      "t": "What insight means",
+      "l": "Insight is simply experiencing how one part of the field determines another; it is not a special faculty.",
+      "b": "Much sensory organization is silent: we get its results without feeling how they arise. The total field tells more. When Köhler wrote about insight in his ape studies, readers took it as a near-magical power behind clever feats. Here he grounds it in everyday cases. A field without insight would be a pattern in which nothing is felt to depend on anything else.\n\nMany psychologists rely on insight in practice while their official concepts stay Humean. Strict behaviorists deny it outright.",
+      "q": "It does not mean more than our experience of definite determination in a context, an event or a development of the total field",
+      "p": "Ch. X"
+     },
+     {
+      "t": "Insight is direct dynamics in the brain",
+      "l": "Felt determination matches brain processes that act on each other directly, according to their actual properties.",
+      "k": "join",
+      "b": "Everyday 'because', influence in both directions, the failure of Hume's assumption, honest exceptions and a plain definition together call for a physiological account. Isomorphism supplies it: where experience shows determination, the brain field must contain one process changing another by its own nature.",
+      "q": "So far, instead of mystery, the most elementary concepts of physics are introduced into our view of the total physiological field.",
+      "p": "Ch. X",
+      "c": [
+       {
+        "t": "One process directly alters another",
+        "l": "A taste process acting on a thirst process yields pleasure, the way light warms a black surface.",
+        "b": "In the brain field, a process B underlies thirst in the self. A drink starts process A, coolness and taste, nearby. A acts on B according to the properties of both, and the change is felt as pleasure and easing thirst. So enjoyment cannot be felt as a separate item among hundreds; it is felt as referring to what produces it."
+       },
+       {
+        "t": "Machine links ignore what processes are",
+        "l": "In reflex or conditioning theory, A affects B only via a path, so A's actual nature plays no part.",
+        "b": "Reflex arcs, conditioned reflexes and the old association theory all have A send indifferent 'nervous energy' down whichever path conducts best. Change the wiring and the same A would alter some other C. Köhler's aim is to make psychologists stop silently assuming insight while theorizing only in machine terms.",
+        "q": "By some change in nervous connections a thirsty man might be roused into a fit of anger at the experience of the coolness and the taste of a fresh drink!",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Tendencies grow into movements",
+        "l": "Feeling uneasy near heat, then wanting to move away, then moving away, is one development, not three separate events.",
+        "c": [
+         {
+          "t": "Reflex, habit and instinct make sequences arbitrary",
+          "l": "On these theories any action could follow any feeling, if the wiring or the training happened to link them.",
+          "b": "A reflex chain or a stamped-in habit would feel no more natural than pinching your thumb, or counting to twenty-six, after feeling hot, if that had been trained. Instinct is either a reflex chain again or something supernatural.",
+          "q": "without exception all sequences are merely sequences, and nothing else.",
+          "p": "Ch. X"
+         },
+         {
+          "t": "A field of force pushes self from heat",
+          "l": "Unease at the heat sets up a force in the brain field tending to increase the distance between self and radiator.",
+          "b": "The felt tendency away from the radiator grows out of the heat and the unease. In dynamics a tendency to increase the distance between two things is a field of force. When the person moves away, the self process moves away from the heat process in the brain field too. The movement fulfills what the tendency already contained in germ.",
+          "e": "Too hot in the sun, you feel pushed away, and a shady spot nearby turns the push into a pull toward it."
+         },
+         {
+          "t": "Moving releases the tension",
+          "l": "A movement in the direction of the force relaxes the stress, so even a clumsy start feels right.",
+          "k": "join",
+          "b": "Machine sequences are arbitrary, while dynamic ones grow out of a force. Movement that matches the force relieves it. A baby cannot yet reach well, either for some other reason or because hand-to-force links must be learned. Even then the right movement is marked by more than final success: any beginning that matches the field of force already eases tension.",
+          "q": "any beginning in the right direction will be felt as being in the right line.",
+          "p": "Ch. X"
+         }
+        ]
+       },
+       {
+        "t": "Chains of insight build complex conduct",
+        "l": "An ape whose stick snags on a branch turns its anger on the branch, showing direct determination producing new behavior.",
+        "k": "join",
+        "b": "Direct influence, the failure of machine links and force fields that become movement combine into more complex behavior. The ape reached for a banana with a stick whose side branch caught on the cage bars. Pushing harder was the first direct effect of the obstacle. Feeling the snag located at the branch, its effort bent toward it, and anger, aimed at the obstacle, turned into biting it.\n\nFor this to be one act and not a string of separate insightful steps, the main goal must still be steering. That is the edge of intelligence proper, which the book leaves out.",
+        "q": "Here, however, we reach the field of intelligence proper, which I have excluded from the program of these chapters.",
+        "p": "Ch. X"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "slug": "nash-equilibrium-points",
+ "title": "Equilibrium Points in N-Person Games",
+ "author": "John F. Nash, Jr.",
+ "year": "1950",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Proceedings of the National Academy of Sciences, Vol. 36, No. 1 (1950), pp. 48-49 (printed journal page numbers)"
+ },
+ "tree": {
+  "t": "Every finite game has a stable point",
+  "l": "In any game with a finite number of players and moves, there is always some way for everyone to play where nobody can do better by changing only their own choice.",
+  "b": "Nash's note is a single argument, about a page long. He describes a general game with any number of players, defines a special kind of resting point he calls an **equilibrium point**, and proves that every such game has at least one.\n\nThe proof does not search for the point. It turns the game into a geometric object and uses a theorem about fixed points to show that a resting point has to exist.",
+  "c": [
+   {
+    "t": "A short note from a Princeton student",
+    "l": "Nash wrote this as a young graduate student at Princeton, building on the game theory von Neumann and Morgenstern had just published.",
+    "k": "context",
+    "b": "The paper was submitted in November 1949 and printed in January 1950, on the same page where a topology paper ends and just before a paper by George Polya. The established theory of games at the time, by John von Neumann and Oskar Morgenstern, worked best for two players whose gains and losses cancel out exactly.\n\nNash wanted a result for any number of players with any payoffs. In a footnote he thanks David Gale for suggesting a shortcut through Kakutani's theorem, and the Atomic Energy Commission for funding. This idea later earned Nash a share of the 1994 Nobel Prize in economics."
+   },
+   {
+    "t": "A game becomes points in a space",
+    "l": "Nash describes a game so that every way of playing it is a point in one big mathematical space.",
+    "c": [
+     {
+      "t": "Finite moves, definite payments",
+      "l": "Each player has a limited list of plain choices, and every combination of choices hands out a fixed payment to each player.",
+      "b": "A **pure strategy** is one definite choice, like \"play rock\". The game is fully described once you know, for every combination of choices (one per player), what each player gets paid.",
+      "q": "One may define a concept of an n-person game in which each player has a finite set of pure strategies",
+      "p": 48,
+      "e": "In rock, paper, scissors each player has three pure strategies, and each of the nine combinations gives a win, a loss or a draw."
+     },
+     {
+      "t": "Mixing choices by chance",
+      "l": "A player may also choose randomly between their plain choices, using whatever odds they like.",
+      "b": "A **mixed strategy** is a probability distribution over the pure strategies: say, rock half the time, paper a quarter, scissors a quarter. Allowing mixes is what makes the result work for every game. Some games have no stable point at all if players can only make plain choices.",
+      "e": "In matching pennies, any fixed choice gets exploited, but flipping a fair coin cannot be."
+     },
+     {
+      "t": "Payoffs become averages",
+      "l": "Once players mix, what each one cares about is their average payment over all the chance outcomes.",
+      "b": "The payoff becomes an **expectation**, an average weighted by probabilities. Nash notes it is \"polylinear\": if you hold everyone else's mix fixed, a player's average payment changes in a straight-line way as that player shifts weight between their own choices. This simple shape matters later in the proof.",
+      "q": "the pay-off functions are the expectations of the players, thus becoming polylinear forms in the probabilities",
+      "p": 49
+     },
+     {
+      "t": "A profile is one point",
+      "l": "A full set of strategies, one for each player, can be treated as a single point in a combined space.",
+      "b": "Each player's possible mixes form their own space. Multiply these spaces together and you get the **product space**, where one point means \"player 1 plays this mix, player 2 plays that mix, and so on\". Nash calls such a full set an **n-tuple** of strategies."
+     },
+     {
+      "t": "The game as a geometric object",
+      "l": "With mixes, averages and a product space, a game turns into a smooth shape that geometry can reason about.",
+      "k": "join",
+      "b": "Plain choices give a scattered, jumpy picture. Mixing fills in the gaps so the space of play is solid and connected. Averaging makes payoffs change smoothly and in straight lines. Treating each profile as a point puts all of it in one space. Together these turn a question about strategy into a question about shapes and maps, which is where the proof happens."
+     }
+    ]
+   },
+   {
+    "t": "Equilibrium means no one wants to move",
+    "l": "Nash defines a stable point as a profile where everyone is already making their best possible reply to everyone else.",
+    "c": [
+     {
+      "t": "Countering is best replying",
+      "l": "One profile counters another if every player's strategy in it is their best response to what the others do in the other one.",
+      "b": "Fix what the other n minus 1 players are doing. Among all your options, some give you the highest average payment. Those are your best replies. A profile made of everyone's best replies to a given profile **counters** it."
+     },
+     {
+      "t": "An equilibrium counters itself",
+      "l": "A profile is an equilibrium point when it is a best reply to itself, so every player is already doing their best given the rest.",
+      "q": "A self-countering n-tuple is called an equilibrium point.",
+      "p": 49,
+      "e": "Two drivers both keeping to the right: given that the other keeps right, neither gains by switching sides."
+     },
+     {
+      "t": "Stability without agreement",
+      "l": "At an equilibrium, no single player has a reason to change, even though nobody has promised anything.",
+      "k": "join",
+      "b": "Countering gives each player's private test: is this my best move given the others? Self-countering asks that everyone passes that test at once. The result is a kind of stability that needs no contract and no trust, only that each player looks after themselves. Nobody can gain by moving alone, though a group moving together might."
+     }
+    ]
+   },
+   {
+    "t": "A fixed point guarantees an equilibrium",
+    "l": "Nash proves existence by showing the best-reply rule is a map that must leave some point where it started.",
+    "c": [
+     {
+      "t": "Best replies as a map",
+      "l": "Sending each profile to all the profiles that counter it gives a map from the space back into itself.",
+      "b": "This is a **one-to-many mapping**: one profile can have several best-reply profiles, because a player may have several equally good replies. An equilibrium is exactly a profile that appears among its own best replies.",
+      "q": "The correspondence of each n-tuple with its set of countering n-tuples gives a one-to-many mapping of the product space into itself.",
+      "p": 49
+     },
+     {
+      "t": "Best replies form a solid blob",
+      "l": "The set of best replies to any profile has no holes or dents: blend two best replies and you get another best reply.",
+      "b": "A set is **convex** if the straight line between any two of its points stays inside it. Because a player's average payoff is straight-line in their own mixing odds, if two mixes both earn the top payment, any blend of them earns it too.",
+      "q": "From the definition of countering we see that the set of countering points of a point is convex.",
+      "p": 49
+     },
+     {
+      "t": "Best replies don't jump",
+      "l": "If best replies to a sequence of profiles settle down, the limit is still a best reply to the limit profile.",
+      "b": "This is what it means for the map's **graph to be closed**. It follows because payoffs change smoothly as mixes change, so a reply that was best all along the way cannot suddenly stop being best at the end.",
+      "q": "By using the continuity of the pay-off functions we see that the graph of the mapping is closed.",
+      "p": 49
+     },
+     {
+      "t": "Kakutani's fixed point theorem",
+      "l": "A theorem by Kakutani says a map like this, on a space like this, must have a point that lands inside its own image.",
+      "b": "Kakutani's theorem (1941) covers maps from a bounded, solid, convex space to itself, where each point is sent to a nonempty convex set and the graph is closed. Such a map always has a **fixed point**: a point that belongs to the set it is sent to. The space of mixed profiles is bounded and convex, and the last two steps check the remaining conditions. Gale suggested this route as a simpler proof."
+     },
+     {
+      "t": "The fixed point is the equilibrium",
+      "l": "A profile that sits inside its own set of best replies is self-countering, so an equilibrium point exists.",
+      "k": "join",
+      "b": "The map from best replies, the convexity of its values and the closedness of its graph are exactly what Kakutani needs. Kakutani then hands back a fixed point, and a fixed point of the best-reply map is by definition a profile that counters itself. The whole existence proof is this one chain.",
+      "q": "Hence there is an equilibrium point.",
+      "p": 49
+     }
+    ]
+   },
+   {
+    "t": "Beyond two-player zero-sum games",
+    "l": "Nash's result includes von Neumann's earlier theorem as a special case but behaves differently in general.",
+    "c": [
+     {
+      "t": "Zero-sum: same as the minimax theorem",
+      "l": "For two players whose gains and losses cancel, Nash's equilibrium and von Neumann's main theorem say the same thing.",
+      "b": "In a **zero-sum** game, one player's gain is the other's loss. Von Neumann and Morgenstern's \"main theorem\" (the minimax theorem) says each side has a cautious strategy that guarantees a fixed value. Nash notes that in this case, having an equilibrium point is equivalent to that theorem, so his result extends theirs rather than replacing it."
+     },
+     {
+      "t": "In general, outcomes can differ",
+      "l": "Outside zero-sum games, different equilibrium points can give players different payoffs.",
+      "b": "In zero-sum games every equilibrium gives the same expected payments, so it does not matter which one is found. In other games there can be several equilibria, some better for one player and some for another, or better for everyone.",
+      "q": "In this case any two equilibrium points lead to the same expectations for the players, but this need not occur in general.",
+      "p": 49,
+      "e": "Two friends who want to meet up but prefer different cafes: meeting at either cafe is stable, but each friend is happier at their own favorite."
+     },
+     {
+      "t": "A wider but less tidy theory",
+      "l": "Nash's version covers far more games, at the price of no longer pointing to a single answer.",
+      "k": "join",
+      "b": "The zero-sum link shows the new idea is a true generalization of the old theory. The loss of a single shared value shows what the generalization costs: the guarantee is that a stable point exists, not that it is unique or the best one."
+     }
+    ]
+   },
+   {
+    "t": "A universal baseline for strategic stability",
+    "l": "Because every finite game has at least one equilibrium, any such game can be analyzed by asking where it could rest.",
+    "k": "join",
+    "b": "The setup turns any game into geometry. The definition says what stability means. The fixed point proof shows stability always exists. The comparison with zero-sum games shows this covers far more than earlier theory, but without promising one answer. Together they give a single tool for any number of players and any payoffs.",
+    "c": [
+     {
+      "t": "Any number of players, any payoffs",
+      "l": "The result needs no assumption that interests clash perfectly or that players cooperate.",
+      "b": "Earlier theory leaned on two-person zero-sum games, or on players forming coalitions. Nash's proof works for any number of players, each choosing alone, with payments of any form, so long as the choices are finite and mixes are allowed."
+     },
+     {
+      "t": "Existence, not a recipe",
+      "l": "The proof shows an equilibrium must be there but does not say how to find it.",
+      "b": "Kakutani's theorem guarantees a fixed point without constructing it. So the paper settles that the question \"where could this game rest?\" always has an answer, while leaving open how players would reach it or which of several they would pick."
+     },
+     {
+      "t": "Stability as the starting question",
+      "l": "Every finite game has a resting point, so asking where no one wants to move becomes the natural first step in studying it.",
+      "k": "join",
+      "b": "Generality means the question applies to every finite game. Non-constructiveness means it is a question about what is possible, not a forecast of what will happen. Combined, equilibrium becomes a baseline: a guaranteed reference point against which any strategic situation can be measured."
+     }
+    ]
+   }
+  ]
+ }
+}

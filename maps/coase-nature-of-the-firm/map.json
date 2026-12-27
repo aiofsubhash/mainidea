@@ -1,0 +1,297 @@
+{
+ "slug": "coase-nature-of-the-firm",
+ "title": "The Nature of the Firm",
+ "author": "R. H. Coase",
+ "year": "1937",
+ "kind": "paper",
+ "themes": [
+  "Work and building companies"
+ ],
+ "source": {
+  "label": "Economica, New Series, Vol. 4, No. 16 (Nov. 1937), pp. 386-405. Page numbers are the printed journal pages (PDF index plus 384)."
+ },
+ "tree": {
+  "t": "Firms exist because using markets costs something",
+  "l": "Companies appear wherever giving orders is cheaper than buying and selling, and they grow until the two costs are equal.",
+  "b": "Economists described the economy as run by prices: supply meets demand on its own, with no boss. Yet most production happens inside firms, where a manager simply tells people what to do. Coase asks why these two methods exist side by side.\n\nHis answer is that every market deal has hidden costs: finding the right price, haggling, writing and enforcing contracts. A firm saves those costs by replacing many separate deals with one employment relationship under a boss. But running a firm also costs something, and that cost rises as the firm grows. So a firm's edge sits exactly where the cost of organising one more task inside equals the cost of buying it outside.",
+  "q": "The main reason why it is profitable to establish a firm would seem to be that there is a cost of using the price mechanism.",
+  "p": 390,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Coase wanted a definition of the firm that matched real businesses and still fit the standard tools of economics.",
+    "k": "context",
+    "b": "In the 1930s economic theory was starting to analyse the single firm rather than the whole industry, yet nobody had said clearly what a firm is. Joan Robinson had asked two things of any assumption: is it workable in theory, and does it match the real world? She thought you usually got one or the other.\n\nCoase, a young lecturer at the London School of Economics, set out to get both. He wanted a firm that matches what ordinary people mean by the word, and that can be handled with Marshall's tools of the margin (thinking about one more unit) and substitution (swapping one method for another)."
+   },
+   {
+    "t": "Prices and orders are rival coordinators",
+    "l": "Production can be steered either by market prices or by a boss's commands, and the economy uses both.",
+    "c": [
+     {
+      "t": "The textbook economy runs itself on prices",
+      "l": "In standard theory, price changes alone move resources to where they are most wanted, with no central control.",
+      "b": "If a factor of production (a worker, a machine, a material) earns more in use X than in use Y, it moves from Y to X until the gap closes. Nobody plans this. Individuals plan their own choices, but the overall direction comes from prices. That is why critics of state planning said it only tried to do what prices already did.",
+      "q": "The normal economic system works itself.",
+      "p": 387
+     },
+     {
+      "t": "Inside a firm, orders replace prices",
+      "l": "When a worker moves between departments, it is because a manager told them to, not because the pay changed.",
+      "b": "Within a firm the price story does not fit at all. This is real planning, close to what is usually called economic planning, and it covers a large share of the modern economy. Economists had noticed it: Marshall made organisation a factor of production, and Clark and Knight gave coordination to entrepreneurs or managers. But none asked why it was needed when prices could do the job.",
+      "q": "he does not go because of a change in relative prices, but because he is ordered to do so.",
+      "p": 387,
+      "e": "A shop assistant is moved from shoes to kitchenware on Monday because the floor manager says so, with no change in wage."
+     },
+     {
+      "t": "The mix varies from case to case",
+      "l": "How far orders replace prices differs between industries and between firms.",
+      "b": "A department store might assign floor space by management decision, or let its sections bid for space. In the Lancashire cotton trade a weaver could rent power and workroom and get looms and yarn on credit, so much was done through the market. The amount of vertical integration, owning several stages of production, also differs widely.",
+      "q": "islands of conscious power in this ocean of unconscious co-operation like lumps of butter coagulating in a pail of buttermilk.",
+      "p": 388
+     },
+     {
+      "t": "The puzzle: why two coordinators at once",
+      "l": "If the firm's defining feature is replacing prices, theory has to explain when and why that replacement happens.",
+      "k": "join",
+      "b": "The price story shows that markets can coordinate everything. The workplace story shows that much of the economy is coordinated by command. The varying mix shows this is a choice, made differently in each case. Together they set Coase's task: bridge the gap between assuming resources are allocated by prices and assuming they are allocated by an entrepreneur, by explaining the basis of the choice.",
+      "q": "What has to be explained is why one integrating force (the entrepreneur) should be substituted for another integrating force (the price mechanism).",
+      "p": 398
+     }
+    ]
+   },
+   {
+    "t": "Using the market has costs a firm can save",
+    "l": "Firms arise because each market deal costs time and effort, and putting a boss in charge avoids many of those costs.",
+    "q": "the operation of a market costs something and by forming an organisation and allowing some authority (an \"entrepreneur\") to direct the resources, certain marketing costs are saved.",
+    "p": 392,
+    "c": [
+     {
+      "t": "Taste for bossing or being bossed is no answer",
+      "l": "People do not usually prefer working under someone, so that preference cannot explain why firms exist.",
+      "b": "Firms could arise if people liked being directed and would accept lower pay for it. But the usual pull runs the other way, toward being your own boss. Nor do bosses generally pay for the pleasure of giving orders; they are paid to direct. And firms exist even where buyers could not care whether a product came from a firm. Something else must be at work.",
+      "q": "Such individuals would accept less in order to work under someone",
+      "p": 390
+     },
+     {
+      "t": "Finding the right price takes effort",
+      "l": "The most obvious cost of using the market is discovering what the relevant prices are.",
+      "b": "Static theory assumes everyone knows all prices, but real people do not. Specialists who sell price information can lower this cost but never remove it."
+     },
+     {
+      "t": "One contract replaces many",
+      "l": "Inside a firm, each worker signs one employment contract instead of a separate deal with every person they work with.",
+      "b": "Negotiating and closing each deal also costs something. Organised exchanges, like produce markets, have methods to cut these costs but cannot end them. A firm does not abolish contracts, but it greatly reduces how many are needed.",
+      "q": "For this series of contracts is substituted one.",
+      "p": 391,
+      "e": "A carpenter on a building site does not bargain separately with the plumber, the electrician and the crane operator; each just has a job with the builder."
+     },
+     {
+      "t": "The job contract sets limits, not tasks",
+      "l": "An employee agrees, for pay, to follow the boss's directions within agreed limits.",
+      "b": "Pay can be fixed or variable. What matters is that the contract only marks the edges of the boss's power, and inside those edges the boss decides. With no limits at all the contract would be voluntary slavery, which the law will not enforce.",
+      "q": "The essence of the contract is that it should only state the limits to the powers of the entrepreneur.",
+      "p": 391
+     },
+     {
+      "t": "Long contracts must leave details open",
+      "l": "Because the future is hard to forecast, a long-term deal can only say roughly what is wanted and leave specifics to be decided later by the buyer.",
+      "b": "People may want long contracts to avoid the cost of renewing short ones, or because they dislike risk. But the longer the contract, the less the buyer can or should spell out in advance. When the buyer gets to direct the details later, a firm has appeared. This matters far more for labour than for goods, whose main features can be stated upfront.\n\nCoase adds that a firm would probably not arise without uncertainty, but that how people are paid is not what defines it.",
+      "q": "A firm is likely therefore to emerge in those cases where a very short term contract would be unsatisfactory.",
+      "p": 392
+     },
+     {
+      "t": "Rules can tilt the choice toward firms",
+      "l": "Taxes and controls that hit market deals but not in-house work push activity inside firms.",
+      "b": "A sales tax applies when goods change hands in a market, not when the same step happens inside one company. Quotas and rationing that exempt firms making things for themselves work the same way. Such rules would make existing firms bigger, and could create firms that had no other reason to exist, though Coase doubts they explain why firms exist in the first place.",
+      "q": "it is clear that it is a tax on market transactions and not on the same transactions organised within the firm.",
+      "p": 393
+     },
+     {
+      "t": "A firm is a web of directed relationships",
+      "l": "A firm is whatever set of relationships arises once an entrepreneur, not prices, decides where resources go.",
+      "k": "join",
+      "b": "Distaste for being bossed rules out the easy explanation. The costs of finding prices and striking many deals supply the real motive. The open-ended employment contract and the long contract with details left open supply the mechanism. Tax rules show the same choice responding to outside pressures. Together they give a definition: the firm is the zone of direction, and it can grow or shrink by taking in or giving up transactions.",
+      "q": "A firm, therefore, consists of the system of relationships which comes into existence when the direction of resources is dependent on an entrepreneur.",
+      "p": 393
+     }
+    ]
+   },
+   {
+    "t": "Rising costs of organising limit size",
+    "l": "If firms save costs, one giant firm would do everything, unless organising gets costlier as a firm grows.",
+    "b": "Frank Knight thought firm size was mostly personality and historical accident, not open to theory. Coase disagrees and builds a theory from his definition.",
+    "q": "Why is not all production carried on by one big firm?",
+    "p": 394,
+    "c": [
+     {
+      "t": "Each extra task costs more to manage",
+      "l": "As a firm takes on more transactions, the cost of organising one more tends to rise.",
+      "b": "Economists call this diminishing returns to management. At some point organising one more task inside costs as much as buying it on the market, or as much as letting another firm organise it."
+     },
+     {
+      "t": "Big firms make more mistakes",
+      "l": "The more a boss manages, the more likely resources end up in the wrong place.",
+      "b": "Waste from misallocation grows with size. Expansion stops where that waste equals what the market deal would cost."
+     },
+     {
+      "t": "Some inputs cost more for big firms",
+      "l": "People may demand more to work in a large firm because small firms offer other advantages.",
+      "b": "A capable manager may prefer running a small independent business to heading a department in a big one, even if that means earning less. So larger firms may have to pay more for talent."
+     },
+     {
+      "t": "Distance, variety and change raise the costs",
+      "l": "Organising gets harder when tasks are spread out, different from each other, or prices change often.",
+      "b": "Growth usually means taking on tasks that are different in kind or in other places, so efficiency falls as firms grow. Anything that brings people closer, or that improves management, lets firms grow. But most inventions change both costs: if the telephone makes market deals cheaper faster than it makes managing cheaper, firms will shrink.",
+      "q": "All changes which improve managerial technique will tend to increase the size of the firm.",
+      "p": 397,
+      "e": "The telegraph let a head office direct branches far away, which made larger firms workable."
+     },
+     {
+      "t": "Why buyer and seller stay separate",
+      "l": "Two firms may keep trading even if each could do the deal cheaper in-house, because absorbing the other means taking over everything it does.",
+      "b": "Suppose A buys from B. To avoid the market deal, A must take over all of B's stages of production, not just one. Since A is already less efficient the bigger it gets, A will likely manage B's work worse than B does. So A only absorbs B if the extra cost is smaller than the market deal saved. Once a market deal makes sense, production settles so that the cost of one more transaction is equal across firms.\n\nAlso, real transactions are wildly varied, so some are simply cheaper on the market whatever the firm's size."
+     },
+     {
+      "t": "Firms grow until the margin balances",
+      "l": "A firm expands until organising one more task inside costs the same as buying it or leaving it to another firm.",
+      "k": "join",
+      "b": "Each limit feeds this rule. Rising management costs and growing mistakes push the inside cost up with size; dearer inputs add to it; distance, variety and change steepen the rise; and the buyer and seller case shows how the balance holds between firms. So, other things equal, a firm is larger:\n\n- the lower its organising costs and the slower they rise\n- the fewer mistakes the boss makes and the slower they grow\n- the more input prices fall (or the less they rise) with size"
+     }
+    ]
+   },
+   {
+    "t": "Earlier explanations miss the point",
+    "l": "Other theories of the firm fail because none explains why command should replace prices.",
+    "c": [
+     {
+      "t": "Division of labour does not need firms",
+      "l": "Specialisation needs coordination, but prices already provide it, so specialisation alone cannot explain firms.",
+      "b": "Usher and Dobb argued that a complex division of labour needs an integrating force or it collapses into chaos, and firms are that force. Coase replies that economics' main achievement was to show specialisation does not lead to chaos, because markets coordinate it.",
+      "q": "The \"integrating force in a differentiated economy\" already exists in the form of the price mechanism.",
+      "p": 398
+     },
+     {
+      "t": "Knight's uncertainty story is incomplete",
+      "l": "Knight said firms exist so confident people can bear risk for timid ones and direct their work in return.",
+      "b": "In Knight's account, uncertainty means someone must forecast what consumers want. Deciding what to do becomes more important than doing it, so control concentrates in a few hands. The confident guarantee wages to the cautious and, in return, direct their work. Coase finds this the most interesting rival theory, but flawed.",
+      "q": "the confident and venturesome assume the risk or insure the doubtful and timid",
+      "p": 400,
+      "c": [
+       {
+        "t": "Good judgment can be sold",
+        "l": "People with better knowledge can earn from it as paid advisers without running anyone.",
+        "b": "Every business already buys advice. One could imagine a system where all knowledge is bought, or where people profit from judgment purely by contracting, like a merchant buying for future delivery.",
+        "q": "They can sell advice or knowledge. Every business buys the services of a host of advisers.",
+        "p": 400
+       },
+       {
+        "t": "Guarantees need not come with orders",
+        "l": "Many jobs pay a set sum for a set result without anyone directing how the work is done.",
+        "b": "Knight claimed nobody would guarantee another's results without the power to direct them. Coase points to contract work: the contractor is promised a sum for doing certain things, with no direction at all.",
+        "e": "A homeowner pays a roofer a fixed price to fix the roof but does not tell the roofer how to work."
+       },
+       {
+        "t": "Knight keeps unexplained coordinators",
+        "l": "Even with no uncertainty, Knight imagines managers coordinating, without saying who pays them or why.",
+        "b": "Knight's managers in a riskless world do routine work without any responsibility. That raises the very question Knight never answers: why prices are replaced by direction at all."
+       },
+       {
+        "t": "Risk-bearing explains enterprise, not the firm",
+        "l": "Knight explains why someone forecasts and takes risks, but not why that person must replace prices with orders.",
+        "k": "join",
+        "b": "Since judgment can be sold, guarantees can be given without command, and even Knight's riskless world contains unexplained managers, uncertainty alone cannot be the reason firms exist. It shows a private enterprise system could in principle run without firms."
+       }
+      ]
+     },
+     {
+      "t": "How people are paid is not the test",
+      "l": "Fixed wages versus a share of profits does not mark the firm, since either can occur inside or outside one.",
+      "b": "Knight treated the firm as a setup where one person takes the leftover, uncertain income and guarantees fixed incomes to others. But one entrepreneur may sell services to another for a fixed fee, while paying staff mostly in profit shares. The pay method is beside the point."
+     },
+     {
+      "t": "Cost curves cannot fix firm size",
+      "l": "A rising cost curve for one product does not limit a firm that can make other products.",
+      "b": "Standard theory said a firm's size is capped when its cost curve slopes up, or where marginal cost meets marginal revenue. But firms make many products. Picture industries arranged in rings around a town: as a firm extends one product outward, organising costs rise until a different product nearby becomes cheaper to add. So the real question is how many products a firm makes, which cost curves for a single product cannot answer.",
+      "q": "merely proving that the cost curve turns upwards does not give a limitation to the size of the firm.",
+      "p": 403
+     },
+     {
+      "t": "Only transaction costs explain the switch",
+      "l": "The rival theories each describe something real but leave out the cost of using prices, which is what decides between market and command.",
+      "k": "join",
+      "b": "Division of labour shows a need for coordination but not who does it. Knight shows why someone bears risk but not why they must command. Pay schemes show nothing about direction. Cost curves miss the many-product firm. Each gap is filled by comparing the cost of market deals with the cost of organising them in-house."
+     }
+    ]
+   },
+   {
+    "t": "The definition is both realistic and workable",
+    "l": "Coase's firm matches what law and business mean by a firm and can be analysed with ordinary marginal tools.",
+    "c": [
+     {
+      "t": "The law draws the same line",
+      "l": "Employment law defines an employee by the boss's right to direct the work, just as Coase defines the firm.",
+      "b": "The legal test of master and servant is the master's right to say when to work, what to do and how to do it. That separates an employee from an independent contractor, who only delivers a result. Law also says an agent differs from a servant not by pay method but by freedom in doing the job. The two ideas are not identical, since a firm may also control other people's property, but they are close.",
+      "q": "We thus see that it is the fact of direction which is the essence of the legal concept of \"employer and employee,\"",
+      "p": 404
+     },
+     {
+      "t": "Firm size yields to marginal thinking",
+      "l": "The only question is whether bringing one more transaction under the boss pays.",
+      "b": "At the margin, the cost of organising inside equals either another firm's cost or the market's cost. Business people keep testing this, controlling a little more or a little less, which keeps things in balance.",
+      "q": "Business men will be constantly experimenting, controlling more or less, and in this way, equilibrium will be maintained.",
+      "p": 404
+     },
+     {
+      "t": "Changing costs explain growth and shrinkage",
+      "l": "As inventions and events shift organising and market costs, firms get bigger or smaller.",
+      "b": "Static analysis gives a resting point; tracking how changes move the two costs explains why firms change size over time.",
+      "q": "We thus have a theory of moving equilibrium.",
+      "p": 405
+     },
+     {
+      "t": "Enterprise and management are separate jobs",
+      "l": "Initiative forecasts the future and acts through new contracts, while management just rearranges resources in response to prices.",
+      "b": "In theory the two are distinct, and a private enterprise system could exist with enterprise but no firms. In practice the same businessperson usually does both, and the reason is the cost of market dealings: it is cheaper to combine them."
+     },
+     {
+      "t": "The firm joins mainstream economics",
+      "l": "With this definition, the firm becomes something economists can study with their usual tools instead of a black box.",
+      "k": "join",
+      "b": "The legal match makes the definition realistic. Marginal reasoning makes it workable. The moving balance extends it through time, and the enterprise and management split clarifies what an entrepreneur actually contributes. Together they answer Robinson's challenge: here is an assumption that is both realistic and tractable."
+     }
+    ]
+   },
+   {
+    "t": "Organising is a choice priced against the market",
+    "l": "Every firm boundary is a decision, made at the margin, about which tasks to plan and which to leave to prices.",
+    "k": "join",
+    "b": "Prices and orders are rivals. Market costs explain why orders ever win. Rising organising costs explain why they do not win everywhere. Rival theories fail because they skip this comparison. And the resulting firm is both real and analysable. Put together, the firm is not a given; it is planning that people choose freely, to the extent it pays.",
+    "q": "firms arise voluntarily because they represent a more efficient method of organising production",
+    "p": 389,
+    "c": [
+     {
+      "t": "Every business plans like a state",
+      "l": "A manager arranging departments does something prices could do, just as a government planner does.",
+      "b": "People easily see that a state running an industry replaces prices. They rarely see that every business owner does the same inside the firm, so the problems of planning are solved daily in competitive economies. The difference is that state planning is imposed, while firms arise by choice."
+     },
+     {
+      "t": "Combination and integration get precise meanings",
+      "l": "Combination merges what separate bosses ran; integration absorbs what used to be bought and sold between them.",
+      "b": "Combination (sometimes called lateral integration) is when tasks run by two or more entrepreneurs come under one. It becomes integration (vertical integration) when the merged tasks used to be market deals between those entrepreneurs. A firm can grow either way, so industry structure becomes open to normal analysis."
+     },
+     {
+      "t": "History follows the costs",
+      "l": "Whether work happens in factories or at home shifts with economic forces, not accident.",
+      "b": "Under serfdom prices were not allowed to work, so someone had to direct. In the Russian case Dobb describes, when bonded labour ended the factory lost its reason to exist until power machinery drew workers to one place again. The move between home work and factory can run in either direction, which shows it is driven by costs."
+     },
+     {
+      "t": "Competition sets an optimum amount of planning",
+      "l": "In a free economy there is a best amount of planning, and firms find it by stopping where planning stops paying.",
+      "k": "join",
+      "b": "Seeing business owners as planners, naming the ways firms expand, and reading history as a response to costs all lead here. Planning and markets are not enemies but substitutes, and a competitive system settles on the mix where the next transaction costs the same either way."
+     }
+    ]
+   }
+  ]
+ }
+}

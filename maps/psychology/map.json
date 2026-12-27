@@ -1,0 +1,915 @@
+{
+ "slug": "psychology",
+ "title": "Psychology: A Study of Mental Life",
+ "author": "Robert S. Woodworth",
+ "year": "1921",
+ "kind": "book",
+ "themes": [
+  "Mind and consciousness",
+  "Learning and memory"
+ ],
+ "source": {
+  "label": "Henry Holt 1921 edition, Project Gutenberg text; page numbers are the printed pages marked in braces, e.g. {99}"
+ },
+ "tree": {
+  "t": "Mind is the living individual reacting",
+  "l": "Everything mental, from a knee jerk to a daydream, is something a living person does in response to a stimulus, using inborn equipment that learning reshapes.",
+  "b": "Woodworth builds a whole textbook on one idea: the **reaction**, a response to a stimulus. Sensations, thoughts, emotions, motives, memories and plans all fit under it.\n\nThe individual starts with native reactions (reflexes, instincts, senses, attention, intelligence). Learning modifies and combines them. Then the person uses the whole outfit to discover facts and to invent new arrangements of them.\n\nHe takes a middle road between the introspectionists, who studied only consciousness, and the behaviorists, who wanted to drop it.",
+  "q": "Life is activity, and every manifestation of life, such as reflex action or sensation, is a form of vital activity.",
+  "p": 46,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A Columbia professor wrote this beginner's textbook in 1921, at a moment when psychology was splitting into rival camps and had just proved useful in wartime testing.",
+    "k": "context",
+    "b": "Woodworth tried the book out for two years as mimeographed sheets in his introductory classes, then revised it with help from colleagues and students.\n\nHe was writing just after the Great War, when American psychologists had tested the intelligence of nearly every recruit. He was also writing in the middle of a fight between **introspectionists** (psychology means describing your own consciousness) and **behaviorists** (psychology means only observable behavior). He refuses to join either side.\n\nHe openly says the content comes from many fellow psychologists, whom he does not name because the book is for beginners.",
+    "q": "The book aims to represent the present state of a very active science.",
+    "p": "Preface"
+   },
+   {
+    "t": "Psychology studies living individuals in action",
+    "l": "Psychology is the science of what whole living creatures do mentally, observed by any method that yields facts.",
+    "b": "Older names for the field all fell short. \"Science of the soul\" sounds theological. \"Science of the mind\" suggests a thing nobody can observe. \"Science of consciousness\" misses habits and unconscious processes. \"Science of behavior\" had become the slogan of one faction.\n\nWoodworth settles on activities, not things: psychology studies processes in living, acting creatures.",
+    "q": "Psychology is not interested either in dead bodies or in disembodied spirits, but in living and acting individuals.",
+    "p": 17,
+    "c": [
+     {
+      "t": "Mental means conscious or nearly so",
+      "l": "The typical subject is conscious activity, plus activities so close to it that they belong in the same study.",
+      "b": "A skill starts out fully conscious and turns automatic with practice. Psychology has to follow it the whole way. The \"unconscious\" also counts, because it resembles conscious processes in a way the work of the liver never does.\n\nSo the boundary is fuzzy on purpose. It covers the conscious and whatever is near-conscious.",
+      "q": "Psychology, in a word, is the science of the conscious and near-conscious activities of living individuals.",
+      "p": 17,
+      "e": "Typing starts as letter-by-letter effort and ends half automatic. Psychology studies both stages."
+     },
+     {
+      "t": "The whole individual, not organs or crowds",
+      "l": "Physiology studies organs and sociology studies groups; psychology studies what the individual as a whole does.",
+      "b": "Every mental act is also physical, since thinking needs a brain. Every bodily act is a little mental: digestion stops in anger and starts at the thought of food. So the lines blur.\n\nThe difference lies in the point of view. Psychology treats an act as coming from the whole person, not from one organ.",
+      "q": "It would be hard to mention any activity that is mental without being physical at the same time.",
+      "p": 6,
+      "e": "In an election, sociology looks at the outcome as one event. Psychology breaks it into the acts of individual voters."
+     },
+     {
+      "t": "Two kinds of observation, both welcome",
+      "l": "Watching your own experience (introspection) and watching someone else's behavior (objective observation) both produce real facts.",
+      "b": "**Introspection** is reliable for simple things like after-images. It gets shaky for the fine detail of thinking, because different observers disagree.\n\n**Objective observation** covers animals, babies, and most tests and experiments on adults. It had been the main method long before the behaviorists. Their real achievement was overturning the claim that introspection is the *only* method. Banning introspection outright would be a mistake of the opposite kind.",
+      "q": "Let us accumulate psychological facts by any method that will give the facts.",
+      "p": 13
+     },
+     {
+      "t": "Four lines of attack",
+      "l": "Experiment, comparison and testing, tracing growth, and studying breakdown each show something the others miss.",
+      "b": "- **Experimental**: control conditions, vary them, watch what changes.\n- **Comparative**: compare individuals or species, use tests, and measure how traits go together (correlation).\n- **Genetic**: trace how a function develops, where its beginnings are simple.\n- **Pathological**: study decay and disorder, since a broken machine shows how it ought to work.",
+      "q": "Failure sheds light on the conditions of success",
+      "p": 16,
+      "e": "Across species, bigger brains go with more intelligence. Across individual humans the link is loose, so something else must matter too."
+     },
+     {
+      "t": "Understand rather than judge",
+      "l": "The psychologist sets praise and blame aside and looks for the causes of conduct.",
+      "b": "Teachers and judges cannot help praising or blaming. The psychologist only asks why the person acts this way. This is not a better attitude in general, but it is useful in its place, and finding causes is the surest route to helping.",
+      "q": "Nothing is more humane than psychology, in the long run, even though the psychologist may seem unfeeling in the course of his investigation.",
+      "p": 18,
+      "e": "A young delinquent in the court psychologist's office, neither scolded nor lectured, often cooperates in finding out what is wrong."
+     },
+     {
+      "t": "Human conduct follows natural law",
+      "l": "Together these make psychology a science of cause and effect in human nature, able to predict and so to help.",
+      "k": "join",
+      "b": "The subject matter (conscious and near-conscious acts of whole individuals) and the methods (introspective, objective, experimental, comparative, genetic, pathological) both serve one goal: finding the causes of conduct.\n\nThe nonjudging attitude is what lets those causes come into view. Pure knowledge comes first and applications follow, as they did with electricity.",
+      "q": "To the psychologist, conduct is a matter of cause and effect, of natural law.",
+      "p": 18
+     }
+    ]
+   },
+   {
+    "t": "Every mental act is a response to a stimulus",
+    "l": "From reflexes to trains of thought, everything mental is something the individual does when something arouses him.",
+    "b": "A **stimulus** is any force acting on the individual that arouses a response. A **response** is what the individual does back. It may be a movement, a gland secreting, or an inner act like hearing or remembering.\n\nWoodworth starts with motor reactions rather than sensations, because sensations fit a reaction scheme better than reactions fit a sensation scheme.",
+    "q": "Perhaps no more suitable motto could be inscribed over the door of a psychological laboratory than these two words, \"Stimulus-Response.\"",
+    "p": 68,
+    "c": [
+     {
+      "t": "The stimulus pulls a trigger",
+      "l": "A stimulus releases energy already stored in the body, and the body's own wiring decides what shape the response takes.",
+      "b": "A stone moves according to the blow it receives. A loaded gun gives off far more energy than the blow on its trigger. An animal is like the gun: energy from food and oxygen sits ready, and the stimulus sets it free.\n\nWithout any stimulus, external or internal (like hunger), the animal would probably fall still. Its nerves and muscles then steer the released energy into one definite act.",
+      "q": "The stimulus, like the trigger of the gun, simply releases this stored energy.",
+      "p": 40
+     },
+     {
+      "t": "Nerve paths always pass through a center",
+      "l": "No sense organ connects straight to a muscle; every path runs through a nerve center, like a call through a telephone exchange.",
+      "b": "The nervous system is made of **neurones**: nerve cells with short receiving branches (dendrites) and one long sending branch (the axon). Where one neurone's branching end touches another's dendrites is a **synapse**, a junction rather than a thing.\n\nThe simplest **reflex arc** is a sensory neurone and a motor neurone meeting at a synapse in the spinal cord or brain stem. Often a third, central neurone sits between them.",
+      "q": "Communication across a synapse is always in one direction, from end-brush to dendrites.",
+      "p": 34,
+      "e": "Light enters the eye, the optic nerve carries a current to the brain stem, and motor cells there narrow the pupil."
+     },
+     {
+      "t": "Reflexes are native, quick and always ready",
+      "l": "A reflex needs no preparation; it is built in, fast, and fires whenever its stimulus arrives.",
+      "b": "In reaction-time experiments a prepared subject responds to a sound in about 0.15 second. Choosing between two responses adds about a tenth of a second, and naming or associating adds more. A wink takes about 0.05 second and a knee jerk 0.03.\n\nOne pin prick moves a whole limb because the sensory axon branches out to a selected team of motor neurones. That gives **coordination**: muscles working together rather than all at once.",
+      "q": "The reflex machinery does not need a \"Ready\" signal, nor any preparation, but is always ready for business.",
+      "p": 25,
+      "e": "A sprinter starting at the pistol makes a prepared reaction. Pulling your foot from a tack is a reflex."
+     },
+     {
+      "t": "Sensing and thinking are reactions too",
+      "l": "Hearing a sound, recognizing it, remembering and planning are each responses, and one thought can be the stimulus for the next.",
+      "b": "A sensation is something you do, not something done to you. A color-blind person receives the same light as anyone else but responds with brown instead of red.\n\nInside the brain, **central stimuli** keep things moving. A thought of Calcutta arouses a thought of India, which arouses the next thought, with no fresh input from the senses needed.",
+      "q": "Experience, however, is not received; it is lived, and that means done; only, it is done in response to stimuli.",
+      "p": 47,
+      "e": "A steamboat whistle is heard, recognized, recalls a vacation, makes you feel pleasant, and sets you planning another trip."
+     },
+     {
+      "t": "Brain centers form a ladder of control",
+      "l": "Lower centers run reflexes, the cortex's motor area commands and checks them, and neighboring areas combine movements into skills.",
+      "b": "The **motor area** acts on the lower centers through the pyramidal tract. It can boost a reflex (clench your fist and the knee jerk grows) or block it (hold a hot dish without dropping it).\n\nAreas just in front of it combine simple movements into skills. Damage there causes **apraxia**: the person knows what he wants to do but cannot put the act together. Damage to the speech center causes **aphasia**. Next to each sensory area lie areas for recognizing what is sensed, so injury there can bring word deafness or music deafness.",
+      "q": "Thus the cortex controls the reflexes.",
+      "p": 55,
+      "e": "A man with auditory aphasia said he must go and \"have his umbrella washed\" when he meant a haircut."
+     },
+     {
+      "t": "Reactions stack into higher levels",
+      "l": "Put together, mental life is layers of reaction: sensation rouses perception and thought, while plans rouse the movements that carry them out.",
+      "k": "join",
+      "b": "The trigger picture explains where a response gets its energy, and nerve paths explain how it travels. Reflexes show the native base. Treating sensation and thought as reactions brings the mind into the same scheme, and the ladder of brain centers shows how the layers fit.\n\nOn the sensory side, lower responses arouse higher ones. On the motor side, the higher (an intention to speak a sentence) arouses the lower (the separate words and mouth movements).",
+      "q": "A general plan of action precedes and arouses the particular acts and muscular movements that execute the plan.",
+      "p": 66
+     }
+    ]
+   },
+   {
+    "t": "Purpose fits inside stimulus and response",
+    "l": "Motives and goals, which seem to escape a stimulus-response view, turn out to be inner reactions that last and steer later ones.",
+    "b": "Some psychologists dropped purpose from science altogether. Woodworth wants to keep it while staying \"close to the ground\". His move is to show that a purpose is itself a response to some stimulus, which then acts as a lasting inner stimulus for further responses.",
+    "c": [
+     {
+      "t": "Purpose looked like a misfit",
+      "l": "A purpose is inner, lasting and aimed at a goal, while a plain stimulus is outer, brief and aimless.",
+      "b": "People idling on a city street at noon respond to whatever catches their eye. A man hurrying to a train ignores most of it. A man searching for a friend scans only men's faces.\n\nThe busy ones still respond to stimuli, or they would bump into things, but something inside them is steering. Three features need explaining: the cause is **internal**, it **lasts**, and it **directs** action toward a goal.",
+      "q": "Whereas a stimulus pushes him from behind, a goal beckons to him from ahead.",
+      "p": 71
+     },
+     {
+      "t": "Three levels of inner steering",
+      "l": "Inner direction ranges from bodily states, to aiming without foresight, to fully conscious purpose.",
+      "b": "- **Organic states**, like fatigue, tilt you toward some responses and away from others.\n- **Inner steer** heads you toward a result without a clear picture of it.\n- **Conscious purpose** knows exactly what it wants.\n\nNo single word covers all three. \"Motive\", \"tendency\", \"mental set\" and \"readiness\" each fit part of the range.",
+      "e": "A tired muscle, a hunting dog on the trail, and a person who knows just what he means to get."
+     },
+     {
+      "t": "Inner states are responses that linger",
+      "l": "Fatigue is left behind by earlier stimuli and then weakens later responses, so the body's state is part of every reaction.",
+      "b": "Shock a muscle every two seconds and its contractions first grow a little (warming up) and then fade, though the shocks stay the same. Waste products build up and partly poison it.\n\nSo the fatigue is itself part of the response to earlier shocks. It is inner, it persists, and it predisposes the muscle to respond weakly. Those are the three marks of purpose in rough form.",
+      "q": "You cannot predict what response will be made to a given stimulus, unless you know the organic state present when the stimulus arrives.",
+      "p": 74
+     },
+     {
+      "t": "Readiness bridges a gap in time",
+      "l": "A preparation set up by one signal can last until the right stimulus arrives, held in the nerve centers rather than the muscles.",
+      "b": "In the **delayed reaction** test an animal sees a light over the right door but is held back until the light goes out. Rats manage about 5 seconds, cats 18, dogs 1 to 3 minutes, and five-year-old children 20 minutes or more.\n\nA nerve center that is roused but cannot discharge holds its energy, like steam waiting in a boiler.",
+      "q": "Stored energy is like that of coal in the bin; dammed-up energy is like that of steam in the boiler.",
+      "p": 83,
+      "e": "A runner crouched on the mark is set to spring the moment the pistol fires."
+     },
+     {
+      "t": "Preparatory acts fetch the missing stimulus",
+      "l": "A tendency that cannot finish at once drives other responses, and those bring the stimulus it needs.",
+      "b": "Hunger alone does not make you chew. Food in the mouth does not make you chew when you are full. Eating needs both the inner state and the outer stimulus.\n\nSo hunger drives preparatory acts, like seeking, that bring food within reach. The tendency boosts acts that lead toward the goal, blocks acts that do not, and leaves the creature restless until the goal is reached.",
+      "e": "As daylight fades you need light, but you don't turn your wrist in the air. You get up first, and the switch within reach finishes the act."
+     },
+     {
+      "t": "A motive is an unfinished reaction",
+      "l": "A motive is a tendency, aroused by a stimulus, that persists because its end can't come yet, favoring some acts and blocking others until satisfied.",
+      "k": "join",
+      "b": "The misfit dissolves step by step. Lingering inner states supply the inside and the lasting. Readiness supplies the gap in time. Preparatory acts supply the aiming. The three levels show this runs from muscle fatigue up to conscious purpose.\n\nA motive is not the same as a reason. A reason only becomes a motive when it takes hold and arouses a real tendency. In the best conduct the two pull together.",
+      "q": "So that we conclude that stimulus-response psychology is adequate to the job, and will do justice to all forms of human behavior.",
+      "p": 84
+     }
+    ]
+   },
+   {
+    "t": "Nature supplies the raw equipment",
+    "l": "Reflexes, instincts, emotions, feelings, senses, attention and intelligence come with the inborn constitution and are the base for everything learned.",
+    "b": "In an adult, nature and experience are tangled together. Woodworth argues they must still be pulled apart. Science needs to know where development starts. Practice needs to know which traits run deep, and native limits cannot be trained past.",
+    "c": [
+     {
+      "t": "How to tell native from learned",
+      "l": "A trait is native if it shows up at birth or when learning was impossible; being universal in a species is a weaker hint.",
+      "b": "\"Native\" means more than \"present at birth\". A birth injury is congenital but acquired. Native traits are fixed in the fertilized egg and then unfold as the body matures.\n\nThe best test is to rule out learning. Spalding raised birds in boxes where they could not move their wings, and they flew at the usual age. Orioles raised alone sang the native notes but in a new song. One baby kept in long dresses for months stood up and walked at once.\n\nUniversality helps but misleads: smoking is universal among some peoples yet was taught, and genius is native yet rare.",
+      "q": "The child comes to speak the language of those about it, without regard to the speech of its ancestors.",
+      "p": 94,
+      "e": "Babbling sounds are native, even in deaf babies. Which language you speak is learned."
+     },
+     {
+      "t": "Instinct, emotion and feeling drive us from birth",
+      "l": "The inborn motive forces are instincts, the emotions tied to them, and native likes and dislikes.",
+      "b": "Adults are not run purely by reason. Even their most intelligent actions are powered by native tendencies or things grown out of them. Woodworth adds a second native source alongside the instincts: inborn likes for colors, tones, numbers and people.",
+      "q": "Man does not outgrow instinct, any more than he outgrows emotion.",
+      "p": 137,
+      "c": [
+       {
+        "t": "Instinct is an inborn tendency",
+        "l": "Instinct is behavior that comes from native makeup rather than experience, built from inherited senses, motor organs and nerve teams.",
+        "b": "A wasp builds a nest for eggs she will never see, with no chance to have learned how. A baby eats with no idea what food is for. Both act for the act's own sake.\n\nInstinct depends on sense organs (a dog's nose), on motor organs (a bird's wings), and above all on organized teams of neurones that coordinate them.",
+        "q": "Instinct is native behavior.",
+        "p": 105,
+        "c": [
+         {
+          "t": "Persistence separates instinct from reflex",
+          "l": "A reflex fires and is done, while an instinct is a tendency that keeps going until it reaches a result.",
+          "b": "Complexity cannot divide the two, since coughing is complex but no one calls it an instinct. Consciousness cannot either, since a blocked reflex is felt as a strong urge.\n\nWhat works is persistence. A broody hen restless for eggs, or birds building until the nest is finished, show a lasting tendency that drives preparatory acts.",
+          "q": "Typically, a reflex is a prompt reaction.",
+          "p": 109
+         },
+         {
+          "t": "Human instincts are loosely organized",
+          "l": "Insects run their instincts like clockwork, while human instincts set the goal and leave the route to trial and error.",
+          "b": "In a **fully organized** instinct the preparatory steps are firmly wired to the main tendency. In a **loosely organized** one many possible steps are weakly linked, so the creature tries this and that.\n\nMan may have more instincts than any animal, but his are the loosest. Observation, memory and thought get pulled in, and this hides the instinct underneath.",
+          "q": "Man is by all odds the most pottering, hem-and-hawing of animals.",
+          "p": 111,
+          "e": "An insect builds its species' nest exactly. A man needing shelter ends up with a dugout, a wigwam or a cliff dwelling."
+         },
+         {
+          "t": "Instincts are not inherited habits or always useful",
+          "l": "Learned skills are not passed to children, and not every instinct helps survival.",
+          "b": "Biologists no longer accept that acquired traits are inherited, so instincts cannot be ancestral habits.\n\nNor need every instinct serve survival. A rooster crowing at dawn has no obvious use. The popular claim that there are just two instincts, self-preservation and reproduction, sorts behavior from the outside. In fact feeding and fleeing are separate tendencies that switch each other off.",
+          "q": "Learn to cook, to typewrite, or pilot an airplane as perfectly as possible, and your child will still have to learn all over again.",
+          "p": 113
+         },
+         {
+          "t": "Instinct leaves room for learning to finish",
+          "l": "Because human instincts fix the goal but not the steps, experience can lock in whichever steps work, turning loose instinct into firm habit.",
+          "k": "join",
+          "b": "Persistence gives the drive. Loose organization opens the gap. Having no inherited habits means each generation must fill that gap itself. Trial and error is where learning starts, and successful trials become firmly attached to the tendency.",
+          "q": "If a man has occasion to build himself many homes, he comes, after a while, to build almost as uniformly and surely as an insect.",
+          "p": 113
+         }
+        ]
+       },
+       {
+        "t": "Emotion is a stirred-up bodily state",
+        "l": "An emotion is a conscious stirred-up state of the whole organism, not only of the mind.",
+        "b": "Seen from inside, anger is hard to describe. Seen from outside it is clenched fists, a flushed face, heavy breathing and a loud voice.\n\nHunger and fatigue are similar stirred states but are not called emotions. They are felt in one place, and they come from inner processes, while emotions are usually set off by something outside and are felt \"all over\".",
+        "q": "In short, an emotion is a conscious stirred-up state of the organism.",
+        "p": 119,
+        "c": [
+         {
+          "t": "Anger stirs the organs",
+          "l": "In anger digestion stops, the heart pounds, and the adrenal glands flood the body with fuel for action.",
+          "b": "X-rays of a contented cat show its stomach churning. When a dog barks at it, the churning stops for some fifteen minutes.\n\nThe adrenal secretion speeds the heart, releases stored sugar and fights fatigue, while it shuts down digestion. The middle division of the **autonomic** nerves (the nerves to the inner organs) produces this state and switches off the divisions that serve digestion and sex.",
+          "q": "The whole business of digestion halts during the state of anger.",
+          "p": 122
+         },
+         {
+          "t": "James-Lange: emotion is felt body change",
+          "l": "The James-Lange theory says the feeling of an emotion is simply the sensations of the body's own upheaval.",
+          "b": "Without the trembling and the pounding heart, James argued, seeing a bear would be a cold judgment that running is wise.\n\nIt is hard to test. A few patients who lost inner bodily sensation also lost emotion, but anger and energetic fear have the same inner state. Still, the theory rightly showed that bodily sensations are real parts of emotion.",
+          "q": "James says, we do not tremble because we are afraid, but are afraid because we tremble.",
+          "p": 129
+         },
+         {
+          "t": "Impulse comes first, emotion second",
+          "l": "What people call fear or anger is mostly an impulse to flee or to attack, and the stirred-up feeling follows it.",
+          "b": "The words for emotions are really words for **impulses**. Fear means wanting to get away, anger means wanting to get at something. The impulses differ sharply while the bodily states are nearly alike.\n\nThe order is: see the bear, recognize danger, set toward escape, body prepares, feel the stirred state, escape, calm down. Sometimes a lingering emotional state does generate impulses, as when a man riled at the office snaps at his family.",
+          "q": "Typically, impulse generates emotion. The reaction tendency is primary and the emotion secondary.",
+          "p": 132
+         },
+         {
+          "t": "Emotion is readiness for instinctive action",
+          "l": "Primary emotions are the body getting ready for an instinct's act, and the higher emotions are blends of them refined by experience.",
+          "k": "join",
+          "b": "Bodily upheaval gives the stirred state. James-Lange explains why it is felt. Impulse supplies the direction. Together they show emotion as the preparatory, inner side of an instinct, as fear goes with escape, anger with fighting, and tenderness with mothering.\n\nHigher emotions grow out of primary ones through politer outlets, new triggers and blends. Pity may be grief plus tenderness.",
+          "q": "The most important relationship between instinct and emotion is what we have seen in the cases of anger and a few others, where the emotion represents bodily readiness for the instinctive action.",
+          "p": 135
+         }
+        ]
+       },
+       {
+        "t": "An inventory of human instincts",
+        "l": "Human instincts fall into responses to bodily needs, responses to other people, and play tendencies.",
+        "b": "A full account of each instinct would give its natural stimulus, its goal, its preparatory acts, its emotion and its satisfaction, plus evidence that it really is native. Woodworth warns against inventing instincts to fit behavior, such as a \"money-getting instinct\", since money does not exist in nature.",
+        "c": [
+         {
+          "t": "Responding to bodily needs",
+          "l": "Thirst, hunger, breath, temperature, injury and fatigue each drive inborn acts, though the ways of satisfying them are mostly learned.",
+          "b": "The acts nearest the goal, like swallowing, are native. The acts further away, like finding water, are trial and error.\n\nShrinking from pain is native, but babies show no fear of things that are merely signs of danger. Crying expresses **helplessness**: it summons help when the child cannot help himself.",
+          "q": "Fear we do not learn, but we learn what to fear.",
+          "p": 144,
+          "e": "A two-year-old laughed at a big dog bounding toward him. A year later he shrank from strange dogs."
+         },
+         {
+          "t": "Responding to other people",
+          "l": "Three instincts respond to persons: the herd instinct, mating, and the parental instinct.",
+          "b": "The **herd instinct** brings people together and makes them want to do something together. What they do is learned.\n\n**Mating** matures late in humans, so it is tangled with learning, but courtship still follows the animal pattern of display and pursuit.\n\nThe **parental instinct** is roused most by a small, helpless baby, and also by anything winsome and helpless. Children may have an answering instinct to take and trust.",
+          "q": "The parental instinct would thus seem to lie at the root of education",
+          "p": 150
+         },
+         {
+          "t": "Play instincts",
+          "l": "Random activity, locomotion, babbling, handling things, exploring, laughter and fighting matter less for survival than for the joy of living.",
+          "b": "A well-rested baby's kicking is the root, and useful acts get picked out of it. Exploring is checked by caution and by a liking for the familiar, the seeds of radical and conservative leanings.\n\nLaughter is native but we learn what to laugh at. Fighting is roused by interference, but aggressive fighting, like a dog seeking a scrap, is play rather than survival.",
+          "q": "Without play activity there would be little work or accomplishment of the distinctively human type.",
+          "p": 152
+         },
+         {
+          "t": "Self-assertion and submission",
+          "l": "The urge to master things and people is the most often aroused instinct of all, balanced by a native tendency to yield.",
+          "b": "Self-assertion takes four forms: overcoming obstacles (the success motive), resisting domination (independence), seeking power over things, and seeking to dominate people. It takes \"a thousand disguises\", from bragging to rivalry. Thwarted, it turns into shame, sulking and envy.\n\nSubmission is no mere weakness. Giving up a failing plan is how we adapt. Boasting about one's group is self-assertion moved onto the group, and it fuels loyalty.",
+          "q": "Bias is self-assertive, impartiality is submissive to some degree.",
+          "p": 168
+         },
+         {
+          "t": "Instincts persist in disguise",
+          "l": "Adults keep all these native tendencies, combined and modified, so much adult behavior is instinct in costume.",
+          "k": "join",
+          "b": "Bodily needs, social instincts, play tendencies and self-assertion together make up the native stock of motives. Learning changes their triggers and outlets but never removes them. Understanding adults means unmasking which instincts lie under a given pursuit.",
+          "q": "Life is a great masquerade of the instincts, and it is not only entertaining to unmask them, but illuminating as well.",
+          "p": 137
+         }
+        ]
+       },
+       {
+        "t": "Feeling tells which tendencies are served",
+        "l": "Pleasantness and unpleasantness, the only clearly elementary feelings, mark whether a tendency is kept or thwarted, and also mark inborn likes.",
+        "k": "join",
+        "b": "Instinct gives the tendency, emotion gives the bodily readiness, and the inventory names the tendencies. Feeling is the running signal of how they are doing: pleasant when a roused tendency succeeds, unpleasant when it fails. It also records likes that need no tendency at all.",
+        "c": [
+         {
+          "t": "Feeling is background, not sensation",
+          "l": "Pleasantness fades when you look at it, has no location and no sense organ, so it is not a sensation.",
+          "b": "Sensations sharpen under attention and seem to come from somewhere. Feelings melt away when examined and seem to be \"in us\". Sensations do carry a **feeling-tone** (sweet is pleasant, bitter unpleasant), but people agree on a color far more than on how pleasant it is.",
+          "q": "Feeling is an undercurrent of consciousness, or we might call it a background.",
+          "p": 172
+         },
+         {
+          "t": "Pleasant means keep, unpleasant means be rid",
+          "l": "The best theory is that pleasantness is an adjustment toward keeping things as they are, and unpleasantness an adjustment toward getting rid of them.",
+          "b": "Two other theories fail. Pleasant and unpleasant states show no consistent bodily signature in heart or breathing. Smooth brain action cannot be pleasantness either, since fully practiced acts are smooth but feel like nothing.\n\nThe keep-or-reject impulse fits the facts and links feeling to action. It may be located in the thalamus.",
+          "q": "In pleasantness, the impulse is to \"stand pat\" and let the pleasant state continue; in unpleasantness, the impulse is to end the state.",
+          "p": 177
+         },
+         {
+          "t": "Some likes need no prior want",
+          "l": "Colors, tones, rhythm, numbers and people can please directly, not just by satisfying an instinct.",
+          "b": "Instinct theorists explain a love of mathematics as curiosity plus mastery. The mathematician says numbers simply appeal to him. Color cannot be explained by novelty, display or challenge. A group of equals with no one dominating or needing pity is dull for the instincts, yet it gives the most social pleasure.",
+          "q": "There is no escape from the conclusion that color is liked for its own sake, and that this primary liking is the foundation of color art.",
+          "p": 182
+         },
+         {
+          "t": "Two sources of pleasure",
+          "l": "Secondary pleasures come from satisfying a desire already roused, primary pleasures from things liked for themselves.",
+          "k": "join",
+          "b": "The keep-or-reject adjustment covers both. A goal reached after a want was roused gives the pleasure of success. A native or acquired taste gives pleasure with no want behind it. So human motives are instincts plus primary likes.",
+          "q": "We want candy, because we like the sweet taste; but we like a cold drink because and when we are thirsty and not otherwise.",
+          "p": 179,
+          "e": "A ball sailing between goal posts delights half the crowd and pains the other half, depending only on which side they wanted to win."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Sensing, attending and intelligence come built in",
+      "l": "The capacities to sense, to pick out what matters, and to learn and adapt are also part of native makeup.",
+      "b": "Besides motives, nature supplies working powers. The senses deliver raw responses, attention selects among them, and intelligence sets how fast the person can build on them.",
+      "q": "The child does not learn to see or hear, though he learns the meaning of what he sees and hears.",
+      "p": 187,
+      "c": [
+       {
+        "t": "Sensation is the brain's first answer",
+        "l": "A sensation is the first response of the brain's sensory areas to a stimulus, before any recognition of what it is.",
+        "b": "Even single-celled creatures react to touch, chemicals, heat and light. In higher animals some cells specialize into **sense organs**, each extremely sensitive to one kind of energy.",
+        "q": "Sensation is a response; it does not come to us, but is aroused in us by the stimulus.",
+        "p": 187,
+        "c": [
+         {
+          "t": "Sense organs are tuned nerve endings",
+          "l": "Every sense organ holds the ending of a sensory nerve, often helped by special sense cells and extra apparatus.",
+          "b": "Sense cells exist only in sheltered places: the taste buds, the nose, the retina's rods and cones, and the hair cells of the inner ear. **Accessory apparatus** brings the stimulus to them. The whole eye except the retina, and most of the ear, is accessory.",
+          "q": "The eye is an optical instrument, like the camera.",
+          "p": 193
+         },
+         {
+          "t": "Few elements, many blends",
+          "l": "Each sense has only a handful of elementary sensations, which fuse into the countless experiences we name.",
+          "b": "Testing the skin point by point finds only four kinds of spot: touch, warmth, cold and pain. \"Hot\" is warmth plus cold plus pain. Taste has four elements (sweet, sour, bitter, salty), and most \"flavor\" is smell. Smell may have six (spicy, flowery, fruity, resinous, foul, scorched).\n\nIn a **blend** the parts are still there but give up some of their own quality to the whole.",
+          "q": "The obtrusive thing about a blend is the total effect, not the elementary sensations that are blended.",
+          "p": 203,
+          "e": "Hold your nose, and coffee and quinine taste the same: just bitter."
+         },
+         {
+          "t": "Color vision has six elements",
+          "l": "White, black, yellow, blue, red and green are the elementary visual sensations, whatever physics says about light.",
+          "b": "Colors vary by tone, brightness and saturation, which together form a double cone. Total color-blindness proves white and black are elements, and red-green blindness proves yellow and blue are. Yellow and blue lights mixed give white, while red and green give yellow.\n\nEveryone is color-blind at the edge of the eye. Christine Ladd-Franklin's theory reads this as evolution: first white only, then yellow and blue split off, then red and green split from yellow.",
+          "q": "Physics tells us of the stimulus, but we are concerned with the response.",
+          "p": 218
+         },
+         {
+          "t": "Hearing has thousands of elements",
+          "l": "Each audible pitch sounds as simple as any other, so hearing has hundreds or thousands of elements and follows its stimulus closely.",
+          "b": "Loudness matches brightness and pitch matches color tone. Overtones give each instrument its **timbre**. Unlike colors, two notes never merge into a middle note, and there is no white or black in sound.\n\nThe ear sorts by wavelength across its cells, while the eye sorts by direction. Helmholtz's \"piano theory\" of the inner ear is too simple but points the way. This is why music is richer than any art of pure color.",
+          "q": "In a word, auditory sensation tallies with its stimulus much more closely than visual sensation does with its",
+          "p": 233
+         },
+         {
+          "t": "A sensation is the organism's own answer",
+          "l": "Sensations do not copy the world; they are a limited set of responses that also adapt, outlast their stimulus and color each other.",
+          "k": "join",
+          "b": "Tuned organs, few elements, six colors and many tones all show the response shaping what is felt. Further proof: smells fade with exposure (**adaptation**), sensations linger and then reverse (**after-images**), and a gray patch looks lighter on black (**contrast**).\n\nInner senses report the body too. The semicircular canals in the inner ear sense the start and stop of turning, and the muscle sense tells where the limbs are."
+         }
+        ]
+       },
+       {
+        "t": "Attention is native exploration",
+        "l": "To attend is to begin exploring: to be most conscious of one thing, respond to it, ignore others, and expect more from it.",
+        "b": "A drill sergeant's \"Attention!\" shows its features. It prepares, selects, keeps moving and is highly conscious. Its natural emotion is curiosity. Attention is native, though we learn to attend to many things that would not grab us by nature.",
+        "q": "Attention is, in a word, exploratory.",
+        "p": 244,
+        "c": [
+         {
+          "t": "What catches attention",
+          "l": "Change, strength, repetition, striking quality and clear form catch attention by nature; habit and present interest add more.",
+          "b": "A clock goes unnoticed until it changes its beat. Ads buy size, though attention grows only about as the square root of the space. A botanist learns to notice lichens, and a family by the railroad learns to ignore trains. Present interest favors whatever is relevant.",
+          "q": "A question sets attention towards whatever may furnish an answer.",
+          "p": 248,
+          "e": "Ask yourself what red spots are in view, and they jump out."
+         },
+         {
+          "t": "Attention keeps moving",
+          "l": "Attention shifts about once a second, and we cannot attend closely to two unrelated things at the same instant.",
+          "b": "The eyes move in jumps and see only during the pauses between them, which take over 90% of reading time. Ambiguous drawings flip, and the two eyes shown clashing colors alternate.\n\nJulius Caesar dictating to several scribes was really switching rapidly. We can grasp about four or five items in a glance, but more if they form a familiar word or phrase.",
+          "q": "In fact, \"sweeping the glance\" is a myth.",
+          "p": 250
+         },
+         {
+          "t": "Sustained attention rides a tendency",
+          "l": "Staying on a subject needs an aroused interest or motive that favors relevant stimuli and blocks others.",
+          "b": "Attention to a subject passes through three stages: instinctive curiosity, then forced attention driven by fear, praise or pride, then real interest in the subject itself.\n\nA distraction can be beaten by extra effort, by getting used to it, or by joining it to the main task, as a pianist learns to use both hands. In lab tests, noise often makes people work harder.",
+          "q": "Sustained attention is not glued to one point, by any means, but is simply confined to a given object or theme, within which its motion may be as lively as ever.",
+          "p": 257,
+          "e": "A child learning to read is held to the page by scolding and praise until stories start to hold him by themselves."
+         },
+         {
+          "t": "Attention obeys the laws of all reaction",
+          "l": "Selection, advantage, shifting, tendency, combination and degrees of consciousness govern attention and reactions generally, so the skill is choosing what to attend to.",
+          "k": "join",
+          "b": "What catches attention shows **advantage**. Constant motion shows **selection** and **shifting**. Holding a subject shows **tendency**. Grasping groups as one unit shows **combination**: one response to many stimuli. What we attend to is what we are most conscious of.\n\nIn practice: decide beforehand what to look for, read for the author's answer to his question, and in a skill keep your eye on the ball rather than your limbs.",
+          "q": "Attention is necessarily selective, and the best advice is, not simply to \"be attentive\", but to attend to the right things.",
+          "p": 267
+         }
+        ]
+       },
+       {
+        "t": "Intelligence differs by nature and can be measured",
+        "l": "People of the same species differ in intelligence, and well-built tests measure it fairly reliably.",
+        "b": "Species differ in intelligence because of their native makeup. The question is whether differences among humans also come mostly from heredity. Woodworth answers through how intelligence is measured.",
+        "c": [
+         {
+          "t": "Mental age and IQ",
+          "l": "Binet's tests rank a child by the age whose average performance he matches; IQ divides that by real age.",
+          "b": "Paris schools in about 1900 wanted to know if slow pupils were lazy or unable. Binet built many short graded tests that relied on everyday knowledge rather than school learning. Terman extended them.\n\nAbout 60% of children score an IQ between 90 and 110. The range runs smoothly from near zero to about 180, with no natural break between classes. The tests look easy but give accurate results only in trained hands.",
+          "q": "The IQ usually remains fairly constant as the child grows older, and thus represents his rate of mental growth.",
+          "p": 275
+         },
+         {
+          "t": "Tests have limits",
+          "l": "Group tests like the Army Alpha work well, but they miss skill with things, skill with people, and the reach of genius.",
+          "b": "On the Alpha, drafted men had a median score of 65 and college freshmen about 150. Binet and Alpha scores correlate about 0.8, while intelligence and mechanical ability correlate only about 0.4. Different abilities are never opposed but may share little.\n\nMen with a mental age under ten hold skilled jobs. Leaders usually test high, but high scorers often cannot lead.",
+          "q": "Now, it takes mentality to perform skilled or artistic work; only, the mentality is different from that demanded by what we call \"intellectual work\".",
+          "p": 282
+         },
+         {
+          "t": "What intelligence is made of",
+          "l": "Test success depends on retentiveness, response to relationships, persistence, willingness to change tack, and curiosity, plus special aptitudes.",
+          "b": "Two factors are intellectual: keeping what has been learned, and seeing the point of a new problem (responding to **relationships**). Others are impulsive: persistence with a dose of giving up, so the child stops forcing the square block into the round hole, and the urge to explore.\n\n**Special aptitudes** for number, color, music or tools come on top, and tests spread across many of them to stay fair."
+         },
+         {
+          "t": "Evidence it is inherited",
+          "l": "IQ stays steady through life, siblings and twins test alike, and mental defect and talents run in families.",
+          "b": "Children in the same schools and town still grow mentally at different rates. Feeble-mindedness follows family lines in ways environment cannot explain. One brother was an organist while the other, a clergyman, could never learn to carry a tune.",
+          "q": "Bright child, bright adult; dull child, dull adult.",
+          "p": 289
+         },
+         {
+          "t": "Nature sets the ceiling and gives the start",
+          "l": "Native makeup sets limits no training can pass, and it supplies the responsiveness from which intelligence and talents grow.",
+          "k": "join",
+          "b": "Mental age and IQ measure rate of growth. The limits of the tests mark what they leave out. The factors explain what they catch. Heredity explains why rates differ. Together they show intelligence as a native trait unfolding through learning.\n\nBrain size relates only loosely to intelligence, and fine cortical structure probably matters more. Special aptitudes may sit near particular sensory areas.",
+          "q": "Native constitution determines mental ability in two respects.",
+          "p": 291
+         }
+        ]
+       },
+       {
+        "t": "Inborn capacities take in, select and adapt",
+        "l": "Sensation supplies raw responses, attention picks out what matters, and intelligence sets how fast experience can be turned into skill and knowledge.",
+        "k": "join",
+        "b": "These three powers work as a chain. Senses give the first answer to the world. Attention favors some of those answers by native factors, habit and interest. Intelligence is the rate at which the selected material becomes learned adaptation."
+       }
+      ]
+     },
+     {
+      "t": "Native reactions are the stuff of learning",
+      "l": "Everything acquired develops out of native reactions, since learning a reaction requires first making one.",
+      "k": "join",
+      "b": "Telling native from learned locates the starting point. Native motives give the drive, and native capacities give the working equipment. None of it is finished behavior. A creature with no native reactions would never act and so never learn. Each acquired trait is a native one modified to fit the environment, as a language is a specialized form of native babbling.",
+      "q": "His acquired reactions, then, are his native reactions modified by use.",
+      "p": 297
+     }
+    ]
+   },
+   {
+    "t": "Learning reshapes native reactions",
+    "l": "Every skill, memory and idea is a native reaction that has been strengthened, attached to new things, or combined with others through use.",
+    "b": "Woodworth works up from experiments to general laws, first in animals, then in human skill, memory and recall of ideas.",
+    "c": [
+     {
+      "t": "Six ways a reaction changes",
+      "l": "A reaction can be strengthened, made precise, attached to a new stimulus, detached from an old one, replaced by a new response, or combined into a larger act.",
+      "b": "- **Strengthening** by exercise: crying gets louder.\n- **Fixation**: a chick's pecking aim rises from one-fifth of grains to about 86%.\n- **Substitute stimulus**: a child pricked once pulls back at the sight of a pin.\n- **Detachment**: we stop starting at a familiar noise.\n- **Substitute response**: an adult mutters a curse instead of screaming.\n- **Combination**: hand movements join into writing or chopping.\n\nEmotions change the same ways. Their bodily core stays, while triggers and outlets change.",
+      "q": "The strengthening of a reaction through exercise is a fundamental fact.",
+      "p": 297,
+      "e": "A three-year-old, angry at a correction, offered her mother a pretty leaf and then threw it away: an early substitute for a tantrum."
+     },
+     {
+      "t": "Animals learn by doing",
+      "l": "Animal experiments show learning by repetition, trial, elimination of failures and combination of steps, without insight.",
+      "b": "A spider stops dropping at a tuning fork's sound (**negative adaptation**). A dog salivates to a bell paired with food (**conditioned reflex**), and a child is taught to fear a rabbit by a harsh noise. A rat takes about thirty days to follow a yellow sign. Maze rats drop blind alleys and run in sequences, so they crash into a shortened wall.\n\nA cat in a puzzle box escapes faster over 15 to 20 trials, with a gradual curve and no sudden jump that would show it had seen how.",
+      "q": "The cat learns to get out by getting out, not by seeing how to get out.",
+      "p": 310
+     },
+     {
+      "t": "People also learn by observing",
+      "l": "Humans use all the animal forms of learning, but add observation, insight, impulse control and thinking about absent things.",
+      "b": "Adults beat children and rats mainly on the first maze trial, thanks to plan and restraint. With mechanical puzzles, sudden improvements follow a fresh insight about 76% of the time, and insight carries over to a new puzzle where mere motor skill does not.\n\nA chimpanzee that learned one door button kept fiddling with it when a second was added. Cats that watched a trained cat learned nothing. Children learn words by observing now and trying later.",
+      "q": "Man is a better observer, and this is the great secret of his quick learning.",
+      "p": 320
+     },
+     {
+      "t": "Skill climbs by higher units",
+      "l": "Experts improve mainly by moving from letter habits to word and phrase habits and by overlapping steps, not just by going faster.",
+      "b": "A telegraph learner's receiving speed flattened for months (a **plateau**) and then rose again as word habits formed. An expert typist reads about four words ahead of her fingers. Learning to read often goes the other way, starting from whole words.\n\nMost of us stop at passable skill. Typesetters with years of experience improved once their output was measured. Practice needs strong motive and a clear measure of success.",
+      "q": "Breaking a habit is forming a counter-habit, and the more positive the counter-habit the better for us.",
+      "p": 328,
+      "e": "A grouchy person won't cure it by suppression alone. He has to practice being good company and check his progress."
+     },
+     {
+      "t": "Memory is learning, keeping, recalling and recognizing",
+      "l": "Memory breaks into four problems: fixing something in mind, carrying it, getting it back, and knowing it is the right thing.",
+      "b": "A person's name shows all four: you notice it, carry it around unthought of, call it up, and feel sure it is correct. Each step works differently, and only some can be trained.",
+      "c": [
+       {
+        "t": "Memorizing is active observation",
+        "l": "People memorize by noticing groups, rhythms, positions and meanings, not by droning repetition.",
+        "b": "A list of twenty digits becomes easy once it is grouped into familiar chunks. Nonsense syllables get read as pairs and given meanings. How a learner studies depends on how he expects to be tested. Pairs learned for pairing cannot be recited in order.\n\nOnce learned, the helping meanings fade and the items link directly (**short-circuiting**).",
+        "q": "For fixing in mind the sense of a passage, the essential thing is to see the sense.",
+        "p": 337,
+        "e": "The syllables \"lub mer\" stuck as \"love mother\", and later just stuck."
+       },
+       {
+        "t": "Study smart: recite, space, take the whole",
+        "l": "Reciting to yourself, spreading repetitions over days, and studying the whole beat rereading, cramming, and studying piece by piece.",
+        "b": "Children who spent four-fifths of study time reciting remembered 74% of syllables against 35% for pure readers, and the gap grew after four hours. Spreading readings over twelve days tripled scores over three days. Whole learning saved about 20% on a 240-line poem.\n\nResults can flip, because four factors compete: confidence and recency favor parts and massed study, while meaning favors the whole and permanence favors spacing.",
+        "q": "Spaced repetitions are more effective than unspaced.",
+        "p": 342
+       },
+       {
+        "t": "Retention fades on a curve",
+        "l": "What is learned rests as brain machinery that decays from disuse, fast at first and then slowly.",
+        "b": "The claim that nothing is ever forgotten goes too far. Ebbinghaus measured retention by the time saved in relearning. Barely learned nonsense is nearly gone in four months, while poetry can last twenty years, and a well-drilled typist kept 99% after a year.\n\nUnderstanding, recitation, spacing and whole study slow forgetting. Quick learners who learn by seeing connections also forget slowly.",
+        "q": "Retention is a resting state, in which a learned reaction remains until the stimulus arrives that can arouse it again.",
+        "p": 348
+       },
+       {
+        "t": "Recall and recognition",
+        "l": "Recall is a learned response to a linked stimulus and can be blocked by interference; recognition is easier and comes first.",
+        "b": "Fear, distraction and competing responses block recall. Dropping the matter lets a wrong track's recency fade. Babies recognize before they speak.\n\nThe **feeling of familiarity** comes from responding to an object as you did in its old setting, which is now missing. The newsdealer seen every day feels unremarkable, but met at the seashore he feels oddly familiar.",
+        "q": "In short, recognition is easier than recall.",
+        "p": 357
+       },
+       {
+        "t": "Memory training means training methods",
+        "l": "No exercise strengthens memory in general; what improves is skill at memorizing particular material.",
+        "k": "join",
+        "b": "Memorizing, keeping, recalling and recognizing show that only the first is a controllable activity, so that is where training pays. Practice on nonsense or on Spenser improves that material, with little transfer. A college president who never forgot a name studied each freshman intently and attached the name to the person.\n\nWhat matters is not even the intention to learn. Facts you observe out of interest stick, and facts before your eyes but unnoticed do not.",
+        "q": "What is essential, then, is not the will to learn, but the doing and observing.",
+        "p": 348
+       }
+      ]
+     },
+     {
+      "t": "Recall supplies the stuff of thought",
+      "l": "Thinking runs on recalled reactions, facts and images, and which one comes up depends on past linkage and the present mental set.",
+      "b": "**Images** (recalled sensations) differ hugely between people: some see their breakfast table vividly, others not at all. Most people have mixed imagery. An image yields no facts you did not notice at the time, so students who never counted a library's pillars cannot count them in their image. Taking an image for a real sensation is a **hallucination**.\n\nIn **free association**, frequency, recency and intensity of past linkage decide what comes next, which is why word-association tests can expose a hidden worry. In **controlled association** a **mental set**, such as \"give opposites\" or \"multiply\", favors the right answer before it is even recalled.",
+      "q": "Recall furnishes the raw material for thought.",
+      "p": 366,
+      "e": "The numbers 8 and 3 give 11 when you are set to add and 24 when you are set to multiply."
+     },
+     {
+      "t": "Exercise and combination are the laws of learning",
+      "l": "All learning comes down to two laws: use strengthens a link, and a weak link that works alongside a strong one becomes strong.",
+      "k": "join",
+      "b": "Each earlier part is a case. The six ways of change, animal trial and error, human insight, higher units of skill, memorizing and controlled recall all come from exercising links and forming new ones by combination.",
+      "q": "These two, or three laws, taken together, give an adequate analysis of the whole process of learning.",
+      "p": 413,
+      "c": [
+       {
+        "t": "Use strengthens a link",
+        "l": "Making a response to a stimulus makes that link surer, faster and stronger next time.",
+        "b": "Three sub-laws follow. **Frequency**: repetition builds the practice curve. **Recency**: unused links decay, and recent use gives a brief warm-up boost. **Intensity**: vigorous exercise, such as active recitation, counts more than weak exercise.",
+        "q": "Of one law of learning, we are perfectly sure.",
+        "p": 389
+       },
+       {
+        "t": "Success stamps in, failure stamps out",
+        "l": "A response that reaches the goal gets more firmly attached, while one that fails drops away.",
+        "b": "This **law of effect** cannot be just frequency, since failures are often repeated more than the single success. It cannot be just recency either, given day-long gaps. It may be intensity: the pent-up tendency pours fully into the successful act."
+       },
+       {
+        "t": "The old law of contiguity falls short",
+        "l": "Experiencing things together is necessary for association but not enough to create it.",
+        "b": "Aristotle's four laws (closeness in space and time, similarity, contrast) were reduced to one: contiguity in experience. Similarity works through shared parts.\n\nBut experiments show things met together often fail to link. The old law speaks only of stimuli and ignores the response the person makes. It came from a time that pictured the mind as passively impressed.",
+        "q": "For two things to become associated, they must be experienced together.",
+        "p": 397
+       },
+       {
+        "t": "A weak link rides along with a strong one",
+        "l": "When several stimuli act together and arouse one response, each one's weak link to it gets exercised until one alone can arouse it.",
+        "b": "This is the **law of combination**. It assumes many loose, inborn links exist between stimuli and responses.\n\n- **Conditioned reflex**: the rabbit's sight rides along with the noise that caused fright.\n- **Naming**: the seen penny rides along with the heard word.\n- **Substitute response**: the brake signal comes to trigger the clutch foot that a reminder once had to trigger.\n- **Higher units**: the whole word comes to trigger its string of letter strokes.",
+        "q": "The law of combination attempts to show how it comes about that a stimulus, originally unable to arouse a certain response, acquires the power of arousing it",
+        "p": 399
+       },
+       {
+        "t": "Growing synapses carry it all",
+        "l": "In the brain, use makes the branches at a synapse grow, so loose connections between cortical areas become working links.",
+        "k": "join",
+        "b": "Exercise, effect, the corrected contiguity law and combination all describe one physical process. Neurones grow with use, as muscles do, and wither without it. Association fibers already run between cortical areas but end loosely until used together. Each piece is known fact. The open question is whether they have been assembled correctly.",
+        "q": "The more a synapse is used, the better synapse it becomes, and the better linkage it provides between some stimulus and some response.",
+        "p": 415
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Life is a voyage of discovery and invention",
+    "l": "Equipped by nature and reshaped by learning, the individual spends each day finding out facts, rearranging them to suit himself, and acting on both.",
+    "k": "join",
+    "b": "This is what the whole book adds up to. The science of the individual, reaction as the unit, motives as lasting reactions, native equipment and the laws of learning combine into a person who perceives and reasons (discovery), imagines and wills (invention), and grows into an organized personality.\n\nWoodworth follows \"John Doe\" through a day. Woken by a bell he first hears a cannibal's tom-tom, then the bell, then sees the psychologists for what they are.",
+    "q": "His life is a voyage of discovery, and at the same time a career of invention.",
+    "p": 421,
+    "c": [
+     {
+      "t": "Perception knows the facts sensations signal",
+      "l": "Perception is knowing a fact that the senses present directly or only hint at, and it is where discovery ends up.",
+      "b": "We \"see it is wet\" and \"hear the street car\", though wetness is felt and a car is not a noise. Perception responds to a sign by knowing what it means.",
+      "q": "Perception is the culmination of the process of discovery.",
+      "p": 421,
+      "c": [
+       {
+        "t": "Perception is a second response",
+        "l": "Perception follows sensation as a further reaction in nearby brain areas; it is neither added images nor readiness to move.",
+        "b": "Injury next to a sensory area leaves sensation but takes away recognition. A faint noise can be heard first as a bird, then a train whistle, then a tin object brushing a coat. The sensation stays while the perception changes.\n\nAmbiguous drawings flip with no change in color or shading, so perception is not images added on. In motor aphasia a word is understood but cannot be spoken, so perception is not motor readiness. The order is sensation, perception, preparing the act, doing it.",
+        "q": "Perception is a second response, following the sensation",
+        "p": 423
+       },
+       {
+        "t": "Practice lets a fragment trigger the whole",
+        "l": "Once a thing has been perceived, a part of it, or a changed view of it, arouses the same perception.",
+        "b": "This is the substitute stimulus at work. A barking dog heard alone is perceived as a dog barking. A book cover seen at an angle is still a rectangle, and a face across the room is still the same face.\n\nThe more often, recently and intensely a fact has been perceived, and the better it fits the present mental set, the more easily it is perceived again.",
+        "q": "A thing is never twice the same, as a collection of stimuli, and yet, within wide limits, it is always perceived as the same thing.",
+        "p": 435
+       },
+       {
+        "t": "Trouble forces finer seeing",
+        "l": "When a rough first perception lands you in trouble, you look harder and learn to respond to a detail you had missed.",
+        "b": "This is the substitute response at work. The rat finally heeded the yellow sign. A chick learns to tell caterpillars from food. A child is pushed into telling left gloves from right.",
+        "q": "Isolation and discrimination are uphill work.",
+        "p": 435,
+        "e": "A new car owner learns its parts one breakdown at a time: tires, engine, ignition wires."
+       },
+       {
+        "t": "Signs carry the facts",
+        "l": "Space, time, beauty and other people's traits are perceived through signs we often cannot name.",
+        "b": "Distance comes from perspective, haze, overlap, shadows, motion, and above all the slightly different views of the two eyes. The cue for judging time intervals has never been found.\n\nEven a plain rectangle has a preferred shape, close to the \"golden section\". Character is read from small behavioral signs, never from face shape, and photographs tell nothing about intelligence.",
+        "q": "You might just as well look at the back of the photograph as at the front.",
+        "p": 446
+       },
+       {
+        "t": "Errors show how perception works",
+        "l": "Constant errors, the limits of fine discrimination, and illusions reveal the machinery of perceiving.",
+        "b": "**Weber's law**: equal relative differences are equally noticeable. A difference of 1 part in 100 can be seen in brightness, 1 in 10 in lifted weight.\n\nIllusions come from quirks of the sense organs, from mental set (the anxious mother \"hears\" the baby), from response by analogy (proofreading misses, movies), and from failing to isolate what you mean to judge, as in the arrowhead lines. A small weight feels heavier than a large one of the same weight because we brace less for it.",
+        "q": "Errors of any kind are meat to the psychologist.",
+        "p": 451
+       },
+       {
+        "t": "Perception combines and isolates at once",
+        "l": "Every perception picks a group of stimuli out of everything acting on you and responds to that group as one thing.",
+        "k": "join",
+        "b": "As a second response it builds on sensation. Practice shows combination, since parts come to stand for wholes. Trouble shows isolation, since details get split off. Signs and errors show the same two forces succeeding and failing. Perception is an adjustment to what is already present, where motor readiness looks ahead to change it.",
+        "q": "Perception is always a unitary response to an isolated assemblage of stimuli.",
+        "p": 432
+       }
+      ]
+     },
+     {
+      "t": "Reasoning is exploring in the mind",
+      "l": "Reasoning searches memory instead of the room, trying clues until it reaches an inference about a fact not directly seen.",
+      "b": "Hunting for a lost hammer by ransacking the house is motor exploration. Sitting down and recalling where you last used it is reasoning.",
+      "q": "reasoning may be called a trial and error process in the sphere of mental reactions.",
+      "p": 464,
+      "c": [
+       {
+        "t": "Animals search by moving, people by recalling",
+        "l": "Animals solve puzzles by trying movements; humans also study the situation, think with eyes closed, and get sudden insights.",
+        "b": "A dog that opens a gate learned it by accident, not by reasoning from watching men. Humans also fumble, but they look for considerations, recall past experience, and see the present problem in its light.",
+        "q": "He does not search for \"considerations\" that may furnish a clue.",
+        "p": 464
+       },
+       {
+        "t": "Inference sees a third fact in two",
+        "l": "Inference responds to two known facts by perceiving a further fact they imply together.",
+        "b": "Mary's height and Kate's height, both measured against a yardstick, tell which is taller without seeing them side by side. A rule plus a case works the same way: genuine diamonds are expensive, so a five-dollar diamond is fake.\n\n**Fallacies** come from muddled relations, such as mixing \"taller\" and \"shorter\" or reversing a one-way relation.",
+        "q": "Inference, typically, is a response to two facts, and the response consists in perceiving a third fact that is bound up in the other two.",
+        "p": 466,
+        "e": "Two freshmen learn both fathers were in the class of 1900, so the fathers must know each other."
+       },
+       {
+        "t": "Reasoning serves different motives",
+        "l": "We reason to solve problems, to justify ourselves, to explain, to apply a rule, to doubt it, or to test it.",
+        "b": "- **Problem solving**: lost boys follow the clouds to keep a straight line.\n- **Rationalization**: finding good reasons to go to the game.\n- **Explanation**: January is cold because the sun is low.\n- **Application** and **doubt**: test a general claim against cases.\n- **Verification**: Harvey's circulation of the blood was confirmed by checking its consequences.",
+        "q": "Man is a rationalizing animal as well as a rational animal",
+        "p": 471
+       },
+       {
+        "t": "Science tests guesses",
+        "l": "Inductive science explains facts by guessing a general law, working out its consequences, and checking them.",
+        "b": "A would-be scientist can fail by seeing no question, guessing poorly, not seeing the consequences, or not going to look. Helmholtz loaded up on facts in the morning and walked in the afternoon, letting new combinations come. Rival scientists usefully attack each other's guesses.",
+        "q": "A hypothesis is a great stimulus to the discovery of fresh facts.",
+        "p": 474
+       },
+       {
+        "t": "A good reasoner knows, guesses and sees clearly",
+        "l": "Reasoning well needs a stock of general rules, a nose for the right clue, and a steady eye for what follows.",
+        "k": "join",
+        "b": "Logic's syllogism (\"M is P; S is M; so S is P\") works as a map. Problem solving starts from S and finds the clue M. Testing starts from \"M is P\" and hunts cases. Mental search, inference, motives and hypotheses all need three things: good major premises (knowledge), good minor premises (sagacity in spotting clues), and the restraint to respond to both premises together rather than to either alone.",
+        "q": "The efficient reasoner must be a good guesser.",
+        "p": 479
+       }
+      ]
+     },
+     {
+      "t": "Imagination rearranges what exists",
+      "l": "Imagination is mental manipulation: putting recalled facts into new combinations and relations.",
+      "b": "Exploration and manipulation go hand in hand from infancy, since handling a toy also reveals its properties. Invention builds on science and feeds it in turn.",
+      "q": "exploration seeks what is there, and manipulation changes it to something else.",
+      "p": 481,
+      "c": [
+       {
+        "t": "Children manipulate before they imagine",
+        "l": "A child's handling of toys grows into manual skill, building, make-believe and story-telling.",
+        "b": "A row of blocks becomes a train. A doll becomes a sick baby. A child's tale of a hippopotamus in the woods is not exactly lying; he has not yet learned the social difference between pretend play and stories that mislead people.",
+        "q": "Both make-believe and story-telling are a great convenience to the child, since he is able by their means to manipulate big and important objects that he could not manage in sober reality.",
+        "p": 483
+       },
+       {
+        "t": "Play gratifies many motives",
+        "l": "Toys and games tap mastery, danger and escape, activity, social pleasure, and simple likes such as rhythm.",
+        "b": "Toys sort into kinds: models, noise-makers, speeders, things acting at a distance, things that defy gravity. The roller coaster sells fear followed by escape. Self-assertion runs through competition and \"see what *I* can do\".\n\n**Empathy**, feeling oneself into an object, explains why a soaring kite fascinates even someone else's. Team play shows coordinated group activity as a satisfaction of its own.",
+        "q": "Play gratifies many instincts, not merely a single one.",
+        "p": 492
+       },
+       {
+        "t": "Daydreams and worry stand in for action",
+        "l": "Daydreams satisfy wishes that real life blocks, often casting the dreamer as hero, and worry is imagination when nothing can be done.",
+        "b": "The milkmaid planned her way to fine clothes and tossed her head, spilling the milk. The \"suffering hero\" dream inflates a small slight into a great wrong, repairing wounded self-esteem.\n\nWorry seldom hides a wish, despite psychopathologists. It is the urge to act with no act available, plus some of the thrill of danger with escape expected. Daydreams used in place of real effort are an abuse of imagination.",
+        "q": "Worry is fundamentally due to the necessity of doing something with any matter that occupies our mind; it is an imaginative substitute for real action.",
+        "p": 498
+       },
+       {
+        "t": "Dreams are free association without criticism",
+        "l": "Night dreams string recalled images together by association, take each as real, and often fulfil wishes left unmet in the day.",
+        "b": "A boy dreams of barrels of jackknives, and a man in a stuffy train dreams of an open window. Real fear dreams also occur.\n\nWoodworth credits Freud with the wish idea but rejects his excesses. Recall runs easily, so no hidden forces are needed. \"Suppressed\" wishes are usually unanalyzed rather than unconscious. Sex is overdone, and self-assertion is ignored.",
+        "q": "Associative recall, with blending of the recalled material, and with entire absence of criticism, describes the process of dreaming.",
+        "p": 500
+       },
+       {
+        "t": "Art invites the audience to imagine",
+        "l": "Enjoying art is play of imagination with materials the artist supplies, appealing to emotion, intellect and mastery.",
+        "b": "Novels work like ready-made daydreams with a hero to identify with. Art also sets a problem to grasp: too hard is dry, too easy is tame. Through empathy a well-proportioned pillar feels like a task well done. Vast mountains may rouse joyful submission, or by empathy make us feel big.",
+        "q": "Art, from the consumer's side, is play.",
+        "p": 512
+       },
+       {
+        "t": "Invent freely, then criticize",
+        "l": "Productive invention brings facts together, responds with a new arrangement, and then submits the result to reality and other people.",
+        "k": "join",
+        "b": "Child manipulation, play, daydreams, dreams and art all show the free form of imagination. **Autistic thinking** answers only to the wish. Controlled invention must work in wood and iron and with the public.\n\nInvention has two steps: recall gathers material (often by similarity), then a perceptive response puts it in new relations. Playfulness, daring, good condition and the years 20 to 40 favor it. Criticism belongs after the creative burst; William James's evening pages did not always look good next morning.",
+        "q": "Give invention free rein for the time being, and come around with criticism later.",
+        "p": 511
+       }
+      ]
+     },
+     {
+      "t": "Will is action that plans, chooses and pushes",
+      "l": "\"Will\" is not a separate faculty but names how a response relates to others: foreseen, chosen over rivals, or driven past obstacles.",
+      "b": "The old division of the mind into intellect, feeling and will is misleading. Woodworth treats \"will\" as a hint of where to dig, and finds three veins: planned action, internal conflict, and external obstruction.",
+      "q": "\"Will\" seems not to be any special kind of response, but rather to refer to certain relationships in which a response may stand to other responses",
+      "p": 523,
+      "c": [
+       {
+        "t": "From reflex to purpose",
+        "l": "Acts range from mechanical, to impulsive, to voluntary ones done for a result imagined in advance.",
+        "b": "A baby gets his hand to his mouth by accident, likes it, and soon does it at will. With more practice the act turns automatic again, while will moves up to larger units: you intend to sign your name, not to write each letter. So the voluntary stage sits between the instinctive and the habitual.\n\n**Ideomotor action**: a thought of an act tends to produce it unless something blocks it, as when a spectator's leg twitches with the pole vaulter.",
+        "q": "Once brought under voluntary control, a movement becomes with further repetition habitual and mechanical, and no longer voluntary or even impulsive.",
+        "p": 526
+       },
+       {
+        "t": "Choosing ends conflict",
+        "l": "Clashing tendencies produce hesitation or vacillation until a decision emerges, and then the decision tends to stick.",
+        "b": "Decisions come by deliberation, by one option winning a moment, by breaking a deadlock, or by simply finding one has decided. Once made they stick, through relief and self-assertion: the chosen college is now *ours*.\n\nRejected motives may fade, be deferred, be disguised, find substitute outlets (**sublimation**), be held down by defenses (sour grapes), or best of all be **coordinated** with accepted motives, as sex, ambition and self-respect join in a worthy love.",
+        "q": "We want action, or else we want peace, but vacillation gives us neither.",
+        "p": 530
+       },
+       {
+        "t": "Effort answers obstruction",
+        "l": "When an adopted aim meets resistance, extra energy pours in, and this is largely the self-assertive impulse.",
+        "b": "In a rhyming experiment old habits tripped subjects, who then thought \"I can and will do this thing\". Learning moves through exploratory, effortful and free-running stages. Cleverness can replace force, though persistence still matters.\n\n**Abulia**, a lack of will, shows the opposite. An author who always prepared to write and never did was cured by a fixed two hours each morning.",
+        "q": "Effort is not a good in itself; it is an unpleasant condition",
+        "p": 538
+       },
+       {
+        "t": "Getting action from yourself and others",
+        "l": "Action comes from a clear, near goal you make your own, visible progress, competition, responsibility, and avoiding narrowness of suggestion.",
+        "b": "A bar to clear lifts a jump higher than empty air. Wartime morale needed belief in the cause, confidence in officers, visible progress and group loyalty. Workers give more when they share the goal and have some initiative. Nervous patients must come to *will* to get well.\n\n**Suggestion** and **hypnosis** narrow the response to one stimulus. A hypnotized subject handed a real sword wakes up, so crimes under hypnosis are unlikely. Counter-suggestion works by rousing resistance.",
+        "q": "Do not say, \"I will try\". Say, \"I will do it\".",
+        "p": 543
+       },
+       {
+        "t": "Each decision organizes character",
+        "l": "Planned action, resolved conflicts and overcome obstacles gradually build a person's tendencies into a character.",
+        "k": "join",
+        "b": "Voluntary control, decision, effort and the arts of getting action share one engine: tendencies, chiefly self-assertion, harnessed to a foreseen goal. Every choice settles how impulses rank and combine. Their organized sum is **character**, and its wider expression is personality.",
+        "q": "Every decision made, every conflict resolved, is a step in the further organization of the individual.",
+        "p": 529
+       }
+      ]
+     },
+     {
+      "t": "Personality is the person as an organized whole",
+      "l": "Personality is the individual taken as a whole, integrated well or poorly, the sum of everything native and learned in social life.",
+      "k": "join",
+      "b": "Discovery and invention are what a person does. Personality is who does them. Perception and reasoning supply knowledge, imagination supplies plans and outlets, and will organizes tendencies. Together they form a self that may hang together or split. Woodworth admits psychology cannot yet analyze personality scientifically.",
+      "q": "People differ not only in intelligence and efficiency, but in an intangible something referred to as \"personality\".",
+      "p": 552,
+      "c": [
+       {
+        "t": "Body, glands, instincts and brains shape it",
+        "l": "Personality depends on physique, body chemistry, the strength of each instinct, and intelligence.",
+        "b": "A big man dominates easily and tends to be good-humored. **Temperament** was once traced to four body fluids. Now glands look likelier, such as overactive adrenals in the excitable. Instincts differ in strength, as with the sense of humor. Intelligence brings tact and principle, and criminals average low.",
+        "q": "A sense of inferiority, either physical or mental, is apt to affect the personality unfavorably.",
+        "p": 555
+       },
+       {
+        "t": "The self grows out of self-assertion",
+        "l": "A child comes to know himself by resisting things and people, and the self later expands to include what he calls \"mine\".",
+        "b": "The self is known first as wish and will, and later more objectively through one's limits. Most people judge themselves fairly accurately. Self-assertion is not selfishness: it aims to do, not to get.\n\nThe self **expands** to take in a dog, a son, a town, a country, which become doubly interesting by being ours.",
+        "q": "The self-assertive impulse precedes, consciousness of self follows and depends on self-assertion.",
+        "p": 557
+       },
+       {
+        "t": "A person can split",
+        "l": "Poorly integrated people act very differently in different settings, and in extreme cases the personality splits into alternating selves.",
+        "b": "In **dissociation** a person swings between states, such as quiet and mischievous, often without memory of the other. Morton Prince's secondary personality solved a sum while the main self was active. One case began when a drunken father threw an eight-year-old to the floor.\n\nMilder versions are common, like the dutiful worker whose carefree side slips out in brief moments.",
+        "q": "The individual seems to function in fractions, and never as a whole.",
+        "p": 559
+       },
+       {
+        "t": "Much of the unconscious is ordinary",
+        "l": "Unconscious memory is just inactive machinery, and unconscious activity is mostly practiced automatism, not a hidden mind at work.",
+        "b": "Automatic acts happen beside or inside conscious ones, like holding books while talking, or letters while writing a name.\n\nA name that comes back after you drop the search does not prove the \"subconscious\" worked on it. Rest lets wrong tracks lose their recency. Prince's \"co-conscious\" in split personalities is the one serious case of hidden activity.",
+        "q": "The fact simply is that retention is a resting condition, whereas consciousness is an active condition.",
+        "p": 562
+       },
+       {
+        "t": "Freud's unconscious goes too far",
+        "l": "Unnoticed motives are usually present but unanalyzed, and old wishes do not live on unchanged behind every later act.",
+        "b": "Helping a friend may hold a strand of wanting to dominate, but cynically calling that the whole motive is as wrong as missing it. Freud's scheme leaves no room for all the instincts, native likes, or the zest for activity.\n\nA biologist's work is not childhood sex curiosity in disguise. New stimuli and new wishes have long since attached to it.",
+        "q": "What is renewed when a learned act is performed is not the history of the act, but the act itself.",
+        "p": 569
+       },
+       {
+        "t": "Seeing yourself clearly helps you cohere",
+        "l": "Bringing unnoticed parts of your personality into clear awareness tends to firm up its organization and fit to life.",
+        "k": "join",
+        "b": "Body and instincts give the materials. Self-assertion gives the self. Splitting shows what happens without integration. Ordinary automatism, rightly understood, and implicit motives show what is really out of view.\n\nFreud, Jung, Adler, Janet and Prince differ in theory but share one practice: helping a person notice what was only dimly present. That is where the book's argument ends. A reacting individual, once aware of his own tendencies, can organize them into a working whole.",
+        "q": "Clear consciousness of implicit or dissociated elements in one's personality often proves to be a step towards a firmer organization of the personality and towards a better adjustment to the conditions of life.",
+        "p": 570
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

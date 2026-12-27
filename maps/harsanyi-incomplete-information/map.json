@@ -1,0 +1,255 @@
+{
+ "slug": "harsanyi-incomplete-information",
+ "title": "Games with Incomplete Information",
+ "author": "John C. Harsanyi",
+ "year": "1994",
+ "kind": "talk",
+ "themes": [
+  "Science and thinking",
+  "Politics and power"
+ ],
+ "source": {
+  "label": "Nobel Lecture, December 9, 1994, as printed in Economic Sciences 1994 (printed page numbers, 136 to 152)"
+ },
+ "tree": {
+  "t": "Hidden facts can be modeled as a chance move",
+  "l": "When players don't know what the others are really like, you can pretend a lottery dealt everyone their hidden character at the start, and then the puzzle becomes an ordinary game you can solve.",
+  "b": "Harsanyi's lecture explains the idea that won him the Nobel Prize. Game theory used to assume every player knows the full rules and everyone's goals. Real negotiators and rivals don't.\n\nHis trick is to treat what a player doesn't know about a rival as the result of a random draw made before play begins. Everyone knows the odds of that draw, even though each sees only their own result. Ignorance about the game itself turns into ordinary uncertainty about a move, which the existing theory already handles.",
+  "q": "As we shall see presently, this probabilistic model will actually convert this I-game G into a C-game, which we shall call the game G*.",
+  "p": 143,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Game theory began in 1944 with full information only, and Harsanyi found his fix while advising US arms control negotiators in the late 1960s.",
+    "b": "John von Neumann and Oskar Morgenstern founded game theory in their 1944 book *Theory of Games and Economic Behavior*, inspired partly by chess and poker. They noticed that some games involve players who lack basic facts about the game, but they didn't analyze them. For more than twenty years nobody else did either.\n\nFrom 1965 to 1969 the US Arms Control and Disarmament Agency hired about ten young game theorists as consultants. Harsanyi was one of them, and the problem of negotiating with a Soviet side whose real aims and weapons were unknown pushed him to his solution, published in 1967 and 1968.",
+    "q": "their own theory (and virtually all work in game theory until the late 1960s) was restricted to C-games.",
+    "p": 137,
+    "k": "context"
+   },
+   {
+    "t": "Real economies are full of strategic games",
+    "l": "Most economic life involves a few big players who must outguess each other, so game theory is needed to understand it.",
+    "c": [
+     {
+      "t": "Game theory studies choosing against others' choices",
+      "l": "Game theory is about how to act rationally when the result depends on what others do, and they are thinking about you too.",
+      "b": "A *strategic interaction* is any situation where your best move depends on what you expect the other side's countermoves to be. Chess and poker are the textbook cases, but the theory was always meant for economics, politics and social life.",
+      "q": "Game theory is a theory of strategic interaction. That is to say, it is a theory of rational behavior in social situations",
+      "p": 136
+     },
+     {
+      "t": "Perfect competition let economists skip it",
+      "l": "Classical economics assumed every buyer and seller is too small to move prices, which turned each decision into a simple solo calculation.",
+      "b": "Under *perfect competition*, prices are simply given to you. A farmer selling wheat on a huge market can't change the price, so he only has to work out how much to grow. No outguessing of rivals is needed, so classical economists could avoid game theory altogether.",
+      "q": "by assuming that every buyer and every seller is very small as compared with the size of the relevant markets",
+      "p": 136,
+      "e": "A single shopper buying bread doesn't think about how the bakery will react; she just checks the price."
+     },
+     {
+      "t": "Big firms, unions and governments bring it back",
+      "l": "Modern markets are dominated by a few large players who can move prices, so the simple solo calculation no longer works.",
+      "b": "Most industries are run by a handful of large companies, workers bargain through big unions, and governments buy, sell, regulate, tax and subsidize. Each of these players knows its actions affect the others, which is exactly the situation game theory is built for.",
+      "q": "Most industries are now dominated by a small number of large firms, and labor is often organized in large labor unions.",
+      "p": 136,
+      "e": "When one of three airlines on a route cuts fares, the other two have to decide how to respond."
+     },
+     {
+      "t": "Strategic analysis is now unavoidable",
+      "l": "Because real markets are run by a few interacting players, game theory has become a basic tool for understanding the economy.",
+      "b": "The first part shows what game theory is for. The second shows the old shortcut that let economists avoid it. The third shows why the shortcut fails today. Together they establish that strategic thinking is everywhere, which raises the next question: what happens when the players don't even know who they are up against?",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Players often don't know the game itself",
+    "l": "In many real conflicts, players lack basic facts about the game, above all what their opponents actually want.",
+    "c": [
+     {
+      "t": "Complete versus incomplete information",
+      "l": "In some games everyone knows all the rules and goals; in others some players are missing pieces of that basic setup.",
+      "b": "Harsanyi calls a game where all players know its full mathematical structure a *C-game* (complete information). If at least some players lack part of that structure, it is an *I-game* (incomplete information).\n\nThe *structure* means everything fixed before play starts: who the players are, what moves they have, and what each one gains from every possible outcome."
+     },
+     {
+      "t": "All ignorance reduces to unknown payoffs",
+      "l": "Whatever a player is unsure about, it can always be rewritten as uncertainty about what the other players gain from each outcome.",
+      "b": "Players might not know their rivals' resources, their available strategies, or how much those rivals themselves know. Harsanyi shows that with clever modeling all of these can be recast as one kind of ignorance: not knowing each other's *payoff functions*, the rule that says how good each outcome is for each player.\n\nThis gives one problem to solve instead of many.",
+      "q": "by suitable modelling, all forms of incomplete information can be reduced to the case where the players have less than full information about each other's payoff functions",
+      "p": 137
+     },
+     {
+      "t": "Each side knows itself, not its rival",
+      "l": "In arms talks, each superpower knew its own aims and weapons well but knew the other side's only poorly.",
+      "b": "Each side in the US and Soviet arms control talks understood its own goals, how peaceful or aggressive it felt, its military strength, and what new weapons it could build. It was much less sure about all of these things for the other side.\n\nHarsanyi saw that the same lopsided knowledge shows up in business: firms know far more about their own costs and plans than about their competitors'.",
+      "e": "A company bidding for a contract knows its own costs exactly but can only guess at a rival bidder's."
+     },
+     {
+      "t": "The core puzzle is the other side's nature",
+      "l": "The real difficulty in incomplete-information games is choosing a strategy when you don't know what kind of opponent you face.",
+      "b": "The C-game and I-game split names the problem. Reducing every gap to unknown payoffs makes it a single problem. The arms control case shows it is urgent and practical. Together they pin the challenge down: a theory for players who know themselves but must guess what the other side is really like.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Beliefs about beliefs lead nowhere",
+    "l": "The obvious approach, tracking what each player thinks the other thinks the other thinks, never ends and can't be used.",
+    "c": [
+     {
+      "t": "First guesses about the other's payoffs",
+      "l": "Each player first forms a belief about what the other player wants.",
+      "b": "Player 1 knows that player 2's choice depends on player 2's goals, so player 1 forms an expectation about them. Player 2 does the same about player 1. These are *first-order expectations*.\n\nA *Bayesian* player expresses such beliefs as subjective probabilities: \"I think there's a 60 percent chance they mainly want security, 40 percent that they want an advantage.\""
+     },
+     {
+      "t": "Then guesses about guesses, without end",
+      "l": "Each player also has to guess what the other believes about them, then what the other believes they believe, and so on forever.",
+      "b": "Player 1 needs a *second-order expectation*: a belief about player 2's belief about player 1. Then a third-order one, and so on. Each level is a probability distribution over the probability distributions of the level below.\n\nThe mathematics of these nested distributions is technically hard, though Robert Aumann showed it can be made rigorous.",
+      "e": "In poker you wonder whether your opponent thinks you're bluffing, and whether they think you think they think so."
+     },
+     {
+      "t": "More players make it explode",
+      "l": "With more than two players the number of beliefs to track multiplies at every level.",
+      "b": "With n players, each one needs n minus 1 first-order expectations, one about each rival, then (n minus 1) squared second-order expectations, and the count keeps growing at every level up the tower."
+     },
+     {
+      "t": "A simpler model with one shared distribution is needed",
+      "l": "Since the belief tower is unworkable, the theory needs a model built on one basic probability distribution that everything else follows from.",
+      "b": "First-order beliefs look natural. The tower above them is endless. With many players it becomes enormous. So even when it is mathematically correct, the approach is useless in practice. Harsanyi promises instead a model built on a single basic probability distribution plus the conditional probabilities it generates.",
+      "q": "the above model of higher and higher-order subjective probability distributions remains a hopelessly cumbersome model for analysis of I-games.",
+      "p": 150,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Describe ignorance as a list of possible types",
+    "l": "Instead of tracking beliefs, imagine each player could be one of several possible types, and the rival doesn't know which one is real.",
+    "c": [
+     {
+      "t": "A type bundles everything hidden, including beliefs",
+      "l": "A type is one complete possible version of a player: its goals, its resources, and also what it expects about the other side.",
+      "b": "Harsanyi supposes the American side could be any of K possible types and the Soviet side any of M types. Each type is a full combination of hidden traits, from true intentions to secret new military technology.\n\nThe key step is that a type also includes that player's expectations about the rival. Beliefs are not tracked separately; they are part of who you are.",
+      "q": "different types of the American player might differ from each other also in entertaining different expectations about the true nature of the Russian player.",
+      "p": 139,
+      "e": "A seller might be a \"desperate to sell\" type or a \"happy to wait\" type, and each type has its own guess about how eager the buyer is."
+     },
+     {
+      "t": "Treat types themselves as the players",
+      "l": "You can describe the game as if each possible type were its own player with its own strategy and payoff.",
+      "b": "In a *player-centered* reading, there are two players whose behavior depends on their type. In a *type-centered* reading, each type is an actor in its own right. Harsanyi used the first in 1967 but now prefers the second, because it lets you talk about a type directly without endless qualifications. It also reminds you that strategy and payoff depend heavily on type.",
+      "q": "When these two interpretations of any I-game are properly used, then they are always equivalent from a game-theoretic point of view.",
+      "p": 139
+     },
+     {
+      "t": "Each type knows itself but not its opponent",
+      "l": "Whichever type is actually playing knows exactly who it is but doesn't know which type is on the other side.",
+      "b": "The types that are actually in the game are called *active types*. Every active type knows it is active and knows its own identity. What it doesn't know is which of the rival's possible types is the active one.",
+      "q": "none of the types of player 1 will know the identity of player 2's active type",
+      "p": 141
+     },
+     {
+      "t": "Types fold the belief regress into one object",
+      "l": "Because each type already carries its own beliefs about the rival, uncertainty about types replaces the endless tower of beliefs about beliefs.",
+      "b": "Bundling beliefs into types means beliefs about beliefs come built in. Seeing types as players gives a clean language for the analysis. The rule that each type knows only itself captures exactly the lopsided knowledge of the arms talks. What's still missing is a way to say how likely each type is.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Social forces act like a lottery",
+    "l": "Which type each side turns out to be is shaped by social forces we can only predict in probabilities, so model them as a lottery held before the game.",
+    "c": [
+     {
+      "t": "Social outcomes allow only probabilistic predictions",
+      "l": "Even experts who understand a society well can only say how likely its outcomes are, never exactly what they'll be.",
+      "b": "What made America and the Soviet Union the kinds of players they were came from social forces at home and in the wider world. Harsanyi notes that human experience suggests such forces can only be predicted in odds. That justifies representing them with a random mechanism.",
+      "q": "Even in such situations the best we can do is to make probabilistic predictions about the results that these social forces may produce.",
+      "p": 142
+     },
+     {
+      "t": "Lottery L deals a pair of types",
+      "l": "Before anything else happens, an imagined lottery picks one type for each side, with known odds for every pair.",
+      "b": "With K American types and M Soviet types there are K times M possible pairs. Each pair gets a probability, and these probabilities form a table, or matrix, with a row for each American type and a column for each Soviet type. The numbers are never negative and add up to one.",
+      "e": "Picture a card dealer who gives each player a secret card from a deck whose makeup everyone knows."
+     },
+     {
+      "t": "Both sides share the same prior",
+      "l": "Both players estimate the lottery's odds the same way, using only facts they both have, as a neutral outsider would.",
+      "b": "Each player is assumed to estimate the table of probabilities from information common to both, ignoring private knowledge, and to expect the other to arrive at the same numbers. This is the *common priors assumption*. A *prior* is your belief before you learn anything private. Equivalently, you can assume both simply know the true numbers.",
+      "q": "they will try to estimate these probabilities as an outside observer would do",
+      "p": 142
+     },
+     {
+      "t": "One basic probability distribution generates every belief",
+      "l": "A single shared table of odds now determines what each type should believe about its rival.",
+      "b": "Probabilistic social forces justify the lottery. The lottery gives the table of odds. Common priors make that table shared knowledge. So each type's beliefs about its opponent are just the conditional probabilities read from its own row or column, which is exactly the simple model the belief tower lacked.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The puzzle becomes an ordinary solvable game",
+    "l": "Adding the lottery turns a game of unknown rules into a game of known rules with a hidden card, which standard theory can solve.",
+    "b": "This is where the parts meet. Strategic games are everywhere, many involve ignorance about the rival, the belief tower can't handle it, types absorb the beliefs, and the shared lottery makes their odds common knowledge. Put together, ignorance about the game's structure becomes ignorance about a chance move inside a fully known game.",
+    "k": "join",
+    "c": [
+     {
+      "t": "Complete and perfect information are different",
+      "l": "Not knowing the rules before play is a different thing from not seeing some moves during play.",
+      "b": "*Complete* information is about the setup decided before the game, such as who wants what. *Perfect* information is about whether you can see the earlier moves made during the game, both players' choices and chance events like a deal of cards.\n\nCard games have imperfect information because you can't see others' hands. Classical game theory handled imperfect information fine; it only ever needed complete information.",
+      "q": "chess and checkers are games with perfect information because they do permit both players to observe not only their own moves but also those of the other player.",
+      "p": 141,
+      "e": "Poker has complete information, since everyone knows the rules and goals, but imperfect information, since you can't see the other hands."
+     },
+     {
+      "t": "Hidden types become the result of a chance move",
+      "l": "Once a lottery picks the types during the game, those facts stop being part of the rules and become an unseen move, so the game is complete but imperfect.",
+      "b": "In the original game, the fact that the US is a given type and the Soviet Union another was fixed from the start, part of the structure, and each side knew only its own fact. That made it incomplete.\n\nWith the lottery, those facts become results of a chance move. The structure is now the probabilistic model, which both sides fully know, so the new game G* has complete information. Each side still sees only its own type, so G* has imperfect information, just like a card game.",
+      "q": "these two Facts will now become the results of a chance move made by lottery L during the game",
+      "p": 143
+     },
+     {
+      "t": "Each type maximizes its expected payoff",
+      "l": "Since a type doesn't know its real opponent, it picks the strategy that does best on average across all opponents it might be facing.",
+      "c": [
+       {
+        "t": "Beliefs come from conditioning on your own type",
+        "l": "Once a type learns who it is, it works out the odds of each possible opponent from the shared table.",
+        "b": "A type that knows it was picked can ask: given that I am this type, how likely is each rival type? The answer is a *conditional probability*, the probability of one thing given another, calculated from the lottery's table. Harsanyi notes this means a type's beliefs about the rival must match these conditional probabilities."
+       },
+       {
+        "t": "Guard against every possible opponent",
+        "l": "A type has to choose a strategy that protects it against all of the rival's possible types, not just the real one.",
+        "b": "The payoff a type would get against its actual opponent is not what it can aim at, because it doesn't know who that opponent is. For all it knows, any of the rival's types could be across the table, and each of those types has its own strategy.",
+        "q": "Rather, all he will know is that his opponent in the game will be one of player 2's M types.",
+        "p": 144
+       },
+       {
+        "t": "The semi-conditional payoff",
+        "l": "What each type actually maximizes is its payoff averaged over all possible opponents, weighted by how likely each one is.",
+        "b": "Conditioning on your own type gives the weights. The need to guard against every rival type tells you what to weigh. Combined, they define what Harsanyi calls the *semi-conditional payoff function*: the expected payoff of a type, depending on every rival type's strategy, and counted only if that type was picked to play.",
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Solve with Nash equilibrium among types",
+      "l": "Treating every type as a player, you find strategies where no type could do better by changing its own, and pick one as the solution.",
+      "b": "Seen type by type, G* is a game with K plus M players: every possible type of each side, each with its semi-conditional payoff. A *Nash equilibrium* is a set of strategies, one per player, where nobody gains by switching alone. Finding these is standard. If there are several, a theory of *equilibrium selection*, which Harsanyi developed with Reinhard Selten, picks one as the game's solution."
+     },
+     {
+      "t": "The method scales to any number of players",
+      "l": "With many players, the lottery picks one type for each player at once, and the same reasoning goes through.",
+      "b": "With n players, each with its own list of types, any set containing exactly one type per player is an *appropriate set*. The lottery chooses one of these as the *active set*. Each active type conditions on knowing it is in the game, computes its expected payoff, and the whole thing becomes a game whose players are all the possible types, solved by Nash equilibrium as before."
+     },
+     {
+      "t": "Bayesian players can be analyzed like any others",
+      "l": "Games where players are unsure about each other now fit the standard toolkit, so game theory reaches the real conflicts it was meant for.",
+      "b": "Telling complete from perfect information shows what the conversion buys. The chance move makes the game complete but imperfect. Expected payoffs tell each type what to aim for. Nash equilibrium among types solves the game, and the extension to many players makes it general. The result is a single method for any strategic situation where players hold private knowledge, from arms talks to competing firms.",
+      "k": "join"
+     }
+    ]
+   }
+  ]
+ }
+}

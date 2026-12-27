@@ -1,0 +1,288 @@
+{
+ "slug": "shneiderman-maes-direct-manipulation-vs-agents",
+ "title": "Direct Manipulation vs. Interface Agents",
+ "author": "Ben Shneiderman and Pattie Maes",
+ "year": "1997",
+ "kind": "talk",
+ "themes": [
+  "Design and products",
+  "Technology and society"
+ ],
+ "source": {
+  "label": "Excerpts from the IUI 97 and CHI 97 debates, published in ACM interactions, November and December 1997 (printed magazine page numbers, 42 to 61)"
+ },
+ "tree": {
+  "t": "Users must understand and control their software",
+  "l": "Whether people click things themselves or hand jobs to software helpers, a good interface keeps them understanding what happens and in charge of it.",
+  "b": "The debate is staged as a fight. Shneiderman defends **direct manipulation**, where you see objects on screen and act on them yourself. Maes defends **software agents**, programs that learn your tastes and act for you.\n\nBy the end they agree on more than they disagree. Both say the person must be able to follow what the system does and steer it. They split on how much work can be handed off, and to whom.",
+  "q": "User understanding is central, and user control is vital for people to be successful.",
+  "p": 54,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Two leading interface researchers argued this out twice in early 1997, and the magazine printed excerpts.",
+    "k": "context",
+    "b": "The first debate was at the Intelligent User Interfaces conference (IUI 97) in January, the second at CHI 97 in Atlanta in March. Jim Alty moderated.\n\nShneiderman ran the Human-Computer Interaction Lab at the University of Maryland and coined the term \"direct manipulation\" in 1982. Maes founded the Software Agents Group at the MIT Media Lab and co-founded Firefly, one of the first companies selling agent technology.\n\nShneiderman teases that there are \"two Pattie Maes\": an early one who pictured agents as animated characters, and a newer one who stresses user control. Both admit their views moved during the year of arguing.",
+    "q": "I think we both have changed.",
+    "p": 60
+   },
+   {
+    "t": "Direct manipulation keeps people responsible",
+    "l": "Shneiderman argues that when people see everything and act on it themselves, they stay in control and can own their decisions.",
+    "c": [
+     {
+      "t": "Fast, reversible actions with instant feedback",
+      "l": "Direct manipulation means pointing at things on screen and seeing the result right away, with every step easy to undo.",
+      "b": "Shneiderman named the style after studying the systems that already worked well. Their shared traits:\n\n- actions are **rapid** and small (incremental)\n- every action is **reversible**\n- you select things by **pointing**\n- the screen updates within about a tenth of a second\n\nHe claims this cuts errors and encourages people to explore, since nothing is risky.",
+      "q": "These systems all had rapid, incremental, and reversible actions, selection by pointing, and immediate feedback",
+      "p": 44,
+      "e": "Dragging a file to the trash and dragging it back out."
+     },
+     {
+      "t": "Human vision is a wasted channel",
+      "l": "Screens show a few dozen icons when people's eyes could take in thousands of items at once.",
+      "b": "Shneiderman thinks the future is **information visualization**: laying out huge sets of data so the eye can scan them.\n\nHis FilmFinder showed about 1,500 films as dots, placed by year and popularity and colored by genre. Sliders for length and category trimmed the set instantly, and when fewer than 25 films remained their titles appeared.",
+      "q": "I think we should have two or three orders of magnitude more: 4,000 or more items on the screen in an orderly way",
+      "p": 44,
+      "e": "Narrowing thousands of movies to recent popular dramas by dragging two sliders."
+     },
+     {
+      "t": "The eye spots what no agent expects",
+      "l": "A good display lets people notice surprising patterns that nobody would have thought to program a helper to look for.",
+      "b": "In a project for Maryland's juvenile justice department, a chart of 4,700 young offenders showed strange yellow lines. The team first thought it was a bug.\n\nClicking on them revealed they were all from one county, brought in the same day on the same narcotics charge: a single drug bust. Shneiderman's point is that such finds are common, and you can't tell an agent in advance to look for what you don't know exists.",
+      "q": "it would be hard to see how you could program an agent to anticipate all of the possibilities that your eye can pick up in 1/10th of a second.",
+      "p": 47
+     },
+     {
+      "t": "Overview first, then zoom, filter, details",
+      "l": "Show the big picture first, let people narrow it down, then reveal the details of whatever they pick.",
+      "b": "Two more systems show the pattern:\n\n- **LifeLines** draws a person's history (court placements, or a patient's visits and medicines) as lines on a timeline. Clicking a line pulls up the records behind it.\n- **Visible Human Explorer** shows a slice of the whole body. Dragging a slider flies down through it from head to toe, and one button fetches the full image.\n\nThe overview tells you how much there is and where details fit.",
+      "q": "It gives users a sense of context, of what to look at, the big picture.",
+      "p": 48
+     },
+     {
+      "t": "Interface design should be a science",
+      "l": "Instead of arguing about what feels friendly, measure how fast real people learn and work and how often they err.",
+      "b": "Shneiderman wants to drop vague words like \"user-friendly\" and \"intuitive\". Specify who the users are and what their tasks are, then measure learning time, speed, error rates and how well skills last. Satisfaction counts too, through his 71-item questionnaire, but comes second.\n\nHe also wants to know how big the differences between people are: are experts twice as fast as novices, or twenty times?",
+      "q": "get past the wishful thinking and be a scientist and report on real users doing real tasks with these systems.",
+      "p": 60
+     },
+     {
+      "t": "Feeling in control makes people accountable",
+      "l": "Because users see everything and make every move, they understand the results and can take responsibility for them.",
+      "k": "join",
+      "b": "Each piece feeds this. Reversible actions with instant feedback make the system predictable. Rich displays and overviews make it understandable. Pattern-spotting keeps judgment with the person. Measurement checks that it actually works.\n\nShneiderman calls responsibility the central issue of the whole debate.",
+      "q": "My claim is that this gives users the feeling of being in control and … they can be responsible for the decisions they make.",
+      "p": 48
+     }
+    ]
+   },
+   {
+    "t": "A world too big to handle needs delegation",
+    "l": "Maes argues that computing has grown so vast and busy that people will have to hand some work to software that acts for them.",
+    "c": [
+     {
+      "t": "What a software agent is",
+      "l": "An agent is software that knows your tastes, takes initiative, keeps running in the background, and adapts as you change.",
+      "b": "Maes lists four differences from ordinary software:\n\n- **personalized**: it knows your habits and interests\n- **proactive**: it suggests things without being asked\n- **long-lived**: it keeps working while you do other things\n- **adaptive**: it follows your interests as they shift\n\nShe uses \"agent\" in the sense of a travel agent who books for you based on what they know you like. She avoids \"intelligent agent\" and \"autonomous agent\" as even more loaded.",
+      "q": "A software agent knows the individual user's habits, preferences, and interests.",
+      "p": 49
+     },
+     {
+      "t": "The computer became a window on chaos",
+      "l": "Twenty years ago a computer held only what its owner put there; now it opens onto a huge, messy, ever-changing network.",
+      "b": "The click-and-drag style was invented for one user on one machine, where every file sat where you left it and nothing changed unless you changed it.\n\nNow the Web browser is becoming the main interface. Things move or vanish daily, and millions of people built the space with no common order. Maes says the old metaphor no longer fits.",
+      "q": "You couldn't possibly try to visualize the World Wide Web in any way because it is completely unstructured",
+      "p": 50
+     },
+     {
+      "t": "Users stopped being experts",
+      "l": "Computers once served trained professionals; now they serve ordinary consumers who find even simple gadgets hard.",
+      "b": "As consumer electronics comes to dominate, most users will have little training and little patience for learning complex controls.",
+      "q": "those users do not even know how to program their VCRs.",
+      "p": 50
+     },
+     {
+      "t": "Overload always ends in delegation",
+      "l": "When people have more tasks and information than they can handle, the only way out is to hand some of it to someone else.",
+      "b": "People already delegate to students and assistants, not because they can't do the work but because they lack the time. Maes thinks computing will reach the same point.\n\nShe wants agents as \"extra eyes or extra ears\" watching for things you care about, and \"extra hands or extra brains\" for jobs you have no attention left for.",
+      "q": "There is no other solution than to delegate.",
+      "p": 50
+     },
+     {
+      "t": "Agents already working in her lab",
+      "l": "Maes's group built agents that watch, match and bargain for their users.",
+      "c": [
+       {
+        "t": "Watchers that look ahead and remind",
+        "l": "Some agents quietly track what you do and point out related things you might have missed.",
+        "b": "**Letizia** learns keywords from the pages you visit, then scans links near your current page for ones you'd like.\n\nThe **Remembrance Agent** runs in an email program. When you read a message, it brings up earlier messages from the same person, which helps you notice one you forgot to answer.",
+        "e": "Letizia noticing you read about scuba diving and flagging a nearby page on diving in Florida."
+       },
+       {
+        "t": "Matchmakers that connect tastes",
+        "l": "Other agents compare your interests with other people's to recommend things or introduce you to someone.",
+        "b": "**Firefly** recommends movies and music by learning your taste and comparing it with others' (collaborative filtering). It tells you about new films you never thought to ask about.\n\n**Yenta** pulls keywords from your email and files and talks to other people's Yenta agents. When it finds someone who shares a rare interest, it introduces you."
+       },
+       {
+        "t": "Representatives that bargain for you",
+        "l": "Kasbah agents buy and sell second-hand goods for their owners, following rules they were given.",
+        "b": "You tell the agent what to sell, the starting price, the lowest price, the deadline and how tough to be. It then haggles with buyers or their agents. Maes was rolling it out to 15,000 people at MIT after a 200-person test.",
+        "e": "Selling a U2 CD: start at $12, never go below $9, hold the price until near the two-month deadline."
+       },
+       {
+        "t": "Each one acts on what it learned about you",
+        "l": "All these agents work by building a picture of your interests and then acting or suggesting on your behalf.",
+        "k": "join",
+        "b": "The watchers use your browsing and reading, the matchmakers your tastes compared with others, and the representatives your stated wishes. The common thread is acting for you while you do something else."
+       }
+      ]
+     },
+     {
+      "t": "Delegate the details, not the control",
+      "l": "Handing a job to an agent means trusting it with how the job gets done while you still decide what gets done.",
+      "k": "join",
+      "b": "A messy network, untrained users and rising overload together make handing off unavoidable. The working agents show it can be done.\n\nMaes compares it to a car mechanic. You say what to fix and accept a decent result without watching every step or knowing exactly how it is done. She says you give up some control, not all of it, and you gain time."
+     }
+    ]
+   },
+   {
+    "t": "Clearing away what agents need not be",
+    "l": "Much of the quarrel comes from myths about agents, and both speakers strip those away.",
+    "c": [
+     {
+      "t": "Agents add to interfaces, not replace them",
+      "l": "An agent works the application the way you do, so you still need a good direct interface underneath.",
+      "b": "Maes says it is a mistake to pit agents against direct manipulation. An agent is like someone looking over your shoulder, noticing your habits and offering to automate some steps.\n\nYou still need good visual tools to act yourself. An agent can suggest movies but can never predict every one you might want.",
+      "q": "an agent is not a substitute for an interface.",
+      "p": 53
+     },
+     {
+      "t": "Agents need no face",
+      "l": "Most agents have no cartoon character or chatty persona, and the successful ones are nearly invisible.",
+      "b": "Maes says most agents aren't personified and don't talk in natural language. Firefly makes recommendations with no little character on screen.\n\nShneiderman goes further. He says human-like interfaces mislead designers, deceive users, raise anxiety, and steal the user's sense of having done the job. He points to failed products: chatty bank machines, the Postal Buddy, Microsoft BOB.",
+      "q": "I think users want to have the feeling they did the job, not some magical agent.",
+      "p": 56
+     },
+     {
+      "t": "People are not machines",
+      "l": "Shneiderman argues that a conversation between two people is the wrong model for how a person should use a computer.",
+      "b": "He warns against confusing what humans can do with what machines can do. Typed natural-language systems for database queries and spreadsheets, such as Q&A, Intellect and Lotus HAL, have disappeared, while direct manipulation survived.",
+      "q": "I make the basic assertion that people are not machines and machines are not people.",
+      "p": 56
+     },
+     {
+      "t": "Agents need not use classic AI",
+      "l": "Most working agents rely on rules users set or on learning from examples, not on old-style reasoning programs.",
+      "b": "Traditional AI (artificial intelligence) tries to encode knowledge and draw logical conclusions from it. Maes says the agents that succeed with many users instead use **user programming**, where people set the rules, or **machine learning**, where the software picks up patterns from behavior."
+     },
+     {
+      "t": "\"Intelligent\" is a word that misleads",
+      "l": "Shneiderman says calling software smart or intelligent makes designers skip the hard work of designing the interface.",
+      "b": "He objects to words like \"agent\", \"expert\", \"smart\" and \"intelligent\" because designers who use them leave out important things. A leading AI researcher told him that 30 years of AI planning work went nowhere because users immediately wanted to change settings the designers had not exposed.\n\nMaes replies that agent research differs from old AI: it builds complete, tested systems that must actually work.",
+      "q": "I think the intelligent agent notion limits the imagination of the designer, and it avoids dealing with interface issues.",
+      "p": 60
+     },
+     {
+      "t": "Speech is a niche, not a revolution",
+      "l": "Talking to computers helps in special cases but is slower and harder on the mind than pointing.",
+      "b": "An audience member predicted speech would force human-like interfaces. Shneiderman disagreed and doubted speech would ever be a generally usable tool. Speaking commands uses the same short-term memory you need for thinking, while hand-eye work can run alongside problem solving. Speech is also slow to listen to.\n\nHe sees real uses for disabled users and for hands-busy or eyes-busy work. Maes largely agrees and sees speech as an extra channel, such as telling an agent \"watch this corner\" while dragging with the mouse."
+     },
+     {
+      "t": "The real work is the user-agent interface",
+      "l": "Once the myths are gone, the question is how to design the point where a person meets an agent.",
+      "k": "join",
+      "b": "If agents complement interfaces, need no face, don't depend on classic AI, and shouldn't hide behind big words or voice gimmicks, the open problem is design. How does the person see what the agent is doing and steer it? Maes calls designing the user-agent interface the true challenge, and Shneiderman agrees it is where agent work has been weakest."
+     }
+    ]
+   },
+   {
+    "t": "Each approach fits different situations",
+    "l": "Much of the disagreement comes from the two working on different users, data and risks.",
+    "c": [
+     {
+      "t": "Structured data versus the messy Web",
+      "l": "Shneiderman works with trained users on tidy data, while Maes works with casual users on chaotic, shifting information.",
+      "b": "Maes says Shneiderman's examples involve professionals and well-organized data that lends itself to plotting on axes. Her users browse the Web a few hours a week, and her information is ill-structured and changes constantly.",
+      "q": "we are focusing on completely different problem domains.",
+      "p": 56
+     },
+     {
+      "t": "Errors that cost little versus emergencies",
+      "l": "Agents suit tasks where a wrong guess is harmless, while high-stakes systems need predictable behavior people have trained on.",
+      "b": "Maes picks cases where a mistake is cheap, such as suggesting a web page you don't want, because she doubts agents will ever always be right.\n\nShneiderman points to cockpits and nuclear control rooms. When operators can't predict an automatic system, they switch it off in a crisis, even when it could help. He says such systems must be simple, thoroughly tested and rehearsed, because people under emergency pressure can only do what they have practiced.",
+      "q": "the ones where if there is an error it is not very costly.",
+      "p": 58
+     },
+     {
+      "t": "Some tasks you just don't want",
+      "l": "Even with a perfect interface, people sometimes prefer to hand a job off or to sit back and be offered choices.",
+      "b": "Maes answers the claim that good visual interfaces make agents unnecessary: some jobs aren't worth your attention however easy the controls. To the worry that agents make users dumb, she says yes, you won't learn to fix cars, but you can learn other things.\n\nShe adds that people sometimes want to be couch potatoes and have a movie suggested rather than work thousands of sliders.",
+      "q": "If my car had a perfect interface for fixing the engine, I still wouldn't fix it.",
+      "p": 53
+     },
+     {
+      "t": "Visual designs need other routes too",
+      "l": "Direct manipulation leans on sight, so people with poor vision need alternatives, though spatial layouts can still help them.",
+      "b": "An audience member asked about blind and older users. Shneiderman agreed visual displays need alternatives, but noted that many blind users support direct manipulation because it rests on spatial relations. Given movement left, right, forward and back, they can navigate rich spaces well.",
+      "q": "Blind users often are strong at spatial processing.",
+      "p": 59
+     },
+     {
+      "t": "Match the tool to user, data and stakes",
+      "l": "Neither approach wins everywhere; which to use depends on who the user is, how ordered the data is, and what a mistake costs.",
+      "k": "join",
+      "b": "Tidy data and trained users favor visual control. Messy data, casual users and boring chores favor delegation. High stakes demand predictability whichever is used. Users with different abilities need more than one route. Together this turns the either-or debate into a question of fit."
+     }
+    ]
+   },
+   {
+    "t": "Agents work below, people steer on top",
+    "l": "The way forward is adaptive helpers hidden under a predictable direct interface, with the person able to see, control and answer for what happens.",
+    "k": "join",
+    "b": "Shneiderman's case supplies the need for control and responsibility. Maes's case supplies the need to delegate. Clearing away myths shows the interface is where they meet, and matching to situations shows where each applies. An audience member called the blend \"Shneider-Maes\".",
+    "c": [
+     {
+      "t": "Adapt under the table, stay predictable above",
+      "l": "Clever adapting can happen out of sight, as long as what the user sees and does behaves the same way every time.",
+      "b": "Shneiderman concedes \"half a point\". He separates two levels: the surface, which must be predictable and controllable, and the machinery \"below the table\", where adaptive methods like collaborative filtering may help.\n\nSaving a file always looks the same to you, while the disk quietly juggles space and compression. A car goes when you press the gas, while the engine adjusts itself to temperature and fuel mix.",
+      "q": "That level of adaptivity is important as long as it does not interfere with the user's prediction of behavior.",
+      "p": 56
+     },
+     {
+      "t": "Let users see what the agent knows",
+      "l": "People can only trust an agent if they understand what it believes about them and why it acts.",
+      "b": "Maes says user-agent teamwork works only if the user understands and trusts the agent, including its limits. Shneiderman praises the principles on her slide: show users the agent's model of them, offer explanations, and make its workings understandable. He adds that most agent work doesn't yet follow them.",
+      "q": "Make the user model available to the user.",
+      "p": 58
+     },
+     {
+      "t": "Hand over tasks, never feel out of control",
+      "l": "Users should be able to give an agent a job while always being able to step in and take it back.",
+      "b": "Maes's second design rule is control: users can turn tasks over to agents, but they must never feel out of control. They should be able to control things whenever, and as much as, they want, including going around the agent and doing the task directly."
+     },
+     {
+      "t": "Responsibility stays with people",
+      "l": "When software fails, the blame belongs to the people who built or ran it, never to the computer.",
+      "b": "Shneiderman worries that talk of \"intelligent, autonomous agents\" lets the press treat the computer as the responsible party. He wants agent builders to show users what agents are doing so they can supervise them.\n\nMaes agrees people should answer for their agents, since agents act on their behalf. She notes this is true of all software, not just agents.",
+      "q": "We need to clarify that either programmers or operators are the cause of computer failures.",
+      "p": 61
+     },
+     {
+      "t": "A movie finder with an agent inside",
+      "l": "Maes imagines Shneiderman's visual film display with an agent quietly highlighting areas you are likely to enjoy.",
+      "b": "The agent watches which movies you look at and lights up regions of the visual display it thinks will interest you. You keep the full visual tool, and the agent adds suggestions without taking anything away. It is the two-level idea in one concrete design."
+     },
+     {
+      "t": "Automation that amplifies, with a way out",
+      "l": "Good automation makes people more capable while leaving them free to override it and still in charge of the outcome.",
+      "k": "join",
+      "b": "Hidden adaptivity gives the benefit of agents. Visible models give understanding. The right to take over gives control. Human accountability keeps responsibility in place. The hybrid movie finder shows all four can live in one design.\n\nShneiderman puts it as automation that boosts productivity while preserving the user's sense of control and responsibility. Maes puts it as agents complementing good interfaces, never replacing them.",
+      "q": "Users still need to be able to bypass the agent if they want to do that.",
+      "p": 61
+     }
+    ]
+   }
+  ]
+ }
+}

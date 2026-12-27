@@ -1,0 +1,302 @@
+{
+ "slug": "miller-magical-number-seven",
+ "title": "The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information",
+ "author": "George A. Miller",
+ "year": "1956",
+ "kind": "paper",
+ "themes": [
+  "Learning and memory",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Psychological Review 63, 81-97 (Classics in the History of Psychology web text). Page numbers are the printed journal pages marked in the text."
+ },
+ "tree": {
+  "t": "Narrow mental limits, stretched by recoding",
+  "l": "We can judge and hold only a handful of things at once, but by organizing information into richer bundles we get far more through that narrow gap.",
+  "b": "Miller pulls together two kinds of experiments. One asks how many levels of a simple stimulus, like pitch, people can name without mistakes. The other asks how many items people can repeat back from a list. Both land near seven.\n\nThe two limits turn out to be different, though. The first is fixed in units of information. The second is fixed in units of *chunks*, meaning familiar bundles. That difference is what lets us beat the limit: we can make each chunk carry more. Miller ends by treating the many sevens in culture and science as most likely a coincidence.",
+  "q": "By organizing the stimulus input simultaneously into several dimensions and successively into a sequence of chunks, we manage to break (or at least stretch) this informational bottleneck.",
+  "p": 95,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Miller gave this as a 1955 talk, written in the playful voice of a man haunted by a number, just after information theory had arrived in psychology.",
+    "b": "The paper was first read as an invited address to the Eastern Psychological Association in Philadelphia in April 1955, and the work was funded through Harvard's Psycho-Acoustic Laboratory by the US Navy.\n\nMany of the experiments it reviews exist only because information theory, the mathematics of messages and signals worked out for engineering, had given psychologists a new way to measure performance. Miller frames the whole talk as a case history: for seven years the number seven has followed him through his data.",
+    "q": "My problem is that I have been persecuted by an integer.",
+    "p": 81,
+    "k": "context"
+   },
+   {
+    "t": "Information theory gives a common yardstick",
+    "l": "Measuring performance in bits lets you compare judgments of tones, tastes and lines on one scale.",
+    "b": "Miller keeps the math light and offers a translation for psychologists. Wherever he says information, read *variance*, the spread of possible outcomes. Wherever he says transmitted information, read *correlation*, how closely one thing tracks another.",
+    "q": "The theory provides us with a yardstick for calibrating our stimulus materials and for measuring the performance of our subjects.",
+    "p": 96,
+    "c": [
+     {
+      "t": "Information is variance without units",
+      "l": "The more uncertain you are about an outcome, the more you learn when you see it, and that amount doesn't depend on inches or volts.",
+      "b": "Variance is always tied to a unit of measure. Information is not. So you can measure information in cases with no natural scale at all, and you can compare experiments that use completely different scales.\n\nWhen the variance is large you are ignorant ahead of time, so seeing the result teaches you a lot. When it is small you already know what will happen, so you learn little.",
+      "q": "anything that increases the variance also increases the amount of information",
+      "p": 81,
+      "e": "A coin toss tells you something. A coin with heads on both sides tells you nothing."
+     },
+     {
+      "t": "Transmitted information is input-output overlap",
+      "l": "How much information gets through a system is just how strongly what comes out tracks what went in.",
+      "b": "Picture two overlapping circles. The left is the variety in the input, the right is the variety in the output, and the overlap is the part of the output that really depends on the input. The rest of the output is noise added along the way.",
+      "q": "the measure of transmitted information is simply a measure of the input-output correlation.",
+      "p": 82
+     },
+     {
+      "t": "One bit settles one fifty-fifty choice",
+      "l": "Each doubling of the number of equally likely options adds one bit of information.",
+      "b": "Two options need one bit, four need two, eight need three, thirty-two need five. Think of it as the number of yes-or-no questions you must ask before you know the answer. This is how Miller turns bits back into a count of options: 2.5 bits is about six choices.",
+      "q": "One bit of information is the amount of information that we need to make a decision between two equally likely alternatives.",
+      "p": 83,
+      "e": "Guessing whether someone is over or under six feet, when the odds are even, takes one bit, whatever units you measure height in."
+     },
+     {
+      "t": "The observer is a channel with a capacity",
+      "l": "Treat a person as a communication line: give them more options, and the information that gets through rises, then levels off at a ceiling.",
+      "b": "In these experiments the researcher adds more possible stimuli, gives unlimited time to answer, and watches where confusions start. Units, overlap and bits all feed this one measure. At first nearly everything gets through. Then errors creep in and the transmitted information flattens out. That flat level is the person's *channel capacity*, their upper limit for that kind of judgment.",
+      "q": "The channel capacity is the upper limit on the extent to which the observer can match his responses to the stimuli we give him.",
+      "p": 82,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Absolute judgment tops out near seven",
+    "l": "Asked to name where a simple stimulus falls on a single scale, people can reliably tell apart only about four to ten levels.",
+    "b": "An *absolute judgment* means naming a stimulus on its own, with nothing beside it to compare against. Examples are saying which of several tones you just heard, or how salty a drink is.",
+    "c": [
+     {
+      "t": "Pitch: only about six tones",
+      "l": "Listeners could name up to about six different tones without mixing them up, and adding more tones did not help.",
+      "b": "In Pollack's study, two or three tones were never confused, four rarely, and five or more often. Transmitted information leveled off at about 2.5 bits, which is roughly six options.\n\nPeople with perfect pitch can name 50 or 60 tones. Miller sets them aside, admitting he cannot explain them. He also notes that psychologists' habit of using seven-point rating scales seems to fit this limit.",
+      "q": "Most people are surprised that the number is as small as six.",
+      "p": 84
+     },
+     {
+      "t": "Every sense lands in a narrow band",
+      "l": "Loudness, saltiness, size, color, brightness, line length and position all give capacities of roughly the same size.",
+      "b": "Loudness gives about five levels, salt concentration about four, and position along a line the most, 10 to 15. The lowest is curvature, at 1.6 bits. Vibration on the skin gives about four intensities, five durations and seven locations.\n\nAcross all of them the average is 2.6 bits, about 6.5 categories, and the full range runs from 3 to 15. Miller cares less about the differences than about how alike they are.",
+      "q": "Considering the wide variety of different variables that have been studied, I find this to be a remarkably narrow range.",
+      "p": 86
+     },
+     {
+      "t": "The limit resists tricks",
+      "l": "Changing the spacing, the range or the allowed answers barely shifts the ceiling.",
+      "b": "Pollack could widen the range of tones about twentyfold with almost no change. Someone who can tell apart five high tones and, separately, five low tones still cannot tell all ten apart when they are mixed together. Letting people answer with any number from 0 to 100, rather than only the possible values, made no difference to position judgments.",
+      "q": "When you try it, however, it does not work.",
+      "p": 84
+     },
+     {
+      "t": "A small, fixed span measured in bits",
+      "l": "We carry a built-in limit on single-scale judgments, about seven categories, and it barely changes from one sense to another.",
+      "b": "The six tones, the similar results from other senses, and the way the limit resists tricks all point to one thing. Miller calls it the *span of absolute judgment*. What stays constant is the amount of information. He leaves open whether it comes from learning or from how the nervous system is built.",
+      "q": "There seems to be some limitation built into us either by learning or by the design of our nervous systems",
+      "p": 86,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Three ways around the span",
+    "l": "We escape the seven-category limit by comparing things side by side, by judging many features at once, or by judging several things in a row.",
+    "b": "Recognizing hundreds of faces and thousands of words shows that the lab limit cannot be the whole story. Miller names three devices that get around it.",
+    "q": "We are not completely at the mercy of this limited span",
+    "p": 90,
+    "c": [
+     {
+      "t": "Compare instead of naming",
+      "l": "Telling which of two things is bigger is far easier than naming the size of one thing on its own.",
+      "b": "Relative judgment is one of the oldest topics in experimental psychology. Miller mentions it as the first escape route and does not review it.",
+      "e": "You can't name a paint shade from memory, but you can easily see which of two swatches is darker."
+     },
+     {
+      "t": "Add more dimensions",
+      "l": "Things that differ in many ways at once can be told apart in the hundreds, even though each single feature is judged roughly.",
+      "b": "Faces, words and objects vary in many independent ways. Lab tones vary in only one. The data suggest this is why everyday recognition goes so far beyond seven.",
+      "c": [
+       {
+        "t": "A second dimension adds less than double",
+        "l": "Judging two features at once raises capacity, but never as much as simply adding the two together.",
+        "b": "A dot in a square gives 4.6 bits, about 24 positions, not the 6.5 bits that two separate line judgments would add up to. Salt plus sweetness gives 2.3 bits against 3.8 expected. Pitch plus loudness gives 3.1 against 4.8. Colors varying in hue and saturation show the same shortfall."
+       },
+       {
+        "t": "Six dimensions reach about 150",
+        "l": "When tones varied in six ways at once, listeners could tell about 150 of them apart without error.",
+        "b": "Pollack and Ficks varied frequency, loudness, rate of interruption, the share of time the tone was on, total duration and location, each in five steps. That made 15,625 possible tones. Transmission reached 7.2 bits.\n\nEven tying size, brightness and hue together in perfect step raised capacity from about 2.7 to 4.1 bits, though no new information was added. Capacity grows with each added dimension, but more slowly each time.",
+        "q": "Now we are beginning to get up into the range that ordinary experience would lead us to expect.",
+        "p": 88
+       },
+       {
+        "t": "Speech runs on yes-no features",
+        "l": "Languages tell their sounds apart using eight to ten mostly two-way features, and then string the sounds together in sequences.",
+        "b": "Linguists call these *distinctive features*: vowel or consonant, nasal or oral, front, middle or back, and so on. Tones varying in eight two-way dimensions gave 6.9 bits, about 120 kinds of sound.\n\nEvery language studied stops at about eight or nine features. Miller guesses there is a span of perceptual dimensionality too, but admits he has no evidence for it.",
+        "q": "I suspect that there is also a span of perceptual dimensionality and that this span is somewhere in the neighborhood of ten",
+        "p": 91
+       },
+       {
+        "t": "Being set for one feature sharpens it",
+        "l": "People judge a feature more accurately when told beforehand which one to report, because otherwise they must split their judgment across all of them.",
+        "b": "In the old *abstraction* experiments of Külpe and Chapman, people saw a brief flash. Those told in advance which attribute to report did better than those told afterward. Miller says these studies never showed that we can judge only one thing at a time. They showed the same trade-off as the multidimensional data.",
+        "q": "people are less accurate if they must judge more than one attribute simultaneously.",
+        "p": 89
+       },
+       {
+        "t": "A little about a lot",
+        "l": "Adding features raises total capacity but lowers accuracy on each one, a trade that probably helped our ancestors survive.",
+        "b": "Diminishing returns, the 150 tones, speech features and the set experiments all show one pattern: we make crude judgments of many things at once. Miller suggests evolution favored animals that sensed a wide range of their world roughly over those that knew one slice of it precisely.",
+        "q": "it was better to have a little information about a lot of things",
+        "p": 88,
+        "k": "join"
+       }
+      ]
+     },
+     {
+      "t": "Judge in sequence, which brings in memory",
+      "l": "Making several judgments in a row extends what we can handle, but now we must hold the earlier ones in mind.",
+      "b": "If the observer waits and answers only after several stimuli, the absolute judgment experiment becomes an immediate memory experiment. Spoken language does this, stringing sounds into words and sentences.",
+      "q": "this device introduces memory as the handmaiden of discrimination.",
+      "p": 91
+     },
+     {
+      "t": "Spread the load across features and moments",
+      "l": "By splitting a job across many rough features at once and many judgments over time, we stretch a channel that holds only about seven levels.",
+      "b": "Comparison avoids absolute naming. Extra dimensions widen what can be told apart at one moment. Sequences widen it over time, but they hand the problem to memory, which has a limit of its own. The next question is what kind of limit that is.",
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Memory is limited by chunks, not bits",
+    "l": "Short-term memory holds about seven items no matter how much information each item carries.",
+    "b": "*Immediate memory* is what you can repeat back right after hearing a list once. It also sits near seven, which tempts the idea that it is the same limit as absolute judgment.",
+    "c": [
+     {
+      "t": "Miller's own wrong prediction",
+      "l": "If memory held a fixed amount of information, you should recall many simple items but only two or three rich ones.",
+      "b": "Decimal digits carry 3.3 bits each, and we recall about seven, about 23 bits in total. Random English words carry about 10 bits each. A fixed 23-bit store would then hold only two or three words. Miller worked out this theory himself, then calls it a fundamental mistake.",
+      "q": "And that is a fundamental mistake, as I shall be at some pains to demonstrate.",
+      "p": 91
+     },
+     {
+      "t": "The data say otherwise",
+      "l": "People recalled about nine binary digits and still about five words, so the information held grew with richer items instead of staying fixed.",
+      "b": "Hayes tested binary digits, decimal digits, letters, letters mixed with digits, and monosyllabic words. The span fell only a little, from about nine to about five, far less than the fixed-information theory required. Pollack repeated the study more carefully, measuring information directly. Information transmitted rose almost in a straight line as each item got richer."
+     },
+     {
+      "t": "What counts as a chunk is learned",
+      "l": "A remembered word could also be counted as three sounds, so a chunk is whatever unit familiarity has fused together.",
+      "b": "Five words is also fifteen phonemes, the basic sounds of speech. Intuitively people remember five words, not fifteen sounds, but the logic of why is not obvious. The answer lies in grouping input into familiar units, and building those units takes a lot of learning.",
+      "q": "a great deal of learning has gone into the formation of these familiar units.",
+      "p": 93
+     },
+     {
+      "t": "Bits for judgment, chunks for memory",
+      "l": "Judgment has a fixed budget of information, while memory has a fixed number of slots that can each hold more or less.",
+      "b": "The failed prediction, the data and the learned nature of chunks lead to Miller's key distinction. A *bit* is a unit of information. A *chunk* is a unit of meaning, however much information it packs. The judgment span is fixed in bits. The memory span is fixed in chunks and barely depends on how many bits each chunk holds. That gap is the opening for recoding.",
+      "q": "Absolute judgment is limited by the amount of information. Immediate memory is limited by the number of items.",
+      "p": 92,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "The many sevens have no common cause",
+    "l": "Seven keeps turning up in different tests, but on close inspection the matches look like coincidence.",
+    "b": "Once memory and judgment are shown to be different limits, Miller checks the other place seven appears in the lab and then looks at seven in culture.",
+    "c": [
+     {
+      "t": "Subitizing only looks like the same limit",
+      "l": "People count up to about six flashed dots instantly and without error, but that ability carries more information than a one-dimensional judgment.",
+      "b": "In dot-flash experiments, people make no errors with up to five or six dots. Psychologists call this *subitizing*. Above that they estimate. The break near seven is tempting to link with the judgment span.\n\nBut Miller guesses people pass on more than four bits about dot counts, about 20 to 30 categories. That is closer to a two-dimensional judgment, perhaps of area and density, than to a one-dimensional one.",
+      "q": "there seems to be a reasonable suspicion that it is nothing more than a coincidence.",
+      "p": 90
+     },
+     {
+      "t": "Seven is everywhere in culture",
+      "l": "Wonders, seas, sins, days of the week and musical notes all come in sevens, which makes a deep link tempting.",
+      "b": "Miller lists them playfully next to his lab sevens: the seven-point rating scale, seven categories of judgment, seven objects in the span of attention and seven digits in memory span."
+     },
+     {
+      "t": "Probably a Pythagorean coincidence",
+      "l": "Miller withholds final judgment but suspects there is nothing deep tying all the sevens together.",
+      "b": "Subitizing turns out to differ, memory is counted in a different unit, and the cultural sevens have no mechanism behind them. *Pythagorean* nods to the ancient habit of finding mystical meaning in numbers. The real lesson of the paper is not the number but the different limits and how we get around them.",
+      "q": "But I suspect that it is only a pernicious, Pythagorean coincidence.",
+      "p": 96,
+      "k": "join"
+     }
+    ]
+   },
+   {
+    "t": "Recoding packs more into each chunk",
+    "l": "Since memory holds a fixed number of chunks, we handle far more information by learning to make each chunk bigger.",
+    "b": "Each part feeds this. Information theory supplies the units to see it. The judgment span shows a hard ceiling in bits. The escape routes show that organizing input helps but hands the load to memory. The bits-versus-chunks split shows memory's ceiling counts items, not information. Seeing the sevens as coincidence clears away the myth of one magic limit.\n\nSo the way out is *recoding*: translating input from a code of many small chunks into one of fewer, richer chunks. Miller treats it not as a memory trick but as one of the most general processes in psychology.",
+    "q": "recoding is an extremely powerful weapon for increasing the amount of information that we can deal with.",
+    "p": 95,
+    "k": "join",
+    "c": [
+     {
+      "t": "Group, rename, remember the name",
+      "l": "The simplest recoding is to bundle several items, give the bundle a name, and remember just the name.",
+      "b": "A beginner in Morse code hears each dot and dash as its own chunk. With practice the sounds become letters, then words, then whole phrases. As the chunks grow, the amount of message the operator can hold grows with them. The learning stages overlap rather than coming in neat steps.",
+      "q": "probably the simplest is to group the input events, apply a new name to the group, and then remember the new name rather than the original input events.",
+      "p": 93
+     },
+     {
+      "t": "Forty binary digits from twelve chunks",
+      "l": "By recoding strings of 0s and 1s into larger number names, one researcher could repeat back about 40 binary digits without error.",
+      "b": "People can repeat about nine binary digits but seven or eight ordinary ones. Sidney Smith taught people to read pairs, triples, fours or fives of binary digits as single numbers. For example 10 becomes 2 and 101 becomes 5. Every scheme raised their span, but by less than expected, because a few minutes of practice was not enough.\n\nSmith then drilled himself. His span of 12 digits in base eight became 24, then 36, then about 40 binary digits. The conversion has to be automatic, or you lose the next group while decoding the last.",
+      "q": "Apparently the translation from one code to the other must be almost automatic",
+      "p": 94,
+      "e": "Remembering a phone number as three groups instead of ten separate digits."
+     },
+     {
+      "t": "We recode experience into words",
+      "l": "We usually remember events and ideas by putting them in our own words and later rebuilding the details from that summary.",
+      "b": "This is the most common recoding of all. Because we rebuild details to fit our verbal summary, memory bends toward the words we chose. Studies show that the name given to a drawing changes how people later reproduce it. Eyewitness errors follow the same pattern, shaped by each witness's recoding and life history. Miller suspects mental imagery is recoding too, but it is harder to study.",
+      "q": "the distortions of testimony are not random",
+      "p": 95
+     },
+     {
+      "t": "Memorizing is building chunks",
+      "l": "Learning something by heart may simply mean grouping items until there are few enough groups to recall them all.",
+      "b": "Studies showing that people recall word lists in clusters of related words fit this view. Memorization becomes a process that can be described in the same terms as recoding.",
+      "q": "The process of memorizing may be simply the formation of chunks",
+      "p": 95
+     },
+     {
+      "t": "Linguistic recoding is the lifeblood of thought",
+      "l": "Repackaging experience into rich verbal chunks is how a narrow channel becomes a capable mind, and psychology should study it directly.",
+      "b": "Group-and-rename gives the method, Smith's drill shows its power, verbal recoding shows it is everyday and shapes what we recall, and memorizing shows it underlies learning. Together they make recoding central to thinking itself, not a side trick.",
+      "q": "the kind of linguistic recoding that people do seems to me to be the very lifeblood of the thought processes.",
+      "p": 95,
+      "k": "join",
+      "c": [
+       {
+        "t": "Lab psychologists have ignored it",
+        "l": "Clinicians, linguists and anthropologists deal with recoding all the time, but experimenters have avoided it because it is harder to control.",
+        "b": "Traditional lab work preferred tidy materials like nonsense syllables, made-up letter strings used to test memory, and rat mazes. As a result it contributed almost nothing to understanding how people repackage what they take in."
+       },
+       {
+        "t": "It can be measured after all",
+        "l": "Recoding methods can be spelled out, tested and tracked in behavior, and information theory supplies the units.",
+        "b": "Smith's experiment is the proof of concept: a named scheme, a measurable change in span, results that match predictions. Miller adds that information concepts already help in studying perception and language and promise much for learning, memory and how concepts form."
+       },
+       {
+        "t": "Order behind individual differences",
+        "l": "Miller expects that studying recoding will turn what looks like messy variation between people into clear, lawful patterns.",
+        "b": "Neglect explains why recoding seems like an uncharted wilderness. Measurability shows the way in. Miller closes by saying his story stops just as it gets interesting, pointing toward the study of thinking as a process of building and using chunks.",
+        "k": "join"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

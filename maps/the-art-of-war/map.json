@@ -1,0 +1,546 @@
+{
+ "slug": "the-art-of-war",
+ "title": "The Art of War",
+ "author": "Sun Tzu (translated by Lionel Giles)",
+ "kind": "book",
+ "themes": [
+  "Politics and power",
+  "Humans and cultures"
+ ],
+ "source": {
+  "label": "Lionel Giles translation (1910), Project Gutenberg eBook #132. The text has no page markers, so references give chapter and numbered paragraph (e.g. III.2 is chapter III, paragraph 2). 'Introduction' means Giles's introduction.; year supplied from the book list, not generated from the text"
+ },
+ "tree": {
+  "t": "The best victory is won before the battle",
+  "l": "War can ruin a state, so a wise general wins through calculation, knowledge and deception, and fights only once the outcome is already settled, or never fights at all.",
+  "b": "Sun Tzu's thirteen short chapters keep circling one idea. Fighting is the most expensive and least reliable way to win. Real skill does its work earlier: in counting costs, comparing the two sides, learning the enemy's plans, misleading him, and choosing ground and timing so that the clash itself is a formality.\n\nEverything else in the book, from spies to terrain to discipline, serves that idea. The general who fights first and hopes to win afterwards is the one who loses.",
+  "q": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.",
+  "p": "IV.15",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A short military manual from China's warring states, probably by a working soldier around 500 BC, that grew into a classic read by generals and scholars for two thousand years.",
+    "k": "context",
+    "c": [
+     {
+      "t": "A drill that cost two heads",
+      "l": "The legend says Sun Tzu proved his method by drilling the king's palace women and executing the two leaders who laughed at his orders.",
+      "b": "The historian Ssu-ma Ch'ien tells it this way. King Ho Lu of Wu tested Sun Tzu by asking him to drill 180 women. When they giggled at the first command, Sun Tzu blamed himself, because the order might not have been clear. When they giggled again after he had explained, he blamed their officers and had the king's two favourite concubines beheaded, even against the king's wishes. After that the women drilled perfectly.\n\nThe story carries two of the book's lessons: orders must be clear, and once in command a general can refuse even his ruler.",
+      "q": "If words of command are not clear and distinct, if orders are not thoroughly understood, then the general is to blame.",
+      "p": "Introduction"
+     },
+     {
+      "t": "A real soldier, but no famous general",
+      "l": "Giles thinks the author was an experienced junior officer of the Wu state who wrote while Wu was fighting its neighbour Yüeh, around 505 to 496 BC.",
+      "b": "The great chronicle of the period never mentions Sun Wu, so Chinese scholars long doubted the official biography. Giles agrees the heroic legend is shaky. But the book itself mentions the rivalry with Yüeh, uses archaic words, and describes chariot warfare that later died out. It also reads like the work of someone who had actually campaigned.\n\nHis conclusion: a genuine soldier's book, written by a man who probably never led armies himself. The famous victories were attached to his name later, because the book became famous.",
+      "q": "there is a certain irony in the fate which decreed that China’s most illustrious man of peace should be contemporary with her greatest writer on war.",
+      "p": "Introduction"
+     },
+     {
+      "t": "A classic argued over for centuries",
+      "l": "Eleven major commentators, from the warlord Ts'ao Ts'ao to Tang poets, annotated the book, while Confucian scholars argued over whether studying war was even respectable.",
+      "b": "Giles prints the cream of these notes, so the book is really a conversation across centuries. Ts'ao Ts'ao, himself a great general, wrote the first commentary. Later writers filled in historical examples.\n\nChinese official culture was strongly anti-military. A few scholars defended war as a necessary form of punishment and argued that a ruler needs trained generals, since amateurs waste other men's lives. That tension, between war as an evil and war as a skill that must be learned, runs under the whole text."
+     },
+     {
+      "t": "A field manual that became a classic",
+      "l": "Whoever wrote it, the book survived because its practical advice kept proving true in war after war.",
+      "k": "join",
+      "b": "The drill story shows the kind of hard-headed discipline the book teaches. The dating work shows it came from real campaign experience, not a scholar's study. The long line of commentators shows how each age tested it against its own battles and found it held up. Together they explain why a 2,400-year-old manual still gets read."
+     }
+    ]
+   },
+   {
+    "t": "War is a matter of life and death",
+    "l": "War decides whether a state survives, and it drains a country so fast that it must never be entered lightly or dragged out.",
+    "b": "Sun Tzu opens not with tactics but with stakes and costs. Before asking how to win, a ruler must understand what war does to his own people and treasury.",
+    "q": "The art of war is of vital importance to the State.",
+    "p": "I.1",
+    "c": [
+     {
+      "t": "An army eats a fortune every day",
+      "l": "Fielding 100,000 men, with chariots, armour, glue, paint and supplies, costs a huge sum every single day.",
+      "b": "Sun Tzu actually adds up the bill. Besides weapons and chariots there are guests to entertain and small items like glue and paint. The total is enormous and it runs every day the army is in the field. Later he notes that a levy of 100,000 men disrupts the farming of 700,000 families.",
+      "q": "will reach the total of a thousand ounces of silver per day.",
+      "p": "II.1"
+     },
+     {
+      "t": "Long wars ruin the country that wages them",
+      "l": "A drawn-out war dulls weapons, drains morale, empties the treasury and invites other rulers to attack you while you are weak.",
+      "b": "Sieges exhaust strength. Distant campaigns force farmers to send supplies far away, which impoverishes them. An army nearby drives up prices. In the end the people lose a large share of their income and the state loses much of its revenue on broken chariots and worn-out horses. Meanwhile neighbours wait to pounce.\n\nSun Tzu's careful point: haste can sometimes be foolish, but slowness is never clever.",
+      "q": "There is no instance of a country having benefited from prolonged warfare.",
+      "p": "II.6",
+      "e": "A business that spends years in a price war with a rival can end up too weak to survive when a third company enters the market."
+     },
+     {
+      "t": "Feed on the enemy, not your own people",
+      "l": "Take food, chariots and even soldiers from the enemy, because hauling supplies from home costs many times what they are worth.",
+      "b": "Shipping one cartload to the front uses up about twenty on the way, so food taken locally is twenty times as valuable. Captured chariots should be repainted with your flags and used, captured soldiers treated kindly and kept, and the first captors rewarded. This is 'using the conquered foe to augment one's own strength.'",
+      "q": "One cartload of the enemy’s provisions is equivalent to twenty of one’s own",
+      "p": "II.15"
+     },
+     {
+      "t": "Aim for victory, not long campaigns",
+      "l": "Because the people's fate rests on him, a general must bring a war to a quick and decisive end.",
+      "k": "join",
+      "b": "The daily cost shows why time is money. The ruin of long wars shows what delay finally does. Foraging on the enemy shows how to shift the burden away from your own people. Put together, they make speed an economic and moral duty: the general holds the nation's peace or peril in his hands, and only someone who knows war's evils understands how to wage it well."
+     }
+    ]
+   },
+   {
+    "t": "Victory is calculated before it is fought",
+    "l": "A general can predict who will win by honestly comparing the two sides before a single soldier moves.",
+    "b": "The opening chapter title refers to the planning done in a temple before a campaign. Sun Tzu treats war as something you can largely forecast if you look at the right factors and get true information.",
+    "c": [
+     {
+      "t": "Five constant factors decide every war",
+      "l": "Every war turns on five things: the people's unity with their ruler, weather and seasons, the ground, the commander's qualities, and organisation.",
+      "b": "Sun Tzu's list:\n- **The Moral Law**: the people are in such harmony with their ruler that they will follow him into danger.\n- **Heaven**: night and day, cold and heat, the seasons.\n- **Earth**: distances, danger and safety, open ground and narrow passes.\n- **The Commander**: wisdom, sincerity, benevolence, courage and strictness.\n- **Method and discipline**: how the army is divided, the ranks of officers, the supply roads and control of spending.",
+      "q": "he who knows them will be victorious; he who knows them not will fail.",
+      "p": "I.11"
+     },
+     {
+      "t": "Seven comparisons forecast the winner",
+      "l": "Ask which side has the more united ruler, abler general, better ground and weather, stricter discipline, stronger army, better training and fairer rewards and punishments.",
+      "b": "The five factors become a checklist of side-by-side questions. Whoever comes out ahead on most of them will probably win. Sun Tzu says that with these seven he can forecast victory or defeat, and that a general who ignores this counsel should be dismissed.\n\nCommentators add colour: Ts'ao Ts'ao was so strict about discipline that he sentenced himself to death when his horse trampled a cornfield, then cut off his hair instead."
+     },
+     {
+      "t": "Many calculations beat few",
+      "l": "The general who works out the numbers in detail beforehand wins, and the one who barely plans loses.",
+      "b": "Sun Tzu even sketches a chain: surveying the ground leads to estimating quantities, which leads to calculating numbers, which leads to weighing the chances, which leads to victory. Each step rests on the one before.\n\nBut he also warns against rigid plans. Use the rules, then adjust to whatever helpful circumstances turn up, since your plans depend on what the enemy does.",
+      "q": "Thus do many calculations lead to victory, and few calculations to defeat: how much more no calculation at all!",
+      "p": "I.26"
+     },
+     {
+      "t": "Know the enemy and know yourself",
+      "l": "If you understand both sides you need not fear a hundred battles, and if you understand neither you will lose every time.",
+      "b": "Knowing only yourself gives you a fifty-fifty record. Later Sun Tzu adds that knowing heaven and earth, meaning weather and terrain, completes the picture. Even knowing that your men can attack and the enemy can be attacked only gets you halfway if the ground makes fighting impossible.",
+      "q": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+      "p": "III.18"
+     },
+     {
+      "t": "Foreknowledge comes only from people",
+      "l": "You cannot learn the enemy's plans from spirits, past cases or arithmetic, only from people who have seen them: spies.",
+      "b": "Sun Tzu separates kinds of knowledge. Omens give nothing reliable. Reasoning from similar past cases does not work on a thinking opponent. Exact calculation works for distances, not for human intentions. Only information from people inside or near the enemy's camp tells you what he will do.",
+      "q": "Knowledge of the enemy’s dispositions can only be obtained from other men.",
+      "p": "XIII.6",
+      "c": [
+       {
+        "t": "Five kinds of spy",
+        "l": "Spies can be locals, enemy officials, turned enemy spies, expendable spies who carry false news, or agents who come back with reports.",
+        "b": "- **Local spies**: inhabitants of the enemy's district.\n- **Inward spies**: enemy officials, often men passed over for promotion or nursing a grudge.\n- **Converted spies**: the enemy's own spies, won over.\n- **Doomed spies**: your own agents fed false information so that, when captured, they mislead the enemy, usually at the cost of their lives.\n- **Surviving spies**: agents who go in and return with news.\n\nWhen all five work at once, Sun Tzu calls it 'divine manipulation of the threads.'"
+       },
+       {
+        "t": "The converted spy unlocks the rest",
+        "l": "A turned enemy spy tells you which locals and officials can be bought, what lies will fool the enemy, and when your own agents can safely go in.",
+        "b": "Because he knows the enemy from inside, the converted spy makes every other kind of spy useful. That is why Sun Tzu says he must be treated with the greatest generosity. The enemy's spies should be sought out, bribed and comfortably housed.",
+        "q": "The end and aim of spying in all its five varieties is knowledge of the enemy; and this knowledge can only be derived, in the first instance, from the converted spy.",
+        "p": "XIII.25"
+       },
+       {
+        "t": "Closest, best paid, most secret",
+        "l": "No one in the army should be closer to the general, better rewarded, or more tightly guarded with secrets than his spies.",
+        "b": "Handling spies takes intuition to tell truth from lies, sincerity so they will work wholeheartedly, and subtlety to check their reports. Sun Tzu is ruthless about leaks: a spy who reveals a secret too early is put to death along with whoever he told.",
+        "q": "None should be more liberally rewarded. In no other business should greater secrecy be preserved.",
+        "p": "XIII.14"
+       },
+       {
+        "t": "Saving money on spies is cruel",
+        "l": "Wars can last years and cost fortunes daily, so refusing to pay a little for intelligence that could end them sooner is inhumane.",
+        "b": "Sun Tzu opens the spy chapter by recalling the misery of war: families kept from their fields, men collapsing on the roads. Armies may face each other for years over a victory decided in one day. Grudging a hundred ounces of silver for information, when ignorance prolongs all that suffering, is what he calls the height of inhumanity."
+       },
+       {
+        "t": "Spies are the army's eyes and ears",
+        "l": "Since every move depends on knowing the enemy, the army can only act wisely when its best minds are put to spying.",
+        "k": "join",
+        "b": "The five kinds give you many channels of information. The converted spy ties them together. Closeness, pay and secrecy keep the system loyal and leak-proof. And the cost argument shows it is the cheapest, most humane investment in the whole war. A commentator adds that an army without spies is like a man without eyes or ears.",
+        "q": "Spies are a most important element in war, because on them depends an army’s ability to move.",
+        "p": "XIII.27"
+       }
+      ]
+     },
+     {
+      "t": "Foresight decides the battle before it starts",
+      "l": "Put the factors, comparisons, calculations and spy reports together, and the winner is usually known before the armies meet.",
+      "k": "join",
+      "b": "The five factors say what matters. The seven comparisons turn them into a scorecard. Detailed calculation fills in the numbers. Knowing both sides keeps the scorecard honest. Spies supply the facts about the enemy that nothing else can. The result is a general who walks onto the field already knowing the answer."
+     }
+    ]
+   },
+   {
+    "t": "The best victory needs no fighting",
+    "l": "Winning every battle is not the peak of skill; the peak is making the enemy give up without a battle at all.",
+    "b": "This is Sun Tzu's most famous reversal. Battles destroy what you hoped to gain and cost your own men. The ideal is to capture the enemy's state, army and cities whole.",
+    "q": "Hence to fight and conquer in all your battles is not supreme excellence; supreme excellence consists in breaking the enemy’s resistance without fighting.",
+    "p": "III.2",
+    "c": [
+     {
+      "t": "Take the enemy whole, not shattered",
+      "l": "Capturing a country, army or company intact is better than destroying it, because what is intact can still be used.",
+      "b": "This holds at every scale, from a whole country down to a squad of five men. A wrecked prize is worth little and costs more to take. A commentator notes the model ruler who toppled a government without harming ordinary people.",
+      "q": "the best thing of all is to take the enemy’s country whole and intact; to shatter and destroy it is not so good.",
+      "p": "III.1"
+     },
+     {
+      "t": "Attack plans first, cities last",
+      "l": "Best is to defeat the enemy's plans, next to cut him off from his allies, then to fight his army, and worst of all to besiege his cities.",
+      "b": "This is a ranked list. Spoiling the enemy's strategy means actively beating him to the punch, not just blocking him. Isolating him from allies mattered greatly in a China split into many rival states. Fighting a full-strength army in the field comes third. Attacking walled cities is the last resort.",
+      "q": "Thus the highest form of generalship is to baulk the enemy’s plans;",
+      "p": "III.3"
+     },
+     {
+      "t": "Sieges are the worst policy",
+      "l": "A siege takes months of preparation, and an impatient general who storms the walls early loses a third of his men and still fails.",
+      "b": "Building siege shelters takes three months, piling earth mounds against the walls three more. A general who loses patience sends his men up the walls 'like swarming ants', and a third of them die while the town stands. Giles points to the Boers wasting their strength on besieged towns in 1899.",
+      "q": "The rule is, not to besiege walled cities if it can possibly be avoided.",
+      "p": "III.4"
+     },
+     {
+      "t": "Let the odds decide how to engage",
+      "l": "With ten times the enemy, surround him; with five times, attack; with double, split up; if equal, fight; if weaker, avoid; if far weaker, flee.",
+      "b": "Sun Tzu gives a simple rule of force ratios. Splitting a double force means using one part for the straightforward attack and the other for a surprise. The warning at the end is plain: a small force that fights stubbornly will in the end be captured by the larger one."
+     },
+     {
+      "t": "Victory with forces intact",
+      "l": "The skilful leader subdues armies, takes cities and topples kingdoms without long fighting, so his own strength stays whole.",
+      "k": "join",
+      "b": "Taking things whole keeps the prize valuable. Ranking plans above armies and armies above cities steers effort toward the cheapest win. Avoiding sieges removes the worst drain. Matching tactics to the odds stops pointless losses. The payoff, in Sun Tzu's words, is that 'without losing a man, his triumph will be complete.' This is the method he calls attacking by stratagem."
+     }
+    ]
+   },
+   {
+    "t": "Make yourself unbeatable, then wait",
+    "l": "Good fighters first make defeat impossible for themselves, then wait for the enemy to make a mistake.",
+    "b": "The chapter on tactical dispositions splits victory into two halves that are not equally in your control. You fully control your own safety. You do not control the enemy's errors, so you prepare and watch.",
+    "c": [
+     {
+      "t": "Not losing is up to you; winning is up to him",
+      "l": "You can always secure yourself against defeat, but the chance to win only comes when the enemy slips.",
+      "b": "This is why Sun Tzu says one may know how to conquer without being able to do it. A fully prepared enemy cannot be guaranteed beaten. A scholar notes that this frank admission, that no one can make certain of conquering, set Sun Tzu apart from other military writers.",
+      "q": "To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+      "p": "IV.2"
+     },
+     {
+      "t": "Hide deep in defence, strike from the heights",
+      "l": "Defend when your strength is short and attack when it is plentiful, hiding completely in one case and striking like lightning in the other.",
+      "b": "Sun Tzu's images: the skilled defender hides 'in the most secret recesses of the earth', so the enemy cannot find him. The skilled attacker 'flashes forth from the topmost heights of heaven', like a thunderbolt no one has time to brace for. One gives safety, the other a complete victory."
+     },
+     {
+      "t": "Real skill wins easy, quiet victories",
+      "l": "Winning a hard-fought battle that everyone cheers is not true excellence; the master wins so easily that no one notices any brilliance.",
+      "b": "Lifting a hair is no sign of strength, and seeing the sun is no sign of sharp eyes. In the same way, a victory everyone could see coming proves nothing. The best general foresees the result before it is visible, so when the enemy gives in with no bloodshed he earns no reputation for wisdom or courage.",
+      "q": "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.",
+      "p": "IV.11",
+      "e": "The best doctors are rarely called heroes, because they caught the illness early and nothing dramatic ever happened."
+     },
+     {
+      "t": "Winning by making no mistakes",
+      "l": "The master conquers an enemy who is already beaten, simply by never giving away an opening and never missing his moment.",
+      "k": "join",
+      "b": "Securing yourself gives a position that cannot fail. Defending and attacking at the right strength keeps you safe while you wait. Seeing the outcome early lets the win come easily. Put together, victory stops being a gamble and becomes the absence of errors: no wasted marches, no futile attacks, and the moment seized when it comes.",
+      "q": "He wins his battles by making no mistakes.",
+      "p": "IV.13"
+     }
+    ]
+   },
+   {
+    "t": "All warfare is based on deception",
+    "l": "Because the enemy acts on what he believes, controlling what he sees is one of a general's main weapons.",
+    "b": "Sun Tzu states it flatly and early. Deception is not a dirty extra; it runs through how armies are arranged, how attacks are launched, and how plans are kept.",
+    "q": "All warfare is based on deception.",
+    "p": "I.18",
+    "c": [
+     {
+      "t": "Seem what you are not",
+      "l": "When able to attack, look unable; when near, look far; when strong, look weak, so the enemy misjudges you.",
+      "b": "The opening list of deceptions: hold out bait, fake disorder and then crush him, irritate a hot-tempered opponent, pretend weakness so he grows arrogant, tire him out when he is resting, split his forces if they are united, and appear where you are not expected. A commentator compares the good tactician to a cat feigning sleep before it pounces."
+     },
+     {
+      "t": "Direct and indirect, endlessly combined",
+      "l": "Every army uses two kinds of moves, the expected and the surprising, and mixing them gives endless possibilities.",
+      "b": "The Chinese terms are *cheng* and *ch'i*. *Cheng* is the direct, normal move, such as a frontal attack. *Ch'i* is the indirect, surprising one, such as a flank march or an attack from the rear. This is one of the most discussed parts of the book.",
+      "c": [
+       {
+        "t": "The direct engages, the indirect wins",
+        "l": "Use the straightforward force to meet the enemy, and the surprising force to actually defeat him.",
+        "b": "The direct force pins the enemy in place and holds his attention. The indirect force, coming round his flank or rear, delivers the blow he did not prepare for. Giles cites Lord Roberts' night march around an Afghan pass as a modern example."
+       },
+       {
+        "t": "Five notes, endless melodies",
+        "l": "Just as five musical notes, five colours and five tastes combine into countless tunes, hues and flavours, two kinds of attack combine into countless manoeuvres.",
+        "b": "Sun Tzu's point is that a small set of basic elements does not limit you. A great leader's resources are as inexhaustible as rivers or the seasons, because they come from combination, not from a long list of tricks.",
+        "q": "There are not more than five musical notes, yet the combinations of these five give rise to more melodies than can ever be heard.",
+        "p": "V.7"
+       },
+       {
+        "t": "Each can turn into the other",
+        "l": "A surprise move the enemy spots becomes an ordinary move, and an ordinary move he ignores can become the surprise.",
+        "b": "The direct and indirect 'lead on to each other in turn,' like moving in a circle. A commentary on the Tang emperor T'ai Tsung puts it sharply: make the enemy see your surprise as the main attack, and then your real attack becomes the surprise. Giles sums it up: whatever the enemy is watching is direct, and whatever catches him off guard is indirect."
+       },
+       {
+        "t": "Surprise is whatever he is not watching",
+        "l": "Surprise does not belong to any particular move; it depends on where the enemy's attention is.",
+        "k": "join",
+        "b": "The direct force fixes the enemy's eyes, the indirect force strikes where they are not looking, combination makes the options endless, and the two keep trading places. So the general's real craft is managing the enemy's attention. Any move can be the surprise if he is looking elsewhere."
+       }
+      ]
+     },
+     {
+      "t": "Faked weakness needs real strength",
+      "l": "You can only pretend to be disorganised if you are perfectly disciplined, or pretend to be afraid if you are truly brave.",
+      "b": "An army that looks chaotic in battle may be in no real disorder at all, because every unit knows its signals and place. Hiding order under apparent disorder depends on the army's subdivisions. Hiding courage under timidity needs stored energy. Hiding strength under weakness depends on how forces are placed. A bluff is only safe if the reality behind it is solid.",
+      "q": "Simulated disorder postulates perfect discipline; simulated fear postulates courage; simulated weakness postulates strength.",
+      "p": "V.17"
+     },
+     {
+      "t": "Baits move the enemy where you want",
+      "l": "Offer something the enemy wants to grab, and he will march where you have planned to meet him.",
+      "b": "Sacrifice something so the enemy snatches at it, keep him moving with lures, then wait for him with picked troops. The famous example in the notes is Sun Pin, who lit fewer campfires each night of his retreat. His rival concluded the army was deserting, chased him into a narrow pass after dark, and was ambushed."
+     },
+     {
+      "t": "Hide your plans, not just your troops",
+      "l": "The highest skill in arranging forces is to keep them unreadable, so even clever spies and generals cannot plan against you.",
+      "b": "Concealment means showing no sign of your intentions. Everyone can see how a battle was won afterwards; what they cannot see is the long chain of planning that made the win possible.",
+      "q": "All men can see the tactics whereby I conquer, but what none can see is the strategy out of which victory is evolved.",
+      "p": "VI.27"
+     },
+     {
+      "t": "The enemy acts on the picture you paint",
+      "l": "If you control the appearances, you control the enemy's moves, because he decides by what he sees.",
+      "k": "join",
+      "b": "Seeming what you are not plants false beliefs. Mixing direct and indirect makes your real blow arrive where he does not expect it. Real strength behind the bluff makes it safe. Baits pull him where you want. Hidden plans leave him nothing true to go on. The result is an opponent steering by a map you drew.",
+      "q": "Thus one who is skilful at keeping the enemy on the move maintains deceitful appearances, according to which the enemy will act.",
+      "p": "V.19"
+     }
+    ]
+   },
+   {
+    "t": "Strike where the enemy is weak",
+    "l": "Avoid the enemy's strength and hit his weak points, and arrange things so he is weak exactly where you strike.",
+    "b": "The chapter 'Weak Points and Strong' is about initiative. The general who decides where and when the fight happens can always bring strength against weakness.",
+    "c": [
+     {
+      "t": "Be first and impose your will",
+      "l": "Arrive first and fresh, make the enemy come to you, and never let him dictate the terms.",
+      "b": "Whoever reaches the field first can rest and wait; whoever arrives second comes exhausted. By offering advantages you draw the enemy in; by threatening something important you keep him away. If he rests, harass him. If he is well fed, starve him. If he is settled, force him to move.",
+      "q": "Therefore the clever combatant imposes his will on the enemy, but does not allow the enemy’s will to be imposed on him.",
+      "p": "VI.2"
+     },
+     {
+      "t": "Go where he is not; hit what he must save",
+      "l": "March through empty country, attack undefended places, and if you want a battle, threaten something he is forced to protect.",
+      "b": "An army can march far without strain through country the enemy does not hold. Attack only undefended points and you will succeed. To drag an enemy out from behind high walls, attack another place he must relieve. To avoid battle, throw something strange in his way, like the general who opened his city gates and swept the streets, so his suspicious opponent feared an ambush and withdrew.\n\nSun Tzu sums up: the skilled attacker leaves the enemy not knowing what to defend, and the skilled defender leaves him not knowing what to attack."
+     },
+     {
+      "t": "Make him divide while you concentrate",
+      "l": "If your plans are hidden, the enemy must guard everywhere, so he is thin at every point while you hit one point with everything.",
+      "b": "If you can see the enemy's arrangement and he cannot see yours, he has to spread out to cover every possible attack. You stay together and become many against his few at the spot you choose. Strengthening his front weakens his rear, and so on. Weakness comes from having to prepare for attacks; strength comes from forcing the other side to prepare.",
+      "q": "If he sends reinforcements everywhere, he will everywhere be weak.",
+      "p": "VI.17"
+     },
+     {
+      "t": "Flow like water around strength",
+      "l": "Water runs away from high places and finds the low ground, and armies should likewise avoid strength and flow into weakness.",
+      "b": "Water takes the line of least resistance and shapes its path to the ground. The soldier shapes his victory to the enemy in front of him.",
+      "q": "So in war, the way is to avoid what is strong and to strike at what is weak.",
+      "p": "VI.30"
+     },
+     {
+      "t": "No constant shape, no constant conditions",
+      "l": "A general who keeps changing his methods to fit each opponent, never repeating a winning trick, is a heaven-born captain.",
+      "k": "join",
+      "b": "Seizing the initiative lets you choose the fight. Going where the enemy is absent finds his weak spots. Concentration makes you stronger at the point of contact. Flowing like water keeps you away from his strength. Together they mean you cannot fight from a fixed formula: the tactic that won yesterday should not be repeated, since one principle underlies victory but the tactics are endless.",
+      "q": "Therefore, just as water retains no constant shape, so in warfare there are no constant conditions.",
+      "p": "VI.32"
+     }
+    ]
+   },
+   {
+    "t": "Energy, speed and timing win the clash",
+    "l": "Victory comes from storing up force and releasing it suddenly at the right moment, when the enemy is unready or tired.",
+    "b": "Sun Tzu's chapter on energy and his chapter on manoeuvring both deal with momentum: how an army builds force, moves fast, and picks the moment to strike.",
+    "c": [
+     {
+      "t": "Bend the crossbow, then pull the trigger",
+      "l": "Energy is stored force, and decision is releasing it at exactly the right instant, like a falcon's well-timed swoop.",
+      "b": "A falcon holds back until the moment is right, then strikes. Good fighters are terrible in their onset and quick in their decision. Giles compares Nelson at Trafalgar holding his fire under bombardment until the enemy was at close range.",
+      "q": "Energy may be likened to the bending of a crossbow; decision, to the releasing of the trigger.",
+      "p": "V.15"
+     },
+     {
+      "t": "Combined force rolls like a round stone",
+      "l": "Put soldiers where the situation itself drives them forward, and their combined push is like a boulder rolling down a mountain.",
+      "b": "A clever commander relies on the energy of the whole army and does not demand too much from individuals. Logs and stones sit still on flat ground and roll on a slope, and round ones roll better than square ones. The general's job is to create the slope.",
+      "q": "the energy developed by good fighting men is as the momentum of a round stone rolled down a mountain thousands of feet in height.",
+      "p": "V.23"
+     },
+     {
+      "t": "Rapidity: hit before he is ready",
+      "l": "Speed lets you exploit the enemy's unreadiness, take routes he does not expect, and strike places he left unguarded.",
+      "b": "Sun Tzu's famous image: swift as the wind, dense as a forest, fierce as fire in raiding, immovable as a mountain in holding ground, plans dark as night, and moves that fall like a thunderbolt. The notes tell of a general who reached a rebel's city in eight days when the rebel expected a month, and took it.",
+      "q": "Rapidity is the essence of war",
+      "p": "XI.19"
+     },
+     {
+      "t": "The long way round can arrive first",
+      "l": "By luring the enemy aside, you can start later on a longer route and still reach the goal before him.",
+      "b": "Sun Tzu calls this the artifice of deviation: turning the roundabout into the direct. A commentator's example is a general who dug in for 28 days so enemy spies reported him timid, then marched two days and a night to seize a key hill first.\n\nBut speed has limits. Forced marches of a hundred *li* (Chinese miles) leave only a tenth of the army arriving, and an army without its baggage, food or supply bases is lost."
+     },
+     {
+      "t": "Strike when his spirit is spent",
+      "l": "Soldiers are keenest in the morning and want to go home by evening, so avoid an army in high spirits and attack it when it flags.",
+      "b": "Sun Tzu calls this studying moods. Related rules: wait calmly for disorder in the enemy, rest while he toils, eat while he starves, and do not attack an army in perfect order. Do not chase a fake retreat or swallow a bait. Leave a surrounded enemy a way out, and do not push desperate men too hard, because cornered animals fight with teeth and claws.",
+      "q": "A clever general, therefore, avoids an army when its spirit is keen, but attacks it when it is sluggish and inclined to return.",
+      "p": "VII.29"
+     },
+     {
+      "t": "Coy as a maiden, then fast as a hare",
+      "l": "Start shy and harmless until the enemy leaves an opening, then move so fast he cannot react.",
+      "k": "join",
+      "b": "The crossbow image says force must be stored before it is released. The rolling stone says the situation should do much of the pushing. Rapidity and the roundabout route say the release should come where and when he is unready. Reading moods says when that moment is. Sun Tzu compresses all of it into a single image of patience followed by an explosion.",
+      "q": "At first, then, exhibit the coyness of a maiden, until the enemy gives you an opening; afterwards emulate the rapidity of a running hare, and it will be too late for the enemy to oppose you.",
+      "p": "XI.68"
+     }
+    ]
+   },
+   {
+    "t": "Read the ground and the signs",
+    "l": "Terrain, weather and small clues in the enemy's camp tell a general what to do, if he knows how to read them.",
+    "b": "Several chapters are practical field guides: where to camp, how to classify ground, what each kind of situation calls for, and how to read the enemy's condition from what you can see. Giles notes the material is scattered and partly repeated, a sign the text was disturbed over time.",
+    "c": [
+     {
+      "t": "Camp high, sunny and near water",
+      "l": "Cross mountains, rivers and marshes quickly, and camp on high, dry, sunny ground near water and grass to keep the army healthy.",
+      "b": "Sun Tzu covers four kinds of country: mountains, rivers, salt-marshes and plains. Do not fight uphill. Attack an enemy when half his army has crossed a river. Do not camp downstream of him. In marshes, keep your back to trees. On plains, keep rising ground behind you. Avoid gorges, natural traps, thickets and quagmires, and try to get the enemy into them. Search reeds and woods near camp for ambushes.",
+      "q": "All armies prefer high ground to low,",
+      "p": "IX.11"
+     },
+     {
+      "t": "Small clues betray the enemy's state",
+      "l": "Rising birds, kinds of dust, how soldiers lean or drink, and the tone of envoys reveal ambushes, hunger, fear and intentions.",
+      "b": "A sample of Sun Tzu's signs:\n- Tall columns of dust mean chariots; low, wide dust means infantry.\n- Soldiers leaning on their spears are hungry; water carriers who drink first show the army is thirsty.\n- Humble words with increased preparations mean an attack is coming; violent words mean retreat.\n- Too many rewards mean the enemy is at the end of his resources; too many punishments mean dire distress.\n- Birds gathering on a spot show it is empty.",
+      "q": "The rising of birds in their flight is the sign of an ambuscade.",
+      "p": "IX.22",
+      "e": "A scout who sees birds burst up from a quiet wood ahead knows people are hiding there."
+     },
+     {
+      "t": "Nine situations, nine responses",
+      "l": "Each kind of ground, from fighting at home to being trapped deep in enemy land, calls for its own rule of action.",
+      "b": "Sun Tzu's nine situations and what to do on each:\n- **Dispersive** (your own territory, men slip home): do not fight.\n- **Facile** (just across the border): do not halt.\n- **Contentious** (ground both sides want): do not attack if he holds it.\n- **Open** (free movement): do not try to block him.\n- **Intersecting highways** (key to neighbouring states): make allies.\n- **Serious** (deep inside enemy land): gather supplies.\n- **Difficult** (forests, marshes): keep moving.\n- **Hemmed-in** (narrow entry and exit): use a stratagem.\n- **Desperate** (only fighting can save you): fight.",
+      "q": "On desperate ground, fight.",
+      "p": "XI.14"
+     },
+     {
+      "t": "Some roads must not be followed",
+      "l": "Even obvious advantages, like the short road or the weak town, sometimes have to be refused, so a wise leader weighs gain and danger together.",
+      "b": "The chapter on variation of tactics lists exceptions: roads not to take, armies not to attack, towns not to besiege, positions not to contest, and even royal commands not to obey. Knowing the map is useless without the flexibility to vary plans. Keeping both advantage and danger in mind lets you succeed when things look good and escape when they look bad.",
+      "q": "Hence in the wise leader’s plans, considerations of advantage and of disadvantage will be blended together.",
+      "p": "VIII.7"
+     },
+     {
+      "t": "Ground is the best ally; judgment is the test",
+      "l": "Terrain gives the soldier his biggest advantages, but only a general who can size up the enemy and the dangers can turn it to use.",
+      "k": "join",
+      "b": "Rules for camping make the ground work for your army's health and safety. Reading signs tells you what the enemy's ground and camp hide. The nine situations match each place to an action. The exceptions remind you that rules bend to circumstances. Together they make terrain a tool, but one that only works in the hands of a general with sharp judgment.",
+      "q": "The natural formation of the country is the soldier’s best ally;",
+      "p": "X.21"
+     }
+    ]
+   },
+   {
+    "t": "Lead with kindness and iron discipline",
+    "l": "A great general cares for his soldiers like sons but enforces orders without exception, and is free to command without interference.",
+    "b": "Plans are useless if the army will not carry them out. Sun Tzu gives a hard-edged picture of leadership that joins affection, strictness, freedom from meddling, and a shrewd use of fear and necessity.",
+    "c": [
+     {
+      "t": "Treat soldiers as sons, but enforce orders",
+      "l": "Soldiers punished before they love you will rebel, and soldiers who love you but are never punished become useless spoiled children.",
+      "b": "Kindness wins loyalty: treat your men as beloved sons and they will follow you unto death. The notes tell of the general Wu Ch'i, who ate and slept like his lowest soldiers. But kindness without authority produces spoiled children. A general who trusts his men and also insists on obedience gains in both directions.",
+      "q": "Therefore soldiers must be treated in the first instance with humanity, but kept under control by means of iron discipline.",
+      "p": "IX.43"
+     },
+     {
+      "t": "Five faults ruin a general",
+      "l": "Recklessness, cowardice, a hot temper, touchy pride and too much concern for his men's comfort each leave a general open to defeat.",
+      "b": "- **Recklessness** leads to destruction.\n- **Cowardice** leads to capture.\n- **A hasty temper** can be provoked by insults.\n- **Delicate honour** is stung by slander into bad choices.\n- **Over-solicitude** for his men leads him to give up real advantages for their short-term comfort.\n\nEach is a good quality pushed too far, and each is a handle an enemy can grab. When an army is destroyed, Sun Tzu says, the cause will be found among these five.",
+      "q": "These are the five besetting sins of a general, ruinous to the conduct of war.",
+      "p": "VIII.13"
+     },
+     {
+      "t": "Six disasters are the general's fault",
+      "l": "Flight, insubordination, collapse, ruin, disorganisation and rout come from leadership failures, not bad luck.",
+      "b": "- **Flight**: sending a force against one ten times its size.\n- **Insubordination**: strong soldiers, weak officers.\n- **Collapse**: strong officers, weak soldiers.\n- **Ruin**: angry senior officers who fight on their own.\n- **Disorganisation**: a weak general with unclear orders and no fixed duties.\n- **Rout**: misjudging the enemy and sending weak units against strong ones.\n\nSun Tzu stresses that these arise 'not from natural causes' but from the commander."
+     },
+     {
+      "t": "A ruler must not hobble his army",
+      "l": "A sovereign who gives battlefield orders he does not understand, or runs an army like a civil office, throws victory away.",
+      "b": "Sun Tzu names three ways a ruler harms his own army: ordering advances or retreats it cannot carry out, which he calls hobbling it; governing soldiers the way he governs civilians; and appointing officers without regard to fitness. Among his five essentials for victory is having an able general 'not interfered with by the sovereign.' So if fighting will surely win, fight even if the ruler forbids it, and if it will lose, do not fight even if ordered.",
+      "q": "If fighting is sure to result in victory, then you must fight, even though the ruler forbid it",
+      "p": "X.23"
+     },
+     {
+      "t": "One body, like the shuai-jan snake",
+      "l": "A well-led army responds like a snake that strikes back with its head or tail wherever it is hit, each part rushing to help the others.",
+      "b": "The *shuai-jan* was a snake said to strike back from whichever end was attacked. Can an army be like that? Yes: even bitter enemies, the men of Wu and Yüeh, will help each other if caught in a storm in the same boat. Gongs, drums, banners and flags then focus every eye and ear on one point, so neither the brave can rush ahead alone nor the cowardly fall back alone.",
+      "q": "if they are crossing a river in the same boat and are caught by a storm, they will come to each other’s assistance just as the left hand helps the right.",
+      "p": "XI.30"
+     },
+     {
+      "t": "Danger with no escape makes men fight",
+      "l": "Soldiers deep in enemy land with no way back lose their fear and fight with everything, so a general may deliberately cut off retreat.",
+      "b": "Deep inside enemy territory, the army becomes more united. With no refuge, soldiers stand firm without being ordered. The general 'kicks away the ladder' behind his men, burns his boats, and leads them like a shepherd driving sheep, telling them nothing of his design and showing them only good news. He also bans omens, which breed doubt. The notes tell of Han Hsin, who placed his troops with a river at their backs so they had to win.",
+      "q": "Place your army in deadly peril, and it will survive; plunge it into desperate straits, and it will come off in safety.",
+      "p": "XI.58"
+     },
+     {
+      "t": "Leading an army like leading one man",
+      "l": "When affection, discipline, freedom to command, unity and necessity all line up, a vast army moves as easily as one person led by the hand.",
+      "k": "join",
+      "b": "Kindness plus strictness makes men willing and obedient. Avoiding the five faults and six disasters removes the general's own weak spots. Freedom from royal meddling lets him decide on the spot. Unity turns separate units into one body. Necessity pushes that body forward with full force. The result is control so complete it looks effortless.",
+      "q": "Thus the skilful general conducts his army just as though he were leading a single man, willy-nilly, by the hand.",
+      "p": "XI.34"
+     }
+    ]
+   },
+   {
+    "t": "Fight only when there is real gain",
+    "l": "Since war cannot undo its damage, a ruler and general should move only for a clear advantage, never from anger or pride.",
+    "k": "join",
+    "b": "This is where the whole book lands. The cost of war explains why fighting is a last resort. Calculation and spies tell you whether a war can be won. Winning without fighting, invincibility, deception, striking weakness and good timing all lower the price of victory. Reading ground and leading well make the army able to deliver it. All of it serves one discipline: never fight unless it truly pays, because some losses are permanent.",
+    "q": "Move not unless you see an advantage; use not your troops unless there is something to be gained; fight not unless the position is critical.",
+    "p": "XII.17",
+    "c": [
+     {
+      "t": "Never go to war out of anger",
+      "l": "Rulers must not send troops to soothe their own rage, and generals must not fight just because they feel insulted.",
+      "b": "Anger is the most common bad reason for war, and an enemy can provoke it on purpose. Sun Tzu repeats the rule plainly: if it is to your advantage, move forward; if not, stay where you are.",
+      "q": "No ruler should put troops into the field merely to gratify his own spleen; no general should fight a battle simply out of pique.",
+      "p": "XII.18"
+     },
+     {
+      "t": "Moods pass, but ruin is permanent",
+      "l": "Anger can turn back into happiness, but a destroyed kingdom never returns and the dead never come back.",
+      "b": "Sun Tzu sets the passing nature of feelings against the finality of what war destroys. Giles notes the grim irony: Sun Tzu's own state of Wu was later wiped out by Yüeh, the very enemy the book names.",
+      "q": "But a kingdom that has once been destroyed can never come again into being;",
+      "p": "XII.21"
+     },
+     {
+      "t": "The general who seeks no fame",
+      "l": "The ideal general advances without hunger for glory and retreats without fear of disgrace, thinking only of protecting his country.",
+      "b": "Personal reputation pushes generals toward showy battles and away from sensible retreats. Sun Tzu calls the general free of both pressures 'the jewel of the kingdom.' It fits his picture of the quiet victory that earns no credit for courage.",
+      "q": "The general who advances without coveting fame and retreats without fearing disgrace,",
+      "p": "X.24"
+     },
+     {
+      "t": "Heedful rulers and cautious generals keep the peace",
+      "l": "The deepest aim of the art of war is a country at peace and an army intact, and caution is how you get there.",
+      "k": "join",
+      "b": "Refusing to fight from anger removes the worst motive. Remembering that the dead cannot be revived sets the true stakes. A general without vanity can choose retreat or delay when that is wiser. Together they turn a book about war into a book about limiting it. The enlightened ruler plans well ahead, the good general builds up his resources, and both treat every battle as something to be earned, not wanted.",
+      "q": "Hence the enlightened ruler is heedful, and the good general full of caution. This is the way to keep a country at peace and an army intact.",
+      "p": "XII.22"
+     }
+    ]
+   }
+  ]
+ },
+ "year": "c. 5th century BCE"
+}

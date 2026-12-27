@@ -1,0 +1,308 @@
+{
+ "slug": "tversky-kahneman-judgment-under-uncertainty-1974",
+ "title": "Judgment under Uncertainty: Heuristics and Biases",
+ "author": "Amos Tversky and Daniel Kahneman",
+ "year": "1974",
+ "kind": "paper",
+ "themes": [
+  "Science and thinking",
+  "Mind and consciousness"
+ ],
+ "source": {
+  "label": "Science vol. 185, 27 September 1974; page numbers are the printed journal pages 1124 to 1131"
+ },
+ "tree": {
+  "t": "Mental shortcuts make judgment fast but predictably biased",
+  "l": "When people guess how likely something is, they lean on a few simple rules of thumb that usually help but cause systematic, predictable mistakes.",
+  "b": "Every day we judge uncertain things: who will win an election, whether a defendant is guilty, what the dollar will be worth. The authors ask how people actually arrive at these beliefs.\n\nTheir answer: we don't calculate. We use a small number of **heuristics**, mental shortcuts that turn a hard question about probability into an easier one. The paper names three: **representativeness**, **availability** and **anchoring**. Each works well enough most of the time, and each fails in its own characteristic way.",
+  "q": "In general, these heuristics are quite useful, but sometimes they lead to severe and systematic errors.",
+  "p": 1124,
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "Two Israeli psychologists condensed years of their own experiments into one short article for a general science audience.",
+    "k": "context",
+    "b": "Tversky and Kahneman worked in the psychology department of the Hebrew University in Jerusalem. Through the early 1970s they had published a string of studies on how ordinary people and trained experts misjudge chance. This *Science* article gathers those findings into a single framework.\n\nThe research was partly funded through the US Department of Defense's Advanced Research Projects Agency, a sign of how much institutions cared about expert forecasting and risk judgment."
+   },
+   {
+    "t": "Probability is perceived like distance",
+    "l": "Guessing a probability works like guessing how far away something is: we use a cue that is usually right but misleads in predictable conditions.",
+    "b": "Our eyes judge distance partly by **clarity**: the sharper an object looks, the closer it seems. That rule is valid, since far things really do look blurrier.\n\nBut relying on it produces systematic errors. On a hazy day everything looks blurred, so distances seem longer. On a crystal clear day they seem shorter. The authors argue that intuitive probability is built the same way: sensible cues, applied automatically, with errors you can predict in advance.",
+    "e": "Mountains on a very clear morning look close enough to walk to before lunch, and then take all day."
+   },
+   {
+    "t": "We judge likelihood by resemblance",
+    "l": "To decide how likely it is that something belongs to a category, people ask how much it looks like the typical member of that category.",
+    "b": "This is the **representativeness** heuristic. Questions like \"Is this person a librarian?\" or \"Did this result come from that process?\" get answered by similarity.\n\nThe authors describe Steve: shy, helpful, tidy, with a passion for detail. Asked to rank how likely he is to be a farmer, salesman, pilot, librarian or physician, people rank by how much he resembles each stereotype. Their probability rankings and their similarity rankings come out exactly the same. The trouble is that similarity ignores several things that should matter for probability.",
+    "c": [
+     {
+      "t": "Resemblance ignores how common things are",
+      "l": "A vivid description makes people forget the background odds, such as how many members each group actually has.",
+      "b": "The **base rate** (or prior probability) is how common each category is to begin with. There are far more farmers than librarians, so a random shy man is still more likely to be a farmer. But base rates don't change how much Steve *resembles* a librarian, so people who judge by resemblance drop them.",
+      "c": [
+       {
+        "t": "Changing the group mix changed nothing",
+        "l": "People gave the same answers whether a group was 70 percent engineers or 30 percent engineers.",
+        "b": "Subjects read short personality sketches said to be drawn at random from 100 professionals. One group was told there were 70 engineers and 30 lawyers, the other the reverse.\n\nBy Bayes' rule, the standard formula for updating odds with evidence, the odds that a given sketch is an engineer should differ between the two conditions by a factor of about 5.44. Instead, both groups gave essentially the same probabilities. They judged purely by how engineer-like each sketch sounded."
+       },
+       {
+        "t": "Empty evidence erases the odds",
+        "l": "With no description people used the base rates correctly, but a description that said nothing useful made them throw the base rates away.",
+        "b": "Asked about an unknown person with no description, subjects correctly said 0.7 or 0.3. Then they read about Dick: 30, married, able, motivated, well liked. Nothing here points to engineer or lawyer. Yet subjects now said 50 percent, whatever the group mix.\n\nSo people treat \"no evidence\" and \"worthless evidence\" differently, when both should leave the base rate untouched.",
+        "q": "When no specific evidence is given, prior probabilities are properly utilized; when worthless evidence is given, prior probabilities are ignored",
+        "p": 1125
+       },
+       {
+        "t": "A story pushes the numbers aside",
+        "l": "As soon as there is a description to match against, the matching takes over and the statistics fall out of the judgment.",
+        "k": "join",
+        "b": "The engineer study shows that people ignore base rates when a description fits. The Dick study shows they ignore them even when it fits nothing. Together they say the problem isn't bad evidence, it's that the act of matching crowds out every other consideration."
+       }
+      ]
+     },
+     {
+      "t": "Small samples feel as telling as big ones",
+      "l": "People judge a sample result by how typical it looks, not by how many cases it rests on.",
+      "b": "How similar a sample average is to the population average doesn't depend on sample size. So if you judge by similarity, sample size drops out. Subjects even gave identical chances of an average height over 6 feet for groups of 10, 100 and 1000 men.",
+      "c": [
+       {
+        "t": "Small hospitals have more odd days",
+        "l": "Most people think a small and a large hospital will have equally many days with over 60 percent boys born, but the small one will have far more.",
+        "b": "A town has a large hospital (about 45 births a day) and a small one (about 15). Which records more days with over 60 percent boys? Of 95 students, 53 said \"about the same\" and only 21 picked the small hospital.\n\nSampling theory says a small sample strays from 50 percent much more easily, so the small hospital wins clearly. Both outcomes are described by the same statistic, so they feel equally typical.",
+        "q": "This fundamental notion of statistics is evidently not part of people's repertoire of intuitions.",
+        "p": 1125
+       },
+       {
+        "t": "Proportion beats size, and updates stay timid",
+        "l": "People trust 4 red balls out of 5 more than 12 out of 20, even though the larger sample is twice as strong as evidence.",
+        "b": "An urn holds two thirds of one color and one third of the other. One person draws 4 red, 1 white; another draws 12 red, 8 white. Which should be more sure the urn is mostly red?\n\nThe correct odds are 8 to 1 for the first and 16 to 1 for the second. Most people favor the first, because its proportion of red is higher. Their estimates are also far less extreme than the correct values. Underreacting to evidence like this has been called **conservatism**."
+       },
+       {
+        "t": "Intuition reads proportions, not amounts of evidence",
+        "l": "Whether predicting samples or reasoning back from them, people respond to how typical a ratio looks and not to how much data stands behind it.",
+        "k": "join",
+        "b": "The hospital problem runs forward, from population to sample. The urn problem runs backward, from sample to population. In both directions the same blind spot appears: the ratio gets all the weight and the sample size gets none."
+       }
+      ]
+     },
+     {
+      "t": "We expect chance to look balanced in short runs",
+      "l": "People think even a short random sequence should look like the process that made it, mixed and evenly balanced.",
+      "b": "The idea of representativeness reaches into our picture of randomness itself. We expect every small stretch of a random sequence to show the features of the whole.",
+      "c": [
+       {
+        "t": "Random sequences seem too streaky",
+        "l": "Coin tosses like H-T-H-T-T-H feel more likely than H-H-H-T-T-T, though every exact sequence is equally likely.",
+        "b": "People rate the mixed-looking sequence as more probable than one that doesn't look random, and more probable than H-H-H-H-T-H, which doesn't look fair. A sequence that \"looks random\" everywhere actually has too many switches and too few runs compared with real chance."
+       },
+       {
+        "t": "The gambler's fallacy",
+        "l": "After a long run of red at roulette, most people believe black is now due.",
+        "b": "Black would make the sequence look more balanced, so it feels more likely. This treats chance as self-correcting, as if a run one way creates pressure the other way. A roulette wheel has no memory.",
+        "q": "In fact, deviations are not \"corrected\" as a chance process unfolds, they are merely diluted.",
+        "p": 1125
+       },
+       {
+        "t": "Researchers trust a law of small numbers",
+        "l": "Even experienced research psychologists expect small samples to mirror the population, so they run studies too small and overread the results.",
+        "b": "In a survey of their statistical intuitions, researchers expected a true hypothesis to produce a statistically significant result in a sample, almost regardless of its size. They greatly overestimated how often small studies would replicate."
+       },
+       {
+        "t": "Chance has no duty to look fair",
+        "l": "Believing each part of a random process must look like the whole produces streak denial, the gambler's fallacy and overtrust in small studies alike.",
+        "k": "join",
+        "b": "Seeing streaks as non-random, expecting black to be due, and expecting small studies to replicate are three faces of one belief: that representativeness must hold locally, in every short stretch. Real randomness only balances out over very long runs, and only by dilution."
+       }
+      ]
+     },
+     {
+      "t": "Predictions ignore how reliable the evidence is",
+      "l": "People make bold forecasts from weak information, as long as the information sounds good or bad enough.",
+      "b": "Given a glowing description of a company, people predict high profit; given a mediocre one, mediocre profit. How favorable the description is has nothing to do with how reliable it is.\n\nStatistics says the range of predictions should shrink as predictability falls. If a description tells you nothing about profit, predict average profit for every company. In one study, subjects either rated a student teacher's single practice lesson or predicted that teacher's standing five years later. The two sets of judgments were identical, as extreme as the evaluations themselves, although subjects knew one lesson predicts little."
+     },
+     {
+      "t": "A good fit breeds unearned confidence",
+      "l": "The better the input matches the predicted outcome, the surer people feel, even when the input is thin, unreliable or out of date.",
+      "b": "The authors call this the **illusion of validity**. It survives even when the judge knows the evidence is weak: interviewers stay confident despite a large literature showing interviews predict poorly.\n\nConsistency makes it worse. People feel surer predicting the grades of a straight-B student than of one with many A's and C's. But consistent patterns usually come from inputs that repeat each other, and repeated inputs add less real information than independent ones.",
+      "q": "redundancy among inputs decreases accuracy even as it increases confidence",
+      "p": 1126
+     },
+     {
+      "t": "We miss regression and invent causes for it",
+      "l": "Extreme results tend to be followed by more ordinary ones, yet people neither expect this nor recognize it, and they make up reasons when they see it.",
+      "b": "Regression to the mean follows from the same habit: if the outcome should look as extreme as the input, then a drift back toward average seems to need a special explanation.",
+      "c": [
+       {
+        "t": "Extremes drift back toward the average",
+        "l": "Whoever scores best on one test usually does a bit worse on a second, equivalent test, and whoever scores worst usually does a bit better.",
+        "b": "This is **regression toward the mean**, first documented by Francis Galton over a century earlier. It shows up wherever two measures are imperfectly linked: heights of fathers and sons, intelligence of spouses, scores on back to back exams. People still fail to expect it, and when they notice it they invent causal stories."
+       },
+       {
+        "t": "Flight instructors credited punishment",
+        "l": "Instructors concluded that criticism improves pilots and praise makes them worse, when chance alone explained the pattern.",
+        "b": "Praise after a very smooth landing was usually followed by a worse one; harsh words after a rough landing were usually followed by a better one. The instructors decided that verbal rewards hurt learning and punishments help.\n\nBut an exceptional landing will usually be followed by a more ordinary one, whatever the instructor says. Since they praised after good landings and scolded after bad ones, regression made scolding look effective."
+       },
+       {
+        "t": "Life rewards us for punishing",
+        "l": "Because rewards follow good performance and punishments follow bad, chance makes punishment look effective and reward look useless.",
+        "k": "join",
+        "b": "Galton's general pattern plus the instructors' everyday mistake add up to a disturbing feature of social life. Not understanding regression leads us to overrate punishment and underrate reward, in classrooms, workplaces and families.",
+        "q": "by chance alone, one is most often rewarded for punishing others and most often punished for rewarding them.",
+        "p": 1127
+       }
+      ]
+     },
+     {
+      "t": "Similarity answers a question meant for probability",
+      "l": "Resemblance stands in for likelihood, so whatever affects likelihood but not resemblance gets left out.",
+      "k": "join",
+      "b": "Each bias above is something probability depends on and similarity doesn't:\n\n- base rates don't change how typical a person seems\n- sample size doesn't change how typical a ratio looks\n- the long-run nature of chance doesn't fit short runs\n- reliability of evidence doesn't change how favorable it sounds\n- a good match feels valid whether or not it is\n- regression clashes with the expectation that outcomes mirror inputs\n\nOne substitution, resemblance for probability, explains all six."
+     }
+    ]
+   },
+   {
+    "t": "We judge frequency by what comes to mind",
+    "l": "People estimate how common or likely something is by how easily examples or scenarios pop into their head.",
+    "b": "This is the **availability** heuristic. You might judge the risk of heart attack in middle age by recalling cases among people you know, or a business's chance of failure by imagining what could go wrong.\n\nIt's a decent cue, because common things usually are easier to recall. But ease of recall also depends on things that have nothing to do with frequency.",
+    "c": [
+     {
+      "t": "Memorable cases seem more common",
+      "l": "Anything famous, dramatic or recent is easy to recall, so it seems more frequent than it is.",
+      "b": "Subjects heard a list of well-known men and women, then judged which sex was more numerous. Whichever sex had the more famous names was judged larger, even when it wasn't.\n\n**Salience** works the same way: seeing a house burn affects your sense of fire risk more than reading about one. So does **recency**: seeing an overturned car on the roadside briefly makes accidents feel more likely.",
+      "e": "After news coverage of a plane crash, flying feels riskier for a while, though the odds haven't changed."
+     },
+     {
+      "t": "How we search memory skews the count",
+      "l": "Some kinds of examples are simply easier to search for, so they seem more numerous.",
+      "b": "Are there more English words starting with r, or with r in third place? It's easy to search by first letter and hard by third, so most people say \"starting with r\". This holds even for letters like r and k that are actually more common in third position.\n\nSimilarly, it's easier to think of contexts for abstract words (love in love stories) than for concrete ones (door). In one study, abstract words were judged much more frequent than concrete words of equal real frequency."
+     },
+     {
+      "t": "Easy to imagine feels likely",
+      "l": "When examples must be invented rather than remembered, whatever is easy to picture seems more probable.",
+      "b": "How many different committees of k people can you form from 10 people? The true count peaks at 252 for committees of 5 and is the same for size 2 as for size 8 (45 each). But small committees are easier to picture, so people's estimates fell steadily with size: a median of 70 for size 2 and 20 for size 8.\n\nIn real life, an expedition can be made to seem very dangerous by vividly listing disasters, and a project can seem safe if its dangers are hard to imagine."
+     },
+     {
+      "t": "Strong associations look like real correlations",
+      "l": "If two things are linked in our minds, we believe we have seen them together often, even when the data say otherwise.",
+      "b": "Chapman and Chapman showed naive judges diagnoses and drawings by hypothetical patients. Judges greatly overestimated how often suspiciousness came with oddly drawn eyes, rediscovering popular but unfounded clinical lore. They kept seeing the link even when the real correlation was negative, and missed links that were actually there. This is **illusory correlation**.",
+      "q": "The illusory correlation effect was extremely resistant to contradictory data.",
+      "p": 1128
+     },
+     {
+      "t": "Ease of thought is a good but impure signal",
+      "l": "Ease of recall, imagining or associating usually tracks frequency, but it also tracks fame, vividness and search ease, so it errs in predictable ways.",
+      "k": "join",
+      "b": "Lifelong experience teaches that big classes are recalled faster, likely events are easier to imagine, and things that often occur together become associated. So the mind uses three operations, retrieval, construction and association, as a stand-in for counting. The four biases above show what leaks in: fame and recency into retrieval, search habits into lookup, imaginability into construction, and preexisting links into association."
+     }
+    ]
+   },
+   {
+    "t": "We start from a number and adjust too little",
+    "l": "People often estimate by taking a starting value and moving away from it, but they almost always stop too soon.",
+    "b": "This is **anchoring and adjustment**. The starting point may come from how the question is posed or from a quick partial calculation. Either way the final answer stays biased toward it.",
+    "c": [
+     {
+      "t": "Even random anchors stick",
+      "l": "A number from a spinning wheel changed people's estimates of facts that had nothing to do with it.",
+      "b": "Subjects watched a wheel of fortune land on a number from 0 to 100, said whether a quantity (such as the percentage of African countries in the UN) was higher or lower, then gave an estimate. Groups that saw 10 gave a median of 25; groups that saw 65 gave 45.",
+      "q": "Payoffs for accuracy did not reduce the anchoring effect.",
+      "p": 1128
+     },
+     {
+      "t": "Partial calculations become anchors",
+      "l": "Estimating 8x7x6x5x4x3x2x1 in five seconds gives a much bigger guess than 1x2x3x4x5x6x7x8, and both are far too small.",
+      "b": "People do the first few multiplications and extrapolate. Starting with 8x7x6 gives a bigger early result than 1x2x3, and adjustment from either is too small. The median guess was 2,250 for the descending version and 512 for the ascending one. The correct answer is 40,320."
+     },
+     {
+      "t": "Chains look safer and funnels look smaller than they are",
+      "l": "People overestimate the odds that a long chain of likely steps all succeed, and underestimate the odds that at least one of many small risks happens.",
+      "b": "In a study by Bar-Hillel, most people preferred betting on drawing red seven times in a row from a 90 percent red bag (probability .48) over a single draw from a 50/50 bag (.50). They also preferred the single draw over drawing red at least once in seven tries from a 10 percent red bag (.52). Both times they picked the less likely bet.\n\nThe probability of one step is the anchor, and people don't move far enough from it.",
+      "c": [
+       {
+        "t": "Plans succeed less often than they seem",
+        "l": "A project that needs many steps to go right can be unlikely to finish on time even if each step is very likely.",
+        "b": "Developing a new product is a **conjunctive** event: every link in a series must hold. Anchoring on the high chance of each single step produces unwarranted optimism about the whole plan.",
+        "e": "Ten tasks that are each 90 percent likely to finish on schedule all finish on time only about a third of the time."
+       },
+       {
+        "t": "Complex systems fail more often than they seem",
+        "l": "A machine or body with many essential parts can be fairly likely to break down even if each part rarely fails.",
+        "b": "Risk usually has a **disjunctive** shape: a nuclear reactor or a human body malfunctions if *any* essential part fails. Anchoring on the small chance for each part makes people underestimate the overall chance of failure."
+       },
+       {
+        "t": "The shape of the problem predicts the error",
+        "l": "Because of anchoring, you can tell in advance which way people will be wrong from whether the event is a chain or a funnel.",
+        "k": "join",
+        "b": "Optimistic plans and underrated system risks are mirror images. In both, the single-step probability anchors the guess, so chains get overestimated and funnels get underestimated.",
+        "q": "The chain-like structure of conjunctions leads to overestimation, the funnel-like structure of disjunctions leads to underestimation.",
+        "p": 1129
+       }
+      ]
+     },
+     {
+      "t": "Anchored ranges are too narrow",
+      "l": "When people give a range they are 98 percent sure about, the true value falls outside it about 30 percent of the time.",
+      "b": "Decision analysts ask experts for **probability distributions**, for instance a value of the Dow Jones they are 90 percent sure it won't exceed. A judge is **well calibrated** if things they call 90 percent sure happen 90 percent of the time.\n\nPeople typically start from their best guess and adjust outward too little, so their ranges are too tight. This happens to naive and sophisticated judges, even with scoring rules that reward calibration.\n\nChange the question and the anchor changes. When a second group was given the first group's numbers and asked for odds, they anchored on even odds or the stated value. The first group's \"10 percent\" events happened 24 percent of the time; the second group was too cautious, with \"34 percent\" events happening 26 percent of the time."
+     },
+     {
+      "t": "The starting point leaves a fingerprint on the answer",
+      "l": "Because adjustment always falls short, whatever number you start from shapes the final estimate, and you can predict the bias from where the anchor sits.",
+      "k": "join",
+      "b": "Random numbers, partial sums, single-step odds and best guesses all act as anchors. Arbitrary wheels and quick multiplication show that any start sticks; chains, funnels and confidence ranges show that this has real costs for planning, risk and expert forecasting, and that even the way a question is asked can change the answer."
+     }
+    ]
+   },
+   {
+    "t": "The errors come from how we think, not what we want",
+    "l": "These biases are built into ordinary thinking: they aren't wishful thinking, they catch experts too, and experience doesn't fix them.",
+    "k": "join",
+    "b": "Representativeness, availability and anchoring each swap a hard question for an easy one. Taken together they show that the mistakes are **cognitive**, side effects of efficient mental machinery, rather than **motivational** distortions from hopes, fears or incentives. That changes what it would take to correct them.",
+    "c": [
+     {
+      "t": "Rewards for accuracy don't remove the bias",
+      "l": "Several of the worst errors happened even when people were urged to be accurate and paid for right answers.",
+      "b": "If the errors came from wishful thinking or from payoffs bending judgment, incentives should shrink them. They didn't. Anchoring and the sample-size and availability errors persisted under rewards for correctness."
+     },
+     {
+      "t": "Experts slip when they think intuitively",
+      "l": "People trained in statistics avoid simple traps like the gambler's fallacy but fall for the same kinds of errors in trickier problems.",
+      "b": "Neglect of base rates has been found in people with extensive statistical training. Sophistication protects against obvious versions of a bias, not against the underlying habit once a problem gets less transparent."
+     },
+     {
+      "t": "Experience doesn't teach the rules",
+      "l": "Everyday life is full of examples of sampling and regression, but we never learn them because we don't sort our experiences in the right way.",
+      "b": "Nobody notices that lines of text vary more in average word length than whole pages do, because nobody pays attention to the average word length of lines or pages. The data for learning about sample size are everywhere; the right labels are missing.\n\nThe same goes for spotting our own bias. You could check your calibration by tracking how many of your \"90 percent sure\" predictions came true. But it isn't natural to group events by how confident we were, so we never find out that only half of them did."
+     },
+     {
+      "t": "Better judgment means checking intuition against everything we know",
+      "l": "Since the biases are built in and experience won't cure them, good judgment means deliberately testing our probabilities against our wider knowledge.",
+      "k": "join",
+      "b": "If incentives don't fix the biases, training only partly helps, and life doesn't teach the lessons, then improvement has to come from understanding the heuristics themselves. The final question is what standard a good probability judgment should meet.",
+      "q": "A better understanding of these heuristics and of the biases to which they lead could improve judgments and decisions in situations of uncertainty.",
+      "p": 1131,
+      "c": [
+       {
+        "t": "Decision theory defines probability by bets",
+        "l": "In formal theory, your probability for an event is read off from which bets on it you would accept, as if you were an idealized reasoner.",
+        "b": "Modern decision theory, following Savage and de Finetti, treats subjective probability as the quantified opinion of an idealized person. If your choices among bets obey certain axioms, a consistent probability can be derived from them. Different people may hold different probabilities for the same event.\n\nThe authors note that real life runs the other way. You bet on team A because you think it will win; you don't work out your belief from your betting. Beliefs come first and bets follow."
+       },
+       {
+        "t": "Consistency alone can still be irrational",
+        "l": "A person can hold perfectly consistent probabilities that are still plainly wrong, like believing tails becomes likelier after every head.",
+        "b": "Because probability is subjective, many theorists treat **coherence** (internal consistency) as the only test: any consistent set of judgments is as good as any other. But someone who believes in the gambler's fallacy could be perfectly coherent. Their probabilities would still clash with something they also believe, that a coin has no memory."
+       },
+       {
+        "t": "Fit the whole web of beliefs",
+        "l": "A rational judge makes each probability agree with their knowledge of the subject, the laws of probability, and their own known biases.",
+        "k": "join",
+        "b": "Betting theory gives a rigorous definition, and the gambler's fallacy shows that its consistency test isn't enough. Together they lead to a stricter standard: **compatibility** with everything the person believes. No simple formula can check this, and consistency is easier to achieve. Still, the rational judge works toward it, which includes knowing the heuristics and biases this paper describes.",
+        "q": "The judgments must be compatible with the entire web of beliefs held by the individual.",
+        "p": 1130
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

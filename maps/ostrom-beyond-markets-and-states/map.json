@@ -3,310 +3,345 @@
  "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
  "author": "Elinor Ostrom",
  "year": "2009",
- "kind": "paper",
+ "kind": "talk",
  "themes": [
   "Politics and power",
   "Humans and cultures"
  ],
  "source": {
-  "label": "Nobel Prize Lecture, December 8, 2009, as printed (printed page numbers 408 to 436)",
-  "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
-  "license": "free from the Nobel Foundation"
+  "label": "Nobel Prize Lecture, December 8, 2009, as printed in Les Prix Nobel (printed page numbers 408 to 444)"
  },
  "tree": {
-  "t": "People can govern their own commons",
-  "l": "Ordinary people who share a forest, fishery or water basin can often make rules that protect it, so policy should help them instead of assuming only markets or governments can.",
-  "b": "Ostrom looks back on fifty years of research into how people manage things they share. The old economics said there were only two good ways to organize: the market or the state. She shows a third world of community, local and mixed arrangements that often works better.\n\n**Polycentric** means having many centers of decision making. Her claim is that such messy-looking systems are frequently productive, and that people are more capable of cooperating than standard theory assumed.",
-  "q": "humans have a more complex motivational structure and more capability to solve social dilemmas than posited in earlier rational-choice theory.",
+  "t": "People can govern their shared resources",
+  "l": "Ordinary people, working through many overlapping centers of decision, often manage shared resources well, so policy should help them rather than impose one solution from above.",
+  "b": "For decades economists said there were only two good ways to organize things: the **market** or **the state**. Ostrom spent fifty years showing that the real world is richer. Fishers, farmers, forest users and city agencies build their own rules, often at many levels at once, and frequently do better than either a market or a central government.\n\nThe lecture walks through how that view was built: field studies, a shared framework for comparing cases, hundreds of coded case studies, lab and field experiments, and a new picture of the human being as someone who learns, holds norms and can build trust.",
+  "q": "humans have a more complex motivational structure and more capability to solve social dilemmas than posited in earlier rational-choice theory",
   "p": 435,
+  "e": "A village that sets its own rules for who may cut wood in its forest, and appoints its own guards, can keep the forest healthier than a distant ministry that simply declares it protected.",
   "c": [
    {
-    "t": "From California water fights to a Nobel",
-    "l": "Ostrom's ideas grew out of watching how many small water agencies and police departments actually served American cities.",
+    "t": "A half-century journey from California water",
+    "l": "Ostrom's ideas grew out of watching water agencies in California save an overpumped groundwater basin from seawater.",
     "k": "context",
-    "b": "As a graduate student in the late 1950s she worked with Vincent Ostrom and Charles Tiebout, who were developing the idea of polycentric government for metropolitan areas. Her own study followed private and public water producers on the California coast who had overpumped their groundwater, letting seawater seep in.\n\nShe watched the same people behave differently in a monthly private water association, in court, and in the legislature, as they eventually created a Special Replenishment District. In the 1970s she and colleagues studied police services in U.S. cities. This work, done at the Workshop in Political Theory and Policy Analysis at Indiana University, led to the 2009 Nobel Prize in economics that this lecture accepts."
+    "b": "Ostrom began graduate school in the late 1950s. She worked with Vincent Ostrom (her husband) and Charles Tiebout as they developed the idea of **polycentric** government for big metropolitan areas.\n\nHer own thesis studied many private and public water producers sharing one coastal groundwater basin. They were pumping out more than rain put back (an **overdraft**), and salt water was seeping in. Watching them organize to fix it shaped everything after. She then studied police services in the 1970s, co-founded the Workshop in Political Theory and Policy Analysis at Indiana University, and gave this lecture on receiving the 2009 Nobel Prize in economics."
    },
    {
-    "t": "The old picture had too few boxes",
-    "l": "Mid-century economics sorted the world into two kinds of organization, two kinds of goods and one kind of person, and called everything else a mess.",
+    "t": "The old view forced the world into two boxes",
+    "l": "Mid-century theory assumed two ways to organize, two kinds of goods and one kind of person, and judged anything else as a failure.",
+    "q": "the dominant scholarly effort was to try to fit the world into simple models and to criticize institutional arrangements that did not fit.",
+    "p": 409,
     "c": [
      {
-      "t": "Only markets or the state can organize",
-      "l": "Markets were seen as best for private goods, and a single strong government as necessary for everything else.",
-      "b": "Without a government to force them, selfish people were thought unable to provide shared goods like peace and security. Reformers therefore urged merging the many governments of a metropolitan area into one unit, to end its supposed chaos and serve a single public.\n\nThis view explained markets for private goods well, but not life inside firms, and not the huge variety of arrangements people craft for shared resources."
+      "t": "Only markets or a single government",
+      "l": "Markets were thought best for private goods, and one central government was thought necessary for everything else.",
+      "b": "The idea, going back to Hobbes, was that self-interested people will not pay for shared things like safety unless a hierarchy forces them. Reformers therefore pushed for one big government per city to replace the \"chaotic\" patchwork of small ones.\n\nThis view explained simple market trading but could not explain what goes on inside firms, or the many arrangements people actually invent to manage shared things.",
+      "e": "Reformers wanted to merge dozens of suburban police forces into a single metropolitan department, assuming fewer units meant more efficiency."
      },
      {
-      "t": "Goods come in just two types",
-      "l": "Economist Paul Samuelson split goods into private goods anyone can be kept from and use up, and public goods no one can be kept from and no one uses up.",
-      "b": "**Excludable** means you can stop someone using it unless they pay. **Rivalrous** means what one person uses, another can't. Private goods are both; public goods are neither.\n\nThis matched the two-institution picture neatly: private goods for markets, public goods for government. People were treated mainly as consumers or voters.",
-      "e": "A sandwich is a private good. National defense is a public good."
+      "t": "Only private goods or public goods",
+      "l": "Paul Samuelson split all goods into private ones you can fence off and use up, and public ones nobody can be kept from and nobody uses up.",
+      "b": "A **private good** is *excludable* (you can stop people who have not paid) and *rivalrous* (what I eat, you cannot eat). A **public good** is neither: you cannot stop free riders, and my use does not shrink yours.\n\nThis neat split matched the neat split of institutions: markets for one kind, government for the other. People were seen only as consumers or voters."
      },
      {
-      "t": "Everyone is a fully rational maximizer",
-      "l": "The standard model assumed each person knows every option, every likely result, and ranks them all to get the most for themselves.",
-      "b": "In practice, the thing being maximized, called utility, came to mean something like expected profit. The model predicts well in competitive markets, but poorly in **social dilemmas**, situations where each person's selfish choice leaves the whole group worse off."
+      "t": "Only the fully rational individual",
+      "l": "Everyone was assumed to know all options, all outcomes and their own ranking of them, and to maximize their own gain.",
+      "b": "In practice \"utility\" shrank to a single measure, often profit. This model predicts well in competitive markets. It predicts badly in **social dilemmas**, situations where what is best for each person alone leaves the whole group worse off."
      },
      {
-      "t": "Users are trapped, waiting for outside rescue",
-      "l": "Put together, the old picture says people stuck in a shared-resource problem can't fix it, so officials must impose rules from outside.",
+      "t": "Trapped people, rescued from outside",
+      "l": "Put together, the old view pictured resource users as helpless prisoners who would wreck their commons unless outsiders imposed rules.",
       "k": "join",
-      "b": "With only two institutions, two goods and selfish calculators, the only escape from a dilemma is a government stepping in. The famous model is the Prisoner's Dilemma, where two separated prisoners each betray the other.\n\nGarrett Hardin's 1968 \"tragedy of the commons\" told the same story about a pasture open to all: herders inevitably overgraze it. Many assumed all commons were owned by no one, so outside policy was the only cure. Ostrom calls this a step backward: it ignored the users' own ability to reflect and redesign their situation.",
-      "q": "like the US Cavalry in a good Western, the government stands ready to rush to the rescue whenever the market ‘fails’",
+      "b": "Two institutions, two goods and one selfish person add up to a gloomy story. Garrett Hardin's 1968 \"tragedy of the commons\" described herders on an open pasture each adding cows until the pasture dies. It matched the game theory prediction that people in a Prisoner's Dilemma never cooperate.\n\nSo the fix had to come from outside: scholars diagnose the problem and officials impose the right rules. Ostrom calls this a step backward, because it assumes people inside the situation have no creativity of their own.",
+      "q": "like the US Cavalry in a good Western, the government stands ready to rush to the rescue whenever the market fails",
       "p": 417
      }
     ]
    },
    {
-    "t": "Complexity is not chaos",
-    "l": "Cities served by many overlapping agencies turned out to work well, often better than the single big government reformers wanted.",
-    "q": "We demonstrated that complexity is not the same as chaos in regard to metropolitan governance.",
-    "p": 412,
+    "t": "Many centers of power can work as a system",
+    "l": "Cities served by many overlapping public and private agencies turned out to be productive, not chaotic.",
     "c": [
      {
-      "t": "Many centers can form one system",
-      "l": "Polycentric means many decision centers that are formally independent but can still act as one coherent system by competing, contracting and cooperating.",
-      "b": "The term comes from Vincent Ostrom, Charles Tiebout and Robert Warren in 1961. Whether the many centers really work together is something to check case by case, not assume.",
-      "q": "‘Polycentric’ connotes many centers of decision making that are formally independent of each other.",
+      "t": "What polycentric means",
+      "l": "A polycentric system has many decision centers that are formally independent but may still fit together into a coherent whole.",
+      "b": "Vincent Ostrom, Tiebout and Warren introduced the term in 1961. Whether the centers actually work together is something to check case by case. If they compete, sign contracts, cooperate and use shared ways to settle disputes, they can behave as one predictable system.",
+      "q": "Polycentric connotes many centers of decision making that are formally independent of each other.",
       "p": 411
      },
      {
-      "t": "Small units and exit keep agencies honest",
-      "l": "Studies of California water found three reasons many agencies can beat one big one.",
-      "b": "- Small and medium cities watch performance and costs more closely than big ones.\n- Unhappy residents can \"vote with their feet\" and move to a place with a better mix of services and taxes.\n- Small towns can contract with bigger producers and switch if service is poor, while a neighborhood inside a big city has no such voice.",
-      "e": "A small town unhappy with its water supplier can sign with another one; a district inside a huge city just has to complain."
+      "t": "Water agencies found their own order",
+      "l": "Studies of California's water industry in the 1960s found many agencies organizing water well at several scales without a single boss.",
+      "b": "The studies pointed to three reasons polycentric metro areas can be more productive:\n\n- Small and medium cities watch performance and costs more closely than big ones.\n- Unhappy citizens can \"vote with their feet\" and move to a place with the services and taxes they prefer.\n- Small towns can contract with larger producers and switch if service is poor. Neighborhoods inside a big city have no such voice."
      },
      {
-      "t": "Many police forces, little waste",
-      "l": "In 80 metropolitan areas, multiple police departments rarely duplicated each other, and areas with many direct-service departments were more efficient.",
-      "b": "The best producers delivered more output for the same inputs where there were many departments. But for indirect services such as radio communication and crime labs, a few large producers did better. The reform theory that fewer, bigger departments must be more efficient was rejected."
+      "t": "Many police forces beat one big one",
+      "l": "In 80 metropolitan areas, many police departments rarely duplicated each other and were often more efficient than consolidated systems.",
+      "b": "Areas with many independent producers of direct services, like patrol, reached higher **technical efficiency** (more output for the same inputs). Areas with a few large producers did better for indirect services like radio dispatch and crime labs. The best setup mixed big and small, so the case for merging everything into one department collapsed.",
+      "e": "A small town's own patrol officers know local streets, while the same town shares a regional crime lab that no small town could afford alone."
      },
      {
-      "t": "Each service at its best scale",
-      "l": "A mix of large and small producers lets each task run at the size that suits it, which is why a messy-looking system can outperform one giant government.",
+      "t": "Complexity is not chaos",
+      "l": "A tangle of overlapping agencies can be a working order, so messiness alone is no reason to centralize.",
       "k": "join",
-      "b": "The polycentric idea explains how independent units can cohere. The water studies show how small size, exit and contracting create pressure to perform. The police studies show the payoff: small units for patrol, big ones for labs and radio. Together they turn \"chaos\" into a working division of labor across scales."
+      "b": "The definition says independent centers can form a system; the water and police studies show that they actually do. Together they overturned the main argument of the metropolitan reform movement and became a lesson Ostrom carried into resource and infrastructure studies worldwide.",
+      "q": "We demonstrated that complexity is not the same as chaos in regard to metropolitan governance.",
+      "p": 412
      }
     ]
    },
    {
-    "t": "Better tools to see the diversity",
-    "l": "To study the messy real world, Ostrom and colleagues rebuilt the basic categories: goods, frameworks, rules and property rights.",
+    "t": "Sharper tools to see real diversity",
+    "l": "To compare very different settings, Ostrom's group rebuilt the categories of goods, rules and rights and created one common framework.",
     "c": [
      {
       "t": "Four kinds of goods, not two",
-      "l": "Goods differ by how hard it is to keep people out and how much one person's use leaves less for others, which gives four types.",
-      "b": "Both features run from low to high rather than yes or no. \"Rivalry\" was renamed **subtractability of use**.\n\n- Private goods: easy to exclude, highly subtractable (food, cars).\n- Public goods: hard to exclude, low subtractability (defense, weather forecasts).\n- Toll goods: easy to exclude, low subtractability (theaters, daycare). Earlier called club goods.\n- **Common-pool resources**: hard to exclude, highly subtractable (fisheries, forests, groundwater, the atmosphere).\n\nWithin each type there are big differences: a river and a forest differ in how mobile, measurable and fast-renewing they are.",
-      "e": "You can't easily fence a lake, yet every fish one person catches is a fish no one else gets."
+      "l": "Adding common-pool resources, which are hard to fence off but get used up, changes the whole picture of what needs governing.",
+      "b": "The Ostroms reworked Samuelson's split:\n\n- \"Rivalry\" became **subtractability of use**: does my use leave less for you?\n- Both subtractability and **excludability** vary from low to high instead of being on or off.\n- A fourth type was added: **common-pool resources** (CPRs), which are subtractable like private goods and hard to exclude like public goods. Forests, fisheries, water systems and the atmosphere are examples.\n- Buchanan's \"club goods\" were renamed **toll goods**, such as theaters and daycare centers.\n\nEven within one type, goods differ a lot: a river and a forest are both CPRs but differ in how mobile, measurable and quick to regrow they are.",
+      "e": "A fishery is a common-pool resource: hard to stop people from fishing, and every fish caught is one fewer for others."
      },
      {
-      "t": "Situations shaped by nature, community and rules",
-      "l": "The IAD framework puts people interacting in an \"action situation\" at the center, shaped by physical conditions, community traits and rules, with outcomes feeding back.",
-      "b": "**IAD** stands for Institutional Analysis and Development. Three outside forces shape any situation: the biophysical world, the community (its history, makeup, knowledge and social ties), and the **rules-in-use**, people's shared sense of who must, must not or may do what.\n\nInside, a situation has the same seven parts a game theorist uses: actors, their positions, possible actions, information, outcomes, how actions turn into outcomes, and costs and benefits. That match lets the same framework guide formal models, lab experiments and field coding forms."
+      "t": "Frameworks, theories and models nest",
+      "l": "A framework names all the variables worth looking at, a theory picks which ones matter, and a model pins a few down precisely.",
+      "b": "Many scholars use the three words interchangeably. Ostrom separates them. The **Institutional Analysis and Development (IAD) framework** is the most general: a shared language for studying markets, firms, families, legislatures or village councils. Game theory and transaction cost theory are theories that fit inside it. A model makes exact assumptions about a few variables to work out their consequences."
+     },
+     {
+      "t": "Action situations shaped by outside variables",
+      "l": "At the heart of the framework is a situation where people interact, shaped by nature, community and rules, whose outcomes feed back to change them.",
+      "b": "Three broad kinds of outside factors shape any **action situation**:\n\n- **Biophysical conditions**, such as which of the four kinds of good is involved.\n- **Attributes of the community**: past history, how alike people are, their knowledge and **social capital** (trust and ties built up over time).\n- **Rules-in-use**: the shared understanding of who must, must not or may do what, backed by sanctions.\n\nThe inside of a situation matches the parts of a formal game: actors, positions, allowed actions, information, outcomes, how actions map to outcomes, and costs and benefits.",
+      "e": "Users of one groundwater basin behave differently at a monthly water association meeting, in a courtroom and before the legislature, even though the problem is the same."
      },
      {
       "t": "Seven kinds of rules for seven parts",
-      "l": "Each working part of a situation has its own type of rule, so real institutions use far more rules than simple models assume.",
-      "b": "The seven types are boundary rules (who gets in), position rules, choice rules (what actions are allowed), information rules, scope rules (which outcomes can be affected), aggregation rules (such as majority vote) and payoff rules.\n\nEach type has many variants. The team found 27 different boundary rules and 112 different choice rules in the cases they coded. Choice rules usually paired a formula, like where or when to harvest, with a basis such as land held, past use or a lottery."
+      "l": "Each working part of a situation has its own type of rule, from who may enter to who gets what payoff.",
+      "b": "The seven types are **boundary** (who gets in or out), **position** (what roles exist), **choice** (what each role may do), **information** (what must or may be shared), **scope** (which outcomes can be affected), **aggregation** (how choices combine, like majority vote) and **payoff** (how costs and benefits are split).\n\nThe variety is huge. The coded cases contained 27 different boundary rules and 112 different choice rules. Scholars who wanted one or two kinds of rules found this upsetting."
      },
      {
       "t": "Property is a bundle of rights",
-      "l": "Owning a resource isn't all-or-nothing: users can separately hold rights to enter, harvest, manage, exclude others, or sell.",
-      "b": "The five rights are access, withdrawal, management, exclusion and alienation (leasing or selling the others). Many scholars had assumed that users without the right to sell had no property at all, so they missed the systems locals had built.\n\nThe phrase \"common property resource\" also caused confusion. A common-pool resource is a kind of good; it can be owned by a government, a private party, a community, or no one.",
-      "e": "A park permit gives you an access right: you can hike there, but you can't cut the trees."
+      "l": "Owning a resource is not all or nothing; people can hold some rights over it without the right to sell it.",
+      "b": "Many economists assumed that without the right to sell, users had no property at all, so local systems went unnoticed. Schlager and Ostrom identified five rights users may hold, building on each other:\n\n- **Access**: to enter.\n- **Withdrawal**: to harvest.\n- **Management**: to change the resource and regulate use.\n- **Exclusion**: to decide who else gets rights.\n- **Alienation**: to sell or lease the other rights.\n\nThey also separated the resource from the regime: a CPR can be owned by government, a private owner, a community or no one.",
+      "e": "A park permit gives you access to hike, but not to cut trees, decide who else may enter or sell your permit."
      },
      {
-      "t": "A shared language lets findings add up",
-      "l": "With common categories, studies from different fields and countries could finally be coded and compared, so knowledge could build on itself.",
+      "t": "A shared language lets studies add up",
+      "l": "With common categories, findings from fisheries, forests and canals in different countries could finally be compared and combined.",
       "k": "join",
-      "b": "The four goods tell you what kind of problem people face. The IAD framework tells you where to look. The seven rule types and the rights bundles give names to the huge variety of arrangements found on the ground. Before this, anthropologists, historians and engineers described commons in incompatible vocabularies, and their insights never accumulated."
+      "b": "Four kinds of goods say what is at stake; the framework says where to look; action situations, rule types and rights bundles give fixed slots to fill in. Before this, studies by anthropologists, historians and engineers used different vocabularies and never cumulated. The framework became the basis for coding manuals, game models and experiments that all spoke the same language."
      }
     ]
    },
    {
-    "t": "Users often rescue themselves",
-    "l": "Case studies, lab games and field research all show resource users organizing far more often, and more successfully, than the old theory predicted.",
+    "t": "Users often organize to save their commons",
+    "l": "Evidence from hundreds of cases, labs and field sites shows that resource users frequently solve overuse themselves, though not always.",
+    "b": "Whether people can change their own situation is not a law of logic but a fact that varies from place to place. Prisoners in the classic game are kept apart on purpose. Real resource users can talk, meet and make rules.",
+    "q": "Public investigators purposely keep prisoners separated so they cannot communicate. The users of a common-pool resource are not so limited.",
+    "p": 416,
     "c": [
      {
-      "t": "Hundreds of overlooked case studies",
-      "l": "Coding existing studies of fisheries and irrigation showed users widely making their own rules, with farmer-run systems outperforming government-run ones.",
-      "b": "A National Research Council committee in the mid-1980s gathered scholars across disciplines. The Workshop then spent two years on a coding manual and screened over 500 cases to find ones with enough detail.\n\nOver 70 percent of farmer-managed irrigation systems performed well, against about 40 percent of government ones. Most inshore fishing groups had informal rules about who fishes where. Every self-organized system had boundary rules, allocation rules, monitoring and local sanctions. None used the \"grim trigger\", a punish-forever strategy many theorists had proposed. Where people were strangers who couldn't communicate, though, the old predictions held.",
-      "q": "These are sparse environments and full rationality appears to be a reasonable assumption in them.",
-      "p": 419
+      "t": "Hundreds of cases, coded one way",
+      "l": "Screening over 500 case studies showed users self-organizing far more often than theory predicted.",
+      "b": "A National Research Council panel in the mid-1980s gathered scattered studies. The Workshop spent two years on a coding manual, then recorded the same variables for 44 inshore fishing groups and 47 irrigation systems.\n\nOver 70 percent of farmer-managed irrigation systems performed well, against about 40 percent of government ones. Successful groups always had rules on who could use the resource, how the harvest was shared, and local monitoring and punishment. Where users were strangers who could not talk, the gloomy predictions held. No group used the harsh \"grim trigger\" punishment (cooperate until anyone cheats once, then never again) that theorists had proposed."
      },
      {
-      "t": "Talk is cheap, but it works",
-      "l": "In lab commons games, isolated players overused even more than theory predicted, but letting them talk face to face sharply raised everyone's earnings.",
-      "b": "Eight players split tokens between a safe market and a shared one whose return fell as total investment rose. Theory predicted 64 tokens in the shared pool; the group did best at 36. Silent players put in even more than 64.\n\nWhen allowed to talk, players agreed on targets and mostly kept promises nobody could enforce, scolding the group when totals ran high. Given the option to pay to fine others, they fined far more than the zero theory predicted, but overused it. Groups that discussed and chose their own sanction system reached 90 percent of the best possible result.",
-      "q": "The opportunity for repeated face-to-face communication was extremely successful in increasing joint returns.",
-      "p": 424
+      "t": "Design principles of lasting institutions",
+      "l": "No single rule explained success, but long-surviving systems shared a set of deeper features that failed ones lacked.",
+      "b": "Ostrom first hoped to find the specific rules behind success. During a 1988 sabbatical she found they varied too much from place to place, and moved up a level to broader regularities. Users did not consciously follow these principles; they describe what lasting systems have in common.\n\nA review of over 100 later studies found that two-thirds confirmed them. Critics tended to read them too rigidly.",
+      "q": "Perhaps I should have used the term best practices to describe the rules and structure of robust institutions.",
+      "p": 422,
+      "c": [
+       {
+        "t": "Clear borders and rules that fit",
+        "l": "Everyone knows who may use the resource and where it ends, and the rules suit local conditions and share costs fairly with benefits.",
+        "b": "Principles 1 and 2: clear **user boundaries** and **resource boundaries**; rules **congruent** with local social and ecological conditions; and what you take in proportion to what you contribute."
+       },
+       {
+        "t": "Users make, watch and enforce rules",
+        "l": "Those affected help write the rules, they or people answerable to them do the monitoring, and punishment starts mild.",
+        "b": "Principles 3 to 5: most affected people can take part in changing the rules; monitors are users or accountable to users, watching both people and the resource; and **graduated sanctions** start very low and grow only for repeat offenders.",
+        "e": "A first-time overuser of irrigation water might just be warned at the village meeting; a repeat offender loses a turn."
+       },
+       {
+        "t": "Cheap disputes and recognized rights",
+        "l": "Conflicts are settled quickly and locally, and the government accepts users' right to make their own rules.",
+        "b": "Principles 6 and 7: fast, low-cost local arenas to resolve disputes, and minimal recognition by government that users may organize themselves."
+       },
+       {
+        "t": "Nested layers for bigger systems",
+        "l": "When a resource is part of a larger system, governance is organized in several layers, each handling its own scale.",
+        "b": "Principle 8, **nested enterprises**: small groups manage local pieces inside larger organizations that handle what crosses their borders."
+       },
+       {
+        "t": "Rules owned by users last longest",
+        "l": "Together the principles describe systems where users have the standing, information and tools to keep their own rules alive.",
+        "k": "join",
+        "b": "Boundaries say whose resource it is; fitting rules make the deal seem fair; participation, monitoring and mild sanctions make keeping the rules visible and credible; cheap dispute settling and recognition protect the arrangement; nesting links it to the wider world. Remove any piece and the rest becomes easier to break."
+       }
+      ]
+     },
+     {
+      "t": "Lab games: talk and chosen sanctions work",
+      "l": "In controlled experiments, strangers overuse a shared pool, but talking and choosing their own penalties brings them close to the best outcome.",
+      "c": [
+       {
+        "t": "Alone and anonymous, people overuse",
+        "l": "When eight players could not talk and saw only group totals, they overused the shared pool even more than theory predicted.",
+        "b": "Each player split tokens between a safe market with a fixed return and a shared pool whose return fell as total use rose. Theory predicted 64 tokens in the pool; the group would earn most at 36. Players put in even more than 64."
+       },
+       {
+        "t": "Cheap talk sharply raises cooperation",
+        "l": "Simply letting players talk face to face, with no enforcement, led them to agree on limits and mostly keep them.",
+        "b": "Game theory says unenforced promises, called **cheap talk**, change nothing. In fact players agreed on targets, mostly kept them, and scolded the unknown cheaters when group totals ran high. Many other studies find the same.",
+        "q": "The opportunity for repeated face-to-face communication was extremely successful in increasing joint returns.",
+        "p": 424
+       },
+       {
+        "t": "Self-chosen penalties reach near optimal",
+        "l": "People pay to punish cheaters even when it costs them, and groups that design their own penalty system do best of all.",
+        "b": "Imposed sanctioning was overused, so net earnings fell, and some fines looked like revenge. But groups that talked and chose to adopt their own sanction system reached 90 percent of the best possible return, with few defections."
+       },
+       {
+        "t": "Promises can hold without a sword",
+        "l": "The lab confirms that people who can talk and agree on their own enforcement can cooperate without an outside ruler.",
+        "k": "join",
+        "b": "Anonymity reproduces the tragedy; talk lets people make deals; their own sanctions protect those deals. Classic predictions hold only when players cannot communicate and do not know each other's reputations."
+       }
+      ]
      },
      {
       "t": "Imposed rules can crowd out cooperation",
-      "l": "With real villagers, a weakly enforced outside rule made people take more than when they could simply talk among themselves.",
-      "b": "In Colombia, over 200 forest users played versions of the lab game and behaved much like students. In one design, some villages could talk while others got an outside limit enforced by rare inspections. The rule group harvested more than the talking group. Other studies call this \"crowding out\" of voluntary cooperation.\n\nIn Brazil, fishers who gave more in a cooperation game also used nets with bigger mesh in real life, showing that lab cooperation tracks real behavior.",
-      "e": "Bigger mesh lets young fish escape, grow and breed, a cost the fisher bears for everyone's benefit."
+      "l": "Field experiments with real villagers matched the lab, and showed that outside regulation can make people cooperate less.",
+      "b": "In rural Colombia, over 200 forest users played the same game framed as harvesting trees, with results like those of students. In some villages, instead of talking, players got an outside rule with rare inspections. They took more from the forest than villages allowed to talk without rules. Imposed regulation **crowded out** voluntary cooperation.\n\nIn Brazil, fishers who gave more in a cooperation game also used nets with bigger mesh in real life, letting young fish escape. Behavior in games predicts behavior on the lake.",
+      "p": 426
      },
      {
-      "t": "Farmers out-irrigate the government in Nepal",
-      "l": "Across hundreds of Nepali irrigation systems, those run by farmers beat government-run ones on repair, water reaching the far end, and crop yields.",
-      "b": "The team revised the coding manual, visited sites to fill gaps, and eventually covered 229 systems. Farmers meet yearly and informally, set their own agreements, appoint monitors and punish rule breakers. Similar farmer-run successes are documented in Japan, India and Sri Lanka.",
-      "q": "Consequently, farmer-managed systems are likely to grow more rice, distribute water more equitably, and keep their systems in better repair than government systems.",
-      "p": 427
+      "t": "Farmers outperform the state in Nepal",
+      "l": "Across 229 irrigation systems in Nepal, those run by farmers grew more rice, shared water more fairly and stayed in better repair.",
+      "b": "Researchers coded written studies and visited systems to fill gaps. Controlling for environment, farmer-governed systems did better on physical condition, water reaching the farmers at the tail end of the canal, and farm output. Farmers met yearly and informally, made their own agreements, chose monitors and punished rule breakers. Similar systems are documented in Japan, India and Sri Lanka.",
+      "e": "A farmer at the far end of a canal is more likely to get water when upstream neighbors answer to rules they helped write."
      },
      {
-      "t": "Forests thrive where locals watch them",
-      "l": "Official protected status didn't make forests denser; active monitoring by local users did.",
-      "b": "The International Forestry Resources and Institutions network, started in 1992 at the request of the UN's food agency, tracks forests and their users in many countries. Comparing 163 forests, government protected areas were no denser than other forests.\n\nWhat mattered was monitoring: forest condition rose with how much users watched over it, and users given harvesting rights were more likely to police illegal use. Top-down decentralization that left locals in the dark could even trigger deforestation.",
-      "q": "The legal designation of a forest as a protected area is not by itself related to forest density.",
+      "t": "Protected status alone does not save forests",
+      "l": "In a worldwide forest study, legally protected forests were no denser than others, while local monitoring strongly predicted healthy forest.",
+      "b": "The International Forestry Resources and Institutions (IFRI) network studies forests in many countries under government, private and community ownership. Comparing 163 forests, protected areas showed no difference in density. Among 178 user groups, more monitoring went with denser forest. Forests regenerated best with strong local enforcement and collective action, and larger forests stored more carbon and supported livelihoods best when communities had rule-making autonomy. Top-down decentralization that left locals in the dark sometimes caused deforestation.",
+      "p": 428
+     },
+     {
+      "t": "Fit and legitimacy beat ownership type",
+      "l": "What makes a commons thrive is rules that fit the local setting, adapt over time and seem fair to users, not who formally owns it.",
+      "k": "join",
+      "b": "The case meta-analysis showed self-organizing is common; the design principles named its shape; the lab and field experiments isolated why talk and self-made rules work and why imposed rules can backfire; Nepal and the forests confirmed it at scale. Government, private and communal regimes all sometimes succeed and sometimes fail.",
+      "q": "it is not the general type of forest governance that is crucial in explaining forest conditions",
       "p": 429
-     },
-     {
-      "t": "Not helpless, but not guaranteed",
-      "l": "The \"rational but helpless\" picture fails across every method, yet many groups also fail, and simple handovers to government, markets or localities can fail too.",
-      "k": "join",
-      "b": "Case studies show self-organization is common. The lab shows talk and self-chosen sanctions are what unlock it. Field experiments show imposed rules can backfire. Nepal and the forests show the real-world payoff. Together they say success depends on conditions, not on a law of nature in either direction. The task becomes explaining when and why groups succeed.",
-      "q": "It is an empirical condition that varies from situation to situation rather than a logical universality.",
-      "p": 416
      }
     ]
    },
    {
-    "t": "Lasting commons share design principles",
-    "l": "Long-surviving community institutions share eight broad features, even though their specific rules differ wildly.",
-    "c": [
-     {
-      "t": "No magic rule exists",
-      "l": "Ostrom searched for specific rules that guaranteed success and found none that worked across places, so she looked one level higher.",
-      "b": "During a 1988 sabbatical in Reinhard Selten's group at Bielefeld, she tried to tie particular rules to success across ecological and social settings. The rules linked to success kept changing from site to site. The design principles are the broader patterns that remained. Users didn't consciously follow them; they are lessons read off the record.",
-      "q": "Finally, I had to give up the idea that specific rules might be associated with successful cases.",
-      "p": 421
-     },
-     {
-      "t": "Clear boundaries and rules that fit",
-      "l": "Successful commons know who belongs and where the resource ends, and use rules that suit local conditions and share costs in line with benefits.",
-      "b": "- 1A User boundaries: clear, locally understood lines between legitimate users and others.\n- 1B Resource boundaries: the resource is clearly set apart from the wider ecosystem.\n- 2A Rules for taking and maintaining fit local social and environmental conditions.\n- 2B Those who get more benefit bear more of the cost.",
-      "e": "Irrigators who get more water put in more days cleaning the canals."
-     },
-     {
-      "t": "Users make, watch and enforce rules",
-      "l": "Most people affected help write the rules, users or people answerable to them monitor both use and the resource, and penalties start small.",
-      "b": "- 3 Collective choice: most affected people can make and change the rules.\n- 4A Monitors check how much users take and contribute.\n- 4B Monitors check the condition of the resource.\n- 5 Graduated sanctions: a first offense gets a light penalty; repeat offenses get stronger ones.",
-      "e": "A fisher caught in the wrong spot first gets a warning from neighbors, then a fine, then loses fishing days."
-     },
-     {
-      "t": "Quick disputes, recognized rights, nested layers",
-      "l": "Lasting commons have cheap local ways to settle conflicts, a government that respects their right to make rules, and layered organization for big systems.",
-      "b": "- 6 Conflict resolution: fast, low-cost local arenas for disputes among users or with officials.\n- 7 Minimal recognition: government accepts locals' right to make their own rules.\n- 8 Nested enterprises: when the resource is part of a larger system, governance is organized in several layers."
-     },
-     {
-      "t": "The principles survive testing",
-      "l": "A review of over 100 studies found two thirds confirming that robust systems have most of the principles and failed ones don't.",
-      "b": "Studies that found the principles lacking tended to read them too rigidly, while successful systems were more flexible. Three principles were too general, mixing ecological and social conditions, so Ostrom adopted the split versions (1A and 1B, and so on) proposed by Cox, Arnold and Villamayor-Tomás."
-     },
-     {
-      "t": "Robust rules are local, owned and nested",
-      "l": "Together the principles describe institutions that users craft and police themselves, fitted to their resource, inside a larger structure that leaves them room.",
-      "k": "join",
-      "b": "Giving up on a magic rule pointed to general patterns. Boundaries and fit define the problem locally. User rule-making and monitoring keep everyone honest and the rules legitimate. Conflict resolution, recognition and nesting connect the local group to the wider polycentric world. Testing shows the bundle holds up.",
-      "q": "Perhaps I should have used the term “best practices” to describe the rules and structure of robust institutions.",
-      "p": 422
-     }
-    ]
-   },
-   {
-    "t": "Trust plus well-fitted rules solve dilemmas",
-    "l": "Shared-resource problems get solved when people can come to trust each other and when rules fit the particular ecosystem, so theory must explain both.",
-    "k": "join",
-    "b": "The old picture explains failure; the evidence demands a theory of success. The polycentric studies show the value of many scales, the new tools give a common language, the field and lab evidence show people cooperating, and the design principles show what lasting institutions look like.\n\nOstrom notes a telling surprise: users of resources in good or improving condition still invest in watching each other. That effort is about maintaining trust.",
+    "t": "Trust is the hinge of cooperation",
+    "l": "To predict when groups succeed, theory needs a fuller picture of people and of the settings that let them trust each other.",
+    "b": "Ostrom is careful not to swing to naive optimism. Many groups struggle and fail, so the task is to explain when self-organizing works.",
+    "q": "we cannot be overly optimistic and presume that dilemmas will always be solved by those involved.",
+    "p": 429,
     "c": [
      {
       "t": "A fuller model of the person",
-      "l": "Real people learn, use rules of thumb and hold norms, instead of computing everything like a perfectly rational machine.",
+      "l": "People are not perfect calculators, but learners who use rules of thumb and care about norms and about others.",
       "c": [
        {
-        "t": "Rational choice is a model, not a theory",
-        "l": "The fully rational model works for one setting, competitive markets for private goods, and shouldn't be mistaken for a general account of behavior.",
-        "b": "Ostrom separates three levels. A **framework** like the IAD gives a general language. A **theory** makes core assumptions about some working parts. A **model** is a precise worked example of a theory. Models are often confused with theories. Rational choice predicts well in open markets, so it is worth keeping there.",
-        "q": "what is called “rational choice theory” is not a broad theory of human behavior but rather a useful model to predict behavior in a particular situation",
+        "t": "Rational choice is a market model",
+        "l": "The selfish-calculator model predicts well in competitive markets for private goods, and should be kept for exactly those settings.",
+        "b": "Following Alchian, Ostrom treats rational choice as a model, not a general theory of behavior. It works where competition is strong and goods can be divided and fenced off.",
+        "q": "what is called rational choice theory is not a broad theory of human behavior but rather a useful model to predict behavior in a particular situation",
         "p": 430
        },
        {
-        "t": "People learn from repeated feedback",
-        "l": "Nobody knows everything up front, but people who interact again and again learn more accurate information about options and about each other.",
-        "b": "This is **bounded rationality**, Herbert Simon's idea that people are reasoning within limits. Learning has limits too: some resource systems behave close to mathematical chaos, so users can never know every future combination of events."
+        "t": "Bounded minds learn through feedback",
+        "l": "People lack full information but learn more in repeated situations, often using rules of thumb that work well locally.",
+        "b": "**Bounded rationality** means limited knowledge and attention. With repeated interaction and reliable feedback, people learn what actions are possible and what others tend to do. **Heuristics**, learned rules of thumb, can get close to the best response, though they may fail in times of rapid change or sudden shocks.",
+        "e": "Fishers end up \"fishing for knowledge\", learning to read signs in the water that tell them when to hold back."
        },
        {
-        "t": "Rules of thumb do the heavy lifting",
-        "l": "People often rely on learned shortcuts that work well in their setting, and over time these can come close to the best possible choices.",
-        "b": "These shortcuts are called **heuristics**. Fishers end up \"fishing for knowledge\", learning to read environmental clues. But in times of rapid change or sudden shocks, old rules of thumb can lead people astray.",
-        "e": "A fisher who notices certain birds diving knows where the fish are without any calculation."
+        "t": "Norms and caring about others",
+        "l": "People carry internal values, like honesty, fairness and a dislike of unequal outcomes, that weigh on their choices.",
+        "b": "A **norm** is an internal plus or minus attached to an action, such as lying or being brave. Examples studied include **inequity aversion** (disliking unequal outcomes), norms of fairness, and norms about whether others follow the group's norms. People who work in teams tend to adopt more norms and trust more. Not everyone holds the same norms or agrees on what is fair."
        },
        {
-        "t": "Norms put weight on others",
-        "l": "People carry internal values, like dislike of lying or of unfair outcomes, that make them care about more than their own payoff.",
-        "b": "Examples include **inequity aversion** (disliking unequal results), norms of fairness and justice, and \"meta norms\" about whether others follow group norms. People who work in teams tend to trust more. But norms differ between people, including what each considers a fair split of costs."
-       },
-       {
-        "t": "Context decides which self shows up",
-        "l": "Because learning and norms depend on the situation, the same person may cooperate in one setting and not another.",
+        "t": "Behavior grows from context",
+        "l": "Learning, rules of thumb and norms all play out differently depending on the setting, so context, not just personality, drives behavior.",
         "k": "join",
-        "b": "Learning, heuristics and norms each respond to surroundings, and the rational model only fits one kind of surrounding. So norms alone don't predict behavior, especially in big groups that can't talk. Ostrom borrows from biology: some plants grow broad thin leaves in shade and narrow thick ones in sun, and some insects grow wings only when crowded.",
+        "b": "The rational model covers one setting; learning, heuristics and norms explain the rest; but even strong norms do not settle behavior, because what counts as \"the right thing\" depends on the situation. Ostrom borrows from biology: plants grow different leaves in shade and sun.",
         "q": "Social scientists also need to recognize that individual behavior is strongly affected by the context in which interactions take place rather than being simply a result of individual differences.",
         "p": 431
        }
       ]
      },
      {
-      "t": "Trust is the engine of cooperation",
-      "l": "When a situation shows that others are reliable reciprocators, trust grows, cooperation follows, and good results feed back into more trust.",
-      "b": "Kenneth Arrow pointed out long ago that trust is the most efficient way to make dealings work, yet collective action theory focused on payoffs. In Ostrom's updated picture, learning, norm-holding people gain trust when the setting gives them enough information about others. The loop can also run backward: bad experiences erode trust and cooperation together.",
-      "q": "It is not only that individuals adopt norms but also that the structure of the situation generates sufficient information about the likely behavior of others to be trustworthy reciprocators",
-      "p": 432
-     },
-     {
-      "t": "Small-scale features that build trust",
-      "l": "Experiments identify six features of the immediate setting that make people more likely to cooperate.",
-      "b": "- Everyone can communicate, ideally face to face, reading faces and tone.\n- Reputations are known.\n- Each person's contribution makes a big difference to the group (a high **marginal per capita return**).\n- People can leave cheaply, so cooperators needn't be suckers.\n- The time horizon is long.\n- Participants agree on their own sanctions, which then rarely need using.",
-      "q": "they are more likely to cooperate when situational variables increase the likelihood of gaining trust that others will reciprocate.",
-      "p": 433
-     },
-     {
-      "t": "The wider social-ecological system matters",
-      "l": "Beyond the immediate setting, features of the resource, the users and the governance around them shape whether people organize.",
-      "b": "A newer framework places each action situation inside a **social-ecological system**: the resource system, its units, the governance system and the users, all set within wider social, economic, political and ecological settings.\n\nTen variables recur in field studies: the resource's size, productivity and predictability, how mobile its units are, whether users can change their own rules, and four user traits (number, leadership, knowledge of the system, and how much they depend on it). Field researchers agree less than lab researchers, and linking the two levels is a major open task."
-     },
-     {
-      "t": "Policy should bring out the best in people",
-      "l": "Instead of forcing or nudging supposedly selfish individuals, public policy should help people build institutions that make them more trustworthy, cooperative and inventive.",
-      "k": "join",
-      "b": "If people learn and hold norms, if trust drives cooperation, and if both small and large contexts shape trust, then the goal of policy changes. For half a century analysts asked how governments could make selfish people behave. Ostrom argues the evidence points to a different aim: creating conditions where people's better capacities emerge.",
+      "t": "Settings that let trust grow",
+      "l": "Specific features of a situation, small and large, make it easier or harder for people to trust that others will do their share.",
       "c": [
        {
-        "t": "No panaceas, no one size fits all",
-        "l": "One fix applied to every resource of a type fails, and even good tools like tradable fishing quotas need years of local tailoring.",
-        "b": "Handing resources to government, privatizing them, or decentralizing can each fail when done as a blanket prescription. **Individual Transferable Quotas** are tradable shares of a fish catch. Several work well, but turning the idea into a working system took fishers and officials years of hard work in each place.",
-        "q": "All too often a single policy prescription, such as Individual Transferable Quotas (ITQs), is recommended for all resources of a particular type, such as all fisheries.",
-        "p": 435
+        "t": "Six features of the immediate situation",
+        "l": "Experiments agree that talk, known reputations, visible impact, easy exit, long horizons and agreed sanctions all raise cooperation.",
+        "b": "- **Communication** with everyone, ideally face to face, so people can read faces and tone.\n- **Known reputations** from past behavior.\n- **High marginal per capita return**: each person's contribution clearly makes a difference.\n- **Entry and exit**: cooperators can leave if not reciprocated, so others take them seriously.\n- **Longer time horizon**: more to gain from cooperating over time.\n- **Agreed sanctions**: penalties the group chose itself, which often barely need using.",
+        "p": 433
        },
        {
-        "t": "Judge institutions by what they enable",
-        "l": "The key question becomes how many-centered institutions help or hinder people's learning, adapting, trust and cooperation, and fair, lasting outcomes.",
-        "b": "Rather than asking which single form is optimal, Ostrom asks how a whole polycentric arrangement affects innovation, adaptation, trustworthiness and cooperation at multiple scales, and whether results are effective, equitable and sustainable."
+        "t": "The wider social-ecological system",
+        "l": "Field outcomes also depend on the larger resource, the users and the governing system around them, which is harder to pin down.",
+        "b": "A **social-ecological system** links a resource system, its units (like fish or trees), a governance system and users, all inside wider social, economic and political settings. Field research agrees less than lab work. Ten variables repeatedly affect whether users self-organize: the size, productivity and predictability of the resource; how mobile its units are; whether users can change their own rules; and the number of users, presence of leaders, their knowledge of the system and how much it matters to them.",
+        "p": 434
        },
        {
-        "t": "Deal with complexity instead of rejecting it",
-        "l": "When the world doesn't fit a simple model, scientists should improve their frameworks to understand it, not dismiss what doesn't fit.",
+        "t": "Cooperation follows reasons to trust",
+        "l": "People cooperate when the situation gives them good grounds to believe others will reciprocate.",
         "k": "join",
-        "b": "Rejecting panaceas and judging institutions by their effects both demand tools that can handle many variables at many levels. Simple models stay useful where they capture the core structure, as in competitive markets. Elsewhere, the mid-century habit of forcing the world into simple boxes is the very mistake that hid people's capacity to govern themselves.",
-        "q": "we must continue to improve our frameworks and theories so as to be able to understand complexity and not simply reject it.",
-        "p": 436
+        "b": "The micro features make others' trustworthiness visible and worth betting on; the wider system decides whether those features can exist at all. Linking the two levels is a major open task.",
+        "q": "they are more likely to cooperate when situational variables increase the likelihood of gaining trust that others will reciprocate.",
+        "p": 433
        }
       ]
+     },
+     {
+      "t": "Trust builds a self-reinforcing loop",
+      "l": "Learning people who hold norms, in settings that reveal who reciprocates, build trust, which brings cooperation and benefits that build more trust.",
+      "k": "join",
+      "b": "The fuller model of the person supplies people capable of trusting; the right settings supply evidence that trust is deserved. Feedback then reinforces good or bad learning. Arrow had called trust the most efficient way to improve exchanges, yet collective-action theory focused on payoffs instead. Ostrom puts trust back at the center, and this also explains why users of healthy resources still invest in watching each other."
+     }
+    ]
+   },
+   {
+    "t": "Build institutions that bring out the best",
+    "l": "Policy should stop forcing selfish people into line and instead help many kinds of institutions grow that foster trust, learning and cooperation.",
+    "k": "join",
+    "b": "Each part feeds this conclusion. The old two-box view is wrong; polycentric systems work; shared tools reveal the real variety; evidence shows users can govern themselves when rules fit; and trust explains when they succeed. So the job of policy changes from imposing optimal rules to supporting the conditions for self-governance at many scales.",
+    "c": [
+     {
+      "t": "No panaceas, one size fits none",
+      "l": "Single prescriptions, whether government control, privatization or decentralization, fail when applied everywhere without fitting them to place.",
+      "b": "Individual Transferable Quotas (ITQs), tradable shares of a fishery's catch, are often recommended for all fisheries. Some work, but only after years of hard work by fishers and officials tailoring them to a specific place.",
+      "q": "One-size-fits-all policies are not effective.",
+      "p": 409
+     },
+     {
+      "t": "Facilitate rather than force or nudge",
+      "l": "Instead of designing rules to push self-interested people, policy should support people's own capacity to learn, adapt and cooperate.",
+      "b": "For fifty years policy analysts set governments the goal of forcing or nudging purely selfish individuals toward better outcomes. Ostrom argues the evidence points elsewhere: ask how polycentric institutions help or hinder innovation, learning, trustworthiness and fair, sustainable outcomes at many scales.",
+      "p": 435
+     },
+     {
+      "t": "Keep simple models where they fit",
+      "l": "Simple mathematical models remain useful in settings, like competitive markets, where they capture the real structure.",
+      "b": "Ostrom does not throw out formal models. She asks only that they be used where they predict well, and not stretched over fisheries, forests and canals they do not describe.",
+      "p": 436
+     },
+     {
+      "t": "Embrace complexity instead of rejecting it",
+      "l": "When the world is messier than our models, the answer is better frameworks and theories, not pretending the mess away.",
+      "k": "join",
+      "b": "Tailored policy, support for self-governance, and modest use of simple models all rest on one commitment: take the real complexity of people and places seriously. This is the thread running from the California water basin to the Nobel lecture.",
+      "q": "we must continue to improve our frameworks and theories so as to be able to understand complexity and not simply reject it.",
+      "p": 436
      }
     ]
    }
   ]
- },
- "venue": "Nobel Prize Lecture",
- "sub": "How groups govern themselves"
+ }
 }

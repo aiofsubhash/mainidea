@@ -1,0 +1,690 @@
+{
+ "slug": "on-the-origin-of-species-by-means-of-natural-selection",
+ "title": "On the Origin of Species by Means of Natural Selection",
+ "author": "Charles Darwin",
+ "year": "1859",
+ "kind": "book",
+ "themes": [
+  "Science and thinking"
+ ],
+ "source": {
+  "label": "Project Gutenberg eBook #1228, the 1859 John Murray first edition. The text has no page markers, so quotes are cited by chapter."
+ },
+ "tree": {
+  "t": "Species descend from other species, mainly by natural selection",
+  "l": "Living kinds were not made one by one; they slowly grew out of earlier kinds, mostly because nature keeps whichever small differences help survival.",
+  "b": "In Darwin's day most naturalists held that each species was created separately and never changes. Darwin argues the opposite. Species are like the varieties of one species, only more different and older. They share ancestors, often extinct ones.\n\nHe also names the main cause: **natural selection**, the steady keeping of useful variations in a world where far more creatures are born than can survive. He calls it the main means of change, but not the only one.\n\nThe whole book, he says, is one long argument: first the mechanism, then the hardest objections, then the facts that only descent explains.",
+  "q": "I am fully convinced that species are not immutable; but that those belonging to what are called the same genera are lineal descendants of some other and generally extinct species",
+  "p": "Introduction",
+  "e": "Wolves, foxes and jackals are not three separate inventions; on Darwin's view they are cousins with a shared, long-gone ancestor.",
+  "c": [
+   {
+    "t": "Where it came from",
+    "l": "A ship voyage, twenty years of quiet fact-gathering, and a rival's letter pushed Darwin to publish this as a rushed summary.",
+    "k": "context",
+    "b": "As naturalist on HMS Beagle, Darwin was struck by how South American animals were spread out, and by how living animals there resembled fossil ones. From 1837 he collected every fact he could, wrote a sketch in 1844, and kept working.\n\nIn 1858 Alfred Russel Wallace, working in the Malay archipelago, sent him an essay with almost the same theory. Friends arranged a joint announcement, and Darwin published this book as an **abstract**: no references, few examples, and promises of a longer work. He says he gives these personal details to show he was not hasty.",
+    "q": "These facts seemed to me to throw some light on the origin of species, that mystery of mysteries, as it has been called by one of our greatest philosophers.",
+    "p": "Introduction"
+   },
+   {
+    "t": "Breeders prove small differences add up",
+    "l": "Farm animals and garden plants show that tiny inherited differences, chosen generation after generation, can build whole new breeds.",
+    "b": "Darwin starts with domestic life because it is the best clue we have. There we can watch variation, inheritance and selection at work, and see how far they can go.\n\nThe lesson is not that breeders make variation. Nature supplies it. Breeders only pick and pile it up, often without meaning to.",
+    "c": [
+     {
+      "t": "Domestic life varies more than wild life",
+      "l": "Plants and animals kept by people differ among themselves far more than wild ones, probably because new living conditions unsettle how they reproduce.",
+      "b": "Darwin thinks the main cause of variation is that changed conditions act on the **reproductive system** of the parents, before the young are even conceived. Captive animals often stop breeding altogether; when they do breed, the offspring come out slightly irregular.\n\nOnce a lineage starts varying, it keeps varying. Wheat and other ancient crops still throw up new varieties. Food, climate and habit have some direct effect too, but a small one.",
+      "q": "No case is on record of a variable being ceasing to be variable under cultivation.",
+      "p": "Ch. I",
+      "e": "Domestic ducks have lighter wing bones and heavier leg bones than wild ducks, since they walk more and fly less."
+     },
+     {
+      "t": "Inheritance is the rule",
+      "l": "Almost any trait, even a strange one, tends to be passed on, so the default is that children resemble parents.",
+      "b": "Nobody in 1859 knew the laws of inheritance. Still, breeders all believe that like produces like, and rare oddities such as albinism run in families.\n\nOne rule Darwin trusts: a trait tends to show up in the offspring at the **same age** it appeared in the parent. He will later use this to explain embryos.",
+      "q": "Perhaps the correct way of viewing the whole subject, would be, to look at the inheritance of every character whatever as the rule, and non-inheritance as the anomaly.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "All fancy pigeons come from the rock pigeon",
+      "l": "Pigeon breeds so different they could pass for separate species all descend from one wild bird.",
+      "b": "Darwin kept every pigeon breed he could get and joined two London pigeon clubs. Carriers, tumblers, pouters and fantails differ in beaks, skulls, ribs, tail feathers and habits.\n\nHis reasons for one ancestor:\n- No wild species with these odd traits is known, and cliff-nesting birds rarely go extinct.\n- Crosses between breeds are fully fertile.\n- Crossed birds often suddenly show the slaty blue colour and black wing bars of the wild rock pigeon, a **reversion** to the ancestor.",
+      "q": "Altogether at least a score of pigeons might be chosen, which if shown to an ornithologist, and he were told that they were wild birds, would certainly, I think, be ranked by him as well-defined species.",
+      "p": "Ch. I",
+      "e": "Darwin crossed white fantails with black barbs; one grandchild came out blue with the wild bird's exact markings."
+     },
+     {
+      "t": "Selection is the power that builds breeds",
+      "l": "Breeds fit human needs because people keep breeding from the individuals they like best, adding up small gains in one direction.",
+      "b": "Some useful traits appeared in one jump, but most breeds were not born finished. A dray horse and a racehorse, or the many kinds of cabbage, show adaptation to human use. That points to slow, piled-up choosing.",
+      "q": "The key is man’s power of accumulative selection: nature gives successive variations; man adds them up in certain directions useful to him.",
+      "p": "Ch. I",
+      "c": [
+       {
+        "t": "Methodical selection reshapes a breed in a lifetime",
+        "l": "Skilled breeders choosing with a clear goal can transform cattle or sheep within their own lives.",
+        "b": "Breeders speak of an animal's body as almost clay. In Saxony merino sheep were studied on a table like paintings, three times over months, to pick the best for breeding. The power lies in adding up differences too small for an untrained eye.",
+        "q": "It is the magician’s wand, by means of which he may summon into life whatever form and mould he pleases.",
+        "p": "Ch. I",
+        "e": "Sir John Sebright said he could produce any given feather in three years, but needed six for head and beak."
+       },
+       {
+        "t": "Unconscious selection works slower but deeper",
+        "l": "Ordinary people who simply keep their best animals change a breed over centuries without ever meaning to.",
+        "b": "A man who wants good pointers breeds from his best dogs with no plan to alter the breed, yet over centuries the breed shifts. This explains why we rarely know where breeds came from: no one notices or records the slow change.\n\nTwo flocks of Leicester sheep, both bred purely from the same stock for fifty years, ended up looking like different varieties.",
+        "q": "a breed, like a dialect of a language, can hardly be said to have had a definite origin.",
+        "p": "Ch. I"
+       },
+       {
+        "t": "Selection needs numbers, attention and control",
+        "l": "Breeding succeeds when many animals are kept, each small difference is watched closely, and unwanted crosses can be stopped.",
+        "b": "Useful variations are rare, so big stocks give more chances. A species must be valued enough that people notice tiny differences. And for animals with two sexes, mates must be controlled.\n\nPigeons pair for life and can be kept apart in one aviary, so they have many breeds. Cats roam at night and cannot be matched, so distinct cat breeds hardly exist.",
+        "e": "Strawberries had always varied, but new varieties only poured out once gardeners started picking and sowing the best plants."
+       },
+       {
+        "t": "Small choices plus time make big breeds",
+        "l": "Whether careful or careless, choosing over many generations is what turns slight differences into distinct breeds.",
+        "k": "join",
+        "b": "Methodical selection shows how fast and far choosing can go. Unconscious selection shows that intention is not needed, only steady preference over time. The favourable circumstances show what the process depends on: enough variation, enough individuals, and control of who breeds. Together they give Darwin a working model of a selecting force."
+       }
+      ]
+     },
+     {
+      "t": "Breeders deny their own breeds share ancestors",
+      "l": "The people who know breeds best usually insist each breed came from a separate wild species, which should make naturalists cautious.",
+      "b": "Breeders win prizes by noticing small differences, yet they refuse to add those differences up over many generations. Darwin turns this on naturalists: if experts on breeds can be wrong about common descent, naturalists who mock descent for wild species may be making the same mistake.",
+      "q": "Ask, as I have asked, a celebrated raiser of Hereford cattle, whether his cattle might not have descended from long horns, and he will laugh you to scorn.",
+      "p": "Ch. I"
+     },
+     {
+      "t": "Human selection is a model for nature",
+      "l": "If people can build distinct breeds by keeping the best, a similar choosing force in nature could build distinct species.",
+      "k": "join",
+      "b": "Variation gives the raw material. Inheritance keeps gains from being lost. The pigeons show how far the process can go from one ancestor. Selection is the engine that turns differences into breeds. And the stubborn breeders show that our minds resist adding up slow change. Darwin's question for the rest of the book: is there something in nature that selects?",
+      "q": "Over all these causes of Change I am convinced that the accumulative action of Selection, whether applied methodically and more quickly, or unconsciously and more slowly, but more efficiently, is by far the predominant Power.",
+      "p": "Ch. I"
+     }
+    ]
+   },
+   {
+    "t": "Wild species vary and blur into varieties",
+    "l": "Wild creatures differ from one another too, and the line between a variety and a species is so fuzzy that experts cannot agree on it.",
+    "b": "For selection to work in nature, wild species must vary. Darwin shows they do, that no clear boundary separates small differences, varieties and species, and that variation follows patterns, even though its causes are mostly unknown.",
+    "c": [
+     {
+      "t": "Individual differences are the raw material",
+      "l": "No two members of a species are exactly alike, and these small differences are what nature can select.",
+      "b": "Systematists dislike variation in important organs, so they rarely look for it. When someone does, they find it: John Lubbock showed the main nerves of a scale insect branch as irregularly as a tree. Darwin also notes that calling an organ important because it does not vary is arguing in a circle.",
+      "q": "No one supposes that all the individuals of the same species are cast in the very same mould.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Experts cannot agree what counts as a species",
+      "l": "The same plant or bird is called a species by one expert and a mere variety by another, because there is no real line between them.",
+      "b": "For the same British plants, one botanist listed 251 species where another listed 112. Birds of the separate Galapagos islands left Darwin convinced the distinction is vague and arbitrary. Individual differences, slight varieties, marked varieties, sub-species and species blend into one series.",
+      "q": "I look at the term species, as one arbitrarily given for the sake of convenience to a set of individuals closely resembling each other",
+      "p": "Ch. II",
+      "e": "The primrose and cowslip look, smell and grow differently, yet many linking forms suggest they share parents."
+     },
+     {
+      "t": "Where species formed, more are still forming",
+      "l": "Big, successful genera have more varieties than small ones, just as you expect saplings where many big trees grow.",
+      "b": "Darwin sorted the plants of twelve countries into large and small genera. Species in large genera more often had varieties, and more of them. Common, widespread, dominant species also vary most.\n\nSpecies in large genera also behave like varieties: they differ only slightly and cluster around certain other species. If each species were created separately, none of these patterns would be expected.",
+      "q": "Where many large trees grow, we expect to find saplings.",
+      "p": "Ch. II"
+     },
+     {
+      "t": "Variation follows laws we barely understand",
+      "l": "Variation is not truly chance; it obeys rules such as use and disuse and linked growth, though their causes stay mostly hidden.",
+      "b": "Darwin admits he often speaks as if variations were due to chance, but that only marks our ignorance. Climate and food have small direct effects. Other patterns are clearer.",
+      "q": "Our ignorance of the laws of variation is profound.",
+      "p": "Ch. V",
+      "c": [
+       {
+        "t": "Use builds organs, disuse shrinks them",
+        "l": "Parts that are used grow and parts that are not used waste away, often helped by selection.",
+        "b": "Blind animals live in the caves of Kentucky and Styria, and moles have tiny eyes. Darwin thinks disuse did most of this, sometimes aided by selection.\n\nOn windy Madeira, 200 of 550 beetle species cannot fly. Beetles that flew got blown out to sea, so selection favoured wing loss. Flower-feeding insects there kept or even enlarged their wings.",
+        "q": "the stand for the telescope is there, though the telescope with its glasses has been lost.",
+        "p": "Ch. V",
+        "e": "Some cave crabs keep the eye stalk though the eye itself is gone."
+       },
+       {
+        "t": "Changing one part changes others",
+        "l": "Body parts are tied together as they grow, so altering one often alters others in unexpected ways.",
+        "b": "Darwin calls this **correlation of growth**. Homologous parts, like left and right sides or front and back legs, tend to vary together. Some links are strange and unexplained. He also suspects nature economises: a part that becomes useless will be slowly reduced, saving material.",
+        "q": "Hence, if man goes on selecting, and thus augmenting, any peculiarity, he will almost certainly unconsciously modify other parts of the structure, owing to the mysterious laws of the correlation of growth.",
+        "p": "Ch. I",
+        "e": "White cats with blue eyes are usually deaf; hairless dogs have poor teeth."
+       },
+       {
+        "t": "Unusually developed parts vary most",
+        "l": "A part that is exceptionally developed compared with close relatives is especially variable, because it changed recently.",
+        "b": "Traits that tell species of one genus apart vary more than traits the whole genus shares. Shared traits were inherited long ago and have settled; distinguishing traits changed recently and are still unsettled. A bat's wing is odd among mammals but not variable, because all bats have it. Separate creation offers no reason for this pattern."
+       },
+       {
+        "t": "Lost ancestral traits sometimes return",
+        "l": "Long-gone features can reappear, like zebra stripes on horses and donkeys, betraying a shared striped ancestor.",
+        "b": "Darwin collected cases of leg and shoulder stripes in horses of many breeds and countries, especially dun ones, and in asses, mules and hybrids. Related species also vary in similar ways because they inherit a similar make-up.\n\nTo say each horse species was created with a tendency to mimic its cousins' stripes would, he says, make creation a deception.",
+        "q": "I venture confidently to look back thousands on thousands of generations, and I see an animal striped like a zebra",
+        "p": "Ch. V",
+        "e": "A hybrid of an ass and a hemionus, neither normally leg-striped, had all four legs barred."
+       },
+       {
+        "t": "Laws supply variety; selection makes it matter",
+        "l": "Whatever causes each small difference, it is selection piling up the useful ones that produces important changes.",
+        "k": "join",
+        "b": "Use and disuse, correlation, the instability of recently changed parts and reversion all shape which variations appear. None of them alone builds fine-tuned adaptations. They feed the raw differences that selection then sorts, and they explain many quirks that look useless.",
+        "q": "the steady accumulation, through natural selection, of such differences, when beneficial to the individual, that gives rise to all the more important modifications of structure",
+        "p": "Ch. V"
+       }
+      ]
+     },
+     {
+      "t": "A well-marked variety is a species in the making",
+      "l": "Varieties are not a different kind of thing from species; they are species at an early stage.",
+      "k": "join",
+      "b": "Individual differences show nature varies. The disputes over ranking show no line divides varieties from species. The pattern in big genera shows species-making is still going on where it went on before. The laws of variation show differences arise in regular ways. Together: species start as varieties.",
+      "q": "Hence I believe a well-marked variety may be justly called an incipient species",
+      "p": "Ch. II"
+     }
+    ]
+   },
+   {
+    "t": "Overbreeding makes life a constant struggle",
+    "l": "Every living thing produces more young than can survive, so most die, and which ones live depends on tiny advantages.",
+    "b": "Darwin uses **struggle** loosely: not just fights, but a plant on the desert edge depending on rain, or seeds competing for bare ground. What counts most is not just staying alive but leaving offspring.",
+    "q": "I use the term Struggle for Existence in a large and metaphorical sense, including dependence of one being on another, and including (which is more important) not only the life of the individual, but success in leaving progeny.",
+    "p": "Ch. III",
+    "c": [
+     {
+      "t": "Numbers explode unless something stops them",
+      "l": "Any species left unchecked would multiply so fast that it would soon cover the earth.",
+      "b": "Even the slow-breeding elephant, starting from one pair, would number about fifteen million in five hundred years. Real cases confirm it: cattle and horses gone wild in South America, and European plants covering square leagues of the La Plata plains. Unlike humans, animals cannot grow more food or delay marriage.",
+      "q": "It is the doctrine of Malthus applied with manifold force to the whole animal and vegetable kingdoms",
+      "p": "Ch. III",
+      "e": "A plant making just two seeds a year would, after twenty years, have a million descendants."
+     },
+     {
+      "t": "Heavy, mostly unseen checks hold numbers down",
+      "l": "Seeds, seedlings, eggs and young die in huge numbers from enemies, crowding and harsh weather, keeping populations level.",
+      "b": "Of 357 weed seedlings Darwin marked on a cleared patch, 295 were killed, mostly by slugs and insects. The winter of 1854 to 1855 killed about four fifths of the birds on his grounds. Often it is being eaten, not finding food, that limits numbers. Even climate mostly acts by tipping competition toward rivals.",
+      "q": "The face of Nature may be compared to a yielding surface, with ten thousand sharp wedges packed close together and driven inwards by incessant blows",
+      "p": "Ch. III"
+     },
+     {
+      "t": "Living things are bound in a tangled web",
+      "l": "Species depend on each other in chains so long and surprising that one change ripples through many others.",
+      "b": "On a fenced Staffordshire heath, planting one kind of tree changed the plants and birds completely. On open heath near Farnham, cattle kept every young fir browsed down; one tiny tree had tried for 26 years to rise above the heather.\n\nRed clover needs humble-bees; mice destroy bee nests; cats eat mice. So cats can affect clover.",
+      "q": "the presence of a feline animal in large numbers in a district might determine, through the intervention first of mice and then of bees, the frequency of certain flowers in that district",
+      "p": "Ch. III"
+     },
+     {
+      "t": "The fiercest struggle is among close kin",
+      "l": "Members of the same species compete hardest, because they need exactly the same food and space and face the same dangers.",
+      "b": "Mixed varieties of wheat sown together soon end with one winning. Species of the same genus also compete hard: one swallow species displaced another in America, and a small Asiatic cockroach drove out its larger relative in Russia.",
+      "q": "the struggle almost invariably will be most severe between the individuals of the same species, for they frequent the same districts, require the same food, and are exposed to the same dangers.",
+      "p": "Ch. III",
+      "e": "Sweet-pea colours grown together dwindle to a few unless the seed is sorted every year."
+     },
+     {
+      "t": "Other living things shape each creature most",
+      "l": "A creature's body is fitted above all to its rivals, prey and enemies, not just to climate and soil.",
+      "k": "join",
+      "b": "Explosive growth means most must die. The checks show who dies is not random. The web shows each species is held in place by many others. Close kin press hardest. So the main forces shaping a creature are other creatures, and a tiny edge over them decides survival. Even a dandelion's plumed seed is about finding bare ground among other plants.",
+      "q": "the structure of every organic being is related, in the most essential yet often hidden manner, to that of all other organic beings",
+      "p": "Ch. III"
+     }
+    ]
+   },
+   {
+    "t": "Natural selection keeps what helps and drops what harms",
+    "l": "Because many die and some vary in useful ways, the better-suited tend to survive and pass on their traits, slowly changing the species.",
+    "b": "Put variation, inheritance and the struggle together and selection follows. Darwin calls it a power always ready to act, far stronger than any breeder.",
+    "q": "It may be said that natural selection is daily and hourly scrutinising, throughout the world, every variation, even the slightest; rejecting that which is bad, preserving and adding up all that is good",
+    "p": "Ch. IV",
+    "c": [
+     {
+      "t": "Useful variations survive, harmful ones vanish",
+      "l": "If a small difference gives any edge in the struggle, its owner is more likely to live and breed, and its young inherit it.",
+      "b": "Variations useful to people clearly happened, so variations useful to the creatures themselves must happen too over thousands of generations. Any edge, however slight, raises the odds. Traits neither helpful nor harmful are left alone, which may explain highly variable groups like brambles and roses.",
+      "q": "This preservation of favourable variations and the rejection of injurious variations, I call Natural Selection.",
+      "p": "Ch. IV",
+      "e": "Green leaf-eating insects and heather-coloured grouse are harder for hawks to spot."
+     },
+     {
+      "t": "Nature selects far better than any breeder",
+      "l": "Nature can act on every hidden organ, for the creature's own good, at every age, over vast stretches of time.",
+      "b": "A breeder sees only the outside, chooses for his own use, keeps weak animals alive and works for one short life. Nature acts on internal organs and constitution, tests every trait in real conditions, and has geological ages. Selection can also shape the egg, the seed or the larva, because traits are inherited at matching ages. It cannot, however, shape one species purely for another's benefit.",
+      "q": "Man selects only for his own good; Nature only for that of the being which she tends.",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Mates do their own selecting",
+      "l": "Males compete for females by fighting or showing off, so weapons and ornaments spread through winners leaving more offspring.",
+      "b": "**Sexual selection** depends not on survival but on mating. The loser does not die; he just leaves fewer young, so it is less strict. It builds a stag's antlers, a cock's spurs and a lion's mane. In birds, females choosing the most beautiful or melodious males over thousands of generations could produce bright plumage, just as fanciers shaped bantams.",
+      "q": "the result is not death to the unsuccessful competitor, but few or no offspring.",
+      "p": "Ch. IV",
+      "e": "Birds of paradise gather and display while females watch and choose."
+     },
+     {
+      "t": "Flowers and bees can shape each other",
+      "l": "Imagined step-by-step cases show how a wolf could get faster or a flower and its insect could become fitted to each other.",
+      "b": "If deer became the main prey, the swiftest, slimmest wolves would survive best. In the Catskills there are reportedly two wolf forms, one light and deer-chasing, one bulky and sheep-attacking.\n\nA flower that leaked a little nectar would get visits, and insects would carry pollen. Plants with more nectar and better-placed parts get crossed more. Meanwhile a bee with a slightly longer tongue could reach more nectar. Red clover's tube is just too long for hive bees.",
+      "q": "Thus I can understand how a flower and a bee might slowly become, either simultaneously or one after the other, modified and adapted in the most perfect manner to each other",
+      "p": "Ch. IV"
+     },
+     {
+      "t": "Some conditions speed selection, none rush it",
+      "l": "Selection works best with many individuals, open niches and some isolation, but it always works very slowly.",
+      "b": "Darwin compares selection to Lyell's geology: waves cutting valleys over ages, not one great flood. The settings below make it easier or harder.",
+      "q": "Natural selection can act only by the preservation and accumulation of infinitesimally small inherited modifications, each profitable to the preserved being",
+      "p": "Ch. IV",
+      "c": [
+       {
+        "t": "Many individuals give more chances",
+        "l": "Large populations produce more useful variations in any given time, so they change faster.",
+        "b": "Mere individual differences are enough, but large numbers make up for low variability. Common species will out-improve rare ones and push them aside. Time is vast but not endless: a species that fails to keep pace with its rivals is wiped out."
+       },
+       {
+        "t": "Occasional crossing is a law of nature",
+        "l": "No living thing can fertilise itself forever; every so often a cross with another individual is needed.",
+        "b": "Crosses give vigour; close inbreeding weakens. Many flowers seem built for self-fertilising yet have pollen and stigma ripen at different times, or need insects. Crossing keeps a species uniform, which can slow selection, but varieties stay apart by living in different spots or breeding at different times.",
+        "q": "no organic being self-fertilises itself for an eternity of generations; but that a cross with another individual is occasionally, perhaps at very long intervals, indispensable.",
+        "p": "Ch. IV",
+        "e": "Of 233 cabbage seedlings from mixed varieties grown together, only 78 bred true."
+       },
+       {
+        "t": "Large broken areas beat small islands",
+        "l": "Isolation helps, but big continents that break into islands and rejoin produce the most lasting new species.",
+        "b": "Isolation stops crossing and keeps out invaders, leaving niches for locals to fill. But tiny areas hold few individuals. Big areas have more competition and higher standards, so their winners spread widely. Small areas, like fresh water, shelter old survivors such as the platypus and lungfish.",
+        "q": "These anomalous forms may almost be called living fossils",
+        "p": "Ch. IV"
+       },
+       {
+        "t": "No limit to slow, steady change",
+        "l": "Given enough time, selection's effects on the fitting of creatures to each other have no clear limit.",
+        "k": "join",
+        "b": "Numbers supply the variations, occasional crossing keeps lines vigorous while isolation lets them drift apart, and the shape of the land sets how fierce competition is. Each only adjusts the speed. Darwin admits selection is very slow and works on few species at once, which fits the slow change geology shows. Slowness is not a weakness given enough time.",
+        "q": "if feeble man can do much by his powers of artificial selection, I can see no limit to the amount of change",
+        "p": "Ch. IV"
+       }
+      ]
+     },
+     {
+      "t": "Divergence and extinction grow a tree of life",
+      "l": "Selection pushes descendants to spread into different ways of life while killing off the in-between forms, so life branches like a tree.",
+      "k": "join",
+      "b": "Keeping useful variations sets the engine going. Nature's superior choosing makes it powerful, sexual selection adds to it, the imagined cases show it in action, and the conditions set its pace. But Darwin still needs to explain why small differences between varieties grow into big gaps between species and groups. His answer combines two further results of selection.",
+      "q": "so by generation I believe it has been with the great Tree of Life, which fills with its dead and broken branches the crust of the earth",
+      "p": "Ch. IV",
+      "c": [
+       {
+        "t": "Spreading out lets more life fit in",
+        "l": "Descendants that become more different can use more kinds of food and places, so the most divergent ones do best.",
+        "b": "Darwin calls this **divergence of character**. Fanciers like extremes, so tumbler beaks got longer or shorter while middling birds were neglected. In nature, a meat-eater can only increase by its descendants taking new prey or new homes. A plot sown with many grass genera yields more than one sown with a single kind, just as a stomach specialised for one food digests it best.",
+        "q": "the greatest amount of life can be supported by great diversification of structure",
+        "p": "Ch. IV",
+        "e": "A patch of turf three feet by four held twenty plant species from eighteen genera."
+       },
+       {
+        "t": "Improved forms wipe out their relatives",
+        "l": "As new forms spread, the parent form and the in-between forms, which compete with them most, become rare and die out.",
+        "b": "The world is full, so every gain for one form is a loss for another. Competition is hardest among close kin, so new species press hardest on their parents and nearest relatives. This is why the gaps between living groups are so wide.",
+        "q": "Rarity, as geology tells us, is the precursor to extinction.",
+        "p": "Ch. IV",
+        "e": "In Yorkshire, old black cattle gave way to longhorns, which were swept away by shorthorns."
+       },
+       {
+        "t": "Branching explains groups within groups",
+        "l": "Repeated branching with extinction produces exactly the nested pattern naturalists see: varieties in species, species in genera, genera in families.",
+        "b": "The book's only diagram shows one common species splitting over thousands of generations into varieties, then species, then genera, while most other lines die out. All living things fall into groups inside groups, clustered around points rather than in a line. Separate creation, Darwin says, cannot explain this; inheritance with divergence and extinction can.",
+        "q": "the forms of life throughout the universe become divided into groups subordinate to groups",
+        "p": "Ch. II"
+       },
+       {
+        "t": "Life as a tree of living twigs and dead branches",
+        "l": "Living species are the green twigs, extinct ones the old branches, and fossils the fallen limbs of one great tree.",
+        "k": "join",
+        "b": "Divergence makes branches spread apart. Extinction prunes the in-between and losing branches, widening gaps. Branching with pruning gives the nested groups. Put together, the image is a tree: of many early twigs only a few became great limbs, and odd survivors like the platypus are thin branches spared by living in sheltered spots."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "The hardest objections are real but not fatal",
+    "l": "Darwin faces the toughest problems for his theory head on and argues each one either fits it or comes from our ignorance.",
+    "b": "He groups the difficulties: missing in-between forms, complex organs and odd habits, instincts, sterility of hybrids, and the fossil record. He admits some still stagger him.",
+    "q": "Some of them are so grave that to this day I can never reflect on them without being staggered",
+    "p": "Ch. VI",
+    "c": [
+     {
+      "t": "In-between forms are rare by nature",
+      "l": "Living linking forms are scarce because they live in narrow zones in small numbers and get beaten by the forms on either side.",
+      "b": "Many regions now continuous were once broken into islands. Species ranges end fairly sharply, because they depend on other species, not on smoothly changing climate. An in-between variety in a narrow zone is less numerous, so it varies less, improves more slowly and is squeezed out. Darwin found such intermediates in barnacles to be rarer than the forms they link.",
+      "e": "Picture three sheep breeds: mountain, plain and a narrow hill strip between. Big mountain and plain flocks improve faster and replace the hill breed."
+     },
+     {
+      "t": "Complex organs can be built step by step",
+      "l": "Even the eye or a bat's wing could arise through many small useful steps, and no organ has been shown that could not.",
+      "b": "Darwin sets a clear test that would refute him.",
+      "q": "If it could be demonstrated that any complex organ existed, which could not possibly have been formed by numerous, successive, slight modifications, my theory would absolutely break down.",
+      "p": "Ch. VI",
+      "c": [
+       {
+        "t": "The eye has a ladder of simpler versions",
+        "l": "Eyes range from a pigment-covered nerve to complex lenses, each stage useful, so a perfect eye can be reached gradually.",
+        "b": "Darwin admits it seems absurd that selection made the eye. But crustaceans show a series from a nerve coated with pigment to fairly advanced eyes. Picture a layer of transparent tissue changing slowly, with every slight improvement kept and multiplied by the million over millions of years.",
+        "q": "His reason ought to conquer his imagination",
+        "p": "Ch. VI",
+        "e": "Squirrels grade from slightly flattened tails to full gliding membranes, hinting how a bat's wing might start."
+       },
+       {
+        "t": "Organs switch jobs over time",
+        "l": "A part built for one purpose can be turned to another, so a missing step may just be a change of use.",
+        "b": "Many organs do two jobs at once, and selection can specialise one. Fish swim bladders, used for floating, became lungs in land animals, which is why food passes over the windpipe. In barnacles, skin folds that held eggs became gills. Some puzzles remain, like electric organs in unrelated fish.",
+        "q": "an organ originally constructed for one purpose, namely flotation, may be converted into one for a wholly different purpose, namely respiration.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Odd habits outrun body shape",
+        "l": "Animals often take up habits that do not match their bodies, which shows habits can change first and bodies follow.",
+        "b": "Upland geese have webbed feet but rarely swim. A La Plata woodpecker lives where no tree grows. A thrush dives for food underwater, and one petrel lives like an auk. Each creature tries to live wherever it can, so new ways of life open up gradually.",
+        "q": "yet it is a woodpecker which never climbs a tree!",
+        "p": "Ch. VI",
+        "e": "A black bear was seen swimming for hours, mouth open, catching insects like a whale."
+       },
+       {
+        "t": "Nature is good enough, not perfect",
+        "l": "Selection only makes creatures better than their local rivals, so flaws and waste are exactly what we should expect.",
+        "b": "A bee's barbed sting kills the bee. Fir trees waste clouds of pollen. Queen bees kill their daughters. New Zealand's native species are giving way to invaders from Europe. Selection never builds anything purely for another species, but it does build weapons that harm others, like an adder's fang.",
+        "q": "Natural selection will not produce absolute perfection",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Nature moves in small steps, never leaps",
+        "l": "Because selection can only use slight successive changes, nature is full of variety but rarely truly new inventions.",
+        "k": "join",
+        "b": "The eye shows complexity can be graded. Change of function shows steps can be indirect. Odd habits show behaviour can lead the way. Imperfection shows selection is local, not ideal. All agree with the old saying that nature does not make leaps, which separate creation cannot explain and selection requires.",
+        "q": "nature is prodigal in variety, but niggard in innovation",
+        "p": "Ch. VI"
+       }
+      ]
+     },
+     {
+      "t": "Instincts evolve like bodies do",
+      "l": "Even marvellous instincts, like bees building perfect combs, can be built by selecting small inherited changes in behaviour.",
+      "b": "Darwin avoids the origin of the mind itself. He only argues that instincts vary, are inherited and can be selected. Habit plays some part, but less than selection of chance variations.",
+      "q": "I have nothing to do with the origin of the primary mental powers, any more than I have with that of life itself.",
+      "p": "Ch. VII",
+      "c": [
+       {
+        "t": "Inherited behaviour can be bred",
+        "l": "Dogs and pigeons show that behaviours appear untaught in the young and can be strengthened by breeding.",
+        "b": "Young pointers sometimes point the first time out. No one could teach a tumbler pigeon to tumble; someone just bred from birds that showed a hint of it. Dogs seem to love humans by instinct. Domestic instincts are looser than wild ones only because they were selected less strictly and for less time.",
+        "q": "the young pointer can no more know that he points to aid his master, than the white butterfly knows why she lays her eggs on the leaf of the cabbage",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Strange instincts grow from occasional habits",
+        "l": "The cuckoo's egg-dumping and ants keeping other ants as workers could start as occasional habits that paid off.",
+        "b": "Some birds sometimes lay in others' nests. If an ancestral cuckoo gained by it, her young would inherit the habit. Laying eggs days apart made it useful.\n\nOne ant species raids other nests for pupae that grow into workers. Formica rufescens depends on them so completely it cannot even feed itself. Formica sanguinea uses them less. Darwin suggests pupae first taken as food grew up and worked, and selection did the rest.",
+        "e": "Huber shut thirty master ants in with food but no workers; they starved until one worker arrived and set all to rights."
+       },
+       {
+        "t": "The beehive is built by simple rules",
+        "l": "Bees make perfect wax-saving cells by following a few simple instincts, reachable step by step from simpler bees.",
+        "b": "Humble-bees make rough round cells. Mexican Melipona bees make round cells pressed together, with flat walls where they meet. If they spaced equal spheres evenly in two layers, the geometry would give the hive-bee's hexagons exactly. Experiments with wax strips showed bees dig round basins and build flat walls where basins meet. Since wax costs a lot of honey, each wax-saving step paid.",
+        "q": "the comb of the hive-bee, as far as we can see, is absolutely perfect in economising wax.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "Sterile workers evolve through their families",
+        "l": "Sterile worker ants can change over generations because selection favours the fertile parents that produce useful workers.",
+        "b": "This seemed fatal: sterile workers cannot pass on their traits, yet they differ sharply from queens and males, and even form separate castes. Darwin's answer is that selection acts on the family. Breeders do the same: they cannot breed from a tasty vegetable they ate, but they sow its family's seed. In driver ants, workers grade from small to huge in one nest.\n\nThis case also refutes Lamarck: no habit of a sterile worker can reach the next generation.",
+        "q": "selection may be applied to the family, as well as to the individual, and may thus gain the desired end.",
+        "p": "Ch. VII"
+       },
+       {
+        "t": "One law behind cuckoos, slave ants and hives",
+        "l": "Wondrous or cruel, instincts are small results of one general law of multiplying, varying and surviving.",
+        "k": "join",
+        "b": "Bred dogs show instincts vary and inherit. The cuckoo and ants show odd habits can be fixed by selection. The hive shows perfection can come from simple steps. Sterile workers show selection can act through families. Instincts also show gradations, mistakes and inheritance between related species, like thrushes in two continents lining nests with mud.",
+        "q": "one general law, leading to the advancement of all organic beings, namely, multiply, vary, let the strongest live and the weakest die.",
+        "p": "Ch. VII"
+       }
+      ]
+     },
+     {
+      "t": "Hybrid sterility is a side effect, not a design",
+      "l": "Species crosses are often sterile not to keep species apart, but as an accidental result of differences in their reproductive systems.",
+      "b": "Selection could never build sterility directly, since it helps no one. Darwin shows it is not a special gift:\n- Fertility of crosses grades from zero to full, and the two best experimenters disagreed about the same plants.\n- Crossing A with B can work while B with A fails.\n- Fertility does not track how alike species look.\n\nIt resembles grafting: whether one tree takes on another depends on hidden differences, and no one thinks trees were designed not to graft. Varieties are usually fertile together partly because breeders select only outward traits.",
+      "q": "sterility is not a specially acquired or endowed quality, but is incidental on other acquired differences.",
+      "p": "Ch. VIII",
+      "e": "Kölreuter tried over two hundred times in eight years to cross one four-o'clock species with another's pollen and failed, though the reverse cross worked easily."
+     },
+     {
+      "t": "The fossil record is a few torn pages",
+      "l": "We find few linking fossils because fossils form rarely and most of the story was never written down or has been destroyed.",
+      "b": "This is the gravest objection: rocks should be full of in-between forms. Darwin's reply is that the record is far poorer than geologists assume.",
+      "q": "I look at the natural geological record, as a history of the world imperfectly kept, and written in a changing dialect",
+      "p": "Ch. IX",
+      "c": [
+       {
+        "t": "Earth's past is unimaginably long",
+        "l": "Slow erosion and thick rock layers show that hundreds of millions of years have passed, plenty for slow change.",
+        "b": "British sedimentary rocks total about 72,000 feet. Cliffs wear back by fractions of an inch per century. Faults thousands of feet deep leave no trace at the surface, because the land has been planed flat. Darwin's rough estimate for eroding the Weald in southern England was about three hundred million years.",
+        "q": "the denudation of the Weald must have required 306,662,400 years; or say three hundred million years.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Fossils form only under rare conditions",
+        "l": "Thick fossil beds build up only where the shallow sea floor slowly sinks while sediment piles on, leaving long gaps between.",
+        "b": "Soft creatures never fossilise. Shells decay where no sediment falls. Shoreline deposits are ground away as land rises. So fossil-rich layers form mainly during slow sinking, and huge blank intervals separate them. Each formation is also often interrupted, and species migrate in and out, so a single section rarely shows fine steps.",
+        "q": "The crust of the earth is a vast museum; but the natural collections have been made only at intervals of time immensely remote.",
+        "p": "Ch. VI"
+       },
+       {
+        "t": "Sudden groups and older rocks remain puzzles",
+        "l": "Whole groups seem to appear suddenly, and almost no fossils lie below the oldest known layers, which Darwin admits he cannot fully explain.",
+        "b": "Many sudden appearances proved false: mammals, whales and his own fossil barnacles were later found in older rocks. But the lack of fossils beneath the Silurian, when life must already have swarmed, he calls a valid argument against him. He guesses older continents may lie metamorphosed or under the oceans.",
+        "q": "The case at present must remain inexplicable; and may be truly urged as a valid argument against the views here entertained.",
+        "p": "Ch. IX"
+       },
+       {
+        "t": "Expect a few links, not a smooth chain",
+        "l": "With such a broken record, we should find only scattered related forms, each named as a separate species.",
+        "k": "join",
+        "b": "Vast time means change had room. Rare preservation means most steps were lost. Unexplained gaps are what such a record would show. And because experts call any form a new species unless linked by many fine steps, even real links get counted as separate species. Of the whole history, we have the last volume, a few chapters, and a few lines per page.",
+        "q": "We ought only to look for a few links, some more closely, some more distantly related to each other",
+        "p": "Ch. IX"
+       }
+      ]
+     },
+     {
+      "t": "Most objections rest on what we do not know",
+      "l": "The weightiest difficulties concern things we are admittedly ignorant of, so they cannot overthrow a theory that explains so much.",
+      "k": "join",
+      "b": "Missing intermediates are explained by their low numbers. Complex organs and odd habits fit small steps and changes of use. Instincts evolve like bodies. Hybrid sterility is incidental. Fossil gaps follow from a broken record. In each case the problem lies in what we cannot see, not in what we can.",
+      "q": "the more important objections relate to questions on which we are confessedly ignorant; nor do we know how ignorant we are.",
+      "p": "Ch. XIV"
+     }
+    ]
+   },
+   {
+    "t": "Many puzzling facts make sense only by descent",
+    "l": "Patterns in fossils, in where creatures live, and in how bodies are built are mysterious under separate creation but natural under common descent.",
+    "b": "Having defended the theory, Darwin turns to the facts it explains: the history of life in time, its spread in space, and its inner structure.",
+    "c": [
+     {
+      "t": "Fossils show slow, branching change",
+      "l": "Species appear one by one, change at different rates, never come back once gone, and fossils link living groups.",
+      "b": "New species appear gradually, not all at once. A lost species never reappears, because the chain of generation is broken. Groups rise and fall gradually. Marine life changes roughly in step worldwide because dominant forms spread.",
+      "q": "Each formation, on this view, does not mark a new and complete act of creation, but only an occasional scene, taken almost at hazard, in a slowly changing drama.",
+      "p": "Ch. X",
+      "c": [
+       {
+        "t": "Species fade before they vanish",
+        "l": "Extinction is no mystery: species become rare first, from many small unseen pressures, and then disappear.",
+        "b": "Darwin was amazed to find a fossil horse tooth in La Plata, where introduced horses now thrive. But it was an extinct species. Rarity is everywhere and needs no special cause, so neither does extinction. Old ideas of world catastrophes are being given up.",
+        "q": "to feel no surprise at sickness, but when the sick man dies, to wonder and to suspect that he died by some unknown deed of violence.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "Old fossils fall between living groups",
+        "l": "Extinct forms fit into the same system as living ones and often sit partly between groups now far apart.",
+        "b": "Richard Owen found so many fossil links that he merged pigs and camels into one group. The fauna of each period is intermediate between the one before and after, as Devonian fossils sit between Silurian and Carboniferous. Fossils link groups not directly but through a common ancestor, as the diagram predicts."
+       },
+       {
+        "t": "The dead resemble the living in each land",
+        "l": "Fossils on each continent are related to the animals living there now, like Australian fossil marsupials.",
+        "b": "Giant fossil armour in La Plata is like a modern armadillo's; Australian cave fossils are marsupials. Darwin called this the law of succession of types. The giant extinct ground sloths are not ancestors of today's sloths, but relatives on the same continent left descendants.",
+        "q": "this wonderful relationship in the same continent between the dead and the living.",
+        "p": "Ch. X"
+       },
+       {
+        "t": "The fossil record reads as a family history",
+        "l": "Taken together, the fossil patterns are what generations of slowly changing, branching descendants would leave behind.",
+        "k": "join",
+        "b": "Gradual extinction matches selection replacing losers. Intermediate fossils match divergence from shared ancestors. Local succession matches inheritance in place. Each pattern is just what a branching family would leave in a damaged record."
+       }
+      ]
+     },
+     {
+      "t": "Where creatures live reflects where they came from",
+      "l": "Life is distributed by ancestry and migration, not by climate, so related forms cluster in connected regions.",
+      "b": "Similar climates in Australia, South Africa and South America hold utterly different life, while different climates on one continent hold related forms. Some deep bond links each region's creatures across space and time.",
+      "q": "This bond, on my theory, is simply inheritance",
+      "p": "Ch. XI",
+      "c": [
+       {
+        "t": "Barriers matter more than climate",
+        "l": "Oceans, mountains and deserts that block movement divide living things far more sharply than differences in climate do.",
+        "b": "The sea creatures on the two sides of Panama are almost entirely different, though only a strip of land divides them. Across the Pacific, where islands give stepping stones, sea life is shared all the way to Africa. Each species probably began in one place and spread as far as it could.",
+        "e": "The La Plata plains have rheas, not the ostriches of Africa, and agoutis instead of hares."
+       },
+       {
+        "t": "Seeds and snails travel by surprising routes",
+        "l": "Experiments show seeds and small creatures can cross seas in drifting wood, bird crops, mud on feet and icebergs.",
+        "b": "Darwin soaked seeds in salt water: many germinated after weeks. Dried plants floated far longer. Seeds survived inside birds and fish. Mud from one bird's foot held a pebble; three spoonfuls of pond mud sprouted 537 plants. Newly hatched water snails clung to a duck's feet for hours. This explains why freshwater life ranges so widely.",
+        "q": "Nature, like a careful gardener, thus takes her seeds from a bed of a particular nature, and drops them in another equally well fitted for them.",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "The Ice Age stranded arctic plants on mountains",
+        "l": "When the world cooled, cold-loving life spread south; when it warmed, survivors retreated up distant mountains, explaining shared alpine species.",
+        "b": "The same plants grow on the Alps, the Pyrenees, northern Scandinavia and the White Mountains of America. Glacial scratches and moraines show a recent cold period. As cold came, arctic forms moved south; as warmth returned, they climbed mountains and stayed. Some temperate forms even crossed the tropics, more from north to south.",
+        "q": "A mountain is an island on the land",
+        "p": "Ch. XI"
+       },
+       {
+        "t": "Island life copies the nearest mainland",
+        "l": "Ocean islands have few species, many unique, no frogs or land mammals, and creatures clearly related to the nearest continent.",
+        "b": "Frogs die in salt water and land mammals cannot cross oceans, so remote islands lack them, though introduced frogs thrive there. Bats can fly, so islands have their own bats. Galapagos species are unique yet plainly American; Cape Verde species are African, though the two island groups are alike in climate. Each Galapagos island has its own close relatives, such as three mocking-thrushes.",
+        "q": "The naturalist, looking at the inhabitants of these volcanic islands in the Pacific, distant several hundred miles from the continent, yet feels that he is standing on American land.",
+        "p": "Ch. XII"
+       },
+       {
+        "t": "The same laws rule time and space",
+        "l": "The patterns of life spread across the map match the patterns of life across history, because both come from descent.",
+        "k": "join",
+        "b": "Barriers show species start in one place. Dispersal shows how they spread. The Ice Age shows climate shifts moving whole floras. Islands show colonists changing after arrival. As in time, ranges are continuous, groups have centres, and lower forms change less. Generation links nearby forms in both."
+       }
+      ]
+     },
+     {
+      "t": "Classification is secretly a family tree",
+      "l": "Naturalists group living things by resemblance, but the hidden thing they are really tracking is shared ancestry.",
+      "b": "Traits tied to a creature's way of life, like a whale's fish-like shape, are useless for classifying. Tiny, useless or rudimentary traits shared across very different lifestyles are valuable, because only inheritance explains them. Naturalists already use descent: they class males, females and larvae of one species together however different they look. Ranks like genus and family measure how much branches have changed.",
+      "q": "community of descent is the hidden bond which naturalists have been unconsciously seeking",
+      "p": "Ch. XIII",
+      "e": "A dugong looks like a whale, but that shape is adaptation; deeper traits link it elsewhere."
+     },
+     {
+      "t": "Different limbs share one plan",
+      "l": "A hand, a wing, a flipper and a hoof are built of the same bones in the same order, inherited from a common ancestor.",
+      "b": "Darwin calls this the soul of natural history. Insect mouths, from a moth's coiled tube to a beetle's jaws, are all versions of the same few parts. Within one body, a flower's parts are modified leaves and a skull resembles vertebrae. Usefulness cannot explain this; descent from an ancestor with that plan can.",
+      "q": "the hand of a man, formed for grasping, that of a mole for digging, the leg of the horse, the paddle of the porpoise, and the wing of the bat, should all be constructed on the same pattern",
+      "p": "Ch. XIII"
+     },
+     {
+      "t": "Embryos show the ancestor's likeness",
+      "l": "Embryos of different animals look alike because changes usually appear later in life and are inherited at that later age.",
+      "b": "Agassiz could not tell an unlabelled embryo of a mammal, bird or reptile. Darwin measured newborn puppies, foals and pigeon chicks: breeds differed far less than adults. So the embryo stays close to the ancestral form while adults change. Barnacle larvae reveal barnacles are crustaceans.",
+      "q": "Embryology rises greatly in interest, when we thus look at the embryo as a picture, more or less obscured, of the common parent-form of each great class of animals.",
+      "p": "Ch. XIII",
+      "e": "Young lions are striped, and young blackbirds spotted, like their relatives."
+     },
+     {
+      "t": "Useless leftover organs are clues to the past",
+      "l": "Rudimentary organs like whale embryo teeth or wings under fused wing covers are remnants of what ancestors once used.",
+      "b": "Unborn calves have teeth that never cut the gum; some snakes have traces of hips; male mammals have nipples. Saying these exist for symmetry only restates the fact. Disuse shrinks organs in adults, and inheritance at matching ages leaves them larger in embryos.",
+      "q": "Rudimentary organs may be compared with the letters in a word, still retained in the spelling, but become useless in the pronunciation, but which serve as a clue in seeking for its derivation.",
+      "p": "Ch. XIII"
+     },
+     {
+      "t": "Nature displays her history openly",
+      "l": "Fossils, maps, family resemblances, shared body plans, embryos and leftover organs all point one way: common descent.",
+      "k": "join",
+      "b": "Fossils show slow branching in time. Distribution shows ancestry and migration in space. Classification tracks hidden kinship. Shared body plans and embryos reveal common ancestors. Rudiments preserve the past. Darwin says these alone would convince him even without other arguments.",
+      "q": "Nature may be said to have taken pains to reveal, by rudimentary organs and by homologous structures, her scheme of modification, which it seems that we wilfully will not understand.",
+      "p": "Ch. XIV"
+     }
+    ]
+   },
+   {
+    "t": "All life is one tree, still growing by known laws",
+    "l": "Every living thing likely descends from a few early forms or one, through ordinary laws still at work today.",
+    "k": "join",
+    "b": "The breeders give the model. Wild variation gives the raw material. Overbreeding gives the struggle. Natural selection, with divergence and extinction, gives the branching. The answered objections show nothing fatal stands in the way. The puzzling facts show the theory explains what creation cannot. Together they yield one picture: a single tree of life grown by natural causes, and a new way to do natural history.",
+    "c": [
+     {
+      "t": "Perhaps one first form started it all",
+      "l": "Darwin thinks animals came from four or five ancestors, and by analogy perhaps all life came from one.",
+      "b": "The strongest arguments, from classification, rudiments and embryos, clearly cover whole classes. Beyond that he relies on analogy: all living things share cell structure, chemistry and laws of growth. A gall-fly's poison even produces growths on roses and oaks. He admits analogy may mislead.",
+      "q": "probably all the organic beings which have ever lived on this earth have descended from some one primordial form, into which life was first breathed.",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "Minds resist change they cannot see happen",
+      "l": "People reject evolution mainly because they cannot picture vast time or add up countless tiny steps.",
+      "b": "The same resistance met Lyell when he said waves carved valleys. Naturalists also hide ignorance behind phrases like plan of creation. Some accept that many species came by variation yet insist others were created, without saying which. Darwin pins his hopes on young naturalists.",
+      "q": "The mind cannot possibly grasp the full meaning of the term of a hundred million years",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "Natural history gets real meaning",
+      "l": "Words like affinity and type stop being metaphors, classifications become genealogies, and endless species disputes lose their sting.",
+      "b": "Systematists will only ask whether a form is distinct enough to name, not whether it is truly a species. Every creature becomes something with a history, like a great machine built from many workers' efforts and mistakes. Domestic breeds, rudiments and embryos become precious clues, and geology can use fossil change to measure time.",
+      "q": "we shall at least be freed from the vain search for the undiscovered and undiscoverable essence of the term species.",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "New fields open, even about ourselves",
+      "l": "The theory points to new science on variation and on the mind, and promises light on human origins.",
+      "b": "Darwin foresees research into the causes of variation, correlation and use and disuse. Psychology would rest on mental powers acquired by degrees. His single sentence on humans is famously brief.",
+      "q": "Light will be thrown on the origin of man and his history.",
+      "p": "Ch. XIV"
+     },
+     {
+      "t": "Simple laws built the tangled bank",
+      "l": "An ordinary hedgerow full of plants, birds, insects and worms was produced by laws acting right now around us.",
+      "b": "Darwin lists the laws: growth with reproduction, inheritance, variability from conditions and use and disuse, a rate of increase high enough to cause a struggle, and natural selection with divergence and extinction. No miracles or catastrophes are needed; the chain of generation has never been broken.",
+      "q": "these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us.",
+      "p": "Ch. XIV",
+      "e": "A wet bank with tangled plants, singing birds and worms in the soil."
+     },
+     {
+      "t": "Grandeur in a world that evolves",
+      "l": "Seeing life as the slow product of natural laws makes it more wonderful, not less.",
+      "k": "join",
+      "b": "One first form gives the tree a root. Our resistance explains why this was hard to see. The new meaning and new fields show what we gain. The tangled bank shows the laws are ordinary and present. Darwin ends not with loss but with awe: creatures seem ennobled as descendants of ancient beings, and from famine and death comes the making of higher animals.",
+      "q": "There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one",
+      "p": "Ch. XIV"
+     }
+    ]
+   }
+  ]
+ }
+}
